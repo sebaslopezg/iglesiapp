@@ -45,6 +45,7 @@ export type VerseSelectionSource = "click" | "navigate";
 
 interface BibleViewerProps {
   versionsRefreshKey: number;
+  defaultBibleVersionId: string;
   onOpenVersionManager: () => void;
   onSelectVerse: (verse: ProjectedVerse, source: VerseSelectionSource) => void;
   shortcutsConfig: ShortcutsConfig;
@@ -100,6 +101,7 @@ function formatReferenceLabel(
 
 export function BibleViewer({
   versionsRefreshKey,
+  defaultBibleVersionId,
   onOpenVersionManager,
   onSelectVerse,
   shortcutsConfig,
@@ -201,7 +203,13 @@ export function BibleViewer({
         setBooks(loadedBooks);
         setVersions(loadedVersions);
         setVersionId((prev) => {
-          if (loadedVersions.some((v) => v.id === prev)) return prev;
+          if (prev && loadedVersions.some((v) => v.id === prev)) return prev;
+          if (
+            defaultBibleVersionId &&
+            loadedVersions.some((v) => v.id === defaultBibleVersionId)
+          ) {
+            return defaultBibleVersionId;
+          }
           return loadedVersions[0]?.id ?? "";
         });
       } catch (err) {
@@ -214,7 +222,7 @@ export function BibleViewer({
     return () => {
       active = false;
     };
-  }, [versionsRefreshKey]);
+  }, [versionsRefreshKey, defaultBibleVersionId]);
 
   useEffect(() => {
     if (!versionId) {

@@ -22,6 +22,10 @@ import {
 } from "../constants/projector";
 import { PRIMARY_COLOR_OPTIONS, PrimaryColorId } from "../constants/themes";
 import {
+  fetchInstalledVersions,
+  VersionInfo,
+} from "../services/bibleService";
+import {
   fetchAvailableMonitors,
   MonitorInfo,
 } from "../services/projectorService";
@@ -70,6 +74,9 @@ interface SettingsPageProps {
   onClearBackgroundImage: () => void;
   shortcutsConfig: ShortcutsConfig;
   onChangeShortcutsConfig: (next: ShortcutsConfig) => void;
+  defaultBibleVersionId: string;
+  onChangeDefaultBibleVersionId: (versionId: string) => void;
+  versionsRefreshKey: number;
   onOpenVersions: () => void;
   onOpenUpdates: () => void;
   onExportConfig: () => Promise<string | null>;
@@ -89,6 +96,9 @@ export function SettingsPage({
   onClearBackgroundImage,
   shortcutsConfig,
   onChangeShortcutsConfig,
+  defaultBibleVersionId,
+  onChangeDefaultBibleVersionId,
+  versionsRefreshKey,
   onOpenVersions,
   onOpenUpdates,
   onExportConfig,
@@ -100,6 +110,7 @@ export function SettingsPage({
     useState<CapturingShortcutField>(null);
   const [monitors, setMonitors] = useState<MonitorInfo[]>([]);
   const [loadingMonitors, setLoadingMonitors] = useState(false);
+  const [installedVersions, setInstalledVersions] = useState<VersionInfo[]>([]);
   const [backupMessage, setBackupMessage] = useState<{
     type: "success" | "error";
     text: string;
@@ -120,6 +131,12 @@ export function SettingsPage({
   useEffect(() => {
     loadMonitors();
   }, []);
+
+  useEffect(() => {
+    fetchInstalledVersions()
+      .then((list) => setInstalledVersions(list))
+      .catch(() => setInstalledVersions([]));
+  }, [versionsRefreshKey]);
 
   useEffect(() => {
     if (!capturingField) return;
@@ -1046,47 +1063,88 @@ export function SettingsPage({
                 </p>
               </div>
 
-              <div className="space-y-3 rounded-2xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
-                <button
-                  type="button"
-                  onClick={onOpenVersions}
-                  className="flex w-full items-center justify-between rounded-xl border border-slate-200 bg-slate-50 px-4 py-3.5 text-left transition-colors hover:border-primary-400 hover:bg-primary-50/50 dark:border-slate-800 dark:bg-slate-950 dark:hover:border-primary-500 dark:hover:bg-primary-950/30"
-                >
-                  <span className="flex items-center gap-3">
-                    <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary-100 text-primary-700 dark:bg-primary-950 dark:text-primary-300">
-                      <Download className="h-5 w-5" />
-                    </span>
-                    <span>
-                      <span className="block text-sm font-semibold text-slate-900 dark:text-slate-100">
-                        Descargar versiones de la Biblia
-                      </span>
-                      <span className="block text-xs text-slate-500 dark:text-slate-400">
-                        Descarga Biblias en cualquier idioma para uso sin
-                        internet
-                      </span>
-                    </span>
-                  </span>
-                </button>
+              <div className="space-y-4 rounded-2xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
+                <div>
+                  <label
+                    htmlFor="default-bible-select"
+                    className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400"
+                  >
+                    Biblia por defecto
+                  </label>
+                  <p className="mb-2.5 text-xs text-slate-500 dark:text-slate-400">
+                    Versión que se cargará automáticamente al abrir la
+                    aplicación.
+                  </p>
+                  {installedVersions.length === 0 ? (
+                    <p className="rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-xs text-slate-500 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-400">
+                      Aún no tienes Biblias descargadas.
+                    </p>
+                  ) : (
+                    <select
+                      id="default-bible-select"
+                      value={
+                        installedVersions.some(
+                          (v) => v.id === defaultBibleVersionId
+                        )
+                          ? defaultBibleVersionId
+                          : installedVersions[0].id
+                      }
+                      onChange={(e) =>
+                        onChangeDefaultBibleVersionId(e.target.value)
+                      }
+                      className="w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm font-medium text-slate-900 shadow-xs focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary-500/30 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100 dark:focus:bg-slate-900"
+                    >
+                      {installedVersions.map((version) => (
+                        <option key={version.id} value={version.id}>
+                          {version.id} — {version.name}
+                        </option>
+                      ))}
+                    </select>
+                  )}
+                </div>
 
-                <button
-                  type="button"
-                  onClick={onOpenUpdates}
-                  className="flex w-full items-center justify-between rounded-xl border border-slate-200 bg-slate-50 px-4 py-3.5 text-left transition-colors hover:border-primary-400 hover:bg-primary-50/50 dark:border-slate-800 dark:bg-slate-950 dark:hover:border-primary-500 dark:hover:bg-primary-950/30"
-                >
-                  <span className="flex items-center gap-3">
-                    <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary-100 text-primary-700 dark:bg-primary-950 dark:text-primary-300">
-                      <RefreshCw className="h-5 w-5" />
-                    </span>
-                    <span>
-                      <span className="block text-sm font-semibold text-slate-900 dark:text-slate-100">
-                        Actualizaciones de IglesiApp
+                <div className="space-y-3 border-t border-slate-200 pt-4 dark:border-slate-800">
+                  <button
+                    type="button"
+                    onClick={onOpenVersions}
+                    className="flex w-full items-center justify-between rounded-xl border border-slate-200 bg-slate-50 px-4 py-3.5 text-left transition-colors hover:border-primary-400 hover:bg-primary-50/50 dark:border-slate-800 dark:bg-slate-950 dark:hover:border-primary-500 dark:hover:bg-primary-950/30"
+                  >
+                    <span className="flex items-center gap-3">
+                      <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary-100 text-primary-700 dark:bg-primary-950 dark:text-primary-300">
+                        <Download className="h-5 w-5" />
                       </span>
-                      <span className="block text-xs text-slate-500 dark:text-slate-400">
-                        Verifica si hay nuevas versiones disponibles
+                      <span>
+                        <span className="block text-sm font-semibold text-slate-900 dark:text-slate-100">
+                          Descargar versiones de la Biblia
+                        </span>
+                        <span className="block text-xs text-slate-500 dark:text-slate-400">
+                          Descarga Biblias en cualquier idioma para uso sin
+                          internet
+                        </span>
                       </span>
                     </span>
-                  </span>
-                </button>
+                  </button>
+
+                  <button
+                    type="button"
+                    onClick={onOpenUpdates}
+                    className="flex w-full items-center justify-between rounded-xl border border-slate-200 bg-slate-50 px-4 py-3.5 text-left transition-colors hover:border-primary-400 hover:bg-primary-50/50 dark:border-slate-800 dark:bg-slate-950 dark:hover:border-primary-500 dark:hover:bg-primary-950/30"
+                  >
+                    <span className="flex items-center gap-3">
+                      <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary-100 text-primary-700 dark:bg-primary-950 dark:text-primary-300">
+                        <RefreshCw className="h-5 w-5" />
+                      </span>
+                      <span>
+                        <span className="block text-sm font-semibold text-slate-900 dark:text-slate-100">
+                          Actualizaciones de IglesiApp
+                        </span>
+                        <span className="block text-xs text-slate-500 dark:text-slate-400">
+                          Verifica si hay nuevas versiones disponibles
+                        </span>
+                      </span>
+                    </span>
+                  </button>
+                </div>
               </div>
 
               <div className="space-y-4 rounded-2xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">

@@ -43,6 +43,7 @@ interface ExportedConfigPayload {
   schemaVersion: number;
   isDarkMode: boolean;
   primaryColor: PrimaryColorId;
+  defaultBibleVersionId?: string;
   projectorConfig: Omit<ProjectorConfig, "enabled">;
   shortcutsConfig: ShortcutsConfig;
   projectorBackgroundImage: string | null;
@@ -50,6 +51,7 @@ interface ExportedConfigPayload {
 
 const PROJECTOR_CONFIG_KEY = "projector_config";
 const SHORTCUTS_CONFIG_KEY = "shortcuts_config";
+const DEFAULT_BIBLE_VERSION_KEY = "default_bible_version";
 
 const DEFAULT_PROJECTOR_CONFIG: ProjectorConfig = {
   enabled: false,
@@ -76,6 +78,9 @@ export function App() {
     const saved = localStorage.getItem("primaryColor");
     return isValidPrimaryColor(saved) ? saved : DEFAULT_PRIMARY_COLOR;
   });
+  const [defaultBibleVersionId, setDefaultBibleVersionId] = useState<string>(
+    () => localStorage.getItem(DEFAULT_BIBLE_VERSION_KEY) || ""
+  );
 
   const [projectorConfig, setProjectorConfig] = useState<ProjectorConfig>(
     () => {
@@ -174,6 +179,10 @@ export function App() {
     document.documentElement.setAttribute("data-primary", primaryColor);
     localStorage.setItem("primaryColor", primaryColor);
   }, [primaryColor]);
+
+  useEffect(() => {
+    localStorage.setItem(DEFAULT_BIBLE_VERSION_KEY, defaultBibleVersionId);
+  }, [defaultBibleVersionId]);
 
   useEffect(() => {
     try {
@@ -285,6 +294,7 @@ export function App() {
       schemaVersion: 1,
       isDarkMode,
       primaryColor,
+      defaultBibleVersionId,
       projectorConfig: portableProjector,
       shortcutsConfig,
       projectorBackgroundImage,
@@ -312,6 +322,9 @@ export function App() {
       isValidPrimaryColor(parsed.primaryColor)
     ) {
       setPrimaryColor(parsed.primaryColor);
+    }
+    if (typeof parsed.defaultBibleVersionId === "string") {
+      setDefaultBibleVersionId(parsed.defaultBibleVersionId);
     }
     if (parsed.projectorConfig && typeof parsed.projectorConfig === "object") {
       setProjectorConfig((prev) => ({
@@ -502,6 +515,7 @@ export function App() {
         {activeView === "bible" && (
           <BibleViewer
             versionsRefreshKey={versionsRefreshKey}
+            defaultBibleVersionId={defaultBibleVersionId}
             onOpenVersionManager={() => setIsVersionModalOpen(true)}
             onSelectVerse={handleSelectVerse}
             shortcutsConfig={shortcutsConfig}
@@ -523,6 +537,9 @@ export function App() {
             onClearBackgroundImage={handleClearBackgroundImage}
             shortcutsConfig={shortcutsConfig}
             onChangeShortcutsConfig={setShortcutsConfig}
+            defaultBibleVersionId={defaultBibleVersionId}
+            onChangeDefaultBibleVersionId={setDefaultBibleVersionId}
+            versionsRefreshKey={versionsRefreshKey}
             onOpenVersions={() => setIsVersionModalOpen(true)}
             onOpenUpdates={() => setIsUpdateModalOpen(true)}
             onExportConfig={handleExportConfig}
