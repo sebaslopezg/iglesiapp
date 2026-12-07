@@ -1,11 +1,20 @@
-import { FormEvent, useEffect, useMemo, useRef, useState } from "react";
+import {
+  FormEvent,
+  KeyboardEvent,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+} from "react";
 import {
   BookOpen,
+  Clock,
   Download,
   Loader2,
   Minus,
   Plus,
   Search,
+  Trash2,
   X,
 } from "lucide-react";
 import {
@@ -23,6 +32,28 @@ import { parseBibleReference } from "../utils/referenceParser";
 interface BibleViewerProps {
   versionsRefreshKey: number;
   onOpenVersionManager: () => void;
+}
+
+interface VerseHistoryItem {
+  id: string;
+  versionId: string;
+  bookNumber: number;
+  bookName: string;
+  chapter: number;
+  verseStart: number;
+  verseEnd: number;
+  previewText: string;
+}
+
+const HISTORY_STORAGE_KEY = "bible_verse_history";
+const MAX_HISTORY_ITEMS = 40;
+
+function normalizeForMatch(value: string): string {
+  return value
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .trim();
 }
 
 export function BibleViewer({
@@ -49,7 +80,42 @@ export function BibleViewer({
   const [searchError, setSearchError] = useState<string | null>(null);
   const [fontSize, setFontSize] = useState(20);
 
+  const [isSuggestionsOpen, setIsSuggestionsOpen] = useState(false);
+  const [activeSuggestionIndex, setActiveSuggestionIndex] = useState(0);
+
+  const [history, setHistory] = useState<VerseHistoryItem[]>(() => {
+    try {
+      const saved = localStorage.getItem(HISTORY_STORAGE_KEY);
+      return saved ? (JSON.parse(saved) as VerseHistoryItem[]) : [];
+    } catch {
+      return [];
+    }
+  });
+
+  const searchInputRef = useRef<HTMLInputElement | null>(null);
+  const searchBoxRef = useRef<HTMLFormElement | null>(null);
   const verseRefs = useRef<Record<number, HTMLParagraphElement | null>>({});
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(HISTORY_STORAGE_KEY, JSON.stringify(history));
+    } catch {
+      // Ignore storage quota errors
+    }
+  }, [history]);
+
+  useEffect(() => {
+    function handleOutsideClick(event: MouseEvent) {
+      if (
+        searchBoxRef.current &&
+        !searchBoxRef.current.contains(event.target as Node)
+      ) {
+        setIsSuggestionsOpen(false);
+      }
+    }
+    document.addEventListener("mousedown", handleOutsideClick);
+    return () => document.removeEventListener("mousedown", handleOutsideClick);
+  }, []);
 
   useEffect(() => {
     let active = true;
@@ -154,10 +220,83 @@ export function BibleViewer({
     return map;
   }, [books]);
 
+  const bookSuggestions = useMemo(() => {
+    const trimmed = searchQuery.trim();
+    if (!trimmed) return [];
+
+    // Stop suggesting books once a chapter number follows the book name
+    if (/^.+?\s+\d+/.test(trimmed)) return [];
+
+    const normalizedQuery = normalizeForMatch(trimmed);
+    const exactOrPrefix: BookMeta[] = [];
+    const contains: BookMeta[] = [];
+
+    for (const book of books) {
+      const normalizedName = normalizeForMatch(book.name);
+      const matchesPrefix =
+        normalizedName.startsWith(normalizedQuery) ||
+        book.aliases.some((alias) =>
+          normalizeForMatch(alias).startsWith(normalizedQuery)
+        );
+      if (matchesPrefix) {
+        exactOrPrefix.push(book);
+      } else if (normalizedName.includes(normalizedQuery)) {
+        contains.push(book);
+      }
+    }
+
+    return [...exactOrPrefix, ...contains].slice(0, 7);
+  }, [searchQuery, books]);
+
+  useEffect(() => {
+    setActiveSuggestionIndex(0);
+  }, [bookSuggestions.length, searchQuery]);
+
+  function addHistoryEntry(entry: Omit<VerseHistoryItem, "id">) {
+    const id = `${entry.versionId}-${entry.bookNumber}-${entry.chapter}-${entry.verseStart}-${entry.verseEnd}`;
+    setHistory((prev) => {
+      const filtered = prev.filter((item) => item.id !== id);
+      return [{ ...entry, id }, ...filtered].slice(0, MAX_HISTORY_ITEMS);
+    });
+  }
+
+  function applyBookSuggestion(book: BookMeta) {
+    setSearchQuery(`${book.name} `);
+    setIsSuggestionsOpen(false);
+    setSearchError(null);
+    searchInputRef.current?.focus();
+  }
+
+  function handleSearchKeyDown(event: KeyboardEvent<HTMLInputElement>) {
+    if (!isSuggestionsOpen || bookSuggestions.length === 0) return;
+
+    if (event.key === "ArrowDown") {
+      event.preventDefault();
+      setActiveSuggestionIndex((prev) => (prev + 1) % bookSuggestions.length);
+    } else if (event.key === "ArrowUp") {
+      event.preventDefault();
+      setActiveSuggestionIndex(
+        (prev) => (prev - 1 + bookSuggestions.length) % bookSuggestions.length
+      );
+    } else if (event.key === "Tab") {
+      event.preventDefault();
+      applyBookSuggestion(bookSuggestions[activeSuggestionIndex]);
+    } else if (event.key === "Enter") {
+      const parsed = parseBibleReference(searchQuery, books);
+      if (!parsed) {
+        event.preventDefault();
+        applyBookSuggestion(bookSuggestions[activeSuggestionIndex]);
+      }
+    } else if (event.key === "Escape") {
+      setIsSuggestionsOpen(false);
+    }
+  }
+
   async function handleSearchSubmit(event: FormEvent) {
     event.preventDefault();
     setSearchError(null);
     setSearchResults(null);
+    setIsSuggestionsOpen(false);
 
     const trimmed = searchQuery.trim();
     if (!trimmed || !versionId) return;
@@ -180,10 +319,33 @@ export function BibleViewer({
       setChapterNumber(parsed.chapter);
 
       if (parsed.verseStart) {
+        const endVerse = parsed.verseEnd ?? parsed.verseStart;
         setHighlightedRange({
           start: parsed.verseStart,
-          end: parsed.verseEnd ?? parsed.verseStart,
+          end: endVerse,
         });
+
+        const chapterRows = await fetchChapterVerses(
+          versionId,
+          parsed.bookNumber,
+          parsed.chapter
+        );
+        const matchedVerse = chapterRows.find(
+          (row) => row.verse === parsed.verseStart
+        );
+        if (matchedVerse) {
+          addHistoryEntry({
+            versionId,
+            bookNumber: parsed.bookNumber,
+            bookName:
+              bookNameMap.get(parsed.bookNumber) ??
+              `Libro ${parsed.bookNumber}`,
+            chapter: parsed.chapter,
+            verseStart: parsed.verseStart,
+            verseEnd: endVerse,
+            previewText: matchedVerse.text,
+          });
+        }
       } else {
         setHighlightedRange(null);
       }
@@ -192,17 +354,53 @@ export function BibleViewer({
 
     const matches = await searchBibleText(versionId, trimmed, 50);
     if (matches.length === 0) {
-      setSearchError("No se encontraron versículos que coincidan con la búsqueda.");
+      setSearchError(
+        "No se encontraron versículos que coincidan con la búsqueda."
+      );
       return;
     }
     setSearchResults(matches);
+  }
+
+  function handleSelectVerse(verseItem: VerseRow) {
+    setHighlightedRange({
+      start: verseItem.verse,
+      end: verseItem.verse,
+    });
+    addHistoryEntry({
+      versionId,
+      bookNumber: verseItem.book,
+      bookName: bookNameMap.get(verseItem.book) ?? `Libro ${verseItem.book}`,
+      chapter: verseItem.chapter,
+      verseStart: verseItem.verse,
+      verseEnd: verseItem.verse,
+      previewText: verseItem.text,
+    });
   }
 
   function handleSelectSearchResult(row: VerseRow) {
     setSearchResults(null);
     setBookNumber(row.book);
     setChapterNumber(row.chapter);
-    setHighlightedRange({ start: row.verse, end: row.verse });
+    handleSelectVerse(row);
+  }
+
+  function handleSelectHistoryItem(item: VerseHistoryItem) {
+    setSearchResults(null);
+    setSearchError(null);
+    if (versions.some((v) => v.id === item.versionId)) {
+      setVersionId(item.versionId);
+    }
+    setBookNumber(item.bookNumber);
+    setChapterNumber(item.chapter);
+    setHighlightedRange({
+      start: item.verseStart,
+      end: item.verseEnd,
+    });
+  }
+
+  function handleRemoveHistoryItem(id: string) {
+    setHistory((prev) => prev.filter((item) => item.id !== id));
   }
 
   function handleBookChange(nextBookNumber: number) {
@@ -256,7 +454,12 @@ export function BibleViewer({
     <div className="flex h-full flex-col">
       <section className="border-b border-slate-200 bg-white px-6 py-4 dark:border-slate-800 dark:bg-slate-900">
         <div className="flex flex-wrap items-end gap-3.5">
-          <form onSubmit={handleSearchSubmit} className="min-w-[260px] flex-1">
+          <form
+            ref={searchBoxRef}
+            onSubmit={handleSearchSubmit}
+            autoComplete="off"
+            className="relative min-w-[260px] flex-1"
+          >
             <label
               htmlFor="bible-search-input"
               className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400"
@@ -266,10 +469,20 @@ export function BibleViewer({
             <div className="relative flex items-center">
               <Search className="pointer-events-none absolute left-3.5 h-4 w-4 text-slate-400" />
               <input
+                ref={searchInputRef}
                 id="bible-search-input"
                 type="text"
                 value={searchQuery}
-                onChange={(e) => setSearchQuery(e.target.value)}
+                onChange={(e) => {
+                  setSearchQuery(e.target.value);
+                  setIsSuggestionsOpen(true);
+                }}
+                onFocus={() => setIsSuggestionsOpen(true)}
+                onKeyDown={handleSearchKeyDown}
+                autoComplete="off"
+                autoCorrect="off"
+                autoCapitalize="off"
+                spellCheck={false}
                 placeholder=""
                 className="w-full rounded-xl border border-slate-300 bg-slate-50 py-2.5 pl-10 pr-24 text-sm text-slate-900 shadow-xs transition-colors focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary-500/30 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100 dark:focus:border-primary-400 dark:focus:bg-slate-900"
               />
@@ -280,6 +493,39 @@ export function BibleViewer({
                 Buscar
               </button>
             </div>
+
+            {isSuggestionsOpen && bookSuggestions.length > 0 && (
+              <ul
+                role="listbox"
+                className="absolute left-0 right-0 top-full z-30 mt-1.5 overflow-hidden rounded-xl border border-slate-200 bg-white py-1 shadow-lg dark:border-slate-700 dark:bg-slate-900"
+              >
+                {bookSuggestions.map((book, index) => {
+                  const isActive = index === activeSuggestionIndex;
+                  return (
+                    <li key={book.number}>
+                      <button
+                        type="button"
+                        onMouseDown={(e) => {
+                          e.preventDefault();
+                          applyBookSuggestion(book);
+                        }}
+                        onMouseEnter={() => setActiveSuggestionIndex(index)}
+                        className={`flex w-full items-center justify-between px-3.5 py-2 text-left text-sm transition-colors ${
+                          isActive
+                            ? "bg-primary-50 font-semibold text-primary-700 dark:bg-primary-950/60 dark:text-primary-300"
+                            : "text-slate-700 hover:bg-slate-50 dark:text-slate-200 dark:hover:bg-slate-800"
+                        }`}
+                      >
+                        <span>{book.name}</span>
+                        <span className="text-xs font-medium text-slate-400 dark:text-slate-500">
+                          {book.testament}
+                        </span>
+                      </button>
+                    </li>
+                  );
+                })}
+              </ul>
+            )}
           </form>
 
           <div className="w-52">
@@ -335,7 +581,7 @@ export function BibleViewer({
               id="bible-chapter-select"
               value={chapterNumber}
               onChange={(e) => handleChapterChange(Number(e.target.value))}
-              className="w-full rounded-xl border border-slate-300 bg-slate-50 px-3 py-2.5 text-sm font-medium text-slate-900 shadow-xs transition-colors focus:border-indigo-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-500/30 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100 dark:focus:border-indigo-400 dark:focus:bg-slate-900"
+              className="w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm font-medium text-slate-900 shadow-xs transition-colors focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary-500/30 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100 dark:focus:border-primary-400 dark:focus:bg-slate-900"
             >
               {chapters.map((chapter) => (
                 <option key={chapter} value={chapter}>
@@ -375,107 +621,186 @@ export function BibleViewer({
         )}
       </section>
 
-      <main className="flex-1 overflow-y-auto px-8 py-8">
-        <div className="mx-auto max-w-4xl">
-          {searchResults ? (
-            <div>
-              <div className="mb-5 flex items-center justify-between border-b border-slate-200 pb-3 dark:border-slate-800">
-                <h2 className="text-lg font-bold text-slate-900 dark:text-slate-100">
-                  Resultados de búsqueda ({searchResults.length})
-                </h2>
-                <button
-                  type="button"
-                  onClick={() => setSearchResults(null)}
-                  className="inline-flex items-center gap-1 rounded-lg border border-slate-300 px-3 py-1.5 text-xs font-semibold text-slate-700 transition-colors hover:bg-slate-100 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
-                >
-                  <X className="h-3.5 w-3.5" />
-                  Volver al capítulo
-                </button>
-              </div>
-              <div className="space-y-2.5">
-                {searchResults.map((row) => (
-                  <button
-                    key={`${row.book}-${row.chapter}-${row.verse}`}
-                    type="button"
-                    onClick={() => handleSelectSearchResult(row)}
-                    className="w-full rounded-xl border border-slate-200 bg-white p-4 text-left transition-colors hover:border-primary-400 hover:bg-primary-50/40 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-primary-500 dark:hover:bg-primary-950/30"
-                  >
-                    <p className="text-xs font-bold text-primary-600 dark:text-primary-400">
-                      {bookNameMap.get(row.book) ?? `Libro ${row.book}`}{" "}
-                      {row.chapter}:{row.verse}
-                    </p>
-                    <p className="mt-1 text-sm leading-relaxed text-slate-800 dark:text-slate-200">
-                      {row.text}
-                    </p>
-                  </button>
-                ))}
-              </div>
+      <div className="flex flex-1 overflow-hidden">
+        <aside className="flex w-64 shrink-0 flex-col border-r border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900">
+          <div className="flex items-center justify-between border-b border-slate-200 px-4 py-3 dark:border-slate-800">
+            <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-300">
+              <Clock className="h-3.5 w-3.5 text-primary-600 dark:text-primary-400" />
+              Historial
             </div>
-          ) : (
-            <>
-              <div className="mb-6 flex items-center justify-between border-b border-slate-200 pb-4 dark:border-slate-800">
-                <div className="flex items-center gap-3">
-                  <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary-100 text-primary-700 dark:bg-primary-950 dark:text-primary-300">
-                    <BookOpen className="h-5 w-5" />
-                  </div>
-                  <div>
-                    <h1 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-slate-100">
-                      {currentBook?.name ?? ""} {chapterNumber}
-                    </h1>
-                    {currentVersion && (
-                      <p className="text-xs font-medium text-slate-500 dark:text-slate-400">
-                        {currentVersion.name} ({currentVersion.id})
+            {history.length > 0 && (
+              <button
+                type="button"
+                onClick={() => setHistory([])}
+                aria-label="Limpiar historial"
+                className="inline-flex items-center gap-1 rounded-md px-2 py-1 text-xs font-medium text-slate-500 transition-colors hover:bg-slate-100 hover:text-rose-600 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-rose-400"
+              >
+                <Trash2 className="h-3 w-3" />
+                Limpiar
+              </button>
+            )}
+          </div>
+
+          <div className="flex-1 overflow-y-auto p-2.5">
+            {history.length === 0 ? (
+              <p className="px-2 py-6 text-center text-xs text-slate-400 dark:text-slate-500">
+                Los versículos que selecciones aparecerán aquí para navegar
+                rápidamente.
+              </p>
+            ) : (
+              <div className="space-y-1.5">
+                {history.map((item) => {
+                  const isCurrent =
+                    item.bookNumber === bookNumber &&
+                    item.chapter === chapterNumber &&
+                    highlightedRange?.start === item.verseStart &&
+                    highlightedRange?.end === item.verseEnd;
+
+                  const referenceLabel =
+                    item.verseEnd > item.verseStart
+                      ? `${item.bookName} ${item.chapter}:${item.verseStart}-${item.verseEnd}`
+                      : `${item.bookName} ${item.chapter}:${item.verseStart}`;
+
+                  return (
+                    <div
+                      key={item.id}
+                      className={`group relative rounded-xl border transition-colors ${
+                        isCurrent
+                          ? "border-primary-300 bg-primary-50/70 dark:border-primary-700 dark:bg-primary-950/50"
+                          : "border-transparent hover:border-slate-200 hover:bg-slate-50 dark:hover:border-slate-800 dark:hover:bg-slate-950"
+                      }`}
+                    >
+                      <button
+                        type="button"
+                        onClick={() => handleSelectHistoryItem(item)}
+                        className="w-full px-3 py-2.5 pr-8 text-left"
+                      >
+                        <div className="flex items-center justify-between gap-1">
+                          <span className="truncate text-xs font-bold text-primary-700 dark:text-primary-300">
+                            {referenceLabel}
+                          </span>
+                          <span className="shrink-0 text-[10px] font-semibold text-slate-400 dark:text-slate-500">
+                            {item.versionId}
+                          </span>
+                        </div>
+                        <p className="mt-0.5 line-clamp-2 text-xs text-slate-600 dark:text-slate-400">
+                          {item.previewText}
+                        </p>
+                      </button>
+
+                      <button
+                        type="button"
+                        onClick={() => handleRemoveHistoryItem(item.id)}
+                        aria-label={`Quitar ${referenceLabel}`}
+                        className="absolute right-1.5 top-2 rounded-md p-1 text-slate-400 opacity-0 transition-opacity hover:bg-slate-200 hover:text-slate-700 group-hover:opacity-100 dark:hover:bg-slate-800 dark:hover:text-slate-200"
+                      >
+                        <X className="h-3 w-3" />
+                      </button>
+                    </div>
+                  );
+                })}
+              </div>
+            )}
+          </div>
+        </aside>
+
+        <main className="flex-1 overflow-y-auto px-8 py-8">
+          <div className="mx-auto max-w-4xl">
+            {searchResults ? (
+              <div>
+                <div className="mb-5 flex items-center justify-between border-b border-slate-200 pb-3 dark:border-slate-800">
+                  <h2 className="text-lg font-bold text-slate-900 dark:text-slate-100">
+                    Resultados de búsqueda ({searchResults.length})
+                  </h2>
+                  <button
+                    type="button"
+                    onClick={() => setSearchResults(null)}
+                    className="inline-flex items-center gap-1 rounded-lg border border-slate-300 px-3 py-1.5 text-xs font-semibold text-slate-700 transition-colors hover:bg-slate-100 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
+                  >
+                    <X className="h-3.5 w-3.5" />
+                    Volver al capítulo
+                  </button>
+                </div>
+                <div className="space-y-2.5">
+                  {searchResults.map((row) => (
+                    <button
+                      key={`${row.book}-${row.chapter}-${row.verse}`}
+                      type="button"
+                      onClick={() => handleSelectSearchResult(row)}
+                      className="w-full rounded-xl border border-slate-200 bg-white p-4 text-left transition-colors hover:border-primary-400 hover:bg-primary-50/40 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-primary-500 dark:hover:bg-primary-950/30"
+                    >
+                      <p className="text-xs font-bold text-primary-600 dark:text-primary-400">
+                        {bookNameMap.get(row.book) ?? `Libro ${row.book}`}{" "}
+                        {row.chapter}:{row.verse}
                       </p>
-                    )}
-                  </div>
+                      <p className="mt-1 text-sm leading-relaxed text-slate-800 dark:text-slate-200">
+                        {row.text}
+                      </p>
+                    </button>
+                  ))}
                 </div>
               </div>
-
-              {loadingVerses ? (
-                <div className="flex items-center justify-center py-12 text-sm text-slate-500">
-                  <Loader2 className="mr-2 h-4 w-4 animate-spin" />
-                  Cargando capítulo...
+            ) : (
+              <>
+                <div className="mb-6 flex items-center justify-between border-b border-slate-200 pb-4 dark:border-slate-800">
+                  <div className="flex items-center gap-3">
+                    <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary-100 text-primary-700 dark:bg-primary-950 dark:text-primary-300">
+                      <BookOpen className="h-5 w-5" />
+                    </div>
+                    <div>
+                      <h1 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-slate-100">
+                        {currentBook?.name ?? ""} {chapterNumber}
+                      </h1>
+                      {currentVersion && (
+                        <p className="text-xs font-medium text-slate-500 dark:text-slate-400">
+                          {currentVersion.name} ({currentVersion.id})
+                        </p>
+                      )}
+                    </div>
+                  </div>
                 </div>
-              ) : (
-                <div className="space-y-3">
-                  {verses.map((verseItem) => {
-                    const isHighlighted =
-                      highlightedRange !== null &&
-                      verseItem.verse >= highlightedRange.start &&
-                      verseItem.verse <= highlightedRange.end;
 
-                    return (
-                      <p
-                        key={verseItem.verse}
-                        ref={(el) => {
-                          verseRefs.current[verseItem.verse] = el;
-                        }}
-                        onClick={() =>
-                          setHighlightedRange({
-                            start: verseItem.verse,
-                            end: verseItem.verse,
-                          })
-                        }
-                        style={{ fontSize: `${fontSize}px` }}
-                        className={`cursor-pointer rounded-xl px-4 py-3 leading-relaxed transition-colors ${
-                          isHighlighted
-                            ? "border-l-4 border-primary-600 bg-primary-50 text-slate-950 dark:border-primary-400 dark:bg-primary-950/60 dark:text-white"
-                            : "text-slate-800 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-900"
-                        }`}
-                      >
-                        <span className="mr-2 align-super text-xs font-bold text-primary-600 dark:text-primary-400">
-                          {verseItem.verse}
-                        </span>
-                        {verseItem.text}
-                      </p>
-                    );
-                  })}
-                </div>
-              )}
-            </>
-          )}
-        </div>
-      </main>
+                {loadingVerses ? (
+                  <div className="flex items-center justify-center py-12 text-sm text-slate-500">
+                    <Loader2 className="mr-2 h-4 w-4 animate-spin" />
+                    Cargando capítulo...
+                  </div>
+                ) : (
+                  <div className="space-y-3">
+                    {verses.map((verseItem) => {
+                      const isHighlighted =
+                        highlightedRange !== null &&
+                        verseItem.verse >= highlightedRange.start &&
+                        verseItem.verse <= highlightedRange.end;
+
+                      return (
+                        <p
+                          key={verseItem.verse}
+                          ref={(el) => {
+                            verseRefs.current[verseItem.verse] = el;
+                          }}
+                          onClick={() => handleSelectVerse(verseItem)}
+                          style={{ fontSize: `${fontSize}px` }}
+                          className={`cursor-pointer rounded-xl px-4 py-3 leading-relaxed transition-colors ${
+                            isHighlighted
+                              ? "border-l-4 border-primary-600 bg-primary-50 text-slate-950 dark:border-primary-400 dark:bg-primary-950/60 dark:text-white"
+                              : "text-slate-800 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-900"
+                          }`}
+                        >
+                          <span className="mr-2 align-super text-xs font-bold text-primary-600 dark:text-primary-400">
+                            {verseItem.verse}
+                          </span>
+                          {verseItem.text}
+                        </p>
+                      );
+                    })}
+                  </div>
+                )}
+              </>
+            )}
+          </div>
+        </main>
+      </div>
     </div>
   );
 }

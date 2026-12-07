@@ -221,6 +221,10 @@ export function VersionManagerModal({
                   type="text"
                   value={filterText}
                   onChange={(e) => setFilterText(e.target.value)}
+                  autoComplete="off"
+                  autoCorrect="off"
+                  autoCapitalize="off"
+                  spellCheck={false}
                   placeholder=""
                   className="w-full rounded-xl border border-slate-300 bg-slate-50 py-2 pl-9 pr-3 text-sm text-slate-900 shadow-xs transition-colors focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary-500/30 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100 dark:focus:border-primary-400 dark:focus:bg-slate-900"
                 />
@@ -266,6 +270,7 @@ export function VersionManagerModal({
           {showImportForm && (
             <form
               onSubmit={handleImportSubmit}
+              autoComplete="off"
               className="mb-5 space-y-3 rounded-xl border border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950"
             >
               <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
@@ -281,6 +286,8 @@ export function VersionManagerModal({
                     type="text"
                     value={importId}
                     onChange={(e) => setImportId(e.target.value)}
+                    autoComplete="off"
+                    spellCheck={false}
                     placeholder=""
                     className="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 shadow-xs focus:border-primary-500 focus:outline-none focus:ring-2 focus:ring-primary-500/30 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100"
                   />
@@ -297,6 +304,8 @@ export function VersionManagerModal({
                     type="text"
                     value={importName}
                     onChange={(e) => setImportName(e.target.value)}
+                    autoComplete="off"
+                    spellCheck={false}
                     placeholder=""
                     className="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 shadow-xs focus:border-primary-500 focus:outline-none focus:ring-2 focus:ring-primary-500/30 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100"
                   />
@@ -313,6 +322,8 @@ export function VersionManagerModal({
                     type="text"
                     value={importLanguage}
                     onChange={(e) => setImportLanguage(e.target.value)}
+                    autoComplete="off"
+                    spellCheck={false}
                     placeholder=""
                     className="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 shadow-xs focus:border-primary-500 focus:outline-none focus:ring-2 focus:ring-primary-500/30 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100"
                   />
