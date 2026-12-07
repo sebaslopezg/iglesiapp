@@ -1,6 +1,9 @@
 use serde::{Deserialize, Serialize};
 use std::sync::Mutex;
-use tauri::{AppHandle, Emitter, Manager, WebviewUrl, WebviewWindowBuilder};
+use tauri::{
+    AppHandle, Emitter, Manager, PhysicalPosition, PhysicalSize, Position, Size, WebviewUrl,
+    WebviewWindowBuilder,
+};
 
 #[derive(Debug, Clone, Serialize)]
 pub struct MonitorInfo {
@@ -48,7 +51,7 @@ pub struct ProjectorState {
 pub struct ManagedProjectorState(pub Mutex<ProjectorState>);
 
 #[tauri::command]
-pub fn get_available_monitors(app: AppHandle) -> Result<Vec<MonitorInfo>, String> {
+pub async fn get_available_monitors(app: AppHandle) -> Result<Vec<MonitorInfo>, String> {
     let monitors = app
         .available_monitors()
         .map_err(|e| format!("Failed to list monitors: {e}"))?;
@@ -85,8 +88,9 @@ pub fn get_available_monitors(app: AppHandle) -> Result<Vec<MonitorInfo>, String
     Ok(result)
 }
 
+// Must be async so WebviewWindowBuilder::build does not deadlock the Windows main UI thread.
 #[tauri::command]
-pub fn open_projector_window(app: AppHandle, monitor_index: usize) -> Result<(), String> {
+pub async fn open_projector_window(app: AppHandle, monitor_index: usize) -> Result<(), String> {
     let monitors = app
         .available_monitors()
         .map_err(|e| format!("Failed to list monitors: {e}"))?;
@@ -96,20 +100,13 @@ pub fn open_projector_window(app: AppHandle, monitor_index: usize) -> Result<(),
         .or_else(|| monitors.first())
         .ok_or_else(|| "No monitors detected.".to_string())?;
 
-    let scale = target.scale_factor();
-    let logical_x = target.position().x as f64 / scale;
-    let logical_y = target.position().y as f64 / scale;
-    let logical_w = target.size().width as f64 / scale;
-    let logical_h = target.size().height as f64 / scale;
+    let phys_pos = PhysicalPosition::new(target.position().x, target.position().y);
+    let phys_size = PhysicalSize::new(target.size().width, target.size().height);
 
     if let Some(existing) = app.get_webview_window("projector") {
         let _ = existing.set_fullscreen(false);
-        let _ = existing.set_position(tauri::Position::Logical(tauri::LogicalPosition::new(
-            logical_x, logical_y,
-        )));
-        let _ = existing.set_size(tauri::Size::Logical(tauri::LogicalSize::new(
-            logical_w, logical_h,
-        )));
+        let _ = existing.set_position(Position::Physical(phys_pos));
+        let _ = existing.set_size(Size::Physical(phys_size));
         let _ = existing.set_fullscreen(true);
         let _ = existing.show();
         return Ok(());
@@ -121,14 +118,16 @@ pub fn open_projector_window(app: AppHandle, monitor_index: usize) -> Result<(),
         WebviewUrl::App("index.html?mode=projector".into()),
     )
     .title("IglesiApp — Proyección")
-    .position(logical_x, logical_y)
-    .inner_size(logical_w, logical_h)
     .decorations(false)
     .resizable(false)
     .focused(false)
+    .visible(false)
+    .background_color(tauri::window::Color(0, 0, 0, 255))
     .build()
     .map_err(|e| format!("Failed to create projector window: {e}"))?;
 
+    let _ = window.set_position(Position::Physical(phys_pos));
+    let _ = window.set_size(Size::Physical(phys_size));
     let _ = window.set_fullscreen(true);
     let _ = window.show();
 
@@ -136,19 +135,19 @@ pub fn open_projector_window(app: AppHandle, monitor_index: usize) -> Result<(),
 }
 
 #[tauri::command]
-pub fn close_projector_window(app: AppHandle) -> Result<(), String> {
+pub async fn close_projector_window(app: AppHandle) -> Result<(), String> {
     if let Some(existing) = app.get_webview_window("projector") {
         existing
-            .close()
+            .destroy()
             .map_err(|e| format!("Failed to close projector window: {e}"))?;
     }
     Ok(())
 }
 
 #[tauri::command]
-pub fn update_projector_state(
+pub async fn update_projector_state(
     app: AppHandle,
-    state: tauri::State<ManagedProjectorState>,
+    state: tauri::State<'_, ManagedProjectorState>,
     payload: ProjectorState,
 ) -> Result<(), String> {
     {
@@ -167,8 +166,8 @@ pub fn update_projector_state(
 }
 
 #[tauri::command]
-pub fn get_projector_state(
-    state: tauri::State<ManagedProjectorState>,
+pub async fn get_projector_state(
+    state: tauri::State<'_, ManagedProjectorState>,
 ) -> Result<ProjectorState, String> {
     let guard = state
         .0

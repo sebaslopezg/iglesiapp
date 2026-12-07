@@ -190,6 +190,8 @@ export function BibleViewer({
           if (loadedVersions.some((v) => v.id === prev)) return prev;
           return loadedVersions[0]?.id ?? "";
         });
+      } catch (err) {
+        if (active) setSearchError(String(err));
       } finally {
         if (active) setLoadingInit(false);
       }

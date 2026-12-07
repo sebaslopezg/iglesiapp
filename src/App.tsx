@@ -43,7 +43,11 @@ export function App() {
       try {
         const saved = localStorage.getItem(PROJECTOR_CONFIG_KEY);
         if (saved) {
-          return { ...DEFAULT_PROJECTOR_CONFIG, ...JSON.parse(saved) };
+          return {
+            ...DEFAULT_PROJECTOR_CONFIG,
+            ...JSON.parse(saved),
+            enabled: false,
+          };
         }
       } catch {
         // Fallback to defaults
@@ -89,8 +93,20 @@ export function App() {
   }, [projectorConfig]);
 
   useEffect(() => {
+    const payload = {
+      verse: projectedVerse,
+      style: {
+        background_color: projectorConfig.backgroundColor,
+        text_color: projectorConfig.textColor,
+        font_family: projectorConfig.fontFamily,
+      },
+      is_blanked: isProjectorBlanked,
+    };
+
     if (projectorConfig.enabled) {
-      openProjectorWindow(projectorConfig.monitorIndex).catch(() => {});
+      updateProjectorState(payload)
+        .then(() => openProjectorWindow(projectorConfig.monitorIndex))
+        .catch(() => {});
     } else {
       closeProjectorWindow().catch(() => {});
     }
