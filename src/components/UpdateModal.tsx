@@ -111,9 +111,9 @@ export function UpdateModal({ isOpen, onClose }: UpdateModalProps) {
           )}
 
           {availableUpdate && (
-            <div className="space-y-3 rounded-xl border border-indigo-200 bg-indigo-50/70 p-4 dark:border-indigo-900/60 dark:bg-indigo-950/40">
+            <div className="space-y-3 rounded-xl border border-primary-200 bg-primary-50/70 p-4 dark:border-primary-900/60 dark:bg-primary-950/40">
               <div className="flex items-center justify-between">
-                <span className="text-sm font-bold text-indigo-900 dark:text-indigo-200">
+                <span className="text-sm font-bold text-primary-900 dark:text-primary-200">
                   Nueva versión {availableUpdate.version}
                 </span>
               </div>
@@ -126,7 +126,7 @@ export function UpdateModal({ isOpen, onClose }: UpdateModalProps) {
                 <div className="space-y-1">
                   <div className="h-2 w-full overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800">
                     <div
-                      className="h-full bg-indigo-600 transition-all dark:bg-indigo-400"
+                      className="h-full bg-primary-600 transition-all dark:bg-primary-400"
                       style={{ width: `${progressPercent}%` }}
                     />
                   </div>
@@ -139,7 +139,7 @@ export function UpdateModal({ isOpen, onClose }: UpdateModalProps) {
                 type="button"
                 disabled={installing}
                 onClick={handleInstallUpdate}
-                className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-indigo-600 px-4 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-indigo-700 disabled:opacity-50 dark:bg-indigo-500 dark:hover:bg-indigo-400"
+                className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-primary-600 px-4 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-primary-700 disabled:opacity-50 dark:bg-primary-500 dark:hover:bg-primary-400"
               >
                 {installing ? (
                   <>

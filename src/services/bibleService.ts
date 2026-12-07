@@ -77,8 +77,16 @@ export function searchBibleText(
   });
 }
 
-export function downloadBibleVersion(versionId: string): Promise<VersionInfo> {
-  return invoke<VersionInfo>("download_bible_version", { versionId });
+export function downloadBibleVersion(
+  versionId: string,
+  versionName: string,
+  language: string
+): Promise<VersionInfo> {
+  return invoke<VersionInfo>("download_bible_version", {
+    versionId,
+    versionName,
+    language,
+  });
 }
 
 export function importBibleJson(

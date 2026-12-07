@@ -38,8 +38,8 @@ jobs:
           TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
           TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
         with:
-          owner: YOUR_GITHUB_USER
-          repo: YOUR_UPDATES_REPO
+          owner: sebaslopezg
+          repo: iglesiapp-updates
           tagName: v__VERSION__
           releaseName: "IglesiApp v__VERSION__"
           releaseBody: "Actualización de IglesiApp."

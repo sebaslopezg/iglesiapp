@@ -10,25 +10,25 @@
   - Controls & Labels: `text-sm font-medium`
 
 ## Color Palette & Theme
-The application supports **Light Mode** and **Dark Mode** via Tailwind's `dark` class strategy, persisted in `localStorage`.
+The application supports **Light Mode** and **Dark Mode** via Tailwind's `dark` class strategy, plus selectable **Primary Accent Colors** (`indigo`, `sky`, `emerald`, `violet`, `rose`, `amber`) via `data-primary` CSS custom properties (`primary-*` tokens), all persisted in `localStorage`.
 
 ### Light Mode
 - Background canvas: `bg-slate-50`
-- Surface / Cards / Sidebar: `bg-white`
+- Surface / Cards / Header: `bg-white`
 - Primary text: `text-slate-900`
 - Secondary text: `text-slate-500`
 - Borders: `border-slate-200`
-- Accent / Primary action: `bg-indigo-600 hover:bg-indigo-700 text-white`
-- Highlighted verse: `bg-indigo-50 border-l-4 border-indigo-600`
+- Accent / Primary action: `bg-primary-600 hover:bg-primary-700 text-white`
+- Highlighted verse: `bg-primary-50 border-l-4 border-primary-600`
 
 ### Dark Mode
 - Background canvas: `dark:bg-slate-950`
-- Surface / Cards / Sidebar: `dark:bg-slate-900`
+- Surface / Cards / Header: `dark:bg-slate-900`
 - Primary text: `dark:text-slate-100`
 - Secondary text: `dark:text-slate-400`
 - Borders: `dark:border-slate-800`
-- Accent / Primary action: `dark:bg-indigo-500 dark:hover:bg-indigo-400 dark:text-white`
-- Highlighted verse: `dark:bg-indigo-950/60 dark:border-l-4 dark:border-indigo-400`
+- Accent / Primary action: `dark:bg-primary-500 dark:hover:bg-primary-400 dark:text-white`
+- Highlighted verse: `dark:bg-primary-950/60 dark:border-l-4 dark:border-primary-400`
 
 ## Form Controls & Inputs
 - **Never** leave `<input>`, `<select>`, or `<textarea>` with default browser styling.

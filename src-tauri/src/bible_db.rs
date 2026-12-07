@@ -32,6 +32,18 @@ pub struct VerseRow {
 }
 
 #[derive(Debug, Deserialize)]
+pub struct RemoteLanguageGroup {
+    pub language: String,
+    pub translations: Vec<RemoteTranslation>,
+}
+
+#[derive(Debug, Deserialize)]
+pub struct RemoteTranslation {
+    pub short_name: String,
+    pub full_name: String,
+}
+
+#[derive(Debug, Deserialize)]
 struct BollsVerse {
     book: i32,
     chapter: i32,
@@ -48,59 +60,24 @@ struct BuiltinCatalogItem {
     id: &'static str,
     name: &'static str,
     language: &'static str,
-    url: &'static str,
 }
 
-const BUILTIN_CATALOG: &[BuiltinCatalogItem] = &[
-    BuiltinCatalogItem {
-        id: "RV1960",
-        name: "Reina-Valera 1960",
-        language: "Español",
-        url: "https://bolls.life/static/translations/RV1960.json",
-    },
-    BuiltinCatalogItem {
-        id: "NTV",
-        name: "Nueva Traducción Viviente",
-        language: "Español",
-        url: "https://bolls.life/static/translations/NTV.json",
-    },
-    BuiltinCatalogItem {
-        id: "LBLA",
-        name: "La Biblia de las Américas",
-        language: "Español",
-        url: "https://bolls.life/static/translations/LBLA.json",
-    },
-    BuiltinCatalogItem {
-        id: "PDT",
-        name: "Palabra de Dios para Todos",
-        language: "Español",
-        url: "https://bolls.life/static/translations/PDT.json",
-    },
-    BuiltinCatalogItem {
-        id: "BTX3",
-        name: "La Biblia Textual 3ra Edición",
-        language: "Español",
-        url: "https://bolls.life/static/translations/BTX3.json",
-    },
-    BuiltinCatalogItem {
-        id: "RV2004",
-        name: "Reina Valera Gómez 2004",
-        language: "Español",
-        url: "https://bolls.life/static/translations/RV2004.json",
-    },
-    BuiltinCatalogItem {
-        id: "NTBT",
-        name: "Nueva Traducción BibliaTodo",
-        language: "Español",
-        url: "https://bolls.life/static/translations/NTBT.json",
-    },
-    BuiltinCatalogItem {
-        id: "KJV",
-        name: "King James Version",
-        language: "English",
-        url: "https://bolls.life/static/translations/KJV.json",
-    },
+pub const BOLLS_LANGUAGES_URL: &str =
+    "https://bolls.life/static/bolls/app/views/languages.json";
+
+const BUILTIN_FALLBACK_CATALOG: &[BuiltinCatalogItem] = &[
+    BuiltinCatalogItem { id: "RV1960", name: "Reina-Valera 1960", language: "Español" },
+    BuiltinCatalogItem { id: "NTV", name: "Nueva Traducción Viviente", language: "Español" },
+    BuiltinCatalogItem { id: "LBLA", name: "La Biblia de las Américas", language: "Español" },
+    BuiltinCatalogItem { id: "PDT", name: "Palabra de Dios para Todos", language: "Español" },
+    BuiltinCatalogItem { id: "BTX3", name: "La Biblia Textual 3ra Edición", language: "Español" },
+    BuiltinCatalogItem { id: "RV2004", name: "Reina Valera Gómez 2004", language: "Español" },
+    BuiltinCatalogItem { id: "KJV", name: "King James Version", language: "English" },
 ];
+
+pub fn translation_download_url(version_id: &str) -> String {
+    format!("https://bolls.life/static/translations/{version_id}.json")
+}
 
 pub fn open_db(db_path: &PathBuf) -> Result<Connection, String> {
     if let Some(parent) = db_path.parent() {
@@ -136,7 +113,10 @@ pub fn open_db(db_path: &PathBuf) -> Result<Connection, String> {
     Ok(conn)
 }
 
-pub fn get_catalog(conn: &Connection) -> Result<Vec<CatalogEntry>, String> {
+pub fn build_catalog(
+    conn: &Connection,
+    remote_groups: Option<Vec<RemoteLanguageGroup>>,
+) -> Result<Vec<CatalogEntry>, String> {
     let mut stmt = conn
         .prepare("SELECT id, name, language, verse_count FROM versions ORDER BY name ASC")
         .map_err(|e| e.to_string())?;
@@ -158,20 +138,35 @@ pub fn get_catalog(conn: &Connection) -> Result<Vec<CatalogEntry>, String> {
         installed_map.insert(info.id.clone(), info);
     }
 
-    let mut catalog: Vec<CatalogEntry> = BUILTIN_CATALOG
-        .iter()
-        .map(|item| {
+    let mut catalog: Vec<CatalogEntry> = Vec::new();
+
+    if let Some(groups) = remote_groups {
+        for group in groups {
+            for item in group.translations {
+                let installed_info = installed_map.remove(&item.short_name);
+                catalog.push(CatalogEntry {
+                    download_url: Some(translation_download_url(&item.short_name)),
+                    id: item.short_name,
+                    name: item.full_name,
+                    language: group.language.clone(),
+                    installed: installed_info.is_some(),
+                    verse_count: installed_info.map(|v| v.verse_count).unwrap_or(0),
+                });
+            }
+        }
+    } else {
+        for item in BUILTIN_FALLBACK_CATALOG {
             let installed_info = installed_map.remove(item.id);
-            CatalogEntry {
+            catalog.push(CatalogEntry {
                 id: item.id.to_string(),
                 name: item.name.to_string(),
                 language: item.language.to_string(),
-                download_url: Some(item.url.to_string()),
+                download_url: Some(translation_download_url(item.id)),
                 installed: installed_info.is_some(),
                 verse_count: installed_info.map(|v| v.verse_count).unwrap_or(0),
-            }
-        })
-        .collect();
+            });
+        }
+    }
 
     for (_, custom) in installed_map {
         catalog.push(CatalogEntry {
@@ -288,13 +283,6 @@ pub fn delete_version(conn: &Connection, version_id: &str) -> Result<(), String>
     conn.execute("DELETE FROM versions WHERE id = ?1", params![version_id])
         .map_err(|e| e.to_string())?;
     Ok(())
-}
-
-pub fn find_builtin_version(version_id: &str) -> Option<(&'static str, &'static str, &'static str)> {
-    BUILTIN_CATALOG
-        .iter()
-        .find(|item| item.id == version_id)
-        .map(|item| (item.name, item.language, item.url))
 }
 
 pub fn sanitize_verse_text(raw: &str) -> String {

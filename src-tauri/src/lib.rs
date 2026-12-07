@@ -1,10 +1,11 @@
 mod bible_db;
 mod books;
 
-use bible_db::{CatalogEntry, VerseRow, VersionInfo};
+use bible_db::{CatalogEntry, RemoteLanguageGroup, VerseRow, VersionInfo};
 use books::BookMeta;
 use std::fs;
 use std::path::PathBuf;
+use std::time::Duration;
 use tauri::{AppHandle, Manager};
 
 fn resolve_db_path(app: &AppHandle) -> Result<PathBuf, String> {
@@ -21,10 +22,25 @@ fn get_bible_books() -> Vec<BookMeta> {
 }
 
 #[tauri::command]
-fn get_bible_catalog(app: AppHandle) -> Result<Vec<CatalogEntry>, String> {
+async fn get_bible_catalog(app: AppHandle) -> Result<Vec<CatalogEntry>, String> {
+    let client = reqwest::Client::builder()
+        .timeout(Duration::from_secs(10))
+        .build()
+        .ok();
+
+    let remote_groups = match client {
+        Some(http) => match http.get(bible_db::BOLLS_LANGUAGES_URL).send().await {
+            Ok(resp) if resp.status().is_success() => {
+                resp.json::<Vec<RemoteLanguageGroup>>().await.ok()
+            }
+            _ => None,
+        },
+        None => None,
+    };
+
     let db_path = resolve_db_path(&app)?;
     let conn = bible_db::open_db(&db_path)?;
-    bible_db::get_catalog(&conn)
+    bible_db::build_catalog(&conn, remote_groups)
 }
 
 #[tauri::command]
@@ -73,17 +89,22 @@ fn search_bible_text(
 async fn download_bible_version(
     app: AppHandle,
     version_id: String,
+    version_name: String,
+    language: String,
 ) -> Result<VersionInfo, String> {
-    let (name, language, url) = bible_db::find_builtin_version(&version_id)
-        .ok_or_else(|| format!("Unknown Bible version: {version_id}"))?;
+    let cleaned_id = version_id.trim();
+    if cleaned_id.is_empty() {
+        return Err("Version ID is required.".to_string());
+    }
 
-    let response = reqwest::get(url)
+    let url = bible_db::translation_download_url(cleaned_id);
+    let response = reqwest::get(&url)
         .await
-        .map_err(|e| format!("Network error downloading {version_id}: {e}"))?;
+        .map_err(|e| format!("Network error downloading {cleaned_id}: {e}"))?;
 
     if !response.status().is_success() {
         return Err(format!(
-            "Failed to download {version_id} (HTTP {})",
+            "Failed to download {cleaned_id} (HTTP {})",
             response.status()
         ));
     }
@@ -95,12 +116,32 @@ async fn download_bible_version(
 
     let verses = bible_db::parse_verses_from_json(&body)?;
     if verses.is_empty() {
-        return Err(format!("Downloaded file for {version_id} contained no verses."));
+        return Err(format!(
+            "Downloaded file for {cleaned_id} contained no verses."
+        ));
     }
+
+    let display_name = if version_name.trim().is_empty() {
+        cleaned_id.to_string()
+    } else {
+        version_name.trim().to_string()
+    };
+    let display_language = if language.trim().is_empty() {
+        "Desconocido".to_string()
+    } else {
+        language.trim().to_string()
+    };
 
     let db_path = resolve_db_path(&app)?;
     let mut conn = bible_db::open_db(&db_path)?;
-    bible_db::store_version(&mut conn, &version_id, name, language, url, &verses)
+    bible_db::store_version(
+        &mut conn,
+        cleaned_id,
+        &display_name,
+        &display_language,
+        &url,
+        &verses,
+    )
 }
 
 #[tauri::command]

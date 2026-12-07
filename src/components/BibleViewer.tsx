@@ -230,7 +230,7 @@ export function BibleViewer({
   if (versions.length === 0) {
     return (
       <div className="flex h-full flex-col items-center justify-center p-8 text-center">
-        <div className="mb-4 flex h-16 w-16 items-center justify-center rounded-2xl bg-indigo-100 text-indigo-600 dark:bg-indigo-950 dark:text-indigo-400">
+        <div className="mb-4 flex h-16 w-16 items-center justify-center rounded-2xl bg-primary-100 text-primary-600 dark:bg-primary-950 dark:text-primary-400">
           <BookOpen className="h-8 w-8" />
         </div>
         <h1 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-slate-100">
@@ -243,7 +243,7 @@ export function BibleViewer({
         <button
           type="button"
           onClick={onOpenVersionManager}
-          className="mt-6 inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-indigo-700 dark:bg-indigo-500 dark:hover:bg-indigo-400"
+          className="mt-6 inline-flex items-center gap-2 rounded-xl bg-primary-600 px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-primary-700 dark:bg-primary-500 dark:hover:bg-primary-400"
         >
           <Download className="h-4 w-4" />
           Descargar versiones
@@ -271,11 +271,11 @@ export function BibleViewer({
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder=""
-                className="w-full rounded-xl border border-slate-300 bg-slate-50 py-2.5 pl-10 pr-24 text-sm text-slate-900 shadow-xs transition-colors focus:border-indigo-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-500/30 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100 dark:focus:border-indigo-400 dark:focus:bg-slate-900"
+                className="w-full rounded-xl border border-slate-300 bg-slate-50 py-2.5 pl-10 pr-24 text-sm text-slate-900 shadow-xs transition-colors focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary-500/30 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100 dark:focus:border-primary-400 dark:focus:bg-slate-900"
               />
               <button
                 type="submit"
-                className="absolute right-1.5 rounded-lg bg-indigo-600 px-3.5 py-1.5 text-xs font-semibold text-white transition-colors hover:bg-indigo-700 dark:bg-indigo-500 dark:hover:bg-indigo-400"
+                className="absolute right-1.5 rounded-lg bg-primary-600 px-3.5 py-1.5 text-xs font-semibold text-white transition-colors hover:bg-primary-700 dark:bg-primary-500 dark:hover:bg-primary-400"
               >
                 Buscar
               </button>
@@ -293,7 +293,7 @@ export function BibleViewer({
               id="bible-version-select"
               value={versionId}
               onChange={(e) => setVersionId(e.target.value)}
-              className="w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm font-medium text-slate-900 shadow-xs transition-colors focus:border-indigo-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-500/30 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100 dark:focus:border-indigo-400 dark:focus:bg-slate-900"
+              className="w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm font-medium text-slate-900 shadow-xs transition-colors focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary-500/30 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100 dark:focus:border-primary-400 dark:focus:bg-slate-900"
             >
               {versions.map((version) => (
                 <option key={version.id} value={version.id}>
@@ -314,7 +314,7 @@ export function BibleViewer({
               id="bible-book-select"
               value={bookNumber}
               onChange={(e) => handleBookChange(Number(e.target.value))}
-              className="w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm font-medium text-slate-900 shadow-xs transition-colors focus:border-indigo-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-500/30 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100 dark:focus:border-indigo-400 dark:focus:bg-slate-900"
+              className="w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm font-medium text-slate-900 shadow-xs transition-colors focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary-500/30 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100 dark:focus:border-primary-400 dark:focus:bg-slate-900"
             >
               {books.map((book) => (
                 <option key={book.number} value={book.number}>
@@ -398,9 +398,9 @@ export function BibleViewer({
                     key={`${row.book}-${row.chapter}-${row.verse}`}
                     type="button"
                     onClick={() => handleSelectSearchResult(row)}
-                    className="w-full rounded-xl border border-slate-200 bg-white p-4 text-left transition-colors hover:border-indigo-400 hover:bg-indigo-50/40 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-indigo-500 dark:hover:bg-indigo-950/30"
+                    className="w-full rounded-xl border border-slate-200 bg-white p-4 text-left transition-colors hover:border-primary-400 hover:bg-primary-50/40 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-primary-500 dark:hover:bg-primary-950/30"
                   >
-                    <p className="text-xs font-bold text-indigo-600 dark:text-indigo-400">
+                    <p className="text-xs font-bold text-primary-600 dark:text-primary-400">
                       {bookNameMap.get(row.book) ?? `Libro ${row.book}`}{" "}
                       {row.chapter}:{row.verse}
                     </p>
@@ -415,7 +415,7 @@ export function BibleViewer({
             <>
               <div className="mb-6 flex items-center justify-between border-b border-slate-200 pb-4 dark:border-slate-800">
                 <div className="flex items-center gap-3">
-                  <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-100 text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300">
+                  <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary-100 text-primary-700 dark:bg-primary-950 dark:text-primary-300">
                     <BookOpen className="h-5 w-5" />
                   </div>
                   <div>
@@ -459,11 +459,11 @@ export function BibleViewer({
                         style={{ fontSize: `${fontSize}px` }}
                         className={`cursor-pointer rounded-xl px-4 py-3 leading-relaxed transition-colors ${
                           isHighlighted
-                            ? "border-l-4 border-indigo-600 bg-indigo-50 text-slate-950 dark:border-indigo-400 dark:bg-indigo-950/60 dark:text-white"
+                            ? "border-l-4 border-primary-600 bg-primary-50 text-slate-950 dark:border-primary-400 dark:bg-primary-950/60 dark:text-white"
                             : "text-slate-800 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-900"
                         }`}
                       >
-                        <span className="mr-2 align-super text-xs font-bold text-indigo-600 dark:text-indigo-400">
+                        <span className="mr-2 align-super text-xs font-bold text-primary-600 dark:text-primary-400">
                           {verseItem.verse}
                         </span>
                         {verseItem.text}
