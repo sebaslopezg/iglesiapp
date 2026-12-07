@@ -1,13 +1,33 @@
 import { useEffect, useState } from "react";
-import { BookOpen, Music, Settings } from "lucide-react";
+import { BookOpen, Eye, EyeOff, Music, Settings } from "lucide-react";
 import { BibleViewer } from "./components/BibleViewer";
 import { HymnalView } from "./components/HymnalView";
-import { SettingsModal } from "./components/SettingsModal";
+import {
+  ProjectorConfig,
+  SettingsModal,
+} from "./components/SettingsModal";
 import { UpdateModal } from "./components/UpdateModal";
 import { VersionManagerModal } from "./components/VersionManagerModal";
+import { PROJECTOR_FONT_OPTIONS } from "./constants/projector";
 import { PrimaryColorId } from "./constants/themes";
+import {
+  closeProjectorWindow,
+  openProjectorWindow,
+  ProjectedVerse,
+  updateProjectorState,
+} from "./services/projectorService";
 
 type ActiveTab = "bible" | "hymnal";
+
+const PROJECTOR_CONFIG_KEY = "projector_config";
+
+const DEFAULT_PROJECTOR_CONFIG: ProjectorConfig = {
+  enabled: false,
+  monitorIndex: 1,
+  backgroundColor: "#000000",
+  textColor: "#ffffff",
+  fontFamily: PROJECTOR_FONT_OPTIONS[0].cssFamily,
+};
 
 export function App() {
   const [activeTab, setActiveTab] = useState<ActiveTab>("bible");
@@ -17,6 +37,24 @@ export function App() {
   const [primaryColor, setPrimaryColor] = useState<PrimaryColorId>(() => {
     return (localStorage.getItem("primaryColor") as PrimaryColorId) || "indigo";
   });
+
+  const [projectorConfig, setProjectorConfig] = useState<ProjectorConfig>(
+    () => {
+      try {
+        const saved = localStorage.getItem(PROJECTOR_CONFIG_KEY);
+        if (saved) {
+          return { ...DEFAULT_PROJECTOR_CONFIG, ...JSON.parse(saved) };
+        }
+      } catch {
+        // Fallback to defaults
+      }
+      return DEFAULT_PROJECTOR_CONFIG;
+    }
+  );
+  const [projectedVerse, setProjectedVerse] = useState<ProjectedVerse | null>(
+    null
+  );
+  const [isProjectorBlanked, setIsProjectorBlanked] = useState(false);
 
   const [isSettingsModalOpen, setIsSettingsModalOpen] = useState(false);
   const [isVersionModalOpen, setIsVersionModalOpen] = useState(false);
@@ -38,6 +76,51 @@ export function App() {
     document.documentElement.setAttribute("data-primary", primaryColor);
     localStorage.setItem("primaryColor", primaryColor);
   }, [primaryColor]);
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(
+        PROJECTOR_CONFIG_KEY,
+        JSON.stringify(projectorConfig)
+      );
+    } catch {
+      // Ignore storage errors
+    }
+  }, [projectorConfig]);
+
+  useEffect(() => {
+    if (projectorConfig.enabled) {
+      openProjectorWindow(projectorConfig.monitorIndex).catch(() => {});
+    } else {
+      closeProjectorWindow().catch(() => {});
+    }
+  }, [projectorConfig.enabled, projectorConfig.monitorIndex]);
+
+  useEffect(() => {
+    updateProjectorState({
+      verse: projectedVerse,
+      style: {
+        background_color: projectorConfig.backgroundColor,
+        text_color: projectorConfig.textColor,
+        font_family: projectorConfig.fontFamily,
+      },
+      is_blanked: isProjectorBlanked,
+    }).catch(() => {});
+  }, [
+    projectedVerse,
+    isProjectorBlanked,
+    projectorConfig.backgroundColor,
+    projectorConfig.textColor,
+    projectorConfig.fontFamily,
+    projectorConfig.enabled,
+  ]);
+
+  function handleProjectVerse(verse: ProjectedVerse) {
+    setProjectedVerse(verse);
+    if (isProjectorBlanked) {
+      setIsProjectorBlanked(false);
+    }
+  }
 
   return (
     <div className="flex h-screen flex-col overflow-hidden bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100">
@@ -69,14 +152,40 @@ export function App() {
           </button>
         </div>
 
-        <button
-          type="button"
-          onClick={() => setIsSettingsModalOpen(true)}
-          aria-label="Configuración"
-          className="inline-flex items-center justify-center rounded-xl border border-slate-200 bg-slate-50 p-2 text-slate-700 transition-colors hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200 dark:hover:bg-slate-800"
-        >
-          <Settings className="h-4 w-4" />
-        </button>
+        <div className="flex items-center gap-2">
+          {projectorConfig.enabled && (
+            <button
+              type="button"
+              onClick={() => setIsProjectorBlanked((prev) => !prev)}
+              className={`inline-flex items-center gap-1.5 rounded-xl border px-3 py-1.5 text-xs font-semibold transition-colors ${
+                isProjectorBlanked
+                  ? "border-amber-300 bg-amber-50 text-amber-800 hover:bg-amber-100 dark:border-amber-800 dark:bg-amber-950/60 dark:text-amber-300"
+                  : "border-emerald-300 bg-emerald-50 text-emerald-800 hover:bg-emerald-100 dark:border-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300"
+              }`}
+            >
+              {isProjectorBlanked ? (
+                <>
+                  <EyeOff className="h-3.5 w-3.5" />
+                  Pantalla oculta
+                </>
+              ) : (
+                <>
+                  <Eye className="h-3.5 w-3.5" />
+                  Proyectando
+                </>
+              )}
+            </button>
+          )}
+
+          <button
+            type="button"
+            onClick={() => setIsSettingsModalOpen(true)}
+            aria-label="Configuración"
+            className="inline-flex items-center justify-center rounded-xl border border-slate-200 bg-slate-50 p-2 text-slate-700 transition-colors hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200 dark:hover:bg-slate-800"
+          >
+            <Settings className="h-4 w-4" />
+          </button>
+        </div>
       </header>
 
       <div className="flex-1 overflow-hidden">
@@ -84,6 +193,7 @@ export function App() {
           <BibleViewer
             versionsRefreshKey={versionsRefreshKey}
             onOpenVersionManager={() => setIsVersionModalOpen(true)}
+            onProjectVerse={handleProjectVerse}
           />
         ) : (
           <HymnalView />
@@ -97,6 +207,8 @@ export function App() {
         onToggleDarkMode={() => setIsDarkMode((prev) => !prev)}
         primaryColor={primaryColor}
         onChangePrimaryColor={setPrimaryColor}
+        projectorConfig={projectorConfig}
+        onChangeProjectorConfig={setProjectorConfig}
         onOpenVersions={() => setIsVersionModalOpen(true)}
         onOpenUpdates={() => setIsUpdateModalOpen(true)}
       />

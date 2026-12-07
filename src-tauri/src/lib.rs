@@ -1,12 +1,15 @@
 mod bible_db;
 mod books;
+mod projector;
 
 use bible_db::{CatalogEntry, RemoteLanguageGroup, VerseRow, VersionInfo};
 use books::BookMeta;
+use projector::{ManagedProjectorState, ProjectorState};
 use std::fs;
 use std::path::PathBuf;
+use std::sync::Mutex;
 use std::time::Duration;
-use tauri::{AppHandle, Manager};
+use tauri::{AppHandle, Manager, WindowEvent};
 
 fn resolve_db_path(app: &AppHandle) -> Result<PathBuf, String> {
     let app_data_dir = app
@@ -184,10 +187,20 @@ fn delete_bible_version(app: AppHandle, version_id: String) -> Result<(), String
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
 pub fn run() {
     tauri::Builder::default()
+        .manage(ManagedProjectorState(Mutex::new(ProjectorState::default())))
         .plugin(tauri_plugin_opener::init())
         .plugin(tauri_plugin_dialog::init())
         .plugin(tauri_plugin_process::init())
         .plugin(tauri_plugin_updater::Builder::new().build())
+        .on_window_event(|window, event| {
+            if window.label() == "main" {
+                if let WindowEvent::CloseRequested { .. } = event {
+                    if let Some(projector) = window.app_handle().get_webview_window("projector") {
+                        let _ = projector.close();
+                    }
+                }
+            }
+        })
         .invoke_handler(tauri::generate_handler![
             get_bible_books,
             get_bible_catalog,
@@ -197,7 +210,12 @@ pub fn run() {
             search_bible_text,
             download_bible_version,
             import_bible_json,
-            delete_bible_version
+            delete_bible_version,
+            projector::get_available_monitors,
+            projector::open_projector_window,
+            projector::close_projector_window,
+            projector::update_projector_state,
+            projector::get_projector_state
         ])
         .run(tauri::generate_context!())
         .expect("error while running tauri application");

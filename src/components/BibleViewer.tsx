@@ -12,8 +12,11 @@ import {
   Download,
   Loader2,
   Minus,
+  PanelLeftClose,
+  PanelLeftOpen,
   Plus,
   Search,
+  Star,
   Trash2,
   X,
 } from "lucide-react";
@@ -27,14 +30,16 @@ import {
   VerseRow,
   VersionInfo,
 } from "../services/bibleService";
+import { ProjectedVerse } from "../services/projectorService";
 import { parseBibleReference } from "../utils/referenceParser";
 
 interface BibleViewerProps {
   versionsRefreshKey: number;
   onOpenVersionManager: () => void;
+  onProjectVerse: (verse: ProjectedVerse) => void;
 }
 
-interface VerseHistoryItem {
+interface SavedVerseItem {
   id: string;
   versionId: string;
   bookNumber: number;
@@ -45,7 +50,11 @@ interface VerseHistoryItem {
   previewText: string;
 }
 
+type SidebarTab = "history" | "favorites";
+
 const HISTORY_STORAGE_KEY = "bible_verse_history";
+const FAVORITES_STORAGE_KEY = "bible_verse_favorites";
+const SIDEBAR_OPEN_STORAGE_KEY = "bible_sidebar_open";
 const MAX_HISTORY_ITEMS = 40;
 
 function normalizeForMatch(value: string): string {
@@ -56,9 +65,31 @@ function normalizeForMatch(value: string): string {
     .trim();
 }
 
+function buildVerseItemId(
+  versionId: string,
+  bookNumber: number,
+  chapter: number,
+  verseStart: number,
+  verseEnd: number
+): string {
+  return `${versionId}-${bookNumber}-${chapter}-${verseStart}-${verseEnd}`;
+}
+
+function formatReferenceLabel(
+  bookName: string,
+  chapter: number,
+  verseStart: number,
+  verseEnd: number
+): string {
+  return verseEnd > verseStart
+    ? `${bookName} ${chapter}:${verseStart}-${verseEnd}`
+    : `${bookName} ${chapter}:${verseStart}`;
+}
+
 export function BibleViewer({
   versionsRefreshKey,
   onOpenVersionManager,
+  onProjectVerse,
 }: BibleViewerProps) {
   const [books, setBooks] = useState<BookMeta[]>([]);
   const [versions, setVersions] = useState<VersionInfo[]>([]);
@@ -83,10 +114,24 @@ export function BibleViewer({
   const [isSuggestionsOpen, setIsSuggestionsOpen] = useState(false);
   const [activeSuggestionIndex, setActiveSuggestionIndex] = useState(0);
 
-  const [history, setHistory] = useState<VerseHistoryItem[]>(() => {
+  const [isSidebarOpen, setIsSidebarOpen] = useState<boolean>(() => {
+    return localStorage.getItem(SIDEBAR_OPEN_STORAGE_KEY) !== "false";
+  });
+  const [sidebarTab, setSidebarTab] = useState<SidebarTab>("history");
+
+  const [history, setHistory] = useState<SavedVerseItem[]>(() => {
     try {
       const saved = localStorage.getItem(HISTORY_STORAGE_KEY);
-      return saved ? (JSON.parse(saved) as VerseHistoryItem[]) : [];
+      return saved ? (JSON.parse(saved) as SavedVerseItem[]) : [];
+    } catch {
+      return [];
+    }
+  });
+
+  const [favorites, setFavorites] = useState<SavedVerseItem[]>(() => {
+    try {
+      const saved = localStorage.getItem(FAVORITES_STORAGE_KEY);
+      return saved ? (JSON.parse(saved) as SavedVerseItem[]) : [];
     } catch {
       return [];
     }
@@ -94,7 +139,11 @@ export function BibleViewer({
 
   const searchInputRef = useRef<HTMLInputElement | null>(null);
   const searchBoxRef = useRef<HTMLFormElement | null>(null);
-  const verseRefs = useRef<Record<number, HTMLParagraphElement | null>>({});
+  const verseRefs = useRef<Record<number, HTMLDivElement | null>>({});
+
+  useEffect(() => {
+    localStorage.setItem(SIDEBAR_OPEN_STORAGE_KEY, String(isSidebarOpen));
+  }, [isSidebarOpen]);
 
   useEffect(() => {
     try {
@@ -103,6 +152,14 @@ export function BibleViewer({
       // Ignore storage quota errors
     }
   }, [history]);
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(FAVORITES_STORAGE_KEY, JSON.stringify(favorites));
+    } catch {
+      // Ignore storage quota errors
+    }
+  }, [favorites]);
 
   useEffect(() => {
     function handleOutsideClick(event: MouseEvent) {
@@ -220,11 +277,15 @@ export function BibleViewer({
     return map;
   }, [books]);
 
+  const favoriteIds = useMemo(
+    () => new Set(favorites.map((item) => item.id)),
+    [favorites]
+  );
+
   const bookSuggestions = useMemo(() => {
     const trimmed = searchQuery.trim();
     if (!trimmed) return [];
 
-    // Stop suggesting books once a chapter number follows the book name
     if (/^.+?\s+\d+/.test(trimmed)) return [];
 
     const normalizedQuery = normalizeForMatch(trimmed);
@@ -252,11 +313,33 @@ export function BibleViewer({
     setActiveSuggestionIndex(0);
   }, [bookSuggestions.length, searchQuery]);
 
-  function addHistoryEntry(entry: Omit<VerseHistoryItem, "id">) {
-    const id = `${entry.versionId}-${entry.bookNumber}-${entry.chapter}-${entry.verseStart}-${entry.verseEnd}`;
+  function addHistoryEntry(entry: Omit<SavedVerseItem, "id">) {
+    const id = buildVerseItemId(
+      entry.versionId,
+      entry.bookNumber,
+      entry.chapter,
+      entry.verseStart,
+      entry.verseEnd
+    );
     setHistory((prev) => {
       const filtered = prev.filter((item) => item.id !== id);
       return [{ ...entry, id }, ...filtered].slice(0, MAX_HISTORY_ITEMS);
+    });
+  }
+
+  function toggleFavorite(entry: Omit<SavedVerseItem, "id">) {
+    const id = buildVerseItemId(
+      entry.versionId,
+      entry.bookNumber,
+      entry.chapter,
+      entry.verseStart,
+      entry.verseEnd
+    );
+    setFavorites((prev) => {
+      if (prev.some((item) => item.id === id)) {
+        return prev.filter((item) => item.id !== id);
+      }
+      return [{ ...entry, id }, ...prev];
     });
   }
 
@@ -330,20 +413,31 @@ export function BibleViewer({
           parsed.bookNumber,
           parsed.chapter
         );
-        const matchedVerse = chapterRows.find(
-          (row) => row.verse === parsed.verseStart
+        const rangeRows = chapterRows.filter(
+          (row) => row.verse >= parsed.verseStart! && row.verse <= endVerse
         );
-        if (matchedVerse) {
+        if (rangeRows.length > 0) {
+          const bookName =
+            bookNameMap.get(parsed.bookNumber) ?? `Libro ${parsed.bookNumber}`;
+          const combinedText = rangeRows.map((row) => row.text).join(" ");
           addHistoryEntry({
             versionId,
             bookNumber: parsed.bookNumber,
-            bookName:
-              bookNameMap.get(parsed.bookNumber) ??
-              `Libro ${parsed.bookNumber}`,
+            bookName,
             chapter: parsed.chapter,
             verseStart: parsed.verseStart,
             verseEnd: endVerse,
-            previewText: matchedVerse.text,
+            previewText: combinedText,
+          });
+          onProjectVerse({
+            reference: formatReferenceLabel(
+              bookName,
+              parsed.chapter,
+              parsed.verseStart,
+              endVerse
+            ),
+            version_id: versionId,
+            text: combinedText,
           });
         }
       } else {
@@ -363,6 +457,7 @@ export function BibleViewer({
   }
 
   function handleSelectVerse(verseItem: VerseRow) {
+    const bookName = bookNameMap.get(verseItem.book) ?? `Libro ${verseItem.book}`;
     setHighlightedRange({
       start: verseItem.verse,
       end: verseItem.verse,
@@ -370,11 +465,21 @@ export function BibleViewer({
     addHistoryEntry({
       versionId,
       bookNumber: verseItem.book,
-      bookName: bookNameMap.get(verseItem.book) ?? `Libro ${verseItem.book}`,
+      bookName,
       chapter: verseItem.chapter,
       verseStart: verseItem.verse,
       verseEnd: verseItem.verse,
       previewText: verseItem.text,
+    });
+    onProjectVerse({
+      reference: formatReferenceLabel(
+        bookName,
+        verseItem.chapter,
+        verseItem.verse,
+        verseItem.verse
+      ),
+      version_id: versionId,
+      text: verseItem.text,
     });
   }
 
@@ -385,11 +490,14 @@ export function BibleViewer({
     handleSelectVerse(row);
   }
 
-  function handleSelectHistoryItem(item: VerseHistoryItem) {
+  function handleSelectSavedItem(item: SavedVerseItem) {
     setSearchResults(null);
     setSearchError(null);
-    if (versions.some((v) => v.id === item.versionId)) {
-      setVersionId(item.versionId);
+    const activeVersion = versions.some((v) => v.id === item.versionId)
+      ? item.versionId
+      : versionId;
+    if (activeVersion !== versionId) {
+      setVersionId(activeVersion);
     }
     setBookNumber(item.bookNumber);
     setChapterNumber(item.chapter);
@@ -397,10 +505,24 @@ export function BibleViewer({
       start: item.verseStart,
       end: item.verseEnd,
     });
+    onProjectVerse({
+      reference: formatReferenceLabel(
+        item.bookName,
+        item.chapter,
+        item.verseStart,
+        item.verseEnd
+      ),
+      version_id: activeVersion,
+      text: item.previewText,
+    });
   }
 
-  function handleRemoveHistoryItem(id: string) {
-    setHistory((prev) => prev.filter((item) => item.id !== id));
+  function handleRemoveSidebarItem(id: string) {
+    if (sidebarTab === "history") {
+      setHistory((prev) => prev.filter((item) => item.id !== id));
+    } else {
+      setFavorites((prev) => prev.filter((item) => item.id !== id));
+    }
   }
 
   function handleBookChange(nextBookNumber: number) {
@@ -450,10 +572,23 @@ export function BibleViewer({
     );
   }
 
+  const activeSidebarItems = sidebarTab === "history" ? history : favorites;
+
   return (
     <div className="flex h-full flex-col">
       <section className="border-b border-slate-200 bg-white px-6 py-4 dark:border-slate-800 dark:bg-slate-900">
         <div className="flex flex-wrap items-end gap-3.5">
+          {!isSidebarOpen && (
+            <button
+              type="button"
+              onClick={() => setIsSidebarOpen(true)}
+              aria-label="Mostrar barra lateral"
+              className="inline-flex h-[42px] items-center justify-center rounded-xl border border-slate-300 bg-slate-50 px-3 text-slate-600 shadow-xs transition-colors hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-300 dark:hover:bg-slate-800"
+            >
+              <PanelLeftOpen className="h-4 w-4" />
+            </button>
+          )}
+
           <form
             ref={searchBoxRef}
             onSubmit={handleSearchSubmit}
@@ -622,87 +757,149 @@ export function BibleViewer({
       </section>
 
       <div className="flex flex-1 overflow-hidden">
-        <aside className="flex w-64 shrink-0 flex-col border-r border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900">
-          <div className="flex items-center justify-between border-b border-slate-200 px-4 py-3 dark:border-slate-800">
-            <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-300">
-              <Clock className="h-3.5 w-3.5 text-primary-600 dark:text-primary-400" />
-              Historial
-            </div>
-            {history.length > 0 && (
+        {isSidebarOpen && (
+          <aside className="flex w-72 shrink-0 flex-col border-r border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900">
+            <div className="flex items-center justify-between gap-2 border-b border-slate-200 px-3 py-2.5 dark:border-slate-800">
+              <div className="inline-flex flex-1 rounded-lg border border-slate-200 bg-slate-100 p-0.5 dark:border-slate-800 dark:bg-slate-950">
+                <button
+                  type="button"
+                  onClick={() => setSidebarTab("history")}
+                  className={`inline-flex flex-1 items-center justify-center gap-1.5 rounded-md px-2 py-1.5 text-xs font-semibold transition-colors ${
+                    sidebarTab === "history"
+                      ? "bg-white text-primary-700 shadow-xs dark:bg-slate-800 dark:text-primary-300"
+                      : "text-slate-500 hover:text-slate-800 dark:text-slate-400 dark:hover:text-slate-200"
+                  }`}
+                >
+                  <Clock className="h-3.5 w-3.5" />
+                  Historial
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setSidebarTab("favorites")}
+                  className={`inline-flex flex-1 items-center justify-center gap-1.5 rounded-md px-2 py-1.5 text-xs font-semibold transition-colors ${
+                    sidebarTab === "favorites"
+                      ? "bg-white text-primary-700 shadow-xs dark:bg-slate-800 dark:text-primary-300"
+                      : "text-slate-500 hover:text-slate-800 dark:text-slate-400 dark:hover:text-slate-200"
+                  }`}
+                >
+                  <Star className="h-3.5 w-3.5" />
+                  Favoritos
+                </button>
+              </div>
+
               <button
                 type="button"
-                onClick={() => setHistory([])}
-                aria-label="Limpiar historial"
-                className="inline-flex items-center gap-1 rounded-md px-2 py-1 text-xs font-medium text-slate-500 transition-colors hover:bg-slate-100 hover:text-rose-600 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-rose-400"
+                onClick={() => setIsSidebarOpen(false)}
+                aria-label="Esconder barra lateral"
+                className="rounded-lg p-1.5 text-slate-500 transition-colors hover:bg-slate-100 hover:text-slate-800 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-slate-200"
               >
-                <Trash2 className="h-3 w-3" />
-                Limpiar
+                <PanelLeftClose className="h-4 w-4" />
               </button>
-            )}
-          </div>
+            </div>
 
-          <div className="flex-1 overflow-y-auto p-2.5">
-            {history.length === 0 ? (
-              <p className="px-2 py-6 text-center text-xs text-slate-400 dark:text-slate-500">
-                Los versículos que selecciones aparecerán aquí para navegar
-                rápidamente.
-              </p>
-            ) : (
-              <div className="space-y-1.5">
-                {history.map((item) => {
-                  const isCurrent =
-                    item.bookNumber === bookNumber &&
-                    item.chapter === chapterNumber &&
-                    highlightedRange?.start === item.verseStart &&
-                    highlightedRange?.end === item.verseEnd;
-
-                  const referenceLabel =
-                    item.verseEnd > item.verseStart
-                      ? `${item.bookName} ${item.chapter}:${item.verseStart}-${item.verseEnd}`
-                      : `${item.bookName} ${item.chapter}:${item.verseStart}`;
-
-                  return (
-                    <div
-                      key={item.id}
-                      className={`group relative rounded-xl border transition-colors ${
-                        isCurrent
-                          ? "border-primary-300 bg-primary-50/70 dark:border-primary-700 dark:bg-primary-950/50"
-                          : "border-transparent hover:border-slate-200 hover:bg-slate-50 dark:hover:border-slate-800 dark:hover:bg-slate-950"
-                      }`}
-                    >
-                      <button
-                        type="button"
-                        onClick={() => handleSelectHistoryItem(item)}
-                        className="w-full px-3 py-2.5 pr-8 text-left"
-                      >
-                        <div className="flex items-center justify-between gap-1">
-                          <span className="truncate text-xs font-bold text-primary-700 dark:text-primary-300">
-                            {referenceLabel}
-                          </span>
-                          <span className="shrink-0 text-[10px] font-semibold text-slate-400 dark:text-slate-500">
-                            {item.versionId}
-                          </span>
-                        </div>
-                        <p className="mt-0.5 line-clamp-2 text-xs text-slate-600 dark:text-slate-400">
-                          {item.previewText}
-                        </p>
-                      </button>
-
-                      <button
-                        type="button"
-                        onClick={() => handleRemoveHistoryItem(item.id)}
-                        aria-label={`Quitar ${referenceLabel}`}
-                        className="absolute right-1.5 top-2 rounded-md p-1 text-slate-400 opacity-0 transition-opacity hover:bg-slate-200 hover:text-slate-700 group-hover:opacity-100 dark:hover:bg-slate-800 dark:hover:text-slate-200"
-                      >
-                        <X className="h-3 w-3" />
-                      </button>
-                    </div>
-                  );
-                })}
+            {sidebarTab === "history" && history.length > 0 && (
+              <div className="flex justify-end border-b border-slate-100 px-3 py-1.5 dark:border-slate-800/70">
+                <button
+                  type="button"
+                  onClick={() => setHistory([])}
+                  className="inline-flex items-center gap-1 rounded-md px-2 py-0.5 text-[11px] font-medium text-slate-500 transition-colors hover:bg-slate-100 hover:text-rose-600 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-rose-400"
+                >
+                  <Trash2 className="h-3 w-3" />
+                  Limpiar historial
+                </button>
               </div>
             )}
-          </div>
-        </aside>
+
+            <div className="flex-1 overflow-y-auto p-2.5">
+              {activeSidebarItems.length === 0 ? (
+                <p className="px-2 py-6 text-center text-xs text-slate-400 dark:text-slate-500">
+                  {sidebarTab === "history"
+                    ? "Los versículos que selecciones aparecerán aquí para navegar rápidamente."
+                    : "Marca versículos con la estrella para guardarlos como favoritos."}
+                </p>
+              ) : (
+                <div className="space-y-1.5">
+                  {activeSidebarItems.map((item) => {
+                    const isCurrent =
+                      item.bookNumber === bookNumber &&
+                      item.chapter === chapterNumber &&
+                      highlightedRange?.start === item.verseStart &&
+                      highlightedRange?.end === item.verseEnd;
+
+                    const isFav = favoriteIds.has(item.id);
+                    const referenceLabel = formatReferenceLabel(
+                      item.bookName,
+                      item.chapter,
+                      item.verseStart,
+                      item.verseEnd
+                    );
+
+                    return (
+                      <div
+                        key={item.id}
+                        className={`group relative rounded-xl border transition-colors ${
+                          isCurrent
+                            ? "border-primary-300 bg-primary-50/70 dark:border-primary-700 dark:bg-primary-950/50"
+                            : "border-transparent hover:border-slate-200 hover:bg-slate-50 dark:hover:border-slate-800 dark:hover:bg-slate-950"
+                        }`}
+                      >
+                        <button
+                          type="button"
+                          onClick={() => handleSelectSavedItem(item)}
+                          className="w-full px-3 py-2.5 pr-14 text-left"
+                        >
+                          <div className="flex items-center justify-between gap-1">
+                            <span className="truncate text-xs font-bold text-primary-700 dark:text-primary-300">
+                              {referenceLabel}
+                            </span>
+                            <span className="shrink-0 text-[10px] font-semibold text-slate-400 dark:text-slate-500">
+                              {item.versionId}
+                            </span>
+                          </div>
+                          <p className="mt-0.5 line-clamp-2 text-xs text-slate-600 dark:text-slate-400">
+                            {item.previewText}
+                          </p>
+                        </button>
+
+                        <div className="absolute right-1.5 top-2 flex items-center gap-0.5">
+                          {sidebarTab === "history" && (
+                            <button
+                              type="button"
+                              onClick={() => toggleFavorite(item)}
+                              aria-label={
+                                isFav
+                                  ? `Quitar ${referenceLabel} de favoritos`
+                                  : `Guardar ${referenceLabel} en favoritos`
+                              }
+                              className={`rounded-md p-1 transition-colors ${
+                                isFav
+                                  ? "text-amber-500"
+                                  : "text-slate-400 opacity-0 hover:bg-slate-200 hover:text-amber-500 group-hover:opacity-100 dark:hover:bg-slate-800"
+                              }`}
+                            >
+                              <Star
+                                className="h-3.5 w-3.5"
+                                fill={isFav ? "currentColor" : "none"}
+                              />
+                            </button>
+                          )}
+                          <button
+                            type="button"
+                            onClick={() => handleRemoveSidebarItem(item.id)}
+                            aria-label={`Quitar ${referenceLabel}`}
+                            className="rounded-md p-1 text-slate-400 opacity-0 transition-opacity hover:bg-slate-200 hover:text-slate-700 group-hover:opacity-100 dark:hover:bg-slate-800 dark:hover:text-slate-200"
+                          >
+                            <X className="h-3.5 w-3.5" />
+                          </button>
+                        </div>
+                      </div>
+                    );
+                  })}
+                </div>
+              )}
+            </div>
+          </aside>
+        )}
 
         <main className="flex-1 overflow-y-auto px-8 py-8">
           <div className="mx-auto max-w-4xl">
@@ -773,25 +970,71 @@ export function BibleViewer({
                         verseItem.verse >= highlightedRange.start &&
                         verseItem.verse <= highlightedRange.end;
 
+                      const verseId = buildVerseItemId(
+                        versionId,
+                        verseItem.book,
+                        verseItem.chapter,
+                        verseItem.verse,
+                        verseItem.verse
+                      );
+                      const isFav = favoriteIds.has(verseId);
+                      const bookName =
+                        bookNameMap.get(verseItem.book) ??
+                        `Libro ${verseItem.book}`;
+
                       return (
-                        <p
+                        <div
                           key={verseItem.verse}
                           ref={(el) => {
                             verseRefs.current[verseItem.verse] = el;
                           }}
-                          onClick={() => handleSelectVerse(verseItem)}
-                          style={{ fontSize: `${fontSize}px` }}
-                          className={`cursor-pointer rounded-xl px-4 py-3 leading-relaxed transition-colors ${
+                          className={`group flex items-start justify-between gap-3 rounded-xl px-4 py-3 transition-colors ${
                             isHighlighted
                               ? "border-l-4 border-primary-600 bg-primary-50 text-slate-950 dark:border-primary-400 dark:bg-primary-950/60 dark:text-white"
                               : "text-slate-800 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-900"
                           }`}
                         >
-                          <span className="mr-2 align-super text-xs font-bold text-primary-600 dark:text-primary-400">
-                            {verseItem.verse}
-                          </span>
-                          {verseItem.text}
-                        </p>
+                          <p
+                            onClick={() => handleSelectVerse(verseItem)}
+                            style={{ fontSize: `${fontSize}px` }}
+                            className="flex-1 cursor-pointer leading-relaxed"
+                          >
+                            <span className="mr-2 align-super text-xs font-bold text-primary-600 dark:text-primary-400">
+                              {verseItem.verse}
+                            </span>
+                            {verseItem.text}
+                          </p>
+
+                          <button
+                            type="button"
+                            onClick={() =>
+                              toggleFavorite({
+                                versionId,
+                                bookNumber: verseItem.book,
+                                bookName,
+                                chapter: verseItem.chapter,
+                                verseStart: verseItem.verse,
+                                verseEnd: verseItem.verse,
+                                previewText: verseItem.text,
+                              })
+                            }
+                            aria-label={
+                              isFav
+                                ? "Quitar de favoritos"
+                                : "Guardar en favoritos"
+                            }
+                            className={`mt-1 shrink-0 rounded-lg p-1.5 transition-all ${
+                              isFav
+                                ? "text-amber-500"
+                                : "text-slate-400 opacity-0 hover:bg-slate-200 hover:text-amber-500 group-hover:opacity-100 dark:hover:bg-slate-800"
+                            }`}
+                          >
+                            <Star
+                              className="h-4 w-4"
+                              fill={isFav ? "currentColor" : "none"}
+                            />
+                          </button>
+                        </div>
                       );
                     })}
                   </div>
