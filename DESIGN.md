@@ -1,0 +1,46 @@
+# Design System — IglesiApp
+
+## Typography
+- **Font Family**: Always `sans-serif` (`Inter`, `Segoe UI`, `system-ui`, `-apple-system`, `sans-serif`). Never use serif or monospace fonts for UI copy or scripture display.
+- **Scale**:
+  - App title / Header: `text-lg font-semibold tracking-tight`
+  - Scripture reference heading: `text-2xl font-bold tracking-tight`
+  - Scripture verse text: `text-lg leading-relaxed` (scalable for projection/reading)
+  - Verse numbers: `text-xs font-semibold align-super mr-1.5`
+  - Controls & Labels: `text-sm font-medium`
+
+## Color Palette & Theme
+The application supports **Light Mode** and **Dark Mode** via Tailwind's `dark` class strategy, persisted in `localStorage`.
+
+### Light Mode
+- Background canvas: `bg-slate-50`
+- Surface / Cards / Sidebar: `bg-white`
+- Primary text: `text-slate-900`
+- Secondary text: `text-slate-500`
+- Borders: `border-slate-200`
+- Accent / Primary action: `bg-indigo-600 hover:bg-indigo-700 text-white`
+- Highlighted verse: `bg-indigo-50 border-l-4 border-indigo-600`
+
+### Dark Mode
+- Background canvas: `dark:bg-slate-950`
+- Surface / Cards / Sidebar: `dark:bg-slate-900`
+- Primary text: `dark:text-slate-100`
+- Secondary text: `dark:text-slate-400`
+- Borders: `dark:border-slate-800`
+- Accent / Primary action: `dark:bg-indigo-500 dark:hover:bg-indigo-400 dark:text-white`
+- Highlighted verse: `dark:bg-indigo-950/60 dark:border-l-4 dark:border-indigo-400`
+
+## Form Controls & Inputs
+- **Never** leave `<input>`, `<select>`, or `<textarea>` with default browser styling.
+- Every input must include:
+  - Rounded corners (`rounded-xl` or `rounded-lg`)
+  - Explicit border and subtle shadow (`border border-slate-300 dark:border-slate-700 shadow-sm`)
+  - Surface background (`bg-white dark:bg-slate-900`)
+  - Clear focus ring (`focus:outline-none focus:ring-2 focus:ring-indigo-500/40 focus:border-indigo-500`)
+  - Smooth transitions (`transition-colors`)
+  - Proper padding and optional leading/trailing icons.
+- **Placeholders**: Always empty (`placeholder=""`). Never include example text inside placeholders; use external `<label>` elements instead.
+
+## Layout & Spacing
+- Full-viewport desktop layout (`h-screen overflow-hidden flex`) with a left navigation rail (Bible Viewer / Hymnal) and a focused main workspace.
+- Generous breathing room (`p-6`, `gap-4`) so operators can quickly scan and click during live church services.
