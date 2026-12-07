@@ -1,5 +1,5 @@
-import { useEffect, useState } from "react";
-import { BookOpen, Eye, EyeOff, Music, Settings } from "lucide-react";
+import { useCallback, useEffect, useState } from "react";
+import { BookOpen, Eye, EyeOff, MonitorUp, Music, Settings } from "lucide-react";
 import { BibleViewer } from "./components/BibleViewer";
 import { HymnalView } from "./components/HymnalView";
 import {
@@ -14,12 +14,19 @@ import {
   closeProjectorWindow,
   openProjectorWindow,
   ProjectedVerse,
+  setProjectorVisibility,
   updateProjectorState,
 } from "./services/projectorService";
+import {
+  DEFAULT_SHORTCUTS_CONFIG,
+  matchesShortcut,
+  ShortcutsConfig,
+} from "./utils/shortcuts";
 
 type ActiveTab = "bible" | "hymnal";
 
 const PROJECTOR_CONFIG_KEY = "projector_config";
+const SHORTCUTS_CONFIG_KEY = "shortcuts_config";
 
 const DEFAULT_PROJECTOR_CONFIG: ProjectorConfig = {
   enabled: false,
@@ -27,6 +34,7 @@ const DEFAULT_PROJECTOR_CONFIG: ProjectorConfig = {
   backgroundColor: "#000000",
   textColor: "#ffffff",
   fontFamily: PROJECTOR_FONT_OPTIONS[0].cssFamily,
+  projectionMode: "click",
 };
 
 export function App() {
@@ -55,15 +63,36 @@ export function App() {
       return DEFAULT_PROJECTOR_CONFIG;
     }
   );
+
+  const [shortcutsConfig, setShortcutsConfig] = useState<ShortcutsConfig>(
+    () => {
+      try {
+        const saved = localStorage.getItem(SHORTCUTS_CONFIG_KEY);
+        if (saved) {
+          return { ...DEFAULT_SHORTCUTS_CONFIG, ...JSON.parse(saved) };
+        }
+      } catch {
+        // Fallback to defaults
+      }
+      return DEFAULT_SHORTCUTS_CONFIG;
+    }
+  );
+
+  const [selectedVerse, setSelectedVerse] = useState<ProjectedVerse | null>(
+    null
+  );
   const [projectedVerse, setProjectedVerse] = useState<ProjectedVerse | null>(
     null
   );
-  const [isProjectorBlanked, setIsProjectorBlanked] = useState(false);
+  const [isProjectorHidden, setIsProjectorHidden] = useState(false);
 
   const [isSettingsModalOpen, setIsSettingsModalOpen] = useState(false);
   const [isVersionModalOpen, setIsVersionModalOpen] = useState(false);
   const [isUpdateModalOpen, setIsUpdateModalOpen] = useState(false);
   const [versionsRefreshKey, setVersionsRefreshKey] = useState(0);
+
+  const anyModalOpen =
+    isSettingsModalOpen || isVersionModalOpen || isUpdateModalOpen;
 
   useEffect(() => {
     const root = document.documentElement;
@@ -93,6 +122,17 @@ export function App() {
   }, [projectorConfig]);
 
   useEffect(() => {
+    try {
+      localStorage.setItem(
+        SHORTCUTS_CONFIG_KEY,
+        JSON.stringify(shortcutsConfig)
+      );
+    } catch {
+      // Ignore storage errors
+    }
+  }, [shortcutsConfig]);
+
+  useEffect(() => {
     const payload = {
       verse: projectedVerse,
       style: {
@@ -100,17 +140,24 @@ export function App() {
         text_color: projectorConfig.textColor,
         font_family: projectorConfig.fontFamily,
       },
-      is_blanked: isProjectorBlanked,
+      is_blanked: false,
     };
 
     if (projectorConfig.enabled) {
+      setIsProjectorHidden(false);
       updateProjectorState(payload)
         .then(() => openProjectorWindow(projectorConfig.monitorIndex))
         .catch(() => {});
     } else {
+      setIsProjectorHidden(false);
       closeProjectorWindow().catch(() => {});
     }
   }, [projectorConfig.enabled, projectorConfig.monitorIndex]);
+
+  useEffect(() => {
+    if (!projectorConfig.enabled) return;
+    setProjectorVisibility(!isProjectorHidden).catch(() => {});
+  }, [isProjectorHidden, projectorConfig.enabled]);
 
   useEffect(() => {
     updateProjectorState({
@@ -120,23 +167,55 @@ export function App() {
         text_color: projectorConfig.textColor,
         font_family: projectorConfig.fontFamily,
       },
-      is_blanked: isProjectorBlanked,
+      is_blanked: false,
     }).catch(() => {});
   }, [
     projectedVerse,
-    isProjectorBlanked,
     projectorConfig.backgroundColor,
     projectorConfig.textColor,
     projectorConfig.fontFamily,
     projectorConfig.enabled,
   ]);
 
-  function handleProjectVerse(verse: ProjectedVerse) {
-    setProjectedVerse(verse);
-    if (isProjectorBlanked) {
-      setIsProjectorBlanked(false);
+  const handleShowSelectedVerse = useCallback(() => {
+    if (!selectedVerse) return;
+    setProjectedVerse(selectedVerse);
+    if (isProjectorHidden) {
+      setIsProjectorHidden(false);
     }
-  }
+  }, [selectedVerse, isProjectorHidden]);
+
+  const handleSelectVerse = useCallback(
+    (verse: ProjectedVerse) => {
+      setSelectedVerse(verse);
+      if (projectorConfig.projectionMode === "click") {
+        setProjectedVerse(verse);
+        if (isProjectorHidden) {
+          setIsProjectorHidden(false);
+        }
+      }
+    },
+    [projectorConfig.projectionMode, isProjectorHidden]
+  );
+
+  useEffect(() => {
+    if (anyModalOpen || !projectorConfig.enabled) return;
+
+    function handleShowShortcut(event: KeyboardEvent) {
+      if (matchesShortcut(event, shortcutsConfig.showVerseShortcut)) {
+        event.preventDefault();
+        handleShowSelectedVerse();
+      }
+    }
+
+    window.addEventListener("keydown", handleShowShortcut);
+    return () => window.removeEventListener("keydown", handleShowShortcut);
+  }, [
+    anyModalOpen,
+    projectorConfig.enabled,
+    shortcutsConfig.showVerseShortcut,
+    handleShowSelectedVerse,
+  ]);
 
   return (
     <div className="flex h-screen flex-col overflow-hidden bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100">
@@ -169,17 +248,30 @@ export function App() {
         </div>
 
         <div className="flex items-center gap-2">
+          {projectorConfig.enabled &&
+            projectorConfig.projectionMode === "manual" && (
+              <button
+                type="button"
+                disabled={!selectedVerse}
+                onClick={handleShowSelectedVerse}
+                className="inline-flex items-center gap-1.5 rounded-xl bg-primary-600 px-3 py-1.5 text-xs font-semibold text-white shadow-xs transition-colors hover:bg-primary-700 disabled:opacity-40 dark:bg-primary-500 dark:hover:bg-primary-400"
+              >
+                <MonitorUp className="h-3.5 w-3.5" />
+                Mostrar
+              </button>
+            )}
+
           {projectorConfig.enabled && (
             <button
               type="button"
-              onClick={() => setIsProjectorBlanked((prev) => !prev)}
+              onClick={() => setIsProjectorHidden((prev) => !prev)}
               className={`inline-flex items-center gap-1.5 rounded-xl border px-3 py-1.5 text-xs font-semibold transition-colors ${
-                isProjectorBlanked
+                isProjectorHidden
                   ? "border-amber-300 bg-amber-50 text-amber-800 hover:bg-amber-100 dark:border-amber-800 dark:bg-amber-950/60 dark:text-amber-300"
                   : "border-emerald-300 bg-emerald-50 text-emerald-800 hover:bg-emerald-100 dark:border-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300"
               }`}
             >
-              {isProjectorBlanked ? (
+              {isProjectorHidden ? (
                 <>
                   <EyeOff className="h-3.5 w-3.5" />
                   Pantalla oculta
@@ -209,7 +301,9 @@ export function App() {
           <BibleViewer
             versionsRefreshKey={versionsRefreshKey}
             onOpenVersionManager={() => setIsVersionModalOpen(true)}
-            onProjectVerse={handleProjectVerse}
+            onSelectVerse={handleSelectVerse}
+            shortcutsConfig={shortcutsConfig}
+            shortcutsDisabled={anyModalOpen}
           />
         ) : (
           <HymnalView />
@@ -225,6 +319,8 @@ export function App() {
         onChangePrimaryColor={setPrimaryColor}
         projectorConfig={projectorConfig}
         onChangeProjectorConfig={setProjectorConfig}
+        shortcutsConfig={shortcutsConfig}
+        onChangeShortcutsConfig={setShortcutsConfig}
         onOpenVersions={() => setIsVersionModalOpen(true)}
         onOpenUpdates={() => setIsUpdateModalOpen(true)}
       />

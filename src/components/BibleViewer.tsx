@@ -1,6 +1,7 @@
 import {
   FormEvent,
   KeyboardEvent,
+  useCallback,
   useEffect,
   useMemo,
   useRef,
@@ -8,6 +9,8 @@ import {
 } from "react";
 import {
   BookOpen,
+  ChevronLeft,
+  ChevronRight,
   Clock,
   Download,
   Loader2,
@@ -32,11 +35,18 @@ import {
 } from "../services/bibleService";
 import { ProjectedVerse } from "../services/projectorService";
 import { parseBibleReference } from "../utils/referenceParser";
+import {
+  isEditableTarget,
+  matchesShortcut,
+  ShortcutsConfig,
+} from "../utils/shortcuts";
 
 interface BibleViewerProps {
   versionsRefreshKey: number;
   onOpenVersionManager: () => void;
-  onProjectVerse: (verse: ProjectedVerse) => void;
+  onSelectVerse: (verse: ProjectedVerse) => void;
+  shortcutsConfig: ShortcutsConfig;
+  shortcutsDisabled: boolean;
 }
 
 interface SavedVerseItem {
@@ -89,7 +99,9 @@ function formatReferenceLabel(
 export function BibleViewer({
   versionsRefreshKey,
   onOpenVersionManager,
-  onProjectVerse,
+  onSelectVerse,
+  shortcutsConfig,
+  shortcutsDisabled,
 }: BibleViewerProps) {
   const [books, setBooks] = useState<BookMeta[]>([]);
   const [versions, setVersions] = useState<VersionInfo[]>([]);
@@ -315,7 +327,7 @@ export function BibleViewer({
     setActiveSuggestionIndex(0);
   }, [bookSuggestions.length, searchQuery]);
 
-  function addHistoryEntry(entry: Omit<SavedVerseItem, "id">) {
+  const addHistoryEntry = useCallback((entry: Omit<SavedVerseItem, "id">) => {
     const id = buildVerseItemId(
       entry.versionId,
       entry.bookNumber,
@@ -327,7 +339,124 @@ export function BibleViewer({
       const filtered = prev.filter((item) => item.id !== id);
       return [{ ...entry, id }, ...filtered].slice(0, MAX_HISTORY_ITEMS);
     });
-  }
+  }, []);
+
+  const handleSelectVerse = useCallback(
+    (verseItem: VerseRow) => {
+      const bookName =
+        bookNameMap.get(verseItem.book) ?? `Libro ${verseItem.book}`;
+      setHighlightedRange({
+        start: verseItem.verse,
+        end: verseItem.verse,
+      });
+      addHistoryEntry({
+        versionId,
+        bookNumber: verseItem.book,
+        bookName,
+        chapter: verseItem.chapter,
+        verseStart: verseItem.verse,
+        verseEnd: verseItem.verse,
+        previewText: verseItem.text,
+      });
+      onSelectVerse({
+        reference: formatReferenceLabel(
+          bookName,
+          verseItem.chapter,
+          verseItem.verse,
+          verseItem.verse
+        ),
+        version_id: versionId,
+        text: verseItem.text,
+      });
+    },
+    [bookNameMap, versionId, addHistoryEntry, onSelectVerse]
+  );
+
+  const navigateVerse = useCallback(
+    async (direction: -1 | 1) => {
+      if (!versionId || verses.length === 0) return;
+
+      const currentIndex = highlightedRange
+        ? verses.findIndex((v) => v.verse === highlightedRange.start)
+        : -1;
+
+      if (currentIndex === -1) {
+        const initialVerse =
+          direction === 1 ? verses[0] : verses[verses.length - 1];
+        if (initialVerse) handleSelectVerse(initialVerse);
+        return;
+      }
+
+      const nextIndex = currentIndex + direction;
+      if (nextIndex >= 0 && nextIndex < verses.length) {
+        handleSelectVerse(verses[nextIndex]);
+        return;
+      }
+
+      const currentChapterIndex = chapters.indexOf(chapterNumber);
+      const targetChapter = chapters[currentChapterIndex + direction];
+      if (!targetChapter) return;
+
+      const nextChapterVerses = await fetchChapterVerses(
+        versionId,
+        bookNumber,
+        targetChapter
+      );
+      if (nextChapterVerses.length === 0) return;
+
+      setChapterNumber(targetChapter);
+      setVerses(nextChapterVerses);
+      const targetVerse =
+        direction === 1
+          ? nextChapterVerses[0]
+          : nextChapterVerses[nextChapterVerses.length - 1];
+      handleSelectVerse(targetVerse);
+    },
+    [
+      versionId,
+      verses,
+      highlightedRange,
+      chapters,
+      chapterNumber,
+      bookNumber,
+      handleSelectVerse,
+    ]
+  );
+
+  useEffect(() => {
+    if (shortcutsDisabled || !versionId) return;
+
+    function handleGlobalKeyDown(event: globalThis.KeyboardEvent) {
+      if (shortcutsConfig.presenterEnabled) {
+        if (event.key === "PageDown") {
+          event.preventDefault();
+          navigateVerse(1);
+          return;
+        }
+        if (event.key === "PageUp") {
+          event.preventDefault();
+          navigateVerse(-1);
+          return;
+        }
+      }
+
+      if (!shortcutsConfig.navEnabled) return;
+
+      const hasModifier = event.ctrlKey || event.altKey || event.metaKey;
+      if (!hasModifier && isEditableTarget(event.target)) return;
+
+      if (matchesShortcut(event, shortcutsConfig.prevVerseShortcut)) {
+        event.preventDefault();
+        navigateVerse(-1);
+      } else if (matchesShortcut(event, shortcutsConfig.nextVerseShortcut)) {
+        event.preventDefault();
+        navigateVerse(1);
+      }
+    }
+
+    window.addEventListener("keydown", handleGlobalKeyDown);
+    return () => window.removeEventListener("keydown", handleGlobalKeyDown);
+  }, [shortcutsDisabled, versionId, shortcutsConfig, navigateVerse]);
 
   function toggleFavorite(entry: Omit<SavedVerseItem, "id">) {
     const id = buildVerseItemId(
@@ -366,7 +495,7 @@ export function BibleViewer({
     } else if (event.key === "Tab") {
       event.preventDefault();
       applyBookSuggestion(bookSuggestions[activeSuggestionIndex]);
-    } else if (event.key === "Enter") {
+    } else if (event.key === "Enter" && !event.ctrlKey) {
       const parsed = parseBibleReference(searchQuery, books);
       if (!parsed) {
         event.preventDefault();
@@ -431,7 +560,7 @@ export function BibleViewer({
             verseEnd: endVerse,
             previewText: combinedText,
           });
-          onProjectVerse({
+          onSelectVerse({
             reference: formatReferenceLabel(
               bookName,
               parsed.chapter,
@@ -458,33 +587,6 @@ export function BibleViewer({
     setSearchResults(matches);
   }
 
-  function handleSelectVerse(verseItem: VerseRow) {
-    const bookName = bookNameMap.get(verseItem.book) ?? `Libro ${verseItem.book}`;
-    setHighlightedRange({
-      start: verseItem.verse,
-      end: verseItem.verse,
-    });
-    addHistoryEntry({
-      versionId,
-      bookNumber: verseItem.book,
-      bookName,
-      chapter: verseItem.chapter,
-      verseStart: verseItem.verse,
-      verseEnd: verseItem.verse,
-      previewText: verseItem.text,
-    });
-    onProjectVerse({
-      reference: formatReferenceLabel(
-        bookName,
-        verseItem.chapter,
-        verseItem.verse,
-        verseItem.verse
-      ),
-      version_id: versionId,
-      text: verseItem.text,
-    });
-  }
-
   function handleSelectSearchResult(row: VerseRow) {
     setSearchResults(null);
     setBookNumber(row.book);
@@ -507,7 +609,7 @@ export function BibleViewer({
       start: item.verseStart,
       end: item.verseEnd,
     });
-    onProjectVerse({
+    onSelectVerse({
       reference: formatReferenceLabel(
         item.bookName,
         item.chapter,
@@ -525,13 +627,6 @@ export function BibleViewer({
     } else {
       setFavorites((prev) => prev.filter((item) => item.id !== id));
     }
-  }
-
-  function handleBookChange(nextBookNumber: number) {
-    setBookNumber(nextBookNumber);
-    setChapterNumber(1);
-    setHighlightedRange(null);
-    setSearchResults(null);
   }
 
   function handleChapterChange(nextChapter: number) {
@@ -580,17 +675,6 @@ export function BibleViewer({
     <div className="flex h-full flex-col">
       <section className="border-b border-slate-200 bg-white px-6 py-4 dark:border-slate-800 dark:bg-slate-900">
         <div className="flex flex-wrap items-end gap-3.5">
-          {!isSidebarOpen && (
-            <button
-              type="button"
-              onClick={() => setIsSidebarOpen(true)}
-              aria-label="Mostrar barra lateral"
-              className="inline-flex h-[42px] items-center justify-center rounded-xl border border-slate-300 bg-slate-50 px-3 text-slate-600 shadow-xs transition-colors hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-300 dark:hover:bg-slate-800"
-            >
-              <PanelLeftOpen className="h-4 w-4" />
-            </button>
-          )}
-
           <form
             ref={searchBoxRef}
             onSubmit={handleSearchSubmit}
@@ -686,25 +770,28 @@ export function BibleViewer({
             </select>
           </div>
 
-          <div className="w-44">
-            <label
-              htmlFor="bible-book-select"
-              className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400"
-            >
-              Libro
-            </label>
-            <select
-              id="bible-book-select"
-              value={bookNumber}
-              onChange={(e) => handleBookChange(Number(e.target.value))}
-              className="w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm font-medium text-slate-900 shadow-xs transition-colors focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary-500/30 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100 dark:focus:border-primary-400 dark:focus:bg-slate-900"
-            >
-              {books.map((book) => (
-                <option key={book.number} value={book.number}>
-                  {book.name}
-                </option>
-              ))}
-            </select>
+          <div>
+            <span className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+              Versículo
+            </span>
+            <div className="flex items-center gap-1 rounded-xl border border-slate-300 bg-slate-50 p-1 shadow-xs dark:border-slate-700 dark:bg-slate-950">
+              <button
+                type="button"
+                onClick={() => navigateVerse(-1)}
+                aria-label="Versículo anterior"
+                className="inline-flex h-8 w-9 items-center justify-center rounded-lg text-slate-700 transition-colors hover:bg-primary-100 hover:text-primary-700 dark:text-slate-200 dark:hover:bg-primary-950 dark:hover:text-primary-300"
+              >
+                <ChevronLeft className="h-4 w-4" />
+              </button>
+              <button
+                type="button"
+                onClick={() => navigateVerse(1)}
+                aria-label="Versículo siguiente"
+                className="inline-flex h-8 w-9 items-center justify-center rounded-lg text-slate-700 transition-colors hover:bg-primary-100 hover:text-primary-700 dark:text-slate-200 dark:hover:bg-primary-950 dark:hover:text-primary-300"
+              >
+                <ChevronRight className="h-4 w-4" />
+              </button>
+            </div>
           </div>
 
           <div className="w-24">
@@ -759,7 +846,7 @@ export function BibleViewer({
       </section>
 
       <div className="flex flex-1 overflow-hidden">
-        {isSidebarOpen && (
+        {isSidebarOpen ? (
           <aside className="flex w-72 shrink-0 flex-col border-r border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900">
             <div className="flex items-center justify-between gap-2 border-b border-slate-200 px-3 py-2.5 dark:border-slate-800">
               <div className="inline-flex flex-1 rounded-lg border border-slate-200 bg-slate-100 p-0.5 dark:border-slate-800 dark:bg-slate-950">
@@ -901,6 +988,17 @@ export function BibleViewer({
               )}
             </div>
           </aside>
+        ) : (
+          <div className="flex w-11 shrink-0 flex-col items-center border-r border-slate-200 bg-white pt-3 dark:border-slate-800 dark:bg-slate-900">
+            <button
+              type="button"
+              onClick={() => setIsSidebarOpen(true)}
+              aria-label="Mostrar panel de historial y favoritos"
+              className="rounded-lg p-2 text-slate-500 transition-colors hover:bg-slate-100 hover:text-primary-600 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-primary-400"
+            >
+              <PanelLeftOpen className="h-4 w-4" />
+            </button>
+          </div>
         )}
 
         <main className="flex-1 overflow-y-auto px-8 py-8">

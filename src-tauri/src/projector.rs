@@ -145,6 +145,23 @@ pub async fn close_projector_window(app: AppHandle) -> Result<(), String> {
 }
 
 #[tauri::command]
+pub async fn set_projector_visibility(app: AppHandle, visible: bool) -> Result<(), String> {
+    if let Some(existing) = app.get_webview_window("projector") {
+        if visible {
+            let _ = existing.set_fullscreen(true);
+            existing
+                .show()
+                .map_err(|e| format!("Failed to show projector window: {e}"))?;
+        } else {
+            existing
+                .hide()
+                .map_err(|e| format!("Failed to hide projector window: {e}"))?;
+        }
+    }
+    Ok(())
+}
+
+#[tauri::command]
 pub async fn update_projector_state(
     app: AppHandle,
     state: tauri::State<'_, ManagedProjectorState>,

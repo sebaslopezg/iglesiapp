@@ -2,10 +2,12 @@ import { useEffect, useState } from "react";
 import {
   Check,
   Download,
+  Keyboard,
   Monitor,
   Moon,
   Palette,
   RefreshCw,
+  RotateCcw,
   Sun,
   X,
 } from "lucide-react";
@@ -18,6 +20,14 @@ import {
   fetchAvailableMonitors,
   MonitorInfo,
 } from "../services/projectorService";
+import {
+  DEFAULT_SHORTCUTS_CONFIG,
+  eventToShortcutString,
+  formatShortcutLabel,
+  ShortcutsConfig,
+} from "../utils/shortcuts";
+
+export type ProjectionTriggerMode = "click" | "manual";
 
 export interface ProjectorConfig {
   enabled: boolean;
@@ -25,7 +35,14 @@ export interface ProjectorConfig {
   backgroundColor: string;
   textColor: string;
   fontFamily: string;
+  projectionMode: ProjectionTriggerMode;
 }
+
+type CapturingShortcutField =
+  | "prevVerseShortcut"
+  | "nextVerseShortcut"
+  | "showVerseShortcut"
+  | null;
 
 interface SettingsModalProps {
   isOpen: boolean;
@@ -36,6 +53,8 @@ interface SettingsModalProps {
   onChangePrimaryColor: (color: PrimaryColorId) => void;
   projectorConfig: ProjectorConfig;
   onChangeProjectorConfig: (next: ProjectorConfig) => void;
+  shortcutsConfig: ShortcutsConfig;
+  onChangeShortcutsConfig: (next: ShortcutsConfig) => void;
   onOpenVersions: () => void;
   onOpenUpdates: () => void;
 }
@@ -49,11 +68,16 @@ export function SettingsModal({
   onChangePrimaryColor,
   projectorConfig,
   onChangeProjectorConfig,
+  shortcutsConfig,
+  onChangeShortcutsConfig,
   onOpenVersions,
   onOpenUpdates,
 }: SettingsModalProps) {
   const [showThemePicker, setShowThemePicker] = useState(false);
   const [showProjectorPanel, setShowProjectorPanel] = useState(false);
+  const [showShortcutsPanel, setShowShortcutsPanel] = useState(false);
+  const [capturingField, setCapturingField] =
+    useState<CapturingShortcutField>(null);
   const [monitors, setMonitors] = useState<MonitorInfo[]>([]);
   const [loadingMonitors, setLoadingMonitors] = useState(false);
 
@@ -72,8 +96,36 @@ export function SettingsModal({
   useEffect(() => {
     if (isOpen) {
       loadMonitors();
+    } else {
+      setCapturingField(null);
     }
   }, [isOpen]);
+
+  useEffect(() => {
+    if (!capturingField) return;
+
+    function handleCaptureKey(event: KeyboardEvent) {
+      event.preventDefault();
+      event.stopPropagation();
+
+      if (event.key === "Escape") {
+        setCapturingField(null);
+        return;
+      }
+
+      const shortcut = eventToShortcutString(event);
+      if (!shortcut) return;
+
+      onChangeShortcutsConfig({
+        ...shortcutsConfig,
+        [capturingField!]: shortcut,
+      });
+      setCapturingField(null);
+    }
+
+    window.addEventListener("keydown", handleCaptureKey, true);
+    return () => window.removeEventListener("keydown", handleCaptureKey, true);
+  }, [capturingField, shortcutsConfig, onChangeShortcutsConfig]);
 
   if (!isOpen) return null;
 
@@ -292,6 +344,53 @@ export function SettingsModal({
                 </div>
 
                 <div>
+                  <span className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+                    Modo de envío a pantalla
+                  </span>
+                  <div className="grid grid-cols-2 gap-2">
+                    <button
+                      type="button"
+                      onClick={() =>
+                        onChangeProjectorConfig({
+                          ...projectorConfig,
+                          projectionMode: "click",
+                        })
+                      }
+                      className={`rounded-xl border px-3 py-2 text-left text-xs font-semibold transition-colors ${
+                        projectorConfig.projectionMode === "click"
+                          ? "border-primary-500 bg-primary-50 text-primary-700 dark:border-primary-400 dark:bg-primary-950/60 dark:text-primary-300"
+                          : "border-slate-200 bg-white text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
+                      }`}
+                    >
+                      Al hacer clic
+                      <span className="mt-0.5 block text-[11px] font-normal opacity-75">
+                        Proyecta de inmediato
+                      </span>
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() =>
+                        onChangeProjectorConfig({
+                          ...projectorConfig,
+                          projectionMode: "manual",
+                        })
+                      }
+                      className={`rounded-xl border px-3 py-2 text-left text-xs font-semibold transition-colors ${
+                        projectorConfig.projectionMode === "manual"
+                          ? "border-primary-500 bg-primary-50 text-primary-700 dark:border-primary-400 dark:bg-primary-950/60 dark:text-primary-300"
+                          : "border-slate-200 bg-white text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
+                      }`}
+                    >
+                      Manual (Mostrar)
+                      <span className="mt-0.5 block text-[11px] font-normal opacity-75">
+                        Botón o{" "}
+                        {formatShortcutLabel(shortcutsConfig.showVerseShortcut)}
+                      </span>
+                    </button>
+                  </div>
+                </div>
+
+                <div>
                   <div className="mb-1.5 flex items-center justify-between">
                     <label
                       htmlFor="projector-monitor-select"
@@ -451,6 +550,204 @@ export function SettingsModal({
                   <p className="mt-2 text-[11px] font-bold opacity-75">
                     Génesis 1:1
                   </p>
+                </div>
+              </div>
+            )}
+          </div>
+
+          <div className="rounded-xl border border-slate-200 bg-slate-50 dark:border-slate-800 dark:bg-slate-950">
+            <button
+              type="button"
+              onClick={() => setShowShortcutsPanel((prev) => !prev)}
+              className="flex w-full items-center justify-between px-4 py-3 text-left transition-colors hover:text-primary-600 dark:hover:text-primary-400"
+            >
+              <span className="flex items-center gap-3">
+                <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-primary-100 text-primary-700 dark:bg-primary-950 dark:text-primary-300">
+                  <Keyboard className="h-4 w-4" />
+                </span>
+                <span>
+                  <span className="block text-sm font-semibold text-slate-900 dark:text-slate-100">
+                    Atajos de teclado y apuntador
+                  </span>
+                  <span className="block text-xs text-slate-500 dark:text-slate-400">
+                    Navegación de versículos y comando para proyectar
+                  </span>
+                </span>
+              </span>
+            </button>
+
+            {showShortcutsPanel && (
+              <div className="space-y-3.5 border-t border-slate-200 px-4 py-4 dark:border-slate-800">
+                <div className="flex items-center justify-between">
+                  <span className="text-xs font-semibold text-slate-700 dark:text-slate-200">
+                    Cambiar versículo con teclado
+                  </span>
+                  <button
+                    type="button"
+                    role="switch"
+                    aria-checked={shortcutsConfig.navEnabled}
+                    onClick={() =>
+                      onChangeShortcutsConfig({
+                        ...shortcutsConfig,
+                        navEnabled: !shortcutsConfig.navEnabled,
+                      })
+                    }
+                    className={`relative inline-flex h-6 w-11 items-center rounded-full transition-colors ${
+                      shortcutsConfig.navEnabled
+                        ? "bg-primary-600 dark:bg-primary-500"
+                        : "bg-slate-300 dark:bg-slate-700"
+                    }`}
+                  >
+                    <span
+                      className={`inline-block h-4 w-4 transform rounded-full bg-white transition-transform ${
+                        shortcutsConfig.navEnabled
+                          ? "translate-x-6"
+                          : "translate-x-1"
+                      }`}
+                    />
+                  </button>
+                </div>
+
+                {shortcutsConfig.navEnabled && (
+                  <div className="space-y-2">
+                    <div className="flex gap-2">
+                      <button
+                        type="button"
+                        onClick={() =>
+                          onChangeShortcutsConfig({
+                            ...shortcutsConfig,
+                            prevVerseShortcut: "Ctrl+ArrowLeft",
+                            nextVerseShortcut: "Ctrl+ArrowRight",
+                          })
+                        }
+                        className="flex-1 rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-xs font-semibold text-slate-700 transition-colors hover:border-primary-400 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
+                      >
+                        Ctrl + Flechas
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() =>
+                          onChangeShortcutsConfig({
+                            ...shortcutsConfig,
+                            prevVerseShortcut: "ArrowLeft",
+                            nextVerseShortcut: "ArrowRight",
+                          })
+                        }
+                        className="flex-1 rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-xs font-semibold text-slate-700 transition-colors hover:border-primary-400 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
+                      >
+                        Solo flechas
+                      </button>
+                    </div>
+
+                    <div className="flex items-center justify-between rounded-xl border border-slate-200 bg-white px-3 py-2 dark:border-slate-700 dark:bg-slate-900">
+                      <span className="text-xs font-medium text-slate-700 dark:text-slate-200">
+                        Versículo anterior
+                      </span>
+                      <button
+                        type="button"
+                        onClick={() => setCapturingField("prevVerseShortcut")}
+                        className={`rounded-lg border px-2.5 py-1 text-xs font-bold transition-colors ${
+                          capturingField === "prevVerseShortcut"
+                            ? "border-primary-500 bg-primary-50 text-primary-700 dark:bg-primary-950 dark:text-primary-300"
+                            : "border-slate-300 bg-slate-50 text-slate-800 hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200"
+                        }`}
+                      >
+                        {capturingField === "prevVerseShortcut"
+                          ? "Presiona tecla..."
+                          : formatShortcutLabel(
+                              shortcutsConfig.prevVerseShortcut
+                            )}
+                      </button>
+                    </div>
+
+                    <div className="flex items-center justify-between rounded-xl border border-slate-200 bg-white px-3 py-2 dark:border-slate-700 dark:bg-slate-900">
+                      <span className="text-xs font-medium text-slate-700 dark:text-slate-200">
+                        Versículo siguiente
+                      </span>
+                      <button
+                        type="button"
+                        onClick={() => setCapturingField("nextVerseShortcut")}
+                        className={`rounded-lg border px-2.5 py-1 text-xs font-bold transition-colors ${
+                          capturingField === "nextVerseShortcut"
+                            ? "border-primary-500 bg-primary-50 text-primary-700 dark:bg-primary-950 dark:text-primary-300"
+                            : "border-slate-300 bg-slate-50 text-slate-800 hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200"
+                        }`}
+                      >
+                        {capturingField === "nextVerseShortcut"
+                          ? "Presiona tecla..."
+                          : formatShortcutLabel(
+                              shortcutsConfig.nextVerseShortcut
+                            )}
+                      </button>
+                    </div>
+                  </div>
+                )}
+
+                <div className="flex items-center justify-between pt-1">
+                  <div>
+                    <span className="block text-xs font-semibold text-slate-700 dark:text-slate-200">
+                      Usar apuntador de presentaciones
+                    </span>
+                    <span className="block text-[11px] text-slate-500 dark:text-slate-400">
+                      Permite avanzar y retroceder con RePág / AvPág
+                    </span>
+                  </div>
+                  <button
+                    type="button"
+                    role="switch"
+                    aria-checked={shortcutsConfig.presenterEnabled}
+                    onClick={() =>
+                      onChangeShortcutsConfig({
+                        ...shortcutsConfig,
+                        presenterEnabled: !shortcutsConfig.presenterEnabled,
+                      })
+                    }
+                    className={`relative inline-flex h-6 w-11 shrink-0 items-center rounded-full transition-colors ${
+                      shortcutsConfig.presenterEnabled
+                        ? "bg-primary-600 dark:bg-primary-500"
+                        : "bg-slate-300 dark:bg-slate-700"
+                    }`}
+                  >
+                    <span
+                      className={`inline-block h-4 w-4 transform rounded-full bg-white transition-transform ${
+                        shortcutsConfig.presenterEnabled
+                          ? "translate-x-6"
+                          : "translate-x-1"
+                      }`}
+                    />
+                  </button>
+                </div>
+
+                <div className="flex items-center justify-between rounded-xl border border-slate-200 bg-white px-3 py-2 dark:border-slate-700 dark:bg-slate-900">
+                  <span className="text-xs font-medium text-slate-700 dark:text-slate-200">
+                    Mostrar versículo en pantalla
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() => setCapturingField("showVerseShortcut")}
+                    className={`rounded-lg border px-2.5 py-1 text-xs font-bold transition-colors ${
+                      capturingField === "showVerseShortcut"
+                        ? "border-primary-500 bg-primary-50 text-primary-700 dark:bg-primary-950 dark:text-primary-300"
+                        : "border-slate-300 bg-slate-50 text-slate-800 hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200"
+                    }`}
+                  >
+                    {capturingField === "showVerseShortcut"
+                      ? "Presiona tecla..."
+                      : formatShortcutLabel(shortcutsConfig.showVerseShortcut)}
+                  </button>
+                </div>
+
+                <div className="flex justify-end">
+                  <button
+                    type="button"
+                    onClick={() =>
+                      onChangeShortcutsConfig(DEFAULT_SHORTCUTS_CONFIG)
+                    }
+                    className="inline-flex items-center gap-1 text-xs font-semibold text-slate-500 hover:text-primary-600 dark:text-slate-400 dark:hover:text-primary-400"
+                  >
+                    <RotateCcw className="h-3 w-3" />
+                    Restablecer atajos
+                  </button>
                 </div>
               </div>
             )}

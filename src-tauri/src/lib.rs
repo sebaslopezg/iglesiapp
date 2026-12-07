@@ -214,6 +214,7 @@ pub fn run() {
             projector::get_available_monitors,
             projector::open_projector_window,
             projector::close_projector_window,
+            projector::set_projector_visibility,
             projector::update_projector_state,
             projector::get_projector_state
         ])

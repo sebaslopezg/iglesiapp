@@ -41,6 +41,10 @@ export function closeProjectorWindow(): Promise<void> {
   return invoke<void>("close_projector_window");
 }
 
+export function setProjectorVisibility(visible: boolean): Promise<void> {
+  return invoke<void>("set_projector_visibility", { visible });
+}
+
 export function updateProjectorState(payload: ProjectorState): Promise<void> {
   return invoke<void>("update_projector_state", { payload });
 }
