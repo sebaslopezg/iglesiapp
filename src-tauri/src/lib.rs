@@ -216,7 +216,10 @@ pub fn run() {
             projector::close_projector_window,
             projector::set_projector_visibility,
             projector::update_projector_state,
-            projector::get_projector_state
+            projector::get_projector_state,
+            projector::save_projector_background_image,
+            projector::load_projector_background_image,
+            projector::clear_projector_background_image
         ])
         .run(tauri::generate_context!())
         .expect("error while running tauri application");

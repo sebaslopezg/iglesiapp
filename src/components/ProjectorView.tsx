@@ -1,9 +1,9 @@
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { listen } from "@tauri-apps/api/event";
 import {
-  closeProjectorWindow,
   fetchProjectorState,
   ProjectorState,
+  setProjectorVisibility,
 } from "../services/projectorService";
 
 const DEFAULT_STATE: ProjectorState = {
@@ -12,6 +12,12 @@ const DEFAULT_STATE: ProjectorState = {
     background_color: "#000000",
     text_color: "#ffffff",
     font_family: "Inter, 'Segoe UI', system-ui, sans-serif",
+    background_image: null,
+    bg_blur: 0,
+    bg_brightness: 100,
+    bg_contrast: 100,
+    bg_saturate: 100,
+    bg_overlay_opacity: 35,
   },
   is_blanked: false,
 };
@@ -39,7 +45,7 @@ export function ProjectorView() {
 
     function handleKeyDown(event: KeyboardEvent) {
       if (event.key === "Escape") {
-        closeProjectorWindow().catch(() => {});
+        setProjectorVisibility(false).catch(() => {});
       }
     }
     window.addEventListener("keydown", handleKeyDown);
@@ -94,6 +100,8 @@ export function ProjectorView() {
   }, [state.verse, state.style.font_family, state.is_blanked, resizeTick]);
 
   const showVerse = Boolean(state.verse && !state.is_blanked);
+  const hasBgImage = Boolean(state.style.background_image);
+  const imageFilter = `blur(${state.style.bg_blur}px) brightness(${state.style.bg_brightness}%) contrast(${state.style.bg_contrast}%) saturate(${state.style.bg_saturate}%)`;
 
   return (
     <div
@@ -102,11 +110,28 @@ export function ProjectorView() {
         color: state.style.text_color,
         fontFamily: state.style.font_family,
       }}
-      className="flex h-screen w-screen select-none flex-col overflow-hidden px-[6vw] py-[6vh] transition-colors duration-200"
+      className="relative flex h-screen w-screen select-none flex-col overflow-hidden px-[6vw] py-[6vh] transition-colors duration-200"
     >
+      {hasBgImage && state.style.background_image && (
+        <>
+          <img
+            src={state.style.background_image}
+            alt=""
+            style={{ filter: imageFilter }}
+            className="pointer-events-none absolute inset-0 h-full w-full scale-105 object-cover"
+          />
+          <div
+            style={{
+              backgroundColor: `rgba(0, 0, 0, ${state.style.bg_overlay_opacity / 100})`,
+            }}
+            className="pointer-events-none absolute inset-0"
+          />
+        </>
+      )}
+
       <div
         ref={containerRef}
-        className="flex min-h-0 flex-1 items-center justify-center overflow-hidden"
+        className="relative z-10 flex min-h-0 flex-1 items-center justify-center overflow-hidden"
       >
         {showVerse && state.verse && (
           <div
@@ -114,6 +139,7 @@ export function ProjectorView() {
             style={{
               fontSize: `${fittedFontSize}px`,
               lineHeight: 1.28,
+              textShadow: hasBgImage ? "0 3px 18px rgba(0, 0, 0, 0.55)" : "none",
             }}
             className="w-full break-words text-center font-semibold tracking-tight"
           >
@@ -123,10 +149,13 @@ export function ProjectorView() {
       </div>
 
       {showVerse && state.verse && (
-        <footer className="mt-6 shrink-0 text-center">
+        <footer className="relative z-10 mt-6 shrink-0 text-center">
           <p
-            style={{ fontSize: "clamp(20px, 2.4vw, 42px)" }}
-            className="font-bold tracking-wide opacity-80"
+            style={{
+              fontSize: "clamp(20px, 2.4vw, 42px)",
+              textShadow: hasBgImage ? "0 2px 12px rgba(0, 0, 0, 0.55)" : "none",
+            }}
+            className="font-bold tracking-wide opacity-85"
           >
             {state.verse.reference}
             {state.verse.version_id ? ` · ${state.verse.version_id}` : ""}

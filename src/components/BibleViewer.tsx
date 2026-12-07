@@ -41,10 +41,12 @@ import {
   ShortcutsConfig,
 } from "../utils/shortcuts";
 
+export type VerseSelectionSource = "click" | "navigate";
+
 interface BibleViewerProps {
   versionsRefreshKey: number;
   onOpenVersionManager: () => void;
-  onSelectVerse: (verse: ProjectedVerse) => void;
+  onSelectVerse: (verse: ProjectedVerse, source: VerseSelectionSource) => void;
   shortcutsConfig: ShortcutsConfig;
   shortcutsDisabled: boolean;
 }
@@ -342,7 +344,7 @@ export function BibleViewer({
   }, []);
 
   const handleSelectVerse = useCallback(
-    (verseItem: VerseRow) => {
+    (verseItem: VerseRow, source: VerseSelectionSource = "click") => {
       const bookName =
         bookNameMap.get(verseItem.book) ?? `Libro ${verseItem.book}`;
       setHighlightedRange({
@@ -358,16 +360,19 @@ export function BibleViewer({
         verseEnd: verseItem.verse,
         previewText: verseItem.text,
       });
-      onSelectVerse({
-        reference: formatReferenceLabel(
-          bookName,
-          verseItem.chapter,
-          verseItem.verse,
-          verseItem.verse
-        ),
-        version_id: versionId,
-        text: verseItem.text,
-      });
+      onSelectVerse(
+        {
+          reference: formatReferenceLabel(
+            bookName,
+            verseItem.chapter,
+            verseItem.verse,
+            verseItem.verse
+          ),
+          version_id: versionId,
+          text: verseItem.text,
+        },
+        source
+      );
     },
     [bookNameMap, versionId, addHistoryEntry, onSelectVerse]
   );
@@ -383,13 +388,13 @@ export function BibleViewer({
       if (currentIndex === -1) {
         const initialVerse =
           direction === 1 ? verses[0] : verses[verses.length - 1];
-        if (initialVerse) handleSelectVerse(initialVerse);
+        if (initialVerse) handleSelectVerse(initialVerse, "navigate");
         return;
       }
 
       const nextIndex = currentIndex + direction;
       if (nextIndex >= 0 && nextIndex < verses.length) {
-        handleSelectVerse(verses[nextIndex]);
+        handleSelectVerse(verses[nextIndex], "navigate");
         return;
       }
 
@@ -410,7 +415,7 @@ export function BibleViewer({
         direction === 1
           ? nextChapterVerses[0]
           : nextChapterVerses[nextChapterVerses.length - 1];
-      handleSelectVerse(targetVerse);
+      handleSelectVerse(targetVerse, "navigate");
     },
     [
       versionId,
@@ -560,16 +565,19 @@ export function BibleViewer({
             verseEnd: endVerse,
             previewText: combinedText,
           });
-          onSelectVerse({
-            reference: formatReferenceLabel(
-              bookName,
-              parsed.chapter,
-              parsed.verseStart,
-              endVerse
-            ),
-            version_id: versionId,
-            text: combinedText,
-          });
+          onSelectVerse(
+            {
+              reference: formatReferenceLabel(
+                bookName,
+                parsed.chapter,
+                parsed.verseStart,
+                endVerse
+              ),
+              version_id: versionId,
+              text: combinedText,
+            },
+            "click"
+          );
         }
       } else {
         setHighlightedRange(null);
@@ -609,16 +617,19 @@ export function BibleViewer({
       start: item.verseStart,
       end: item.verseEnd,
     });
-    onSelectVerse({
-      reference: formatReferenceLabel(
-        item.bookName,
-        item.chapter,
-        item.verseStart,
-        item.verseEnd
-      ),
-      version_id: activeVersion,
-      text: item.previewText,
-    });
+    onSelectVerse(
+      {
+        reference: formatReferenceLabel(
+          item.bookName,
+          item.chapter,
+          item.verseStart,
+          item.verseEnd
+        ),
+        version_id: activeVersion,
+        text: item.previewText,
+      },
+      "click"
+    );
   }
 
   function handleRemoveSidebarItem(id: string) {

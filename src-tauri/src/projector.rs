@@ -1,4 +1,7 @@
+use base64::{engine::general_purpose::STANDARD, Engine as _};
 use serde::{Deserialize, Serialize};
+use std::fs;
+use std::path::PathBuf;
 use std::sync::Mutex;
 use tauri::{
     AppHandle, Emitter, Manager, PhysicalPosition, PhysicalSize, Position, Size, WebviewUrl,
@@ -22,6 +25,26 @@ pub struct ProjectorStyle {
     pub background_color: String,
     pub text_color: String,
     pub font_family: String,
+    #[serde(default)]
+    pub background_image: Option<String>,
+    #[serde(default)]
+    pub bg_blur: f32,
+    #[serde(default = "default_hundred")]
+    pub bg_brightness: f32,
+    #[serde(default = "default_hundred")]
+    pub bg_contrast: f32,
+    #[serde(default = "default_hundred")]
+    pub bg_saturate: f32,
+    #[serde(default = "default_overlay")]
+    pub bg_overlay_opacity: f32,
+}
+
+fn default_hundred() -> f32 {
+    100.0
+}
+
+fn default_overlay() -> f32 {
+    35.0
 }
 
 impl Default for ProjectorStyle {
@@ -30,6 +53,12 @@ impl Default for ProjectorStyle {
             background_color: "#000000".to_string(),
             text_color: "#ffffff".to_string(),
             font_family: "Inter, 'Segoe UI', system-ui, sans-serif".to_string(),
+            background_image: None,
+            bg_blur: 0.0,
+            bg_brightness: 100.0,
+            bg_contrast: 100.0,
+            bg_saturate: 100.0,
+            bg_overlay_opacity: 35.0,
         }
     }
 }
@@ -49,6 +78,66 @@ pub struct ProjectorState {
 }
 
 pub struct ManagedProjectorState(pub Mutex<ProjectorState>);
+
+fn resolve_bg_file_path(app: &AppHandle) -> Result<PathBuf, String> {
+    let dir = app
+        .path()
+        .app_data_dir()
+        .map_err(|e| format!("Failed to resolve app data dir: {e}"))?;
+    fs::create_dir_all(&dir).map_err(|e| format!("Failed to create app data dir: {e}"))?;
+    Ok(dir.join("projector_background.dat"))
+}
+
+fn mime_for_path(path: &str) -> &'static str {
+    let lower = path.to_ascii_lowercase();
+    if lower.ends_with(".png") {
+        "image/png"
+    } else if lower.ends_with(".webp") {
+        "image/webp"
+    } else if lower.ends_with(".gif") {
+        "image/gif"
+    } else {
+        "image/jpeg"
+    }
+}
+
+#[tauri::command]
+pub async fn save_projector_background_image(
+    app: AppHandle,
+    file_path: String,
+) -> Result<String, String> {
+    let bytes = fs::read(&file_path).map_err(|e| format!("Failed to read image file: {e}"))?;
+    let mime = mime_for_path(&file_path);
+    let data_url = format!("data:{mime};base64,{}", STANDARD.encode(&bytes));
+
+    let dest = resolve_bg_file_path(&app)?;
+    fs::write(&dest, &data_url).map_err(|e| format!("Failed to save background image: {e}"))?;
+    Ok(data_url)
+}
+
+#[tauri::command]
+pub async fn load_projector_background_image(app: AppHandle) -> Result<Option<String>, String> {
+    let dest = resolve_bg_file_path(&app)?;
+    if !dest.exists() {
+        return Ok(None);
+    }
+    let data_url =
+        fs::read_to_string(&dest).map_err(|e| format!("Failed to read saved background: {e}"))?;
+    if data_url.trim().is_empty() {
+        Ok(None)
+    } else {
+        Ok(Some(data_url))
+    }
+}
+
+#[tauri::command]
+pub async fn clear_projector_background_image(app: AppHandle) -> Result<(), String> {
+    let dest = resolve_bg_file_path(&app)?;
+    if dest.exists() {
+        fs::remove_file(&dest).map_err(|e| format!("Failed to remove background image: {e}"))?;
+    }
+    Ok(())
+}
 
 #[tauri::command]
 pub async fn get_available_monitors(app: AppHandle) -> Result<Vec<MonitorInfo>, String> {
@@ -145,7 +234,11 @@ pub async fn close_projector_window(app: AppHandle) -> Result<(), String> {
 }
 
 #[tauri::command]
-pub async fn set_projector_visibility(app: AppHandle, visible: bool) -> Result<(), String> {
+pub async fn set_projector_visibility(
+    app: AppHandle,
+    visible: bool,
+    monitor_index: Option<usize>,
+) -> Result<(), String> {
     if let Some(existing) = app.get_webview_window("projector") {
         if visible {
             let _ = existing.set_fullscreen(true);
@@ -157,7 +250,14 @@ pub async fn set_projector_visibility(app: AppHandle, visible: bool) -> Result<(
                 .hide()
                 .map_err(|e| format!("Failed to hide projector window: {e}"))?;
         }
+    } else if visible {
+        open_projector_window(app.clone(), monitor_index.unwrap_or(1)).await?;
     }
+
+    if let Some(main_win) = app.get_webview_window("main") {
+        let _ = main_win.emit("projector:visibility-changed", visible);
+    }
+
     Ok(())
 }
 

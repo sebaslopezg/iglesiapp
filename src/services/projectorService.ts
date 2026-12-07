@@ -15,6 +15,12 @@ export interface ProjectorStyle {
   background_color: string;
   text_color: string;
   font_family: string;
+  background_image: string | null;
+  bg_blur: number;
+  bg_brightness: number;
+  bg_contrast: number;
+  bg_saturate: number;
+  bg_overlay_opacity: number;
 }
 
 export interface ProjectedVerse {
@@ -41,8 +47,11 @@ export function closeProjectorWindow(): Promise<void> {
   return invoke<void>("close_projector_window");
 }
 
-export function setProjectorVisibility(visible: boolean): Promise<void> {
-  return invoke<void>("set_projector_visibility", { visible });
+export function setProjectorVisibility(
+  visible: boolean,
+  monitorIndex?: number
+): Promise<void> {
+  return invoke<void>("set_projector_visibility", { visible, monitorIndex });
 }
 
 export function updateProjectorState(payload: ProjectorState): Promise<void> {
@@ -51,4 +60,16 @@ export function updateProjectorState(payload: ProjectorState): Promise<void> {
 
 export function fetchProjectorState(): Promise<ProjectorState> {
   return invoke<ProjectorState>("get_projector_state");
+}
+
+export function saveProjectorBackgroundImage(filePath: string): Promise<string> {
+  return invoke<string>("save_projector_background_image", { filePath });
+}
+
+export function loadProjectorBackgroundImage(): Promise<string | null> {
+  return invoke<string | null>("load_projector_background_image");
+}
+
+export function clearProjectorBackgroundImage(): Promise<void> {
+  return invoke<void>("clear_projector_background_image");
 }

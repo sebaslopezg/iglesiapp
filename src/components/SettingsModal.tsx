@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import {
   Check,
   Download,
+  Image,
   Keyboard,
   Monitor,
   Moon,
@@ -9,6 +10,7 @@ import {
   RefreshCw,
   RotateCcw,
   Sun,
+  Trash2,
   X,
 } from "lucide-react";
 import {
@@ -36,6 +38,12 @@ export interface ProjectorConfig {
   textColor: string;
   fontFamily: string;
   projectionMode: ProjectionTriggerMode;
+  autoProjectOnNavigate: boolean;
+  bgBlur: number;
+  bgBrightness: number;
+  bgContrast: number;
+  bgSaturate: number;
+  bgOverlayOpacity: number;
 }
 
 type CapturingShortcutField =
@@ -53,6 +61,9 @@ interface SettingsModalProps {
   onChangePrimaryColor: (color: PrimaryColorId) => void;
   projectorConfig: ProjectorConfig;
   onChangeProjectorConfig: (next: ProjectorConfig) => void;
+  projectorBackgroundImage: string | null;
+  onPickBackgroundImage: () => void;
+  onClearBackgroundImage: () => void;
   shortcutsConfig: ShortcutsConfig;
   onChangeShortcutsConfig: (next: ShortcutsConfig) => void;
   onOpenVersions: () => void;
@@ -68,6 +79,9 @@ export function SettingsModal({
   onChangePrimaryColor,
   projectorConfig,
   onChangeProjectorConfig,
+  projectorBackgroundImage,
+  onPickBackgroundImage,
+  onClearBackgroundImage,
   shortcutsConfig,
   onChangeShortcutsConfig,
   onOpenVersions,
@@ -388,6 +402,45 @@ export function SettingsModal({
                       </span>
                     </button>
                   </div>
+
+                  {projectorConfig.projectionMode === "manual" && (
+                    <div className="mt-2.5 flex items-center justify-between rounded-xl border border-slate-200 bg-white px-3 py-2.5 dark:border-slate-700 dark:bg-slate-900">
+                      <div className="pr-3">
+                        <span className="block text-xs font-semibold text-slate-700 dark:text-slate-200">
+                          Proyectar al cambiar con flechas
+                        </span>
+                        <span className="block text-[11px] text-slate-500 dark:text-slate-400">
+                          Al usar flechas, atajos o apuntador se actualiza sin
+                          dar clic en Mostrar
+                        </span>
+                      </div>
+                      <button
+                        type="button"
+                        role="switch"
+                        aria-checked={projectorConfig.autoProjectOnNavigate}
+                        onClick={() =>
+                          onChangeProjectorConfig({
+                            ...projectorConfig,
+                            autoProjectOnNavigate:
+                              !projectorConfig.autoProjectOnNavigate,
+                          })
+                        }
+                        className={`relative inline-flex h-6 w-11 shrink-0 items-center rounded-full transition-colors ${
+                          projectorConfig.autoProjectOnNavigate
+                            ? "bg-primary-600 dark:bg-primary-500"
+                            : "bg-slate-300 dark:bg-slate-700"
+                        }`}
+                      >
+                        <span
+                          className={`inline-block h-4 w-4 transform rounded-full bg-white transition-transform ${
+                            projectorConfig.autoProjectOnNavigate
+                              ? "translate-x-6"
+                              : "translate-x-1"
+                          }`}
+                        />
+                      </button>
+                    </div>
+                  )}
                 </div>
 
                 <div>
@@ -536,18 +589,197 @@ export function SettingsModal({
                   </div>
                 </div>
 
+                <div>
+                  <span className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+                    Imagen de fondo
+                  </span>
+                  <div className="flex items-center gap-2">
+                    <button
+                      type="button"
+                      onClick={onPickBackgroundImage}
+                      className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-xl border border-slate-300 bg-white px-3 py-2 text-xs font-semibold text-slate-700 transition-colors hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
+                    >
+                      <Image className="h-3.5 w-3.5" />
+                      {projectorBackgroundImage
+                        ? "Cambiar imagen"
+                        : "Elegir imagen de fondo"}
+                    </button>
+                    {projectorBackgroundImage && (
+                      <button
+                        type="button"
+                        onClick={onClearBackgroundImage}
+                        aria-label="Quitar imagen de fondo"
+                        className="inline-flex items-center gap-1 rounded-xl border border-rose-200 bg-rose-50 px-3 py-2 text-xs font-semibold text-rose-700 transition-colors hover:bg-rose-100 dark:border-rose-900/60 dark:bg-rose-950/50 dark:text-rose-300"
+                      >
+                        <Trash2 className="h-3.5 w-3.5" />
+                        Quitar
+                      </button>
+                    )}
+                  </div>
+
+                  {projectorBackgroundImage && (
+                    <div className="mt-3 space-y-2.5 rounded-xl border border-slate-200 bg-white p-3 dark:border-slate-700 dark:bg-slate-900">
+                      <div className="flex items-center justify-between">
+                        <span className="text-xs font-semibold text-slate-700 dark:text-slate-200">
+                          Filtros de imagen
+                        </span>
+                        <button
+                          type="button"
+                          onClick={() =>
+                            onChangeProjectorConfig({
+                              ...projectorConfig,
+                              bgBlur: 0,
+                              bgBrightness: 100,
+                              bgContrast: 100,
+                              bgSaturate: 100,
+                              bgOverlayOpacity: 35,
+                            })
+                          }
+                          className="inline-flex items-center gap-1 text-[11px] font-semibold text-slate-500 hover:text-primary-600 dark:text-slate-400 dark:hover:text-primary-400"
+                        >
+                          <RotateCcw className="h-3 w-3" />
+                          Restablecer
+                        </button>
+                      </div>
+
+                      <label className="block">
+                        <div className="mb-1 flex justify-between text-[11px] font-medium text-slate-600 dark:text-slate-300">
+                          <span>Desenfoque (Blur)</span>
+                          <span>{projectorConfig.bgBlur}px</span>
+                        </div>
+                        <input
+                          type="range"
+                          min={0}
+                          max={24}
+                          step={1}
+                          value={projectorConfig.bgBlur}
+                          onChange={(e) =>
+                            onChangeProjectorConfig({
+                              ...projectorConfig,
+                              bgBlur: Number(e.target.value),
+                            })
+                          }
+                          className="w-full accent-primary-600"
+                        />
+                      </label>
+
+                      <label className="block">
+                        <div className="mb-1 flex justify-between text-[11px] font-medium text-slate-600 dark:text-slate-300">
+                          <span>Brillo</span>
+                          <span>{projectorConfig.bgBrightness}%</span>
+                        </div>
+                        <input
+                          type="range"
+                          min={20}
+                          max={160}
+                          step={5}
+                          value={projectorConfig.bgBrightness}
+                          onChange={(e) =>
+                            onChangeProjectorConfig({
+                              ...projectorConfig,
+                              bgBrightness: Number(e.target.value),
+                            })
+                          }
+                          className="w-full accent-primary-600"
+                        />
+                      </label>
+
+                      <label className="block">
+                        <div className="mb-1 flex justify-between text-[11px] font-medium text-slate-600 dark:text-slate-300">
+                          <span>Contraste</span>
+                          <span>{projectorConfig.bgContrast}%</span>
+                        </div>
+                        <input
+                          type="range"
+                          min={50}
+                          max={160}
+                          step={5}
+                          value={projectorConfig.bgContrast}
+                          onChange={(e) =>
+                            onChangeProjectorConfig({
+                              ...projectorConfig,
+                              bgContrast: Number(e.target.value),
+                            })
+                          }
+                          className="w-full accent-primary-600"
+                        />
+                      </label>
+
+                      <label className="block">
+                        <div className="mb-1 flex justify-between text-[11px] font-medium text-slate-600 dark:text-slate-300">
+                          <span>Saturación</span>
+                          <span>{projectorConfig.bgSaturate}%</span>
+                        </div>
+                        <input
+                          type="range"
+                          min={0}
+                          max={200}
+                          step={5}
+                          value={projectorConfig.bgSaturate}
+                          onChange={(e) =>
+                            onChangeProjectorConfig({
+                              ...projectorConfig,
+                              bgSaturate: Number(e.target.value),
+                            })
+                          }
+                          className="w-full accent-primary-600"
+                        />
+                      </label>
+
+                      <label className="block">
+                        <div className="mb-1 flex justify-between text-[11px] font-medium text-slate-600 dark:text-slate-300">
+                          <span>Oscurecimiento</span>
+                          <span>{projectorConfig.bgOverlayOpacity}%</span>
+                        </div>
+                        <input
+                          type="range"
+                          min={0}
+                          max={85}
+                          step={5}
+                          value={projectorConfig.bgOverlayOpacity}
+                          onChange={(e) =>
+                            onChangeProjectorConfig({
+                              ...projectorConfig,
+                              bgOverlayOpacity: Number(e.target.value),
+                            })
+                          }
+                          className="w-full accent-primary-600"
+                        />
+                      </label>
+                    </div>
+                  )}
+                </div>
+
                 <div
                   style={{
                     backgroundColor: projectorConfig.backgroundColor,
                     color: projectorConfig.textColor,
                     fontFamily: projectorConfig.fontFamily,
                   }}
-                  className="rounded-xl border border-slate-300 px-4 py-5 text-center dark:border-slate-700"
+                  className="relative overflow-hidden rounded-xl border border-slate-300 px-4 py-6 text-center dark:border-slate-700"
                 >
-                  <p className="text-sm font-semibold leading-snug">
+                  {projectorBackgroundImage && (
+                    <>
+                      <img
+                        src={projectorBackgroundImage}
+                        alt=""
+                        style={{
+                          filter: `blur(${projectorConfig.bgBlur}px) brightness(${projectorConfig.bgBrightness}%) contrast(${projectorConfig.bgContrast}%) saturate(${projectorConfig.bgSaturate}%)`,
+                        }}
+                        className="pointer-events-none absolute inset-0 h-full w-full scale-105 object-cover"
+                      />
+                      <div
+                        style={{
+                          backgroundColor: `rgba(0, 0, 0, ${projectorConfig.bgOverlayOpacity / 100})`,
+                        }}
+                        className="pointer-events-none absolute inset-0"
+                      />
+                    </>
+                  )}
+                  <p className="relative z-10 text-sm font-semibold leading-snug">
                     En el principio creó Dios los cielos y la tierra.
                   </p>
-                  <p className="mt-2 text-[11px] font-bold opacity-75">
+                  <p className="relative z-10 mt-2 text-[11px] font-bold opacity-80">
                     Génesis 1:1
                   </p>
                 </div>

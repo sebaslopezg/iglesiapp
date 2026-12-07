@@ -1,6 +1,8 @@
 import { useCallback, useEffect, useState } from "react";
+import { listen } from "@tauri-apps/api/event";
+import { open } from "@tauri-apps/plugin-dialog";
 import { BookOpen, Eye, EyeOff, MonitorUp, Music, Settings } from "lucide-react";
-import { BibleViewer } from "./components/BibleViewer";
+import { BibleViewer, VerseSelectionSource } from "./components/BibleViewer";
 import { HymnalView } from "./components/HymnalView";
 import {
   ProjectorConfig,
@@ -11,9 +13,13 @@ import { VersionManagerModal } from "./components/VersionManagerModal";
 import { PROJECTOR_FONT_OPTIONS } from "./constants/projector";
 import { PrimaryColorId } from "./constants/themes";
 import {
+  clearProjectorBackgroundImage,
   closeProjectorWindow,
+  loadProjectorBackgroundImage,
   openProjectorWindow,
   ProjectedVerse,
+  ProjectorStyle,
+  saveProjectorBackgroundImage,
   setProjectorVisibility,
   updateProjectorState,
 } from "./services/projectorService";
@@ -35,6 +41,12 @@ const DEFAULT_PROJECTOR_CONFIG: ProjectorConfig = {
   textColor: "#ffffff",
   fontFamily: PROJECTOR_FONT_OPTIONS[0].cssFamily,
   projectionMode: "click",
+  autoProjectOnNavigate: true,
+  bgBlur: 0,
+  bgBrightness: 100,
+  bgContrast: 100,
+  bgSaturate: 100,
+  bgOverlayOpacity: 35,
 };
 
 export function App() {
@@ -63,6 +75,9 @@ export function App() {
       return DEFAULT_PROJECTOR_CONFIG;
     }
   );
+  const [projectorBackgroundImage, setProjectorBackgroundImage] = useState<
+    string | null
+  >(null);
 
   const [shortcutsConfig, setShortcutsConfig] = useState<ShortcutsConfig>(
     () => {
@@ -93,6 +108,38 @@ export function App() {
 
   const anyModalOpen =
     isSettingsModalOpen || isVersionModalOpen || isUpdateModalOpen;
+
+  const buildProjectorStyle = useCallback((): ProjectorStyle => {
+    return {
+      background_color: projectorConfig.backgroundColor,
+      text_color: projectorConfig.textColor,
+      font_family: projectorConfig.fontFamily,
+      background_image: projectorBackgroundImage,
+      bg_blur: projectorConfig.bgBlur,
+      bg_brightness: projectorConfig.bgBrightness,
+      bg_contrast: projectorConfig.bgContrast,
+      bg_saturate: projectorConfig.bgSaturate,
+      bg_overlay_opacity: projectorConfig.bgOverlayOpacity,
+    };
+  }, [projectorConfig, projectorBackgroundImage]);
+
+  useEffect(() => {
+    loadProjectorBackgroundImage()
+      .then((img) => setProjectorBackgroundImage(img))
+      .catch(() => {});
+  }, []);
+
+  useEffect(() => {
+    let unlisten: (() => void) | undefined;
+    listen<boolean>("projector:visibility-changed", (event) => {
+      setIsProjectorHidden(!event.payload);
+    }).then((fn) => {
+      unlisten = fn;
+    });
+    return () => {
+      unlisten?.();
+    };
+  }, []);
 
   useEffect(() => {
     const root = document.documentElement;
@@ -135,11 +182,7 @@ export function App() {
   useEffect(() => {
     const payload = {
       verse: projectedVerse,
-      style: {
-        background_color: projectorConfig.backgroundColor,
-        text_color: projectorConfig.textColor,
-        font_family: projectorConfig.fontFamily,
-      },
+      style: buildProjectorStyle(),
       is_blanked: false,
     };
 
@@ -155,47 +198,92 @@ export function App() {
   }, [projectorConfig.enabled, projectorConfig.monitorIndex]);
 
   useEffect(() => {
-    if (!projectorConfig.enabled) return;
-    setProjectorVisibility(!isProjectorHidden).catch(() => {});
-  }, [isProjectorHidden, projectorConfig.enabled]);
-
-  useEffect(() => {
     updateProjectorState({
       verse: projectedVerse,
-      style: {
-        background_color: projectorConfig.backgroundColor,
-        text_color: projectorConfig.textColor,
-        font_family: projectorConfig.fontFamily,
-      },
+      style: buildProjectorStyle(),
       is_blanked: false,
     }).catch(() => {});
-  }, [
-    projectedVerse,
-    projectorConfig.backgroundColor,
-    projectorConfig.textColor,
-    projectorConfig.fontFamily,
-    projectorConfig.enabled,
-  ]);
+  }, [projectedVerse, buildProjectorStyle, projectorConfig.enabled]);
+
+  async function handleToggleProjectorVisibility() {
+    if (!projectorConfig.enabled) return;
+    const nextVisible = isProjectorHidden;
+    setIsProjectorHidden(!nextVisible);
+    try {
+      await setProjectorVisibility(nextVisible, projectorConfig.monitorIndex);
+    } catch {
+      // Ignore visibility toggle errors
+    }
+  }
+
+  async function handlePickBackgroundImage() {
+    const selected = await open({
+      multiple: false,
+      filters: [
+        { name: "Imágenes", extensions: ["png", "jpg", "jpeg", "webp"] },
+      ],
+    });
+    if (typeof selected === "string") {
+      try {
+        const dataUrl = await saveProjectorBackgroundImage(selected);
+        setProjectorBackgroundImage(dataUrl);
+      } catch {
+        // Ignore read/save errors
+      }
+    }
+  }
+
+  async function handleClearBackgroundImage() {
+    try {
+      await clearProjectorBackgroundImage();
+    } catch {
+      // Ignore delete errors
+    }
+    setProjectorBackgroundImage(null);
+  }
 
   const handleShowSelectedVerse = useCallback(() => {
     if (!selectedVerse) return;
     setProjectedVerse(selectedVerse);
-    if (isProjectorHidden) {
+    if (isProjectorHidden && projectorConfig.enabled) {
       setIsProjectorHidden(false);
+      setProjectorVisibility(true, projectorConfig.monitorIndex).catch(
+        () => {}
+      );
     }
-  }, [selectedVerse, isProjectorHidden]);
+  }, [
+    selectedVerse,
+    isProjectorHidden,
+    projectorConfig.enabled,
+    projectorConfig.monitorIndex,
+  ]);
 
   const handleSelectVerse = useCallback(
-    (verse: ProjectedVerse) => {
+    (verse: ProjectedVerse, source: VerseSelectionSource) => {
       setSelectedVerse(verse);
-      if (projectorConfig.projectionMode === "click") {
+      const shouldAutoProject =
+        projectorConfig.projectionMode === "click" ||
+        (projectorConfig.projectionMode === "manual" &&
+          projectorConfig.autoProjectOnNavigate &&
+          source === "navigate");
+
+      if (shouldAutoProject) {
         setProjectedVerse(verse);
-        if (isProjectorHidden) {
+        if (isProjectorHidden && projectorConfig.enabled) {
           setIsProjectorHidden(false);
+          setProjectorVisibility(true, projectorConfig.monitorIndex).catch(
+            () => {}
+          );
         }
       }
     },
-    [projectorConfig.projectionMode, isProjectorHidden]
+    [
+      projectorConfig.projectionMode,
+      projectorConfig.autoProjectOnNavigate,
+      projectorConfig.enabled,
+      projectorConfig.monitorIndex,
+      isProjectorHidden,
+    ]
   );
 
   useEffect(() => {
@@ -264,7 +352,7 @@ export function App() {
           {projectorConfig.enabled && (
             <button
               type="button"
-              onClick={() => setIsProjectorHidden((prev) => !prev)}
+              onClick={handleToggleProjectorVisibility}
               className={`inline-flex items-center gap-1.5 rounded-xl border px-3 py-1.5 text-xs font-semibold transition-colors ${
                 isProjectorHidden
                   ? "border-amber-300 bg-amber-50 text-amber-800 hover:bg-amber-100 dark:border-amber-800 dark:bg-amber-950/60 dark:text-amber-300"
@@ -319,6 +407,9 @@ export function App() {
         onChangePrimaryColor={setPrimaryColor}
         projectorConfig={projectorConfig}
         onChangeProjectorConfig={setProjectorConfig}
+        projectorBackgroundImage={projectorBackgroundImage}
+        onPickBackgroundImage={handlePickBackgroundImage}
+        onClearBackgroundImage={handleClearBackgroundImage}
         shortcutsConfig={shortcutsConfig}
         onChangeShortcutsConfig={setShortcutsConfig}
         onOpenVersions={() => setIsVersionModalOpen(true)}
