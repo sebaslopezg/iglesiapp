@@ -184,6 +184,16 @@ fn delete_bible_version(app: AppHandle, version_id: String) -> Result<(), String
     bible_db::delete_version(&conn, &version_id)
 }
 
+#[tauri::command]
+fn write_text_file(file_path: String, content: String) -> Result<(), String> {
+    fs::write(&file_path, content).map_err(|e| format!("Failed to write file: {e}"))
+}
+
+#[tauri::command]
+fn read_text_file(file_path: String) -> Result<String, String> {
+    fs::read_to_string(&file_path).map_err(|e| format!("Failed to read file: {e}"))
+}
+
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
 pub fn run() {
     tauri::Builder::default()
@@ -211,6 +221,8 @@ pub fn run() {
             download_bible_version,
             import_bible_json,
             delete_bible_version,
+            write_text_file,
+            read_text_file,
             projector::get_available_monitors,
             projector::open_projector_window,
             projector::close_projector_window,
@@ -218,6 +230,7 @@ pub fn run() {
             projector::update_projector_state,
             projector::get_projector_state,
             projector::save_projector_background_image,
+            projector::save_projector_background_data_url,
             projector::load_projector_background_image,
             projector::clear_projector_background_image
         ])

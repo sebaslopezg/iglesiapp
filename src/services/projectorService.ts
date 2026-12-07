@@ -66,10 +66,22 @@ export function saveProjectorBackgroundImage(filePath: string): Promise<string> 
   return invoke<string>("save_projector_background_image", { filePath });
 }
 
+export function saveProjectorBackgroundDataUrl(dataUrl: string): Promise<void> {
+  return invoke<void>("save_projector_background_data_url", { dataUrl });
+}
+
 export function loadProjectorBackgroundImage(): Promise<string | null> {
   return invoke<string | null>("load_projector_background_image");
 }
 
 export function clearProjectorBackgroundImage(): Promise<void> {
   return invoke<void>("clear_projector_background_image");
+}
+
+export function writeTextFile(filePath: string, content: string): Promise<void> {
+  return invoke<void>("write_text_file", { filePath, content });
+}
+
+export function readTextFile(filePath: string): Promise<string> {
+  return invoke<string>("read_text_file", { filePath });
 }

@@ -16,82 +16,121 @@
 }
 
 :root,
-[data-primary="indigo"] {
-  --primary-50: #eef2ff;
-  --primary-100: #e0e7ff;
-  --primary-200: #c7d2fe;
-  --primary-300: #a5b4fc;
-  --primary-400: #818cf8;
-  --primary-500: #6366f1;
-  --primary-600: #4f46e5;
-  --primary-700: #4338ca;
-  --primary-900: #312e81;
-  --primary-950: #1e1b4b;
+[data-primary="denim"] {
+  --primary-50: #f0f5fa;
+  --primary-100: #dce7f3;
+  --primary-200: #b9cfe7;
+  --primary-300: #8cb1d8;
+  --primary-400: #5c8ec4;
+  --primary-500: #3d6ea3;
+  --primary-600: #2f557f;
+  --primary-700: #254467;
+  --primary-900: #182d46;
+  --primary-950: #0f1d2e;
 }
 
-[data-primary="sky"] {
-  --primary-50: #f0f9ff;
-  --primary-100: #e0f2fe;
-  --primary-200: #bae6fd;
-  --primary-300: #7dd3fc;
-  --primary-400: #38bdf8;
-  --primary-500: #0ea5e9;
-  --primary-600: #0284c7;
-  --primary-700: #0369a1;
-  --primary-900: #0c4a6e;
-  --primary-950: #082f49;
+[data-primary="emperor"] {
+  --primary-50: #f5f0fb;
+  --primary-100: #e8dbf7;
+  --primary-200: #d0b7ee;
+  --primary-300: #b18ae0;
+  --primary-400: #8f5dc9;
+  --primary-500: #6b38a8;
+  --primary-600: #4b207f;
+  --primary-700: #3c1867;
+  --primary-900: #270f45;
+  --primary-950: #19082e;
 }
 
-[data-primary="emerald"] {
-  --primary-50: #ecfdf5;
-  --primary-100: #d1fae5;
-  --primary-200: #a7f3d0;
-  --primary-300: #6ee7b7;
-  --primary-400: #34d399;
-  --primary-500: #10b981;
-  --primary-600: #059669;
-  --primary-700: #047857;
-  --primary-900: #064e3b;
-  --primary-950: #022c22;
+[data-primary="ming"] {
+  --primary-50: #eff8fa;
+  --primary-100: #d7eef2;
+  --primary-200: #b2dde5;
+  --primary-300: #82c4d1;
+  --primary-400: #5aa8b8;
+  --primary-500: #4894a3;
+  --primary-600: #3e8391;
+  --primary-700: #316a76;
+  --primary-900: #1e444c;
+  --primary-950: #122a30;
 }
 
-[data-primary="violet"] {
-  --primary-50: #f5f3ff;
-  --primary-100: #ede9fe;
-  --primary-200: #ddd6fe;
-  --primary-300: #c4b5fd;
-  --primary-400: #a78bfa;
-  --primary-500: #8b5cf6;
-  --primary-600: #7c3aed;
-  --primary-700: #6d28d9;
-  --primary-900: #4c1d95;
-  --primary-950: #2e1065;
+[data-primary="earth"] {
+  --primary-50: #f9f3f0;
+  --primary-100: #efe1da;
+  --primary-200: #dec3b6;
+  --primary-300: #c79e8b;
+  --primary-400: #a8755d;
+  --primary-500: #80523d;
+  --primary-600: #5e3929;
+  --primary-700: #4b2d20;
+  --primary-900: #311d15;
+  --primary-950: #1f120c;
 }
 
-[data-primary="rose"] {
-  --primary-50: #fff1f2;
-  --primary-100: #ffe4e6;
-  --primary-200: #fecdd3;
-  --primary-300: #fda4af;
-  --primary-400: #fb7185;
-  --primary-500: #f43f5e;
-  --primary-600: #e11d48;
-  --primary-700: #be123c;
-  --primary-900: #881337;
-  --primary-950: #4c0519;
+[data-primary="campfire"] {
+  --primary-50: #fff4ed;
+  --primary-100: #ffe6d5;
+  --primary-200: #fec8a9;
+  --primary-300: #fda272;
+  --primary-400: #f57e3e;
+  --primary-500: #ec6d28;
+  --primary-600: #e36520;
+  --primary-700: #bd5016;
+  --primary-900: #7a330e;
+  --primary-950: #471c06;
 }
 
-[data-primary="amber"] {
-  --primary-50: #fffbeb;
-  --primary-100: #fef3c7;
-  --primary-200: #fde68a;
-  --primary-300: #fcd34d;
-  --primary-400: #fbbf24;
-  --primary-500: #f59e0b;
-  --primary-600: #d97706;
-  --primary-700: #b45309;
-  --primary-900: #78350f;
-  --primary-950: #451a03;
+[data-primary="grapevine"] {
+  --primary-50: #fbf1f5;
+  --primary-100: #f5dde7;
+  --primary-200: #e9bbcf;
+  --primary-300: #d68fae;
+  --primary-400: #ba5f86;
+  --primary-500: #9d3c65;
+  --primary-600: #7f264a;
+  --primary-700: #661d3b;
+  --primary-900: #441227;
+  --primary-950: #2b0a18;
+}
+
+[data-primary="tree-frog"] {
+  --primary-50: #f2f9ee;
+  --primary-100: #e0f1d7;
+  --primary-200: #c1e3b0;
+  --primary-300: #97ce7d;
+  --primary-400: #6db54d;
+  --primary-500: #54a131;
+  --primary-600: #448d21;
+  --primary-700: #357119;
+  --primary-900: #21490f;
+  --primary-950: #122b07;
+}
+
+[data-primary="warm"] {
+  --primary-50: #fff9eb;
+  --primary-100: #ffefc7;
+  --primary-200: #ffde8a;
+  --primary-300: #ffc64d;
+  --primary-400: #ffb438;
+  --primary-500: #ffa92d;
+  --primary-600: #d9820b;
+  --primary-700: #b36606;
+  --primary-900: #734005;
+  --primary-950: #452402;
+}
+
+[data-primary="cool"] {
+  --primary-50: #f3f7f2;
+  --primary-100: #e1ece0;
+  --primary-200: #c4d9c2;
+  --primary-300: #9dbe9a;
+  --primary-400: #75a071;
+  --primary-500: #5c8858;
+  --primary-600: #4d7549;
+  --primary-700: #3d5e3a;
+  --primary-900: #273e25;
+  --primary-950: #162515;
 }
 
 @layer base {

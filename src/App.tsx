@@ -1,17 +1,21 @@
 import { useCallback, useEffect, useState } from "react";
 import { listen } from "@tauri-apps/api/event";
-import { open } from "@tauri-apps/plugin-dialog";
+import { open, save } from "@tauri-apps/plugin-dialog";
 import { BookOpen, Eye, EyeOff, MonitorUp, Music, Settings } from "lucide-react";
 import { BibleViewer, VerseSelectionSource } from "./components/BibleViewer";
 import { HymnalView } from "./components/HymnalView";
 import {
   ProjectorConfig,
-  SettingsModal,
-} from "./components/SettingsModal";
+  SettingsPage,
+} from "./components/SettingsPage";
 import { UpdateModal } from "./components/UpdateModal";
 import { VersionManagerModal } from "./components/VersionManagerModal";
 import { PROJECTOR_FONT_OPTIONS } from "./constants/projector";
-import { PrimaryColorId } from "./constants/themes";
+import {
+  DEFAULT_PRIMARY_COLOR,
+  isValidPrimaryColor,
+  PrimaryColorId,
+} from "./constants/themes";
 import {
   clearProjectorBackgroundImage,
   closeProjectorWindow,
@@ -19,9 +23,12 @@ import {
   openProjectorWindow,
   ProjectedVerse,
   ProjectorStyle,
+  readTextFile,
+  saveProjectorBackgroundDataUrl,
   saveProjectorBackgroundImage,
   setProjectorVisibility,
   updateProjectorState,
+  writeTextFile,
 } from "./services/projectorService";
 import {
   DEFAULT_SHORTCUTS_CONFIG,
@@ -29,7 +36,17 @@ import {
   ShortcutsConfig,
 } from "./utils/shortcuts";
 
-type ActiveTab = "bible" | "hymnal";
+type MainTab = "bible" | "hymnal";
+type ActiveView = MainTab | "settings";
+
+interface ExportedConfigPayload {
+  schemaVersion: number;
+  isDarkMode: boolean;
+  primaryColor: PrimaryColorId;
+  projectorConfig: Omit<ProjectorConfig, "enabled">;
+  shortcutsConfig: ShortcutsConfig;
+  projectorBackgroundImage: string | null;
+}
 
 const PROJECTOR_CONFIG_KEY = "projector_config";
 const SHORTCUTS_CONFIG_KEY = "shortcuts_config";
@@ -50,12 +67,14 @@ const DEFAULT_PROJECTOR_CONFIG: ProjectorConfig = {
 };
 
 export function App() {
-  const [activeTab, setActiveTab] = useState<ActiveTab>("bible");
+  const [activeView, setActiveView] = useState<ActiveView>("bible");
+  const [lastMainTab, setLastMainTab] = useState<MainTab>("bible");
   const [isDarkMode, setIsDarkMode] = useState<boolean>(() => {
     return localStorage.getItem("theme") === "dark";
   });
   const [primaryColor, setPrimaryColor] = useState<PrimaryColorId>(() => {
-    return (localStorage.getItem("primaryColor") as PrimaryColorId) || "indigo";
+    const saved = localStorage.getItem("primaryColor");
+    return isValidPrimaryColor(saved) ? saved : DEFAULT_PRIMARY_COLOR;
   });
 
   const [projectorConfig, setProjectorConfig] = useState<ProjectorConfig>(
@@ -101,13 +120,12 @@ export function App() {
   );
   const [isProjectorHidden, setIsProjectorHidden] = useState(false);
 
-  const [isSettingsModalOpen, setIsSettingsModalOpen] = useState(false);
   const [isVersionModalOpen, setIsVersionModalOpen] = useState(false);
   const [isUpdateModalOpen, setIsUpdateModalOpen] = useState(false);
   const [versionsRefreshKey, setVersionsRefreshKey] = useState(0);
 
-  const anyModalOpen =
-    isSettingsModalOpen || isVersionModalOpen || isUpdateModalOpen;
+  const anyModalOpen = isVersionModalOpen || isUpdateModalOpen;
+  const shortcutsDisabled = anyModalOpen || activeView === "settings";
 
   const buildProjectorStyle = useCallback((): ProjectorStyle => {
     return {
@@ -205,6 +223,19 @@ export function App() {
     }).catch(() => {});
   }, [projectedVerse, buildProjectorStyle, projectorConfig.enabled]);
 
+  function handleSelectMainTab(tab: MainTab) {
+    setLastMainTab(tab);
+    setActiveView(tab);
+  }
+
+  function handleToggleSettingsPage() {
+    if (activeView === "settings") {
+      setActiveView(lastMainTab);
+    } else {
+      setActiveView("settings");
+    }
+  }
+
   async function handleToggleProjectorVisibility() {
     if (!projectorConfig.enabled) return;
     const nextVisible = isProjectorHidden;
@@ -240,6 +271,70 @@ export function App() {
       // Ignore delete errors
     }
     setProjectorBackgroundImage(null);
+  }
+
+  async function handleExportConfig(): Promise<string | null> {
+    const targetPath = await save({
+      defaultPath: "iglesiapp-config.json",
+      filters: [{ name: "JSON", extensions: ["json"] }],
+    });
+    if (!targetPath) return null;
+
+    const { enabled: _ignored, ...portableProjector } = projectorConfig;
+    const payload: ExportedConfigPayload = {
+      schemaVersion: 1,
+      isDarkMode,
+      primaryColor,
+      projectorConfig: portableProjector,
+      shortcutsConfig,
+      projectorBackgroundImage,
+    };
+
+    await writeTextFile(targetPath, JSON.stringify(payload, null, 2));
+    return "Configuración exportada correctamente.";
+  }
+
+  async function handleImportConfig(): Promise<string | null> {
+    const selected = await open({
+      multiple: false,
+      filters: [{ name: "JSON", extensions: ["json"] }],
+    });
+    if (typeof selected !== "string") return null;
+
+    const raw = await readTextFile(selected);
+    const parsed = JSON.parse(raw) as Partial<ExportedConfigPayload>;
+
+    if (typeof parsed.isDarkMode === "boolean") {
+      setIsDarkMode(parsed.isDarkMode);
+    }
+    if (
+      typeof parsed.primaryColor === "string" &&
+      isValidPrimaryColor(parsed.primaryColor)
+    ) {
+      setPrimaryColor(parsed.primaryColor);
+    }
+    if (parsed.projectorConfig && typeof parsed.projectorConfig === "object") {
+      setProjectorConfig((prev) => ({
+        ...DEFAULT_PROJECTOR_CONFIG,
+        ...parsed.projectorConfig,
+        enabled: prev.enabled,
+      }));
+    }
+    if (parsed.shortcutsConfig && typeof parsed.shortcutsConfig === "object") {
+      setShortcutsConfig({
+        ...DEFAULT_SHORTCUTS_CONFIG,
+        ...parsed.shortcutsConfig,
+      });
+    }
+    if (parsed.projectorBackgroundImage) {
+      await saveProjectorBackgroundDataUrl(parsed.projectorBackgroundImage);
+      setProjectorBackgroundImage(parsed.projectorBackgroundImage);
+    } else if (parsed.projectorBackgroundImage === null) {
+      await clearProjectorBackgroundImage();
+      setProjectorBackgroundImage(null);
+    }
+
+    return "Configuración importada y aplicada correctamente.";
   }
 
   const handleShowSelectedVerse = useCallback(() => {
@@ -287,20 +382,35 @@ export function App() {
   );
 
   useEffect(() => {
-    if (anyModalOpen || !projectorConfig.enabled) return;
+    if (!projectorConfig.enabled) return;
 
-    function handleShowShortcut(event: KeyboardEvent) {
-      if (matchesShortcut(event, shortcutsConfig.showVerseShortcut)) {
+    function handleMainWindowKeyDown(event: KeyboardEvent) {
+      if (event.key === "Escape" && !anyModalOpen && !isProjectorHidden) {
+        event.preventDefault();
+        setIsProjectorHidden(true);
+        setProjectorVisibility(false, projectorConfig.monitorIndex).catch(
+          () => {}
+        );
+        return;
+      }
+
+      if (
+        !shortcutsDisabled &&
+        matchesShortcut(event, shortcutsConfig.showVerseShortcut)
+      ) {
         event.preventDefault();
         handleShowSelectedVerse();
       }
     }
 
-    window.addEventListener("keydown", handleShowShortcut);
-    return () => window.removeEventListener("keydown", handleShowShortcut);
+    window.addEventListener("keydown", handleMainWindowKeyDown);
+    return () => window.removeEventListener("keydown", handleMainWindowKeyDown);
   }, [
     anyModalOpen,
+    shortcutsDisabled,
     projectorConfig.enabled,
+    projectorConfig.monitorIndex,
+    isProjectorHidden,
     shortcutsConfig.showVerseShortcut,
     handleShowSelectedVerse,
   ]);
@@ -311,9 +421,9 @@ export function App() {
         <div className="inline-flex items-center rounded-xl border border-slate-200 bg-slate-100 p-1 dark:border-slate-800 dark:bg-slate-950">
           <button
             type="button"
-            onClick={() => setActiveTab("bible")}
+            onClick={() => handleSelectMainTab("bible")}
             className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold transition-colors ${
-              activeTab === "bible"
+              activeView === "bible"
                 ? "bg-primary-600 text-white shadow-xs dark:bg-primary-500"
                 : "text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-slate-100"
             }`}
@@ -323,9 +433,9 @@ export function App() {
           </button>
           <button
             type="button"
-            onClick={() => setActiveTab("hymnal")}
+            onClick={() => handleSelectMainTab("hymnal")}
             className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold transition-colors ${
-              activeTab === "hymnal"
+              activeView === "hymnal"
                 ? "bg-primary-600 text-white shadow-xs dark:bg-primary-500"
                 : "text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-slate-100"
             }`}
@@ -375,9 +485,13 @@ export function App() {
 
           <button
             type="button"
-            onClick={() => setIsSettingsModalOpen(true)}
+            onClick={handleToggleSettingsPage}
             aria-label="Configuración"
-            className="inline-flex items-center justify-center rounded-xl border border-slate-200 bg-slate-50 p-2 text-slate-700 transition-colors hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200 dark:hover:bg-slate-800"
+            className={`inline-flex items-center justify-center rounded-xl border p-2 transition-colors ${
+              activeView === "settings"
+                ? "border-primary-600 bg-primary-600 text-white dark:border-primary-500 dark:bg-primary-500"
+                : "border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200 dark:hover:bg-slate-800"
+            }`}
           >
             <Settings className="h-4 w-4" />
           </button>
@@ -385,36 +499,37 @@ export function App() {
       </header>
 
       <div className="flex-1 overflow-hidden">
-        {activeTab === "bible" ? (
+        {activeView === "bible" && (
           <BibleViewer
             versionsRefreshKey={versionsRefreshKey}
             onOpenVersionManager={() => setIsVersionModalOpen(true)}
             onSelectVerse={handleSelectVerse}
             shortcutsConfig={shortcutsConfig}
-            shortcutsDisabled={anyModalOpen}
+            shortcutsDisabled={shortcutsDisabled}
           />
-        ) : (
-          <HymnalView />
+        )}
+        {activeView === "hymnal" && <HymnalView />}
+        {activeView === "settings" && (
+          <SettingsPage
+            onBack={() => setActiveView(lastMainTab)}
+            isDarkMode={isDarkMode}
+            onToggleDarkMode={() => setIsDarkMode((prev) => !prev)}
+            primaryColor={primaryColor}
+            onChangePrimaryColor={setPrimaryColor}
+            projectorConfig={projectorConfig}
+            onChangeProjectorConfig={setProjectorConfig}
+            projectorBackgroundImage={projectorBackgroundImage}
+            onPickBackgroundImage={handlePickBackgroundImage}
+            onClearBackgroundImage={handleClearBackgroundImage}
+            shortcutsConfig={shortcutsConfig}
+            onChangeShortcutsConfig={setShortcutsConfig}
+            onOpenVersions={() => setIsVersionModalOpen(true)}
+            onOpenUpdates={() => setIsUpdateModalOpen(true)}
+            onExportConfig={handleExportConfig}
+            onImportConfig={handleImportConfig}
+          />
         )}
       </div>
-
-      <SettingsModal
-        isOpen={isSettingsModalOpen}
-        onClose={() => setIsSettingsModalOpen(false)}
-        isDarkMode={isDarkMode}
-        onToggleDarkMode={() => setIsDarkMode((prev) => !prev)}
-        primaryColor={primaryColor}
-        onChangePrimaryColor={setPrimaryColor}
-        projectorConfig={projectorConfig}
-        onChangeProjectorConfig={setProjectorConfig}
-        projectorBackgroundImage={projectorBackgroundImage}
-        onPickBackgroundImage={handlePickBackgroundImage}
-        onClearBackgroundImage={handleClearBackgroundImage}
-        shortcutsConfig={shortcutsConfig}
-        onChangeShortcutsConfig={setShortcutsConfig}
-        onOpenVersions={() => setIsVersionModalOpen(true)}
-        onOpenUpdates={() => setIsUpdateModalOpen(true)}
-      />
 
       <VersionManagerModal
         isOpen={isVersionModalOpen}

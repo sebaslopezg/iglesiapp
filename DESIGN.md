@@ -10,7 +10,7 @@
   - Controls & Labels: `text-sm font-medium`
 
 ## Color Palette & Theme
-The application supports **Light Mode** and **Dark Mode** via Tailwind's `dark` class strategy, plus selectable **Primary Accent Colors** (`indigo`, `sky`, `emerald`, `violet`, `rose`, `amber`) via `data-primary` CSS custom properties (`primary-*` tokens), all persisted in `localStorage`.
+The application supports **Light Mode** and **Dark Mode** via Tailwind's `dark` class strategy, plus selectable **Primary Accent Colors** based on Adventist Identity guidelines (`emperor`, `denim`, `ming`, `earth`, `campfire`, `grapevine`, `tree-frog`, `warm`, `cool`) via `data-primary` CSS custom properties (`primary-*` tokens), all persisted in `localStorage`.
 
 ### Light Mode
 - Background canvas: `bg-slate-50`

@@ -131,6 +131,16 @@ pub async fn load_projector_background_image(app: AppHandle) -> Result<Option<St
 }
 
 #[tauri::command]
+pub async fn save_projector_background_data_url(
+    app: AppHandle,
+    data_url: String,
+) -> Result<(), String> {
+    let dest = resolve_bg_file_path(&app)?;
+    fs::write(&dest, &data_url).map_err(|e| format!("Failed to save background image: {e}"))?;
+    Ok(())
+}
+
+#[tauri::command]
 pub async fn clear_projector_background_image(app: AppHandle) -> Result<(), String> {
     let dest = resolve_bg_file_path(&app)?;
     if dest.exists() {
