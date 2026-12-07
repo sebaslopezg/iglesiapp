@@ -1,14 +1,163 @@
-// Learn more about Tauri commands at https://tauri.app/develop/calling-rust/
+mod bible_db;
+mod books;
+
+use bible_db::{CatalogEntry, VerseRow, VersionInfo};
+use books::BookMeta;
+use std::fs;
+use std::path::PathBuf;
+use tauri::{AppHandle, Manager};
+
+fn resolve_db_path(app: &AppHandle) -> Result<PathBuf, String> {
+    let app_data_dir = app
+        .path()
+        .app_data_dir()
+        .map_err(|e| format!("Failed to resolve app data directory: {e}"))?;
+    Ok(app_data_dir.join("iglesiapp_bibles.sqlite"))
+}
+
 #[tauri::command]
-fn greet(name: &str) -> String {
-    format!("Hello, {}! You've been greeted from Rust!", name)
+fn get_bible_books() -> Vec<BookMeta> {
+    books::get_all_books()
+}
+
+#[tauri::command]
+fn get_bible_catalog(app: AppHandle) -> Result<Vec<CatalogEntry>, String> {
+    let db_path = resolve_db_path(&app)?;
+    let conn = bible_db::open_db(&db_path)?;
+    bible_db::get_catalog(&conn)
+}
+
+#[tauri::command]
+fn get_installed_versions(app: AppHandle) -> Result<Vec<VersionInfo>, String> {
+    let db_path = resolve_db_path(&app)?;
+    let conn = bible_db::open_db(&db_path)?;
+    bible_db::get_installed_versions(&conn)
+}
+
+#[tauri::command]
+fn get_chapters_for_book(
+    app: AppHandle,
+    version_id: String,
+    book: i32,
+) -> Result<Vec<i32>, String> {
+    let db_path = resolve_db_path(&app)?;
+    let conn = bible_db::open_db(&db_path)?;
+    bible_db::get_chapters_for_book(&conn, &version_id, book)
+}
+
+#[tauri::command]
+fn get_chapter_verses(
+    app: AppHandle,
+    version_id: String,
+    book: i32,
+    chapter: i32,
+) -> Result<Vec<VerseRow>, String> {
+    let db_path = resolve_db_path(&app)?;
+    let conn = bible_db::open_db(&db_path)?;
+    bible_db::get_chapter_verses(&conn, &version_id, book, chapter)
+}
+
+#[tauri::command]
+fn search_bible_text(
+    app: AppHandle,
+    version_id: String,
+    query: String,
+    limit: Option<i64>,
+) -> Result<Vec<VerseRow>, String> {
+    let db_path = resolve_db_path(&app)?;
+    let conn = bible_db::open_db(&db_path)?;
+    bible_db::search_verses(&conn, &version_id, &query, limit.unwrap_or(50))
+}
+
+#[tauri::command]
+async fn download_bible_version(
+    app: AppHandle,
+    version_id: String,
+) -> Result<VersionInfo, String> {
+    let (name, language, url) = bible_db::find_builtin_version(&version_id)
+        .ok_or_else(|| format!("Unknown Bible version: {version_id}"))?;
+
+    let response = reqwest::get(url)
+        .await
+        .map_err(|e| format!("Network error downloading {version_id}: {e}"))?;
+
+    if !response.status().is_success() {
+        return Err(format!(
+            "Failed to download {version_id} (HTTP {})",
+            response.status()
+        ));
+    }
+
+    let body = response
+        .text()
+        .await
+        .map_err(|e| format!("Failed to read response body: {e}"))?;
+
+    let verses = bible_db::parse_verses_from_json(&body)?;
+    if verses.is_empty() {
+        return Err(format!("Downloaded file for {version_id} contained no verses."));
+    }
+
+    let db_path = resolve_db_path(&app)?;
+    let mut conn = bible_db::open_db(&db_path)?;
+    bible_db::store_version(&mut conn, &version_id, name, language, url, &verses)
+}
+
+#[tauri::command]
+fn import_bible_json(
+    app: AppHandle,
+    file_path: String,
+    version_id: String,
+    version_name: String,
+    language: String,
+) -> Result<VersionInfo, String> {
+    let cleaned_id = version_id.trim().to_uppercase();
+    let cleaned_name = version_name.trim();
+    if cleaned_id.is_empty() || cleaned_name.is_empty() {
+        return Err("Version ID and name are required.".to_string());
+    }
+
+    let raw_json =
+        fs::read_to_string(&file_path).map_err(|e| format!("Failed to read file: {e}"))?;
+    let verses = bible_db::parse_verses_from_json(&raw_json)?;
+
+    let db_path = resolve_db_path(&app)?;
+    let mut conn = bible_db::open_db(&db_path)?;
+    bible_db::store_version(
+        &mut conn,
+        &cleaned_id,
+        cleaned_name,
+        language.trim(),
+        "local",
+        &verses,
+    )
+}
+
+#[tauri::command]
+fn delete_bible_version(app: AppHandle, version_id: String) -> Result<(), String> {
+    let db_path = resolve_db_path(&app)?;
+    let conn = bible_db::open_db(&db_path)?;
+    bible_db::delete_version(&conn, &version_id)
 }
 
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
 pub fn run() {
     tauri::Builder::default()
         .plugin(tauri_plugin_opener::init())
-        .invoke_handler(tauri::generate_handler![greet])
+        .plugin(tauri_plugin_dialog::init())
+        .plugin(tauri_plugin_process::init())
+        .plugin(tauri_plugin_updater::Builder::new().build())
+        .invoke_handler(tauri::generate_handler![
+            get_bible_books,
+            get_bible_catalog,
+            get_installed_versions,
+            get_chapters_for_book,
+            get_chapter_verses,
+            search_bible_text,
+            download_bible_version,
+            import_bible_json,
+            delete_bible_version
+        ])
         .run(tauri::generate_context!())
         .expect("error while running tauri application");
 }

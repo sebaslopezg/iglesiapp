@@ -1,0 +1,181 @@
+import { useState } from "react";
+import { check, Update } from "@tauri-apps/plugin-updater";
+import { relaunch } from "@tauri-apps/plugin-process";
+import {
+  CheckCircle2,
+  Download,
+  Loader2,
+  RefreshCw,
+  X,
+} from "lucide-react";
+
+interface UpdateModalProps {
+  isOpen: boolean;
+  onClose: () => void;
+}
+
+export function UpdateModal({ isOpen, onClose }: UpdateModalProps) {
+  const [checking, setChecking] = useState(false);
+  const [installing, setInstalling] = useState(false);
+  const [availableUpdate, setAvailableUpdate] = useState<Update | null>(null);
+  const [upToDate, setUpToDate] = useState(false);
+  const [progressPercent, setProgressPercent] = useState<number | null>(null);
+  const [errorMessage, setErrorMessage] = useState<string | null>(null);
+
+  if (!isOpen) return null;
+
+  async function handleCheckUpdates() {
+    setChecking(true);
+    setErrorMessage(null);
+    setUpToDate(false);
+    setAvailableUpdate(null);
+    try {
+      const update = await check();
+      if (update) {
+        setAvailableUpdate(update);
+      } else {
+        setUpToDate(true);
+      }
+    } catch (err) {
+      setErrorMessage(String(err));
+    } finally {
+      setChecking(false);
+    }
+  }
+
+  async function handleInstallUpdate() {
+    if (!availableUpdate) return;
+    setInstalling(true);
+    setErrorMessage(null);
+    setProgressPercent(0);
+
+    let totalBytes = 0;
+    let downloadedBytes = 0;
+
+    try {
+      await availableUpdate.downloadAndInstall((event) => {
+        if (event.event === "Started") {
+          totalBytes = event.data.contentLength ?? 0;
+        } else if (event.event === "Progress") {
+          downloadedBytes += event.data.chunkLength;
+          if (totalBytes > 0) {
+            setProgressPercent(
+              Math.min(100, Math.round((downloadedBytes / totalBytes) * 100))
+            );
+          }
+        } else if (event.event === "Finished") {
+          setProgressPercent(100);
+        }
+      });
+      await relaunch();
+    } catch (err) {
+      setErrorMessage(String(err));
+      setInstalling(false);
+    }
+  }
+
+  return (
+    <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/60 p-4 backdrop-blur-xs">
+      <div className="w-full max-w-md overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-2xl dark:border-slate-800 dark:bg-slate-900">
+        <div className="flex items-center justify-between border-b border-slate-200 px-6 py-4 dark:border-slate-800">
+          <h2 className="text-lg font-bold tracking-tight text-slate-900 dark:text-slate-100">
+            Actualizaciones
+          </h2>
+          <button
+            type="button"
+            onClick={onClose}
+            aria-label="Cerrar"
+            className="rounded-lg p-1.5 text-slate-500 transition-colors hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800"
+          >
+            <X className="h-5 w-5" />
+          </button>
+        </div>
+
+        <div className="space-y-4 px-6 py-5">
+          <p className="text-sm text-slate-600 dark:text-slate-300">
+            Verifica si existe una nueva versión de IglesiApp publicada en el
+            repositorio de actualizaciones.
+          </p>
+
+          {errorMessage && (
+            <div className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-xs font-medium text-rose-700 dark:border-rose-900/60 dark:bg-rose-950/50 dark:text-rose-300">
+              {errorMessage}
+            </div>
+          )}
+
+          {upToDate && (
+            <div className="flex items-center gap-2 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-xs font-semibold text-emerald-800 dark:border-emerald-900/60 dark:bg-emerald-950/50 dark:text-emerald-300">
+              <CheckCircle2 className="h-4 w-4" />
+              Ya tienes la última versión instalada.
+            </div>
+          )}
+
+          {availableUpdate && (
+            <div className="space-y-3 rounded-xl border border-indigo-200 bg-indigo-50/70 p-4 dark:border-indigo-900/60 dark:bg-indigo-950/40">
+              <div className="flex items-center justify-between">
+                <span className="text-sm font-bold text-indigo-900 dark:text-indigo-200">
+                  Nueva versión {availableUpdate.version}
+                </span>
+              </div>
+              {availableUpdate.body && (
+                <p className="whitespace-pre-line text-xs text-slate-700 dark:text-slate-300">
+                  {availableUpdate.body}
+                </p>
+              )}
+              {installing && progressPercent !== null && (
+                <div className="space-y-1">
+                  <div className="h-2 w-full overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800">
+                    <div
+                      className="h-full bg-indigo-600 transition-all dark:bg-indigo-400"
+                      style={{ width: `${progressPercent}%` }}
+                    />
+                  </div>
+                  <p className="text-right text-xs font-medium text-slate-600 dark:text-slate-400">
+                    {progressPercent}%
+                  </p>
+                </div>
+              )}
+              <button
+                type="button"
+                disabled={installing}
+                onClick={handleInstallUpdate}
+                className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-indigo-600 px-4 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-indigo-700 disabled:opacity-50 dark:bg-indigo-500 dark:hover:bg-indigo-400"
+              >
+                {installing ? (
+                  <>
+                    <Loader2 className="h-4 w-4 animate-spin" />
+                    Instalando y reiniciando...
+                  </>
+                ) : (
+                  <>
+                    <Download className="h-4 w-4" />
+                    Descargar e instalar
+                  </>
+                )}
+              </button>
+            </div>
+          )}
+
+          <button
+            type="button"
+            disabled={checking || installing}
+            onClick={handleCheckUpdates}
+            className="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-slate-300 bg-slate-50 px-4 py-2.5 text-sm font-semibold text-slate-800 transition-colors hover:bg-slate-100 disabled:opacity-50 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100 dark:hover:bg-slate-800"
+          >
+            {checking ? (
+              <>
+                <Loader2 className="h-4 w-4 animate-spin" />
+                Buscando actualizaciones...
+              </>
+            ) : (
+              <>
+                <RefreshCw className="h-4 w-4" />
+                Buscar actualizaciones
+              </>
+            )}
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+}

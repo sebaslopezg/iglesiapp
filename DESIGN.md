@@ -42,5 +42,6 @@ The application supports **Light Mode** and **Dark Mode** via Tailwind's `dark` 
 - **Placeholders**: Always empty (`placeholder=""`). Never include example text inside placeholders; use external `<label>` elements instead.
 
 ## Layout & Spacing
-- Full-viewport desktop layout (`h-screen overflow-hidden flex`) with a left navigation rail (Bible Viewer / Hymnal) and a focused main workspace.
+- Full-viewport desktop layout (`h-screen overflow-hidden flex flex-col`) without a sidebar, maximizing horizontal space for scripture and hymnal content.
+- Compact top bar (`h-14`) with a small segmented switcher on the top-left (**Biblia** / **Himnario**) and utility actions on the top-right (Version Manager, Updater, Theme Toggle).
 - Generous breathing room (`p-6`, `gap-4`) so operators can quickly scan and click during live church services.

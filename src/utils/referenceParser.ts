@@ -1,7 +1,7 @@
-import { BibleBook } from "../data/sampleBible";
+import { BookMeta } from "../services/bibleService";
 
 export interface ParsedReference {
-  bookId: string;
+  bookNumber: number;
   chapter: number;
   verseStart?: number;
   verseEnd?: number;
@@ -17,7 +17,7 @@ function normalizeText(value: string): string {
 
 export function parseBibleReference(
   query: string,
-  books: BibleBook[]
+  books: BookMeta[]
 ): ParsedReference | null {
   const cleaned = query.trim();
   if (!cleaned) return null;
@@ -41,7 +41,7 @@ export function parseBibleReference(
   if (!matchedBook) return null;
 
   return {
-    bookId: matchedBook.id,
+    bookNumber: matchedBook.number,
     chapter,
     verseStart,
     verseEnd,
