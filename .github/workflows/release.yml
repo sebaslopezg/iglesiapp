@@ -3,7 +3,7 @@ name: Release IglesiApp
 on:
   push:
     tags:
-      - "v*"
+      - "v[0-9]+.[0-9]+.[0-9]+"
 
 jobs:
   publish-tauri:
@@ -30,6 +30,31 @@ jobs:
 
       - name: Install frontend dependencies
         run: npm ci
+
+      - name: Verify tag matches Tauri version
+        shell: bash
+        run: |
+          APP_VERSION=$(node -p "require('./src-tauri/tauri.conf.json').version" | tr -d '\r')
+          if [ "${GITHUB_REF_NAME}" != "v${APP_VERSION}" ]; then
+            echo "Error: tag (${GITHUB_REF_NAME}) != tauri.conf.json version (v${APP_VERSION})"
+            exit 1
+          fi
+
+      - name: Build frontend check
+        run: npm run build
+
+      - name: Ensure release exists in updates repo
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.UPDATES_REPO_TOKEN }}
+        run: |
+          TAG="${GITHUB_REF_NAME}"
+          if ! gh release view "$TAG" --repo sebaslopezg/iglesiapp-updates >/dev/null 2>&1; then
+            gh release create "$TAG" \
+              --repo sebaslopezg/iglesiapp-updates \
+              --title "IglesiApp ${TAG}" \
+              --notes "Actualización de IglesiApp."
+          fi
 
       - name: Build and publish release
         uses: tauri-apps/tauri-action@v0

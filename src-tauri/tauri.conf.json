@@ -12,6 +12,7 @@
   "app": {
     "windows": [
       {
+        "label": "main",
         "title": "IglesiApp",
         "width": 1120,
         "height": 760,
