@@ -43,28 +43,13 @@ jobs:
       - name: Build frontend check
         run: npm run build
 
-      - name: Ensure release exists in updates repo
-        shell: bash
-        env:
-          GH_TOKEN: ${{ secrets.UPDATES_REPO_TOKEN }}
-        run: |
-          TAG="${GITHUB_REF_NAME}"
-          if ! gh release view "$TAG" --repo sebaslopezg/iglesiapp-updates >/dev/null 2>&1; then
-            gh release create "$TAG" \
-              --repo sebaslopezg/iglesiapp-updates \
-              --title "IglesiApp ${TAG}" \
-              --notes "Actualización de IglesiApp."
-          fi
-
       - name: Build and publish release
         uses: tauri-apps/tauri-action@v0
         env:
-          GITHUB_TOKEN: ${{ secrets.UPDATES_REPO_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
           TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
         with:
-          owner: sebaslopezg
-          repo: iglesiapp-updates
           tagName: v__VERSION__
           releaseName: "IglesiApp v__VERSION__"
           releaseBody: "Actualización de IglesiApp."
