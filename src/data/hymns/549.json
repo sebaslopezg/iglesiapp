@@ -1,0 +1,158 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 549,
+  "paddedNumber": "549",
+  "title": "Ya el fin se acerca",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "549 - Ya el fin se acerca.mp3",
+      "durationMs": 200150
+    },
+    "instrumental": {
+      "file": "549 - Ya el fin se acerca.mp3",
+      "durationMs": 200255
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Ya el fin se acerca"
+      ],
+      "text": "Ya el fin se acerca",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 20000,
+      "durationMs": 20000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Ya el fin se acerca de tu día",
+        "santo;",
+        "benigno acepta la oración,",
+        "Señor,"
+      ],
+      "text": "Ya el fin se acerca de tu día\nsanto;\nbenigno acepta la oración,\nSeñor,",
+      "rawTimestamp": "00:20:00",
+      "startMs": 20000,
+      "endMs": 42000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "que te ofrecemos en humilde",
+        "canto,",
+        "cual sacrificio de agradable",
+        "olor."
+      ],
+      "text": "que te ofrecemos en humilde\ncanto,\ncual sacrificio de agradable\nolor.",
+      "rawTimestamp": "00:42:00",
+      "startMs": 42000,
+      "endMs": 63000,
+      "durationMs": 21000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Por las mercedes a tu amor",
+        "debidas,",
+        "por el descanso y plácido",
+        "solaz,"
+      ],
+      "text": "Por las mercedes a tu amor\ndebidas,\npor el descanso y plácido\nsolaz,",
+      "rawTimestamp": "01:03:00",
+      "startMs": 63000,
+      "endMs": 85000,
+      "durationMs": 22000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "mil gracias sean solo a ti",
+        "rendidas,",
+        "Rey de los reyes, Príncipe",
+        "de paz."
+      ],
+      "text": "mil gracias sean solo a ti\nrendidas,\nRey de los reyes, Príncipe\nde paz.",
+      "rawTimestamp": "01:25:00",
+      "startMs": 85000,
+      "endMs": 106000,
+      "durationMs": 21000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Haz que del mundo la",
+        "escabrosa senda",
+        "correr podamos con seguro",
+        "pie;"
+      ],
+      "text": "Haz que del mundo la\nescabrosa senda\ncorrer podamos con seguro\npie;",
+      "rawTimestamp": "01:46:00",
+      "startMs": 106000,
+      "endMs": 128000,
+      "durationMs": 22000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "y en los conflictos que la duda",
+        "tienda,",
+        "tu luz alumbre nuestra débil fe."
+      ],
+      "text": "y en los conflictos que la duda\ntienda,\ntu luz alumbre nuestra débil fe.",
+      "rawTimestamp": "02:08:00",
+      "startMs": 128000,
+      "endMs": 149000,
+      "durationMs": 21000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Este descanso de sagrada",
+        "holgura",
+        "es de las almas celestial festín;"
+      ],
+      "text": "Este descanso de sagrada\nholgura\nes de las almas celestial festín;",
+      "rawTimestamp": "02:29:00",
+      "startMs": 149000,
+      "endMs": 172000,
+      "durationMs": 23000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "nos anticipa la sin par ventura",
+        "de aquel reposo que será sin",
+        "fin."
+      ],
+      "text": "nos anticipa la sin par ventura\nde aquel reposo que será sin\nfin.",
+      "rawTimestamp": "02:52:00",
+      "startMs": 172000,
+      "endMs": 200150,
+      "durationMs": 28150
+    }
+  ]
+}

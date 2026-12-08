@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 192,
+  "paddedNumber": "192",
+  "title": "Llena mi ser",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "192 - Llena mi ser.mp3",
+      "durationMs": 84260
+    },
+    "instrumental": {
+      "file": "192 - Llena mi ser.mp3",
+      "durationMs": 66194
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Llena mi ser"
+      ],
+      "text": "Llena mi ser",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 11000,
+      "durationMs": 11000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Santo Espíritu de Dios,",
+        "llena tú mi ser.",
+        "Santo Espíritu de Dios,",
+        "dame tu poder."
+      ],
+      "text": "Santo Espíritu de Dios,\nllena tú mi ser.\nSanto Espíritu de Dios,\ndame tu poder.",
+      "rawTimestamp": "00:11:00",
+      "startMs": 11000,
+      "endMs": 35000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Toma mi ser",
+        "para amoldarlo.",
+        "Santo Espíritu de",
+        "llena tú mi ser."
+      ],
+      "text": "Toma mi ser\npara amoldarlo.\nSanto Espíritu de\nllena tú mi ser.",
+      "rawTimestamp": "00:35:00",
+      "startMs": 35000,
+      "endMs": 84260,
+      "durationMs": 49260
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 393,
+  "paddedNumber": "393",
+  "title": "Mi fe contempla a ti",
+  "bibleReference": "2 Corintios 5:7",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "393 - Mi fe contempla a ti.mp3",
+      "durationMs": 131239
+    },
+    "instrumental": {
+      "file": "393 - Mi fe contempla a ti.mp3",
+      "durationMs": 131239
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Mi fe contempla a ti"
+      ],
+      "text": "Mi fe contempla a ti",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Mi fe contempla a ti,",
+        "Cordero celestial,",
+        "mi Salvador.",
+        "Oye mi petición,"
+      ],
+      "text": "Mi fe contempla a ti,\nCordero celestial,\nmi Salvador.\nOye mi petición,",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 30000,
+      "durationMs": 21000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "quita mi transgresión,",
+        "sea tu posesión",
+        "desde hoy, Señor."
+      ],
+      "text": "quita mi transgresión,\nsea tu posesión\ndesde hoy, Señor.",
+      "rawTimestamp": "00:30:00",
+      "startMs": 30000,
+      "endMs": 46000,
+      "durationMs": 16000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Al débil corazón",
+        "tu gracia pueda dar",
+        "fe y valor."
+      ],
+      "text": "Al débil corazón\ntu gracia pueda dar\nfe y valor.",
+      "rawTimestamp": "00:46:00",
+      "startMs": 46000,
+      "endMs": 61000,
+      "durationMs": 15000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Moriste tú por mí,",
+        "sea mi amor ati",
+        "puro y ferviente así,",
+        "cual vivo ardor."
+      ],
+      "text": "Moriste tú por mí,\nsea mi amor ati\npuro y ferviente así,\ncual vivo ardor.",
+      "rawTimestamp": "01:01:00",
+      "startMs": 61000,
+      "endMs": 83000,
+      "durationMs": 22000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Por senda oscura voy,",
+        "no veo en derredor;",
+        "mas me guiarás."
+      ],
+      "text": "Por senda oscura voy,\nno veo en derredor;\nmas me guiarás.",
+      "rawTimestamp": "01:23:00",
+      "startMs": 83000,
+      "endMs": 99000,
+      "durationMs": 16000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Enjuga mi llorar,",
+        "mi noche haz brillar",
+        "y así no pueda errar",
+        "de ti jamás."
+      ],
+      "text": "Enjuga mi llorar,\nmi noche haz brillar\ny así no pueda errar\nde ti jamás.",
+      "rawTimestamp": "01:39:00",
+      "startMs": 99000,
+      "endMs": 131239,
+      "durationMs": 32239
+    }
+  ]
+}

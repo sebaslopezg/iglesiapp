@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 102,
+  "paddedNumber": "102",
+  "title": "Cordero de Dios",
+  "bibleReference": "Juan 1:29",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "102 - Cordero de Dios.mp3",
+      "durationMs": 169639
+    },
+    "instrumental": {
+      "file": "102 - Cordero de Dios.mp3",
+      "durationMs": 169639
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Cordero de Dios"
+      ],
+      "text": "Cordero de Dios",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 13000,
+      "durationMs": 13000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Hijo de Dios, eterno Rey;",
+        "desde su trono descendió",
+        "para pisar un suelo vil",
+        "y cual Cordero perecer."
+      ],
+      "text": "Hijo de Dios, eterno Rey;\ndesde su trono descendió\npara pisar un suelo vil\ny cual Cordero perecer.",
+      "rawTimestamp": "00:13:00",
+      "startMs": 13000,
+      "endMs": 38000,
+      "durationMs": 25000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh, Salvador! iMi Salvador!",
+        "Cordero santo de mi Dios.",
+        "Quien me lavó de mi maldad",
+        "es el Cordero, mi Señor."
+      ],
+      "text": "iOh, Salvador! iMi Salvador!\nCordero santo de mi Dios.\nQuien me lavó de mi maldad\nes el Cordero, mi Señor.",
+      "rawTimestamp": "00:38:00",
+      "startMs": 38000,
+      "endMs": 63000,
+      "durationMs": 25000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "En una cruz, clavado fue",
+        "por una turba infame y cruel.",
+        "Sacrificaron sin piedad",
+        "a mi Jesús, Cordero fiel."
+      ],
+      "text": "En una cruz, clavado fue\npor una turba infame y cruel.\nSacrificaron sin piedad\na mi Jesús, Cordero fiel.",
+      "rawTimestamp": "01:03:00",
+      "startMs": 63000,
+      "endMs": 88000,
+      "durationMs": 25000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh, Salvador! iMi Salvador!",
+        "Cordero santo de mi Dios.",
+        "Quien me lavó de mi maldad",
+        "es el Cordero, mi Señor."
+      ],
+      "text": "iOh, Salvador! iMi Salvador!\nCordero santo de mi Dios.\nQuien me lavó de mi maldad\nes el Cordero, mi Señor.",
+      "rawTimestamp": "01:28:00",
+      "startMs": 88000,
+      "endMs": 113000,
+      "durationMs": 25000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Yo, mi Jesús, soy pecador;",
+        "pero tu gracia me salvó.",
+        "De hoy en más te seguiré;",
+        "soy tu cordero, mi Señor."
+      ],
+      "text": "Yo, mi Jesús, soy pecador;\npero tu gracia me salvó.\nDe hoy en más te seguiré;\nsoy tu cordero, mi Señor.",
+      "rawTimestamp": "01:53:00",
+      "startMs": 113000,
+      "endMs": 138000,
+      "durationMs": 25000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh, Salvador! iMi Salvador!",
+        "Cordero santo de mi Dios.",
+        "Quien me lavó de mi maldad",
+        "es el Cordero, mi Señor."
+      ],
+      "text": "iOh, Salvador! iMi Salvador!\nCordero santo de mi Dios.\nQuien me lavó de mi maldad\nes el Cordero, mi Señor.",
+      "rawTimestamp": "02:18:00",
+      "startMs": 138000,
+      "endMs": 169639,
+      "durationMs": 31639
+    }
+  ]
+}

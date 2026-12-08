@@ -1,0 +1,285 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 138,
+  "paddedNumber": "138",
+  "title": "De mi amante Salvador",
+  "bibleReference": "Hechos 4:12",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "138 - De mi amante Salvador.mp3",
+      "durationMs": 205740
+    },
+    "instrumental": {
+      "file": "138 - De mi amante Salvador.mp3",
+      "durationMs": 205531
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "De mi amante Salvador"
+      ],
+      "text": "De mi amante Salvador",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 11000,
+      "durationMs": 11000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "De mi amante Salvador",
+        "cantaré el inmenso amor;",
+        "gloriareme en el favor",
+        "de Jesús."
+      ],
+      "text": "De mi amante Salvador\ncantaré el inmenso amor;\ngloriareme en el favor\nde Jesús.",
+      "rawTimestamp": "00:11:00",
+      "startMs": 11000,
+      "endMs": 22000,
+      "durationMs": 11000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "De tinieblas me llamó,",
+        "de cadenas me libró,",
+        "de la muerte me salvó,",
+        "mi Jesús."
+      ],
+      "text": "De tinieblas me llamó,\nde cadenas me libró,\nde la muerte me salvó,\nmi Jesús.",
+      "rawTimestamp": "00:22:00",
+      "startMs": 22000,
+      "endMs": 34000,
+      "durationMs": 12000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iMi Jesús! Jesús!",
+        "iCuán precioso es el nombre",
+        "deJesús!"
+      ],
+      "text": "iMi Jesús! Jesús!\niCuán precioso es el nombre\ndeJesús!",
+      "rawTimestamp": "00:34:00",
+      "startMs": 34000,
+      "endMs": 45000,
+      "durationMs": 11000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Con su sangre me limpió,",
+        "de su gozo me llenó,",
+        "de su vida me dotó,",
+        "mi Jesús."
+      ],
+      "text": "Con su sangre me limpió,\nde su gozo me llenó,\nde su vida me dotó,\nmi Jesús.",
+      "rawTimestamp": "00:45:00",
+      "startMs": 45000,
+      "endMs": 57000,
+      "durationMs": 12000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "iOh, qué triste condición",
+        "de mi impío corazón!",
+        "Lo salvó de perdición mi",
+        "Jesús."
+      ],
+      "text": "iOh, qué triste condición\nde mi impío corazón!\nLo salvó de perdición mi\nJesús.",
+      "rawTimestamp": "00:57:00",
+      "startMs": 57000,
+      "endMs": 69000,
+      "durationMs": 12000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Mi pecado perdonó,",
+        "de la ruina me salvó,",
+        "de la angustia me sacó",
+        "mi Jesús."
+      ],
+      "text": "Mi pecado perdonó,\nde la ruina me salvó,\nde la angustia me sacó\nmi Jesús.",
+      "rawTimestamp": "01:09:00",
+      "startMs": 69000,
+      "endMs": 81000,
+      "durationMs": 12000
+    },
+    {
+      "index": 8,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iMi Jesús! Jesús!",
+        "iCuán precioso es el nombre",
+        "deJesús!"
+      ],
+      "text": "iMi Jesús! Jesús!\niCuán precioso es el nombre\ndeJesús!",
+      "rawTimestamp": "01:21:00",
+      "startMs": 81000,
+      "endMs": 91000,
+      "durationMs": 10000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Con su sangre me limpió,",
+        "de su gozo me llenó,",
+        "de su vida me dotó,",
+        "mi Jesús."
+      ],
+      "text": "Con su sangre me limpió,\nde su gozo me llenó,\nde su vida me dotó,\nmi Jesús.",
+      "rawTimestamp": "01:31:00",
+      "startMs": 91000,
+      "endMs": 104000,
+      "durationMs": 13000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Por el mundo al vagar,",
+        "solitario, sin hogar,",
+        "ignoraba el amor",
+        "de Jesús."
+      ],
+      "text": "Por el mundo al vagar,\nsolitario, sin hogar,\nignoraba el amor\nde Jesús.",
+      "rawTimestamp": "01:44:00",
+      "startMs": 104000,
+      "endMs": 116000,
+      "durationMs": 12000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Mas las lágrimas de ayer",
+        "han pasado, y hoy placer",
+        "ya comienzo a tener",
+        "en Jesús."
+      ],
+      "text": "Mas las lágrimas de ayer\nhan pasado, y hoy placer\nya comienzo a tener\nen Jesús.",
+      "rawTimestamp": "01:56:00",
+      "startMs": 116000,
+      "endMs": 127000,
+      "durationMs": 11000
+    },
+    {
+      "index": 12,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iMi Jesús! Jesús!",
+        "iCuán precioso es el nombre",
+        "deJesús!"
+      ],
+      "text": "iMi Jesús! Jesús!\niCuán precioso es el nombre\ndeJesús!",
+      "rawTimestamp": "02:07:00",
+      "startMs": 127000,
+      "endMs": 138000,
+      "durationMs": 11000
+    },
+    {
+      "index": 13,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Con su sangre me limpió,",
+        "de su gozo me llenó,",
+        "de su vida me dotó,",
+        "mi Jesús."
+      ],
+      "text": "Con su sangre me limpió,\nde su gozo me llenó,\nde su vida me dotó,\nmi Jesús.",
+      "rawTimestamp": "02:18:00",
+      "startMs": 138000,
+      "endMs": 151000,
+      "durationMs": 13000
+    },
+    {
+      "index": 14,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "De lo falso a la verdad,",
+        "de lo impuro a santidad,",
+        "ya me trajo la bondad",
+        "de Jesús."
+      ],
+      "text": "De lo falso a la verdad,\nde lo impuro a santidad,\nya me trajo la bondad\nde Jesús.",
+      "rawTimestamp": "02:31:00",
+      "startMs": 151000,
+      "endMs": 163000,
+      "durationMs": 12000
+    },
+    {
+      "index": 15,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Y hecho fuerte en la virtud",
+        "de su perennal salud,",
+        "himnos doy de gratitud",
+        "a Jesús."
+      ],
+      "text": "Y hecho fuerte en la virtud\nde su perennal salud,\nhimnos doy de gratitud\na Jesús.",
+      "rawTimestamp": "02:43:00",
+      "startMs": 163000,
+      "endMs": 174000,
+      "durationMs": 11000
+    },
+    {
+      "index": 16,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iMi Jesús! Jesús!",
+        "iCuán precioso es el nombre",
+        "deJesús!"
+      ],
+      "text": "iMi Jesús! Jesús!\niCuán precioso es el nombre\ndeJesús!",
+      "rawTimestamp": "02:54:00",
+      "startMs": 174000,
+      "endMs": 185000,
+      "durationMs": 11000
+    },
+    {
+      "index": 17,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Con su sangre me limpió,",
+        "de su gozo me llenó,",
+        "de su vida me dotó,",
+        "mi Jesús."
+      ],
+      "text": "Con su sangre me limpió,\nde su gozo me llenó,\nde su vida me dotó,\nmi Jesús.",
+      "rawTimestamp": "03:05:00",
+      "startMs": 185000,
+      "endMs": 205740,
+      "durationMs": 20740
+    }
+  ]
+}

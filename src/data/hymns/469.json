@@ -1,0 +1,211 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 469,
+  "paddedNumber": "469",
+  "title": "Jesús me guía",
+  "bibleReference": "Salmo 27:11",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "469 - Jesus me guia.mp3",
+      "durationMs": 252055
+    },
+    "instrumental": {
+      "file": "469 - Jesus me guia.mp3",
+      "durationMs": 252108
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Jesús me guía"
+      ],
+      "text": "Jesús me guía",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 27000,
+      "durationMs": 27000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Jesús me guía. iCuánta paz",
+        "he hallado en dicho tan veraz!"
+      ],
+      "text": "Jesús me guía. iCuánta paz\nhe hallado en dicho tan veraz!",
+      "rawTimestamp": "00:27:00",
+      "startMs": 27000,
+      "endMs": 40000,
+      "durationMs": 13000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "En todo afán seguro estoy,",
+        "pues Dios me guarda; suyo soy."
+      ],
+      "text": "En todo afán seguro estoy,\npues Dios me guarda; suyo soy.",
+      "rawTimestamp": "00:40:00",
+      "startMs": 40000,
+      "endMs": 53000,
+      "durationMs": 13000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Jesús me guía, esto sé;",
+        "su propia mano me guiará.",
+        "En toda senda oscura aquí",
+        "el Salvador conmigo va."
+      ],
+      "text": "Jesús me guía, esto sé;\nsu propia mano me guiará.\nEn toda senda oscura aquí\nel Salvador conmigo va.",
+      "rawTimestamp": "00:53:00",
+      "startMs": 53000,
+      "endMs": 79000,
+      "durationMs": 26000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Ayer tinieblas y vaivén;",
+        "mañana un florido Edén.",
+        "Bonanza en torno o",
+        "tempestad,"
+      ],
+      "text": "Ayer tinieblas y vaivén;\nmañana un florido Edén.\nBonanza en torno o\ntempestad,",
+      "rawTimestamp": "01:19:00",
+      "startMs": 79000,
+      "endMs": 99000,
+      "durationMs": 20000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "me ampara siempre su",
+        "bondad."
+      ],
+      "text": "me ampara siempre su\nbondad.",
+      "rawTimestamp": "01:39:00",
+      "startMs": 99000,
+      "endMs": 106000,
+      "durationMs": 7000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Jesús me guía, esto sé;",
+        "su propia mano me guiará.",
+        "En toda senda oscura aquí",
+        "el Salvador conmigo va."
+      ],
+      "text": "Jesús me guía, esto sé;\nsu propia mano me guiará.\nEn toda senda oscura aquí\nel Salvador conmigo va.",
+      "rawTimestamp": "01:46:00",
+      "startMs": 106000,
+      "endMs": 133000,
+      "durationMs": 27000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "Señor, la mano que me das,",
+        "contento tomo de hoy en más."
+      ],
+      "text": "Señor, la mano que me das,\ncontento tomo de hoy en más.",
+      "rawTimestamp": "02:13:00",
+      "startMs": 133000,
+      "endMs": 147000,
+      "durationMs": 14000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "Acepto alegre el porvenir,",
+        "pues Dios me quiere conducir."
+      ],
+      "text": "Acepto alegre el porvenir,\npues Dios me quiere conducir.",
+      "rawTimestamp": "02:27:00",
+      "startMs": 147000,
+      "endMs": 159000,
+      "durationMs": 12000
+    },
+    {
+      "index": 10,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Jesús me guía, esto sé;",
+        "su propia mano me guiará.",
+        "En toda senda oscura aquí",
+        "el Salvador conmigo va."
+      ],
+      "text": "Jesús me guía, esto sé;\nsu propia mano me guiará.\nEn toda senda oscura aquí\nel Salvador conmigo va.",
+      "rawTimestamp": "02:39:00",
+      "startMs": 159000,
+      "endMs": 187000,
+      "durationMs": 28000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "Y terminado mi quehacer,",
+        "en mí probado tu poder,"
+      ],
+      "text": "Y terminado mi quehacer,\nen mí probado tu poder,",
+      "rawTimestamp": "03:07:00",
+      "startMs": 187000,
+      "endMs": 201000,
+      "durationMs": 14000
+    },
+    {
+      "index": 12,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "la muerte misma no huiré,",
+        "pues aun allí contigo iré."
+      ],
+      "text": "la muerte misma no huiré,\npues aun allí contigo iré.",
+      "rawTimestamp": "03:21:00",
+      "startMs": 201000,
+      "endMs": 214000,
+      "durationMs": 13000
+    },
+    {
+      "index": 13,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Jesús me guía, esto sé;",
+        "su propia mano me guiará.",
+        "En toda senda oscura aquí",
+        "el Salvador conmigo va."
+      ],
+      "text": "Jesús me guía, esto sé;\nsu propia mano me guiará.\nEn toda senda oscura aquí\nel Salvador conmigo va.",
+      "rawTimestamp": "03:34:00",
+      "startMs": 214000,
+      "endMs": 252055,
+      "durationMs": 38055
+    }
+  ]
+}

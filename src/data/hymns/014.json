@@ -1,0 +1,150 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 14,
+  "paddedNumber": "014",
+  "title": "Engrandecido sea Dios",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "014 - Engrandecido sea Dios.mp3",
+      "durationMs": 141087
+    },
+    "instrumental": {
+      "file": "014 - Engrandecido sea Dios.mp3",
+      "durationMs": 140774
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Engrandecido sea Dios"
+      ],
+      "text": "Engrandecido sea Dios",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 11000,
+      "durationMs": 11000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Engrandecido sea Dios",
+        "en esta ocasión.",
+        "Alegres, juntos a una voz"
+      ],
+      "text": "Engrandecido sea Dios\nen esta ocasión.\nAlegres, juntos a una voz",
+      "rawTimestamp": "00:11:00",
+      "startMs": 11000,
+      "endMs": 25000,
+      "durationMs": 14000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "dad gloria, gloria, gloria",
+        "al Dios eternal."
+      ],
+      "text": "dad gloria, gloria, gloria\nal Dios eternal.",
+      "rawTimestamp": "00:25:00",
+      "startMs": 25000,
+      "endMs": 42000,
+      "durationMs": 17000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Durante el día que pasó,",
+        "la mano del Señor",
+        "de muchos males nos salvó:"
+      ],
+      "text": "Durante el día que pasó,\nla mano del Señor\nde muchos males nos salvó:",
+      "rawTimestamp": "00:42:00",
+      "startMs": 42000,
+      "endMs": 57000,
+      "durationMs": 15000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "dad gloria, gloria, gloria",
+        "al Dios eternal."
+      ],
+      "text": "dad gloria, gloria, gloria\nal Dios eternal.",
+      "rawTimestamp": "00:57:00",
+      "startMs": 57000,
+      "endMs": 73000,
+      "durationMs": 16000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Él hasta aquí nos ayudó,",
+        "y siempre proveerá.",
+        "Con gratitud, placer y amor"
+      ],
+      "text": "Él hasta aquí nos ayudó,\ny siempre proveerá.\nCon gratitud, placer y amor",
+      "rawTimestamp": "01:13:00",
+      "startMs": 73000,
+      "endMs": 87000,
+      "durationMs": 14000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "dad gloria, gloria, gloria",
+        "al Dios eternal."
+      ],
+      "text": "dad gloria, gloria, gloria\nal Dios eternal.",
+      "rawTimestamp": "01:27:00",
+      "startMs": 87000,
+      "endMs": 104000,
+      "durationMs": 17000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "A otras almas salva,",
+        "joh Dios!",
+        "Despiértalas, Señor;",
+        "escucha nuestra petición,"
+      ],
+      "text": "A otras almas salva,\njoh Dios!\nDespiértalas, Señor;\nescucha nuestra petición,",
+      "rawTimestamp": "01:44:00",
+      "startMs": 104000,
+      "endMs": 118000,
+      "durationMs": 14000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "y salva, salva, salva,",
+        "salva al pecador."
+      ],
+      "text": "y salva, salva, salva,\nsalva al pecador.",
+      "rawTimestamp": "01:58:00",
+      "startMs": 118000,
+      "endMs": 141087,
+      "durationMs": 23087
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 406,
+  "paddedNumber": "406",
+  "title": "Jesús es mi luz",
+  "bibleReference": "Salmo 27:1",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "406 - Jesus es mi luz.mp3",
+      "durationMs": 200620
+    },
+    "instrumental": {
+      "file": "406 - Jesus es mi luz.mp3",
+      "durationMs": 200673
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Jesús es mi luz"
+      ],
+      "text": "Jesús es mi luz",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Jesús es mi luz, jamás temeré;",
+        "de día y de noche en luz andaré."
+      ],
+      "text": "Jesús es mi luz, jamás temeré;\nde día y de noche en luz andaré.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 22000,
+      "durationMs": 12000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "En horas de llanto, de luto y dolor,",
+        "consuelo y gozo me infunde el",
+        "Señor."
+      ],
+      "text": "En horas de llanto, de luto y dolor,\nconsuelo y gozo me infunde el\nSeñor.",
+      "rawTimestamp": "00:22:00",
+      "startMs": 22000,
+      "endMs": 33000,
+      "durationMs": 11000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Jesús es mi luz, mi todo, mi bien;",
+        "de día y de noche él es mi sostén.",
+        "Jesús es mi luz, mi todo, mi bien;",
+        "de día y de noche él es mi sosté"
+      ],
+      "text": "Jesús es mi luz, mi todo, mi bien;\nde día y de noche él es mi sostén.\nJesús es mi luz, mi todo, mi bien;\nde día y de noche él es mi sosté",
+      "rawTimestamp": "00:33:00",
+      "startMs": 33000,
+      "endMs": 56000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Jesús es mi luz; si en males estoy,",
+        "al Padre benigno seguro yo voy.",
+        "Allí está Cristo, mi fiel Mediador;",
+        "sus méritos siempre pondrá a mi",
+        "favor."
+      ],
+      "text": "Jesús es mi luz; si en males estoy,\nal Padre benigno seguro yo voy.\nAllí está Cristo, mi fiel Mediador;\nsus méritos siempre pondrá a mi\nfavor.",
+      "rawTimestamp": "00:56:00",
+      "startMs": 56000,
+      "endMs": 79000,
+      "durationMs": 23000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Jesús es mi luz, mi todo, mi bien;",
+        "de día y de noche él es mi sostén.",
+        "Jesús es mi luz, mi todo, mi bien;",
+        "de día y de noche él es mi sosté"
+      ],
+      "text": "Jesús es mi luz, mi todo, mi bien;\nde día y de noche él es mi sostén.\nJesús es mi luz, mi todo, mi bien;\nde día y de noche él es mi sosté",
+      "rawTimestamp": "01:19:00",
+      "startMs": 79000,
+      "endMs": 102000,
+      "durationMs": 23000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Jesús es mi luz, mi amparo y",
+        "broquel;",
+        "victoria obtendré; me mantiene",
+        "muy fiel."
+      ],
+      "text": "Jesús es mi luz, mi amparo y\nbroquel;\nvictoria obtendré; me mantiene\nmuy fiel.",
+      "rawTimestamp": "01:42:00",
+      "startMs": 102000,
+      "endMs": 114000,
+      "durationMs": 12000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Si débil estoy en mi ayuda vendrá;",
+        "su brazo potente mi andar",
+        "sostendrá."
+      ],
+      "text": "Si débil estoy en mi ayuda vendrá;\nsu brazo potente mi andar\nsostendrá.",
+      "rawTimestamp": "01:54:00",
+      "startMs": 114000,
+      "endMs": 125000,
+      "durationMs": 11000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Jesús es mi luz, mi todo, mi bien;",
+        "de día y de noche él es mi sostén.",
+        "Jesús es mi luz, mi todo, mi bien;",
+        "de día y de noche él es mi sosté"
+      ],
+      "text": "Jesús es mi luz, mi todo, mi bien;\nde día y de noche él es mi sostén.\nJesús es mi luz, mi todo, mi bien;\nde día y de noche él es mi sosté",
+      "rawTimestamp": "02:05:00",
+      "startMs": 125000,
+      "endMs": 148000,
+      "durationMs": 23000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 9",
+      "lines": [
+        "Jesús es mi luz, mi todo, mi bien;",
+        "le doy alma y cuerpo y mi mente",
+        "también."
+      ],
+      "text": "Jesús es mi luz, mi todo, mi bien;\nle doy alma y cuerpo y mi mente\ntambién.",
+      "rawTimestamp": "02:28:00",
+      "startMs": 148000,
+      "endMs": 160000,
+      "durationMs": 12000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 10",
+      "lines": [
+        "Entono al Cordero alegre loor;",
+        "con todos sus santos le rindo",
+        "honor."
+      ],
+      "text": "Entono al Cordero alegre loor;\ncon todos sus santos le rindo\nhonor.",
+      "rawTimestamp": "02:40:00",
+      "startMs": 160000,
+      "endMs": 171000,
+      "durationMs": 11000
+    },
+    {
+      "index": 12,
+      "kind": "stanza",
+      "label": "Estrofa 11",
+      "lines": [
+        "Jesús es mi luz, mi todo, mi bien;",
+        "de día y de noche él es mi sostén.",
+        "Jesús es mi luz, mi todo, mi bien;",
+        "de día y de noche él es mi sosté"
+      ],
+      "text": "Jesús es mi luz, mi todo, mi bien;\nde día y de noche él es mi sostén.\nJesús es mi luz, mi todo, mi bien;\nde día y de noche él es mi sosté",
+      "rawTimestamp": "02:51:00",
+      "startMs": 171000,
+      "endMs": 200620,
+      "durationMs": 29620
+    }
+  ]
+}

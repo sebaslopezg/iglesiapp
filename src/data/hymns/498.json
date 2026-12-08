@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 498,
+  "paddedNumber": "498",
+  "title": "Puedes demostrar con tus manos",
+  "bibleReference": "Gálatas 6:10",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "498 - Puedes demostrar con tus manos.mp3",
+      "durationMs": 101877
+    },
+    "instrumental": {
+      "file": "498 - Puedes demostrar con tus manos.mp3",
+      "durationMs": 101094
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Puedes demostrar con tus manos"
+      ],
+      "text": "Puedes demostrar con tus manos",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 12000,
+      "durationMs": 12000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Puedes demostrar",
+        "con tus manos el amor de Cristo;",
+        "¿lo harás?",
+        "Verdadero amor"
+      ],
+      "text": "Puedes demostrar\ncon tus manos el amor de Cristo;\n¿lo harás?\nVerdadero amor",
+      "rawTimestamp": "00:12:00",
+      "startMs": 12000,
+      "endMs": 28000,
+      "durationMs": 16000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "es ayudar a los desamparados;",
+        "¿amarás?",
+        "Tú y yo debemos ser",
+        "un ejemplo fiel."
+      ],
+      "text": "es ayudar a los desamparados;\n¿amarás?\nTú y yo debemos ser\nun ejemplo fiel.",
+      "rawTimestamp": "00:28:00",
+      "startMs": 28000,
+      "endMs": 50000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Tú y yo tenemos a Dios",
+        "en el corazón.",
+        "¿Qué harás?"
+      ],
+      "text": "Tú y yo tenemos a Dios\nen el corazón.\n¿Qué harás?",
+      "rawTimestamp": "00:50:00",
+      "startMs": 50000,
+      "endMs": 65000,
+      "durationMs": 15000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Puedes demostrar",
+        "con tus manos el amor de Cristo;",
+        "¿lo harás?"
+      ],
+      "text": "Puedes demostrar\ncon tus manos el amor de Cristo;\n¿lo harás?",
+      "rawTimestamp": "01:05:00",
+      "startMs": 65000,
+      "endMs": 78000,
+      "durationMs": 13000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Verdadero amor",
+        "es ayudar a los desamparados;",
+        "¿amarás? ¿Qué harás?"
+      ],
+      "text": "Verdadero amor\nes ayudar a los desamparados;\n¿amarás? ¿Qué harás?",
+      "rawTimestamp": "01:18:00",
+      "startMs": 78000,
+      "endMs": 101877,
+      "durationMs": 23877
+    }
+  ]
+}

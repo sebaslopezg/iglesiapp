@@ -1,0 +1,173 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 552,
+  "paddedNumber": "552",
+  "title": "¡Oh!, cuánto necesita",
+  "bibleReference": "Isaías 6:8",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "552 - Oh, cuanto necesita.mp3",
+      "durationMs": 162690
+    },
+    "instrumental": {
+      "file": "552 - Oh, cuanto necesita.mp3",
+      "durationMs": 163370
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¡Oh!, cuánto necesita"
+      ],
+      "text": "¡Oh!, cuánto necesita",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "iOh!, cuánto necesita obreros el",
+        "Señor,",
+        "que vayan presurosos al campo de",
+        "labor."
+      ],
+      "text": "iOh!, cuánto necesita obreros el\nSeñor,\nque vayan presurosos al campo de\nlabor.",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 23000,
+      "durationMs": 14000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Alegre yo le digo, con todo mi valor:",
+        "Conmigo cuenta tú, Señor."
+      ],
+      "text": "Alegre yo le digo, con todo mi valor:\nConmigo cuenta tú, Señor.",
+      "rawTimestamp": "00:23:00",
+      "startMs": 23000,
+      "endMs": 34000,
+      "durationMs": 11000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Voy, Señor; voy, Señor,",
+        "a trabajar alegre y con fervor.",
+        "Sí, voy, Señor, voy, Señor;",
+        "conmigo cuenta tú, Señor."
+      ],
+      "text": "Voy, Señor; voy, Señor,\na trabajar alegre y con fervor.\nSí, voy, Señor, voy, Señor;\nconmigo cuenta tú, Señor.",
+      "rawTimestamp": "00:34:00",
+      "startMs": 34000,
+      "endMs": 59000,
+      "durationMs": 25000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Ahora, en la batalla, ven, cíñeme,",
+        "Señor;",
+        "tu célica armadura dé aliento, fe y",
+        "valor."
+      ],
+      "text": "Ahora, en la batalla, ven, cíñeme,\nSeñor;\ntu célica armadura dé aliento, fe y\nvalor.",
+      "rawTimestamp": "00:59:00",
+      "startMs": 59000,
+      "endMs": 72000,
+      "durationMs": 13000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Para vencer las huestes del fiero",
+        "tentador,",
+        "conmigo cuenta tú, Señor."
+      ],
+      "text": "Para vencer las huestes del fiero\ntentador,\nconmigo cuenta tú, Señor.",
+      "rawTimestamp": "01:12:00",
+      "startMs": 72000,
+      "endMs": 84000,
+      "durationMs": 12000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Voy, Señor; voy, Señor,",
+        "a trabajar alegre y con fervor.",
+        "Sí, voy, Señor, voy, Señor;",
+        "conmigo cuenta tú, Señor."
+      ],
+      "text": "Voy, Señor; voy, Señor,\na trabajar alegre y con fervor.\nSí, voy, Señor, voy, Señor;\nconmigo cuenta tú, Señor.",
+      "rawTimestamp": "01:24:00",
+      "startMs": 84000,
+      "endMs": 108000,
+      "durationMs": 24000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "La carga que soporta la pobre",
+        "humanidad,",
+        "con todos mis esfuerzos yo debo",
+        "aliviar;"
+      ],
+      "text": "La carga que soporta la pobre\nhumanidad,\ncon todos mis esfuerzos yo debo\naliviar;",
+      "rawTimestamp": "01:48:00",
+      "startMs": 108000,
+      "endMs": 121000,
+      "durationMs": 13000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "para salvar las almas, doquier me",
+        "toque estar,",
+        "conmigo cuenta tú, Señor."
+      ],
+      "text": "para salvar las almas, doquier me\ntoque estar,\nconmigo cuenta tú, Señor.",
+      "rawTimestamp": "02:01:00",
+      "startMs": 121000,
+      "endMs": 133000,
+      "durationMs": 12000
+    },
+    {
+      "index": 10,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Voy, Señor; voy, Señor,",
+        "a trabajar alegre y con fervor.",
+        "Sí, voy, Señor, voy, Señor;",
+        "conmigo cuenta tú, Señor."
+      ],
+      "text": "Voy, Señor; voy, Señor,\na trabajar alegre y con fervor.\nSí, voy, Señor, voy, Señor;\nconmigo cuenta tú, Señor.",
+      "rawTimestamp": "02:13:00",
+      "startMs": 133000,
+      "endMs": 162690,
+      "durationMs": 29690
+    }
+  ]
+}

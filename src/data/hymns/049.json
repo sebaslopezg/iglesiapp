@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 49,
+  "paddedNumber": "049",
+  "title": "Cristo, ya la noche cierra",
+  "bibleReference": "Salmo 42:8",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "049 - Cristo, ya la noche cierra.mp3",
+      "durationMs": 124035
+    },
+    "instrumental": {
+      "file": "049 - Cristo, ya la noche cierra.mp3",
+      "durationMs": 123768
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Cristo, ya la noche cierra"
+      ],
+      "text": "Cristo, ya la noche cierra",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 11000,
+      "durationMs": 11000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Cristo, ya la noche cierra;",
+        "al turbado da solaz;",
+        "nuestro error te confesamos;",
+        "da reposo, calma y paz."
+      ],
+      "text": "Cristo, ya la noche cierra;\nal turbado da solaz;\nnuestro error te confesamos;\nda reposo, calma y paz.",
+      "rawTimestamp": "00:11:00",
+      "startMs": 11000,
+      "endMs": 37000,
+      "durationMs": 26000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Cuando el enemigo asalte",
+        "y ande en torno destrucción,",
+        "que tus ángeles, oh Padre,",
+        "den amparo y protección."
+      ],
+      "text": "Cuando el enemigo asalte\ny ande en torno destrucción,\nque tus ángeles, oh Padre,\nden amparo y protección.",
+      "rawTimestamp": "00:37:00",
+      "startMs": 37000,
+      "endMs": 65000,
+      "durationMs": 28000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Aunque lóbrega la noche,",
+        "siempre vernos tú podrás;",
+        "vigi (ante, sin cansarte,",
+        "a tu pueblo guardarás."
+      ],
+      "text": "Aunque lóbrega la noche,\nsiempre vernos tú podrás;\nvigi (ante, sin cansarte,\na tu pueblo guardarás.",
+      "rawTimestamp": "01:05:00",
+      "startMs": 65000,
+      "endMs": 91000,
+      "durationMs": 26000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Si la muerte nos alcanza",
+        "en el lecho nuestro aquí,",
+        "que Jesús en su gran día",
+        "nos despierte en gloria allí."
+      ],
+      "text": "Si la muerte nos alcanza\nen el lecho nuestro aquí,\nque Jesús en su gran día\nnos despierte en gloria allí.",
+      "rawTimestamp": "01:31:00",
+      "startMs": 91000,
+      "endMs": 124035,
+      "durationMs": 33035
+    }
+  ]
+}

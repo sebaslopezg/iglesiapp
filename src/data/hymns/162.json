@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 162,
+  "paddedNumber": "162",
+  "title": "En presencia estar de Cristo",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "162 - En presencia estar de Cristo.mp3",
+      "durationMs": 255234
+    },
+    "instrumental": {
+      "file": "162 - En presencia estar de Cristo.mp3",
+      "durationMs": 254981
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "En presencia estar de Cristo"
+      ],
+      "text": "En presencia estar de Cristo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 27000,
+      "durationMs": 27000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "En presencia estar de Cristo,",
+        "ver su rostro, ¿qué será,",
+        "cuando al fin, en pleno gozo,",
+        "mi alma le contemplará?"
+      ],
+      "text": "En presencia estar de Cristo,\nver su rostro, ¿qué será,\ncuando al fin, en pleno gozo,\nmi alma le contemplará?",
+      "rawTimestamp": "00:27:00",
+      "startMs": 27000,
+      "endMs": 52000,
+      "durationMs": 25000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cara a cara espero verle",
+        "cuando venga en gloria y luz;",
+        "cara a cara allá en el cielo",
+        "he de ver a mi Jesús."
+      ],
+      "text": "Cara a cara espero verle\ncuando venga en gloria y luz;\ncara a cara allá en el cielo\nhe de ver a mi Jesús.",
+      "rawTimestamp": "00:52:00",
+      "startMs": 52000,
+      "endMs": 82000,
+      "durationMs": 30000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Solo tras oscuro velo",
+        "hoy lo puedo aquí mirar,",
+        "pero pronto viene el día",
+        "que su gloria ha de mostrar."
+      ],
+      "text": "Solo tras oscuro velo\nhoy lo puedo aquí mirar,\npero pronto viene el día\nque su gloria ha de mostrar.",
+      "rawTimestamp": "01:22:00",
+      "startMs": 82000,
+      "endMs": 107000,
+      "durationMs": 25000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cara a cara espero verle",
+        "cuando venga en gloria y luz;",
+        "cara a cara allá en el cielo",
+        "he de ver a mi Jesús."
+      ],
+      "text": "Cara a cara espero verle\ncuando venga en gloria y luz;\ncara a cara allá en el cielo\nhe de ver a mi Jesús.",
+      "rawTimestamp": "01:47:00",
+      "startMs": 107000,
+      "endMs": 137000,
+      "durationMs": 30000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "iCuánto gozo habrá con Cristo",
+        "cuando no haya más dolor,",
+        "cuando cesen los peligros",
+        "al abrigo de su amor!"
+      ],
+      "text": "iCuánto gozo habrá con Cristo\ncuando no haya más dolor,\ncuando cesen los peligros\nal abrigo de su amor!",
+      "rawTimestamp": "02:17:00",
+      "startMs": 137000,
+      "endMs": 162000,
+      "durationMs": 25000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cara a cara espero verle",
+        "cuando venga en gloria y luz;",
+        "cara a cara allá en el cielo",
+        "he de ver a mi Jesús."
+      ],
+      "text": "Cara a cara espero verle\ncuando venga en gloria y luz;\ncara a cara allá en el cielo\nhe de ver a mi Jesús.",
+      "rawTimestamp": "02:42:00",
+      "startMs": 162000,
+      "endMs": 192000,
+      "durationMs": 30000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Cara a cara, jcuán glorioso",
+        "ha de ser así vivir,",
+        "ver el rostro de quien quiso",
+        "nuestras almas redimir!"
+      ],
+      "text": "Cara a cara, jcuán glorioso\nha de ser así vivir,\nver el rostro de quien quiso\nnuestras almas redimir!",
+      "rawTimestamp": "03:12:00",
+      "startMs": 192000,
+      "endMs": 218000,
+      "durationMs": 26000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cara a cara espero verle",
+        "cuando venga en gloria y luz;",
+        "cara a cara allá en el cielo",
+        "he de ver a mi Jesús."
+      ],
+      "text": "Cara a cara espero verle\ncuando venga en gloria y luz;\ncara a cara allá en el cielo\nhe de ver a mi Jesús.",
+      "rawTimestamp": "03:38:00",
+      "startMs": 218000,
+      "endMs": 255234,
+      "durationMs": 37234
+    }
+  ]
+}

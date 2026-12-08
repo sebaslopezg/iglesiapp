@@ -1,0 +1,218 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 258,
+  "paddedNumber": "258",
+  "title": "Tú dejaste tu trono",
+  "bibleReference": "Lucas 2:7",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "258 - Tu dejaste tu trono.mp3",
+      "durationMs": 236251
+    },
+    "instrumental": {
+      "file": "258 - Tu dejaste tu trono.mp3",
+      "durationMs": 236722
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Tú dejaste tu trono"
+      ],
+      "text": "Tú dejaste tu trono",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 11000,
+      "durationMs": 11000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Tú dejaste tu trono y corona por",
+        "al venir a Belén a nacer;"
+      ],
+      "text": "Tú dejaste tu trono y corona por\nal venir a Belén a nacer;",
+      "rawTimestamp": "00:11:00",
+      "startMs": 11000,
+      "endMs": 24000,
+      "durationMs": 13000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "mas a ti no fue dado el entrar en",
+        "mesón,",
+        "y en pesebre te hicieron yacer."
+      ],
+      "text": "mas a ti no fue dado el entrar en\nmesón,\ny en pesebre te hicieron yacer.",
+      "rawTimestamp": "00:24:00",
+      "startMs": 24000,
+      "endMs": 38000,
+      "durationMs": 14000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Ven a mi corazón, oh Cristo,",
+        "pues en él hay lugar para ti.",
+        "Ven a mi corazón, oh Cristo, ven,",
+        "pues en él hay lugar para ti."
+      ],
+      "text": "Ven a mi corazón, oh Cristo,\npues en él hay lugar para ti.\nVen a mi corazón, oh Cristo, ven,\npues en él hay lugar para ti.",
+      "rawTimestamp": "00:38:00",
+      "startMs": 38000,
+      "endMs": 64000,
+      "durationMs": 26000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "En el cielo las huestes gloriosas",
+        "te dan",
+        "alabanza y seráfico honor,"
+      ],
+      "text": "En el cielo las huestes gloriosas\nte dan\nalabanza y seráfico honor,",
+      "rawTimestamp": "01:04:00",
+      "startMs": 64000,
+      "endMs": 78000,
+      "durationMs": 14000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "mas humilde viniste a la tierra",
+        "a sufrir",
+        "por salvar al más vil",
+        "pecador."
+      ],
+      "text": "mas humilde viniste a la tierra\na sufrir\npor salvar al más vil\npecador.",
+      "rawTimestamp": "01:18:00",
+      "startMs": 78000,
+      "endMs": 90000,
+      "durationMs": 12000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Ven a mi corazón, oh Cristo,",
+        "pues en él hay lugar para ti.",
+        "Ven a mi corazón, oh Cristo, ven,",
+        "pues en él hay lugar para ti."
+      ],
+      "text": "Ven a mi corazón, oh Cristo,\npues en él hay lugar para ti.\nVen a mi corazón, oh Cristo, ven,\npues en él hay lugar para ti.",
+      "rawTimestamp": "01:30:00",
+      "startMs": 90000,
+      "endMs": 117000,
+      "durationMs": 27000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Tú viniste, Señor, con tu gran",
+        "bendición,",
+        "para dar libertad y salud;"
+      ],
+      "text": "Tú viniste, Señor, con tu gran\nbendición,\npara dar libertad y salud;",
+      "rawTimestamp": "01:57:00",
+      "startMs": 117000,
+      "endMs": 131000,
+      "durationMs": 14000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "mas con saña furiosa te hicieron",
+        "morir",
+        "aunque vieron tu amor",
+        "yvirtud."
+      ],
+      "text": "mas con saña furiosa te hicieron\nmorir\naunque vieron tu amor\nyvirtud.",
+      "rawTimestamp": "02:11:00",
+      "startMs": 131000,
+      "endMs": 144000,
+      "durationMs": 13000
+    },
+    {
+      "index": 10,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Ven a mi corazón, oh Cristo,",
+        "pues en él hay lugar para ti.",
+        "Ven a mi corazón, oh Cristo, ven,",
+        "pues en él hay lugar para ti."
+      ],
+      "text": "Ven a mi corazón, oh Cristo,\npues en él hay lugar para ti.\nVen a mi corazón, oh Cristo, ven,\npues en él hay lugar para ti.",
+      "rawTimestamp": "02:24:00",
+      "startMs": 144000,
+      "endMs": 171000,
+      "durationMs": 27000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Alabanzas sublimes los cielos",
+        "darán",
+        "cuando vengas glorioso de allí,"
+      ],
+      "text": "Alabanzas sublimes los cielos\ndarán\ncuando vengas glorioso de allí,",
+      "rawTimestamp": "02:51:00",
+      "startMs": 171000,
+      "endMs": 185000,
+      "durationMs": 14000
+    },
+    {
+      "index": 12,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "y tu voz entre nubes dirá:",
+        "\"Ven a mí,",
+        "que a mi lado hay lugar para ti\"."
+      ],
+      "text": "y tu voz entre nubes dirá:\n\"Ven a mí,\nque a mi lado hay lugar para ti\".",
+      "rawTimestamp": "03:05:00",
+      "startMs": 185000,
+      "endMs": 198000,
+      "durationMs": 13000
+    },
+    {
+      "index": 13,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Ven a mi corazón, oh Cristo,",
+        "pues en él hay lugar para ti.",
+        "Ven a mi corazón, oh Cristo, ven,",
+        "pues en él hay lugar para ti."
+      ],
+      "text": "Ven a mi corazón, oh Cristo,\npues en él hay lugar para ti.\nVen a mi corazón, oh Cristo, ven,\npues en él hay lugar para ti.",
+      "rawTimestamp": "03:18:00",
+      "startMs": 198000,
+      "endMs": 236251,
+      "durationMs": 38251
+    }
+  ]
+}

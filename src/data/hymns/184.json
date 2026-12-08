@@ -1,0 +1,113 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 184,
+  "paddedNumber": "184",
+  "title": "Nunca te rindas",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "184 - Nunca te rindas.mp3",
+      "durationMs": 134374
+    },
+    "instrumental": {
+      "file": "184 - Nunca te rindas.mp3",
+      "durationMs": 134374
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Nunca te rindas"
+      ],
+      "text": "Nunca te rindas",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 6000,
+      "durationMs": 6000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Días hay, lo sé, en que triste",
+        "te sientes",
+        "y sin esperanza estás.",
+        "Pero existe un Dios que promete",
+        "ayudarte,",
+        "y fuerzas tu alma tendrá."
+      ],
+      "text": "Días hay, lo sé, en que triste\nte sientes\ny sin esperanza estás.\nPero existe un Dios que promete\nayudarte,\ny fuerzas tu alma tendrá.",
+      "rawTimestamp": "00:06:00",
+      "startMs": 6000,
+      "endMs": 35000,
+      "durationMs": 29000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Nunca te rindas, Cristo ya viene,",
+        "y su rostro pronto verás.",
+        "Nunca te rindas, Cristo ya viene;",
+        "nos llevará asu hogar."
+      ],
+      "text": "Nunca te rindas, Cristo ya viene,\ny su rostro pronto verás.\nNunca te rindas, Cristo ya viene;\nnos llevará asu hogar.",
+      "rawTimestamp": "00:35:00",
+      "startMs": 35000,
+      "endMs": 67000,
+      "durationMs": 32000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Este mundo cruel no será para",
+        "siempre,",
+        "el mal pronto terminará;"
+      ],
+      "text": "Este mundo cruel no será para\nsiempre,\nel mal pronto terminará;",
+      "rawTimestamp": "01:07:00",
+      "startMs": 67000,
+      "endMs": 82000,
+      "durationMs": 15000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "y mi fe en Jesús cada día es más",
+        "fuerte,",
+        "pues sé que Jesús volverá."
+      ],
+      "text": "y mi fe en Jesús cada día es más\nfuerte,\npues sé que Jesús volverá.",
+      "rawTimestamp": "01:22:00",
+      "startMs": 82000,
+      "endMs": 97000,
+      "durationMs": 15000
+    },
+    {
+      "index": 6,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Nunca te rindas, Cristo ya viene,",
+        "y su rostro pronto verás.",
+        "Nunca te rindas, Cristo ya viene;",
+        "nos llevará asu hogar."
+      ],
+      "text": "Nunca te rindas, Cristo ya viene,\ny su rostro pronto verás.\nNunca te rindas, Cristo ya viene;\nnos llevará asu hogar.",
+      "rawTimestamp": "01:37:00",
+      "startMs": 97000,
+      "endMs": 134374,
+      "durationMs": 37374
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 493,
+  "paddedNumber": "493",
+  "title": "Hoy quiero trabajar contigo",
+  "bibleReference": "Marcos 10:45",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "493 - Hoy quiero trabajar contigo.mp3",
+      "durationMs": 127947
+    },
+    "instrumental": {
+      "file": "493 - Hoy quiero trabajar contigo.mp3",
+      "durationMs": 127896
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Hoy quiero trabajar contigo"
+      ],
+      "text": "Hoy quiero trabajar contigo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Hoy quiero trabajar contigo, Dios,",
+        "aunque indigno soy, y pecador."
+      ],
+      "text": "Hoy quiero trabajar contigo, Dios,\naunque indigno soy, y pecador.",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 27000,
+      "durationMs": 18000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Me rindo entero a ti, te doy mi",
+        "corazón, para poder vivir",
+        "contigo, Dios."
+      ],
+      "text": "Me rindo entero a ti, te doy mi\ncorazón, para poder vivir\ncontigo, Dios.",
+      "rawTimestamp": "00:27:00",
+      "startMs": 27000,
+      "endMs": 46000,
+      "durationMs": 19000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Al ir a trabajar contigo, Dios,",
+        "dame tu gracia hoy para amar;"
+      ],
+      "text": "Al ir a trabajar contigo, Dios,\ndame tu gracia hoy para amar;",
+      "rawTimestamp": "00:46:00",
+      "startMs": 46000,
+      "endMs": 65000,
+      "durationMs": 19000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "al pobre, ayudar; a enfermos,",
+        "consolar,",
+        "y almas alcanzar contigo, Dios."
+      ],
+      "text": "al pobre, ayudar; a enfermos,\nconsolar,\ny almas alcanzar contigo, Dios.",
+      "rawTimestamp": "01:05:00",
+      "startMs": 65000,
+      "endMs": 83000,
+      "durationMs": 18000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "Queremos trabajar contigo, Dios,",
+        "hasta poder llegar a tu hogar,"
+      ],
+      "text": "Queremos trabajar contigo, Dios,\nhasta poder llegar a tu hogar,",
+      "rawTimestamp": "01:23:00",
+      "startMs": 83000,
+      "endMs": 103000,
+      "durationMs": 20000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "donde la humanidad gozosa",
+        "cantará",
+        "y siempre morará contigo, Dios."
+      ],
+      "text": "donde la humanidad gozosa\ncantará\ny siempre morará contigo, Dios.",
+      "rawTimestamp": "01:43:00",
+      "startMs": 103000,
+      "endMs": 127947,
+      "durationMs": 24947
+    }
+  ]
+}

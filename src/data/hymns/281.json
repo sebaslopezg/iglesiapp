@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 281,
+  "paddedNumber": "281",
+  "title": "He decidido seguir a Cristo",
+  "bibleReference": "Lucas 9:57, 62",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "281 - He decidido seguir a Cristo.mp3",
+      "durationMs": 77348
+    },
+    "instrumental": {
+      "file": "281 - He decidido seguir a Cristo.mp3",
+      "durationMs": 77558
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "He decidido seguir a Cristo"
+      ],
+      "text": "He decidido seguir a Cristo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "He decidido seguir a Cristo,",
+        "he decidido seguir a Cristo,",
+        "he decidido seguir a Cristo.",
+        "No vuelvo atrás, no vuelvo atrás."
+      ],
+      "text": "He decidido seguir a Cristo,\nhe decidido seguir a Cristo,\nhe decidido seguir a Cristo.\nNo vuelvo atrás, no vuelvo atrás.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 30000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Si otros vuelven, yo sigo a Cristo,",
+        "si otros vuelven, yo sigo a Cristo,",
+        "si otros vuelven, yo sigo a Cristo.",
+        "No vuelvo atrás, no vuelvo atrás."
+      ],
+      "text": "Si otros vuelven, yo sigo a Cristo,\nsi otros vuelven, yo sigo a Cristo,\nsi otros vuelven, yo sigo a Cristo.\nNo vuelvo atrás, no vuelvo atrás.",
+      "rawTimestamp": "00:30:00",
+      "startMs": 30000,
+      "endMs": 52000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "La cruz delante y el mundo atrás,",
+        "la cruz delante y el mundo atrás,",
+        "la cruz delante y el mundo atrás.",
+        "No vuelvo atrás, no vuelvo atrás."
+      ],
+      "text": "La cruz delante y el mundo atrás,\nla cruz delante y el mundo atrás,\nla cruz delante y el mundo atrás.\nNo vuelvo atrás, no vuelvo atrás.",
+      "rawTimestamp": "00:52:00",
+      "startMs": 52000,
+      "endMs": 77348,
+      "durationMs": 25348
+    }
+  ]
+}

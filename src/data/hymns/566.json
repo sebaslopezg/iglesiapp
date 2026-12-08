@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 566,
+  "paddedNumber": "566",
+  "title": "Centinelas del Maestro",
+  "bibleReference": "Isaías 52:7, 8",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "566 - Centinelas del Maestro.mp3",
+      "durationMs": 169587
+    },
+    "instrumental": {
+      "file": "566 - Centinelas del Maestro.mp3",
+      "durationMs": 169848
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Centinelas del Maestro"
+      ],
+      "text": "Centinelas del Maestro",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 40000,
+      "durationMs": 40000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Centinelas del Maestro,",
+        "por doquiera pregonad",
+        "de la cruz las buenas nuevas,",
+        "de Jesús y su bondad."
+      ],
+      "text": "Centinelas del Maestro,\npor doquiera pregonad\nde la cruz las buenas nuevas,\nde Jesús y su bondad.",
+      "rawTimestamp": "00:40:00",
+      "startMs": 40000,
+      "endMs": 61000,
+      "durationMs": 21000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Centinelas del Maestro,",
+        "la trompeta haced oír;",
+        "y que el hombre que la escuche,",
+        "vida pueda recibir."
+      ],
+      "text": "Centinelas del Maestro,\nla trompeta haced oír;\ny que el hombre que la escuche,\nvida pueda recibir.",
+      "rawTimestamp": "01:01:00",
+      "startMs": 61000,
+      "endMs": 82000,
+      "durationMs": 21000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Por la cima de los montes,",
+        "por los valles, por el mar,",
+        "por doquier el evangelio",
+        "hoy os toca proclamar."
+      ],
+      "text": "Por la cima de los montes,\npor los valles, por el mar,\npor doquier el evangelio\nhoy os toca proclamar.",
+      "rawTimestamp": "01:22:00",
+      "startMs": 82000,
+      "endMs": 102000,
+      "durationMs": 20000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Centinelas del Maestro,",
+        "la trompeta haced oír;",
+        "y que el hombre que la escuche,",
+        "vida pueda recibir."
+      ],
+      "text": "Centinelas del Maestro,\nla trompeta haced oír;\ny que el hombre que la escuche,\nvida pueda recibir.",
+      "rawTimestamp": "01:42:00",
+      "startMs": 102000,
+      "endMs": 123000,
+      "durationMs": 21000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "A los antros del pecado,",
+        "dondequiera haya aflicción,",
+        "id con las alegres nuevas",
+        "de la plena redención."
+      ],
+      "text": "A los antros del pecado,\ndondequiera haya aflicción,\nid con las alegres nuevas\nde la plena redención.",
+      "rawTimestamp": "02:03:00",
+      "startMs": 123000,
+      "endMs": 143000,
+      "durationMs": 20000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Centinelas del Maestro,",
+        "la trompeta haced oír;",
+        "y que el hombre que la escuche,",
+        "vida pueda recibir."
+      ],
+      "text": "Centinelas del Maestro,\nla trompeta haced oír;\ny que el hombre que la escuche,\nvida pueda recibir.",
+      "rawTimestamp": "02:23:00",
+      "startMs": 143000,
+      "endMs": 169587,
+      "durationMs": 26587
+    }
+  ]
+}

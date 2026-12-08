@@ -1,0 +1,141 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 460,
+  "paddedNumber": "460",
+  "title": "Quiero estar cerca de Cristo",
+  "bibleReference": "Hebreos 10:21, 22",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "460 - Quiero estar cerca de Cristo.mp3",
+      "durationMs": 198112
+    },
+    "instrumental": {
+      "file": "460 - Quiero estar cerca de Cristo.mp3",
+      "durationMs": 197904
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Quiero estar cerca de Cristo"
+      ],
+      "text": "Quiero estar cerca de Cristo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 15000,
+      "durationMs": 15000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Quiero estar cerca de Cristo,",
+        "en su presencia habitar."
+      ],
+      "text": "Quiero estar cerca de Cristo,\nen su presencia habitar.",
+      "rawTimestamp": "00:15:00",
+      "startMs": 15000,
+      "endMs": 31000,
+      "durationMs": 16000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Siempre yo quiero servirlo,",
+        "siempre a su lado he de andar."
+      ],
+      "text": "Siempre yo quiero servirlo,\nsiempre a su lado he de andar.",
+      "rawTimestamp": "00:31:00",
+      "startMs": 31000,
+      "endMs": 46000,
+      "durationMs": 15000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Quiero estar junto a mi Cristo,",
+        "quiero estar cerca de él.",
+        "Es un Amigo constante",
+        "yun Salvador siempre fiel."
+      ],
+      "text": "Quiero estar junto a mi Cristo,\nquiero estar cerca de él.\nEs un Amigo constante\nyun Salvador siempre fiel.",
+      "rawTimestamp": "00:46:00",
+      "startMs": 46000,
+      "endMs": 75000,
+      "durationMs": 29000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Quiero estar cerca de Cristo,",
+        "i nada me separará!",
+        "Pues por su gracia soy salvo,",
+        "su voluntad he de obrar."
+      ],
+      "text": "Quiero estar cerca de Cristo,\ni nada me separará!\nPues por su gracia soy salvo,\nsu voluntad he de obrar.",
+      "rawTimestamp": "01:15:00",
+      "startMs": 75000,
+      "endMs": 104000,
+      "durationMs": 29000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Quiero estar junto a mi Cristo,",
+        "quiero estar cerca de él.",
+        "Es un Amigo constante",
+        "yun Salvador siempre fiel."
+      ],
+      "text": "Quiero estar junto a mi Cristo,\nquiero estar cerca de él.\nEs un Amigo constante\nyun Salvador siempre fiel.",
+      "rawTimestamp": "01:44:00",
+      "startMs": 104000,
+      "endMs": 134000,
+      "durationMs": 30000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Quiero estar junto a mi Cristo,",
+        "su fortaleza me da.",
+        "Quiero contar sus bondades,",
+        "y en su sendero avanzar."
+      ],
+      "text": "Quiero estar junto a mi Cristo,\nsu fortaleza me da.\nQuiero contar sus bondades,\ny en su sendero avanzar.",
+      "rawTimestamp": "02:14:00",
+      "startMs": 134000,
+      "endMs": 163000,
+      "durationMs": 29000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Quiero estar junto a mi Cristo,",
+        "quiero estar cerca de él.",
+        "Es un Amigo constante",
+        "yun Salvador siempre fiel."
+      ],
+      "text": "Quiero estar junto a mi Cristo,\nquiero estar cerca de él.\nEs un Amigo constante\nyun Salvador siempre fiel.",
+      "rawTimestamp": "02:43:00",
+      "startMs": 163000,
+      "endMs": 198112,
+      "durationMs": 35112
+    }
+  ]
+}

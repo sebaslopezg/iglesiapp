@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 448,
+  "paddedNumber": "448",
+  "title": "Salvador, mi bien eterno",
+  "bibleReference": "Salmo 145:18",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "448 - Salvador, mi bien eterno.mp3",
+      "durationMs": 168855
+    },
+    "instrumental": {
+      "file": "448 - Salvador, mi bien eterno.mp3",
+      "durationMs": 169378
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Salvador, mi bien eterno"
+      ],
+      "text": "Salvador, mi bien eterno",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 25000,
+      "durationMs": 25000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Salvador, mi bien eterno,",
+        "más que vida para mí,",
+        "en mi fatigosa senda",
+        "tenme siempre junto a ti;"
+      ],
+      "text": "Salvador, mi bien eterno,\nmás que vida para mí,\nen mi fatigosa senda\ntenme siempre junto a ti;",
+      "rawTimestamp": "00:25:00",
+      "startMs": 25000,
+      "endMs": 49000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "junto a ti, junto a ti,",
+        "junto a ti, junto a ti;",
+        "en mi fatigosa senda",
+        "tenme siempre junto a ti."
+      ],
+      "text": "junto a ti, junto a ti,\njunto a ti, junto a ti;\nen mi fatigosa senda\ntenme siempre junto a ti.",
+      "rawTimestamp": "00:49:00",
+      "startMs": 49000,
+      "endMs": 72000,
+      "durationMs": 23000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "No me afano por placeres,",
+        "ni renombre busco aquí;",
+        "vengan pruebas o desdenes,",
+        "tenme siempre junto a ti;"
+      ],
+      "text": "No me afano por placeres,\nni renombre busco aquí;\nvengan pruebas o desdenes,\ntenme siempre junto a ti;",
+      "rawTimestamp": "01:12:00",
+      "startMs": 72000,
+      "endMs": 94000,
+      "durationMs": 22000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "junto a ti, junto a ti,",
+        "junto a ti, junto a ti;",
+        "vengan pruebas o desdenes,",
+        "tenme siempre junto a ti."
+      ],
+      "text": "junto a ti, junto a ti,\njunto a ti, junto a ti;\nvengan pruebas o desdenes,\ntenme siempre junto a ti.",
+      "rawTimestamp": "01:34:00",
+      "startMs": 94000,
+      "endMs": 117000,
+      "durationMs": 23000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "En el valle de la muerte",
+        "no te alejes, sino allí,",
+        "tu presencia me aliente",
+        "tenme siempre junto a ti;"
+      ],
+      "text": "En el valle de la muerte\nno te alejes, sino allí,\ntu presencia me aliente\ntenme siempre junto a ti;",
+      "rawTimestamp": "01:57:00",
+      "startMs": 117000,
+      "endMs": 139000,
+      "durationMs": 22000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "junto a ti, junto a ti,",
+        "junto a ti, junto a ti;",
+        "tu presencia me aliente,",
+        "tenme siempre junto a ti."
+      ],
+      "text": "junto a ti, junto a ti,\njunto a ti, junto a ti;\ntu presencia me aliente,\ntenme siempre junto a ti.",
+      "rawTimestamp": "02:19:00",
+      "startMs": 139000,
+      "endMs": 168855,
+      "durationMs": 29855
+    }
+  ]
+}

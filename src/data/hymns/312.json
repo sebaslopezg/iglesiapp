@@ -1,0 +1,208 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 312,
+  "paddedNumber": "312",
+  "title": "Día grande viene",
+  "bibleReference": "Sofonías 1:14",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "312 - Dia grande viene.mp3",
+      "durationMs": 133590
+    },
+    "instrumental": {
+      "file": "312 - Dia grande viene.mp3",
+      "durationMs": 134217
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Día grande viene"
+      ],
+      "text": "Día grande viene",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 7000,
+      "durationMs": 7000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Día grande viene, un día grande,",
+        "día grande viene y cerca está,"
+      ],
+      "text": "Día grande viene, un día grande,\ndía grande viene y cerca está,",
+      "rawTimestamp": "00:07:00",
+      "startMs": 7000,
+      "endMs": 17000,
+      "durationMs": 10000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "cuando justos y malos",
+        "separados quedarán.",
+        "iOh! hermano, ¿apercibido",
+        "estás?"
+      ],
+      "text": "cuando justos y malos\nseparados quedarán.\niOh! hermano, ¿apercibido\nestás?",
+      "rawTimestamp": "00:17:00",
+      "startMs": 17000,
+      "endMs": 27000,
+      "durationMs": 10000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "¿Te hallas listo?,",
+        "¿te hallas listo para el fallo",
+        "del gran tribunal?"
+      ],
+      "text": "¿Te hallas listo?,\n¿te hallas listo para el fallo\ndel gran tribunal?",
+      "rawTimestamp": "00:27:00",
+      "startMs": 27000,
+      "endMs": 37000,
+      "durationMs": 10000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "¿Te hallas listo?,",
+        "¿te hallas listo para el tribunal?"
+      ],
+      "text": "¿Te hallas listo?,\n¿te hallas listo para el tribunal?",
+      "rawTimestamp": "00:37:00",
+      "startMs": 37000,
+      "endMs": 47000,
+      "durationMs": 10000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Día triste viene, un día triste,",
+        "día triste viene y cerca está,",
+        "cuando: \"Id pecadores,"
+      ],
+      "text": "Día triste viene, un día triste,\ndía triste viene y cerca está,\ncuando: \"Id pecadores,",
+      "rawTimestamp": "00:47:00",
+      "startMs": 47000,
+      "endMs": 59000,
+      "durationMs": 12000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "no os conozco\", el Juez dirá.",
+        "iOh! hermano, ¿apercibido estás?"
+      ],
+      "text": "no os conozco\", el Juez dirá.\niOh! hermano, ¿apercibido estás?",
+      "rawTimestamp": "00:59:00",
+      "startMs": 59000,
+      "endMs": 67000,
+      "durationMs": 8000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "¿Te hallas listo?,",
+        "¿te hallas listo para el fallo",
+        "del gran tribunal?"
+      ],
+      "text": "¿Te hallas listo?,\n¿te hallas listo para el fallo\ndel gran tribunal?",
+      "rawTimestamp": "01:07:00",
+      "startMs": 67000,
+      "endMs": 77000,
+      "durationMs": 10000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "¿Te hallas listo?,",
+        "¿te hallas listo para el tribunal?"
+      ],
+      "text": "¿Te hallas listo?,\n¿te hallas listo para el tribunal?",
+      "rawTimestamp": "01:17:00",
+      "startMs": 77000,
+      "endMs": 86000,
+      "durationMs": 9000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Día alegre viene, un día alegre,",
+        "día alegre viene y cerca está;",
+        "mas su luz brilla solo en"
+      ],
+      "text": "Día alegre viene, un día alegre,\ndía alegre viene y cerca está;\nmas su luz brilla solo en",
+      "rawTimestamp": "01:26:00",
+      "startMs": 86000,
+      "endMs": 99000,
+      "durationMs": 13000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "los que aman al Señor.",
+        "iOh! hermano, ¿apercibido estás?"
+      ],
+      "text": "los que aman al Señor.\niOh! hermano, ¿apercibido estás?",
+      "rawTimestamp": "01:39:00",
+      "startMs": 99000,
+      "endMs": 106000,
+      "durationMs": 7000
+    },
+    {
+      "index": 12,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "¿Te hallas listo?,",
+        "¿te hallas listo para el fallo",
+        "del gran tribunal?"
+      ],
+      "text": "¿Te hallas listo?,\n¿te hallas listo para el fallo\ndel gran tribunal?",
+      "rawTimestamp": "01:46:00",
+      "startMs": 106000,
+      "endMs": 117000,
+      "durationMs": 11000
+    },
+    {
+      "index": 13,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "¿Te hallas listo?,",
+        "¿te hallas listo para el tribunal?"
+      ],
+      "text": "¿Te hallas listo?,\n¿te hallas listo para el tribunal?",
+      "rawTimestamp": "01:57:00",
+      "startMs": 117000,
+      "endMs": 133590,
+      "durationMs": 16590
+    }
+  ]
+}

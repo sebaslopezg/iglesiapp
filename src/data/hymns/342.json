@@ -1,0 +1,220 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 342,
+  "paddedNumber": "342",
+  "title": "Después del río",
+  "bibleReference": "Josué 3:14-17",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "342 - Despues del rio.mp3",
+      "durationMs": 224783
+    },
+    "instrumental": {
+      "file": "342 - Despues del rio.mp3",
+      "durationMs": 224888
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Después del río"
+      ],
+      "text": "Después del río",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 17000,
+      "durationMs": 17000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "He oído de una tierra hermosa y",
+        "soñada,",
+        "un lugar en donde la alegría es",
+        "total;"
+      ],
+      "text": "He oído de una tierra hermosa y\nsoñada,\nun lugar en donde la alegría es\ntotal;",
+      "rawTimestamp": "00:17:00",
+      "startMs": 17000,
+      "endMs": 34000,
+      "durationMs": 17000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "con mis ojos la diviso no muy",
+        "distante,",
+        "mis oídos ya escuchando música",
+        "están."
+      ],
+      "text": "con mis ojos la diviso no muy\ndistante,\nmis oídos ya escuchando música\nestán.",
+      "rawTimestamp": "00:34:00",
+      "startMs": 34000,
+      "endMs": 50000,
+      "durationMs": 16000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Cansadora es la vida aquí",
+        "de este lado,",
+        "y mis brazos casi ya no pueden",
+        "remar;"
+      ],
+      "text": "Cansadora es la vida aquí\nde este lado,\ny mis brazos casi ya no pueden\nremar;",
+      "rawTimestamp": "00:50:00",
+      "startMs": 50000,
+      "endMs": 66000,
+      "durationMs": 16000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "agotados y heri dos por",
+        "tantos días;",
+        "necesito encontrar el Puerto",
+        "de amor."
+      ],
+      "text": "agotados y heri dos por\ntantos días;\nnecesito encontrar el Puerto\nde amor.",
+      "rawTimestamp": "01:06:00",
+      "startMs": 66000,
+      "endMs": 82000,
+      "durationMs": 16000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Después del río existe un lugar",
+        "para mí,",
+        "después del río existe paz."
+      ],
+      "text": "Después del río existe un lugar\npara mí,\ndespués del río existe paz.",
+      "rawTimestamp": "01:22:00",
+      "startMs": 82000,
+      "endMs": 98000,
+      "durationMs": 16000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Después del río habrá felicidad",
+        "sin fin,",
+        "con mi Jesús voy a morar."
+      ],
+      "text": "Después del río habrá felicidad\nsin fin,\ncon mi Jesús voy a morar.",
+      "rawTimestamp": "01:38:00",
+      "startMs": 98000,
+      "endMs": 117000,
+      "durationMs": 19000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "He soñado con aquellas bellas",
+        "moradas,",
+        "que ninguno ha visto en este",
+        "mundo jamás;"
+      ],
+      "text": "He soñado con aquellas bellas\nmoradas,\nque ninguno ha visto en este\nmundo jamás;",
+      "rawTimestamp": "01:57:00",
+      "startMs": 117000,
+      "endMs": 135000,
+      "durationMs": 18000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "de belleza que no puede ser",
+        "comparada,",
+        "pues la gloria del Señor se",
+        "encuentra allí."
+      ],
+      "text": "de belleza que no puede ser\ncomparada,\npues la gloria del Señor se\nencuentra allí.",
+      "rawTimestamp": "02:15:00",
+      "startMs": 135000,
+      "endMs": 151000,
+      "durationMs": 16000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Mucho más hermoso que el sol",
+        "al ponerse,",
+        "o el reflejo del rocío en una flor,"
+      ],
+      "text": "Mucho más hermoso que el sol\nal ponerse,\no el reflejo del rocío en una flor,",
+      "rawTimestamp": "02:31:00",
+      "startMs": 151000,
+      "endMs": 167000,
+      "durationMs": 16000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "es aquel encuentro para los",
+        "redimidos;",
+        "pues valió la pena aquí luchar",
+        "y vencer."
+      ],
+      "text": "es aquel encuentro para los\nredimidos;\npues valió la pena aquí luchar\ny vencer.",
+      "rawTimestamp": "02:47:00",
+      "startMs": 167000,
+      "endMs": 183000,
+      "durationMs": 16000
+    },
+    {
+      "index": 12,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Después del río existe un lugar",
+        "para mí,",
+        "después del río existe paz."
+      ],
+      "text": "Después del río existe un lugar\npara mí,\ndespués del río existe paz.",
+      "rawTimestamp": "03:03:00",
+      "startMs": 183000,
+      "endMs": 199000,
+      "durationMs": 16000
+    },
+    {
+      "index": 13,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Después del río habrá felicidad",
+        "sin fin,",
+        "con mi Jesús voy a morar."
+      ],
+      "text": "Después del río habrá felicidad\nsin fin,\ncon mi Jesús voy a morar.",
+      "rawTimestamp": "03:19:00",
+      "startMs": 199000,
+      "endMs": 224783,
+      "durationMs": 25783
+    }
+  ]
+}

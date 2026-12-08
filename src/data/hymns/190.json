@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 190,
+  "paddedNumber": "190",
+  "title": "Santo Espíritu de Cristo",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "190 - Santo Espiritu de Cristo.mp3",
+      "durationMs": 158093
+    },
+    "instrumental": {
+      "file": "190 - Santo Espiritu de Cristo.mp3",
+      "durationMs": 158145
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Santo Espíritu de Cristo"
+      ],
+      "text": "Santo Espíritu de Cristo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Santo Espíritu de Cristo,",
+        "ora en este corazón,",
+        "lléname de tu presencia,",
+        "cólmame de bendición."
+      ],
+      "text": "Santo Espíritu de Cristo,\nora en este corazón,\nlléname de tu presencia,\ncólmame de bendición.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 26000,
+      "durationMs": 18000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "¡Cólmame! ¡Cólmame!",
+        "¡Ven ahora y cólmame!",
+        "¡Cólmame de tu presencia!",
+        "¡Ven, oh ven y cólmame!"
+      ],
+      "text": "¡Cólmame! ¡Cólmame!\n¡Ven ahora y cólmame!\n¡Cólmame de tu presencia!\n¡Ven, oh ven y cólmame!",
+      "rawTimestamp": "00:26:00",
+      "startMs": 26000,
+      "endMs": 44000,
+      "durationMs": 18000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Santo Espíritu, lo puedes,",
+        "aunque cómo, no lo sé;",
+        "mas si tú mis ruegos oyes,",
+        "sé que puro yo seré."
+      ],
+      "text": "Santo Espíritu, lo puedes,\naunque cómo, no lo sé;\nmas si tú mis ruegos oyes,\nsé que puro yo seré.",
+      "rawTimestamp": "00:44:00",
+      "startMs": 44000,
+      "endMs": 62000,
+      "durationMs": 18000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "¡Cólmame! ¡Cólmame!",
+        "¡Ven ahora y cólmame!",
+        "¡Cólmame de tu presencia!",
+        "¡Ven, oh ven y cólmame!"
+      ],
+      "text": "¡Cólmame! ¡Cólmame!\n¡Ven ahora y cólmame!\n¡Cólmame de tu presencia!\n¡Ven, oh ven y cólmame!",
+      "rawTimestamp": "01:02:00",
+      "startMs": 62000,
+      "endMs": 80000,
+      "durationMs": 18000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Débil soy, flaqueza todo,",
+        "as me postro a tus pies,",
+        "para que tu amor eterno,",
+        "fuerte, puro y fiel me des."
+      ],
+      "text": "Débil soy, flaqueza todo,\nas me postro a tus pies,\npara que tu amor eterno,\nfuerte, puro y fiel me des.",
+      "rawTimestamp": "01:20:00",
+      "startMs": 80000,
+      "endMs": 98000,
+      "durationMs": 18000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "¡Cólmame! ¡Cólmame!",
+        "¡Ven ahora y cólmame!",
+        "¡Cólmame de tu presencia!",
+        "¡Ven, oh ven y cólmame!"
+      ],
+      "text": "¡Cólmame! ¡Cólmame!\n¡Ven ahora y cólmame!\n¡Cólmame de tu presencia!\n¡Ven, oh ven y cólmame!",
+      "rawTimestamp": "01:38:00",
+      "startMs": 98000,
+      "endMs": 116000,
+      "durationMs": 18000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Lávame, bendice y salva",
+        "cuerpo, alma, espíritu;",
+        "a me salvas, me consuelas,",
+        "e bondad me colmas tú."
+      ],
+      "text": "Lávame, bendice y salva\ncuerpo, alma, espíritu;\na me salvas, me consuelas,\ne bondad me colmas tú.",
+      "rawTimestamp": "01:56:00",
+      "startMs": 116000,
+      "endMs": 134000,
+      "durationMs": 18000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "¡Cólmame! ¡Cólmame!",
+        "¡Ven ahora y cólmame!",
+        "¡Cólmame de tu presencia!",
+        "¡Ven, oh ven y cólmame!"
+      ],
+      "text": "¡Cólmame! ¡Cólmame!\n¡Ven ahora y cólmame!\n¡Cólmame de tu presencia!\n¡Ven, oh ven y cólmame!",
+      "rawTimestamp": "02:14:00",
+      "startMs": 134000,
+      "endMs": 158093,
+      "durationMs": 24093
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 187,
+  "paddedNumber": "187",
+  "title": "Aunque anochezca",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "187 - Aunque anochezca.mp3",
+      "durationMs": 173348
+    },
+    "instrumental": {
+      "file": "187 - Aunque anochezca.mp3",
+      "durationMs": 173349
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Aunque anochezca"
+      ],
+      "text": "Aunque anochezca",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Aunque anochezca, vendrá la",
+        "aurora",
+        "de un nuevo día primaveral.",
+        "Se irán las penas, y Cristo en",
+        "gloria",
+        "a sus mansiones nos llevará."
+      ],
+      "text": "Aunque anochezca, vendrá la\naurora\nde un nuevo día primaveral.\nSe irán las penas, y Cristo en\ngloria\na sus mansiones nos llevará.",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 48000,
+      "durationMs": 39000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Cuando amanezca, no habrá más",
+        "sombras;",
+        "no habrá temores, ni tempestad.",
+        "En ese día, que no demora,",
+        "la dicha eterna siempre será."
+      ],
+      "text": "Cuando amanezca, no habrá más\nsombras;\nno habrá temores, ni tempestad.\nEn ese día, que no demora,\nla dicha eterna siempre será.",
+      "rawTimestamp": "00:48:00",
+      "startMs": 48000,
+      "endMs": 88000,
+      "durationMs": 40000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Cuando amanezca, Cristo",
+        "amoroso,",
+        "con mano amiga nos llevará",
+        "por las riberas de aquel hermoso",
+        "y transparente mar de cristal."
+      ],
+      "text": "Cuando amanezca, Cristo\namoroso,\ncon mano amiga nos llevará\npor las riberas de aquel hermoso\ny transparente mar de cristal.",
+      "rawTimestamp": "01:28:00",
+      "startMs": 88000,
+      "endMs": 127000,
+      "durationMs": 39000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Cuando amanezca, nos",
+        "juntaremos",
+        "con redimidos de toda edad.",
+        "No habrá más llanto, ni \"adiós\"",
+        "diremos",
+        "en el eterno, feliz hogar."
+      ],
+      "text": "Cuando amanezca, nos\njuntaremos\ncon redimidos de toda edad.\nNo habrá más llanto, ni \"adiós\"\ndiremos\nen el eterno, feliz hogar.",
+      "rawTimestamp": "02:07:00",
+      "startMs": 127000,
+      "endMs": 173348,
+      "durationMs": 46348
+    }
+  ]
+}

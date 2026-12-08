@@ -1,0 +1,103 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 100,
+  "paddedNumber": "100",
+  "title": "¡Dulces momentos!",
+  "bibleReference": "Lucas 23:46",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "100 - Dulces momentos.mp3",
+      "durationMs": 172199
+    },
+    "instrumental": {
+      "file": "100 - Dulces momentos.mp3",
+      "durationMs": 172199
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¡Dulces momentos!"
+      ],
+      "text": "¡Dulces momentos!",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "iDulces momentos",
+        "consoladores",
+        "los que me paso junto a la cruz!",
+        "Allí sufriendo crueles dolores",
+        "veo al Cordero, Cristo Jesús."
+      ],
+      "text": "iDulces momentos\nconsoladores\nlos que me paso junto a la cruz!\nAllí sufriendo crueles dolores\nveo al Cordero, Cristo Jesús.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 48000,
+      "durationMs": 40000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "De sus heridas, la viva fuente",
+        "de pura sangre veo manar,",
+        "que, salpicando mi impura",
+        "frente,",
+        "la infame culpa logra borrar."
+      ],
+      "text": "De sus heridas, la viva fuente\nde pura sangre veo manar,\nque, salpicando mi impura\nfrente,\nla infame culpa logra borrar.",
+      "rawTimestamp": "00:48:00",
+      "startMs": 48000,
+      "endMs": 87000,
+      "durationMs": 39000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Veo su angustia ya terminada,",
+        "hecha la ofrenda de la",
+        "expiación;",
+        "su noble frente, mustia,",
+        "inclinada,",
+        "y consumada mi redención."
+      ],
+      "text": "Veo su angustia ya terminada,\nhecha la ofrenda de la\nexpiación;\nsu noble frente, mustia,\ninclinada,\ny consumada mi redención.",
+      "rawTimestamp": "01:27:00",
+      "startMs": 87000,
+      "endMs": 126000,
+      "durationMs": 39000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "iDulces momentos, ricos en",
+        "dones,",
+        "de paz y gracia, de vida y luz!",
+        "Solo hay consuelo y",
+        "bendiciones,",
+        "cerca de Cristo, junto a la cruz."
+      ],
+      "text": "iDulces momentos, ricos en\ndones,\nde paz y gracia, de vida y luz!\nSolo hay consuelo y\nbendiciones,\ncerca de Cristo, junto a la cruz.",
+      "rawTimestamp": "02:06:00",
+      "startMs": 126000,
+      "endMs": 172199,
+      "durationMs": 46199
+    }
+  ]
+}

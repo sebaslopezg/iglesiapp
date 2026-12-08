@@ -1,0 +1,157 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 451,
+  "paddedNumber": "451",
+  "title": "Cerca, más cerca",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "451 - Cerca, mas cerca.mp3",
+      "durationMs": 275592
+    },
+    "instrumental": {
+      "file": "451 - Cerca, mas cerca.mp3",
+      "durationMs": 275278
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Cerca, más cerca"
+      ],
+      "text": "Cerca, más cerca",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 23000,
+      "durationMs": 23000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Cerca, más cerca, Cristo, de ti,",
+        "fiel Salvador y mi eterno solaz;",
+        "guárdame junto a tu corazón;"
+      ],
+      "text": "Cerca, más cerca, Cristo, de ti,\nfiel Salvador y mi eterno solaz;\nguárdame junto a tu corazón;",
+      "rawTimestamp": "00:23:00",
+      "startMs": 23000,
+      "endMs": 58000,
+      "durationMs": 35000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "siempre me abrigue ese Puerto",
+        "de paz,",
+        "siempre me abrigue ese",
+        "Puerto de paz."
+      ],
+      "text": "siempre me abrigue ese Puerto\nde paz,\nsiempre me abrigue ese\nPuerto de paz.",
+      "rawTimestamp": "00:58:00",
+      "startMs": 58000,
+      "endMs": 82000,
+      "durationMs": 24000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Cerca, más cerca; nada traeré,",
+        "nada de mérito, al pie de tu cruz;",
+        "solo mi herido y vil corazón,"
+      ],
+      "text": "Cerca, más cerca; nada traeré,\nnada de mérito, al pie de tu cruz;\nsolo mi herido y vil corazón,",
+      "rawTimestamp": "01:22:00",
+      "startMs": 82000,
+      "endMs": 116000,
+      "durationMs": 34000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "porque en tu sangre lo limpies,",
+        "Jesús.",
+        "porque en tu sangre lo",
+        "limpies, Jesús."
+      ],
+      "text": "porque en tu sangre lo limpies,\nJesús.\nporque en tu sangre lo\nlimpies, Jesús.",
+      "rawTimestamp": "01:56:00",
+      "startMs": 116000,
+      "endMs": 140000,
+      "durationMs": 24000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Cerca, más cerca: tuyo seré;",
+        "dejo con gozo el pecado falaz,",
+        "todo su orgullo, pompa",
+        "Y Placer;"
+      ],
+      "text": "Cerca, más cerca: tuyo seré;\ndejo con gozo el pecado falaz,\ntodo su orgullo, pompa\nY Placer;",
+      "rawTimestamp": "02:20:00",
+      "startMs": 140000,
+      "endMs": 175000,
+      "durationMs": 35000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Cristo inmolado es mi eterno",
+        "solaz,",
+        "Cristo inmolado es mi eterno",
+        "solaz."
+      ],
+      "text": "Cristo inmolado es mi eterno\nsolaz,\nCristo inmolado es mi eterno\nsolaz.",
+      "rawTimestamp": "02:55:00",
+      "startMs": 175000,
+      "endMs": 199000,
+      "durationMs": 24000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Cerca, más cerca hasta el fin,",
+        "hasta que ancle en el Puerto",
+        "de amor,",
+        "do por los siglos viva feliz,"
+      ],
+      "text": "Cerca, más cerca hasta el fin,\nhasta que ancle en el Puerto\nde amor,\ndo por los siglos viva feliz,",
+      "rawTimestamp": "03:19:00",
+      "startMs": 199000,
+      "endMs": 234000,
+      "durationMs": 35000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "cerca, más cerca, de mi Salvador,",
+        "cerca, más cerca, de mi Salvador."
+      ],
+      "text": "cerca, más cerca, de mi Salvador,\ncerca, más cerca, de mi Salvador.",
+      "rawTimestamp": "03:54:00",
+      "startMs": 234000,
+      "endMs": 275592,
+      "durationMs": 41592
+    }
+  ]
+}

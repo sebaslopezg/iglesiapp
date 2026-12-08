@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 534,
+  "paddedNumber": "534",
+  "title": "En tu nombre comenzamos",
+  "bibleReference": "Salmo 25:4-5",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "534 - En tu nombre comenzamos.mp3",
+      "durationMs": 140094
+    },
+    "instrumental": {
+      "file": "534 - En tu nombre comenzamos.mp3",
+      "durationMs": 140408
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "En tu nombre comenzamos"
+      ],
+      "text": "En tu nombre comenzamos",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 13000,
+      "durationMs": 13000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "En tu nombre comenzamos",
+        "esta escuela, joh Señor!",
+        "Con fervor te suplicamos",
+        "seas nuestro Director."
+      ],
+      "text": "En tu nombre comenzamos\nesta escuela, joh Señor!\nCon fervor te suplicamos\nseas nuestro Director.",
+      "rawTimestamp": "00:13:00",
+      "startMs": 13000,
+      "endMs": 33000,
+      "durationMs": 20000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cada sábado venimos",
+        "a tu escuela, joh Jesús!",
+        "Ven, Señor, a instruirnos",
+        "en la ciencia de la cruz."
+      ],
+      "text": "Cada sábado venimos\na tu escuela, joh Jesús!\nVen, Señor, a instruirnos\nen la ciencia de la cruz.",
+      "rawTimestamp": "00:33:00",
+      "startMs": 33000,
+      "endMs": 52000,
+      "durationMs": 19000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Esta escuela nos enseña",
+        "tu Palabra a obedecer,",
+        "y tu Ley en nuestra vida",
+        "ante el mundo a enaltecer."
+      ],
+      "text": "Esta escuela nos enseña\ntu Palabra a obedecer,\ny tu Ley en nuestra vida\nante el mundo a enaltecer.",
+      "rawTimestamp": "00:52:00",
+      "startMs": 52000,
+      "endMs": 71000,
+      "durationMs": 19000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cada sábado venimos",
+        "a tu escuela, joh Jesús!",
+        "Ven, Señor, a instruirnos",
+        "en la ciencia de la cruz."
+      ],
+      "text": "Cada sábado venimos\na tu escuela, joh Jesús!\nVen, Señor, a instruirnos\nen la ciencia de la cruz.",
+      "rawTimestamp": "01:11:00",
+      "startMs": 71000,
+      "endMs": 94000,
+      "durationMs": 23000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Ven, Señor, a enseñarnos",
+        "tus preceptos a cumplir.",
+        "Ya reunidos, esperamos",
+        "tu presencia aquí sentir."
+      ],
+      "text": "Ven, Señor, a enseñarnos\ntus preceptos a cumplir.\nYa reunidos, esperamos\ntu presencia aquí sentir.",
+      "rawTimestamp": "01:34:00",
+      "startMs": 94000,
+      "endMs": 116000,
+      "durationMs": 22000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cada sábado venimos",
+        "a tu escuela, joh Jesús!",
+        "Ven, Señor, a instruirnos",
+        "en la ciencia de la cruz."
+      ],
+      "text": "Cada sábado venimos\na tu escuela, joh Jesús!\nVen, Señor, a instruirnos\nen la ciencia de la cruz.",
+      "rawTimestamp": "01:56:00",
+      "startMs": 116000,
+      "endMs": 140094,
+      "durationMs": 24094
+    }
+  ]
+}

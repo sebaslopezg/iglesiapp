@@ -1,0 +1,133 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 74,
+  "paddedNumber": "074",
+  "title": "Himno al Creador",
+  "bibleReference": "Salmo 95:6",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "074 - Himno al Creador.mp3",
+      "durationMs": 129619
+    },
+    "instrumental": {
+      "file": "074 - Himno al Creador.mp3",
+      "durationMs": 129620
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Himno al Creador"
+      ],
+      "text": "Himno al Creador",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 13000,
+      "durationMs": 13000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Que cada ser vivo, cual rico",
+        "presente,",
+        "entone su canto al gran Creador.",
+        "Él hizo el universo, es Dios",
+        "omnipotente,"
+      ],
+      "text": "Que cada ser vivo, cual rico\npresente,\nentone su canto al gran Creador.\nÉl hizo el universo, es Dios\nomnipotente,",
+      "rawTimestamp": "00:13:00",
+      "startMs": 13000,
+      "endMs": 34000,
+      "durationMs": 21000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "que a todos sustenta con gracia y",
+        "amor.",
+        "Su nube protege del sol del",
+        "desierto,"
+      ],
+      "text": "que a todos sustenta con gracia y\namor.\nSu nube protege del sol del\ndesierto,",
+      "rawTimestamp": "00:34:00",
+      "startMs": 34000,
+      "endMs": 48000,
+      "durationMs": 14000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "columna es de fuego que imparte",
+        "gran luz.",
+        "Y para el peregrino el fin es ya cierto:",
+        "quien guía a su pueblo es Cristo",
+        "Jesús."
+      ],
+      "text": "columna es de fuego que imparte\ngran luz.\nY para el peregrino el fin es ya cierto:\nquien guía a su pueblo es Cristo\nJesús.",
+      "rawTimestamp": "00:48:00",
+      "startMs": 48000,
+      "endMs": 69000,
+      "durationMs": 21000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Sus leyes gobiernan planetas",
+        "y estrel las",
+        "a los que en el espacio su rumbo",
+        "marcó.",
+        "Colinas y montes, arroyos y ríos,"
+      ],
+      "text": "Sus leyes gobiernan planetas\ny estrel las\na los que en el espacio su rumbo\nmarcó.\nColinas y montes, arroyos y ríos,",
+      "rawTimestamp": "01:09:00",
+      "startMs": 69000,
+      "endMs": 90000,
+      "durationMs": 21000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "los mares y lagos proclaman a",
+        "Dios.",
+        "Alcemos las voces con gran",
+        "regocijo,"
+      ],
+      "text": "los mares y lagos proclaman a\nDios.\nAlcemos las voces con gran\nregocijo,",
+      "rawTimestamp": "01:30:00",
+      "startMs": 90000,
+      "endMs": 104000,
+      "durationMs": 14000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "cantemos un himno a nuestro",
+        "Hacedor.",
+        "Se acerca aquel día feliz en que",
+        "todos",
+        "loores daremos al gran Creador."
+      ],
+      "text": "cantemos un himno a nuestro\nHacedor.\nSe acerca aquel día feliz en que\ntodos\nloores daremos al gran Creador.",
+      "rawTimestamp": "01:44:00",
+      "startMs": 104000,
+      "endMs": 129619,
+      "durationMs": 25619
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 248,
+  "paddedNumber": "248",
+  "title": "Que mi vida entera esté",
+  "bibleReference": "Filipenses 1:21",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "248 - Que mi vida entera este.mp3",
+      "durationMs": 221022
+    },
+    "instrumental": {
+      "file": "248 - Que mi vida entera este.mp3",
+      "durationMs": 221127
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Que mi vida entera esté"
+      ],
+      "text": "Que mi vida entera esté",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 17000,
+      "durationMs": 17000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Que mi vida entera esté",
+        "consagrada a ti, Señor;",
+        "que a mis manos pueda guiar",
+        "el impulso de tu amor."
+      ],
+      "text": "Que mi vida entera esté\nconsagrada a ti, Señor;\nque a mis manos pueda guiar\nel impulso de tu amor.",
+      "rawTimestamp": "00:17:00",
+      "startMs": 17000,
+      "endMs": 41000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Lávame en la sangre del Señor,",
+        "límpiame de toda mi maldad;",
+        "ríndote mi vida; hazla pues, Señor,",
+        "tuya por la eternidad."
+      ],
+      "text": "Lávame en la sangre del Señor,\nlímpiame de toda mi maldad;\nríndote mi vida; hazla pues, Señor,\ntuya por la eternidad.",
+      "rawTimestamp": "00:41:00",
+      "startMs": 41000,
+      "endMs": 66000,
+      "durationMs": 25000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Que mis labios, al hablar,",
+        "hablen solo de tu amor;",
+        "que mis bienes ocultar",
+        "no los pueda a ti, Señor."
+      ],
+      "text": "Que mis labios, al hablar,\nhablen solo de tu amor;\nque mis bienes ocultar\nno los pueda a ti, Señor.",
+      "rawTimestamp": "01:06:00",
+      "startMs": 66000,
+      "endMs": 91000,
+      "durationMs": 25000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Lávame en la sangre del Señor,",
+        "límpiame de toda mi maldad;",
+        "ríndote mi vida; hazla pues, Señor,",
+        "tuya por la eternidad."
+      ],
+      "text": "Lávame en la sangre del Señor,\nlímpiame de toda mi maldad;\nríndote mi vida; hazla pues, Señor,\ntuya por la eternidad.",
+      "rawTimestamp": "01:31:00",
+      "startMs": 91000,
+      "endMs": 116000,
+      "durationMs": 25000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Que mi tiempo todo esté",
+        "consagrado atu loor,",
+        "y mi mente y su poder",
+        "pueda emplearlos en tu",
+        "honor."
+      ],
+      "text": "Que mi tiempo todo esté\nconsagrado atu loor,\ny mi mente y su poder\npueda emplearlos en tu\nhonor.",
+      "rawTimestamp": "01:56:00",
+      "startMs": 116000,
+      "endMs": 140000,
+      "durationMs": 24000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Lávame en la sangre del Señor,",
+        "límpiame de toda mi maldad;",
+        "ríndote mi vida; hazla pues, Señor,",
+        "tuya por la eternidad."
+      ],
+      "text": "Lávame en la sangre del Señor,\nlímpiame de toda mi maldad;\nríndote mi vida; hazla pues, Señor,\ntuya por la eternidad.",
+      "rawTimestamp": "02:20:00",
+      "startMs": 140000,
+      "endMs": 165000,
+      "durationMs": 25000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Toma, oh Dios, mi voluntad,",
+        "y hazla tuya, nada más,",
+        "y este pobre corazón;",
+        "Ytu trono en él tendrás."
+      ],
+      "text": "Toma, oh Dios, mi voluntad,\ny hazla tuya, nada más,\ny este pobre corazón;\nYtu trono en él tendrás.",
+      "rawTimestamp": "02:45:00",
+      "startMs": 165000,
+      "endMs": 189000,
+      "durationMs": 24000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Lávame en la sangre del Señor,",
+        "límpiame de toda mi maldad;",
+        "ríndote mi vida; hazla pues, Señor,",
+        "tuya por la eternidad."
+      ],
+      "text": "Lávame en la sangre del Señor,\nlímpiame de toda mi maldad;\nríndote mi vida; hazla pues, Señor,\ntuya por la eternidad.",
+      "rawTimestamp": "03:09:00",
+      "startMs": 189000,
+      "endMs": 221022,
+      "durationMs": 32022
+    }
+  ]
+}

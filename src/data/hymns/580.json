@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 580,
+  "paddedNumber": "580",
+  "title": "Las aguas del bautismo",
+  "bibleReference": "Romanos 6:3",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "580 - Las aguas del bautismo.mp3",
+      "durationMs": 153260
+    },
+    "instrumental": {
+      "file": "580 - Las aguas del bautismo.mp3",
+      "durationMs": 152633
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Las aguas del bautismo"
+      ],
+      "text": "Las aguas del bautismo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "En las aguas de la muerte",
+        "sumergido fue Jesús;",
+        "mas su amor no fue apagado",
+        "por las penas de la cruz."
+      ],
+      "text": "En las aguas de la muerte\nsumergido fue Jesús;\nmas su amor no fue apagado\npor las penas de la cruz.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 33000,
+      "durationMs": 23000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Levantose de la tumba,",
+        "sus cadenas quebrantó,",
+        "y triunfante y victorioso",
+        "a los cielos ascendió."
+      ],
+      "text": "Levantose de la tumba,\nsus cadenas quebrantó,\ny triunfante y victorioso\na los cielos ascendió.",
+      "rawTimestamp": "00:33:00",
+      "startMs": 33000,
+      "endMs": 56000,
+      "durationMs": 23000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "En las aguas del bautismo",
+        "hoy confieso yo mi fe:",
+        "Jesucristo me ha salvado",
+        "y en su amor me gozaré."
+      ],
+      "text": "En las aguas del bautismo\nhoy confieso yo mi fe:\nJesucristo me ha salvado\ny en su amor me gozaré.",
+      "rawTimestamp": "00:56:00",
+      "startMs": 56000,
+      "endMs": 79000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "En las aguas, humillado,",
+        "a Jesús siguiendo voy;",
+        "desde ahora para el mundo",
+        "y el pecado muerto estoy."
+      ],
+      "text": "En las aguas, humillado,\na Jesús siguiendo voy;\ndesde ahora para el mundo\ny el pecado muerto estoy.",
+      "rawTimestamp": "01:19:00",
+      "startMs": 79000,
+      "endMs": 101000,
+      "durationMs": 22000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Ya que estoy crucificado,",
+        "¿cómo más podré pecar?;",
+        "por su gracia transformado,",
+        "vida nueva he de llevar."
+      ],
+      "text": "Ya que estoy crucificado,\n¿cómo más podré pecar?;\npor su gracia transformado,\nvida nueva he de llevar.",
+      "rawTimestamp": "01:41:00",
+      "startMs": 101000,
+      "endMs": 124000,
+      "durationMs": 23000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "A las aguas del bautismo",
+        "me llevó la contrición;",
+        "desde ahora me consagro",
+        "al que obró mi redención."
+      ],
+      "text": "A las aguas del bautismo\nme llevó la contrición;\ndesde ahora me consagro\nal que obró mi redención.",
+      "rawTimestamp": "02:04:00",
+      "startMs": 124000,
+      "endMs": 153260,
+      "durationMs": 29260
+    }
+  ]
+}

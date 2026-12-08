@@ -1,0 +1,128 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 447,
+  "paddedNumber": "447",
+  "title": "Más santidad dame",
+  "bibleReference": "Hebreos 12:14",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "447 - Mas santidad dame.mp3",
+      "durationMs": 118883
+    },
+    "instrumental": {
+      "file": "447 - Mas santidad dame.mp3",
+      "durationMs": 119249
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Más santidad dame"
+      ],
+      "text": "Más santidad dame",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 7000,
+      "durationMs": 7000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Más santidad dame, más odio",
+        "al mal,",
+        "más calma en las penas,",
+        "más alto ideal;"
+      ],
+      "text": "Más santidad dame, más odio\nal mal,\nmás calma en las penas,\nmás alto ideal;",
+      "rawTimestamp": "00:07:00",
+      "startMs": 7000,
+      "endMs": 25000,
+      "durationMs": 18000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "más fe en el Maestro, más",
+        "consagración,",
+        "más celo en servirle, más",
+        "fe en la oración."
+      ],
+      "text": "más fe en el Maestro, más\nconsagración,\nmás celo en servirle, más\nfe en la oración.",
+      "rawTimestamp": "00:25:00",
+      "startMs": 25000,
+      "endMs": 43000,
+      "durationMs": 18000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Más prudente hazme, más sabio",
+        "más firme en su causa, más",
+        "fuerte y más fiel;"
+      ],
+      "text": "Más prudente hazme, más sabio\nmás firme en su causa, más\nfuerte y más fiel;",
+      "rawTimestamp": "00:43:00",
+      "startMs": 43000,
+      "endMs": 60000,
+      "durationMs": 17000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "más recto en la vida, más triste al",
+        "pecar,",
+        "más humilde hijo, más",
+        "pronto en amar."
+      ],
+      "text": "más recto en la vida, más triste al\npecar,\nmás humilde hijo, más\npronto en amar.",
+      "rawTimestamp": "01:00:00",
+      "startMs": 60000,
+      "endMs": 78000,
+      "durationMs": 18000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Más pureza dame, más fuerza en",
+        "Jesús;",
+        "más de su dominio, más",
+        "paz en la cruz;"
+      ],
+      "text": "Más pureza dame, más fuerza en\nJesús;\nmás de su dominio, más\npaz en la cruz;",
+      "rawTimestamp": "01:18:00",
+      "startMs": 78000,
+      "endMs": 95000,
+      "durationMs": 17000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "más rica esperanza, más obras",
+        "aquí,",
+        "más ansia del cielo,",
+        "más gozo allí."
+      ],
+      "text": "más rica esperanza, más obras\naquí,\nmás ansia del cielo,\nmás gozo allí.",
+      "rawTimestamp": "01:35:00",
+      "startMs": 95000,
+      "endMs": 118883,
+      "durationMs": 23883
+    }
+  ]
+}

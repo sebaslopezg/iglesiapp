@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 93,
+  "paddedNumber": "093",
+  "title": "Hubo Uno que quiso",
+  "bibleReference": "1 Pedro 2:22-24",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "093 - Hubo Uno que quiso.mp3",
+      "durationMs": 160026
+    },
+    "instrumental": {
+      "file": "093 - Hubo Uno que quiso.mp3",
+      "durationMs": 158929
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Hubo Uno que quiso"
+      ],
+      "text": "Hubo Uno que quiso",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Hubo Uno que quiso por mí",
+        "padecer",
+        "y morir, por mi alma salvar;",
+        "el camino tan cruento a la cruz",
+        "recorrer,",
+        "para así mis pecados lavar."
+      ],
+      "text": "Hubo Uno que quiso por mí\npadecer\ny morir, por mi alma salvar;\nel camino tan cruento a la cruz\nrecorrer,\npara así mis pecados lavar.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 34000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iEn la cruz, en la cruz",
+        "mis pecados clavó!",
+        "iCuánto quiso por mí padecer!",
+        "Con angustia a la cruz",
+        "fue el benigno Jesús,",
+        "y en su cuerpo mis culpas llevó."
+      ],
+      "text": "iEn la cruz, en la cruz\nmis pecados clavó!\niCuánto quiso por mí padecer!\nCon angustia a la cruz\nfue el benigno Jesús,\ny en su cuerpo mis culpas llevó.",
+      "rawTimestamp": "00:34:00",
+      "startMs": 34000,
+      "endMs": 58000,
+      "durationMs": 24000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Él es todo ternura y amor para mí,",
+        "mi alma impura su sangre lavó;",
+        "ya no hay condenación, libre",
+        "soy, yo lo sé;",
+        "mi pecado en la cruz él clavó."
+      ],
+      "text": "Él es todo ternura y amor para mí,\nmi alma impura su sangre lavó;\nya no hay condenación, libre\nsoy, yo lo sé;\nmi pecado en la cruz él clavó.",
+      "rawTimestamp": "00:58:00",
+      "startMs": 58000,
+      "endMs": 81000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iEn la cruz, en la cruz",
+        "mis pecados clavó!",
+        "iCuánto quiso por mí padecer!",
+        "Con angustia a la cruz",
+        "fue el benigno Jesús,",
+        "y en su cuerpo mis culpas llevó."
+      ],
+      "text": "iEn la cruz, en la cruz\nmis pecados clavó!\niCuánto quiso por mí padecer!\nCon angustia a la cruz\nfue el benigno Jesús,\ny en su cuerpo mis culpas llevó.",
+      "rawTimestamp": "01:21:00",
+      "startMs": 81000,
+      "endMs": 105000,
+      "durationMs": 24000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Me atendré al Maestro, jamás",
+        "dejaré",
+        "el sendero que él mismo trazó,",
+        "y mis labios y mi alma alzarán",
+        "su canción,",
+        "pues él todas mis culpas quitó."
+      ],
+      "text": "Me atendré al Maestro, jamás\ndejaré\nel sendero que él mismo trazó,\ny mis labios y mi alma alzarán\nsu canción,\npues él todas mis culpas quitó.",
+      "rawTimestamp": "01:45:00",
+      "startMs": 105000,
+      "endMs": 128000,
+      "durationMs": 23000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iEn la cruz, en la cruz",
+        "mis pecados clavó!",
+        "iCuánto quiso por mí padecer!",
+        "Con angustia a la cruz",
+        "fue el benigno Jesús,",
+        "y en su cuerpo mis culpas llevó."
+      ],
+      "text": "iEn la cruz, en la cruz\nmis pecados clavó!\niCuánto quiso por mí padecer!\nCon angustia a la cruz\nfue el benigno Jesús,\ny en su cuerpo mis culpas llevó.",
+      "rawTimestamp": "02:08:00",
+      "startMs": 128000,
+      "endMs": 160026,
+      "durationMs": 32026
+    }
+  ]
+}

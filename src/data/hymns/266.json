@@ -1,0 +1,282 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 266,
+  "paddedNumber": "266",
+  "title": "Vivo por Cristo",
+  "bibleReference": "Gálatas 2:20",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "266 - Vivo por Cristo.mp3",
+      "durationMs": 339383
+    },
+    "instrumental": {
+      "file": "266 - Vivo por Cristo.mp3",
+      "durationMs": 338913
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Vivo por Cristo"
+      ],
+      "text": "Vivo por Cristo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 17000,
+      "durationMs": 17000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Vivo por Cristo, confiando en",
+        "su amor,",
+        "vida me imparte, poder y valor;"
+      ],
+      "text": "Vivo por Cristo, confiando en\nsu amor,\nvida me imparte, poder y valor;",
+      "rawTimestamp": "00:17:00",
+      "startMs": 17000,
+      "endMs": 35000,
+      "durationMs": 18000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "grande es el gozo que tengo por él,",
+        "es de mi senda Jesús",
+        "guía fiel."
+      ],
+      "text": "grande es el gozo que tengo por él,\nes de mi senda Jesús\nguía fiel.",
+      "rawTimestamp": "00:35:00",
+      "startMs": 35000,
+      "endMs": 53000,
+      "durationMs": 18000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh, Salvador bendito!, me doy",
+        "tan solo a ti,",
+        "porque tú en el Calvario te diste",
+        "allí por mí;"
+      ],
+      "text": "iOh, Salvador bendito!, me doy\ntan solo a ti,\nporque tú en el Calvario te diste\nallí por mí;",
+      "rawTimestamp": "00:53:00",
+      "startMs": 53000,
+      "endMs": 70000,
+      "durationMs": 17000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "no tengo más Maestro, yo fiel te",
+        "serviré;",
+        "a ti me doy pues tuyo soy, de mi",
+        "alma eterno Rey."
+      ],
+      "text": "no tengo más Maestro, yo fiel te\nserviré;\na ti me doy pues tuyo soy, de mi\nalma eterno Rey.",
+      "rawTimestamp": "01:10:00",
+      "startMs": 70000,
+      "endMs": 88000,
+      "durationMs": 18000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Vivo por Cristo, murió pues por",
+        "siempre servirle yo quisiera aquí;"
+      ],
+      "text": "Vivo por Cristo, murió pues por\nsiempre servirle yo quisiera aquí;",
+      "rawTimestamp": "01:28:00",
+      "startMs": 88000,
+      "endMs": 105000,
+      "durationMs": 17000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "porque me ha dado tal prueba",
+        "de amor",
+        "quiero rendirme por siempre al",
+        "Señor."
+      ],
+      "text": "porque me ha dado tal prueba\nde amor\nquiero rendirme por siempre al\nSeñor.",
+      "rawTimestamp": "01:45:00",
+      "startMs": 105000,
+      "endMs": 123000,
+      "durationMs": 18000
+    },
+    {
+      "index": 8,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh, Salvador bendito!, me doy",
+        "tan solo a ti,",
+        "porque tú en el Calvario te diste",
+        "allí por mí;"
+      ],
+      "text": "iOh, Salvador bendito!, me doy\ntan solo a ti,\nporque tú en el Calvario te diste\nallí por mí;",
+      "rawTimestamp": "02:03:00",
+      "startMs": 123000,
+      "endMs": 140000,
+      "durationMs": 17000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "no tengo más Maestro, yo fiel te",
+        "serviré;",
+        "a ti me doy pues tuyo soy, de mi",
+        "alma eterno Rey."
+      ],
+      "text": "no tengo más Maestro, yo fiel te\nserviré;\na ti me doy pues tuyo soy, de mi\nalma eterno Rey.",
+      "rawTimestamp": "02:20:00",
+      "startMs": 140000,
+      "endMs": 160000,
+      "durationMs": 20000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Vivo por Cristo, doquiera que",
+        "esté;",
+        "ya por su ayuda sus obras haré;"
+      ],
+      "text": "Vivo por Cristo, doquiera que\nesté;\nya por su ayuda sus obras haré;",
+      "rawTimestamp": "02:40:00",
+      "startMs": 160000,
+      "endMs": 178000,
+      "durationMs": 18000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "pruebas hoy llevo con gozo",
+        "y amor,",
+        "pues veo en ellas la cruz del",
+        "Señor."
+      ],
+      "text": "pruebas hoy llevo con gozo\ny amor,\npues veo en ellas la cruz del\nSeñor.",
+      "rawTimestamp": "02:58:00",
+      "startMs": 178000,
+      "endMs": 196000,
+      "durationMs": 18000
+    },
+    {
+      "index": 12,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh, Salvador bendito!, me doy",
+        "tan solo a ti,",
+        "porque tú en el Calvario te diste",
+        "allí por mí;"
+      ],
+      "text": "iOh, Salvador bendito!, me doy\ntan solo a ti,\nporque tú en el Calvario te diste\nallí por mí;",
+      "rawTimestamp": "03:16:00",
+      "startMs": 196000,
+      "endMs": 213000,
+      "durationMs": 17000
+    },
+    {
+      "index": 13,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "no tengo más Maestro, yo fiel te",
+        "serviré;",
+        "a ti me doy pues tuyo soy, de mi",
+        "alma eterno Rey."
+      ],
+      "text": "no tengo más Maestro, yo fiel te\nserviré;\na ti me doy pues tuyo soy, de mi\nalma eterno Rey.",
+      "rawTimestamp": "03:33:00",
+      "startMs": 213000,
+      "endMs": 234000,
+      "durationMs": 21000
+    },
+    {
+      "index": 14,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Vivo sirviendo, siguiendo al",
+        "Señor;",
+        "quiero imitar a mi buen Salvador."
+      ],
+      "text": "Vivo sirviendo, siguiendo al\nSeñor;\nquiero imitar a mi buen Salvador.",
+      "rawTimestamp": "03:54:00",
+      "startMs": 234000,
+      "endMs": 252000,
+      "durationMs": 18000
+    },
+    {
+      "index": 15,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Busco a las almas hablándoles",
+        "y es mi deseo ser constante",
+        "Yfiel."
+      ],
+      "text": "Busco a las almas hablándoles\ny es mi deseo ser constante\nYfiel.",
+      "rawTimestamp": "04:12:00",
+      "startMs": 252000,
+      "endMs": 270000,
+      "durationMs": 18000
+    },
+    {
+      "index": 16,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh, Salvador bendito!, me doy",
+        "tan solo a ti,",
+        "porque tú en el Calvario te diste",
+        "allí por mí;"
+      ],
+      "text": "iOh, Salvador bendito!, me doy\ntan solo a ti,\nporque tú en el Calvario te diste\nallí por mí;",
+      "rawTimestamp": "04:30:00",
+      "startMs": 270000,
+      "endMs": 287000,
+      "durationMs": 17000
+    },
+    {
+      "index": 17,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "no tengo más Maestro, yo fiel te",
+        "serviré;",
+        "a ti me doy pues tuyo soy, de mi",
+        "alma eterno Rey."
+      ],
+      "text": "no tengo más Maestro, yo fiel te\nserviré;\na ti me doy pues tuyo soy, de mi\nalma eterno Rey.",
+      "rawTimestamp": "04:47:00",
+      "startMs": 287000,
+      "endMs": 339383,
+      "durationMs": 52383
+    }
+  ]
+}

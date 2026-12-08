@@ -1,0 +1,142 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 357,
+  "paddedNumber": "357",
+  "title": "Jesús, tú eres mi alegría",
+  "bibleReference": "Juan 14:6",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "357 - Jesus, tu eres mi alegria.mp3",
+      "durationMs": 205792
+    },
+    "instrumental": {
+      "file": "357 - Jesus, tu eres mi alegria.mp3",
+      "durationMs": 205793
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Jesús, tú eres mi alegría"
+      ],
+      "text": "Jesús, tú eres mi alegría",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 16000,
+      "durationMs": 16000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Jesús, tú eres mi alegría,",
+        "Jesús, tú eres mi cantar.",
+        "Tú eres la senda más hermosa,"
+      ],
+      "text": "Jesús, tú eres mi alegría,\nJesús, tú eres mi cantar.\nTú eres la senda más hermosa,",
+      "rawTimestamp": "00:16:00",
+      "startMs": 16000,
+      "endMs": 39000,
+      "durationMs": 23000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "por donde yo quiero caminar.",
+        "Jesús, tú eres primavera",
+        "que hace todo florecer."
+      ],
+      "text": "por donde yo quiero caminar.\nJesús, tú eres primavera\nque hace todo florecer.",
+      "rawTimestamp": "00:39:00",
+      "startMs": 39000,
+      "endMs": 61000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Tú eres la llama que me",
+        "alumbra",
+        "y hace brillar todo mi ser."
+      ],
+      "text": "Tú eres la llama que me\nalumbra\ny hace brillar todo mi ser.",
+      "rawTimestamp": "01:01:00",
+      "startMs": 61000,
+      "endMs": 79000,
+      "durationMs": 18000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Jesús, tú eres melodía,",
+        "la voz, el canto y la emoción.",
+        "Tú eres la fuerza que me inspi a,",
+        "el canto aunque haya afliccióh.\""
+      ],
+      "text": "Jesús, tú eres melodía,\nla voz, el canto y la emoción.\nTú eres la fuerza que me inspi a,\nel canto aunque haya afliccióh.\"",
+      "rawTimestamp": "01:19:00",
+      "startMs": 79000,
+      "endMs": 109000,
+      "durationMs": 30000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Jesús, tú eres la esperanza",
+        "que da la paz al corazón.",
+        "Jesús, tú eres la energía",
+        "que mueve la vida a la acción."
+      ],
+      "text": "Jesús, tú eres la esperanza\nque da la paz al corazón.\nJesús, tú eres la energía\nque mueve la vida a la acción.",
+      "rawTimestamp": "01:49:00",
+      "startMs": 109000,
+      "endMs": 139000,
+      "durationMs": 30000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Jesús, tú eres mi camino,",
+        "verdad, vida y salvación.",
+        "Jesús, tú eres mi victoria,",
+        "motivo de mi adoración."
+      ],
+      "text": "Jesús, tú eres mi camino,\nverdad, vida y salvación.\nJesús, tú eres mi victoria,\nmotivo de mi adoración.",
+      "rawTimestamp": "02:19:00",
+      "startMs": 139000,
+      "endMs": 167000,
+      "durationMs": 28000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Jesús, mi Salvador querido,",
+        "ati dedico mi vivir.",
+        "Tú eres siempre mi sustento,",
+        "Jesús, tú eres todo en mí."
+      ],
+      "text": "Jesús, mi Salvador querido,\nati dedico mi vivir.\nTú eres siempre mi sustento,\nJesús, tú eres todo en mí.",
+      "rawTimestamp": "02:47:00",
+      "startMs": 167000,
+      "endMs": 205792,
+      "durationMs": 38792
+    }
+  ]
+}

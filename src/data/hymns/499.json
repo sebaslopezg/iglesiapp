@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 499,
+  "paddedNumber": "499",
+  "title": "Jesús anduvo por aquí",
+  "bibleReference": "Hechos 10:38",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "499 - Jesus anduvo por aqui.mp3",
+      "durationMs": 85566
+    },
+    "instrumental": {
+      "file": "499 - Jesus anduvo por aqui.mp3",
+      "durationMs": 87223
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Jesús anduvo por aquí"
+      ],
+      "text": "Jesús anduvo por aquí",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 6000,
+      "durationMs": 6000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Jesús anduvo por aquí",
+        "haciendo siempre el bien.",
+        "Su amor demuestra hoy en ti",
+        "sirviéndole también."
+      ],
+      "text": "Jesús anduvo por aquí\nhaciendo siempre el bien.\nSu amor demuestra hoy en ti\nsirviéndole también.",
+      "rawTimestamp": "00:06:00",
+      "startMs": 6000,
+      "endMs": 25000,
+      "durationMs": 19000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "A todos siempre ayudó,",
+        "amó al pecador.",
+        "Ayuda a aquel por quien murió",
+        "Jesús, tu Salvador."
+      ],
+      "text": "A todos siempre ayudó,\namó al pecador.\nAyuda a aquel por quien murió\nJesús, tu Salvador.",
+      "rawTimestamp": "00:25:00",
+      "startMs": 25000,
+      "endMs": 43000,
+      "durationMs": 18000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Jesús pagó, de la maldad,",
+        "rescate eficaz.",
+        "Si siembras hechos de bondad",
+        "cosecharás la paz."
+      ],
+      "text": "Jesús pagó, de la maldad,\nrescate eficaz.\nSi siembras hechos de bondad\ncosecharás la paz.",
+      "rawTimestamp": "00:43:00",
+      "startMs": 43000,
+      "endMs": 85566,
+      "durationMs": 42566
+    }
+  ]
+}

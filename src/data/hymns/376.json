@@ -1,0 +1,170 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 376,
+  "paddedNumber": "376",
+  "title": "Dulce oración",
+  "bibleReference": "Efesios 6:18",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "376 - Dulce oracion.mp3",
+      "durationMs": 187951
+    },
+    "instrumental": {
+      "file": "376 - Dulce oracion.mp3",
+      "durationMs": 187455
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Dulce oración"
+      ],
+      "text": "Dulce oración",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 12000,
+      "durationMs": 12000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Dulce oración, dulce",
+        "oración,",
+        "de toda influencia mundanal"
+      ],
+      "text": "Dulce oración, dulce\noración,\nde toda influencia mundanal",
+      "rawTimestamp": "00:12:00",
+      "startMs": 12000,
+      "endMs": 26000,
+      "durationMs": 14000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "elevas tú mi corazón",
+        "al tierno Padre celestial.",
+        "iOh, cuántas veces tuve en ti"
+      ],
+      "text": "elevas tú mi corazón\nal tierno Padre celestial.\niOh, cuántas veces tuve en ti",
+      "rawTimestamp": "00:26:00",
+      "startMs": 26000,
+      "endMs": 46000,
+      "durationMs": 20000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "auxilio en ruda tentación!",
+        "iY cuántos bienes recibí",
+        "mediante ti, dulce oración!"
+      ],
+      "text": "auxilio en ruda tentación!\niY cuántos bienes recibí\nmediante ti, dulce oración!",
+      "rawTimestamp": "00:46:00",
+      "startMs": 46000,
+      "endMs": 67000,
+      "durationMs": 21000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Dulce oración, dulce",
+        "oración,",
+        "al trono excelso de bondad"
+      ],
+      "text": "Dulce oración, dulce\noración,\nal trono excelso de bondad",
+      "rawTimestamp": "01:07:00",
+      "startMs": 67000,
+      "endMs": 81000,
+      "durationMs": 14000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "tú llevarás mi petición",
+        "a Dios, que escucha con",
+        "piedad.",
+        "Creyendo espero recibir"
+      ],
+      "text": "tú llevarás mi petición\na Dios, que escucha con\npiedad.\nCreyendo espero recibir",
+      "rawTimestamp": "01:21:00",
+      "startMs": 81000,
+      "endMs": 102000,
+      "durationMs": 21000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "divina y plena bendición,",
+        "y que me ayudes a vivir",
+        "junto a mi Dios, dulce",
+        "oración."
+      ],
+      "text": "divina y plena bendición,\ny que me ayudes a vivir\njunto a mi Dios, dulce\noración.",
+      "rawTimestamp": "01:42:00",
+      "startMs": 102000,
+      "endMs": 124000,
+      "durationMs": 22000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Dulce oración, dulce",
+        "oración,",
+        "aliento y gozo al alma das;"
+      ],
+      "text": "Dulce oración, dulce\noración,\naliento y gozo al alma das;",
+      "rawTimestamp": "02:04:00",
+      "startMs": 124000,
+      "endMs": 138000,
+      "durationMs": 14000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "en este valle de aflicción",
+        "consuelo siempre me serás",
+        "Tan solo el día cuando esté"
+      ],
+      "text": "en este valle de aflicción\nconsuelo siempre me serás\nTan solo el día cuando esté",
+      "rawTimestamp": "02:18:00",
+      "startMs": 138000,
+      "endMs": 159000,
+      "durationMs": 21000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "con Cristo en la celeste Sio,",
+        "entonces me despediré",
+        "feliz, de ti, dulce oración."
+      ],
+      "text": "con Cristo en la celeste Sio,\nentonces me despediré\nfeliz, de ti, dulce oración.",
+      "rawTimestamp": "02:39:00",
+      "startMs": 159000,
+      "endMs": 187951,
+      "durationMs": 28951
+    }
+  ]
+}

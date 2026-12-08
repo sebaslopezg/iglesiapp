@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 284,
+  "paddedNumber": "284",
+  "title": "Me dice el Salvador",
+  "bibleReference": "2 Corintios 13:4",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "284 - Me dice el Salvador.mp3",
+      "durationMs": 226586
+    },
+    "instrumental": {
+      "file": "284 - Me dice el Salvador.mp3",
+      "durationMs": 226090
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Me dice el Salvador"
+      ],
+      "text": "Me dice el Salvador",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 28000,
+      "durationMs": 28000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Me dice el Salvador:",
+        "\"Es poco tu poder;",
+        "hijo débil, halla en mí",
+        "todo cuanto has menester\"."
+      ],
+      "text": "Me dice el Salvador:\n\"Es poco tu poder;\nhijo débil, halla en mí\ntodo cuanto has menester\".",
+      "rawTimestamp": "00:28:00",
+      "startMs": 28000,
+      "endMs": 51000,
+      "durationMs": 23000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Todo debo a él,",
+        "pues ya lo pagó;",
+        "de las manchas del pecar",
+        "cual nieve me lavó."
+      ],
+      "text": "Todo debo a él,\npues ya lo pagó;\nde las manchas del pecar\ncual nieve me lavó.",
+      "rawTimestamp": "00:51:00",
+      "startMs": 51000,
+      "endMs": 74000,
+      "durationMs": 23000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "He hallado, mi Señor,",
+        "que solo tu poder",
+        "a mi duro corazón",
+        "es capaz de enternecer."
+      ],
+      "text": "He hallado, mi Señor,\nque solo tu poder\na mi duro corazón\nes capaz de enternecer.",
+      "rawTimestamp": "01:14:00",
+      "startMs": 74000,
+      "endMs": 97000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Todo debo a él,",
+        "pues ya lo pagó;",
+        "de las manchas del pecar",
+        "cual nieve me lavó."
+      ],
+      "text": "Todo debo a él,\npues ya lo pagó;\nde las manchas del pecar\ncual nieve me lavó.",
+      "rawTimestamp": "01:37:00",
+      "startMs": 97000,
+      "endMs": 119000,
+      "durationMs": 22000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Nada bueno hay en mí:",
+        "tu gracia buscaré,",
+        "y en la sangre de Jesús",
+        "mis pecados lavaré."
+      ],
+      "text": "Nada bueno hay en mí:\ntu gracia buscaré,\ny en la sangre de Jesús\nmis pecados lavaré.",
+      "rawTimestamp": "01:59:00",
+      "startMs": 119000,
+      "endMs": 141000,
+      "durationMs": 22000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Todo debo a él,",
+        "pues ya lo pagó;",
+        "de las manchas del pecar",
+        "cual nieve me lavó."
+      ],
+      "text": "Todo debo a él,\npues ya lo pagó;\nde las manchas del pecar\ncual nieve me lavó.",
+      "rawTimestamp": "02:21:00",
+      "startMs": 141000,
+      "endMs": 172000,
+      "durationMs": 31000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Cuando ante el trono, allá,",
+        "completo en él esté,",
+        "a los pies de mi Jesús",
+        "mi tributo ofreceré."
+      ],
+      "text": "Cuando ante el trono, allá,\ncompleto en él esté,\na los pies de mi Jesús\nmi tributo ofreceré.",
+      "rawTimestamp": "02:52:00",
+      "startMs": 172000,
+      "endMs": 196000,
+      "durationMs": 24000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Todo debo a él,",
+        "pues ya lo pagó;",
+        "de las manchas del pecar",
+        "cual nieve me lavó."
+      ],
+      "text": "Todo debo a él,\npues ya lo pagó;\nde las manchas del pecar\ncual nieve me lavó.",
+      "rawTimestamp": "03:16:00",
+      "startMs": 196000,
+      "endMs": 226586,
+      "durationMs": 30586
+    }
+  ]
+}

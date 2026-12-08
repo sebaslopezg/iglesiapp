@@ -1,0 +1,126 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 186,
+  "paddedNumber": "186",
+  "title": "Hace años escuche",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "186 - Hace anos escuche.mp3",
+      "durationMs": 195030
+    },
+    "instrumental": {
+      "file": "186 - Hace anos escuche.mp3",
+      "durationMs": 195239
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Hace años escuche"
+      ],
+      "text": "Hace años escuche",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 37000,
+      "durationMs": 37000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Hace años escuché que Jesús",
+        "volverá;",
+        "con gozo acepté esta verdad."
+      ],
+      "text": "Hace años escuché que Jesús\nvolverá;\ncon gozo acepté esta verdad.",
+      "rawTimestamp": "00:37:00",
+      "startMs": 37000,
+      "endMs": 56000,
+      "durationMs": 19000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "La esperanza firme está, pues",
+        "ahora bien yo sé",
+        "que mi Cristo muy pronto volverá."
+      ],
+      "text": "La esperanza firme está, pues\nahora bien yo sé\nque mi Cristo muy pronto volverá.",
+      "rawTimestamp": "00:56:00",
+      "startMs": 56000,
+      "endMs": 75000,
+      "durationMs": 19000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Todo proclama con poder,",
+        "y las señales anuncian ya el fin.",
+        "Atención: la vista levantad,",
+        "la redención muy cerca ya está."
+      ],
+      "text": "Todo proclama con poder,\ny las señales anuncian ya el fin.\nAtención: la vista levantad,\nla redención muy cerca ya está.",
+      "rawTimestamp": "01:15:00",
+      "startMs": 75000,
+      "endMs": 113000,
+      "durationMs": 38000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Odio y guerras por doquier;",
+        "violencia y maldad.",
+        "No dudes, vendrá el buen Señor."
+      ],
+      "text": "Odio y guerras por doquier;\nviolencia y maldad.\nNo dudes, vendrá el buen Señor.",
+      "rawTimestamp": "01:53:00",
+      "startMs": 113000,
+      "endMs": 133000,
+      "durationMs": 20000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Su promesa cumplirá, por sus",
+        "hijos volverá;",
+        "sí, confiad, pronto nuestro Rey",
+        "vendrá."
+      ],
+      "text": "Su promesa cumplirá, por sus\nhijos volverá;\nsí, confiad, pronto nuestro Rey\nvendrá.",
+      "rawTimestamp": "02:13:00",
+      "startMs": 133000,
+      "endMs": 152000,
+      "durationMs": 19000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Todo proclama con poder,",
+        "y las señales anuncian ya el fin.",
+        "Atención: la vista levantad,",
+        "la redención muy cerca ya está."
+      ],
+      "text": "Todo proclama con poder,\ny las señales anuncian ya el fin.\nAtención: la vista levantad,\nla redención muy cerca ya está.",
+      "rawTimestamp": "02:32:00",
+      "startMs": 152000,
+      "endMs": 195030,
+      "durationMs": 43030
+    }
+  ]
+}

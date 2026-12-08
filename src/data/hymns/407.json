@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 407,
+  "paddedNumber": "407",
+  "title": "Muy cerca de mi Redentor",
+  "bibleReference": "Mateo 11:28-30",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "407 - Muy cerca de mi Redentor.mp3",
+      "durationMs": 166713
+    },
+    "instrumental": {
+      "file": "407 - Muy cerca de mi Redentor.mp3",
+      "durationMs": 167471
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Muy cerca de mi Redentor"
+      ],
+      "text": "Muy cerca de mi Redentor",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 21000,
+      "durationMs": 21000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Hay un lugar do quiero estar",
+        "muy cerca de mi Redentor;",
+        "allí podré yo descansar",
+        "al fiel amparo de su amor."
+      ],
+      "text": "Hay un lugar do quiero estar\nmuy cerca de mi Redentor;\nallí podré yo descansar\nal fiel amparo de su amor.",
+      "rawTimestamp": "00:21:00",
+      "startMs": 21000,
+      "endMs": 44000,
+      "durationMs": 23000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Muy cerca de mi Redentor",
+        "seguro asilo encontraré;",
+        "me guardará del tentador,",
+        "y ya de nada temeré."
+      ],
+      "text": "Muy cerca de mi Redentor\nseguro asilo encontraré;\nme guardará del tentador,\ny ya de nada temeré.",
+      "rawTimestamp": "00:44:00",
+      "startMs": 44000,
+      "endMs": 68000,
+      "durationMs": 24000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Quitarme el mundo no podrá",
+        "la paz que halló mi corazón;",
+        "Jesús amante me dará",
+        "la más segura protección."
+      ],
+      "text": "Quitarme el mundo no podrá\nla paz que halló mi corazón;\nJesús amante me dará\nla más segura protección.",
+      "rawTimestamp": "01:08:00",
+      "startMs": 68000,
+      "endMs": 91000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Muy cerca de mi Redentor",
+        "seguro asilo encontraré;",
+        "me guardará del tentador,",
+        "y ya de nada temeré."
+      ],
+      "text": "Muy cerca de mi Redentor\nseguro asilo encontraré;\nme guardará del tentador,\ny ya de nada temeré.",
+      "rawTimestamp": "01:31:00",
+      "startMs": 91000,
+      "endMs": 114000,
+      "durationMs": 23000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Ni dudas ni temor tendré",
+        "estando cerca de Jesús;",
+        "rodeado siempre me veré",
+        "con los fulgores de su luz."
+      ],
+      "text": "Ni dudas ni temor tendré\nestando cerca de Jesús;\nrodeado siempre me veré\ncon los fulgores de su luz.",
+      "rawTimestamp": "01:54:00",
+      "startMs": 114000,
+      "endMs": 137000,
+      "durationMs": 23000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Muy cerca de mi Redentor",
+        "seguro asilo encontraré;",
+        "me guardará del tentador,",
+        "y ya de nada temeré."
+      ],
+      "text": "Muy cerca de mi Redentor\nseguro asilo encontraré;\nme guardará del tentador,\ny ya de nada temeré.",
+      "rawTimestamp": "02:17:00",
+      "startMs": 137000,
+      "endMs": 166713,
+      "durationMs": 29713
+    }
+  ]
+}

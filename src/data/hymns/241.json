@@ -1,0 +1,101 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 241,
+  "paddedNumber": "241",
+  "title": "Perdón te ruego, mi Señor y Dios",
+  "bibleReference": "Salmo 51:1, 2",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "241 - Perdon te ruego, mi Senor y Dios.mp3",
+      "durationMs": 167549
+    },
+    "instrumental": {
+      "file": "241 - Perdon te ruego, mi Senor y Dios.mp3",
+      "durationMs": 167184
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Perdón te ruego, mi Señor y Dios"
+      ],
+      "text": "Perdón te ruego, mi Señor y Dios",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 16000,
+      "durationMs": 16000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Si fui motivo de dolor, oh Cristo,",
+        "si por mi causa el débil tropezó;",
+        "si en tus pisadas caminarno quise,",
+        "perdón te ruego, mi Señor y Dios."
+      ],
+      "text": "Si fui motivo de dolor, oh Cristo,\nsi por mi causa el débil tropezó;\nsi en tus pisadas caminarno quise,\nperdón te ruego, mi Señor y Dios.",
+      "rawTimestamp": "00:16:00",
+      "startMs": 16000,
+      "endMs": 52000,
+      "durationMs": 36000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Escucha, oh Dios, mi confesión",
+        "humilde",
+        "y líbrame de tentación sutil.",
+        "Preserva siempre mi alma en tu",
+        "rebaño.",
+        "Perdón te ruego, mi Señor y Dios."
+      ],
+      "text": "Escucha, oh Dios, mi confesión\nhumilde\ny líbrame de tentación sutil.\nPreserva siempre mi alma en tu\nrebaño.\nPerdón te ruego, mi Señor y Dios.",
+      "rawTimestamp": "00:52:00",
+      "startMs": 52000,
+      "endMs": 88000,
+      "durationMs": 36000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Si vana y fútil mi palabra ha sido,",
+        "si al que sufría en su dolor dejé;",
+        "si egoísta fui en mis motivos,",
+        "perdón te ruego, mi Señor y Dios."
+      ],
+      "text": "Si vana y fútil mi palabra ha sido,\nsi al que sufría en su dolor dejé;\nsi egoísta fui en mis motivos,\nperdón te ruego, mi Señor y Dios.",
+      "rawTimestamp": "01:28:00",
+      "startMs": 88000,
+      "endMs": 124000,
+      "durationMs": 36000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Escucha, oh Dios, mi confesión",
+        "humilde",
+        "y líbrame de tentación sutil.",
+        "Preserva siempre mi alma en tu",
+        "rebaño.",
+        "Perdón te ruego, mi Señor y Dios."
+      ],
+      "text": "Escucha, oh Dios, mi confesión\nhumilde\ny líbrame de tentación sutil.\nPreserva siempre mi alma en tu\nrebaño.\nPerdón te ruego, mi Señor y Dios.",
+      "rawTimestamp": "02:04:00",
+      "startMs": 124000,
+      "endMs": 167549,
+      "durationMs": 43549
+    }
+  ]
+}

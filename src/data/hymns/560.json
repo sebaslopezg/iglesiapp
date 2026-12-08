@@ -1,0 +1,162 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 560,
+  "paddedNumber": "560",
+  "title": "Cristo está buscando obreros",
+  "bibleReference": "Mateo 9:37, 38",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "560 - Cristo esta buscando obreros.mp3",
+      "durationMs": 207778
+    },
+    "instrumental": {
+      "file": "560 - Cristo esta buscando obreros.mp3",
+      "durationMs": 207830
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Cristo está buscando obreros"
+      ],
+      "text": "Cristo está buscando obreros",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Cristo está buscando obreros hoy",
+        "que quieran ir con él.",
+        "¿Quién dirá: \"Señor, contigo voy,",
+        "yo quiero serte fiel\"?"
+      ],
+      "text": "Cristo está buscando obreros hoy\nque quieran ir con él.\n¿Quién dirá: \"Señor, contigo voy,\nyo quiero serte fiel\"?",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 34000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "joh Señor!, es mucha tu labor,",
+        "y obreros faltan ya;",
+        "danos luz, ardiente fe y valor,",
+        "y obreros siempre habrá."
+      ],
+      "text": "joh Señor!, es mucha tu labor,\ny obreros faltan ya;\ndanos luz, ardiente fe y valor,\ny obreros siempre habrá.",
+      "rawTimestamp": "00:34:00",
+      "startMs": 34000,
+      "endMs": 59000,
+      "durationMs": 25000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Cristo quiere mensajeros hoy",
+        "que anuncien su verdad.",
+        "¿Quién dirá: \"Señor, yo listo estoy,",
+        "haré tu voluntad\"?"
+      ],
+      "text": "Cristo quiere mensajeros hoy\nque anuncien su verdad.\n¿Quién dirá: \"Señor, yo listo estoy,\nharé tu voluntad\"?",
+      "rawTimestamp": "00:59:00",
+      "startMs": 59000,
+      "endMs": 82000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "joh Señor!, es mucha tu labor,",
+        "y obreros faltan ya;",
+        "danos luz, ardiente fe y valor,",
+        "y obreros siempre habrá."
+      ],
+      "text": "joh Señor!, es mucha tu labor,\ny obreros faltan ya;\ndanos luz, ardiente fe y valor,\ny obreros siempre habrá.",
+      "rawTimestamp": "01:22:00",
+      "startMs": 82000,
+      "endMs": 107000,
+      "durationMs": 25000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Hay lugar si quieres trabajar",
+        "por Cristo en su labor.",
+        "Puedes de su gloria al mundo hablar,",
+        "de su bondad y amor."
+      ],
+      "text": "Hay lugar si quieres trabajar\npor Cristo en su labor.\nPuedes de su gloria al mundo hablar,\nde su bondad y amor.",
+      "rawTimestamp": "01:47:00",
+      "startMs": 107000,
+      "endMs": 131000,
+      "durationMs": 24000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh Señor!, es mucha tu labor,",
+        "y obreros faltan ya;",
+        "danos luz, ardiente fe y valor,",
+        "y obreros siempre habrá."
+      ],
+      "text": "iOh Señor!, es mucha tu labor,\ny obreros faltan ya;\ndanos luz, ardiente fe y valor,\ny obreros siempre habrá.",
+      "rawTimestamp": "02:11:00",
+      "startMs": 131000,
+      "endMs": 155000,
+      "durationMs": 24000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "¿Vives ya salvado por)esús?",
+        "¿Su amor conoces ya?",
+        "iHabla, pues, anuncia que en la",
+        "luz",
+        "de Cristo vives ya!"
+      ],
+      "text": "¿Vives ya salvado por)esús?\n¿Su amor conoces ya?\niHabla, pues, anuncia que en la\nluz\nde Cristo vives ya!",
+      "rawTimestamp": "02:35:00",
+      "startMs": 155000,
+      "endMs": 178000,
+      "durationMs": 23000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh Señor!, es mucha tu labor,",
+        "y obreros faltan ya;",
+        "danos luz, ardiente fe y valor,",
+        "y obreros siempre habrá."
+      ],
+      "text": "iOh Señor!, es mucha tu labor,\ny obreros faltan ya;\ndanos luz, ardiente fe y valor,\ny obreros siempre habrá.",
+      "rawTimestamp": "02:58:00",
+      "startMs": 178000,
+      "endMs": 207778,
+      "durationMs": 29778
+    }
+  ]
+}

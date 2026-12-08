@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 395,
+  "paddedNumber": "395",
+  "title": "¡Oh, cuán dulce es fiar en Cristo!",
+  "bibleReference": "Salmo 31:14",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "395 - Oh, cuan dulce es fiar en Cristo.mp3",
+      "durationMs": 157570
+    },
+    "instrumental": {
+      "file": "395 - Oh, cuan dulce es fiar en Cristo.mp3",
+      "durationMs": 158616
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¡Oh, cuán dulce es fiar en Cristo!"
+      ],
+      "text": "¡Oh, cuán dulce es fiar en Cristo!",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "iOh, cuán dulce es fiar en Cristo",
+        "y entregarle todo a él,",
+        "esperar en sus promesas,",
+        "y en sus sendas serle fiel!"
+      ],
+      "text": "iOh, cuán dulce es fiar en Cristo\ny entregarle todo a él,\nesperar en sus promesas,\ny en sus sendas serle fiel!",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 34000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "iCristo!, iCristo!, icuánto te amo!",
+        "Tu poder probaste en mí.",
+        "iCristo!, iCristo!, puro y santo,",
+        "siempre quiero fiar en ti."
+      ],
+      "text": "iCristo!, iCristo!, icuánto te amo!\nTu poder probaste en mí.\niCristo!, iCristo!, puro y santo,\nsiempre quiero fiar en ti.",
+      "rawTimestamp": "00:34:00",
+      "startMs": 34000,
+      "endMs": 58000,
+      "durationMs": 24000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Es muy dulce fiar en Cristo",
+        "y cumplir su voluntad,",
+        "sin dudar de su palabra,",
+        "siempre andando en la verdad."
+      ],
+      "text": "Es muy dulce fiar en Cristo\ny cumplir su voluntad,\nsin dudar de su palabra,\nsiempre andando en la verdad.",
+      "rawTimestamp": "00:58:00",
+      "startMs": 58000,
+      "endMs": 82000,
+      "durationMs": 24000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "iCristo!, iCristo!, icuánto te amo!",
+        "Tu poder probaste en mí.",
+        "iCristo!, iCristo!, puro y santo,",
+        "siempre quiero fiar en ti."
+      ],
+      "text": "iCristo!, iCristo!, icuánto te amo!\nTu poder probaste en mí.\niCristo!, iCristo!, puro y santo,\nsiempre quiero fiar en ti.",
+      "rawTimestamp": "01:22:00",
+      "startMs": 82000,
+      "endMs": 106000,
+      "durationMs": 24000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Siempre quiero fiar en Cristo,",
+        "mi precioso Salvador,",
+        "que en la vida y en la muerte",
+        "me sostiene con su amor."
+      ],
+      "text": "Siempre quiero fiar en Cristo,\nmi precioso Salvador,\nque en la vida y en la muerte\nme sostiene con su amor.",
+      "rawTimestamp": "01:46:00",
+      "startMs": 106000,
+      "endMs": 130000,
+      "durationMs": 24000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "iCristo!, iCristo!, icuánto te amo!",
+        "Tu poder probaste en mí.",
+        "iCristo!, iCristo!, puro y santo,",
+        "siempre quiero fiar en ti."
+      ],
+      "text": "iCristo!, iCristo!, icuánto te amo!\nTu poder probaste en mí.\niCristo!, iCristo!, puro y santo,\nsiempre quiero fiar en ti.",
+      "rawTimestamp": "02:10:00",
+      "startMs": 130000,
+      "endMs": 157570,
+      "durationMs": 27570
+    }
+  ]
+}

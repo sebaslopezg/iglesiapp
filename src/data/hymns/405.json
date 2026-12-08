@@ -1,0 +1,93 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 405,
+  "paddedNumber": "405",
+  "title": "Sé quién es Jesús",
+  "bibleReference": "Mateo 28:20",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "405 - Se quien es Jesus.mp3",
+      "durationMs": 99004
+    },
+    "instrumental": {
+      "file": "405 - Se quien es Jesus.mp3",
+      "durationMs": 98743
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Sé quién es Jesús"
+      ],
+      "text": "Sé quién es Jesús",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 11000,
+      "durationMs": 11000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "No tengo duda, sé quién es Jesús;",
+        "ya no me engañará el tentador."
+      ],
+      "text": "No tengo duda, sé quién es Jesús;\nya no me engañará el tentador.",
+      "rawTimestamp": "00:11:00",
+      "startMs": 11000,
+      "endMs": 25000,
+      "durationMs": 14000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Él es mi Salvador, mi Amigo fiel;",
+        "me guía siempre con su amor.",
+        "Él es mi Salvador, mi Amigo fiel,",
+        "me guía siempre con su amor."
+      ],
+      "text": "Él es mi Salvador, mi Amigo fiel;\nme guía siempre con su amor.\nÉl es mi Salvador, mi Amigo fiel,\nme guía siempre con su amor.",
+      "rawTimestamp": "00:25:00",
+      "startMs": 25000,
+      "endMs": 52000,
+      "durationMs": 27000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Estoy contento, pues conmigo está",
+        "a toda hora y en cualquier lugar."
+      ],
+      "text": "Estoy contento, pues conmigo está\na toda hora y en cualquier lugar.",
+      "rawTimestamp": "00:52:00",
+      "startMs": 52000,
+      "endMs": 65000,
+      "durationMs": 13000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Él es mi Salvador, mi Amigo fiel;",
+        "me guía siempre con su amor.",
+        "Él es mi Salvador, mi Amigo fiel,",
+        "me guía siempre con su amor."
+      ],
+      "text": "Él es mi Salvador, mi Amigo fiel;\nme guía siempre con su amor.\nÉl es mi Salvador, mi Amigo fiel,\nme guía siempre con su amor.",
+      "rawTimestamp": "01:05:00",
+      "startMs": 65000,
+      "endMs": 99004,
+      "durationMs": 34004
+    }
+  ]
+}

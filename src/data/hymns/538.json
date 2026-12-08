@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 538,
+  "paddedNumber": "538",
+  "title": "Hoy es día de reposo",
+  "bibleReference": "Ezequiel 20:20",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "538 - Hoy es dia de reposo.mp3",
+      "durationMs": 142602
+    },
+    "instrumental": {
+      "file": "538 - Hoy es dia de reposo.mp3",
+      "durationMs": 142759
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Hoy es día de reposo"
+      ],
+      "text": "Hoy es día de reposo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Hoy es día de reposo,",
+        "día santo de solaz;",
+        "es el día venturoso",
+        "que nos trae dulce paz."
+      ],
+      "text": "Hoy es día de reposo,\ndía santo de solaz;\nes el día venturoso\nque nos trae dulce paz.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 30000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Es el día señalado",
+        "con el sello del amor;",
+        "nuestro Dios lo ha designado:",
+        "es el día del Señor."
+      ],
+      "text": "Es el día señalado\ncon el sello del amor;\nnuestro Dios lo ha designado:\nes el día del Señor.",
+      "rawTimestamp": "00:30:00",
+      "startMs": 30000,
+      "endMs": 51000,
+      "durationMs": 21000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Hoy cantamos de alegría",
+        "al Autor del santo don,",
+        "que nos da el festivo día",
+        "y se goza en el perdón."
+      ],
+      "text": "Hoy cantamos de alegría\nal Autor del santo don,\nque nos da el festivo día\ny se goza en el perdón.",
+      "rawTimestamp": "00:51:00",
+      "startMs": 51000,
+      "endMs": 73000,
+      "durationMs": 22000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Aceptemos, pues, con gusto",
+        "el descanso semanal,",
+        "esperando el día augusto",
+        "del reposo celestial."
+      ],
+      "text": "Aceptemos, pues, con gusto\nel descanso semanal,\nesperando el día augusto\ndel reposo celestial.",
+      "rawTimestamp": "01:13:00",
+      "startMs": 73000,
+      "endMs": 94000,
+      "durationMs": 21000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Los que a ti nos acercamos",
+        "por)esús, Dios de verdad,",
+        "hoy alegres proclamamos",
+        "tu justicia y tu bondad."
+      ],
+      "text": "Los que a ti nos acercamos\npor)esús, Dios de verdad,\nhoy alegres proclamamos\ntu justicia y tu bondad.",
+      "rawTimestamp": "01:34:00",
+      "startMs": 94000,
+      "endMs": 116000,
+      "durationMs": 22000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "En los fastos de la historia",
+        "siempre se celebrará",
+        "este día, y su memoria",
+        "por los siglos durará."
+      ],
+      "text": "En los fastos de la historia\nsiempre se celebrará\neste día, y su memoria\npor los siglos durará.",
+      "rawTimestamp": "01:56:00",
+      "startMs": 116000,
+      "endMs": 142602,
+      "durationMs": 26602
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 45,
+  "paddedNumber": "045",
+  "title": "Después, Señor",
+  "bibleReference": "Salmo 121",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "045 - Despues, Senor.mp3",
+      "durationMs": 134478
+    },
+    "instrumental": {
+      "file": "045 - Despues, Senor.mp3",
+      "durationMs": 134322
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Después, Señor"
+      ],
+      "text": "Después, Señor",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Después, Señor, de haber tenido",
+        "aquí",
+        "de tu Palabra la bendita luz,"
+      ],
+      "text": "Después, Señor, de haber tenido\naquí\nde tu Palabra la bendita luz,",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 26000,
+      "durationMs": 18000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "a nuestro hogar condúcenos",
+        "y allí",
+        "de todos cuida, buen Pastor,",
+        "Jesús."
+      ],
+      "text": "a nuestro hogar condúcenos\ny allí\nde todos cuida, buen Pastor,\nJesús.",
+      "rawTimestamp": "00:26:00",
+      "startMs": 26000,
+      "endMs": 46000,
+      "durationMs": 20000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "En nuestras mentes grabe con",
+        "poder",
+        "tu fiel Palabra cada exhortación;"
+      ],
+      "text": "En nuestras mentes grabe con\npoder\ntu fiel Palabra cada exhortación;",
+      "rawTimestamp": "00:46:00",
+      "startMs": 46000,
+      "endMs": 64000,
+      "durationMs": 18000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "y que tu Ley, pudiendo",
+        "comprender,",
+        "contigo estemos en mayor",
+        "unión."
+      ],
+      "text": "y que tu Ley, pudiendo\ncomprender,\ncontigo estemos en mayor\nunión.",
+      "rawTimestamp": "01:04:00",
+      "startMs": 64000,
+      "endMs": 83000,
+      "durationMs": 19000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Al terminar, Señor, mi vida aquí,",
+        "mis ojos pueda sin temor cerrar,"
+      ],
+      "text": "Al terminar, Señor, mi vida aquí,\nmis ojos pueda sin temor cerrar,",
+      "rawTimestamp": "01:23:00",
+      "startMs": 83000,
+      "endMs": 101000,
+      "durationMs": 18000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "y en mi glorioso despertar",
+        "que en ti",
+        "de paz eterna pueda disfrutar.",
+        "Amén."
+      ],
+      "text": "y en mi glorioso despertar\nque en ti\nde paz eterna pueda disfrutar.\nAmén.",
+      "rawTimestamp": "01:41:00",
+      "startMs": 101000,
+      "endMs": 134478,
+      "durationMs": 33478
+    }
+  ]
+}

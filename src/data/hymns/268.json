@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 268,
+  "paddedNumber": "268",
+  "title": "Puedo oír tu voz llamando",
+  "bibleReference": "Mateo 8:19",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "268 - Puedo oir tu voz llamando.mp3",
+      "durationMs": 210364
+    },
+    "instrumental": {
+      "file": "268 - Puedo oir tu voz llamando.mp3",
+      "durationMs": 210678
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Puedo oír tu voz llamando"
+      ],
+      "text": "Puedo oír tu voz llamando",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 14000,
+      "durationMs": 14000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Puedo oír tu voz llamando,",
+        "suavemente susurrando,",
+        "que a mi alma está hablando:",
+        "\"Trae tu cruz y ven en pos de mí\"."
+      ],
+      "text": "Puedo oír tu voz llamando,\nsuavemente susurrando,\nque a mi alma está hablando:\n\"Trae tu cruz y ven en pos de mí\".",
+      "rawTimestamp": "00:14:00",
+      "startMs": 14000,
+      "endMs": 46000,
+      "durationMs": 32000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Seguiré do tú me guíes,",
+        "seguiré do tú me guíes,",
+        "seguiré do tú me guíes;",
+        "dondequiera, fiel, te seguiré."
+      ],
+      "text": "Seguiré do tú me guíes,\nseguiré do tú me guíes,\nseguiré do tú me guíes;\ndondequiera, fiel, te seguiré.",
+      "rawTimestamp": "00:46:00",
+      "startMs": 46000,
+      "endMs": 78000,
+      "durationMs": 32000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Sufriré porti, Maestro.",
+        "Si el camino es siniestro",
+        "tú serás refugio nuestro;",
+        "moriré contigo, mi Jesús."
+      ],
+      "text": "Sufriré porti, Maestro.\nSi el camino es siniestro\ntú serás refugio nuestro;\nmoriré contigo, mi Jesús.",
+      "rawTimestamp": "01:18:00",
+      "startMs": 78000,
+      "endMs": 110000,
+      "durationMs": 32000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Seguiré do tú me guíes,",
+        "seguiré do tú me guíes,",
+        "seguiré do tú me guíes;",
+        "dondequiera, fiel, te seguiré."
+      ],
+      "text": "Seguiré do tú me guíes,\nseguiré do tú me guíes,\nseguiré do tú me guíes;\ndondequiera, fiel, te seguiré.",
+      "rawTimestamp": "01:50:00",
+      "startMs": 110000,
+      "endMs": 142000,
+      "durationMs": 32000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Me darás la gracia y gloria",
+        "de obtener la gran victoria,",
+        "y contar la dulce historia:",
+        "que por mí Jesús su vida dio."
+      ],
+      "text": "Me darás la gracia y gloria\nde obtener la gran victoria,\ny contar la dulce historia:\nque por mí Jesús su vida dio.",
+      "rawTimestamp": "02:22:00",
+      "startMs": 142000,
+      "endMs": 173000,
+      "durationMs": 31000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Seguiré do tú me guíes,",
+        "seguiré do tú me guíes,",
+        "seguiré do tú me guíes;",
+        "dondequiera, fiel, te seguiré."
+      ],
+      "text": "Seguiré do tú me guíes,\nseguiré do tú me guíes,\nseguiré do tú me guíes;\ndondequiera, fiel, te seguiré.",
+      "rawTimestamp": "02:53:00",
+      "startMs": 173000,
+      "endMs": 210364,
+      "durationMs": 37364
+    }
+  ]
+}

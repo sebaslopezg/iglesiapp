@@ -1,0 +1,141 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 458,
+  "paddedNumber": "458",
+  "title": "Orad por mí",
+  "bibleReference": "Santiago 5:16",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "458 - Orad por mi.mp3",
+      "durationMs": 214387
+    },
+    "instrumental": {
+      "file": "458 - Orad por mi.mp3",
+      "durationMs": 214178
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Orad por mí"
+      ],
+      "text": "Orad por mí",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 13000,
+      "durationMs": 13000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Orad por mí los que me amáis,",
+        "la vida es dura para mí.",
+        "Será más suave si me dais",
+        "la fe en Jesús que yo perdí."
+      ],
+      "text": "Orad por mí los que me amáis,\nla vida es dura para mí.\nSerá más suave si me dais\nla fe en Jesús que yo perdí.",
+      "rawTimestamp": "00:13:00",
+      "startMs": 13000,
+      "endMs": 43000,
+      "durationMs": 30000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Al Cielo orad en mi favor,",
+        "que pueda yo vencer el mal;",
+        "y ser, en Dios, un vencedor;",
+        "y de su luz ser un fanal."
+      ],
+      "text": "Al Cielo orad en mi favor,\nque pueda yo vencer el mal;\ny ser, en Dios, un vencedor;\ny de su luz ser un fanal.",
+      "rawTimestamp": "00:43:00",
+      "startMs": 43000,
+      "endMs": 76000,
+      "durationMs": 33000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Orad por mí los que me amáis,",
+        "si sufro en medio del dolor."
+      ],
+      "text": "Orad por mí los que me amáis,\nsi sufro en medio del dolor.",
+      "rawTimestamp": "01:16:00",
+      "startMs": 76000,
+      "endMs": 91000,
+      "durationMs": 15000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Orad por lo que más queráis,",
+        "que Dios me dé su gran valor."
+      ],
+      "text": "Orad por lo que más queráis,\nque Dios me dé su gran valor.",
+      "rawTimestamp": "01:31:00",
+      "startMs": 91000,
+      "endMs": 106000,
+      "durationMs": 15000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Al Cielo orad en mi favor,",
+        "que pueda yo vencer el mal;",
+        "y ser, en Dios, un vencedor;",
+        "y de su luz ser un fanal."
+      ],
+      "text": "Al Cielo orad en mi favor,\nque pueda yo vencer el mal;\ny ser, en Dios, un vencedor;\ny de su luz ser un fanal.",
+      "rawTimestamp": "01:46:00",
+      "startMs": 106000,
+      "endMs": 138000,
+      "durationMs": 32000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Orad por mí los que me amáis,",
+        "así mi fe no flaqueará.",
+        "Seré más fuerte si oráis,",
+        "y Dios mis pasos guardará."
+      ],
+      "text": "Orad por mí los que me amáis,\nasí mi fe no flaqueará.\nSeré más fuerte si oráis,\ny Dios mis pasos guardará.",
+      "rawTimestamp": "02:18:00",
+      "startMs": 138000,
+      "endMs": 169000,
+      "durationMs": 31000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Al Cielo orad en mi favor,",
+        "que pueda yo vencer el mal;",
+        "y ser, en Dios, un vencedor;",
+        "y de su luz ser un fanal."
+      ],
+      "text": "Al Cielo orad en mi favor,\nque pueda yo vencer el mal;\ny ser, en Dios, un vencedor;\ny de su luz ser un fanal.",
+      "rawTimestamp": "02:49:00",
+      "startMs": 169000,
+      "endMs": 214387,
+      "durationMs": 45387
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 509,
+  "paddedNumber": "509",
+  "title": "¡Firmes! ¡Fuertes!",
+  "bibleReference": "1 Corintios 16:13",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "509 - Firmes Fuertes.mp3",
+      "durationMs": 149760
+    },
+    "instrumental": {
+      "file": "509 - Firmes Fuertes.mp3",
+      "durationMs": 149760
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¡Firmes! ¡Fuertes!"
+      ],
+      "text": "¡Firmes! ¡Fuertes!",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 11000,
+      "durationMs": 11000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 11",
+      "lines": [
+        "Siervos de Jesús, hombres de",
+        "verdad,",
+        "guardas del deber, somos, sí;",
+        "libres de maldad, ricos en bonda",
+        "fieles en la lid seremos, sí."
+      ],
+      "text": "Siervos de Jesús, hombres de\nverdad,\nguardas del deber, somos, sí;\nlibres de maldad, ricos en bonda\nfieles en la lid seremos, sí.",
+      "rawTimestamp": "00:11:00",
+      "startMs": 11000,
+      "endMs": 33000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 12",
+      "lines": [
+        "firmes! fuertes! Alcen la bandera,",
+        "grande, noble emblema del deber.",
+        "prontos! iBravos! Pasen la",
+        "consigna,",
+        "marchen todos, vamos a vencer.k"
+      ],
+      "text": "firmes! fuertes! Alcen la bandera,\ngrande, noble emblema del deber.\nprontos! iBravos! Pasen la\nconsigna,\nmarchen todos, vamos a vencer.k",
+      "rawTimestamp": "00:33:00",
+      "startMs": 33000,
+      "endMs": 56000,
+      "durationMs": 23000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "Cuán hermosos son los que sin",
+        "temor,",
+        "listos, al llamar del clarín,",
+        "luchan con valor, sufren sin cesar;",
+        "guardas del deber hasta el fin."
+      ],
+      "text": "Cuán hermosos son los que sin\ntemor,\nlistos, al llamar del clarín,\nluchan con valor, sufren sin cesar;\nguardas del deber hasta el fin.",
+      "rawTimestamp": "00:56:00",
+      "startMs": 56000,
+      "endMs": 79000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "Firmes! fuertes! Alcen la bandera,",
+        "grande, noble emblema del deber.",
+        "prontos! iBravos! Pasen la",
+        "consigna,",
+        "marchen todos, vamos a vencer,)'"
+      ],
+      "text": "Firmes! fuertes! Alcen la bandera,\ngrande, noble emblema del deber.\nprontos! iBravos! Pasen la\nconsigna,\nmarchen todos, vamos a vencer,)'",
+      "rawTimestamp": "01:19:00",
+      "startMs": 79000,
+      "endMs": 101000,
+      "durationMs": 22000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "Nuestro Capitán es ya vencedor,",
+        "él nos redimió por su cruz.",
+        "Guardas del deber, él nos da",
+        "poder,",
+        "él nos guiará hasta la luz."
+      ],
+      "text": "Nuestro Capitán es ya vencedor,\nél nos redimió por su cruz.\nGuardas del deber, él nos da\npoder,\nél nos guiará hasta la luz.",
+      "rawTimestamp": "01:41:00",
+      "startMs": 101000,
+      "endMs": 124000,
+      "durationMs": 23000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "firmes! fuertes! Alcen la bandera,",
+        "grande, noble emblema del deber.",
+        "prontos! iBravos! Pasen la",
+        "consigna,",
+        "marchen todos, vamos a vencer.k"
+      ],
+      "text": "firmes! fuertes! Alcen la bandera,\ngrande, noble emblema del deber.\nprontos! iBravos! Pasen la\nconsigna,\nmarchen todos, vamos a vencer.k",
+      "rawTimestamp": "02:04:00",
+      "startMs": 124000,
+      "endMs": 149760,
+      "durationMs": 25760
+    }
+  ]
+}

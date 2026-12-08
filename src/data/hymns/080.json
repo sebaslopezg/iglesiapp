@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 80,
+  "paddedNumber": "080",
+  "title": "Venid, pastorcillos",
+  "bibleReference": "Lucas 2:15",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "080 - Venid, pastorcillos.mp3",
+      "durationMs": 100623
+    },
+    "instrumental": {
+      "file": "080 - Venid, pastorcillos.mp3",
+      "durationMs": 100415
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Venid, pastorcillos"
+      ],
+      "text": "Venid, pastorcillos",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 7000,
+      "durationMs": 7000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Venid, pastorcillos,",
+        "venid a adorar",
+        "al Rey de los cielos",
+        "nacido en Judá;"
+      ],
+      "text": "Venid, pastorcillos,\nvenid a adorar\nal Rey de los cielos\nnacido en Judá;",
+      "rawTimestamp": "00:07:00",
+      "startMs": 7000,
+      "endMs": 21000,
+      "durationMs": 14000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "sin ricas ofrendas",
+        "podemos llegar,",
+        "que el Niño prefiere",
+        "la fe y la bondad."
+      ],
+      "text": "sin ricas ofrendas\npodemos llegar,\nque el Niño prefiere\nla fe y la bondad.",
+      "rawTimestamp": "00:21:00",
+      "startMs": 21000,
+      "endMs": 36000,
+      "durationMs": 15000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Un rústico techo",
+        "abrigo le da,",
+        "por cuna un pesebre,",
+        "portemplo un portal;"
+      ],
+      "text": "Un rústico techo\nabrigo le da,\npor cuna un pesebre,\nportemplo un portal;",
+      "rawTimestamp": "00:36:00",
+      "startMs": 36000,
+      "endMs": 50000,
+      "durationMs": 14000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "en lecho de pajas",
+        "incógnito está",
+        "quien quiso a los astros",
+        "su gloria prestar."
+      ],
+      "text": "en lecho de pajas\nincógnito está\nquien quiso a los astros\nsu gloria prestar.",
+      "rawTimestamp": "00:50:00",
+      "startMs": 50000,
+      "endMs": 65000,
+      "durationMs": 15000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Hermoso lucero",
+        "le vino a anunciar,",
+        "y magos de oriente",
+        "buscándole van;"
+      ],
+      "text": "Hermoso lucero\nle vino a anunciar,\ny magos de oriente\nbuscándole van;",
+      "rawTimestamp": "01:05:00",
+      "startMs": 65000,
+      "endMs": 79000,
+      "durationMs": 14000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "delante se postran",
+        "del Rey de Judá;",
+        "de incienso, oro y mirra,",
+        "tributo le dan."
+      ],
+      "text": "delante se postran\ndel Rey de Judá;\nde incienso, oro y mirra,\ntributo le dan.",
+      "rawTimestamp": "01:19:00",
+      "startMs": 79000,
+      "endMs": 100623,
+      "durationMs": 21623
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 521,
+  "paddedNumber": "521",
+  "title": "Al Cristo ved",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "521 - Al Cristo ved.mp3",
+      "durationMs": 184189
+    },
+    "instrumental": {
+      "file": "521 - Al Cristo ved.mp3",
+      "durationMs": 184189
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Al Cristo ved"
+      ],
+      "text": "Al Cristo ved",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 18000,
+      "durationMs": 18000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Al Cristo ved,",
+        "de Dios el Hijo eterno;",
+        "ved al Señor,",
+        "el grande Creador;"
+      ],
+      "text": "Al Cristo ved,\nde Dios el Hijo eterno;\nved al Señor,\nel grande Creador;",
+      "rawTimestamp": "00:18:00",
+      "startMs": 18000,
+      "endMs": 35000,
+      "durationMs": 17000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "todo abandona",
+        "por vivir cual siervo,",
+        "del mal rodeado",
+        "y presa del dolor."
+      ],
+      "text": "todo abandona\npor vivir cual siervo,\ndel mal rodeado\ny presa del dolor.",
+      "rawTimestamp": "00:35:00",
+      "startMs": 35000,
+      "endMs": 53000,
+      "durationMs": 18000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Por ti' todo esto",
+        "¿como res'pondes",
+        "sudivino amor?"
+      ],
+      "text": "Por ti' todo esto\n¿como res'pondes\nsudivino amor?",
+      "rawTimestamp": "00:53:00",
+      "startMs": 53000,
+      "endMs": 71000,
+      "durationMs": 18000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "En oración",
+        "tu alma hoy derrama",
+        "ante su trono",
+        "por el pecador;"
+      ],
+      "text": "En oración\ntu alma hoy derrama\nante su trono\npor el pecador;",
+      "rawTimestamp": "01:11:00",
+      "startMs": 71000,
+      "endMs": 89000,
+      "durationMs": 18000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "llevala luz",
+        "de su' Palabra sante",
+        "a tos que ignoran",
+        "el divinoamov.i"
+      ],
+      "text": "llevala luz\nde su' Palabra sante\na tos que ignoran\nel divinoamov.i",
+      "rawTimestamp": "01:29:00",
+      "startMs": 89000,
+      "endMs": 106000,
+      "durationMs": 17000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Por ti' todo esto",
+        "¿como res'pondes",
+        "sudivino amor?"
+      ],
+      "text": "Por ti' todo esto\n¿como res'pondes\nsudivino amor?",
+      "rawTimestamp": "01:46:00",
+      "startMs": 106000,
+      "endMs": 124000,
+      "durationMs": 18000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Consagra fiel",
+        "tus bienes, mayordomo,",
+        "que del Señor",
+        "manejas el caudal,"
+      ],
+      "text": "Consagra fiel\ntus bienes, mayordomo,\nque del Señor\nmanejas el caudal,",
+      "rawTimestamp": "02:04:00",
+      "startMs": 124000,
+      "endMs": 141000,
+      "durationMs": 17000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "para que puedan",
+        "por el mundo todo",
+        "salvarse almas",
+        "del poder del mal."
+      ],
+      "text": "para que puedan\npor el mundo todo\nsalvarse almas\ndel poder del mal.",
+      "rawTimestamp": "02:21:00",
+      "startMs": 141000,
+      "endMs": 159000,
+      "durationMs": 18000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Por ti' todo esto",
+        "¿como res'pondes",
+        "sudivino amor?"
+      ],
+      "text": "Por ti' todo esto\n¿como res'pondes\nsudivino amor?",
+      "rawTimestamp": "02:39:00",
+      "startMs": 159000,
+      "endMs": 184189,
+      "durationMs": 25189
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 502,
+  "paddedNumber": "502",
+  "title": "Brilla en el sitio donde estés",
+  "bibleReference": "Isaías 60:1",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "502 - Brilla en el sitio donde estes.mp3",
+      "durationMs": 138031
+    },
+    "instrumental": {
+      "file": "502 - Brilla en el sitio donde estes.mp3",
+      "durationMs": 138083
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Brilla en el sitio donde estés"
+      ],
+      "text": "Brilla en el sitio donde estés",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Nunca esperes el momento de una",
+        "gran acción,",
+        "ni que pueda lejos ir tu luz;"
+      ],
+      "text": "Nunca esperes el momento de una\ngran acción,\nni que pueda lejos ir tu luz;",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 19000,
+      "durationMs": 11000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "tus pequeños actos pueden ser de",
+        "bendición,",
+        "brilla en el sitio donde estés."
+      ],
+      "text": "tus pequeños actos pueden ser de\nbendición,\nbrilla en el sitio donde estés.",
+      "rawTimestamp": "00:19:00",
+      "startMs": 19000,
+      "endMs": 30000,
+      "durationMs": 11000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Brilla en el sitio donde estés,",
+        "brilla en el sitio donde estés."
+      ],
+      "text": "Brilla en el sitio donde estés,\nbrilla en el sitio donde estés.",
+      "rawTimestamp": "00:30:00",
+      "startMs": 30000,
+      "endMs": 40000,
+      "durationMs": 10000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Puedes con tu luz algún perdido",
+        "rescatar,",
+        "brilla en el sitio donde estés."
+      ],
+      "text": "Puedes con tu luz algún perdido\nrescatar,\nbrilla en el sitio donde estés.",
+      "rawTimestamp": "00:40:00",
+      "startMs": 40000,
+      "endMs": 51000,
+      "durationMs": 11000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Puedes en tu cielo alguna nube",
+        "disipar,",
+        "haz a un lado tu egoísmo cruel."
+      ],
+      "text": "Puedes en tu cielo alguna nube\ndisipar,\nhaz a un lado tu egoísmo cruel.",
+      "rawTimestamp": "00:51:00",
+      "startMs": 51000,
+      "endMs": 61000,
+      "durationMs": 10000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Aunque solo un corazón pudieres",
+        "consolar,",
+        "brilla en el sitio donde estés."
+      ],
+      "text": "Aunque solo un corazón pudieres\nconsolar,\nbrilla en el sitio donde estés.",
+      "rawTimestamp": "01:01:00",
+      "startMs": 61000,
+      "endMs": 72000,
+      "durationMs": 11000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Brilla en el sitio donde estés,",
+        "brilla en el sitio donde estés."
+      ],
+      "text": "Brilla en el sitio donde estés,\nbrilla en el sitio donde estés.",
+      "rawTimestamp": "01:12:00",
+      "startMs": 72000,
+      "endMs": 82000,
+      "durationMs": 10000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Puedes con tu luz algún perdido",
+        "rescatar,",
+        "brilla en el sitio donde estés."
+      ],
+      "text": "Puedes con tu luz algún perdido\nrescatar,\nbrilla en el sitio donde estés.",
+      "rawTimestamp": "01:22:00",
+      "startMs": 82000,
+      "endMs": 93000,
+      "durationMs": 11000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Puede tu talento alguna cosa",
+        "descubrir",
+        "do tu luz podrá resplandecer."
+      ],
+      "text": "Puede tu talento alguna cosa\ndescubrir\ndo tu luz podrá resplandecer.",
+      "rawTimestamp": "01:33:00",
+      "startMs": 93000,
+      "endMs": 102000,
+      "durationMs": 9000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 9",
+      "lines": [
+        "De tu mano el Pan de vida puede",
+        "aquívenir,",
+        "brilla en el sitio donde estés."
+      ],
+      "text": "De tu mano el Pan de vida puede\naquívenir,\nbrilla en el sitio donde estés.",
+      "rawTimestamp": "01:42:00",
+      "startMs": 102000,
+      "endMs": 114000,
+      "durationMs": 12000
+    },
+    {
+      "index": 12,
+      "kind": "stanza",
+      "label": "Estrofa 10",
+      "lines": [
+        "Brilla en el sitio donde estés,",
+        "brilla en el sitio donde estés."
+      ],
+      "text": "Brilla en el sitio donde estés,\nbrilla en el sitio donde estés.",
+      "rawTimestamp": "01:54:00",
+      "startMs": 114000,
+      "endMs": 124000,
+      "durationMs": 10000
+    },
+    {
+      "index": 13,
+      "kind": "stanza",
+      "label": "Estrofa 11",
+      "lines": [
+        "Puedes con tu luz algún perdido",
+        "rescatar,",
+        "brilla en el sitio donde estés."
+      ],
+      "text": "Puedes con tu luz algún perdido\nrescatar,\nbrilla en el sitio donde estés.",
+      "rawTimestamp": "02:04:00",
+      "startMs": 124000,
+      "endMs": 138031,
+      "durationMs": 14031
+    }
+  ]
+}

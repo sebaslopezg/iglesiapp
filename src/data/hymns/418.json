@@ -1,0 +1,177 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 418,
+  "paddedNumber": "418",
+  "title": "Padre, yo vengo a ti",
+  "bibleReference": "Isaías 63:16",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "418 - Padre, yo vengo a ti.mp3",
+      "durationMs": 222119
+    },
+    "instrumental": {
+      "file": "418 - Padre, yo vengo a ti.mp3",
+      "durationMs": 222119
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Padre, yo vengo a ti"
+      ],
+      "text": "Padre, yo vengo a ti",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 3000,
+      "durationMs": 3000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Padre, yo vengo a ti;",
+        "solo hay en ti poder.",
+        "Prótegeme, Señor,",
+        "mi ayudador."
+      ],
+      "text": "Padre, yo vengo a ti;\nsolo hay en ti poder.\nPrótegeme, Señor,\nmi ayudador.",
+      "rawTimestamp": "00:03:00",
+      "startMs": 3000,
+      "endMs": 25000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Sombras tan solo aquí,",
+        "mas densas hoy que ayer,",
+        "me cercan, mas me harás",
+        "un vencedor."
+      ],
+      "text": "Sombras tan solo aquí,\nmas densas hoy que ayer,\nme cercan, mas me harás\nun vencedor.",
+      "rawTimestamp": "00:25:00",
+      "startMs": 25000,
+      "endMs": 46000,
+      "durationMs": 21000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Padre, yo vengo a ti,",
+        "oye mi voz;",
+        "confío solo en ti,",
+        "dame tu amor."
+      ],
+      "text": "Padre, yo vengo a ti,\noye mi voz;\nconfío solo en ti,\ndame tu amor.",
+      "rawTimestamp": "00:46:00",
+      "startMs": 46000,
+      "endMs": 70000,
+      "durationMs": 24000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Ampárame, Señor;",
+        "dame tu dulce amor.",
+        "Aleja el mal de mí,",
+        "dame tu paz."
+      ],
+      "text": "Ampárame, Señor;\ndame tu dulce amor.\nAleja el mal de mí,\ndame tu paz.",
+      "rawTimestamp": "01:10:00",
+      "startMs": 70000,
+      "endMs": 91000,
+      "durationMs": 21000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "iOh, Padre, líbrame",
+        "de todo cruel dolor,",
+        "y en el cielo al fin",
+        "vea tu faz!"
+      ],
+      "text": "iOh, Padre, líbrame\nde todo cruel dolor,\ny en el cielo al fin\nvea tu faz!",
+      "rawTimestamp": "01:31:00",
+      "startMs": 91000,
+      "endMs": 113000,
+      "durationMs": 22000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Padre, yo vengo a ti,",
+        "oye mi voz;",
+        "confío solo en ti,",
+        "dame tu amor."
+      ],
+      "text": "Padre, yo vengo a ti,\noye mi voz;\nconfío solo en ti,\ndame tu amor.",
+      "rawTimestamp": "01:53:00",
+      "startMs": 113000,
+      "endMs": 137000,
+      "durationMs": 24000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Padre, yo vengo a ti;",
+        "dame tu bendición.",
+        "Confío en ti, Señor;",
+        "sé mi sostén."
+      ],
+      "text": "Padre, yo vengo a ti;\ndame tu bendición.\nConfío en ti, Señor;\nsé mi sostén.",
+      "rawTimestamp": "02:17:00",
+      "startMs": 137000,
+      "endMs": 158000,
+      "durationMs": 21000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Tu gracia y tu poder",
+        "llenen mi corazón.",
+        "Guíame por tu amor",
+        "al santo Edén."
+      ],
+      "text": "Tu gracia y tu poder\nllenen mi corazón.\nGuíame por tu amor\nal santo Edén.",
+      "rawTimestamp": "02:38:00",
+      "startMs": 158000,
+      "endMs": 180000,
+      "durationMs": 22000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 9",
+      "lines": [
+        "Padre, yo vengo a ti,",
+        "oye mi voz;",
+        "confío solo en ti,",
+        "dame tu amor."
+      ],
+      "text": "Padre, yo vengo a ti,\noye mi voz;\nconfío solo en ti,\ndame tu amor.",
+      "rawTimestamp": "03:00:00",
+      "startMs": 180000,
+      "endMs": 222119,
+      "durationMs": 42119
+    }
+  ]
+}

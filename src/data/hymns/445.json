@@ -1,0 +1,167 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 445,
+  "paddedNumber": "445",
+  "title": "Más de Jesús",
+  "bibleReference": "2 Pedro 3:18",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "445 - Mas de Jesus.mp3",
+      "durationMs": 181368
+    },
+    "instrumental": {
+      "file": "445 - Mas de Jesus.mp3",
+      "durationMs": 181525
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Más de Jesús"
+      ],
+      "text": "Más de Jesús",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Más de Jesús deseo saber,",
+        "más de su gracia conocer,",
+        "más de su salvación gozar,",
+        "más de su dulce amor",
+        "gustar."
+      ],
+      "text": "Más de Jesús deseo saber,\nmás de su gracia conocer,\nmás de su salvación gozar,\nmás de su dulce amor\ngustar.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 31000,
+      "durationMs": 21000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Más quiero amarle,",
+        "más quiero honrarle,",
+        "más de su salvación gozar,",
+        "más de su dulce amor",
+        "gustar."
+      ],
+      "text": "Más quiero amarle,\nmás quiero honrarle,\nmás de su salvación gozar,\nmás de su dulce amor\ngustar.",
+      "rawTimestamp": "00:31:00",
+      "startMs": 31000,
+      "endMs": 52000,
+      "durationMs": 21000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Más de Jesús deseo oír,",
+        "más de su santa Ley cumplir,",
+        "más de su voluntad saber,",
+        "más de su Espíritu tener-"
+      ],
+      "text": "Más de Jesús deseo oír,\nmás de su santa Ley cumplir,\nmás de su voluntad saber,\nmás de su Espíritu tener-",
+      "rawTimestamp": "00:52:00",
+      "startMs": 52000,
+      "endMs": 72000,
+      "durationMs": 20000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Más quiero amarle,",
+        "más quiero honrarle,",
+        "más de su salvación gozar,",
+        "más de su dulce amor",
+        "gustar."
+      ],
+      "text": "Más quiero amarle,\nmás quiero honrarle,\nmás de su salvación gozar,\nmás de su dulce amor\ngustar.",
+      "rawTimestamp": "01:12:00",
+      "startMs": 72000,
+      "endMs": 93000,
+      "durationMs": 21000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Más de Jesús, más oración,",
+        "más cerca estar en comunión,",
+        "más su Palabra meditar,",
+        "más sus promesas alcanzar."
+      ],
+      "text": "Más de Jesús, más oración,\nmás cerca estar en comunión,\nmás su Palabra meditar,\nmás sus promesas alcanzar.",
+      "rawTimestamp": "01:33:00",
+      "startMs": 93000,
+      "endMs": 113000,
+      "durationMs": 20000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Más quiero amarle,",
+        "más quiero honrarle,",
+        "más de su salvación gozar,",
+        "más de su dulce amor",
+        "gustar."
+      ],
+      "text": "Más quiero amarle,\nmás quiero honrarle,\nmás de su salvación gozar,\nmás de su dulce amor\ngustar.",
+      "rawTimestamp": "01:53:00",
+      "startMs": 113000,
+      "endMs": 134000,
+      "durationMs": 21000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Más de Jesús allá veré,",
+        "más semejante a él seré,",
+        "más de su gloria he de gozar,",
+        "más su gran nombre he de",
+        "alabar."
+      ],
+      "text": "Más de Jesús allá veré,\nmás semejante a él seré,\nmás de su gloria he de gozar,\nmás su gran nombre he de\nalabar.",
+      "rawTimestamp": "02:14:00",
+      "startMs": 134000,
+      "endMs": 154000,
+      "durationMs": 20000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Más quiero amarle,",
+        "más quiero honrarle,",
+        "más de su salvación gozar,",
+        "más de su dulce amor",
+        "gustar."
+      ],
+      "text": "Más quiero amarle,\nmás quiero honrarle,\nmás de su salvación gozar,\nmás de su dulce amor\ngustar.",
+      "rawTimestamp": "02:34:00",
+      "startMs": 154000,
+      "endMs": 181368,
+      "durationMs": 27368
+    }
+  ]
+}

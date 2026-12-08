@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 275,
+  "paddedNumber": "275",
+  "title": "Humilde oracion",
+  "bibleReference": "Miqueas 6:8",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "275 - Humilde oracion.mp3",
+      "durationMs": 85148
+    },
+    "instrumental": {
+      "file": "275 - Humilde oracion.mp3",
+      "durationMs": 66612
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Humilde oracion"
+      ],
+      "text": "Humilde oracion",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "En humilde oración",
+        "quiero dedicar, Señor,",
+        "mi indigno corazón",
+        "por completo a ti."
+      ],
+      "text": "En humilde oración\nquiero dedicar, Señor,\nmi indigno corazón\npor completo a ti.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 35000,
+      "durationMs": 25000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Hazme puro, santo y fiel,",
+        "quiero obedecer tu Ley.",
+        "Dame amor, bondad y fe,",
+        "dame tu poder."
+      ],
+      "text": "Hazme puro, santo y fiel,\nquiero obedecer tu Ley.\nDame amor, bondad y fe,\ndame tu poder.",
+      "rawTimestamp": "00:35:00",
+      "startMs": 35000,
+      "endMs": 85148,
+      "durationMs": 50148
+    }
+  ]
+}

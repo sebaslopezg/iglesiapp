@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 153,
+  "paddedNumber": "153",
+  "title": "Ved a Cristo",
+  "bibleReference": "Hebreos 2:9",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "153 - Ved a Cristo.mp3",
+      "durationMs": 178756
+    },
+    "instrumental": {
+      "file": "153 - Ved a Cristo.mp3",
+      "durationMs": 178651
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Ved a Cristo"
+      ],
+      "text": "Ved a Cristo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 13000,
+      "durationMs": 13000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Ved a Cristo, Rey de gloria;",
+        "es del mundo el vencedor.",
+        "De la guerra vuelve invicto;",
+        "todos démosle loor."
+      ],
+      "text": "Ved a Cristo, Rey de gloria;\nes del mundo el vencedor.\nDe la guerra vuelve invicto;\ntodos démosle loor.",
+      "rawTimestamp": "00:13:00",
+      "startMs": 13000,
+      "endMs": 33000,
+      "durationMs": 20000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iCoronadle, santos todos!",
+        "iCoronadle Rey de reyes!",
+        "iCoronadle, santos todos!",
+        "iCoronad al Salvador!"
+      ],
+      "text": "iCoronadle, santos todos!\niCoronadle Rey de reyes!\niCoronadle, santos todos!\niCoronad al Salvador!",
+      "rawTimestamp": "00:33:00",
+      "startMs": 33000,
+      "endMs": 54000,
+      "durationMs": 21000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "i Exaltadlo, exaltadlo!",
+        "Ricos triunfos da Jesús.",
+        "Entronadle en los cielos,",
+        "en la refulgente luz."
+      ],
+      "text": "i Exaltadlo, exaltadlo!\nRicos triunfos da Jesús.\nEntronadle en los cielos,\nen la refulgente luz.",
+      "rawTimestamp": "00:54:00",
+      "startMs": 54000,
+      "endMs": 73000,
+      "durationMs": 19000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iCoronadle, santos todos!",
+        "iCoronadle Rey de reyes!",
+        "iCoronadle, santos todos!",
+        "iCoronad al Salvador!"
+      ],
+      "text": "iCoronadle, santos todos!\niCoronadle Rey de reyes!\niCoronadle, santos todos!\niCoronad al Salvador!",
+      "rawTimestamp": "01:13:00",
+      "startMs": 73000,
+      "endMs": 93000,
+      "durationMs": 20000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Si los malos se burlaron",
+        "coronando al Salvador,",
+        "hoy los ángeles y santos",
+        "lo proclaman su Señor."
+      ],
+      "text": "Si los malos se burlaron\ncoronando al Salvador,\nhoy los ángeles y santos\nlo proclaman su Señor.",
+      "rawTimestamp": "01:33:00",
+      "startMs": 93000,
+      "endMs": 113000,
+      "durationMs": 20000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iCoronadle, santos todos!",
+        "iCoronadle Rey de reyes!",
+        "iCoronadle, santos todos!",
+        "iCoronad al Salvador!"
+      ],
+      "text": "iCoronadle, santos todos!\niCoronadle Rey de reyes!\niCoronadle, santos todos!\niCoronad al Salvador!",
+      "rawTimestamp": "01:53:00",
+      "startMs": 113000,
+      "endMs": 132000,
+      "durationMs": 19000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Escuchad las alabanzas",
+        "que se elevan hacia él.",
+        "Victorioso reina Cristo:",
+        "adorad a Emanuel."
+      ],
+      "text": "Escuchad las alabanzas\nque se elevan hacia él.\nVictorioso reina Cristo:\nadorad a Emanuel.",
+      "rawTimestamp": "02:12:00",
+      "startMs": 132000,
+      "endMs": 152000,
+      "durationMs": 20000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iCoronadle, santos todos!",
+        "iCoronadle Rey de reyes!",
+        "iCoronadle, santos todos!",
+        "iCoronad al Salvador!"
+      ],
+      "text": "iCoronadle, santos todos!\niCoronadle Rey de reyes!\niCoronadle, santos todos!\niCoronad al Salvador!",
+      "rawTimestamp": "02:32:00",
+      "startMs": 152000,
+      "endMs": 178756,
+      "durationMs": 26756
+    }
+  ]
+}

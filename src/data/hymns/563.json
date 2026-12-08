@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 563,
+  "paddedNumber": "563",
+  "title": "Escuchad, Jesús nos dice",
+  "bibleReference": "Isaías 6:8",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "563 - Escuchad, Jesus nos dice.mp3",
+      "durationMs": 147356
+    },
+    "instrumental": {
+      "file": "563 - Escuchad, Jesus nos dice.mp3",
+      "durationMs": 146312
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Escuchad, Jesús nos dice"
+      ],
+      "text": "Escuchad, Jesús nos dice",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Escuchad, Jesús nos dice:",
+        "\"¿Quiénes van a trabajar?",
+        "Campos blancos hoy aguardan",
+        "que los vayan a segar\"."
+      ],
+      "text": "Escuchad, Jesús nos dice:\n\"¿Quiénes van a trabajar?\nCampos blancos hoy aguardan\nque los vayan a segar\".",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 31000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Él nos (lama, cariñoso,",
+        "nos constriñe con su amor.",
+        "¿Quién responde a su llamada:",
+        "\"Heme aquí, voy yo, Señor\"?"
+      ],
+      "text": "Él nos (lama, cariñoso,\nnos constriñe con su amor.\n¿Quién responde a su llamada:\n\"Heme aquí, voy yo, Señor\"?",
+      "rawTimestamp": "00:31:00",
+      "startMs": 31000,
+      "endMs": 53000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Si por tierras o por mares",
+        "no pudieres transitar,",
+        "puedes encontrar hambrientos",
+        "en tu puerta que auxiliar."
+      ],
+      "text": "Si por tierras o por mares\nno pudieres transitar,\npuedes encontrar hambrientos\nen tu puerta que auxiliar.",
+      "rawTimestamp": "00:53:00",
+      "startMs": 53000,
+      "endMs": 75000,
+      "durationMs": 22000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Si careces de riquezas,",
+        "lo que dio la viuda da;",
+        "pues si porJesús lo dieres,",
+        "él te recompensará."
+      ],
+      "text": "Si careces de riquezas,\nlo que dio la viuda da;\npues si porJesús lo dieres,\nél te recompensará.",
+      "rawTimestamp": "01:15:00",
+      "startMs": 75000,
+      "endMs": 98000,
+      "durationMs": 23000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Si como elocuente apóstol",
+        "no pudieres predicar,",
+        "puedes de Jesús decirles",
+        "cuánto al hombre supo amar."
+      ],
+      "text": "Si como elocuente apóstol\nno pudieres predicar,\npuedes de Jesús decirles\ncuánto al hombre supo amar.",
+      "rawTimestamp": "01:38:00",
+      "startMs": 98000,
+      "endMs": 119000,
+      "durationMs": 21000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Si no logras que sus culpas",
+        "reconozca el pecador,",
+        "conducir los niños puedes",
+        "al benigno Salvador."
+      ],
+      "text": "Si no logras que sus culpas\nreconozca el pecador,\nconducir los niños puedes\nal benigno Salvador.",
+      "rawTimestamp": "01:59:00",
+      "startMs": 119000,
+      "endMs": 147356,
+      "durationMs": 28356
+    }
+  ]
+}

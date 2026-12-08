@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 220,
+  "paddedNumber": "220",
+  "title": "Allá la puerta abierta está",
+  "bibleReference": "Juan 10:9",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "220 - Alla la puerta abierta esta.mp3",
+      "durationMs": 154148
+    },
+    "instrumental": {
+      "file": "220 - Alla la puerta abierta esta.mp3",
+      "durationMs": 154149
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Allá la puerta abierta está"
+      ],
+      "text": "Allá la puerta abierta está",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Allá la puerta abierta está,",
+        "su luz es refulgente.",
+        "La cruz se mira más allá,",
+        "señal de amor ferviente."
+      ],
+      "text": "Allá la puerta abierta está,\nsu luz es refulgente.\nLa cruz se mira más allá,\nseñal de amor ferviente.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 32000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh, cuánto me ama Dios a mí!",
+        "La puerta abierta está por mí,",
+        "por mí, por mí.",
+        "Sí, quiero entrar allí."
+      ],
+      "text": "iOh, cuánto me ama Dios a mí!\nLa puerta abierta está por mí,\npor mí, por mí.\nSí, quiero entrar allí.",
+      "rawTimestamp": "00:32:00",
+      "startMs": 32000,
+      "endMs": 56000,
+      "durationMs": 24000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Si tienes fe avanza tú;",
+        "la puerta es franca ahora.",
+        "Si quieres palma, ten la cruz,",
+        "señal de eterna gloria."
+      ],
+      "text": "Si tienes fe avanza tú;\nla puerta es franca ahora.\nSi quieres palma, ten la cruz,\nseñal de eterna gloria.",
+      "rawTimestamp": "00:56:00",
+      "startMs": 56000,
+      "endMs": 79000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh, cuánto me ama Dios a mí!",
+        "La puerta abierta está por mí,",
+        "por mí, por mí.",
+        "Sí, quiero entrar allí."
+      ],
+      "text": "iOh, cuánto me ama Dios a mí!\nLa puerta abierta está por mí,\npor mí, por mí.\nSí, quiero entrar allí.",
+      "rawTimestamp": "01:19:00",
+      "startMs": 79000,
+      "endMs": 103000,
+      "durationMs": 24000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Pasando el río, más allá,",
+        "en celestial pradera,",
+        "con Cristo gozo y paz habrá,",
+        "jeterna primavera!"
+      ],
+      "text": "Pasando el río, más allá,\nen celestial pradera,\ncon Cristo gozo y paz habrá,\njeterna primavera!",
+      "rawTimestamp": "01:43:00",
+      "startMs": 103000,
+      "endMs": 125000,
+      "durationMs": 22000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh, cuánto me ama Dios a mí!",
+        "La puerta abierta está por mí,",
+        "por mí, por mí.",
+        "Sí, quiero entrar allí."
+      ],
+      "text": "iOh, cuánto me ama Dios a mí!\nLa puerta abierta está por mí,\npor mí, por mí.\nSí, quiero entrar allí.",
+      "rawTimestamp": "02:05:00",
+      "startMs": 125000,
+      "endMs": 154148,
+      "durationMs": 29148
+    }
+  ]
+}

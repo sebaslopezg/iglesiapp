@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 40,
+  "paddedNumber": "040",
+  "title": "Shalom",
+  "bibleReference": "Números 6:24-26",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "040 - Shalom.mp3",
+      "durationMs": 90331
+    },
+    "instrumental": {
+      "file": "040 - Shalom.mp3",
+      "durationMs": 70583
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Shalom"
+      ],
+      "text": "Shalom",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Que Dios te dé su bendición,",
+        "shalom, shalom.",
+        "Te guarde Dios de todo mal,",
+        "shalom, shalom."
+      ],
+      "text": "Que Dios te dé su bendición,\nshalom, shalom.\nTe guarde Dios de todo mal,\nshalom, shalom.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 34000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Misericordia tenga de ti,",
+        "shalom, shalom.",
+        "Y resplandezca su bondad,",
+        "shalom, shalom."
+      ],
+      "text": "Misericordia tenga de ti,\nshalom, shalom.\nY resplandezca su bondad,\nshalom, shalom.",
+      "rawTimestamp": "00:34:00",
+      "startMs": 34000,
+      "endMs": 58000,
+      "durationMs": 24000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Él alce su rostro sobre ti,",
+        "shalom, shalom.",
+        "Que ponga en ti su paz y amor,",
+        "shalom, shalom."
+      ],
+      "text": "Él alce su rostro sobre ti,\nshalom, shalom.\nQue ponga en ti su paz y amor,\nshalom, shalom.",
+      "rawTimestamp": "00:58:00",
+      "startMs": 58000,
+      "endMs": 90331,
+      "durationMs": 32331
+    }
+  ]
+}

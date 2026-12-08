@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 6,
+  "paddedNumber": "006",
+  "title": "¡Hosanna!",
+  "bibleReference": "Marcos 11:9, 10",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "006 - Hosanna.mp3",
+      "durationMs": 73848
+    },
+    "instrumental": {
+      "file": "006 - Hosanna.mp3",
+      "durationMs": 93544
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¡Hosanna!"
+      ],
+      "text": "¡Hosanna!",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 6000,
+      "durationMs": 6000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "iHosanna! iHosanna!",
+        "iHosanna!",
+        "En cielo y tierra, es del Señor",
+        "la gloria y potestad,"
+      ],
+      "text": "iHosanna! iHosanna!\niHosanna!\nEn cielo y tierra, es del Señor\nla gloria y potestad,",
+      "rawTimestamp": "00:06:00",
+      "startMs": 6000,
+      "endMs": 24000,
+      "durationMs": 18000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "y nos circunda con su amor",
+        "por la eternidad.",
+        "Alzad, pues, himnos de loor,",
+        "que es grato a nuestro Dios;"
+      ],
+      "text": "y nos circunda con su amor\npor la eternidad.\nAlzad, pues, himnos de loor,\nque es grato a nuestro Dios;",
+      "rawTimestamp": "00:24:00",
+      "startMs": 24000,
+      "endMs": 41000,
+      "durationMs": 17000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "a él rindamos todo honor",
+        "ahora y siempre, amén.",
+        "iA Dios rindamos todo honor,",
+        "todo honor, todo honor!"
+      ],
+      "text": "a él rindamos todo honor\nahora y siempre, amén.\niA Dios rindamos todo honor,\ntodo honor, todo honor!",
+      "rawTimestamp": "00:41:00",
+      "startMs": 41000,
+      "endMs": 58000,
+      "durationMs": 17000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "iA Dios rindamos todo honor,",
+        "ahora y siempre! Amén."
+      ],
+      "text": "iA Dios rindamos todo honor,\nahora y siempre! Amén.",
+      "rawTimestamp": "00:58:00",
+      "startMs": 58000,
+      "endMs": 73848,
+      "durationMs": 15848
+    }
+  ]
+}

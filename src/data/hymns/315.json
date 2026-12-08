@@ -1,0 +1,210 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 315,
+  "paddedNumber": "315",
+  "title": "El Juicio empezó",
+  "bibleReference": "Apocalipsis 20:12",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "315 - El Juicio empezo.mp3",
+      "durationMs": 186070
+    },
+    "instrumental": {
+      "file": "315 - El Juicio empezo.mp3",
+      "durationMs": 186384
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "El Juicio empezó"
+      ],
+      "text": "El Juicio empezó",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 13000,
+      "durationMs": 13000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "El Juicio empezó, los libros se",
+        "abrieron,",
+        "¿cómo estaremos",
+        "ante Dios?"
+      ],
+      "text": "El Juicio empezó, los libros se\nabrieron,\n¿cómo estaremos\nante Dios?",
+      "rawTimestamp": "00:13:00",
+      "startMs": 13000,
+      "endMs": 28000,
+      "durationMs": 15000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Todos los actos, cada palabra",
+        "y pensamiento a luz saldrán."
+      ],
+      "text": "Todos los actos, cada palabra\ny pensamiento a luz saldrán.",
+      "rawTimestamp": "00:28:00",
+      "startMs": 28000,
+      "endMs": 41000,
+      "durationMs": 13000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "¿Cómo estaremos ante el Juez?",
+        "¿Cómo estaremos ante el Juez?",
+        "¿Faltos hallados o",
+        "perdonados?"
+      ],
+      "text": "¿Cómo estaremos ante el Juez?\n¿Cómo estaremos ante el Juez?\n¿Faltos hallados o\nperdonados?",
+      "rawTimestamp": "00:41:00",
+      "startMs": 41000,
+      "endMs": 61000,
+      "durationMs": 20000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Cristo ofrece limpiarnos hoy."
+      ],
+      "text": "Cristo ofrece limpiarnos hoy.",
+      "rawTimestamp": "01:01:00",
+      "startMs": 61000,
+      "endMs": 69000,
+      "durationMs": 8000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "El Juicio empezó con los que",
+        "descansan,",
+        "luego a los vivos tocará."
+      ],
+      "text": "El Juicio empezó con los que\ndescansan,\nluego a los vivos tocará.",
+      "rawTimestamp": "01:09:00",
+      "startMs": 69000,
+      "endMs": 83000,
+      "durationMs": 14000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Por el registro que hay",
+        "en los cielos",
+        "toda sentencia se dictará."
+      ],
+      "text": "Por el registro que hay\nen los cielos\ntoda sentencia se dictará.",
+      "rawTimestamp": "01:23:00",
+      "startMs": 83000,
+      "endMs": 96000,
+      "durationMs": 13000
+    },
+    {
+      "index": 8,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "¿Cómo estaremos ante el Juez?",
+        "¿Cómo estaremos ante el Juez?",
+        "¿Faltos hallados o",
+        "perdonados?"
+      ],
+      "text": "¿Cómo estaremos ante el Juez?\n¿Cómo estaremos ante el Juez?\n¿Faltos hallados o\nperdonados?",
+      "rawTimestamp": "01:36:00",
+      "startMs": 96000,
+      "endMs": 117000,
+      "durationMs": 21000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Cristo ofrece limpiarnos hoy."
+      ],
+      "text": "Cristo ofrece limpiarnos hoy.",
+      "rawTimestamp": "01:57:00",
+      "startMs": 117000,
+      "endMs": 124000,
+      "durationMs": 7000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "iOh!, ¿cómo estaremos cuando los",
+        "libros",
+        "muestren pecados sin",
+        "limpiar,"
+      ],
+      "text": "iOh!, ¿cómo estaremos cuando los\nlibros\nmuestren pecados sin\nlimpiar,",
+      "rawTimestamp": "02:04:00",
+      "startMs": 124000,
+      "endMs": 139000,
+      "durationMs": 15000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "y cada caso quede sellado",
+        "sin que haya otra apelación?"
+      ],
+      "text": "y cada caso quede sellado\nsin que haya otra apelación?",
+      "rawTimestamp": "02:19:00",
+      "startMs": 139000,
+      "endMs": 152000,
+      "durationMs": 13000
+    },
+    {
+      "index": 12,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "¿Cómo estaremos ante el Juez?",
+        "¿Cómo estaremos ante el Juez?",
+        "¿Faltos hallados o",
+        "perdonados?"
+      ],
+      "text": "¿Cómo estaremos ante el Juez?\n¿Cómo estaremos ante el Juez?\n¿Faltos hallados o\nperdonados?",
+      "rawTimestamp": "02:32:00",
+      "startMs": 152000,
+      "endMs": 172000,
+      "durationMs": 20000
+    },
+    {
+      "index": 13,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Cristo ofrece limpiarnos hoy."
+      ],
+      "text": "Cristo ofrece limpiarnos hoy.",
+      "rawTimestamp": "02:52:00",
+      "startMs": 172000,
+      "endMs": 186070,
+      "durationMs": 14070
+    }
+  ]
+}

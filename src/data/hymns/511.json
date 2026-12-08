@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 511,
+  "paddedNumber": "511",
+  "title": "Marcharé en la divina luz",
+  "bibleReference": "Apocalipsis 3:5",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "511 - Marchare en la divina luz.mp3",
+      "durationMs": 186958
+    },
+    "instrumental": {
+      "file": "511 - Marchare en la divina luz.mp3",
+      "durationMs": 187063
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Marcharé en la divina luz"
+      ],
+      "text": "Marcharé en la divina luz",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 11",
+      "lines": [
+        "Marcharé en la divina luz,",
+        "marcharé, siempre marcharé;",
+        "en las huellas del buen Jesús,",
+        "siempre marcharé."
+      ],
+      "text": "Marcharé en la divina luz,\nmarcharé, siempre marcharé;\nen las huellas del buen Jesús,\nsiempre marcharé.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 29000,
+      "durationMs": 21000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 12",
+      "lines": [
+        "Vestido blanco yo tendré,",
+        "corona eterna ceñiré;",
+        "feliz allí podré gozar,",
+        "en el Edén sin par."
+      ],
+      "text": "Vestido blanco yo tendré,\ncorona eterna ceñiré;\nfeliz allí podré gozar,\nen el Edén sin par.",
+      "rawTimestamp": "00:29:00",
+      "startMs": 29000,
+      "endMs": 51000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "Marcharé con mi Guía fiel,",
+        "marcharé, siempre marcharé;",
+        "triunfaré por la fe en él,",
+        "siempre marcharé."
+      ],
+      "text": "Marcharé con mi Guía fiel,\nmarcharé, siempre marcharé;\ntriunfaré por la fe en él,\nsiempre marcharé.",
+      "rawTimestamp": "00:51:00",
+      "startMs": 51000,
+      "endMs": 72000,
+      "durationMs": 21000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "Vestido blanco yo tendré,",
+        "corona eterna ceñiré;",
+        "feliz allí podré gozar,",
+        "en el Edén sin par."
+      ],
+      "text": "Vestido blanco yo tendré,\ncorona eterna ceñiré;\nfeliz allí podré gozar,\nen el Edén sin par.",
+      "rawTimestamp": "01:12:00",
+      "startMs": 72000,
+      "endMs": 95000,
+      "durationMs": 23000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "Marcharé almas a buscar,",
+        "marcharé, siempre marcharé;",
+        "los perdidos a rescatar,",
+        "siempre marcharé."
+      ],
+      "text": "Marcharé almas a buscar,\nmarcharé, siempre marcharé;\nlos perdidos a rescatar,\nsiempre marcharé.",
+      "rawTimestamp": "01:35:00",
+      "startMs": 95000,
+      "endMs": 115000,
+      "durationMs": 20000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "Vestido blanco yo tendré,",
+        "corona eterna ceñiré;",
+        "feliz allí podré gozar,",
+        "en el Edén sin par."
+      ],
+      "text": "Vestido blanco yo tendré,\ncorona eterna ceñiré;\nfeliz allí podré gozar,\nen el Edén sin par.",
+      "rawTimestamp": "01:55:00",
+      "startMs": 115000,
+      "endMs": 137000,
+      "durationMs": 22000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "PorJesús, más que vencedor",
+        "marcharé, siempre marcharé;",
+        "al hogar de mi Salvador,",
+        "siempre marcharé."
+      ],
+      "text": "PorJesús, más que vencedor\nmarcharé, siempre marcharé;\nal hogar de mi Salvador,\nsiempre marcharé.",
+      "rawTimestamp": "02:17:00",
+      "startMs": 137000,
+      "endMs": 159000,
+      "durationMs": 22000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 15",
+      "lines": [
+        "Vestido blanco yo tendré,",
+        "corona eterna ceñiré;",
+        "feliz allí podré gozar,",
+        "en el Edén sin par."
+      ],
+      "text": "Vestido blanco yo tendré,\ncorona eterna ceñiré;\nfeliz allí podré gozar,\nen el Edén sin par.",
+      "rawTimestamp": "02:39:00",
+      "startMs": 159000,
+      "endMs": 186958,
+      "durationMs": 27958
+    }
+  ]
+}

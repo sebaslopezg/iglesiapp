@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 440,
+  "paddedNumber": "440",
+  "title": "Quiero, Jesús, contigo andar",
+  "bibleReference": "Génesis 5:24",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "440 - Quiero, Jesus, contigo andar.mp3",
+      "durationMs": 139885
+    },
+    "instrumental": {
+      "file": "440 - Quiero, Jesus, contigo andar.mp3",
+      "durationMs": 139938
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Quiero, Jesús, contigo andar"
+      ],
+      "text": "Quiero, Jesús, contigo andar",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 13000,
+      "durationMs": 13000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Quiero, Jesús, contigo andar,",
+        "y en tu sewicio trabajar;",
+        "dime el secreto de saber",
+        "llevarmis cargas con placer."
+      ],
+      "text": "Quiero, Jesús, contigo andar,\ny en tu sewicio trabajar;\ndime el secreto de saber\nllevarmis cargas con placer.",
+      "rawTimestamp": "00:13:00",
+      "startMs": 13000,
+      "endMs": 45000,
+      "durationMs": 32000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Haz que mi lengua sepa hablar",
+        "solo el lenguaje del amor,",
+        "y al extraviado pueda guiar",
+        "hasta el redil de mi Pastor."
+      ],
+      "text": "Haz que mi lengua sepa hablar\nsolo el lenguaje del amor,\ny al extraviado pueda guiar\nhasta el redil de mi Pastor.",
+      "rawTimestamp": "00:45:00",
+      "startMs": 45000,
+      "endMs": 74000,
+      "durationMs": 29000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Tenme a tu lado, enséñame",
+        "a ser paciente, noble y fiel;"
+      ],
+      "text": "Tenme a tu lado, enséñame\na ser paciente, noble y fiel;",
+      "rawTimestamp": "01:14:00",
+      "startMs": 74000,
+      "endMs": 89000,
+      "durationMs": 15000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "que en tus pisadas",
+        "pueda andar,",
+        "y al abatido consolar."
+      ],
+      "text": "que en tus pisadas\npueda andar,\ny al abatido consolar.",
+      "rawTimestamp": "01:29:00",
+      "startMs": 89000,
+      "endMs": 104000,
+      "durationMs": 15000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Dame del cielo aquella fe",
+        "que en la tormenta ve la luz.",
+        "Colme mi alma tu bondad,",
+        "y viva siempre con tu paz."
+      ],
+      "text": "Dame del cielo aquella fe\nque en la tormenta ve la luz.\nColme mi alma tu bondad,\ny viva siempre con tu paz.",
+      "rawTimestamp": "01:44:00",
+      "startMs": 104000,
+      "endMs": 139885,
+      "durationMs": 35885
+    }
+  ]
+}

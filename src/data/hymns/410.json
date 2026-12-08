@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 410,
+  "paddedNumber": "410",
+  "title": "Cuando te quiero",
+  "bibleReference": "Salmo 145:18",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "410 - Cuando te quiero.mp3",
+      "durationMs": 201560
+    },
+    "instrumental": {
+      "file": "410 - Cuando te quiero.mp3",
+      "durationMs": 201509
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Cuando te quiero"
+      ],
+      "text": "Cuando te quiero",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 15000,
+      "durationMs": 15000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Cuando te quiero, cerca tú estás;",
+        "de nada temo, buen Salvador;",
+        "siempre bondoso me sostendrás",
+        "cuando te quiero más."
+      ],
+      "text": "Cuando te quiero, cerca tú estás;\nde nada temo, buen Salvador;\nsiempre bondoso me sostendrás\ncuando te quiero más.",
+      "rawTimestamp": "00:15:00",
+      "startMs": 15000,
+      "endMs": 41000,
+      "durationMs": 26000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Cuando te quiero más,",
+        "cuando te quiero más,",
+        "cerca tú estás, mi buen Salvador,",
+        "cuando te quiero más."
+      ],
+      "text": "Cuando te quiero más,\ncuando te quiero más,\ncerca tú estás, mi buen Salvador,\ncuando te quiero más.",
+      "rawTimestamp": "00:41:00",
+      "startMs": 41000,
+      "endMs": 59000,
+      "durationMs": 18000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Cuando te quiero, listo tú estás,",
+        "y abandonarme nunca podrás;",
+        "paz por tristeza siempre me das,",
+        "cuando te quiero más."
+      ],
+      "text": "Cuando te quiero, listo tú estás,\ny abandonarme nunca podrás;\npaz por tristeza siempre me das,\ncuando te quiero más.",
+      "rawTimestamp": "00:59:00",
+      "startMs": 59000,
+      "endMs": 85000,
+      "durationMs": 26000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Cuando te quiero más,",
+        "cuando te quiero más,",
+        "cerca tú estás, mi buen Salvador,",
+        "cuando te quiero más."
+      ],
+      "text": "Cuando te quiero más,\ncuando te quiero más,\ncerca tú estás, mi buen Salvador,\ncuando te quiero más.",
+      "rawTimestamp": "01:25:00",
+      "startMs": 85000,
+      "endMs": 104000,
+      "durationMs": 19000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Cuando te quiero, mi buen Jesús,",
+        "hora tras hora tú me guiarás;",
+        "tiernos cuidados tú me darás,",
+        "cuando te quiero más."
+      ],
+      "text": "Cuando te quiero, mi buen Jesús,\nhora tras hora tú me guiarás;\ntiernos cuidados tú me darás,\ncuando te quiero más.",
+      "rawTimestamp": "01:44:00",
+      "startMs": 104000,
+      "endMs": 131000,
+      "durationMs": 27000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Cuando te quiero más,",
+        "cuando te quiero más,",
+        "cerca tú estás, mi buen Salvador,",
+        "cuando te quiero más."
+      ],
+      "text": "Cuando te quiero más,\ncuando te quiero más,\ncerca tú estás, mi buen Salvador,\ncuando te quiero más.",
+      "rawTimestamp": "02:11:00",
+      "startMs": 131000,
+      "endMs": 149000,
+      "durationMs": 18000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Cuando te quiero, vienes, Jesús,",
+        "y tu presencia muy dulce es;",
+        "corren las aguas de salvación,",
+        "cuando te quiero más."
+      ],
+      "text": "Cuando te quiero, vienes, Jesús,\ny tu presencia muy dulce es;\ncorren las aguas de salvación,\ncuando te quiero más.",
+      "rawTimestamp": "02:29:00",
+      "startMs": 149000,
+      "endMs": 175000,
+      "durationMs": 26000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Cuando te quiero más,",
+        "cuando te quiero más,",
+        "cerca tú estás, mi buen Salvador,",
+        "cuando te quiero más."
+      ],
+      "text": "Cuando te quiero más,\ncuando te quiero más,\ncerca tú estás, mi buen Salvador,\ncuando te quiero más.",
+      "rawTimestamp": "02:55:00",
+      "startMs": 175000,
+      "endMs": 201560,
+      "durationMs": 26560
+    }
+  ]
+}

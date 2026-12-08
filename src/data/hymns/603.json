@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 603,
+  "paddedNumber": "603",
+  "title": "Yo temprano busco a Cristo",
+  "bibleReference": "1 Pedro 2:21",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "603 - Yo temprano busco a Cristo.mp3",
+      "durationMs": 159974
+    },
+    "instrumental": {
+      "file": "603 - Yo temprano busco a Cristo.mp3",
+      "durationMs": 159765
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Yo temprano busco a Cristo"
+      ],
+      "text": "Yo temprano busco a Cristo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 14000,
+      "durationMs": 14000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Yo temprano busco a Cristo,",
+        "cada día aprendo de él;",
+        "por la senda angosta sigo",
+        "sus pisadas, firme y fiel."
+      ],
+      "text": "Yo temprano busco a Cristo,\ncada día aprendo de él;\npor la senda angosta sigo\nsus pisadas, firme y fiel.",
+      "rawTimestamp": "00:14:00",
+      "startMs": 14000,
+      "endMs": 36000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cristo me ama; Cristo me ama;",
+        "Cristo me ama, esto sé:",
+        "él murió para salvarme;",
+        "yo, ferviente, le amaré."
+      ],
+      "text": "Cristo me ama; Cristo me ama;\nCristo me ama, esto sé:\nél murió para salvarme;\nyo, ferviente, le amaré.",
+      "rawTimestamp": "00:36:00",
+      "startMs": 36000,
+      "endMs": 58000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Dondequiera que él me mande,",
+        "yo con gozo presto voy;",
+        "sé su voluntad divina",
+        "aunque niño tierno soy."
+      ],
+      "text": "Dondequiera que él me mande,\nyo con gozo presto voy;\nsé su voluntad divina\naunque niño tierno soy.",
+      "rawTimestamp": "00:58:00",
+      "startMs": 58000,
+      "endMs": 81000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cristo me ama; Cristo me ama;",
+        "Cristo me ama, esto sé:",
+        "él murió para salvarme;",
+        "yo, ferviente, le amaré."
+      ],
+      "text": "Cristo me ama; Cristo me ama;\nCristo me ama, esto sé:\nél murió para salvarme;\nyo, ferviente, le amaré.",
+      "rawTimestamp": "01:21:00",
+      "startMs": 81000,
+      "endMs": 104000,
+      "durationMs": 23000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "A la puerta Cristo aguarda:",
+        "él me quiere libertar;",
+        "yo, confiando en su promesa,",
+        "hoy invítole a entrar."
+      ],
+      "text": "A la puerta Cristo aguarda:\nél me quiere libertar;\nyo, confiando en su promesa,\nhoy invítole a entrar.",
+      "rawTimestamp": "01:44:00",
+      "startMs": 104000,
+      "endMs": 126000,
+      "durationMs": 22000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cristo me ama; Cristo me ama;",
+        "Cristo me ama, esto sé:",
+        "él murió para salvarme;",
+        "yo, ferviente, le amaré."
+      ],
+      "text": "Cristo me ama; Cristo me ama;\nCristo me ama, esto sé:\nél murió para salvarme;\nyo, ferviente, le amaré.",
+      "rawTimestamp": "02:06:00",
+      "startMs": 126000,
+      "endMs": 159974,
+      "durationMs": 33974
+    }
+  ]
+}

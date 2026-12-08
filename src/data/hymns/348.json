@@ -1,0 +1,174 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 348,
+  "paddedNumber": "348",
+  "title": "Dicha grande",
+  "bibleReference": "Salmo 1:1-6",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "348 - Dicha grande.mp3",
+      "durationMs": 176979
+    },
+    "instrumental": {
+      "file": "348 - Dicha grande.mp3",
+      "durationMs": 176666
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Dicha grande"
+      ],
+      "text": "Dicha grande",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Dicha grande es la del hombre",
+        "cuyas sendas rectas son,",
+        "lejos de los pecadores,",
+        "lejos de la tentación."
+      ],
+      "text": "Dicha grande es la del hombre\ncuyas sendas rectas son,\nlejos de los pecadores,\nlejos de la tentación.",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 29000,
+      "durationMs": 20000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "A los malos consejeros",
+        "deja por temor al mal;",
+        "huye de la gente impía,",
+        "burladora e inmoral."
+      ],
+      "text": "A los malos consejeros\ndeja por temor al mal;\nhuye de la gente impía,\nburladora e inmoral.",
+      "rawTimestamp": "00:29:00",
+      "startMs": 29000,
+      "endMs": 49000,
+      "durationMs": 20000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Antes en la Ley divina",
+        "cifra su mayor placer,",
+        "meditando día y noche",
+        "en su divinal saber."
+      ],
+      "text": "Antes en la Ley divina\ncifra su mayor placer,\nmeditando día y noche\nen su divinal saber.",
+      "rawTimestamp": "00:49:00",
+      "startMs": 49000,
+      "endMs": 68000,
+      "durationMs": 19000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Este, como el árbol verde,",
+        "bien regado, y en sazón,",
+        "frutos abundantes rinde,",
+        "y hojas que perennes son."
+      ],
+      "text": "Este, como el árbol verde,\nbien regado, y en sazón,\nfrutos abundantes rinde,\ny hojas que perennes son.",
+      "rawTimestamp": "01:08:00",
+      "startMs": 68000,
+      "endMs": 88000,
+      "durationMs": 20000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Cuanto emprende es",
+        "prosperado,",
+        "duradero le es el bien."
+      ],
+      "text": "Cuanto emprende es\nprosperado,\nduradero le es el bien.",
+      "rawTimestamp": "01:28:00",
+      "startMs": 88000,
+      "endMs": 97000,
+      "durationMs": 9000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Muy diverso resultado",
+        "sacan los que nada creen,",
+        "pues se pierden como el tamo"
+      ],
+      "text": "Muy diverso resultado\nsacan los que nada creen,\npues se pierden como el tamo",
+      "rawTimestamp": "01:37:00",
+      "startMs": 97000,
+      "endMs": 112000,
+      "durationMs": 15000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "que el ciclón arrebató,",
+        "de pasiones remolino",
+        "que a millones destruyó."
+      ],
+      "text": "que el ciclón arrebató,\nde pasiones remolino\nque a millones destruyó.",
+      "rawTimestamp": "01:52:00",
+      "startMs": 112000,
+      "endMs": 128000,
+      "durationMs": 16000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "En el juicio ningún malo,",
+        "por lo tanto, se alzará.",
+        "Entre justos congregados,",
+        "insensatos nunca habrá,—"
+      ],
+      "text": "En el juicio ningún malo,\npor lo tanto, se alzará.\nEntre justos congregados,\ninsensatos nunca habrá,—",
+      "rawTimestamp": "02:08:00",
+      "startMs": 128000,
+      "endMs": 148000,
+      "durationMs": 20000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "porque Dios la vía mira",
+        "por la cual los suyos van.",
+        "Otra es la de los impíos:",
+        "a la nada volverán."
+      ],
+      "text": "porque Dios la vía mira\npor la cual los suyos van.\nOtra es la de los impíos:\na la nada volverán.",
+      "rawTimestamp": "02:28:00",
+      "startMs": 148000,
+      "endMs": 176979,
+      "durationMs": 28979
+    }
+  ]
+}

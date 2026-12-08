@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 206,
+  "paddedNumber": "206",
+  "title": "Padre, tu Palabra es mi delicia",
+  "bibleReference": "1 Juan 17:17",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "206 - Padre, tu Palabra es mi delicia.mp3",
+      "durationMs": 148140
+    },
+    "instrumental": {
+      "file": "206 - Padre, tu Palabra es mi delicia.mp3",
+      "durationMs": 148715
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Padre, tu Palabra es mi delicia"
+      ],
+      "text": "Padre, tu Palabra es mi delicia",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 11000,
+      "durationMs": 11000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Padre, tu Palabra es",
+        "mi delicia y mi solaz,",
+        "guía siempre aquí mis pies",
+        "y a mi pecho trae la paz."
+      ],
+      "text": "Padre, tu Palabra es\nmi delicia y mi solaz,\nguía siempre aquí mis pies\ny a mi pecho trae la paz.",
+      "rawTimestamp": "00:11:00",
+      "startMs": 11000,
+      "endMs": 32000,
+      "durationMs": 21000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Es tu santa Ley, Señor,",
+        "faro eterno, celestial,",
+        "que en perenne resplandor",
+        "norte y guía es al mortal."
+      ],
+      "text": "Es tu santa Ley, Señor,\nfaro eterno, celestial,\nque en perenne resplandor\nnorte y guía es al mortal.",
+      "rawTimestamp": "00:32:00",
+      "startMs": 32000,
+      "endMs": 54000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Cuando obedecí tu voz",
+        "en tu gracia fuerza hallé,",
+        "y con firme pie, y veloz,",
+        "portus sendas caminé."
+      ],
+      "text": "Cuando obedecí tu voz\nen tu gracia fuerza hallé,\ny con firme pie, y veloz,\nportus sendas caminé.",
+      "rawTimestamp": "00:54:00",
+      "startMs": 54000,
+      "endMs": 76000,
+      "durationMs": 22000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Tu verdad es mi sostén",
+        "contra duda y tentación,",
+        "y destila calma y bien",
+        "cuando asalta la aflicción."
+      ],
+      "text": "Tu verdad es mi sostén\ncontra duda y tentación,\ny destila calma y bien\ncuando asalta la aflicción.",
+      "rawTimestamp": "01:16:00",
+      "startMs": 76000,
+      "endMs": 99000,
+      "durationMs": 23000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Son tus dichos para mí",
+        "prendas fieles de salud.",
+        "Dame, pues, que te oiga a ti",
+        "con filial solicitud."
+      ],
+      "text": "Son tus dichos para mí\nprendas fieles de salud.\nDame, pues, que te oiga a ti\ncon filial solicitud.",
+      "rawTimestamp": "01:39:00",
+      "startMs": 99000,
+      "endMs": 120000,
+      "durationMs": 21000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Es mi ciencia, mi saber,",
+        "tu divina voluntad;",
+        "y por siempre lo ha de ser",
+        "en la grande eternidad."
+      ],
+      "text": "Es mi ciencia, mi saber,\ntu divina voluntad;\ny por siempre lo ha de ser\nen la grande eternidad.",
+      "rawTimestamp": "02:00:00",
+      "startMs": 120000,
+      "endMs": 148140,
+      "durationMs": 28140
+    }
+  ]
+}

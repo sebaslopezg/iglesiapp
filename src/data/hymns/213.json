@@ -1,0 +1,174 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 213,
+  "paddedNumber": "213",
+  "title": "Tierno y amante, Jesús nos invita",
+  "bibleReference": "Mateo 22:28",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "213 - Tierno y amante, Jesus nos invita.mp3",
+      "durationMs": 200150
+    },
+    "instrumental": {
+      "file": "213 - Tierno y amante, Jesus nos invita.mp3",
+      "durationMs": 200202
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Tierno y amante, Jesús nos invita"
+      ],
+      "text": "Tierno y amante, Jesús nos invita",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 14000,
+      "durationMs": 14000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Tierno y amante,",
+        "Jesús nos invita.",
+        "Llámate a ti, y a mí."
+      ],
+      "text": "Tierno y amante,\nJesús nos invita.\nLlámate a ti, y a mí.",
+      "rawTimestamp": "00:14:00",
+      "startMs": 14000,
+      "endMs": 28000,
+      "durationMs": 14000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Mírale allá en la puerta",
+        "esperando;",
+        "aguarda a ti y a mí."
+      ],
+      "text": "Mírale allá en la puerta\nesperando;\naguarda a ti y a mí.",
+      "rawTimestamp": "00:28:00",
+      "startMs": 28000,
+      "endMs": 42000,
+      "durationMs": 14000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iVenid, venid, tristes,",
+        "cansados, venid!",
+        "Tierno y amante, Jesús",
+        "nos invita:",
+        "iOh, pecadores, venid!"
+      ],
+      "text": "iVenid, venid, tristes,\ncansados, venid!\nTierno y amante, Jesús\nnos invita:\niOh, pecadores, venid!",
+      "rawTimestamp": "00:42:00",
+      "startMs": 42000,
+      "endMs": 74000,
+      "durationMs": 32000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Sigue llamando; ¿por qué",
+        "dilatamos?",
+        "Llámate a ti, y a mí."
+      ],
+      "text": "Sigue llamando; ¿por qué\ndilatamos?\nLlámate a ti, y a mí.",
+      "rawTimestamp": "01:14:00",
+      "startMs": 74000,
+      "endMs": 87000,
+      "durationMs": 13000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "¿Tantas mercedes en poco",
+        "tendremos?",
+        "Ámate ati y a mí."
+      ],
+      "text": "¿Tantas mercedes en poco\ntendremos?\nÁmate ati y a mí.",
+      "rawTimestamp": "01:27:00",
+      "startMs": 87000,
+      "endMs": 101000,
+      "durationMs": 14000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iVenid, venid, tristes,",
+        "cansados, venid!",
+        "Tierno y amante, Jesús",
+        "nos invita:",
+        "iOh, pecadores, venid!"
+      ],
+      "text": "iVenid, venid, tristes,\ncansados, venid!\nTierno y amante, Jesús\nnos invita:\niOh, pecadores, venid!",
+      "rawTimestamp": "01:41:00",
+      "startMs": 101000,
+      "endMs": 133000,
+      "durationMs": 32000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "iOh, maravilla de amor",
+        "prometido",
+        "tanto a ti como a mí!"
+      ],
+      "text": "iOh, maravilla de amor\nprometido\ntanto a ti como a mí!",
+      "rawTimestamp": "02:13:00",
+      "startMs": 133000,
+      "endMs": 147000,
+      "durationMs": 14000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Ven y recibe el perdón",
+        "ofrecido,",
+        "dado de gracia a ti."
+      ],
+      "text": "Ven y recibe el perdón\nofrecido,\ndado de gracia a ti.",
+      "rawTimestamp": "02:27:00",
+      "startMs": 147000,
+      "endMs": 161000,
+      "durationMs": 14000
+    },
+    {
+      "index": 10,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iVenid, venid, tristes,",
+        "cansados, venid!",
+        "Tierno y amante, Jesús",
+        "nos invita:",
+        "iOh, pecadores, venid!"
+      ],
+      "text": "iVenid, venid, tristes,\ncansados, venid!\nTierno y amante, Jesús\nnos invita:\niOh, pecadores, venid!",
+      "rawTimestamp": "02:41:00",
+      "startMs": 161000,
+      "endMs": 200150,
+      "durationMs": 39150
+    }
+  ]
+}

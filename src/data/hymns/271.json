@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 271,
+  "paddedNumber": "271",
+  "title": "Hoy me llama el mundo en vano",
+  "bibleReference": "Efesios 5:1",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "271 - Hoy me llama el mundo en vano.mp3",
+      "durationMs": 131814
+    },
+    "instrumental": {
+      "file": "271 - Hoy me llama el mundo en vano.mp3",
+      "durationMs": 131814
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Hoy me llama el mundo en vano"
+      ],
+      "text": "Hoy me llama el mundo en vano",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Hoy me llama el mundo en vano,",
+        "quiero ser cual Cristo;",
+        "ya no sirvo a lo mundano,",
+        "quiero ser cual Cristo."
+      ],
+      "text": "Hoy me llama el mundo en vano,\nquiero ser cual Cristo;\nya no sirvo a lo mundano,\nquiero ser cual Cristo.",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 29000,
+      "durationMs": 20000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iSer como él de corazón!,",
+        "es mi sola aspiración;",
+        "en cualquiera condición",
+        "quiero ser cual Cristo."
+      ],
+      "text": "iSer como él de corazón!,\nes mi sola aspiración;\nen cualquiera condición\nquiero ser cual Cristo.",
+      "rawTimestamp": "00:29:00",
+      "startMs": 29000,
+      "endMs": 48000,
+      "durationMs": 19000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Mis cadenas Cristo ha roto,",
+        "quiero ser cual Cristo;",
+        "su servicio haré devoto,",
+        "quiero ser cual Cristo."
+      ],
+      "text": "Mis cadenas Cristo ha roto,\nquiero ser cual Cristo;\nsu servicio haré devoto,\nquiero ser cual Cristo.",
+      "rawTimestamp": "00:48:00",
+      "startMs": 48000,
+      "endMs": 67000,
+      "durationMs": 19000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iSer como él de corazón!,",
+        "es mi sola aspiración;",
+        "en cualquiera condición",
+        "quiero ser cual Cristo."
+      ],
+      "text": "iSer como él de corazón!,\nes mi sola aspiración;\nen cualquiera condición\nquiero ser cual Cristo.",
+      "rawTimestamp": "01:07:00",
+      "startMs": 67000,
+      "endMs": 87000,
+      "durationMs": 20000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Él al cielo va a llevarme,",
+        "quiero ser cual Cristo;",
+        "y corona quiere darme,",
+        "quiero ser cual Cristo."
+      ],
+      "text": "Él al cielo va a llevarme,\nquiero ser cual Cristo;\ny corona quiere darme,\nquiero ser cual Cristo.",
+      "rawTimestamp": "01:27:00",
+      "startMs": 87000,
+      "endMs": 106000,
+      "durationMs": 19000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iSer como él de corazón!,",
+        "es mi sola aspiración;",
+        "en cualquiera condición",
+        "quiero ser cual Cristo."
+      ],
+      "text": "iSer como él de corazón!,\nes mi sola aspiración;\nen cualquiera condición\nquiero ser cual Cristo.",
+      "rawTimestamp": "01:46:00",
+      "startMs": 106000,
+      "endMs": 131814,
+      "durationMs": 25814
+    }
+  ]
+}

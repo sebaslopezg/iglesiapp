@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 59,
+  "paddedNumber": "059",
+  "title": "Mirad qué amor",
+  "bibleReference": "1 Juan 3:1",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "059 - Mirad que amor.mp3",
+      "durationMs": 54125
+    },
+    "instrumental": {
+      "file": "059 - Mirad que amor.mp3",
+      "durationMs": 54335
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Mirad qué amor"
+      ],
+      "text": "Mirad qué amor",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 5000,
+      "durationMs": 5000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Mirad qué amor nos ha dado el",
+        "Padre",
+        "al hacernos hijos de Dios;",
+        "mirad qué amor nos ha dado el",
+        "Padre"
+      ],
+      "text": "Mirad qué amor nos ha dado el\nPadre\nal hacernos hijos de Dios;\nmirad qué amor nos ha dado el\nPadre",
+      "rawTimestamp": "00:05:00",
+      "startMs": 5000,
+      "endMs": 17000,
+      "durationMs": 12000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "al hacernos hijos de Dios;",
+        "para ser llamados hijos de Dios;",
+        "para ser llamados hijos de Dios."
+      ],
+      "text": "al hacernos hijos de Dios;\npara ser llamados hijos de Dios;\npara ser llamados hijos de Dios.",
+      "rawTimestamp": "00:17:00",
+      "startMs": 17000,
+      "endMs": 35000,
+      "durationMs": 18000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Mirad qué amor nos ha dado el",
+        "Padre",
+        "al hacernos hijos de Dios;",
+        "mirad qué amor nos ha dado el",
+        "Padre",
+        "al hacernos hijos de Dios."
+      ],
+      "text": "Mirad qué amor nos ha dado el\nPadre\nal hacernos hijos de Dios;\nmirad qué amor nos ha dado el\nPadre\nal hacernos hijos de Dios.",
+      "rawTimestamp": "00:35:00",
+      "startMs": 35000,
+      "endMs": 54125,
+      "durationMs": 19125
+    }
+  ]
+}

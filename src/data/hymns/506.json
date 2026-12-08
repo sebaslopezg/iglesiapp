@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 506,
+  "paddedNumber": "506",
+  "title": "¡De pie, de pie, cristianos!",
+  "bibleReference": "Efesios 6:13-18",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "506 - De pie, de pie, cristianos.mp3",
+      "durationMs": 188055
+    },
+    "instrumental": {
+      "file": "506 - De pie, de pie, cristianos.mp3",
+      "durationMs": 188944
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¡De pie, de pie, cristianos!"
+      ],
+      "text": "¡De pie, de pie, cristianos!",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 18000,
+      "durationMs": 18000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 11",
+      "lines": [
+        "iDe pie, de pie, cristianos!,",
+        "soldados de la cruz.",
+        "Seguid el estandarte",
+        "de vuestro Rey, Jesús,"
+      ],
+      "text": "iDe pie, de pie, cristianos!,\nsoldados de la cruz.\nSeguid el estandarte\nde vuestro Rey, Jesús,",
+      "rawTimestamp": "00:18:00",
+      "startMs": 18000,
+      "endMs": 39000,
+      "durationMs": 21000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 11",
+      "lines": [
+        "pues victoriosamente",
+        "sus huestes mandará,",
+        "y al fiero enemigo,",
+        "pujante, vencerá."
+      ],
+      "text": "pues victoriosamente\nsus huestes mandará,\ny al fiero enemigo,\npujante, vencerá.",
+      "rawTimestamp": "00:39:00",
+      "startMs": 39000,
+      "endMs": 59000,
+      "durationMs": 20000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 12",
+      "lines": [
+        "iDe pie, de pie, cristianos!,",
+        "pues suena ya el clarín",
+        "llamando al conflicto",
+        "al bravo paladín."
+      ],
+      "text": "iDe pie, de pie, cristianos!,\npues suena ya el clarín\nllamando al conflicto\nal bravo paladín.",
+      "rawTimestamp": "00:59:00",
+      "startMs": 59000,
+      "endMs": 80000,
+      "durationMs": 21000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "Soldados obedientes,",
+        "henchíos de valor,",
+        "portaos en la lucha",
+        "con bríos y vigor."
+      ],
+      "text": "Soldados obedientes,\nhenchíos de valor,\nportaos en la lucha\ncon bríos y vigor.",
+      "rawTimestamp": "01:20:00",
+      "startMs": 80000,
+      "endMs": 100000,
+      "durationMs": 20000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "iDe pie, de pie, cristianos!,",
+        "en Dios la fuerza está;",
+        "el débil brazo humano",
+        "bien pronto os faltará."
+      ],
+      "text": "iDe pie, de pie, cristianos!,\nen Dios la fuerza está;\nel débil brazo humano\nbien pronto os faltará.",
+      "rawTimestamp": "01:40:00",
+      "startMs": 100000,
+      "endMs": 121000,
+      "durationMs": 21000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "Tomando la armadura",
+        "de Dios, con oración,",
+        "donde el deber os llame,",
+        "id presto con tesón."
+      ],
+      "text": "Tomando la armadura\nde Dios, con oración,\ndonde el deber os llame,\nid presto con tesón.",
+      "rawTimestamp": "02:01:00",
+      "startMs": 121000,
+      "endMs": 141000,
+      "durationMs": 20000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "iDe pie, de pie, cristianos!,",
+        "al fin el galardón;",
+        "si hoy la lucha es recia,",
+        "mañana habrá canción."
+      ],
+      "text": "iDe pie, de pie, cristianos!,\nal fin el galardón;\nsi hoy la lucha es recia,\nmañana habrá canción.",
+      "rawTimestamp": "02:21:00",
+      "startMs": 141000,
+      "endMs": 162000,
+      "durationMs": 21000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 15",
+      "lines": [
+        "Quien salga victorioso",
+        "corona obtendrá,",
+        "y con el Rey de gloria",
+        "por siempre vivirá."
+      ],
+      "text": "Quien salga victorioso\ncorona obtendrá,\ny con el Rey de gloria\npor siempre vivirá.",
+      "rawTimestamp": "02:42:00",
+      "startMs": 162000,
+      "endMs": 188055,
+      "durationMs": 26055
+    }
+  ]
+}

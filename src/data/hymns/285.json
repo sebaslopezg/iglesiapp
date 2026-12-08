@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 285,
+  "paddedNumber": "285",
+  "title": "Confíuo en Jesucristo",
+  "bibleReference": "Romanos 1:17",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "285 - Confio en Jesucristo.mp3",
+      "durationMs": 148349
+    },
+    "instrumental": {
+      "file": "285 - Confio en Jesucristo.mp3",
+      "durationMs": 148663
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Confíuo en Jesucristo"
+      ],
+      "text": "Confíuo en Jesucristo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 18000,
+      "durationMs": 18000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Confío en Jesucristo,",
+        "quien en la cruz murió.",
+        "Por esa muerte invicto",
+        "al cielo marcho yo."
+      ],
+      "text": "Confío en Jesucristo,\nquien en la cruz murió.\nPor esa muerte invicto\nal cielo marcho yo.",
+      "rawTimestamp": "00:18:00",
+      "startMs": 18000,
+      "endMs": 39000,
+      "durationMs": 21000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Con sangre tan preciosa",
+        "mis culpas lava él:",
+        "la derramó copiosa",
+        "por míya Emanuel."
+      ],
+      "text": "Con sangre tan preciosa\nmis culpas lava él:\nla derramó copiosa\npor míya Emanuel.",
+      "rawTimestamp": "00:39:00",
+      "startMs": 39000,
+      "endMs": 59000,
+      "durationMs": 20000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Me cubre tu justicia",
+        "de plena protección;",
+        "tú eres mi delicia,",
+        "mi eterna salvación."
+      ],
+      "text": "Me cubre tu justicia\nde plena protección;\ntú eres mi delicia,\nmi eterna salvación.",
+      "rawTimestamp": "00:59:00",
+      "startMs": 59000,
+      "endMs": 80000,
+      "durationMs": 21000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Jesús, en ti descanso;",
+        "reposo tú me das;",
+        "tranquilo, pues, avanzo",
+        "al cielo, donde estás."
+      ],
+      "text": "Jesús, en ti descanso;\nreposo tú me das;\ntranquilo, pues, avanzo\nal cielo, donde estás.",
+      "rawTimestamp": "01:20:00",
+      "startMs": 80000,
+      "endMs": 100000,
+      "durationMs": 20000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "A disfrutar invitas.",
+        "Acepto, mi Señor,",
+        "delicias infinitas",
+        "y celestial amor."
+      ],
+      "text": "A disfrutar invitas.\nAcepto, mi Señor,\ndelicias infinitas\ny celestial amor.",
+      "rawTimestamp": "01:40:00",
+      "startMs": 100000,
+      "endMs": 121000,
+      "durationMs": 21000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Espero al fin mirarte,",
+        "oírtu dulce voz;",
+        "espero yo cantarte,",
+        "mi Salvador, mi Dios."
+      ],
+      "text": "Espero al fin mirarte,\noírtu dulce voz;\nespero yo cantarte,\nmi Salvador, mi Dios.",
+      "rawTimestamp": "02:01:00",
+      "startMs": 121000,
+      "endMs": 148349,
+      "durationMs": 27349
+    }
+  ]
+}

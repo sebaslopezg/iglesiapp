@@ -1,0 +1,171 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 346,
+  "paddedNumber": "346",
+  "title": "¡Feliz el día!",
+  "bibleReference": "Hechos 8:35-39",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "346 - Feliz el dia.mp3",
+      "durationMs": 173818
+    },
+    "instrumental": {
+      "file": "346 - Feliz el dia.mp3",
+      "durationMs": 172931
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¡Feliz el día!"
+      ],
+      "text": "¡Feliz el día!",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "feliz el día en que escogí",
+        "servirte, mi Señor y Dios!",
+        "Preciso es que mi gozo en ti",
+        "lo muestre hoy con obra y voz"
+      ],
+      "text": "feliz el día en que escogí\nservirte, mi Señor y Dios!\nPreciso es que mi gozo en ti\nlo muestre hoy con obra y voz",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 31000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Soy feliz! Soy feliz!",
+        "Y en su favor me gozaré.",
+        "En libertad y luz me vi"
+      ],
+      "text": "Soy feliz! Soy feliz!\nY en su favor me gozaré.\nEn libertad y luz me vi",
+      "rawTimestamp": "00:31:00",
+      "startMs": 31000,
+      "endMs": 46000,
+      "durationMs": 15000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "cuando triunfó en mí la fe,",
+        "y el raudal carmesí,",
+        "salud de mi alma enferma fue"
+      ],
+      "text": "cuando triunfó en mí la fe,\ny el raudal carmesí,\nsalud de mi alma enferma fue",
+      "rawTimestamp": "00:46:00",
+      "startMs": 46000,
+      "endMs": 62000,
+      "durationMs": 16000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Del mundo oscuro ya salí:",
+        "de Cristo soy y mío es él;",
+        "su senda con placer seguí,",
+        "resuelto a serle siempre fiel."
+      ],
+      "text": "Del mundo oscuro ya salí:\nde Cristo soy y mío es él;\nsu senda con placer seguí,\nresuelto a serle siempre fiel.",
+      "rawTimestamp": "01:02:00",
+      "startMs": 62000,
+      "endMs": 84000,
+      "durationMs": 22000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Soy feliz! Soy feliz!",
+        "Y en su favor me gozaré.",
+        "En libertad y luz me vi"
+      ],
+      "text": "Soy feliz! Soy feliz!\nY en su favor me gozaré.\nEn libertad y luz me vi",
+      "rawTimestamp": "01:24:00",
+      "startMs": 84000,
+      "endMs": 100000,
+      "durationMs": 16000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "cuando triunfó en mí la fe,",
+        "y el raudal carmesí,",
+        "salud de mi alma enferma fue"
+      ],
+      "text": "cuando triunfó en mí la fe,\ny el raudal carmesí,\nsalud de mi alma enferma fue",
+      "rawTimestamp": "01:40:00",
+      "startMs": 100000,
+      "endMs": 116000,
+      "durationMs": 16000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Reposa, débil corazón,",
+        "a tus contiendas pon ya fin;",
+        "tendrás más noble posesión",
+        "y parte en superior festín."
+      ],
+      "text": "Reposa, débil corazón,\na tus contiendas pon ya fin;\ntendrás más noble posesión\ny parte en superior festín.",
+      "rawTimestamp": "01:56:00",
+      "startMs": 116000,
+      "endMs": 137000,
+      "durationMs": 21000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Soy feliz! Soy feliz!",
+        "Y en su favor me gozaré.",
+        "En libertad y luz me vi"
+      ],
+      "text": "Soy feliz! Soy feliz!\nY en su favor me gozaré.\nEn libertad y luz me vi",
+      "rawTimestamp": "02:17:00",
+      "startMs": 137000,
+      "endMs": 152000,
+      "durationMs": 15000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "cuando triunfó en mí la fe,",
+        "y el raudal carmesí,",
+        "salud de mi alma enferma fue"
+      ],
+      "text": "cuando triunfó en mí la fe,\ny el raudal carmesí,\nsalud de mi alma enferma fue",
+      "rawTimestamp": "02:32:00",
+      "startMs": 152000,
+      "endMs": 173818,
+      "durationMs": 21818
+    }
+  ]
+}

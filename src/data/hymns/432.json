@@ -1,0 +1,131 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 432,
+  "paddedNumber": "432",
+  "title": "Como el ciervo",
+  "bibleReference": "Salmo 42",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "432 - Como el ciervo.mp3",
+      "durationMs": 190824
+    },
+    "instrumental": {
+      "file": "432 - Como el ciervo.mp3",
+      "durationMs": 190824
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Como el ciervo"
+      ],
+      "text": "Como el ciervo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 25000,
+      "durationMs": 25000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Como el ciervo clama por las",
+        "aguas,",
+        "mi alma anhela a Dios.",
+        "Solo tú satisfaces mi ansiedad",
+        "llenándome de paz."
+      ],
+      "text": "Como el ciervo clama por las\naguas,\nmi alma anhela a Dios.\nSolo tú satisfaces mi ansiedad\nllenándome de paz.",
+      "rawTimestamp": "00:25:00",
+      "startMs": 25000,
+      "endMs": 51000,
+      "durationMs": 26000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Solo tú eres mi sostén,",
+        "¿a quién iré sino solo a ti?",
+        "Yo te rindo mi vida entera",
+        "para siempre a ti, Señor."
+      ],
+      "text": "Solo tú eres mi sostén,\n¿a quién iré sino solo a ti?\nYo te rindo mi vida entera\npara siempre a ti, Señor.",
+      "rawTimestamp": "00:51:00",
+      "startMs": 51000,
+      "endMs": 78000,
+      "durationMs": 27000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Cristo, tú eres mi amigo y mi",
+        "hermano,",
+        "aunque eres Rey también.",
+        "Yo te amo por sobre todo",
+        "y te alabo, mi Señor."
+      ],
+      "text": "Cristo, tú eres mi amigo y mi\nhermano,\naunque eres Rey también.\nYo te amo por sobre todo\ny te alabo, mi Señor.",
+      "rawTimestamp": "01:18:00",
+      "startMs": 78000,
+      "endMs": 104000,
+      "durationMs": 26000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Solo tú eres mi sostén,",
+        "¿a quién iré sino solo a ti?",
+        "Yo te rindo mi vida entera",
+        "para siempre a ti, Señor."
+      ],
+      "text": "Solo tú eres mi sostén,\n¿a quién iré sino solo a ti?\nYo te rindo mi vida entera\npara siempre a ti, Señor.",
+      "rawTimestamp": "01:44:00",
+      "startMs": 104000,
+      "endMs": 131000,
+      "durationMs": 27000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Más que al oro te anhelo a ti,",
+        "pues solo tú me podrás saciar.",
+        "Solo tú eres mi alegría,",
+        "la razón de mi existir."
+      ],
+      "text": "Más que al oro te anhelo a ti,\npues solo tú me podrás saciar.\nSolo tú eres mi alegría,\nla razón de mi existir.",
+      "rawTimestamp": "02:11:00",
+      "startMs": 131000,
+      "endMs": 156000,
+      "durationMs": 25000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Solo tú eres mi sostén,",
+        "¿a quién iré sino solo a ti?",
+        "Yo te rindo mi vida entera",
+        "para siempre a ti, Señor."
+      ],
+      "text": "Solo tú eres mi sostén,\n¿a quién iré sino solo a ti?\nYo te rindo mi vida entera\npara siempre a ti, Señor.",
+      "rawTimestamp": "02:36:00",
+      "startMs": 156000,
+      "endMs": 190824,
+      "durationMs": 34824
+    }
+  ]
+}

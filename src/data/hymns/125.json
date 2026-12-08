@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 125,
+  "paddedNumber": "125",
+  "title": "Infinito amor de Cristo",
+  "bibleReference": "Efesios 3:18, 19",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "125 - Infinito amor de Cristo.mp3",
+      "durationMs": 87876
+    },
+    "instrumental": {
+      "file": "125 - Infinito amor de Cristo.mp3",
+      "durationMs": 67344
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Infinito amor de Cristo"
+      ],
+      "text": "Infinito amor de Cristo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Infinito amor de Cristo,",
+        "me conmueve más y más.",
+        "Su profundidad y altura",
+        "no comprenderé jamás."
+      ],
+      "text": "Infinito amor de Cristo,\nme conmueve más y más.\nSu profundidad y altura\nno comprenderé jamás.",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 30000,
+      "durationMs": 21000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Infinita es su clemencia,",
+        "se complace en perdonar.",
+        "Su misericordia quiere",
+        "mis pecados expiar."
+      ],
+      "text": "Infinita es su clemencia,\nse complace en perdonar.\nSu misericordia quiere\nmis pecados expiar.",
+      "rawTimestamp": "00:30:00",
+      "startMs": 30000,
+      "endMs": 52000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Infinita es su ternura,",
+        "¿cómo puede tanto amar?",
+        "Su bondad siempre procura",
+        "al perdido rescatar."
+      ],
+      "text": "Infinita es su ternura,\n¿cómo puede tanto amar?\nSu bondad siempre procura\nal perdido rescatar.",
+      "rawTimestamp": "00:52:00",
+      "startMs": 52000,
+      "endMs": 87876,
+      "durationMs": 35876
+    }
+  ]
+}

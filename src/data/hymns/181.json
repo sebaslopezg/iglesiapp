@@ -1,0 +1,114 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 181,
+  "paddedNumber": "181",
+  "title": "Una esperanza",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "181 - Una esperanza.mp3",
+      "durationMs": 177345
+    },
+    "instrumental": {
+      "file": "181 - Una esperanza.mp3",
+      "durationMs": 176980
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Una esperanza"
+      ],
+      "text": "Una esperanza",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 24000,
+      "durationMs": 24000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Una esperanza arde en nuestro ser,",
+        "la del retorno del Señor.",
+        "Esta es la fe que solo Cristo da,",
+        "fe en la promesa del Señor.",
+        "Muy cercano el tiempo está"
+      ],
+      "text": "Una esperanza arde en nuestro ser,\nla del retorno del Señor.\nEsta es la fe que solo Cristo da,\nfe en la promesa del Señor.\nMuy cercano el tiempo está",
+      "rawTimestamp": "00:24:00",
+      "startMs": 24000,
+      "endMs": 64000,
+      "durationMs": 40000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "cuando la humanidad",
+        "jubilosa cantará:",
+        "iAleluya! iCristo es Rey!",
+        "Una esperanza arde en nuestro ser,",
+        "la del retorno del Señor."
+      ],
+      "text": "cuando la humanidad\njubilosa cantará:\niAleluya! iCristo es Rey!\nUna esperanza arde en nuestro ser,\nla del retorno del Señor.",
+      "rawTimestamp": "01:04:00",
+      "startMs": 64000,
+      "endMs": 97000,
+      "durationMs": 33000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Cristo nos une, él es nuestro Rey;",
+        "Cristo nos une en su amor.",
+        "Amor por los que en este mundo",
+        "están"
+      ],
+      "text": "Cristo nos une, él es nuestro Rey;\nCristo nos une en su amor.\nAmor por los que en este mundo\nestán",
+      "rawTimestamp": "01:37:00",
+      "startMs": 97000,
+      "endMs": 124000,
+      "durationMs": 27000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "y necesitan a Jesús.",
+        "Pronto el cielo se abrirá",
+        "y Jesús descenderá,",
+        "todo el mundo cantará:"
+      ],
+      "text": "y necesitan a Jesús.\nPronto el cielo se abrirá\ny Jesús descenderá,\ntodo el mundo cantará:",
+      "rawTimestamp": "02:04:00",
+      "startMs": 124000,
+      "endMs": 147000,
+      "durationMs": 23000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "iAleluya! iCristo es Rey!",
+        "Una esperanza y una misma fe",
+        "nos une a todos en su amor."
+      ],
+      "text": "iAleluya! iCristo es Rey!\nUna esperanza y una misma fe\nnos une a todos en su amor.",
+      "rawTimestamp": "02:27:00",
+      "startMs": 147000,
+      "endMs": 177345,
+      "durationMs": 30345
+    }
+  ]
+}

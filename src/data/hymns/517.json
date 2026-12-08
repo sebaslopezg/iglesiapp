@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 517,
+  "paddedNumber": "517",
+  "title": "De pie, oh grey de Dios",
+  "bibleReference": "Efesios 6:10-13",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "517 - De pie, oh grey de Dios.mp3",
+      "durationMs": 102504
+    },
+    "instrumental": {
+      "file": "517 - De pie, oh grey de Dios.mp3",
+      "durationMs": 102870
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "De pie, oh grey de Dios"
+      ],
+      "text": "De pie, oh grey de Dios",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 11",
+      "lines": [
+        "De pie, oh grey de Dios,",
+        "luchemos contra el mal;",
+        "pues Cristo ya venció y nos da",
+        "la vida eternal."
+      ],
+      "text": "De pie, oh grey de Dios,\nluchemos contra el mal;\npues Cristo ya venció y nos da\nla vida eternal.",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 31000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 12",
+      "lines": [
+        "Oh jóvenes, de pie,",
+        "marchemos sin flaquear;",
+        "pues con Jesús por General",
+        "saldremos a triunfar."
+      ],
+      "text": "Oh jóvenes, de pie,\nmarchemos sin flaquear;\npues con Jesús por General\nsaldremos a triunfar.",
+      "rawTimestamp": "00:31:00",
+      "startMs": 31000,
+      "endMs": 53000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "Mujeres de la grey,",
+        "de pie brillemos hoy;",
+        "el Salvador nos prometió:",
+        "\"Contigo siempre estoy\"."
+      ],
+      "text": "Mujeres de la grey,\nde pie brillemos hoy;\nel Salvador nos prometió:\n\"Contigo siempre estoy\".",
+      "rawTimestamp": "00:53:00",
+      "startMs": 53000,
+      "endMs": 75000,
+      "durationMs": 22000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "De pie para vencer,",
+        "oh siervos de su grey;",
+        "ejemplo nos dejó el Señor,",
+        "luchemos por el Rey."
+      ],
+      "text": "De pie para vencer,\noh siervos de su grey;\nejemplo nos dejó el Señor,\nluchemos por el Rey.",
+      "rawTimestamp": "01:15:00",
+      "startMs": 75000,
+      "endMs": 102504,
+      "durationMs": 27504
+    }
+  ]
+}

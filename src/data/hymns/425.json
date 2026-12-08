@@ -1,0 +1,154 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 425,
+  "paddedNumber": "425",
+  "title": "Día en día",
+  "bibleReference": "Mateo 6:30",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "425 - Dia en dia.mp3",
+      "durationMs": 191399
+    },
+    "instrumental": {
+      "file": "425 - Dia en dia.mp3",
+      "durationMs": 189309
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Día en día"
+      ],
+      "text": "Día en día",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 13000,
+      "durationMs": 13000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Día en día Cristo está conmigo,",
+        "me consuela en medio del dolor.",
+        "Pues confiando en su poder"
+      ],
+      "text": "Día en día Cristo está conmigo,\nme consuela en medio del dolor.\nPues confiando en su poder",
+      "rawTimestamp": "00:13:00",
+      "startMs": 13000,
+      "endMs": 32000,
+      "durationMs": 19000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "no me afano, ni me da temor.",
+        "Sobrepuja todo entendimiento",
+        "la perfecta paz del Salvador."
+      ],
+      "text": "no me afano, ni me da temor.\nSobrepuja todo entendimiento\nla perfecta paz del Salvador.",
+      "rawTimestamp": "00:32:00",
+      "startMs": 32000,
+      "endMs": 51000,
+      "durationMs": 19000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "En su amor tan grande e infinito",
+        "siempre me dará lo que es mejor."
+      ],
+      "text": "En su amor tan grande e infinito\nsiempre me dará lo que es mejor.",
+      "rawTimestamp": "00:51:00",
+      "startMs": 51000,
+      "endMs": 67000,
+      "durationMs": 16000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Día en día Cristo me acompaña",
+        "y me brinda dulce comunión.",
+        "Todos mis cuidados él los lleva;"
+      ],
+      "text": "Día en día Cristo me acompaña\ny me brinda dulce comunión.\nTodos mis cuidados él los lleva;",
+      "rawTimestamp": "01:07:00",
+      "startMs": 67000,
+      "endMs": 86000,
+      "durationMs": 19000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "a él entrego mi alma y corazón.",
+        "No hay medida del amor",
+        "supremo"
+      ],
+      "text": "a él entrego mi alma y corazón.\nNo hay medida del amor\nsupremo",
+      "rawTimestamp": "01:26:00",
+      "startMs": 86000,
+      "endMs": 99000,
+      "durationMs": 13000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "de mi bondadoso y fiel Pastor.",
+        "Él me suple lo que necesito",
+        "pues el Pan de vida es mi Señor."
+      ],
+      "text": "de mi bondadoso y fiel Pastor.\nÉl me suple lo que necesito\npues el Pan de vida es mi Señor.",
+      "rawTimestamp": "01:39:00",
+      "startMs": 99000,
+      "endMs": 120000,
+      "durationMs": 21000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Oh, Señor, ayúdame este día",
+        "a vivir de tal manera aquí",
+        "que tu nombre esté glorificado",
+        "pues anhelo honrarte sólo a ti."
+      ],
+      "text": "Oh, Señor, ayúdame este día\na vivir de tal manera aquí\nque tu nombre esté glorificado\npues anhelo honrarte sólo a ti.",
+      "rawTimestamp": "02:00:00",
+      "startMs": 120000,
+      "endMs": 146000,
+      "durationMs": 26000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Con la diestra de tu gran justicia",
+        "me sustentas en la turbación.",
+        "Tus promesas son sostén y guía,",
+        "siempre en ellas hay consolación."
+      ],
+      "text": "Con la diestra de tu gran justicia\nme sustentas en la turbación.\nTus promesas son sostén y guía,\nsiempre en ellas hay consolación.",
+      "rawTimestamp": "02:26:00",
+      "startMs": 146000,
+      "endMs": 191399,
+      "durationMs": 45399
+    }
+  ]
+}

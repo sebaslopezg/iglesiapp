@@ -1,0 +1,106 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 105,
+  "paddedNumber": "105",
+  "title": "Cristo ha resucitado",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "105 - Cristo ha resucitado.mp3",
+      "durationMs": 164310
+    },
+    "instrumental": {
+      "file": "105 - Cristo ha resucitado.mp3",
+      "durationMs": 164101
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Cristo ha resucitado"
+      ],
+      "text": "Cristo ha resucitado",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 5000,
+      "durationMs": 5000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Cristo ha resucitado, jaleluya!,",
+        "ya la muerte ha vencido,",
+        "jaleluya!",
+        "Con poder y con virtud,",
+        "jaleluya!,",
+        "cautivó la esclavitud.",
+        "iAleluya!"
+      ],
+      "text": "Cristo ha resucitado, jaleluya!,\nya la muerte ha vencido,\njaleluya!\nCon poder y con virtud,\njaleluya!,\ncautivó la esclavitud.\niAleluya!",
+      "rawTimestamp": "00:05:00",
+      "startMs": 5000,
+      "endMs": 44000,
+      "durationMs": 39000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Hasta el polvo se humilló,",
+        "jaleluya!,",
+        "vencedor se levantó, jaleluya!",
+        "Hoy cantamos en verdad,",
+        "jaleluya!,",
+        "su gloriosa majestad.",
+        "iAleluya!"
+      ],
+      "text": "Hasta el polvo se humilló,\njaleluya!,\nvencedor se levantó, jaleluya!\nHoy cantamos en verdad,\njaleluya!,\nsu gloriosa majestad.\niAleluya!",
+      "rawTimestamp": "00:44:00",
+      "startMs": 44000,
+      "endMs": 82000,
+      "durationMs": 38000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "A la muerte se entregó, jaleluya!,",
+        "el que así nos redimió, jaleluya!",
+        "Hoy en gloria celestial,",
+        "jaleluya!,",
+        "reina en vida triunfal.",
+        "iAleluya!"
+      ],
+      "text": "A la muerte se entregó, jaleluya!,\nel que así nos redimió, jaleluya!\nHoy en gloria celestial,\njaleluya!,\nreina en vida triunfal.\niAleluya!",
+      "rawTimestamp": "01:22:00",
+      "startMs": 82000,
+      "endMs": 120000,
+      "durationMs": 38000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "Cristo, nuestro Salvador, jaleluya!,",
+        "de la muerte vencedor, jaleluya!,",
+        "todos te hemos de cantar,",
+        "jaleluya!,",
+        "alabanzas sin cesar. iAleluya!"
+      ],
+      "text": "Cristo, nuestro Salvador, jaleluya!,\nde la muerte vencedor, jaleluya!,\ntodos te hemos de cantar,\njaleluya!,\nalabanzas sin cesar. iAleluya!",
+      "rawTimestamp": "02:00:00",
+      "startMs": 120000,
+      "endMs": 164310,
+      "durationMs": 44310
+    }
+  ]
+}

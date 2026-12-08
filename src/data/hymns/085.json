@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 85,
+  "paddedNumber": "085",
+  "title": "Allá en el pesebre",
+  "bibleReference": "Lucas 2:7",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "085 - Alla en el pesebre.mp3",
+      "durationMs": 120607
+    },
+    "instrumental": {
+      "file": "085 - Alla en el pesebre.mp3",
+      "durationMs": 120712
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Allá en el pesebre"
+      ],
+      "text": "Allá en el pesebre",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Allá en el pesebre,",
+        "sin cuna especial,",
+        "Jesús tiernamente",
+        "reposa en paz."
+      ],
+      "text": "Allá en el pesebre,\nsin cuna especial,\nJesús tiernamente\nreposa en paz.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 26000,
+      "durationMs": 18000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Los astros nocturnos",
+        "derraman su luz",
+        "al rostro divino",
+        "del niño Jesús."
+      ],
+      "text": "Los astros nocturnos\nderraman su luz\nal rostro divino\ndel niño Jesús.",
+      "rawTimestamp": "00:26:00",
+      "startMs": 26000,
+      "endMs": 44000,
+      "durationMs": 18000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "La vaca mugiendo",
+        "despierta al bebé,",
+        "mas este, tranquilo,",
+        "sonríe en solaz."
+      ],
+      "text": "La vaca mugiendo\ndespierta al bebé,\nmas este, tranquilo,\nsonríe en solaz.",
+      "rawTimestamp": "00:44:00",
+      "startMs": 44000,
+      "endMs": 62000,
+      "durationMs": 18000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Humildes pastores",
+        "con gran emoción",
+        "adoran al Niño",
+        "que trae salvación."
+      ],
+      "text": "Humildes pastores\ncon gran emoción\nadoran al Niño\nque trae salvación.",
+      "rawTimestamp": "01:02:00",
+      "startMs": 62000,
+      "endMs": 81000,
+      "durationMs": 19000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Jesús, yo te amo;",
+        "anhelo, Señor,",
+        "andar en tus sendas,",
+        "brindarte mi amor."
+      ],
+      "text": "Jesús, yo te amo;\nanhelo, Señor,\nandar en tus sendas,\nbrindarte mi amor.",
+      "rawTimestamp": "01:21:00",
+      "startMs": 81000,
+      "endMs": 98000,
+      "durationMs": 17000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "El día se acerca",
+        "en que te veré,",
+        "y en tus mansiones",
+        "feliz viviré."
+      ],
+      "text": "El día se acerca\nen que te veré,\ny en tus mansiones\nfeliz viviré.",
+      "rawTimestamp": "01:38:00",
+      "startMs": 98000,
+      "endMs": 120607,
+      "durationMs": 22607
+    }
+  ]
+}

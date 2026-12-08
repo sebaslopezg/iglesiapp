@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 156,
+  "paddedNumber": "156",
+  "title": "A Cristo coronad",
+  "bibleReference": "Apocalipsis 19:1",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "156 - A Cristo coronad.mp3",
+      "durationMs": 126641
+    },
+    "instrumental": {
+      "file": "156 - A Cristo coronad.mp3",
+      "durationMs": 126589
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "A Cristo coronad"
+      ],
+      "text": "A Cristo coronad",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "A Cristo coronad",
+        "divino Salvador.",
+        "Sentado en alta majestad",
+        "es digno de loor."
+      ],
+      "text": "A Cristo coronad\ndivino Salvador.\nSentado en alta majestad\nes digno de loor.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 26000,
+      "durationMs": 18000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Al Rey de gloria y paz",
+        "loores tributad,",
+        "y bendecid al Inmortal",
+        "por toda eternidad."
+      ],
+      "text": "Al Rey de gloria y paz\nloores tributad,\ny bendecid al Inmortal\npor toda eternidad.",
+      "rawTimestamp": "00:26:00",
+      "startMs": 26000,
+      "endMs": 46000,
+      "durationMs": 20000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "A Cristo coronad",
+        "Señor de nuestro amor,",
+        "al Triunfante celebrad,",
+        "glorioso Vencedor."
+      ],
+      "text": "A Cristo coronad\nSeñor de nuestro amor,\nal Triunfante celebrad,\nglorioso Vencedor.",
+      "rawTimestamp": "00:46:00",
+      "startMs": 46000,
+      "endMs": 64000,
+      "durationMs": 18000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Potente Rey de paz",
+        "el triunfo consumó,",
+        "y por su muerte en la cruz",
+        "su grande amor mostró."
+      ],
+      "text": "Potente Rey de paz\nel triunfo consumó,\ny por su muerte en la cruz\nsu grande amor mostró.",
+      "rawTimestamp": "01:04:00",
+      "startMs": 64000,
+      "endMs": 83000,
+      "durationMs": 19000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "A Cristo coronad",
+        "Señor de vida y luz;",
+        "con alabanzas proclamad",
+        "los triunfos de la cruz."
+      ],
+      "text": "A Cristo coronad\nSeñor de vida y luz;\ncon alabanzas proclamad\nlos triunfos de la cruz.",
+      "rawTimestamp": "01:23:00",
+      "startMs": 83000,
+      "endMs": 101000,
+      "durationMs": 18000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "A él, pues, adorad,",
+        "Señor de salvación;",
+        "loor eterno tributad",
+        "de todo corazón."
+      ],
+      "text": "A él, pues, adorad,\nSeñor de salvación;\nloor eterno tributad\nde todo corazón.",
+      "rawTimestamp": "01:41:00",
+      "startMs": 101000,
+      "endMs": 126641,
+      "durationMs": 25641
+    }
+  ]
+}

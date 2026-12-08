@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 139,
+  "paddedNumber": "139",
+  "title": "La tierna voz del Salvador",
+  "bibleReference": "Filipenses 2:9",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "139 - La tierna voz del Salvador.mp3",
+      "durationMs": 215066
+    },
+    "instrumental": {
+      "file": "139 - La tierna voz del Salvador.mp3",
+      "durationMs": 215380
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "La tierna voz del Salvador"
+      ],
+      "text": "La tierna voz del Salvador",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 13000,
+      "durationMs": 13000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "La tierna voz del Salvador",
+        "nos habla conmovida.",
+        "Oíd al Médico de amor,",
+        "que da a los muertos vida."
+      ],
+      "text": "La tierna voz del Salvador\nnos habla conmovida.\nOíd al Médico de amor,\nque da a los muertos vida.",
+      "rawTimestamp": "00:13:00",
+      "startMs": 13000,
+      "endMs": 36000,
+      "durationMs": 23000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Nunca los hombres cantarán,",
+        "nunca los ángeles en luz,",
+        "nota más dulce entonarán",
+        "que el nombre de Jesús."
+      ],
+      "text": "Nunca los hombres cantarán,\nnunca los ángeles en luz,\nnota más dulce entonarán\nque el nombre de Jesús.",
+      "rawTimestamp": "00:36:00",
+      "startMs": 36000,
+      "endMs": 60000,
+      "durationMs": 24000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Cordero manso, igloria a ti!",
+        "Por Salvador te aclamo.",
+        "Tu dulce nombre es para mí",
+        "la joya que más amo."
+      ],
+      "text": "Cordero manso, igloria a ti!\nPor Salvador te aclamo.\nTu dulce nombre es para mí\nla joya que más amo.",
+      "rawTimestamp": "01:00:00",
+      "startMs": 60000,
+      "endMs": 85000,
+      "durationMs": 25000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Nunca los hombres cantarán,",
+        "nunca los ángeles en luz,",
+        "nota más dulce entonarán",
+        "que el nombre de Jesús."
+      ],
+      "text": "Nunca los hombres cantarán,\nnunca los ángeles en luz,\nnota más dulce entonarán\nque el nombre de Jesús.",
+      "rawTimestamp": "01:25:00",
+      "startMs": 85000,
+      "endMs": 110000,
+      "durationMs": 25000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "\"Borradas ya tus culpas son\",",
+        "su voz hoy te pregona;",
+        "acepta, pues, la salvación,",
+        "y espera la corona."
+      ],
+      "text": "\"Borradas ya tus culpas son\",\nsu voz hoy te pregona;\nacepta, pues, la salvación,\ny espera la corona.",
+      "rawTimestamp": "01:50:00",
+      "startMs": 110000,
+      "endMs": 133000,
+      "durationMs": 23000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Nunca los hombres cantarán,",
+        "nunca los ángeles en luz,",
+        "nota más dulce entonarán",
+        "que el nombre de Jesús."
+      ],
+      "text": "Nunca los hombres cantarán,\nnunca los ángeles en luz,\nnota más dulce entonarán\nque el nombre de Jesús.",
+      "rawTimestamp": "02:13:00",
+      "startMs": 133000,
+      "endMs": 158000,
+      "durationMs": 25000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Y cuando al cielo del Señor",
+        "con él nos elevemos,",
+        "arrebatados en su amor,",
+        "su gloria cantaremos."
+      ],
+      "text": "Y cuando al cielo del Señor\ncon él nos elevemos,\narrebatados en su amor,\nsu gloria cantaremos.",
+      "rawTimestamp": "02:38:00",
+      "startMs": 158000,
+      "endMs": 182000,
+      "durationMs": 24000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Nunca los hombres cantarán,",
+        "nunca los ángeles en luz,",
+        "nota más dulce entonarán",
+        "que el nombre de Jesús."
+      ],
+      "text": "Nunca los hombres cantarán,\nnunca los ángeles en luz,\nnota más dulce entonarán\nque el nombre de Jesús.",
+      "rawTimestamp": "03:02:00",
+      "startMs": 182000,
+      "endMs": 215066,
+      "durationMs": 33066
+    }
+  ]
+}

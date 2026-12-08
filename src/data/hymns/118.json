@@ -1,0 +1,166 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 118,
+  "paddedNumber": "118",
+  "title": "Cuando estés cansado y abatido",
+  "bibleReference": "Lucas 11",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "118 - Cuando estes cansado y abatido.mp3",
+      "durationMs": 176352
+    },
+    "instrumental": {
+      "file": "118 - Cuando estes cansado y abatido.mp3",
+      "durationMs": 175778
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Cuando estés cansado y abatido"
+      ],
+      "text": "Cuando estés cansado y abatido",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Cuando estés cansado y abatido,",
+        "dilo a Cristo, dilo a Cristo;",
+        "angustiado por el gozo huido,",
+        "dilo a Cristo, el Señor."
+      ],
+      "text": "Cuando estés cansado y abatido,\ndilo a Cristo, dilo a Cristo;\nangustiado por el gozo huido,\ndilo a Cristo, el Señor.",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 29000,
+      "durationMs": 20000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Dilo a Cristo, dilo a Cristo,",
+        "él es tu amigo mejor;",
+        "otro no hay como él amante",
+        "hermano;",
+        "dilo a Cristo, el Señor."
+      ],
+      "text": "Dilo a Cristo, dilo a Cristo,\nél es tu amigo mejor;\notro no hay como él amante\nhermano;\ndilo a Cristo, el Señor.",
+      "rawTimestamp": "00:29:00",
+      "startMs": 29000,
+      "endMs": 49000,
+      "durationMs": 20000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Si en ti sientes grande amargura,",
+        "dilo a Cristo, dilo a Cristo;",
+        "si en tu vida hay faltas ocultadas,",
+        "dilo a Cristo, el Señor."
+      ],
+      "text": "Si en ti sientes grande amargura,\ndilo a Cristo, dilo a Cristo;\nsi en tu vida hay faltas ocultadas,\ndilo a Cristo, el Señor.",
+      "rawTimestamp": "00:49:00",
+      "startMs": 49000,
+      "endMs": 70000,
+      "durationMs": 21000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Dilo a Cristo, dilo a Cristo,",
+        "él es tu amigo mejor;",
+        "otro no hay como él amante",
+        "hermano;",
+        "dilo a Cristo, el Señor."
+      ],
+      "text": "Dilo a Cristo, dilo a Cristo,\nél es tu amigo mejor;\notro no hay como él amante\nhermano;\ndilo a Cristo, el Señor.",
+      "rawTimestamp": "01:10:00",
+      "startMs": 70000,
+      "endMs": 90000,
+      "durationMs": 20000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Si el nublado de tristeza temes,",
+        "dilo a Cristo, dilo a Cristo;",
+        "si saber de tu mañana quieres,",
+        "dilo a Cristo, el Señor."
+      ],
+      "text": "Si el nublado de tristeza temes,\ndilo a Cristo, dilo a Cristo;\nsi saber de tu mañana quieres,\ndilo a Cristo, el Señor.",
+      "rawTimestamp": "01:30:00",
+      "startMs": 90000,
+      "endMs": 110000,
+      "durationMs": 20000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Dilo a Cristo, dilo a Cristo,",
+        "él es tu amigo mejor;",
+        "otro no hay como él amante",
+        "hermano;",
+        "dilo a Cristo, el Señor."
+      ],
+      "text": "Dilo a Cristo, dilo a Cristo,\nél es tu amigo mejor;\notro no hay como él amante\nhermano;\ndilo a Cristo, el Señor.",
+      "rawTimestamp": "01:50:00",
+      "startMs": 110000,
+      "endMs": 130000,
+      "durationMs": 20000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "¿Te perturba el contemplar la",
+        "muerte?",
+        "Dilo a Cristo, dilo a Cristo.",
+        "¿En el reino anhelas pronto verte?",
+        "Dilo a Cristo, el Señor."
+      ],
+      "text": "¿Te perturba el contemplar la\nmuerte?\nDilo a Cristo, dilo a Cristo.\n¿En el reino anhelas pronto verte?\nDilo a Cristo, el Señor.",
+      "rawTimestamp": "02:10:00",
+      "startMs": 130000,
+      "endMs": 151000,
+      "durationMs": 21000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Dilo a Cristo, dilo a Cristo,",
+        "él es tu amigo mejor;",
+        "otro no hay como él amante",
+        "hermano;",
+        "dilo a Cristo, el Señor."
+      ],
+      "text": "Dilo a Cristo, dilo a Cristo,\nél es tu amigo mejor;\notro no hay como él amante\nhermano;\ndilo a Cristo, el Señor.",
+      "rawTimestamp": "02:31:00",
+      "startMs": 151000,
+      "endMs": 176352,
+      "durationMs": 25352
+    }
+  ]
+}

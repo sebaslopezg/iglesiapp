@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 4,
+  "paddedNumber": "004",
+  "title": "Alabanzas sin cesar",
+  "bibleReference": "Salmo 34:1",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "004 - Alabanzas sin cesar.mp3",
+      "durationMs": 126903
+    },
+    "instrumental": {
+      "file": "004 - Alabanzas sin cesar.mp3",
+      "durationMs": 126955
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Alabanzas sin cesar"
+      ],
+      "text": "Alabanzas sin cesar",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Alabanzas sin cesar",
+        "entonemos al Señor;",
+        "himnos mil a su bondad",
+        "entonemos con amor."
+      ],
+      "text": "Alabanzas sin cesar\nentonemos al Señor;\nhimnos mil a su bondad\nentonemos con amor.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 28000,
+      "durationMs": 18000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Él nos da la plenitud",
+        "de su gracia celestial;",
+        "es la fuente de salud",
+        "para el infeliz mortal."
+      ],
+      "text": "Él nos da la plenitud\nde su gracia celestial;\nes la fuente de salud\npara el infeliz mortal.",
+      "rawTimestamp": "00:28:00",
+      "startMs": 28000,
+      "endMs": 47000,
+      "durationMs": 19000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Del pecado abrumador",
+        "él nos vino a libertar;",
+        "nos ofrece salvación,",
+        "y nos llama sin cesar."
+      ],
+      "text": "Del pecado abrumador\nél nos vino a libertar;\nnos ofrece salvación,\ny nos llama sin cesar.",
+      "rawTimestamp": "00:47:00",
+      "startMs": 47000,
+      "endMs": 65000,
+      "durationMs": 18000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Ya podemos recorrer",
+        "el camino terrenal",
+        "sin temor hasta obtener",
+        "nuestra herencia celestial."
+      ],
+      "text": "Ya podemos recorrer\nel camino terrenal\nsin temor hasta obtener\nnuestra herencia celestial.",
+      "rawTimestamp": "01:05:00",
+      "startMs": 65000,
+      "endMs": 84000,
+      "durationMs": 19000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Y entretanto que el Señor",
+        "nos reciba donde está,",
+        "entonemos el loor",
+        "que bondoso aceptará."
+      ],
+      "text": "Y entretanto que el Señor\nnos reciba donde está,\nentonemos el loor\nque bondoso aceptará.",
+      "rawTimestamp": "01:24:00",
+      "startMs": 84000,
+      "endMs": 102000,
+      "durationMs": 18000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Mientras huelle nuestro pie",
+        "este mundo pecador,",
+        "ofrezcámosle con fe",
+        "nuestro canto, nuestro amor."
+      ],
+      "text": "Mientras huelle nuestro pie\neste mundo pecador,\nofrezcámosle con fe\nnuestro canto, nuestro amor.",
+      "rawTimestamp": "01:42:00",
+      "startMs": 102000,
+      "endMs": 126903,
+      "durationMs": 24903
+    }
+  ]
+}

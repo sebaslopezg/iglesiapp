@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 196,
+  "paddedNumber": "196",
+  "title": "Santo Espíritu de Dios",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "196 - Santo Espiritu de Dios.mp3",
+      "durationMs": 117681
+    },
+    "instrumental": {
+      "file": "196 - Santo Espiritu de Dios.mp3",
+      "durationMs": 117943
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Santo Espíritu de Dios"
+      ],
+      "text": "Santo Espíritu de Dios",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 7000,
+      "durationMs": 7000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Santo Espíritu de Dios",
+        ".rilla en mi corazón;",
+        "vuelve en día la oscuridad",
+        "e mi noche de aflicción."
+      ],
+      "text": "Santo Espíritu de Dios\n.rilla en mi corazón;\nvuelve en día la oscuridad\ne mi noche de aflicción.",
+      "rawTimestamp": "00:07:00",
+      "startMs": 7000,
+      "endMs": 42000,
+      "durationMs": 35000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Poderoso Espíritu,",
+        "impia este corazón,",
+        "porque sobre mi alma el mal",
+        "ejerció cruel opresión."
+      ],
+      "text": "Poderoso Espíritu,\nimpia este corazón,\nporque sobre mi alma el mal\nejerció cruel opresión.",
+      "rawTimestamp": "00:42:00",
+      "startMs": 42000,
+      "endMs": 77000,
+      "durationMs": 35000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Oh, divino Espíritu,",
+        "ora en mi corazón.",
+        "Quita todo ídolo,",
+        "reina en plena posesión."
+      ],
+      "text": "Oh, divino Espíritu,\nora en mi corazón.\nQuita todo ídolo,\nreina en plena posesión.",
+      "rawTimestamp": "01:17:00",
+      "startMs": 77000,
+      "endMs": 117681,
+      "durationMs": 40681
+    }
+  ]
+}

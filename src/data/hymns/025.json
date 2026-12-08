@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 25,
+  "paddedNumber": "025",
+  "title": "Siento la presencia del Señor",
+  "bibleReference": "Génesis 28:1",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "025 - Siento la presencia del Senor.mp3",
+      "durationMs": 54805
+    },
+    "instrumental": {
+      "file": "025 - Siento la presencia del Senor.mp3",
+      "durationMs": 55066
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Siento la presencia del Señor"
+      ],
+      "text": "Siento la presencia del Señor",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 12000,
+      "durationMs": 12000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Siento la presencia del Señor que",
+        "está aquí,",
+        "su poder y su gracia, su amor."
+      ],
+      "text": "Siento la presencia del Señor que\nestá aquí,\nsu poder y su gracia, su amor.",
+      "rawTimestamp": "00:12:00",
+      "startMs": 12000,
+      "endMs": 27000,
+      "durationMs": 15000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Puedo ver en cada rostro su",
+        "belleza irradiar.",
+        "Siento la presencia del Señor que",
+        "está aquí."
+      ],
+      "text": "Puedo ver en cada rostro su\nbelleza irradiar.\nSiento la presencia del Señor que\nestá aquí.",
+      "rawTimestamp": "00:27:00",
+      "startMs": 27000,
+      "endMs": 54805,
+      "durationMs": 27805
+    }
+  ]
+}

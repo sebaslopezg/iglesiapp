@@ -1,0 +1,174 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 557,
+  "paddedNumber": "557",
+  "title": "¿Qué estás haciendo por Cristo?",
+  "bibleReference": "Hechos 20:24",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "557 - Que estas haciendo por Cristo.mp3",
+      "durationMs": 159085
+    },
+    "instrumental": {
+      "file": "557 - Que estas haciendo por Cristo.mp3",
+      "durationMs": 158563
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¿Qué estás haciendo por Cristo?"
+      ],
+      "text": "¿Qué estás haciendo por Cristo?",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 6000,
+      "durationMs": 6000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "¿Qué estás haciendo por Cristo",
+        "mientras vida él te da?",
+        "¿Sembrando estás su Palabra",
+        "o te hallas durmiendo quizá?"
+      ],
+      "text": "¿Qué estás haciendo por Cristo\nmientras vida él te da?\n¿Sembrando estás su Palabra\no te hallas durmiendo quizá?",
+      "rawTimestamp": "00:06:00",
+      "startMs": 6000,
+      "endMs": 23000,
+      "durationMs": 17000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "¿Qué estás haciendo hoy para",
+        "Cristo?",
+        "¿Qué estás haciendo? ¿Hoy",
+        "esperarás?"
+      ],
+      "text": "¿Qué estás haciendo hoy para\nCristo?\n¿Qué estás haciendo? ¿Hoy\nesperarás?",
+      "rawTimestamp": "00:23:00",
+      "startMs": 23000,
+      "endMs": 39000,
+      "durationMs": 16000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "¿Qué estás haciendo hoy para",
+        "Cristo?",
+        "Te dio su gracia; tú ¿qué le darás?"
+      ],
+      "text": "¿Qué estás haciendo hoy para\nCristo?\nTe dio su gracia; tú ¿qué le darás?",
+      "rawTimestamp": "00:39:00",
+      "startMs": 39000,
+      "endMs": 56000,
+      "durationMs": 17000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "¿Qué estás haciendo por Cristo,",
+        "tu gran Rey y Señor?",
+        "¿Cuidas el alma afligida",
+        "con gracia, ternura y amor?"
+      ],
+      "text": "¿Qué estás haciendo por Cristo,\ntu gran Rey y Señor?\n¿Cuidas el alma afligida\ncon gracia, ternura y amor?",
+      "rawTimestamp": "00:56:00",
+      "startMs": 56000,
+      "endMs": 72000,
+      "durationMs": 16000
+    },
+    {
+      "index": 6,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "¿Qué estás haciendo hoy para",
+        "Cristo?",
+        "¿Qué estás haciendo? ¿Hoy",
+        "esperarás?"
+      ],
+      "text": "¿Qué estás haciendo hoy para\nCristo?\n¿Qué estás haciendo? ¿Hoy\nesperarás?",
+      "rawTimestamp": "01:12:00",
+      "startMs": 72000,
+      "endMs": 88000,
+      "durationMs": 16000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "¿Qué estás haciendo hoy para",
+        "Cristo?",
+        "Te dio su gracia; tú ¿qué le darás?"
+      ],
+      "text": "¿Qué estás haciendo hoy para\nCristo?\nTe dio su gracia; tú ¿qué le darás?",
+      "rawTimestamp": "01:28:00",
+      "startMs": 88000,
+      "endMs": 105000,
+      "durationMs": 17000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "¿Qué estás haciendo por Cristo?",
+        "Pronto anochecerá.",
+        "Ven sin tardar y trabaja,",
+        "pues Cristo muy pronto vendrá,"
+      ],
+      "text": "¿Qué estás haciendo por Cristo?\nPronto anochecerá.\nVen sin tardar y trabaja,\npues Cristo muy pronto vendrá,",
+      "rawTimestamp": "01:45:00",
+      "startMs": 105000,
+      "endMs": 122000,
+      "durationMs": 17000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "¿Qué estás haciendo hoy para",
+        "Cristo?",
+        "¿Qué estás haciendo? ¿Hoy",
+        "esperarás?"
+      ],
+      "text": "¿Qué estás haciendo hoy para\nCristo?\n¿Qué estás haciendo? ¿Hoy\nesperarás?",
+      "rawTimestamp": "02:02:00",
+      "startMs": 122000,
+      "endMs": 138000,
+      "durationMs": 16000
+    },
+    {
+      "index": 10,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "¿Qué estás haciendo hoy para",
+        "Cristo?",
+        "Te dio su gracia; tú ¿qué le darás?"
+      ],
+      "text": "¿Qué estás haciendo hoy para\nCristo?\nTe dio su gracia; tú ¿qué le darás?",
+      "rawTimestamp": "02:18:00",
+      "startMs": 138000,
+      "endMs": 159085,
+      "durationMs": 21085
+    }
+  ]
+}

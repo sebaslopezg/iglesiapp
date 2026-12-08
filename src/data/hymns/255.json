@@ -1,0 +1,151 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 255,
+  "paddedNumber": "255",
+  "title": "Oh Cristo, te adoro",
+  "bibleReference": "Juan 9:35-38",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "255 - Oh Cristo, te adoro.mp3",
+      "durationMs": 234057
+    },
+    "instrumental": {
+      "file": "255 - Oh Cristo, te adoro.mp3",
+      "durationMs": 234423
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Oh Cristo, te adoro"
+      ],
+      "text": "Oh Cristo, te adoro",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 12000,
+      "durationMs": 12000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Oh Cristo, te adoro, te acepto porfe;",
+        "porti los caminos del mal ya dejé;",
+        "de gracia salvaste mi alma, Señor;"
+      ],
+      "text": "Oh Cristo, te adoro, te acepto porfe;\nporti los caminos del mal ya dejé;\nde gracia salvaste mi alma, Señor;",
+      "rawTimestamp": "00:12:00",
+      "startMs": 12000,
+      "endMs": 53000,
+      "durationMs": 41000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "por esto de hinojos te rindo mi",
+        "amor."
+      ],
+      "text": "por esto de hinojos te rindo mi\namor.",
+      "rawTimestamp": "00:53:00",
+      "startMs": 53000,
+      "endMs": 66000,
+      "durationMs": 13000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Me viste perdido y en condenación,",
+        "y desde el Calvario me diste",
+        "perdón;"
+      ],
+      "text": "Me viste perdido y en condenación,\ny desde el Calvario me diste\nperdón;",
+      "rawTimestamp": "01:06:00",
+      "startMs": 66000,
+      "endMs": 93000,
+      "durationMs": 27000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "llevaste por mí las espinas, Señor;",
+        "por esto de hinojos te rindo mi",
+        "amor."
+      ],
+      "text": "llevaste por mí las espinas, Señor;\npor esto de hinojos te rindo mi\namor.",
+      "rawTimestamp": "01:33:00",
+      "startMs": 93000,
+      "endMs": 120000,
+      "durationMs": 27000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "En todo momento, Jesús, te amaré;",
+        "y mientras yo viva de ti cantaré.",
+        "En valle de muerte serás mi Pastor;"
+      ],
+      "text": "En todo momento, Jesús, te amaré;\ny mientras yo viva de ti cantaré.\nEn valle de muerte serás mi Pastor;",
+      "rawTimestamp": "02:00:00",
+      "startMs": 120000,
+      "endMs": 160000,
+      "durationMs": 40000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "por esto de hinojos te rindo mi",
+        "amor."
+      ],
+      "text": "por esto de hinojos te rindo mi\namor.",
+      "rawTimestamp": "02:40:00",
+      "startMs": 160000,
+      "endMs": 174000,
+      "durationMs": 14000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Después, en mansiones de luz",
+        "celestial,",
+        "de gozo inefable, de gloria eternal,"
+      ],
+      "text": "Después, en mansiones de luz\ncelestial,\nde gozo inefable, de gloria eternal,",
+      "rawTimestamp": "02:54:00",
+      "startMs": 174000,
+      "endMs": 201000,
+      "durationMs": 27000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "darasme corona brillante, Señor;",
+        "por esto de hinojos te rindo mi",
+        "amor."
+      ],
+      "text": "darasme corona brillante, Señor;\npor esto de hinojos te rindo mi\namor.",
+      "rawTimestamp": "03:21:00",
+      "startMs": 201000,
+      "endMs": 234057,
+      "durationMs": 33057
+    }
+  ]
+}

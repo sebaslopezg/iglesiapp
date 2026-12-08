@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 545,
+  "paddedNumber": "545",
+  "title": "Santo día",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "545 - Santo dia.mp3",
+      "durationMs": 154723
+    },
+    "instrumental": {
+      "file": "545 - Santo dia.mp3",
+      "durationMs": 154880
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Santo día"
+      ],
+      "text": "Santo día",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Santo día que el Señor",
+        "en Edén santificó",
+        "y lo dio como señal",
+        "del poder que nos creó."
+      ],
+      "text": "Santo día que el Señor\nen Edén santificó\ny lo dio como señal\ndel poder que nos creó.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 32000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Santo sábado de paz,",
+        "bendecido del Señor!",
+        "Siempre el sábado será",
+        "monumento de su amor."
+      ],
+      "text": "Santo sábado de paz,\nbendecido del Señor!\nSiempre el sábado será\nmonumento de su amor.",
+      "rawTimestamp": "00:32:00",
+      "startMs": 32000,
+      "endMs": 55000,
+      "durationMs": 23000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Gran congoja hallará",
+        "quien del mundo siga en pos-",
+        "El perfecto gozo está",
+        "en la paz que ofrece Dios."
+      ],
+      "text": "Gran congoja hallará\nquien del mundo siga en pos-\nEl perfecto gozo está\nen la paz que ofrece Dios.",
+      "rawTimestamp": "00:55:00",
+      "startMs": 55000,
+      "endMs": 79000,
+      "durationMs": 24000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Santo sábado de paz,",
+        "bendecido del Señor!",
+        "Siempre el sábado será",
+        "monumento de su amor."
+      ],
+      "text": "Santo sábado de paz,\nbendecido del Señor!\nSiempre el sábado será\nmonumento de su amor.",
+      "rawTimestamp": "01:19:00",
+      "startMs": 79000,
+      "endMs": 102000,
+      "durationMs": 23000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "En el día del Señor,",
+        "santa paz podrá gozar",
+        "quien acuda, en la quietud,",
+        "sus palabras a escuchar."
+      ],
+      "text": "En el día del Señor,\nsanta paz podrá gozar\nquien acuda, en la quietud,\nsus palabras a escuchar.",
+      "rawTimestamp": "01:42:00",
+      "startMs": 102000,
+      "endMs": 126000,
+      "durationMs": 24000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Santo sábado de paz,",
+        "bendecido del Señor!",
+        "Siempre el sábado será",
+        "monumento de su amor."
+      ],
+      "text": "Santo sábado de paz,\nbendecido del Señor!\nSiempre el sábado será\nmonumento de su amor.",
+      "rawTimestamp": "02:06:00",
+      "startMs": 126000,
+      "endMs": 154723,
+      "durationMs": 28723
+    }
+  ]
+}

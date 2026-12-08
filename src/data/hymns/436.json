@@ -1,0 +1,152 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 436,
+  "paddedNumber": "436",
+  "title": "Él vive hoy",
+  "bibleReference": "1 Corintios 15:20",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "436 - El vive hoy.mp3",
+      "durationMs": 193463
+    },
+    "instrumental": {
+      "file": "436 - El vive hoy.mp3",
+      "durationMs": 193254
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Él vive hoy"
+      ],
+      "text": "Él vive hoy",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Dios nos envió a Jesucristo",
+        "para sufrir en mi lugar."
+      ],
+      "text": "Dios nos envió a Jesucristo\npara sufrir en mi lugar.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 31000,
+      "durationMs": 23000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Vivió y murió por rescatarme;",
+        "vacía está su tumba, sé que él",
+        "vive hoy."
+      ],
+      "text": "Vivió y murió por rescatarme;\nvacía está su tumba, sé que él\nvive hoy.",
+      "rawTimestamp": "00:31:00",
+      "startMs": 31000,
+      "endMs": 53000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Él vive hoy, no hay mañana",
+        "incierto.",
+        "Él vive hoy, ya no hay temor."
+      ],
+      "text": "Él vive hoy, no hay mañana\nincierto.\nÉl vive hoy, ya no hay temor.",
+      "rawTimestamp": "00:53:00",
+      "startMs": 53000,
+      "endMs": 75000,
+      "durationMs": 22000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Mi vida tiene más sentido ahora,",
+        "pues mi futuro en sus manos hoy",
+        "está."
+      ],
+      "text": "Mi vida tiene más sentido ahora,\npues mi futuro en sus manos hoy\nestá.",
+      "rawTimestamp": "01:15:00",
+      "startMs": 75000,
+      "endMs": 97000,
+      "durationMs": 22000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Cuán dulce es un tierno niño,",
+        "cuánta ternura y gozo da.",
+        "Pero es mejor saber que él",
+        "puede"
+      ],
+      "text": "Cuán dulce es un tierno niño,\ncuánta ternura y gozo da.\nPero es mejor saber que él\npuede",
+      "rawTimestamp": "01:37:00",
+      "startMs": 97000,
+      "endMs": 130000,
+      "durationMs": 33000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "triunfar mañana porque Cristo",
+        "vive hoy."
+      ],
+      "text": "triunfar mañana porque Cristo\nvive hoy.",
+      "rawTimestamp": "02:10:00",
+      "startMs": 130000,
+      "endMs": 141000,
+      "durationMs": 11000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Él vive hoy, no hay mañana",
+        "incierto.",
+        "Él vive hoy, ya no hay temor."
+      ],
+      "text": "Él vive hoy, no hay mañana\nincierto.\nÉl vive hoy, ya no hay temor.",
+      "rawTimestamp": "02:21:00",
+      "startMs": 141000,
+      "endMs": 163000,
+      "durationMs": 22000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Mi vida tiene más sentido ahora,",
+        "pues mi futuro en sus manos hoy",
+        "está."
+      ],
+      "text": "Mi vida tiene más sentido ahora,\npues mi futuro en sus manos hoy\nestá.",
+      "rawTimestamp": "02:43:00",
+      "startMs": 163000,
+      "endMs": 193463,
+      "durationMs": 30463
+    }
+  ]
+}

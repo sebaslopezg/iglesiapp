@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 130,
+  "paddedNumber": "130",
+  "title": "Cristo, Cristo, Cristo",
+  "bibleReference": "Hechos 4:12",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "130 - Cristo, Cristo, Cristo.mp3",
+      "durationMs": 87719
+    },
+    "instrumental": {
+      "file": "130 - Cristo, Cristo, Cristo.mp3",
+      "durationMs": 67657
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Cristo, Cristo, Cristo"
+      ],
+      "text": "Cristo, Cristo, Cristo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 14000,
+      "durationMs": 14000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Cristo, Cristo, Cristo;",
+        "otro nombre no hay igual.",
+        "Santo, tierno, puro;",
+        "tú llevaste la cruz por mí."
+      ],
+      "text": "Cristo, Cristo, Cristo;\notro nombre no hay igual.\nSanto, tierno, puro;\ntú llevaste la cruz por mí.",
+      "rawTimestamp": "00:14:00",
+      "startMs": 14000,
+      "endMs": 49000,
+      "durationMs": 35000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Cristo, Cristo, Cristo,",
+        "cielo y tierra te alabarán.",
+        "Rey de reyes, sublime Señor,",
+        "no hay otro igual a ti."
+      ],
+      "text": "Cristo, Cristo, Cristo,\ncielo y tierra te alabarán.\nRey de reyes, sublime Señor,\nno hay otro igual a ti.",
+      "rawTimestamp": "00:49:00",
+      "startMs": 49000,
+      "endMs": 87719,
+      "durationMs": 38719
+    }
+  ]
+}

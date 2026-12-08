@@ -1,0 +1,178 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 292,
+  "paddedNumber": "292",
+  "title": "Por fe en Cristo, el Redentor",
+  "bibleReference": "Gálatas 2",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "292 - Por fe en Cristo, el Redentor.mp3",
+      "durationMs": 147356
+    },
+    "instrumental": {
+      "file": "292 - Por fe en Cristo, el Redentor.mp3",
+      "durationMs": 147043
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Por fe en Cristo, el Redentor"
+      ],
+      "text": "Por fe en Cristo, el Redentor",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 7000,
+      "durationMs": 7000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Por fe en Cristo, el Redentor,",
+        "se salva hoy el pecador;",
+        "aunque sin merecer perdón,",
+        "recibe plena salvación."
+      ],
+      "text": "Por fe en Cristo, el Redentor,\nse salva hoy el pecador;\naunque sin merecer perdón,\nrecibe plena salvación.",
+      "rawTimestamp": "00:07:00",
+      "startMs": 7000,
+      "endMs": 26000,
+      "durationMs": 19000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh, gracia excelsa del amor,",
+        "que Dios perdone al",
+        "pecador!",
+        "Si quiere presto confesar"
+      ],
+      "text": "iOh, gracia excelsa del amor,\nque Dios perdone al\npecador!\nSi quiere presto confesar",
+      "rawTimestamp": "00:26:00",
+      "startMs": 26000,
+      "endMs": 39000,
+      "durationMs": 13000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "sus culpas, y en Jesús",
+        "confiar,",
+        "encontrará la salvación,",
+        "pues él obró la redención."
+      ],
+      "text": "sus culpas, y en Jesús\nconfiar,\nencontrará la salvación,\npues él obró la redención.",
+      "rawTimestamp": "00:39:00",
+      "startMs": 39000,
+      "endMs": 53000,
+      "durationMs": 14000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "La vida antigua ya pasó",
+        "y todo en nuevo se tornó,",
+        "y aunque nada tenga aquí,",
+        "herencia eterna tiene allí."
+      ],
+      "text": "La vida antigua ya pasó\ny todo en nuevo se tornó,\ny aunque nada tenga aquí,\nherencia eterna tiene allí.",
+      "rawTimestamp": "00:53:00",
+      "startMs": 53000,
+      "endMs": 71000,
+      "durationMs": 18000
+    },
+    {
+      "index": 6,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh, gracia excelsa del amor,",
+        "que Dios perdone al",
+        "pecador!",
+        "Si quiere presto confesar"
+      ],
+      "text": "iOh, gracia excelsa del amor,\nque Dios perdone al\npecador!\nSi quiere presto confesar",
+      "rawTimestamp": "01:11:00",
+      "startMs": 71000,
+      "endMs": 83000,
+      "durationMs": 12000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "sus culpas, y en Jesús",
+        "confiar,",
+        "encontrará la salvación,",
+        "pues él obró la redención."
+      ],
+      "text": "sus culpas, y en Jesús\nconfiar,\nencontrará la salvación,\npues él obró la redención.",
+      "rawTimestamp": "01:23:00",
+      "startMs": 83000,
+      "endMs": 97000,
+      "durationMs": 14000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Aquí cual peregrino es;",
+        "mansión allá tendrá",
+        "después,",
+        "arriba en gloria con Jesús,",
+        "quien redimiole en la cruz."
+      ],
+      "text": "Aquí cual peregrino es;\nmansión allá tendrá\ndespués,\narriba en gloria con Jesús,\nquien redimiole en la cruz.",
+      "rawTimestamp": "01:37:00",
+      "startMs": 97000,
+      "endMs": 115000,
+      "durationMs": 18000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh, gracia excelsa del amor,",
+        "que Dios perdone al",
+        "pecador!",
+        "Si quiere presto confesar"
+      ],
+      "text": "iOh, gracia excelsa del amor,\nque Dios perdone al\npecador!\nSi quiere presto confesar",
+      "rawTimestamp": "01:55:00",
+      "startMs": 115000,
+      "endMs": 128000,
+      "durationMs": 13000
+    },
+    {
+      "index": 10,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "sus culpas, y en Jesús",
+        "confiar,",
+        "encontrará la salvación,",
+        "pues él obró la redención."
+      ],
+      "text": "sus culpas, y en Jesús\nconfiar,\nencontrará la salvación,\npues él obró la redención.",
+      "rawTimestamp": "02:08:00",
+      "startMs": 128000,
+      "endMs": 147356,
+      "durationMs": 19356
+    }
+  ]
+}

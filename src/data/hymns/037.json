@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 37,
+  "paddedNumber": "037",
+  "title": "Dios os guarde",
+  "bibleReference": "Números 6:24-26",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "037 - Dios os guarde.mp3",
+      "durationMs": 210625
+    },
+    "instrumental": {
+      "file": "037 - Dios os guarde.mp3",
+      "durationMs": 210260
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Dios os guarde"
+      ],
+      "text": "Dios os guarde",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 11000,
+      "durationMs": 11000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Dios os guarde en su divino amor,",
+        "hasta el día en que lleguemos",
+        "a la patria do estaremos",
+        "para siempre con el Salvador."
+      ],
+      "text": "Dios os guarde en su divino amor,\nhasta el día en que lleguemos\na la patria do estaremos\npara siempre con el Salvador.",
+      "rawTimestamp": "00:11:00",
+      "startMs": 11000,
+      "endMs": 35000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Al venir Jesús nos veremos",
+        "a los pies de nuestro Rey;",
+        "reunidos todos seremos,",
+        "un redil habrá y solo una grey."
+      ],
+      "text": "Al venir Jesús nos veremos\na los pies de nuestro Rey;\nreunidos todos seremos,\nun redil habrá y solo una grey.",
+      "rawTimestamp": "00:35:00",
+      "startMs": 35000,
+      "endMs": 59000,
+      "durationMs": 24000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Dios os guarde en su divino amor;",
+        "en la senda peligrosa",
+        "de esta vida tormentosa",
+        "os conserve en paz y sin temor."
+      ],
+      "text": "Dios os guarde en su divino amor;\nen la senda peligrosa\nde esta vida tormentosa\nos conserve en paz y sin temor.",
+      "rawTimestamp": "00:59:00",
+      "startMs": 59000,
+      "endMs": 83000,
+      "durationMs": 24000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Al venir Jesús nos veremos",
+        "a los pies de nuestro Rey;",
+        "reunidos todos seremos,",
+        "un redil habrá y solo una grey."
+      ],
+      "text": "Al venir Jesús nos veremos\na los pies de nuestro Rey;\nreunidos todos seremos,\nun redil habrá y solo una grey.",
+      "rawTimestamp": "01:23:00",
+      "startMs": 83000,
+      "endMs": 107000,
+      "durationMs": 24000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Dios os guarde en su divino amor,",
+        "os conduzca su bandera,",
+        "y os conceda en gran manera",
+        "de su Espíritu consolador."
+      ],
+      "text": "Dios os guarde en su divino amor,\nos conduzca su bandera,\ny os conceda en gran manera\nde su Espíritu consolador.",
+      "rawTimestamp": "01:47:00",
+      "startMs": 107000,
+      "endMs": 131000,
+      "durationMs": 24000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Al venir Jesús nos veremos",
+        "a los pies de nuestro Rey;",
+        "reunidos todos seremos,",
+        "un redil habrá y solo una grey."
+      ],
+      "text": "Al venir Jesús nos veremos\na los pies de nuestro Rey;\nreunidos todos seremos,\nun redil habrá y solo una grey.",
+      "rawTimestamp": "02:11:00",
+      "startMs": 131000,
+      "endMs": 155000,
+      "durationMs": 24000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Dios os guarde en su divino amor,",
+        "con su gracia os sostenga",
+        "hasta cuando Cristo venga",
+        "en su reino con gran esplendor."
+      ],
+      "text": "Dios os guarde en su divino amor,\ncon su gracia os sostenga\nhasta cuando Cristo venga\nen su reino con gran esplendor.",
+      "rawTimestamp": "02:35:00",
+      "startMs": 155000,
+      "endMs": 179000,
+      "durationMs": 24000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Al venir Jesús nos veremos",
+        "a los pies de nuestro Rey;",
+        "reunidos todos seremos,",
+        "un redil habrá y solo una grey."
+      ],
+      "text": "Al venir Jesús nos veremos\na los pies de nuestro Rey;\nreunidos todos seremos,\nun redil habrá y solo una grey.",
+      "rawTimestamp": "02:59:00",
+      "startMs": 179000,
+      "endMs": 210625,
+      "durationMs": 31625
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 252,
+  "paddedNumber": "252",
+  "title": "Dejo el mundo",
+  "bibleReference": "Santiago 4:4",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "252 - Dejo el mundo.mp3",
+      "durationMs": 180689
+    },
+    "instrumental": {
+      "file": "252 - Dejo el mundo.mp3",
+      "durationMs": 180741
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Dejo el mundo"
+      ],
+      "text": "Dejo el mundo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Dejo el mundo y sigo a Cristo,",
+        "pues el mundo pasará;",
+        "mas el tierno amor divino",
+        "por los siglos durará."
+      ],
+      "text": "Dejo el mundo y sigo a Cristo,\npues el mundo pasará;\nmas el tierno amor divino\npor los siglos durará.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 29000,
+      "durationMs": 21000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh, qué amor inmensurable!",
+        "iQué clemencia, qué bondad!",
+        "iOh, la plenitud de gracia,",
+        "prenda de inmortalidad!"
+      ],
+      "text": "iOh, qué amor inmensurable!\niQué clemencia, qué bondad!\niOh, la plenitud de gracia,\nprenda de inmortalidad!",
+      "rawTimestamp": "00:29:00",
+      "startMs": 29000,
+      "endMs": 50000,
+      "durationMs": 21000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Dejo el mundo y sigo a Cristo.",
+        "Mi alma en él consolaré.",
+        "Sé que él vela mis pisadas;",
+        "su bondad ensalzaré."
+      ],
+      "text": "Dejo el mundo y sigo a Cristo.\nMi alma en él consolaré.\nSé que él vela mis pisadas;\nsu bondad ensalzaré.",
+      "rawTimestamp": "00:50:00",
+      "startMs": 50000,
+      "endMs": 71000,
+      "durationMs": 21000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh, qué amor inmensurable!",
+        "iQué clemencia, qué bondad!",
+        "iOh, la plenitud de gracia,",
+        "prenda de inmortalidad!"
+      ],
+      "text": "iOh, qué amor inmensurable!\niQué clemencia, qué bondad!\niOh, la plenitud de gracia,\nprenda de inmortalidad!",
+      "rawTimestamp": "01:11:00",
+      "startMs": 71000,
+      "endMs": 92000,
+      "durationMs": 21000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Dejo el mundo y sigo a Cristo,",
+        "mi benigno Salvador;",
+        "en mis peregrinaciones",
+        "brille en mí su resplandor."
+      ],
+      "text": "Dejo el mundo y sigo a Cristo,\nmi benigno Salvador;\nen mis peregrinaciones\nbrille en mí su resplandor.",
+      "rawTimestamp": "01:32:00",
+      "startMs": 92000,
+      "endMs": 113000,
+      "durationMs": 21000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh, qué amor inmensurable!",
+        "iQué clemencia, qué bondad!",
+        "iOh, la plenitud de gracia,",
+        "prenda de inmortalidad!"
+      ],
+      "text": "iOh, qué amor inmensurable!\niQué clemencia, qué bondad!\niOh, la plenitud de gracia,\nprenda de inmortalidad!",
+      "rawTimestamp": "01:53:00",
+      "startMs": 113000,
+      "endMs": 134000,
+      "durationMs": 21000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Dejo el mundo y sigo a Cristo.",
+        "Confiaré yo en su cruz",
+        "hasta que sin velo mire",
+        "cara a cara a mi Jesús."
+      ],
+      "text": "Dejo el mundo y sigo a Cristo.\nConfiaré yo en su cruz\nhasta que sin velo mire\ncara a cara a mi Jesús.",
+      "rawTimestamp": "02:14:00",
+      "startMs": 134000,
+      "endMs": 154000,
+      "durationMs": 20000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh, qué amor inmensurable!",
+        "iQué clemencia, qué bondad!",
+        "iOh, la plenitud de gracia,",
+        "prenda de inmortalidad!"
+      ],
+      "text": "iOh, qué amor inmensurable!\niQué clemencia, qué bondad!\niOh, la plenitud de gracia,\nprenda de inmortalidad!",
+      "rawTimestamp": "02:34:00",
+      "startMs": 154000,
+      "endMs": 180689,
+      "durationMs": 26689
+    }
+  ]
+}

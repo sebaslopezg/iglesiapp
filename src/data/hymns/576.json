@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 576,
+  "paddedNumber": "576",
+  "title": "Proclamo hoy que soy cristiano",
+  "bibleReference": "Mateo 10:32",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "576 - Proclamo hoy que soy cristiano.mp3",
+      "durationMs": 175987
+    },
+    "instrumental": {
+      "file": "576 - Proclamo hoy que soy cristiano.mp3",
+      "durationMs": 175987
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Proclamo hoy que soy cristiano"
+      ],
+      "text": "Proclamo hoy que soy cristiano",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Proclamo hoy que soy cristiano,",
+        "jamás su nombre negaré.",
+        "Proclamo hoy que soy cristiano;",
+        "con Jesucristo doquiera iré."
+      ],
+      "text": "Proclamo hoy que soy cristiano,\njamás su nombre negaré.\nProclamo hoy que soy cristiano;\ncon Jesucristo doquiera iré.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 37000,
+      "durationMs": 27000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Proclamo hoy que es poderoso,",
+        "formó en mi alma un nuevo ser.",
+        "Fía en él, que a todos salva;",
+        "murió por mí, sí, también porti."
+      ],
+      "text": "Proclamo hoy que es poderoso,\nformó en mi alma un nuevo ser.\nFía en él, que a todos salva;\nmurió por mí, sí, también porti.",
+      "rawTimestamp": "00:37:00",
+      "startMs": 37000,
+      "endMs": 62000,
+      "durationMs": 25000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Proclamo hoy su amor eterno;",
+        "ninguno como mi Jesús.",
+        "Le doy mi vida para siempre.",
+        "A Cristo sigo sin vacilar."
+      ],
+      "text": "Proclamo hoy su amor eterno;\nninguno como mi Jesús.\nLe doy mi vida para siempre.\nA Cristo sigo sin vacilar.",
+      "rawTimestamp": "01:02:00",
+      "startMs": 62000,
+      "endMs": 88000,
+      "durationMs": 26000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Proclamo hoy que vuelve pronto,",
+        "pues su promesa cumplirá.",
+        "Debemos todos prepararnos,",
+        "con gran fervor y con devoción."
+      ],
+      "text": "Proclamo hoy que vuelve pronto,\npues su promesa cumplirá.\nDebemos todos prepararnos,\ncon gran fervor y con devoción.",
+      "rawTimestamp": "01:28:00",
+      "startMs": 88000,
+      "endMs": 114000,
+      "durationMs": 26000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Oh, mi hermano, vuelve Cristo,",
+        "nos trae gozo, dicha inmortal.",
+        "Más allá de nuestros sueños,",
+        "un mundo nuevo será sin fin."
+      ],
+      "text": "Oh, mi hermano, vuelve Cristo,\nnos trae gozo, dicha inmortal.\nMás allá de nuestros sueños,\nun mundo nuevo será sin fin.",
+      "rawTimestamp": "01:54:00",
+      "startMs": 114000,
+      "endMs": 140000,
+      "durationMs": 26000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Proclama tú que eres cristiano,",
+        "jamás su nombre has de negar.",
+        "Proclama, sí, que eres cristiano,",
+        "vive por Cristo, tu Salvador."
+      ],
+      "text": "Proclama tú que eres cristiano,\njamás su nombre has de negar.\nProclama, sí, que eres cristiano,\nvive por Cristo, tu Salvador.",
+      "rawTimestamp": "02:20:00",
+      "startMs": 140000,
+      "endMs": 175987,
+      "durationMs": 35987
+    }
+  ]
+}

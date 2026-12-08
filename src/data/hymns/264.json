@@ -1,0 +1,220 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 264,
+  "paddedNumber": "264",
+  "title": "Un día más por Cristo",
+  "bibleReference": "Filipenses 1:21",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "264 - Un dia mas por Cristo.mp3",
+      "durationMs": 191190
+    },
+    "instrumental": {
+      "file": "264 - Un dia mas por Cristo.mp3",
+      "durationMs": 191138
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Un día más por Cristo"
+      ],
+      "text": "Un día más por Cristo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 16000,
+      "durationMs": 16000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Un día más por Cristo,",
+        "y menos por vivir;",
+        "mas hoy el cielo,",
+        "que tanto anhelo,"
+      ],
+      "text": "Un día más por Cristo,\ny menos por vivir;\nmas hoy el cielo,\nque tanto anhelo,",
+      "rawTimestamp": "00:16:00",
+      "startMs": 16000,
+      "endMs": 30000,
+      "durationMs": 14000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "más cerca está que ayer.",
+        "Colmada mi alma está",
+        "de luz y amor."
+      ],
+      "text": "más cerca está que ayer.\nColmada mi alma está\nde luz y amor.",
+      "rawTimestamp": "00:30:00",
+      "startMs": 30000,
+      "endMs": 40000,
+      "durationMs": 10000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Un día más por Cristo,",
+        "un día más por Cristo,",
+        "un día más por Cristo,",
+        "y menos por vivir."
+      ],
+      "text": "Un día más por Cristo,\nun día más por Cristo,\nun día más por Cristo,\ny menos por vivir.",
+      "rawTimestamp": "00:40:00",
+      "startMs": 40000,
+      "endMs": 58000,
+      "durationMs": 18000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Un día más por Cristo,",
+        "por mi glorioso Rey;",
+        "pues mis deberes",
+        "ya son placeres:"
+      ],
+      "text": "Un día más por Cristo,\npor mi glorioso Rey;\npues mis deberes\nya son placeres:",
+      "rawTimestamp": "00:58:00",
+      "startMs": 58000,
+      "endMs": 73000,
+      "durationMs": 15000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "su amor proclamaré.",
+        "Jesús murió; mi vida",
+        "así compró."
+      ],
+      "text": "su amor proclamaré.\nJesús murió; mi vida\nasí compró.",
+      "rawTimestamp": "01:13:00",
+      "startMs": 73000,
+      "endMs": 82000,
+      "durationMs": 9000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Un día más por Cristo,",
+        "un día más por Cristo,",
+        "un día más por Cristo,",
+        "y menos por vivir."
+      ],
+      "text": "Un día más por Cristo,\nun día más por Cristo,\nun día más por Cristo,\ny menos por vivir.",
+      "rawTimestamp": "01:22:00",
+      "startMs": 82000,
+      "endMs": 100000,
+      "durationMs": 18000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Un día más por Cristo;",
+        "cuán grato es para mí",
+        "contar la historia,"
+      ],
+      "text": "Un día más por Cristo;\ncuán grato es para mí\ncontar la historia,",
+      "rawTimestamp": "01:40:00",
+      "startMs": 100000,
+      "endMs": 113000,
+      "durationMs": 13000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "mostrar la gloria",
+        "del que me salva aquí.",
+        "Mi corazón rebosa",
+        "en bendición."
+      ],
+      "text": "mostrar la gloria\ndel que me salva aquí.\nMi corazón rebosa\nen bendición.",
+      "rawTimestamp": "01:53:00",
+      "startMs": 113000,
+      "endMs": 124000,
+      "durationMs": 11000
+    },
+    {
+      "index": 10,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Un día más por Cristo,",
+        "un día más por Cristo,",
+        "un día más por Cristo,",
+        "y menos por vivir."
+      ],
+      "text": "Un día más por Cristo,\nun día más por Cristo,\nun día más por Cristo,\ny menos por vivir.",
+      "rawTimestamp": "02:04:00",
+      "startMs": 124000,
+      "endMs": 143000,
+      "durationMs": 19000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "iOh, cuán bendita obra",
+        "de Cristo mi Señor!",
+        "Tras prueba dura,"
+      ],
+      "text": "iOh, cuán bendita obra\nde Cristo mi Señor!\nTras prueba dura,",
+      "rawTimestamp": "02:23:00",
+      "startMs": 143000,
+      "endMs": 155000,
+      "durationMs": 12000
+    },
+    {
+      "index": 12,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "un alma pura",
+        "me da su santo amor.",
+        "Y esto sé: con Cristo reinaré."
+      ],
+      "text": "un alma pura\nme da su santo amor.\nY esto sé: con Cristo reinaré.",
+      "rawTimestamp": "02:35:00",
+      "startMs": 155000,
+      "endMs": 167000,
+      "durationMs": 12000
+    },
+    {
+      "index": 13,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Un día más por Cristo,",
+        "un día más por Cristo,",
+        "un día más por Cristo,",
+        "y menos por vivir."
+      ],
+      "text": "Un día más por Cristo,\nun día más por Cristo,\nun día más por Cristo,\ny menos por vivir.",
+      "rawTimestamp": "02:47:00",
+      "startMs": 167000,
+      "endMs": 191190,
+      "durationMs": 24190
+    }
+  ]
+}

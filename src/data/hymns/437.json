@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 437,
+  "paddedNumber": "437",
+  "title": "Tu presencia, Padre amado, da consuelo",
+  "bibleReference": "Salmo 16:11",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "437 - Tu presencia, Padre amado, da consuelo.mp3",
+      "durationMs": 58200
+    },
+    "instrumental": {
+      "file": "437 - Tu presencia, Padre amado, da consuelo.mp3",
+      "durationMs": 58358
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Tu presencia, Padre amado, da consuelo"
+      ],
+      "text": "Tu presencia, Padre amado, da consuelo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Tu presencia, Padre amado,",
+        "da consuelo, trae paz.",
+        "Tu presencia, oh Señor,",
+        "da seguridad al alma.",
+        "Tu presencia danos hoy."
+      ],
+      "text": "Tu presencia, Padre amado,\nda consuelo, trae paz.\nTu presencia, oh Señor,\nda seguridad al alma.\nTu presencia danos hoy.",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 58200,
+      "durationMs": 49200
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 26,
+  "paddedNumber": "026",
+  "title": "Aquí reunidos",
+  "bibleReference": "Mateo 18:20",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "026 - Aqui reunidos.mp3",
+      "durationMs": 111621
+    },
+    "instrumental": {
+      "file": "026 - Aqui reunidos.mp3",
+      "durationMs": 111621
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Aquí reunidos"
+      ],
+      "text": "Aquí reunidos",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 7000,
+      "durationMs": 7000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Aquí reunidos en tu santo",
+        "nombre",
+        "rogamos nos des tu divino",
+        "perdón."
+      ],
+      "text": "Aquí reunidos en tu santo\nnombre\nrogamos nos des tu divino\nperdón.",
+      "rawTimestamp": "00:07:00",
+      "startMs": 7000,
+      "endMs": 24000,
+      "durationMs": 17000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Perdido, afligido se siente el",
+        "hombre,",
+        "mas gracias, oh Jesús, por la",
+        "salvación."
+      ],
+      "text": "Perdido, afligido se siente el\nhombre,\nmas gracias, oh Jesús, por la\nsalvación.",
+      "rawTimestamp": "00:24:00",
+      "startMs": 24000,
+      "endMs": 40000,
+      "durationMs": 16000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Es Cristo Jesús nuestro eterno",
+        "amparo.",
+        "Ordena y mantiene su reino",
+        "de amor."
+      ],
+      "text": "Es Cristo Jesús nuestro eterno\namparo.\nOrdena y mantiene su reino\nde amor.",
+      "rawTimestamp": "00:40:00",
+      "startMs": 40000,
+      "endMs": 56000,
+      "durationMs": 16000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Nos muestra el camino con",
+        "célico faro,",
+        "nos guarda y nos protege.",
+        "iGloria al Señor!"
+      ],
+      "text": "Nos muestra el camino con\ncélico faro,\nnos guarda y nos protege.\niGloria al Señor!",
+      "rawTimestamp": "00:56:00",
+      "startMs": 56000,
+      "endMs": 73000,
+      "durationMs": 17000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Con voces alegres te glorificamos.",
+        "iOh, Cristo, sé tú nuestro gran",
+        "Protector!"
+      ],
+      "text": "Con voces alegres te glorificamos.\niOh, Cristo, sé tú nuestro gran\nProtector!",
+      "rawTimestamp": "01:13:00",
+      "startMs": 73000,
+      "endMs": 88000,
+      "durationMs": 15000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Contigo en las luchas victorias",
+        "ganamos.",
+        "iTu nombre sea honrado, oh",
+        "Salvador!"
+      ],
+      "text": "Contigo en las luchas victorias\nganamos.\niTu nombre sea honrado, oh\nSalvador!",
+      "rawTimestamp": "01:28:00",
+      "startMs": 88000,
+      "endMs": 111621,
+      "durationMs": 23621
+    }
+  ]
+}

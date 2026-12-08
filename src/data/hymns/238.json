@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 238,
+  "paddedNumber": "238",
+  "title": "Yo escucho, buen Jesús",
+  "bibleReference": "Lucas 18:13",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "238 - Yo escucho, buen Jesus.mp3",
+      "durationMs": 153574
+    },
+    "instrumental": {
+      "file": "238 - Yo escucho, buen Jesus.mp3",
+      "durationMs": 154149
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Yo escucho, buen Jesús"
+      ],
+      "text": "Yo escucho, buen Jesús",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 15000,
+      "durationMs": 15000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Yo escucho, buen Jesús,",
+        "tu dulce voz de amor,",
+        "que, desde el árbol de la cruz,",
+        "invita al pecador."
+      ],
+      "text": "Yo escucho, buen Jesús,\ntu dulce voz de amor,\nque, desde el árbol de la cruz,\ninvita al pecador.",
+      "rawTimestamp": "00:15:00",
+      "startMs": 15000,
+      "endMs": 38000,
+      "durationMs": 23000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Yo soy pecador,",
+        "nada hay bueno en mí;",
+        "ser objeto de tu amor",
+        "deseo y vengo a ti."
+      ],
+      "text": "Yo soy pecador,\nnada hay bueno en mí;\nser objeto de tu amor\ndeseo y vengo a ti.",
+      "rawTimestamp": "00:38:00",
+      "startMs": 38000,
+      "endMs": 60000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Tú ofreces el perdón",
+        "de toda iniquidad,",
+        "si el llanto inunda el corazón",
+        "que acude a tu piedad."
+      ],
+      "text": "Tú ofreces el perdón\nde toda iniquidad,\nsi el llanto inunda el corazón\nque acude a tu piedad.",
+      "rawTimestamp": "01:00:00",
+      "startMs": 60000,
+      "endMs": 82000,
+      "durationMs": 22000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Yo soy pecador,",
+        "ten de mí piedad;",
+        "ve mi llanto de dolor",
+        "y borra mi maldad."
+      ],
+      "text": "Yo soy pecador,\nten de mí piedad;\nve mi llanto de dolor\ny borra mi maldad.",
+      "rawTimestamp": "01:22:00",
+      "startMs": 82000,
+      "endMs": 103000,
+      "durationMs": 21000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Prometes aumentar",
+        "la fe del que creyó,",
+        "y gracia sobre gracia dar",
+        "a quien en ti confió."
+      ],
+      "text": "Prometes aumentar\nla fe del que creyó,\ny gracia sobre gracia dar\na quien en ti confió.",
+      "rawTimestamp": "01:43:00",
+      "startMs": 103000,
+      "endMs": 125000,
+      "durationMs": 22000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Creo en ti, Señor,",
+        "solo fío en ti;",
+        "dame tu infinito amor,",
+        "y basta para mí."
+      ],
+      "text": "Creo en ti, Señor,\nsolo fío en ti;\ndame tu infinito amor,\ny basta para mí.",
+      "rawTimestamp": "02:05:00",
+      "startMs": 125000,
+      "endMs": 153574,
+      "durationMs": 28574
+    }
+  ]
+}

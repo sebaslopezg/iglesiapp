@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 528,
+  "paddedNumber": "528",
+  "title": "Por montañas, muy cansado",
+  "bibleReference": "Ezequiel 34:12",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "528 - Por montanas, muy cansado.mp3",
+      "durationMs": 238602
+    },
+    "instrumental": {
+      "file": "528 - Por montanas, muy cansado.mp3",
+      "durationMs": 238811
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Por montañas, muy cansado"
+      ],
+      "text": "Por montañas, muy cansado",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 25000,
+      "durationMs": 25000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Por montañas, muy cansado,",
+        "el rebaño caminó.",
+        "Por desiertos ha vagado,",
+        "duras pruebas soportó."
+      ],
+      "text": "Por montañas, muy cansado,\nel rebaño caminó.\nPor desiertos ha vagado,\nduras pruebas soportó.",
+      "rawTimestamp": "00:25:00",
+      "startMs": 25000,
+      "endMs": 51000,
+      "durationMs": 26000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "El clarín está llamando",
+        "firme y fiel, con clara voz:",
+        "fe, unión y amor abunden,",
+        "haya gozo y canción."
+      ],
+      "text": "El clarín está llamando\nfirme y fiel, con clara voz:\nfe, unión y amor abunden,\nhaya gozo y canción.",
+      "rawTimestamp": "00:51:00",
+      "startMs": 51000,
+      "endMs": 77000,
+      "durationMs": 26000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "La verdad sus mentes colma",
+        "en su senda al proseguir.",
+        "Tus mandatos atesoran",
+        "en sus vidas, al cumplir."
+      ],
+      "text": "La verdad sus mentes colma\nen su senda al proseguir.\nTus mandatos atesoran\nen sus vidas, al cumplir.",
+      "rawTimestamp": "01:17:00",
+      "startMs": 77000,
+      "endMs": 101000,
+      "durationMs": 24000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Tu Palabra para ellos",
+        "es más dulce que la miel;",
+        "tus preceptos obedecen,",
+        "pues desean serte fiel."
+      ],
+      "text": "Tu Palabra para ellos\nes más dulce que la miel;\ntus preceptos obedecen,\npues desean serte fiel.",
+      "rawTimestamp": "01:41:00",
+      "startMs": 101000,
+      "endMs": 126000,
+      "durationMs": 25000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "En la luz de tu pureza,",
+        "en la bella y gran Ciudad,",
+        "trasponiendo sus portales,",
+        "los que amas estarán."
+      ],
+      "text": "En la luz de tu pureza,\nen la bella y gran Ciudad,\ntrasponiendo sus portales,\nlos que amas estarán.",
+      "rawTimestamp": "02:06:00",
+      "startMs": 126000,
+      "endMs": 151000,
+      "durationMs": 25000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "iOh, cuán dulce es la promesa:",
+        "el dolor no existirá;",
+        "solo paz y alegría",
+        "do tus hijos reinarán!"
+      ],
+      "text": "iOh, cuán dulce es la promesa:\nel dolor no existirá;\nsolo paz y alegría\ndo tus hijos reinarán!",
+      "rawTimestamp": "02:31:00",
+      "startMs": 151000,
+      "endMs": 176000,
+      "durationMs": 25000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Pronto te contemplaremos,",
+        "en las nubes volverás.",
+        "Los salvados, jubilosos,",
+        "tu victoria cantarán."
+      ],
+      "text": "Pronto te contemplaremos,\nen las nubes volverás.\nLos salvados, jubilosos,\ntu victoria cantarán.",
+      "rawTimestamp": "02:56:00",
+      "startMs": 176000,
+      "endMs": 201000,
+      "durationMs": 25000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "iCuánto ansío tu venida!",
+        "iVen, Jesús, no tardes más!",
+        "iCuán bendita es la esperanza:",
+        "pronto vamos al hogar!"
+      ],
+      "text": "iCuánto ansío tu venida!\niVen, Jesús, no tardes más!\niCuán bendita es la esperanza:\npronto vamos al hogar!",
+      "rawTimestamp": "03:21:00",
+      "startMs": 201000,
+      "endMs": 238602,
+      "durationMs": 37602
+    }
+  ]
+}

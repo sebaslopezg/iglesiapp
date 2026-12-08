@@ -1,0 +1,178 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 296,
+  "paddedNumber": "296",
+  "title": "Comprado con sangre por Cristo",
+  "bibleReference": "1 Pedro 1:18, 19",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "296 - Comprado con sangre por Cristo.mp3",
+      "durationMs": 158197
+    },
+    "instrumental": {
+      "file": "296 - Comprado con sangre por Cristo.mp3",
+      "durationMs": 158407
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Comprado con sangre por Cristo"
+      ],
+      "text": "Comprado con sangre por Cristo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 16000,
+      "durationMs": 16000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Comprado con sangre",
+        "por Cristo,",
+        "gozoso al cielo ya voy;"
+      ],
+      "text": "Comprado con sangre\npor Cristo,\ngozoso al cielo ya voy;",
+      "rawTimestamp": "00:16:00",
+      "startMs": 16000,
+      "endMs": 24000,
+      "durationMs": 8000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "librado por gracia infinita,",
+        "cual hijo en su casa estoy."
+      ],
+      "text": "librado por gracia infinita,\ncual hijo en su casa estoy.",
+      "rawTimestamp": "00:24:00",
+      "startMs": 24000,
+      "endMs": 32000,
+      "durationMs": 8000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Por él, porél",
+        "comprado con sangre",
+        "yo soy;",
+        "con él, con él,",
+        "con Cristo al cielo yo voy."
+      ],
+      "text": "Por él, porél\ncomprado con sangre\nyo soy;\ncon él, con él,\ncon Cristo al cielo yo voy.",
+      "rawTimestamp": "00:32:00",
+      "startMs": 32000,
+      "endMs": 50000,
+      "durationMs": 18000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Soy libre de pena y culpa,",
+        "su gozo él me hace sentir,",
+        "él llena de gracia mi alma,",
+        "con él es tan dulce vivir."
+      ],
+      "text": "Soy libre de pena y culpa,\nsu gozo él me hace sentir,\nél llena de gracia mi alma,\ncon él es tan dulce vivir.",
+      "rawTimestamp": "00:50:00",
+      "startMs": 50000,
+      "endMs": 66000,
+      "durationMs": 16000
+    },
+    {
+      "index": 6,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Por él, porél",
+        "comprado con sangre",
+        "yo soy;",
+        "con él, con él,",
+        "con Cristo al cielo yo voy."
+      ],
+      "text": "Por él, porél\ncomprado con sangre\nyo soy;\ncon él, con él,\ncon Cristo al cielo yo voy.",
+      "rawTimestamp": "01:06:00",
+      "startMs": 66000,
+      "endMs": 84000,
+      "durationMs": 18000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "En Cristo Jesús yo medito,",
+        "en todo momento y lugar;",
+        "por tantas mercedes de Cristo",
+        "su nombre me gozo en loar."
+      ],
+      "text": "En Cristo Jesús yo medito,\nen todo momento y lugar;\npor tantas mercedes de Cristo\nsu nombre me gozo en loar.",
+      "rawTimestamp": "01:24:00",
+      "startMs": 84000,
+      "endMs": 100000,
+      "durationMs": 16000
+    },
+    {
+      "index": 8,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Por él, porél",
+        "comprado con sangre",
+        "yo soy;",
+        "con él, con él,",
+        "con Cristo al cielo yo voy."
+      ],
+      "text": "Por él, porél\ncomprado con sangre\nyo soy;\ncon él, con él,\ncon Cristo al cielo yo voy.",
+      "rawTimestamp": "01:40:00",
+      "startMs": 100000,
+      "endMs": 118000,
+      "durationMs": 18000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Yo sé que me espera corona,",
+        "la cual a los fieles dará;",
+        "me entrego con fe al Maestro,",
+        "sabiendo que me guardará."
+      ],
+      "text": "Yo sé que me espera corona,\nla cual a los fieles dará;\nme entrego con fe al Maestro,\nsabiendo que me guardará.",
+      "rawTimestamp": "01:58:00",
+      "startMs": 118000,
+      "endMs": 134000,
+      "durationMs": 16000
+    },
+    {
+      "index": 10,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Por él, porél",
+        "comprado con sangre",
+        "yo soy;",
+        "con él, con él,",
+        "con Cristo al cielo yo voy."
+      ],
+      "text": "Por él, porél\ncomprado con sangre\nyo soy;\ncon él, con él,\ncon Cristo al cielo yo voy.",
+      "rawTimestamp": "02:14:00",
+      "startMs": 134000,
+      "endMs": 158197,
+      "durationMs": 24197
+    }
+  ]
+}

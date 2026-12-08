@@ -1,0 +1,167 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 158,
+  "paddedNumber": "158",
+  "title": "Amanece ya la mañana de oro",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "158 - Amanece ya la manana de oro.mp3",
+      "durationMs": 191399
+    },
+    "instrumental": {
+      "file": "158 - Amanece ya la manana de oro.mp3",
+      "durationMs": 191399
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Amanece ya la mañana de oro"
+      ],
+      "text": "Amanece ya la mañana de oro",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Amanece ya la mañana de oro,",
+        "pronto el Rey vendrá;",
+        "y su pueblo a la mansión del cielo",
+        "Cristo llevará."
+      ],
+      "text": "Amanece ya la mañana de oro,\npronto el Rey vendrá;\ny su pueblo a la mansión del cielo\nCristo llevará.",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 31000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Amanece ya la mañana de oro",
+        "tras la noche terrenal,",
+        "cuando surgirá del sepulcro",
+        "abierto",
+        "vida inmortal."
+      ],
+      "text": "Amanece ya la mañana de oro\ntras la noche terrenal,\ncuando surgirá del sepulcro\nabierto\nvida inmortal.",
+      "rawTimestamp": "00:31:00",
+      "startMs": 31000,
+      "endMs": 53000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "En aquel gran día los separados",
+        "se encontrarán,",
+        "y las lágrimas de los afligidos",
+        "se enjugarán."
+      ],
+      "text": "En aquel gran día los separados\nse encontrarán,\ny las lágrimas de los afligidos\nse enjugarán.",
+      "rawTimestamp": "00:53:00",
+      "startMs": 53000,
+      "endMs": 75000,
+      "durationMs": 22000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Amanece ya la mañana de oro",
+        "tras la noche terrenal,",
+        "cuando surgirá del sepulcro",
+        "abierto",
+        "vida inmortal."
+      ],
+      "text": "Amanece ya la mañana de oro\ntras la noche terrenal,\ncuando surgirá del sepulcro\nabierto\nvida inmortal.",
+      "rawTimestamp": "01:15:00",
+      "startMs": 75000,
+      "endMs": 98000,
+      "durationMs": 23000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Con sus ángeles de esplendente",
+        "aspecto",
+        "Cristo, el Juez, vendrá,",
+        "a llevar su iglesia a donde en gloria",
+        "siempre morará."
+      ],
+      "text": "Con sus ángeles de esplendente\naspecto\nCristo, el Juez, vendrá,\na llevar su iglesia a donde en gloria\nsiempre morará.",
+      "rawTimestamp": "01:38:00",
+      "startMs": 98000,
+      "endMs": 120000,
+      "durationMs": 22000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Amanece ya la mañana de oro",
+        "tras la noche terrenal,",
+        "cuando surgirá del sepulcro",
+        "abierto",
+        "vida inmortal."
+      ],
+      "text": "Amanece ya la mañana de oro\ntras la noche terrenal,\ncuando surgirá del sepulcro\nabierto\nvida inmortal.",
+      "rawTimestamp": "02:00:00",
+      "startMs": 120000,
+      "endMs": 142000,
+      "durationMs": 22000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Cuando llegue a todos el evangelio",
+        "anunciando el fin,",
+        "cesará el tardar del Esposo",
+        "entonces,",
+        "sonará el clarín."
+      ],
+      "text": "Cuando llegue a todos el evangelio\nanunciando el fin,\ncesará el tardar del Esposo\nentonces,\nsonará el clarín.",
+      "rawTimestamp": "02:22:00",
+      "startMs": 142000,
+      "endMs": 164000,
+      "durationMs": 22000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Amanece ya la mañana de oro",
+        "tras la noche terrenal,",
+        "cuando surgirá del sepulcro",
+        "abierto",
+        "vida inmortal."
+      ],
+      "text": "Amanece ya la mañana de oro\ntras la noche terrenal,\ncuando surgirá del sepulcro\nabierto\nvida inmortal.",
+      "rawTimestamp": "02:44:00",
+      "startMs": 164000,
+      "endMs": 191399,
+      "durationMs": 27399
+    }
+  ]
+}

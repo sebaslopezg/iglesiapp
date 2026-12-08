@@ -1,0 +1,117 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 465,
+  "paddedNumber": "465",
+  "title": "Ven junto a mí",
+  "bibleReference": "Salmo 119:121",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "465 - Ven junto a mi.mp3",
+      "durationMs": 172251
+    },
+    "instrumental": {
+      "file": "465 - Ven junto a mi.mp3",
+      "durationMs": 171833
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Ven junto a mí"
+      ],
+      "text": "Ven junto a mí",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 22000,
+      "durationMs": 22000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Oh, Jesús, ven muy junto a mí.",
+        "Oh, Jesús, ven muy junto a mí."
+      ],
+      "text": "Oh, Jesús, ven muy junto a mí.\nOh, Jesús, ven muy junto a mí.",
+      "rawTimestamp": "00:22:00",
+      "startMs": 22000,
+      "endMs": 46000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Mientras ando por el mundo,",
+        "oh, Jesús, ven muy junto a mí."
+      ],
+      "text": "Mientras ando por el mundo,\noh, Jesús, ven muy junto a mí.",
+      "rawTimestamp": "00:46:00",
+      "startMs": 46000,
+      "endMs": 70000,
+      "durationMs": 24000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "En mis pruebas ven junto a mí.",
+        "En mis pruebas ven junto a mí."
+      ],
+      "text": "En mis pruebas ven junto a mí.\nEn mis pruebas ven junto a mí.",
+      "rawTimestamp": "01:10:00",
+      "startMs": 70000,
+      "endMs": 93000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Si las sombras me rodean,",
+        "oh, Jesús, ven muy junto a mí."
+      ],
+      "text": "Si las sombras me rodean,\noh, Jesús, ven muy junto a mí.",
+      "rawTimestamp": "01:33:00",
+      "startMs": 93000,
+      "endMs": 118000,
+      "durationMs": 25000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "En mis penas ven junto a mí.",
+        "En mis penas ven junto a mí."
+      ],
+      "text": "En mis penas ven junto a mí.\nEn mis penas ven junto a mí.",
+      "rawTimestamp": "01:58:00",
+      "startMs": 118000,
+      "endMs": 141000,
+      "durationMs": 23000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Si en mi alma hay tristeza,",
+        "oh, Jesús, ven muy junto a mí."
+      ],
+      "text": "Si en mi alma hay tristeza,\noh, Jesús, ven muy junto a mí.",
+      "rawTimestamp": "02:21:00",
+      "startMs": 141000,
+      "endMs": 172251,
+      "durationMs": 31251
+    }
+  ]
+}

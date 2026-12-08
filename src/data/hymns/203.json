@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 203,
+  "paddedNumber": "203",
+  "title": "Santo Espíritu llena mi vida",
+  "bibleReference": "Hechos 1:8",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "203 - Santo Espiritu llena mi vida.mp3",
+      "durationMs": 114285
+    },
+    "instrumental": {
+      "file": "203 - Santo Espiritu llena mi vida.mp3",
+      "durationMs": 114286
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Santo Espíritu llena mi vida"
+      ],
+      "text": "Santo Espíritu llena mi vida",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 12000,
+      "durationMs": 12000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Santo Espíritu llena mi vida,",
+        "pues por Cristo yo quiero brillar.",
+        "Santo Espíritu llena mi vida,",
+        "usame las almas a salvar."
+      ],
+      "text": "Santo Espíritu llena mi vida,\npues por Cristo yo quiero brillar.\nSanto Espíritu llena mi vida,\nusame las almas a salvar.",
+      "rawTimestamp": "00:12:00",
+      "startMs": 12000,
+      "endMs": 37000,
+      "durationMs": 25000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Alabanzas, alabanzas,",
+        "alabanzas doy a Cristo el Rey.",
+        "Alabanzas, alabanzas,",
+        "alabanzas doy al Rey."
+      ],
+      "text": "Alabanzas, alabanzas,\nalabanzas doy a Cristo el Rey.\nAlabanzas, alabanzas,\nalabanzas doy al Rey.",
+      "rawTimestamp": "00:37:00",
+      "startMs": 37000,
+      "endMs": 60000,
+      "durationMs": 23000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Quiero dartu mensaje a otros",
+        "asta que Cristo vuelva otra vez.",
+        "Quiero dartu mensaje a otros,",
+        "úsame las almas a salvar."
+      ],
+      "text": "Quiero dartu mensaje a otros\nasta que Cristo vuelva otra vez.\nQuiero dartu mensaje a otros,\núsame las almas a salvar.",
+      "rawTimestamp": "01:00:00",
+      "startMs": 60000,
+      "endMs": 85000,
+      "durationMs": 25000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Alabanzas, alabanzas,",
+        "alabanzas doy a Cristo el Rey.",
+        "Alabanzas, alabanzas,",
+        "alabanzas doy al Rey."
+      ],
+      "text": "Alabanzas, alabanzas,\nalabanzas doy a Cristo el Rey.\nAlabanzas, alabanzas,\nalabanzas doy al Rey.",
+      "rawTimestamp": "01:25:00",
+      "startMs": 85000,
+      "endMs": 114285,
+      "durationMs": 29285
+    }
+  ]
+}

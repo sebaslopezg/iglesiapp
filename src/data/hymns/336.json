@@ -1,0 +1,193 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 336,
+  "paddedNumber": "336",
+  "title": "Del bello país he leído",
+  "bibleReference": "1 Corintios 20:9",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "336 - Del bello pais he leido.mp3",
+      "durationMs": 212872
+    },
+    "instrumental": {
+      "file": "336 - Del bello pais he leido.mp3",
+      "durationMs": 212976
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Del bello país he leído"
+      ],
+      "text": "Del bello país he leído",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Del bello país he leído,",
+        "y su hermosa ciudad capital,",
+        "cuyas calles gloriosas son de oro,",
+        "y de jaspe es su muro eternal;"
+      ],
+      "text": "Del bello país he leído,\ny su hermosa ciudad capital,\ncuyas calles gloriosas son de oro,\ny de jaspe es su muro eternal;",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 31000,
+      "durationMs": 21000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "por el río las aguas de vida",
+        "fluyen con perennal claridad;",
+        "mas en cuanto a toda su gloria",
+        "no se ha dicho aún la mitad."
+      ],
+      "text": "por el río las aguas de vida\nfluyen con perennal claridad;\nmas en cuanto a toda su gloria\nno se ha dicho aún la mitad.",
+      "rawTimestamp": "00:31:00",
+      "startMs": 31000,
+      "endMs": 53000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "No se ha dicho aún la mitad;",
+        "no se ha dicho aún la mitad;",
+        "de la Santa Ciudad tan gloriosa,",
+        "no se ha dicho aún la mitad."
+      ],
+      "text": "No se ha dicho aún la mitad;\nno se ha dicho aún la mitad;\nde la Santa Ciudad tan gloriosa,\nno se ha dicho aún la mitad.",
+      "rawTimestamp": "00:53:00",
+      "startMs": 53000,
+      "endMs": 75000,
+      "durationMs": 22000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Leí de aquellas mansiones",
+        "que el Maestro fue a preparar,",
+        "do los santos que aquí fueron",
+        "fieles"
+      ],
+      "text": "Leí de aquellas mansiones\nque el Maestro fue a preparar,\ndo los santos que aquí fueron\nfieles",
+      "rawTimestamp": "01:15:00",
+      "startMs": 75000,
+      "endMs": 92000,
+      "durationMs": 17000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "van por siempre jamás a gozar;",
+        "no habrá muerte, dolor, ni",
+        "pecado,",
+        "sino reina la inmortalidad;"
+      ],
+      "text": "van por siempre jamás a gozar;\nno habrá muerte, dolor, ni\npecado,\nsino reina la inmortalidad;",
+      "rawTimestamp": "01:32:00",
+      "startMs": 92000,
+      "endMs": 108000,
+      "durationMs": 16000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "mas en cuanto a su excelsa",
+        "grandeza",
+        "no se ha dicho aún la mitad."
+      ],
+      "text": "mas en cuanto a su excelsa\ngrandeza\nno se ha dicho aún la mitad.",
+      "rawTimestamp": "01:48:00",
+      "startMs": 108000,
+      "endMs": 118000,
+      "durationMs": 10000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "No se ha dicho aún la mitad;",
+        "no se ha dicho aún la mitad;",
+        "de la Santa Ciudad tan gloriosa,",
+        "no se ha dicho aún la mitad."
+      ],
+      "text": "No se ha dicho aún la mitad;\nno se ha dicho aún la mitad;\nde la Santa Ciudad tan gloriosa,\nno se ha dicho aún la mitad.",
+      "rawTimestamp": "01:58:00",
+      "startMs": 118000,
+      "endMs": 140000,
+      "durationMs": 22000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Leí de Jesús el benigno,",
+        "que al más vil pecador limpiará;",
+        "cómo paz y perdón le confiere",
+        "al que humilde buscándolos va."
+      ],
+      "text": "Leí de Jesús el benigno,\nque al más vil pecador limpiará;\ncómo paz y perdón le confiere\nal que humilde buscándolos va.",
+      "rawTimestamp": "02:20:00",
+      "startMs": 140000,
+      "endMs": 162000,
+      "durationMs": 22000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "He leído que él nos protege,",
+        "que se apiada de nuestra",
+        "orfandad;",
+        "mas de tanta bondad pregonada",
+        "no se ha dicho aún la mitad."
+      ],
+      "text": "He leído que él nos protege,\nque se apiada de nuestra\norfandad;\nmas de tanta bondad pregonada\nno se ha dicho aún la mitad.",
+      "rawTimestamp": "02:42:00",
+      "startMs": 162000,
+      "endMs": 184000,
+      "durationMs": 22000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "No se ha dicho aún la mitad;",
+        "no se ha dicho aún la mitad;",
+        "de la Santa Ciudad tan gloriosa,",
+        "no se ha dicho aún la mitad."
+      ],
+      "text": "No se ha dicho aún la mitad;\nno se ha dicho aún la mitad;\nde la Santa Ciudad tan gloriosa,\nno se ha dicho aún la mitad.",
+      "rawTimestamp": "03:04:00",
+      "startMs": 184000,
+      "endMs": 212872,
+      "durationMs": 28872
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 44,
+  "paddedNumber": "044",
+  "title": "Despídenos con tu bendicion",
+  "bibleReference": "Números 6:24-26",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "044 - Despidenos con tu bendicion.mp3",
+      "durationMs": 42696
+    },
+    "instrumental": {
+      "file": "044 - Despidenos con tu bendicion.mp3",
+      "durationMs": 42031
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Despídenos con tu bendicion"
+      ],
+      "text": "Despídenos con tu bendicion",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 6000,
+      "durationMs": 6000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Despídenos con tu bendición",
+        "al retirarnos de este lugar;"
+      ],
+      "text": "Despídenos con tu bendición\nal retirarnos de este lugar;",
+      "rawTimestamp": "00:06:00",
+      "startMs": 6000,
+      "endMs": 20000,
+      "durationMs": 14000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "que la merced de esta reunión",
+        "en nuestras almas pueda quedar.",
+        "Amén."
+      ],
+      "text": "que la merced de esta reunión\nen nuestras almas pueda quedar.\nAmén.",
+      "rawTimestamp": "00:20:00",
+      "startMs": 20000,
+      "endMs": 42696,
+      "durationMs": 22696
+    }
+  ]
+}

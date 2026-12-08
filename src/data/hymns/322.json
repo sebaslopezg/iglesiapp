@@ -1,0 +1,142 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 322,
+  "paddedNumber": "322",
+  "title": "Busquemos la patria",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "322 - Busquemos la patria.mp3",
+      "durationMs": 129724
+    },
+    "instrumental": {
+      "file": "322 - Busquemos la patria.mp3",
+      "durationMs": 129620
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Busquemos la patria"
+      ],
+      "text": "Busquemos la patria",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Busquemos la patria de justos y",
+        "santos,",
+        "do mora la dicha, do reina el amor.",
+        "Dejemos ahora fugaces encantos",
+        "que ciegan y llevan a eterno dolor."
+      ],
+      "text": "Busquemos la patria de justos y\nsantos,\ndo mora la dicha, do reina el amor.\nDejemos ahora fugaces encantos\nque ciegan y llevan a eterno dolor.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 35000,
+      "durationMs": 25000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Hermanos viajeros, felices",
+        "marchemos,",
+        "delicias eternas allí Dios dará;"
+      ],
+      "text": "Hermanos viajeros, felices\nmarchemos,\ndelicias eternas allí Dios dará;",
+      "rawTimestamp": "00:35:00",
+      "startMs": 35000,
+      "endMs": 46000,
+      "durationMs": 11000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "pues sobre collados de gloria",
+        "andaremos,",
+        "y herencia esa tierra de todos será."
+      ],
+      "text": "pues sobre collados de gloria\nandaremos,\ny herencia esa tierra de todos será.",
+      "rawTimestamp": "00:46:00",
+      "startMs": 46000,
+      "endMs": 59000,
+      "durationMs": 13000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Deseamos, hermano, en camino",
+        "llevarte.",
+        "Porti detenidos estamos; joh ven!"
+      ],
+      "text": "Deseamos, hermano, en camino\nllevarte.\nPorti detenidos estamos; joh ven!",
+      "rawTimestamp": "00:59:00",
+      "startMs": 59000,
+      "endMs": 71000,
+      "durationMs": 12000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "En Cristo confía, que anhela",
+        "salvarte",
+        "y hacerte morar en su célico Edén."
+      ],
+      "text": "En Cristo confía, que anhela\nsalvarte\ny hacerte morar en su célico Edén.",
+      "rawTimestamp": "01:11:00",
+      "startMs": 71000,
+      "endMs": 84000,
+      "durationMs": 13000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Tal vez desconfiado, te estás",
+        "preguntando:",
+        "\"¿Quién puede mi negra",
+        "conciencia limpiar?\""
+      ],
+      "text": "Tal vez desconfiado, te estás\npreguntando:\n\"¿Quién puede mi negra\nconciencia limpiar?\"",
+      "rawTimestamp": "01:24:00",
+      "startMs": 84000,
+      "endMs": 96000,
+      "durationMs": 12000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Jesús es el único; ven, pues,",
+        "orando:",
+        "\"Señor, haz que pueda a tu",
+        "reino llegar\"."
+      ],
+      "text": "Jesús es el único; ven, pues,\norando:\n\"Señor, haz que pueda a tu\nreino llegar\".",
+      "rawTimestamp": "01:36:00",
+      "startMs": 96000,
+      "endMs": 129724,
+      "durationMs": 33724
+    }
+  ]
+}

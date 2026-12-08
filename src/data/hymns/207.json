@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 207,
+  "paddedNumber": "207",
+  "title": "Dios nos habla",
+  "bibleReference": "Hebreos 1:1, 2",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "207 - Dios nos habla.mp3",
+      "durationMs": 193672
+    },
+    "instrumental": {
+      "file": "207 - Dios nos habla.mp3",
+      "durationMs": 193411
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Dios nos habla"
+      ],
+      "text": "Dios nos habla",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 6000,
+      "durationMs": 6000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Dios nos habla por profetas;",
+        "su Palabra nos envió.",
+        "Pues fielmente cada uno",
+        "el mensaje transmitió."
+      ],
+      "text": "Dios nos habla por profetas;\nsu Palabra nos envió.\nPues fielmente cada uno\nel mensaje transmitió.",
+      "rawTimestamp": "00:06:00",
+      "startMs": 6000,
+      "endMs": 33000,
+      "durationMs": 27000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "En el mundo tormentoso",
+        "roca firme es su voz.",
+        "Dios no cambia; Dios nos",
+        "ama,",
+        "y sus dones nos dará."
+      ],
+      "text": "En el mundo tormentoso\nroca firme es su voz.\nDios no cambia; Dios nos\nama,\ny sus dones nos dará.",
+      "rawTimestamp": "00:33:00",
+      "startMs": 33000,
+      "endMs": 61000,
+      "durationMs": 28000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Dios nos habla por su Hijo;",
+        "el Eterno se encarnó.",
+        "Él es uno con el Padre",
+        "y su gloria reveló."
+      ],
+      "text": "Dios nos habla por su Hijo;\nel Eterno se encarnó.\nÉl es uno con el Padre\ny su gloria reveló.",
+      "rawTimestamp": "01:01:00",
+      "startMs": 61000,
+      "endMs": 88000,
+      "durationMs": 27000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Cristo dijo: \"Soy la Vida,",
+        "el Camino, la Verdad;",
+        "al que crea en mi nombre",
+        "vida eterna le daré\"."
+      ],
+      "text": "Cristo dijo: \"Soy la Vida,\nel Camino, la Verdad;\nal que crea en mi nombre\nvida eterna le daré\".",
+      "rawTimestamp": "01:28:00",
+      "startMs": 88000,
+      "endMs": 116000,
+      "durationMs": 28000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Por su Espíritu, Dios habla;",
+        "nos ayuda a entender",
+        "la Palabra revelada",
+        "que da vida y poder."
+      ],
+      "text": "Por su Espíritu, Dios habla;\nnos ayuda a entender\nla Palabra revelada\nque da vida y poder.",
+      "rawTimestamp": "01:56:00",
+      "startMs": 116000,
+      "endMs": 145000,
+      "durationMs": 29000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "La flor cae y se seca,",
+        "mas la Biblia durará.",
+        "Ilumina nuestra mente,",
+        "y renueva nuestro ser."
+      ],
+      "text": "La flor cae y se seca,\nmas la Biblia durará.\nIlumina nuestra mente,\ny renueva nuestro ser.",
+      "rawTimestamp": "02:25:00",
+      "startMs": 145000,
+      "endMs": 193672,
+      "durationMs": 48672
+    }
+  ]
+}

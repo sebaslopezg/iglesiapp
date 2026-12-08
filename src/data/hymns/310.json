@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 310,
+  "paddedNumber": "310",
+  "title": "Cristo, centro de mi vida",
+  "bibleReference": "Isaías 639",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "310 - Cristo, centro de mi vida.mp3",
+      "durationMs": 140983
+    },
+    "instrumental": {
+      "file": "310 - Cristo, centro de mi vida.mp3",
+      "durationMs": 141035
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Cristo, centro de mi vida"
+      ],
+      "text": "Cristo, centro de mi vida",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Cristo, centro de mi vida,",
+        "Salvador en aflicción;",
+        "nadie viene a ti en vano,",
+        "tu paciencia es sin fin."
+      ],
+      "text": "Cristo, centro de mi vida,\nSalvador en aflicción;\nnadie viene a ti en vano,\ntu paciencia es sin fin.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 26000,
+      "durationMs": 18000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Del abismo líbrame,",
+        "a tu lado quiero estar",
+        "y por la eternidad",
+        "alabarte sin cesar."
+      ],
+      "text": "Del abismo líbrame,\na tu lado quiero estar\ny por la eternidad\nalabarte sin cesar.",
+      "rawTimestamp": "00:26:00",
+      "startMs": 26000,
+      "endMs": 44000,
+      "durationMs": 18000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Cristo, Redentor eterno,",
+        "limpia nuestro corazón;",
+        "que podamos perdonarnos,",
+        "las ofensas olvidar."
+      ],
+      "text": "Cristo, Redentor eterno,\nlimpia nuestro corazón;\nque podamos perdonarnos,\nlas ofensas olvidar.",
+      "rawTimestamp": "00:44:00",
+      "startMs": 44000,
+      "endMs": 62000,
+      "durationMs": 18000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Del abismo líbrame,",
+        "a tu lado quiero estar",
+        "y por la eternidad",
+        "alabarte sin cesar."
+      ],
+      "text": "Del abismo líbrame,\na tu lado quiero estar\ny por la eternidad\nalabarte sin cesar.",
+      "rawTimestamp": "01:02:00",
+      "startMs": 62000,
+      "endMs": 81000,
+      "durationMs": 19000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Cristo, sobre todo reinas,",
+        "eternal es tu poder.",
+        "Infinita es tu gracia",
+        "para todo pecador."
+      ],
+      "text": "Cristo, sobre todo reinas,\neternal es tu poder.\nInfinita es tu gracia\npara todo pecador.",
+      "rawTimestamp": "01:21:00",
+      "startMs": 81000,
+      "endMs": 98000,
+      "durationMs": 17000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Del abismo líbrame,",
+        "a tu lado quiero estar",
+        "y por la eternidad",
+        "alabarte sin cesar."
+      ],
+      "text": "Del abismo líbrame,\na tu lado quiero estar\ny por la eternidad\nalabarte sin cesar.",
+      "rawTimestamp": "01:38:00",
+      "startMs": 98000,
+      "endMs": 140983,
+      "durationMs": 42983
+    }
+  ]
+}

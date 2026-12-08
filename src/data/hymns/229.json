@@ -1,0 +1,219 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 229,
+  "paddedNumber": "229",
+  "title": "¿Has pensado lo que puede costar?",
+  "bibleReference": "Apocalipsis 3:20",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "229 - Has pensado lo que puede costar.mp3",
+      "durationMs": 218253
+    },
+    "instrumental": {
+      "file": "229 - Has pensado lo que puede costar.mp3",
+      "durationMs": 218776
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¿Has pensado lo que puede costar?"
+      ],
+      "text": "¿Has pensado lo que puede costar?",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 7000,
+      "durationMs": 7000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Cuando llegue el momento",
+        "de tu decisión",
+        "no lo dejes por alto pasar;"
+      ],
+      "text": "Cuando llegue el momento\nde tu decisión\nno lo dejes por alto pasar;",
+      "rawTimestamp": "00:07:00",
+      "startMs": 7000,
+      "endMs": 23000,
+      "durationMs": 16000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "si lo haces, estás en peligro",
+        "mortal.",
+        "¿Has pensado lo que puede",
+        "costar?"
+      ],
+      "text": "si lo haces, estás en peligro\nmortal.\n¿Has pensado lo que puede\ncostar?",
+      "rawTimestamp": "00:23:00",
+      "startMs": 23000,
+      "endMs": 40000,
+      "durationMs": 17000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "El pecado te hace tu alma perder.",
+        "Aunque el mundo se postre a tus",
+        "pies,"
+      ],
+      "text": "El pecado te hace tu alma perder.\nAunque el mundo se postre a tus\npies,",
+      "rawTimestamp": "00:40:00",
+      "startMs": 40000,
+      "endMs": 57000,
+      "durationMs": 17000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "puede ser que la puerta",
+        "cerrándose esté.",
+        "¿Has pensado lo que puede",
+        "costar?"
+      ],
+      "text": "puede ser que la puerta\ncerrándose esté.\n¿Has pensado lo que puede\ncostar?",
+      "rawTimestamp": "00:57:00",
+      "startMs": 57000,
+      "endMs": 74000,
+      "durationMs": 17000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "La inmortal dicha tú puedes",
+        "sacrificar",
+        "por andar en la senda del mal."
+      ],
+      "text": "La inmortal dicha tú puedes\nsacrificar\npor andar en la senda del mal.",
+      "rawTimestamp": "01:14:00",
+      "startMs": 74000,
+      "endMs": 90000,
+      "durationMs": 16000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Si al Espíritu ahogas, te puedes",
+        "perder.",
+        "¿Has pensado lo que te ha de",
+        "costar?"
+      ],
+      "text": "Si al Espíritu ahogas, te puedes\nperder.\n¿Has pensado lo que te ha de\ncostar?",
+      "rawTimestamp": "01:30:00",
+      "startMs": 90000,
+      "endMs": 107000,
+      "durationMs": 17000
+    },
+    {
+      "index": 8,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "El pecado te hace tu alma perder.",
+        "Aunque el mundo se postre a tus",
+        "pies,"
+      ],
+      "text": "El pecado te hace tu alma perder.\nAunque el mundo se postre a tus\npies,",
+      "rawTimestamp": "01:47:00",
+      "startMs": 107000,
+      "endMs": 123000,
+      "durationMs": 16000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "puede ser que la puerta",
+        "cerrándose esté.",
+        "¿Has pensado lo que puede",
+        "costar?"
+      ],
+      "text": "puede ser que la puerta\ncerrándose esté.\n¿Has pensado lo que puede\ncostar?",
+      "rawTimestamp": "02:03:00",
+      "startMs": 123000,
+      "endMs": 141000,
+      "durationMs": 18000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Él te llama aún en su grande",
+        "amor,",
+        "todavía te invita a entrar."
+      ],
+      "text": "Él te llama aún en su grande\namor,\ntodavía te invita a entrar.",
+      "rawTimestamp": "02:21:00",
+      "startMs": 141000,
+      "endMs": 157000,
+      "durationMs": 16000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "¿No te dejas salvar? ¿No",
+        "le dices: \"Ya voy,",
+        "he contado lo que puede",
+        "costar\"?"
+      ],
+      "text": "¿No te dejas salvar? ¿No\nle dices: \"Ya voy,\nhe contado lo que puede\ncostar\"?",
+      "rawTimestamp": "02:37:00",
+      "startMs": 157000,
+      "endMs": 174000,
+      "durationMs": 17000
+    },
+    {
+      "index": 12,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "El pecado te hace tu alma perder.",
+        "Aunque el mundo se postre a tus",
+        "pies,"
+      ],
+      "text": "El pecado te hace tu alma perder.\nAunque el mundo se postre a tus\npies,",
+      "rawTimestamp": "02:54:00",
+      "startMs": 174000,
+      "endMs": 191000,
+      "durationMs": 17000
+    },
+    {
+      "index": 13,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "puede ser que la puerta",
+        "cerrándose esté.",
+        "¿Has pensado lo que puede",
+        "costar?"
+      ],
+      "text": "puede ser que la puerta\ncerrándose esté.\n¿Has pensado lo que puede\ncostar?",
+      "rawTimestamp": "03:11:00",
+      "startMs": 191000,
+      "endMs": 218253,
+      "durationMs": 27253
+    }
+  ]
+}

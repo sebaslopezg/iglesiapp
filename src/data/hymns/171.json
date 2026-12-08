@@ -1,0 +1,281 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 171,
+  "paddedNumber": "171",
+  "title": "¿Has oído el mensaje?",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "171 - Has oido el mensaje.mp3",
+      "durationMs": 249547
+    },
+    "instrumental": {
+      "file": "171 - Has oido el mensaje.mp3",
+      "durationMs": 250070
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¿Has oído el mensaje?"
+      ],
+      "text": "¿Has oído el mensaje?",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 12000,
+      "durationMs": 12000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "¿Has oído el mensaje del regreso",
+        "del Señor?",
+        "La trompeta a medianoche sonará;"
+      ],
+      "text": "¿Has oído el mensaje del regreso\ndel Señor?\nLa trompeta a medianoche sonará;",
+      "rawTimestamp": "00:12:00",
+      "startMs": 12000,
+      "endMs": 24000,
+      "durationMs": 12000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "a sus fieles todos llamará sin",
+        "olvi darte a ti,",
+        "si con Cristo te alistas a vivir."
+      ],
+      "text": "a sus fieles todos llamará sin\nolvi darte a ti,\nsi con Cristo te alistas a vivir.",
+      "rawTimestamp": "00:24:00",
+      "startMs": 24000,
+      "endMs": 35000,
+      "durationMs": 11000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Él viene, él viene, mirad;",
+        "cercano, cercano él está.",
+        "Las perlinas puertas ya",
+        "ábrense de par en par"
+      ],
+      "text": "Él viene, él viene, mirad;\ncercano, cercano él está.\nLas perlinas puertas ya\nábrense de par en par",
+      "rawTimestamp": "00:35:00",
+      "startMs": 35000,
+      "endMs": 52000,
+      "durationMs": 17000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "y los salvos entrarán en el Edén;",
+        "y sus voces jubilosas con los",
+        "ángeles se oirán,",
+        "pues allí habitaremos con Jesús."
+      ],
+      "text": "y los salvos entrarán en el Edén;\ny sus voces jubilosas con los\nángeles se oirán,\npues allí habitaremos con Jesús.",
+      "rawTimestamp": "00:52:00",
+      "startMs": 52000,
+      "endMs": 70000,
+      "durationMs": 18000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "A los cielos subiremos con los",
+        "ángeles de luz;",
+        "los amados separados se unirán"
+      ],
+      "text": "A los cielos subiremos con los\nángeles de luz;\nlos amados separados se unirán",
+      "rawTimestamp": "01:10:00",
+      "startMs": 70000,
+      "endMs": 82000,
+      "durationMs": 12000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "con nosotros para siempre; nunca",
+        "se apartarán,",
+        "pues allí habitaremos con Jesús."
+      ],
+      "text": "con nosotros para siempre; nunca\nse apartarán,\npues allí habitaremos con Jesús.",
+      "rawTimestamp": "01:22:00",
+      "startMs": 82000,
+      "endMs": 93000,
+      "durationMs": 11000
+    },
+    {
+      "index": 8,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Él viene, él viene, mirad;",
+        "cercano, cercano él está.",
+        "Las perlinas puertas ya",
+        "ábrense de par en par"
+      ],
+      "text": "Él viene, él viene, mirad;\ncercano, cercano él está.\nLas perlinas puertas ya\nábrense de par en par",
+      "rawTimestamp": "01:33:00",
+      "startMs": 93000,
+      "endMs": 110000,
+      "durationMs": 17000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "y los salvos entrarán en el Edén;",
+        "y sus voces jubilosas con los",
+        "ángeles se oirán,",
+        "pues allí habitaremos con Jesús."
+      ],
+      "text": "y los salvos entrarán en el Edén;\ny sus voces jubilosas con los\nángeles se oirán,\npues allí habitaremos con Jesús.",
+      "rawTimestamp": "01:50:00",
+      "startMs": 110000,
+      "endMs": 129000,
+      "durationMs": 19000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Andaremos por los mundos do el",
+        "pecado no entró;",
+        "del amor les hablaremos de Jesús,"
+      ],
+      "text": "Andaremos por los mundos do el\npecado no entró;\ndel amor les hablaremos de Jesús,",
+      "rawTimestamp": "02:09:00",
+      "startMs": 129000,
+      "endMs": 140000,
+      "durationMs": 11000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "que a buscarnos vino para darnos",
+        "vida eternal,",
+        "pues allí habitaremos con Jesús."
+      ],
+      "text": "que a buscarnos vino para darnos\nvida eternal,\npues allí habitaremos con Jesús.",
+      "rawTimestamp": "02:20:00",
+      "startMs": 140000,
+      "endMs": 151000,
+      "durationMs": 11000
+    },
+    {
+      "index": 12,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Él viene, él viene, mirad;",
+        "cercano, cercano él está.",
+        "Las perlinas puertas ya",
+        "ábrense de par en par"
+      ],
+      "text": "Él viene, él viene, mirad;\ncercano, cercano él está.\nLas perlinas puertas ya\nábrense de par en par",
+      "rawTimestamp": "02:31:00",
+      "startMs": 151000,
+      "endMs": 168000,
+      "durationMs": 17000
+    },
+    {
+      "index": 13,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "y los salvos entrarán en el Edén;",
+        "y sus voces jubilosas con los",
+        "ángeles se oirán,",
+        "pues allí habitaremos con Jesús."
+      ],
+      "text": "y los salvos entrarán en el Edén;\ny sus voces jubilosas con los\nángeles se oirán,\npues allí habitaremos con Jesús.",
+      "rawTimestamp": "02:48:00",
+      "startMs": 168000,
+      "endMs": 187000,
+      "durationMs": 19000
+    },
+    {
+      "index": 14,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Pasarán los siglos uno tras el otro",
+        "sin cesar,",
+        "y el vigor perenne no se perderá"
+      ],
+      "text": "Pasarán los siglos uno tras el otro\nsin cesar,\ny el vigor perenne no se perderá",
+      "rawTimestamp": "03:07:00",
+      "startMs": 187000,
+      "endMs": 199000,
+      "durationMs": 12000
+    },
+    {
+      "index": 15,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "de esa juventud eterna, primavera",
+        "sin menguar,",
+        "pues allí habitaremos con Jesús."
+      ],
+      "text": "de esa juventud eterna, primavera\nsin menguar,\npues allí habitaremos con Jesús.",
+      "rawTimestamp": "03:19:00",
+      "startMs": 199000,
+      "endMs": 210000,
+      "durationMs": 11000
+    },
+    {
+      "index": 16,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Él viene, él viene, mirad;",
+        "cercano, cercano él está.",
+        "Las perlinas puertas ya",
+        "ábrense de par en par"
+      ],
+      "text": "Él viene, él viene, mirad;\ncercano, cercano él está.\nLas perlinas puertas ya\nábrense de par en par",
+      "rawTimestamp": "03:30:00",
+      "startMs": 210000,
+      "endMs": 227000,
+      "durationMs": 17000
+    },
+    {
+      "index": 17,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "y los salvos entrarán en el Edén;",
+        "y sus voces jubilosas con los",
+        "ángeles se oirán,",
+        "pues allí habitaremos con Jesús."
+      ],
+      "text": "y los salvos entrarán en el Edén;\ny sus voces jubilosas con los\nángeles se oirán,\npues allí habitaremos con Jesús.",
+      "rawTimestamp": "03:47:00",
+      "startMs": 227000,
+      "endMs": 249547,
+      "durationMs": 22547
+    }
+  ]
+}

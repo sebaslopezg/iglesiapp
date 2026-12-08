@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 542,
+  "paddedNumber": "542",
+  "title": "Amo tu sábado",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "542 - Amo tu sabado.mp3",
+      "durationMs": 148767
+    },
+    "instrumental": {
+      "file": "542 - Amo tu sabado.mp3",
+      "durationMs": 148924
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Amo tu sábado"
+      ],
+      "text": "Amo tu sábado",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 18000,
+      "durationMs": 18000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Amo tu sábado;",
+        "te adoraré, Señor;",
+        "pues dulce paz encuentro en él,",
+        "profunda y serena fe."
+      ],
+      "text": "Amo tu sábado;\nte adoraré, Señor;\npues dulce paz encuentro en él,\nprofunda y serena fe.",
+      "rawTimestamp": "00:18:00",
+      "startMs": 18000,
+      "endMs": 51000,
+      "durationMs": 33000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Coro angelical",
+        "tu creación cantó;",
+        "elevaré, también, mi voz",
+        "en gratitud y amor."
+      ],
+      "text": "Coro angelical\ntu creación cantó;\nelevaré, también, mi voz\nen gratitud y amor.",
+      "rawTimestamp": "00:51:00",
+      "startMs": 51000,
+      "endMs": 80000,
+      "durationMs": 29000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Oh, nuestro Creador,",
+        "tu generoso don",
+        "me santifique en tu amor,",
+        "y así veré tu faz."
+      ],
+      "text": "Oh, nuestro Creador,\ntu generoso don\nme santifique en tu amor,\ny así veré tu faz.",
+      "rawTimestamp": "01:20:00",
+      "startMs": 80000,
+      "endMs": 112000,
+      "durationMs": 32000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Y en la Santa Sion",
+        "siempre entonaré",
+        "himnos de eterna gratitud",
+        "por tu inefable amor."
+      ],
+      "text": "Y en la Santa Sion\nsiempre entonaré\nhimnos de eterna gratitud\npor tu inefable amor.",
+      "rawTimestamp": "01:52:00",
+      "startMs": 112000,
+      "endMs": 148767,
+      "durationMs": 36767
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 111,
+  "paddedNumber": "111",
+  "title": "Como Jesús no hay otro amigo",
+  "bibleReference": "Zacarías 13:6",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "111 - Como Jesus no hay otro amigo.mp3",
+      "durationMs": 172930
+    },
+    "instrumental": {
+      "file": "111 - Como Jesus no hay otro amigo.mp3",
+      "durationMs": 172878
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Como Jesús no hay otro amigo"
+      ],
+      "text": "Como Jesús no hay otro amigo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 24000,
+      "durationMs": 24000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Como Jesús no hay otro amigo,",
+        "ni uno hay, ni uno hay;",
+        "que lleve nuestro dolor consigo,",
+        "ni uno hay, ni uno hay."
+      ],
+      "text": "Como Jesús no hay otro amigo,\nni uno hay, ni uno hay;\nque lleve nuestro dolor consigo,\nni uno hay, ni uno hay.",
+      "rawTimestamp": "00:24:00",
+      "startMs": 24000,
+      "endMs": 47000,
+      "durationMs": 23000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Nuestras luchas conoce todas;",
+        "nos guiará hasta el mismo fin.",
+        "Como Jesús no hay otro amigo;",
+        "ni uno hay, ni uno hay."
+      ],
+      "text": "Nuestras luchas conoce todas;\nnos guiará hasta el mismo fin.\nComo Jesús no hay otro amigo;\nni uno hay, ni uno hay.",
+      "rawTimestamp": "00:47:00",
+      "startMs": 47000,
+      "endMs": 70000,
+      "durationMs": 23000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "No hay amigo tan noble y digno,",
+        "ni uno hay, ni uno hay;",
+        "que es a la vez justo y benigno,",
+        "ni uno hay, ni uno hay."
+      ],
+      "text": "No hay amigo tan noble y digno,\nni uno hay, ni uno hay;\nque es a la vez justo y benigno,\nni uno hay, ni uno hay.",
+      "rawTimestamp": "01:10:00",
+      "startMs": 70000,
+      "endMs": 93000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Nuestras luchas conoce todas;",
+        "nos guiará hasta el mismo fin.",
+        "Como Jesús no hay otro amigo;",
+        "ni uno hay, ni uno hay."
+      ],
+      "text": "Nuestras luchas conoce todas;\nnos guiará hasta el mismo fin.\nComo Jesús no hay otro amigo;\nni uno hay, ni uno hay.",
+      "rawTimestamp": "01:33:00",
+      "startMs": 93000,
+      "endMs": 116000,
+      "durationMs": 23000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "¿Hay santo que haya",
+        "desamparado?",
+        "Ni uno hay, ni uno hay.",
+        "¿O pecador que haya rechazado?",
+        "Ni uno hay, ni uno hay."
+      ],
+      "text": "¿Hay santo que haya\ndesamparado?\nNi uno hay, ni uno hay.\n¿O pecador que haya rechazado?\nNi uno hay, ni uno hay.",
+      "rawTimestamp": "01:56:00",
+      "startMs": 116000,
+      "endMs": 138000,
+      "durationMs": 22000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Nuestras luchas conoce todas;",
+        "nos guiará hasta el mismo fin.",
+        "Como Jesús no hay otro amigo;",
+        "ni uno hay, ni uno hay."
+      ],
+      "text": "Nuestras luchas conoce todas;\nnos guiará hasta el mismo fin.\nComo Jesús no hay otro amigo;\nni uno hay, ni uno hay.",
+      "rawTimestamp": "02:18:00",
+      "startMs": 138000,
+      "endMs": 172930,
+      "durationMs": 34930
+    }
+  ]
+}

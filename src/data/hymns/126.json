@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 126,
+  "paddedNumber": "126",
+  "title": "Abrigadas y salvas en el redil",
+  "bibleReference": "Lucas 15:4-6",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "126 - Abrigadas y salvas en el redil.mp3",
+      "durationMs": 192313
+    },
+    "instrumental": {
+      "file": "126 - Abrigadas y salvas en el redil.mp3",
+      "durationMs": 192313
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Abrigadas y salvas en el redil"
+      ],
+      "text": "Abrigadas y salvas en el redil",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 12000,
+      "durationMs": 12000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Abrigadas y salvas en el redil",
+        "las noventa y nueve están;",
+        "pero allá en el bosque perdida va",
+        "una pobre rendida de afán,"
+      ],
+      "text": "Abrigadas y salvas en el redil\nlas noventa y nueve están;\npero allá en el bosque perdida va\nuna pobre rendida de afán,",
+      "rawTimestamp": "00:12:00",
+      "startMs": 12000,
+      "endMs": 36000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "por el monte escabroso y",
+        "aterrador,",
+        "muy lejos vagando del Pastor,",
+        "muy lejos vagando del Pastor."
+      ],
+      "text": "por el monte escabroso y\naterrador,\nmuy lejos vagando del Pastor,\nmuy lejos vagando del Pastor.",
+      "rawTimestamp": "00:36:00",
+      "startMs": 36000,
+      "endMs": 57000,
+      "durationMs": 21000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "\"¿Del rebaño no bastan, tierno Pastor,",
+        "las noventa y nueve aquí?\"",
+        "Mas responde el Pastor. \"Una",
+        "oveja hoy",
+        "descarriada va lejos de mí."
+      ],
+      "text": "\"¿Del rebaño no bastan, tierno Pastor,\nlas noventa y nueve aquí?\"\nMas responde el Pastor. \"Una\noveja hoy\ndescarriada va lejos de mí.",
+      "rawTimestamp": "00:57:00",
+      "startMs": 57000,
+      "endMs": 80000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Y en la sierra escarpada ya voy",
+        "a entrar,",
+        "mi pobre oveja a rescatar,",
+        "mi pobre oveja a rescatar\"."
+      ],
+      "text": "Y en la sierra escarpada ya voy\na entrar,\nmi pobre oveja a rescatar,\nmi pobre oveja a rescatar\".",
+      "rawTimestamp": "01:20:00",
+      "startMs": 80000,
+      "endMs": 100000,
+      "durationMs": 20000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "No sabrá el mortal del río veloz",
+        "que el Pastor tuvo que cruzar;",
+        "ni cuán negra la noche fue en que",
+        "él salió",
+        "su oveja perdida a buscar."
+      ],
+      "text": "No sabrá el mortal del río veloz\nque el Pastor tuvo que cruzar;\nni cuán negra la noche fue en que\nél salió\nsu oveja perdida a buscar.",
+      "rawTimestamp": "01:40:00",
+      "startMs": 100000,
+      "endMs": 124000,
+      "durationMs": 24000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Sus gemidos y quejas podía oír;",
+        "enferma estaba y por morir,",
+        "enferma estaba y por morir."
+      ],
+      "text": "Sus gemidos y quejas podía oír;\nenferma estaba y por morir,\nenferma estaba y por morir.",
+      "rawTimestamp": "02:04:00",
+      "startMs": 124000,
+      "endMs": 144000,
+      "durationMs": 20000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Una grande algazara luego se oyó,",
+        "por doquier retumbando fue,",
+        "a la célica puerta la voz llegó:",
+        "\"Alegraos, que mi oveja encontré\"."
+      ],
+      "text": "Una grande algazara luego se oyó,\npor doquier retumbando fue,\na la célica puerta la voz llegó:\n\"Alegraos, que mi oveja encontré\".",
+      "rawTimestamp": "02:24:00",
+      "startMs": 144000,
+      "endMs": 168000,
+      "durationMs": 24000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Y cantaban los ángeles en redor:",
+        "\" iLo suyo rescata el buen Pastor,",
+        "lo suyo rescata el buen Pastor!\""
+      ],
+      "text": "Y cantaban los ángeles en redor:\n\" iLo suyo rescata el buen Pastor,\nlo suyo rescata el buen Pastor!\"",
+      "rawTimestamp": "02:48:00",
+      "startMs": 168000,
+      "endMs": 192313,
+      "durationMs": 24313
+    }
+  ]
+}

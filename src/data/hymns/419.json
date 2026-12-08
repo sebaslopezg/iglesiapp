@@ -1,0 +1,126 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 419,
+  "paddedNumber": "419",
+  "title": "Por la justicia de Jesús",
+  "bibleReference": "Efesios 13",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "419 - Por la justicia de Jesus.mp3",
+      "durationMs": 115905
+    },
+    "instrumental": {
+      "file": "419 - Por la justicia de Jesus.mp3",
+      "durationMs": 117211
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Por la justicia de Jesús"
+      ],
+      "text": "Por la justicia de Jesús",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Por la justicia de Jesús,",
+        "la sangre que por mí vertió,",
+        "alcánzase perdón de Dios"
+      ],
+      "text": "Por la justicia de Jesús,\nla sangre que por mí vertió,\nalcánzase perdón de Dios",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 24000,
+      "durationMs": 16000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "y cuanto bien nos prometió;",
+        "que solo él rescata sé;",
+        "segura base es de mi fe,",
+        "segura base es de mi fe."
+      ],
+      "text": "y cuanto bien nos prometió;\nque solo él rescata sé;\nsegura base es de mi fe,\nsegura base es de mi fe.",
+      "rawTimestamp": "00:24:00",
+      "startMs": 24000,
+      "endMs": 43000,
+      "durationMs": 19000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Así, turbada no veré",
+        "mi paz, su incomparable don.",
+        "Aun cuando un tiempo oculto esta"
+      ],
+      "text": "Así, turbada no veré\nmi paz, su incomparable don.\nAun cuando un tiempo oculto esta",
+      "rawTimestamp": "00:43:00",
+      "startMs": 43000,
+      "endMs": 57000,
+      "durationMs": 14000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "me dejará su bendición.",
+        "En míno puedo hallar jamás",
+        "la base firme de la paz,",
+        "la base firme de la paz."
+      ],
+      "text": "me dejará su bendición.\nEn míno puedo hallar jamás\nla base firme de la paz,\nla base firme de la paz.",
+      "rawTimestamp": "00:57:00",
+      "startMs": 57000,
+      "endMs": 76000,
+      "durationMs": 19000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "En la tormenta es mi sostén",
+        "el pacto que juró y selló.",
+        "Su amor es mi supremo bien,",
+        "pues en la cruz me redimió."
+      ],
+      "text": "En la tormenta es mi sostén\nel pacto que juró y selló.\nSu amor es mi supremo bien,\npues en la cruz me redimió.",
+      "rawTimestamp": "01:16:00",
+      "startMs": 76000,
+      "endMs": 95000,
+      "durationMs": 19000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Jesús, la Peña, me será",
+        "base única que durará,",
+        "base única que durará."
+      ],
+      "text": "Jesús, la Peña, me será\nbase única que durará,\nbase única que durará.",
+      "rawTimestamp": "01:35:00",
+      "startMs": 95000,
+      "endMs": 115905,
+      "durationMs": 20905
+    }
+  ]
+}

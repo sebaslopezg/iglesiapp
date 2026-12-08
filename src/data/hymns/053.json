@@ -1,0 +1,180 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 53,
+  "paddedNumber": "053",
+  "title": "¡Oh amor de Dios!",
+  "bibleReference": "1 Juan 48",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "053 - Oh amor de Dios.mp3",
+      "durationMs": 212924
+    },
+    "instrumental": {
+      "file": "053 - Oh amor de Dios.mp3",
+      "durationMs": 212349
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¡Oh amor de Dios!"
+      ],
+      "text": "¡Oh amor de Dios!",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 24000,
+      "durationMs": 24000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "iOh amor de Dios!, tu inmensidad,",
+        "el hombre no podrá contar,",
+        "ni comprender la gran verdad:",
+        "que Dios al hombre pudo amar."
+      ],
+      "text": "iOh amor de Dios!, tu inmensidad,\nel hombre no podrá contar,\nni comprender la gran verdad:\nque Dios al hombre pudo amar.",
+      "rawTimestamp": "00:24:00",
+      "startMs": 24000,
+      "endMs": 44000,
+      "durationMs": 20000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Cuando el pecar entró al hogar",
+        "de Adán y Eva en Edén,",
+        "Dios los sacó, mas prometió",
+        "un Salvador también."
+      ],
+      "text": "Cuando el pecar entró al hogar\nde Adán y Eva en Edén,\nDios los sacó, mas prometió\nun Salvador también.",
+      "rawTimestamp": "00:44:00",
+      "startMs": 44000,
+      "endMs": 64000,
+      "durationMs": 20000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh amor de Dios!, brotando",
+        "estás,",
+        "inmensurable, eternal,",
+        "por las edades durarás",
+        "inagotable raudal."
+      ],
+      "text": "iOh amor de Dios!, brotando\nestás,\ninmensurable, eternal,\npor las edades durarás\ninagotable raudal.",
+      "rawTimestamp": "01:04:00",
+      "startMs": 64000,
+      "endMs": 85000,
+      "durationMs": 21000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Si fuera tinta todo el mar,",
+        "y todo el cielo un gran papel,",
+        "y todo hombre un escritor,",
+        "y cada hoja un pincel,"
+      ],
+      "text": "Si fuera tinta todo el mar,\ny todo el cielo un gran papel,\ny todo hombre un escritor,\ny cada hoja un pincel,",
+      "rawTimestamp": "01:25:00",
+      "startMs": 85000,
+      "endMs": 105000,
+      "durationMs": 20000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "para expresar su gran amor,",
+        "no bastarían jamás.",
+        "Él me salvó, y me lavó",
+        "y me da el cielo además."
+      ],
+      "text": "para expresar su gran amor,\nno bastarían jamás.\nÉl me salvó, y me lavó\ny me da el cielo además.",
+      "rawTimestamp": "01:45:00",
+      "startMs": 105000,
+      "endMs": 125000,
+      "durationMs": 20000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh amor de Dios!, brotando",
+        "estás,",
+        "inmensurable, eternal,",
+        "por las edades durarás",
+        "inagotable raudal."
+      ],
+      "text": "iOh amor de Dios!, brotando\nestás,\ninmensurable, eternal,\npor las edades durarás\ninagotable raudal.",
+      "rawTimestamp": "02:05:00",
+      "startMs": 125000,
+      "endMs": 145000,
+      "durationMs": 20000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Yo sé que el mundo pasará,",
+        "con cada trama y plan carnal,",
+        "y todo reino caerá,",
+        "con cada trono mundanal."
+      ],
+      "text": "Yo sé que el mundo pasará,\ncon cada trama y plan carnal,\ny todo reino caerá,\ncon cada trono mundanal.",
+      "rawTimestamp": "02:25:00",
+      "startMs": 145000,
+      "endMs": 165000,
+      "durationMs": 20000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Pero el amor del Redentor",
+        "por siempre durará;",
+        "la gran canción de salvación",
+        "su pueblo entonará."
+      ],
+      "text": "Pero el amor del Redentor\npor siempre durará;\nla gran canción de salvación\nsu pueblo entonará.",
+      "rawTimestamp": "02:45:00",
+      "startMs": 165000,
+      "endMs": 185000,
+      "durationMs": 20000
+    },
+    {
+      "index": 10,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh amor de Dios!, brotando",
+        "estás,",
+        "inmensurable, eternal,",
+        "por las edades durarás",
+        "inagotable raudal."
+      ],
+      "text": "iOh amor de Dios!, brotando\nestás,\ninmensurable, eternal,\npor las edades durarás\ninagotable raudal.",
+      "rawTimestamp": "03:05:00",
+      "startMs": 185000,
+      "endMs": 212924,
+      "durationMs": 27924
+    }
+  ]
+}

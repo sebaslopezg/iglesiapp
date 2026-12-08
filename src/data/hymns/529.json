@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 529,
+  "paddedNumber": "529",
+  "title": "Iglesia de Cristo",
+  "bibleReference": "1 Pedro 2:9",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "529 - Iglesia de Cristo.mp3",
+      "durationMs": 114285
+    },
+    "instrumental": {
+      "file": "529 - Iglesia de Cristo.mp3",
+      "durationMs": 113894
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Iglesia de Cristo"
+      ],
+      "text": "Iglesia de Cristo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 13000,
+      "durationMs": 13000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Iglesia de Cristo,",
+        "reanima tu amor",
+        "y espera, velando,",
+        "a tu augusto Señor."
+      ],
+      "text": "Iglesia de Cristo,\nreanima tu amor\ny espera, velando,\na tu augusto Señor.",
+      "rawTimestamp": "00:13:00",
+      "startMs": 13000,
+      "endMs": 30000,
+      "durationMs": 17000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Jesús, el Esposo,",
+        "vestido de honor,",
+        "viniendo se anuncia",
+        "con fuerte clamor."
+      ],
+      "text": "Jesús, el Esposo,\nvestido de honor,\nviniendo se anuncia\ncon fuerte clamor.",
+      "rawTimestamp": "00:30:00",
+      "startMs": 30000,
+      "endMs": 46000,
+      "durationMs": 16000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Si falta en algunos",
+        "el santo fervor,",
+        "la fe sea en todos",
+        "el despertador."
+      ],
+      "text": "Si falta en algunos\nel santo fervor,\nla fe sea en todos\nel despertador.",
+      "rawTimestamp": "00:46:00",
+      "startMs": 46000,
+      "endMs": 61000,
+      "durationMs": 15000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Velad, compañeros,",
+        "velad sin temor,",
+        "que está con nosotros",
+        "el Consolador."
+      ],
+      "text": "Velad, compañeros,\nvelad sin temor,\nque está con nosotros\nel Consolador.",
+      "rawTimestamp": "01:01:00",
+      "startMs": 61000,
+      "endMs": 77000,
+      "durationMs": 16000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Quien sigue la senda",
+        "del vil pecador,",
+        "se entrega en los brazos",
+        "de un sueño traidor."
+      ],
+      "text": "Quien sigue la senda\ndel vil pecador,\nse entrega en los brazos\nde un sueño traidor.",
+      "rawTimestamp": "01:17:00",
+      "startMs": 77000,
+      "endMs": 92000,
+      "durationMs": 15000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Mas para los siervos",
+        "del buen Salvador,",
+        "velar esperando",
+        "es su anhelo mejor."
+      ],
+      "text": "Mas para los siervos\ndel buen Salvador,\nvelar esperando\nes su anhelo mejor.",
+      "rawTimestamp": "01:32:00",
+      "startMs": 92000,
+      "endMs": 114285,
+      "durationMs": 22285
+    }
+  ]
+}

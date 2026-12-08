@@ -1,0 +1,193 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 90,
+  "paddedNumber": "090",
+  "title": "Somos del oriente",
+  "bibleReference": "Mateo 2:1, 2, 11",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "090 - Somos del oriente.mp3",
+      "durationMs": 198896
+    },
+    "instrumental": {
+      "file": "090 - Somos del oriente.mp3",
+      "durationMs": 199053
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Somos del oriente"
+      ],
+      "text": "Somos del oriente",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Somos del oriente los tres,",
+        "y venimos a adorar",
+        "al bebé recién nacido,",
+        "que es Rey divinal."
+      ],
+      "text": "Somos del oriente los tres,\ny venimos a adorar\nal bebé recién nacido,\nque es Rey divinal.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 26000,
+      "durationMs": 18000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh!, bella estrella angelical,",
+        "tu fulgor nos guiará",
+        "al lugar donde hallaremos",
+        "al Enviado celestial."
+      ],
+      "text": "iOh!, bella estrella angelical,\ntu fulgor nos guiará\nal lugar donde hallaremos\nal Enviado celestial.",
+      "rawTimestamp": "00:26:00",
+      "startMs": 26000,
+      "endMs": 45000,
+      "durationMs": 19000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Oro traigo para ofrendar",
+        "al nacido para reinar",
+        "y a sus plantas mi corona",
+        "quiero depositar."
+      ],
+      "text": "Oro traigo para ofrendar\nal nacido para reinar\ny a sus plantas mi corona\nquiero depositar.",
+      "rawTimestamp": "00:45:00",
+      "startMs": 45000,
+      "endMs": 63000,
+      "durationMs": 18000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh!, bella estrella angelical,",
+        "tu fulgor nos guiará",
+        "al lugar donde hallaremos",
+        "al Enviado celestial."
+      ],
+      "text": "iOh!, bella estrella angelical,\ntu fulgor nos guiará\nal lugar donde hallaremos\nal Enviado celestial.",
+      "rawTimestamp": "01:03:00",
+      "startMs": 63000,
+      "endMs": 82000,
+      "durationMs": 19000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Llevo incienso para el Señor,",
+        "que también es el Mediador",
+        "entre el Padre y los mortales,",
+        "único intercesor."
+      ],
+      "text": "Llevo incienso para el Señor,\nque también es el Mediador\nentre el Padre y los mortales,\núnico intercesor.",
+      "rawTimestamp": "01:22:00",
+      "startMs": 82000,
+      "endMs": 100000,
+      "durationMs": 18000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh!, bella estrella angelical,",
+        "tu fulgor nos guiará",
+        "al lugar donde hallaremos",
+        "al Enviado celestial."
+      ],
+      "text": "iOh!, bella estrella angelical,\ntu fulgor nos guiará\nal lugar donde hallaremos\nal Enviado celestial.",
+      "rawTimestamp": "01:40:00",
+      "startMs": 100000,
+      "endMs": 119000,
+      "durationMs": 19000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Mirra ofrezco para el dolor",
+        "del sufriente Salvador,",
+        "que en cruenta cruz su sangre",
+        "dio por el pecador."
+      ],
+      "text": "Mirra ofrezco para el dolor\ndel sufriente Salvador,\nque en cruenta cruz su sangre\ndio por el pecador.",
+      "rawTimestamp": "01:59:00",
+      "startMs": 119000,
+      "endMs": 137000,
+      "durationMs": 18000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh!, bella estrella angelical,",
+        "tu fulgor nos guiará",
+        "al lugar donde hallaremos",
+        "al Enviado celestial."
+      ],
+      "text": "iOh!, bella estrella angelical,\ntu fulgor nos guiará\nal lugar donde hallaremos\nal Enviado celestial.",
+      "rawTimestamp": "02:17:00",
+      "startMs": 137000,
+      "endMs": 156000,
+      "durationMs": 19000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Ved la gloria de Emanuel,",
+        "Sacerdote, Rey, Redentor.",
+        "Aleluya, tierra y cielo,",
+        "canten su gran amor."
+      ],
+      "text": "Ved la gloria de Emanuel,\nSacerdote, Rey, Redentor.\nAleluya, tierra y cielo,\ncanten su gran amor.",
+      "rawTimestamp": "02:36:00",
+      "startMs": 156000,
+      "endMs": 174000,
+      "durationMs": 18000
+    },
+    {
+      "index": 11,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh!, bella estrella angelical,",
+        "tu fulgor nos guiará",
+        "al lugar donde hallaremos",
+        "al Enviado celestial."
+      ],
+      "text": "iOh!, bella estrella angelical,\ntu fulgor nos guiará\nal lugar donde hallaremos\nal Enviado celestial.",
+      "rawTimestamp": "02:54:00",
+      "startMs": 174000,
+      "endMs": 198896,
+      "durationMs": 24896
+    }
+  ]
+}

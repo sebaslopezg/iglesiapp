@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 228,
+  "paddedNumber": "228",
+  "title": "Me buscareis y me hallaréis",
+  "bibleReference": "Jeremías 29",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "228 - Me buscareis y me hallareis.mp3",
+      "durationMs": 69694
+    },
+    "instrumental": {
+      "file": "228 - Me buscareis y me hallareis.mp3",
+      "durationMs": 89992
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Me buscareis y me hallaréis"
+      ],
+      "text": "Me buscareis y me hallaréis",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 23000,
+      "durationMs": 23000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Me buscaréis y me hallaréis,",
+        "porque me buscaréis",
+        "de todo vuestro corazón."
+      ],
+      "text": "Me buscaréis y me hallaréis,\nporque me buscaréis\nde todo vuestro corazón.",
+      "rawTimestamp": "00:23:00",
+      "startMs": 23000,
+      "endMs": 44000,
+      "durationMs": 21000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Me buscaréis y me hallaréis,",
+        "porque me buscaréis",
+        "de todo corazón."
+      ],
+      "text": "Me buscaréis y me hallaréis,\nporque me buscaréis\nde todo corazón.",
+      "rawTimestamp": "00:44:00",
+      "startMs": 44000,
+      "endMs": 69694,
+      "durationMs": 25694
+    }
+  ]
+}

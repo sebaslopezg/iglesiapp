@@ -1,0 +1,145 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 398,
+  "paddedNumber": "398",
+  "title": "Cuando sopla airada la tempestad",
+  "bibleReference": "Hebreos 6:19",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "398 - Cuando sopla airada la tempestad.mp3",
+      "durationMs": 156290
+    },
+    "instrumental": {
+      "file": "398 - Cuando sopla airada la tempestad.mp3",
+      "durationMs": 157414
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Cuando sopla airada la tempestad"
+      ],
+      "text": "Cuando sopla airada la tempestad",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Cuando sopla airada la tempestad",
+        "y la barca en grave peligro está,",
+        "no se puede andar con seguridad",
+        "sin tener el ancla que Dios nos da."
+      ],
+      "text": "Cuando sopla airada la tempestad\ny la barca en grave peligro está,\nno se puede andar con seguridad\nsin tener el ancla que Dios nos da.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 34000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Ancla tenemos que nos dará",
+        "apoyo firme en la tempestad;",
+        "en la Roca eterna fija está;",
+        "solo allí tendremos seguridad."
+      ],
+      "text": "Ancla tenemos que nos dará\napoyo firme en la tempestad;\nen la Roca eterna fija está;\nsolo allí tendremos seguridad.",
+      "rawTimestamp": "00:34:00",
+      "startMs": 34000,
+      "endMs": 57000,
+      "durationMs": 23000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Arrecifes hay que marcando van",
+        "el sendero triste de muerte cruel,",
+        "donde vidas mil naufragando",
+        "están",
+        "sin tener un ancla ni timonel."
+      ],
+      "text": "Arrecifes hay que marcando van\nel sendero triste de muerte cruel,\ndonde vidas mil naufragando\nestán\nsin tener un ancla ni timonel.",
+      "rawTimestamp": "00:57:00",
+      "startMs": 57000,
+      "endMs": 81000,
+      "durationMs": 24000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Ancla tenemos que nos dará",
+        "apoyo firme en la tempestad;",
+        "en la Roca eterna fija está;",
+        "solo allí tendremos seguridad."
+      ],
+      "text": "Ancla tenemos que nos dará\napoyo firme en la tempestad;\nen la Roca eterna fija está;\nsolo allí tendremos seguridad.",
+      "rawTimestamp": "01:21:00",
+      "startMs": 81000,
+      "endMs": 104000,
+      "durationMs": 23000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "En las negras ondas de la",
+        "ansiedad,",
+        "cuando soplan vientos de",
+        "destrucción,"
+      ],
+      "text": "En las negras ondas de la\nansiedad,\ncuando soplan vientos de\ndestrucción,",
+      "rawTimestamp": "01:44:00",
+      "startMs": 104000,
+      "endMs": 116000,
+      "durationMs": 12000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "nuestra barca cruza la",
+        "inmensidad,",
+        "del Señor llevando la protección"
+      ],
+      "text": "nuestra barca cruza la\ninmensidad,\ndel Señor llevando la protección",
+      "rawTimestamp": "01:56:00",
+      "startMs": 116000,
+      "endMs": 128000,
+      "durationMs": 12000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Ancla tenemos que nos dará",
+        "apoyo firme en la tempestad;",
+        "en la Roca eterna fija está;",
+        "solo allí tendremos seguridad."
+      ],
+      "text": "Ancla tenemos que nos dará\napoyo firme en la tempestad;\nen la Roca eterna fija está;\nsolo allí tendremos seguridad.",
+      "rawTimestamp": "02:08:00",
+      "startMs": 128000,
+      "endMs": 156290,
+      "durationMs": 28290
+    }
+  ]
+}

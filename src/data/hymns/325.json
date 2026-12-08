@@ -1,0 +1,132 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 325,
+  "paddedNumber": "325",
+  "title": "No puede el mundo ser mi hogar",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "325 - No puede el mundo ser mi hogar.mp3",
+      "durationMs": 156029
+    },
+    "instrumental": {
+      "file": "325 - No puede el mundo ser mi hogar.mp3",
+      "durationMs": 156709
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "No puede el mundo ser mi hogar"
+      ],
+      "text": "No puede el mundo ser mi hogar",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "No puede el mundo ser mi hogar,",
+        "sus bienes han de perecer;",
+        "anhelo pronto a Sion llegar",
+        "y a mi Maestro ver."
+      ],
+      "text": "No puede el mundo ser mi hogar,\nsus bienes han de perecer;\nanhelo pronto a Sion llegar\ny a mi Maestro ver.",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 33000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Iré al hogar,",
+        "a mi eterno y dulce hogar,",
+        "mi hogar;",
+        "sí, iré al hogar",
+        "que Jesús fue a preparar."
+      ],
+      "text": "Iré al hogar,\na mi eterno y dulce hogar,\nmi hogar;\nsí, iré al hogar\nque Jesús fue a preparar.",
+      "rawTimestamp": "00:33:00",
+      "startMs": 33000,
+      "endMs": 56000,
+      "durationMs": 23000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "La muerte allí no existirá;",
+        "tampoco la separación;",
+        "tristeza nunca más habrá",
+        "en la anhelada Sion."
+      ],
+      "text": "La muerte allí no existirá;\ntampoco la separación;\ntristeza nunca más habrá\nen la anhelada Sion.",
+      "rawTimestamp": "00:56:00",
+      "startMs": 56000,
+      "endMs": 79000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Iré al hogar,",
+        "a mi eterno y dulce hogar,",
+        "mi hogar;",
+        "sí, iré al hogar",
+        "que Jesús fue a preparar."
+      ],
+      "text": "Iré al hogar,\na mi eterno y dulce hogar,\nmi hogar;\nsí, iré al hogar\nque Jesús fue a preparar.",
+      "rawTimestamp": "01:19:00",
+      "startMs": 79000,
+      "endMs": 103000,
+      "durationMs": 24000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Deseo pronto arribar",
+        "al puerto de la eterna paz.",
+        "Con Cristo quiero allí reinar",
+        "dejando el mundo atrás."
+      ],
+      "text": "Deseo pronto arribar\nal puerto de la eterna paz.\nCon Cristo quiero allí reinar\ndejando el mundo atrás.",
+      "rawTimestamp": "01:43:00",
+      "startMs": 103000,
+      "endMs": 126000,
+      "durationMs": 23000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Iré al hogar,",
+        "a mi eterno y dulce hogar,",
+        "mi hogar;",
+        "sí, iré al hogar",
+        "que Jesús fue a preparar."
+      ],
+      "text": "Iré al hogar,\na mi eterno y dulce hogar,\nmi hogar;\nsí, iré al hogar\nque Jesús fue a preparar.",
+      "rawTimestamp": "02:06:00",
+      "startMs": 126000,
+      "endMs": 156029,
+      "durationMs": 30029
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 573,
+  "paddedNumber": "573",
+  "title": "Te envío a ti",
+  "bibleReference": "Juan 20:21",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "573 - Te envio a ti.mp3",
+      "durationMs": 148924
+    },
+    "instrumental": {
+      "file": "573 - Te envio a ti.mp3",
+      "durationMs": 148454
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Te envío a ti"
+      ],
+      "text": "Te envío a ti",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 12000,
+      "durationMs": 12000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Te envío a ti, a un mundo que perece,",
+        "para servir a Dios con devoción.",
+        "Te envío a ti, te sostendrá mi gracia,",
+        "y en mi nombre tú podrás vencer."
+      ],
+      "text": "Te envío a ti, a un mundo que perece,\npara servir a Dios con devoción.\nTe envío a ti, te sostendrá mi gracia,\ny en mi nombre tú podrás vencer.",
+      "rawTimestamp": "00:12:00",
+      "startMs": 12000,
+      "endMs": 40000,
+      "durationMs": 28000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Te envío a ti, a un mundo desolado",
+        "que olvidó el precio de la cruz;",
+        "ve a decirles cuánto Dios los ama,",
+        "que por salvarlos a su Hijo dio."
+      ],
+      "text": "Te envío a ti, a un mundo desolado\nque olvidó el precio de la cruz;\nve a decirles cuánto Dios los ama,\nque por salvarlos a su Hijo dio.",
+      "rawTimestamp": "00:40:00",
+      "startMs": 40000,
+      "endMs": 69000,
+      "durationMs": 29000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Tal vez mañana sea ya muy tarde,",
+        "y la cosecha puédase perder.",
+        "Hoy es el día, anda y no te tardes,",
+        "contigo iré la mies a recoger."
+      ],
+      "text": "Tal vez mañana sea ya muy tarde,\ny la cosecha puédase perder.\nHoy es el día, anda y no te tardes,\ncontigo iré la mies a recoger.",
+      "rawTimestamp": "01:09:00",
+      "startMs": 69000,
+      "endMs": 99000,
+      "durationMs": 30000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Te envío a ti, aunque el sendero pase",
+        "por valles negros de tribulación.",
+        "Se acerca el día en que podré",
+        "decirte:"
+      ],
+      "text": "Te envío a ti, aunque el sendero pase\npor valles negros de tribulación.\nSe acerca el día en que podré\ndecirte:",
+      "rawTimestamp": "01:39:00",
+      "startMs": 99000,
+      "endMs": 120000,
+      "durationMs": 21000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "buen siervo fiel, recibe el galardón.",
+        "Como el Padre me envió a mí,",
+        "yo te envío a ti."
+      ],
+      "text": "buen siervo fiel, recibe el galardón.\nComo el Padre me envió a mí,\nyo te envío a ti.",
+      "rawTimestamp": "02:00:00",
+      "startMs": 120000,
+      "endMs": 148924,
+      "durationMs": 28924
+    }
+  ]
+}

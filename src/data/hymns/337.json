@@ -1,0 +1,222 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 337,
+  "paddedNumber": "337",
+  "title": "Nunca más adiós",
+  "bibleReference": "1 Corintios 20:9",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "337 - Nunca mas adios.mp3",
+      "durationMs": 275905
+    },
+    "instrumental": {
+      "file": "337 - Nunca mas adios.mp3",
+      "durationMs": 275122
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Nunca más adiós"
+      ],
+      "text": "Nunca más adiós",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 13000,
+      "durationMs": 13000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Hay una tierra sin maldad,",
+        "de dicha, paz y amor;",
+        "con días sin oscuridad",
+        "y goces sin dolor."
+      ],
+      "text": "Hay una tierra sin maldad,\nde dicha, paz y amor;\ncon días sin oscuridad\ny goces sin dolor.",
+      "rawTimestamp": "00:13:00",
+      "startMs": 13000,
+      "endMs": 42000,
+      "durationMs": 29000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Vamos a la tierra de Emanuel,",
+        "la trompeta ya nos llama a Sion.",
+        "Reinaremos siempre allí con él",
+        "y nunca habrá separación."
+      ],
+      "text": "Vamos a la tierra de Emanuel,\nla trompeta ya nos llama a Sion.\nReinaremos siempre allí con él\ny nunca habrá separación.",
+      "rawTimestamp": "00:42:00",
+      "startMs": 42000,
+      "endMs": 69000,
+      "durationMs": 27000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "iQué! ¿Nunca más adiós?",
+        "No, inunca más adiós!",
+        "iQué! ¿Nunca más adiós?",
+        "No, inunca más adiós!"
+      ],
+      "text": "iQué! ¿Nunca más adiós?\nNo, inunca más adiós!\niQué! ¿Nunca más adiós?\nNo, inunca más adiós!",
+      "rawTimestamp": "01:09:00",
+      "startMs": 69000,
+      "endMs": 84000,
+      "durationMs": 15000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Reinaremos siempre allí",
+        "con él",
+        "y nunca habrá separación."
+      ],
+      "text": "Reinaremos siempre allí\ncon él\ny nunca habrá separación.",
+      "rawTimestamp": "01:24:00",
+      "startMs": 84000,
+      "endMs": 99000,
+      "durationMs": 15000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Es siempre primavera allá",
+        "y sin marchita flor.",
+        "Muy poco nos separa ya",
+        "de ese hogar mejor."
+      ],
+      "text": "Es siempre primavera allá\ny sin marchita flor.\nMuy poco nos separa ya\nde ese hogar mejor.",
+      "rawTimestamp": "01:39:00",
+      "startMs": 99000,
+      "endMs": 128000,
+      "durationMs": 29000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Vamos a la tierra de Emanuel,",
+        "la trompeta ya nos llama a Sion.",
+        "Reinaremos siempre allí con él",
+        "y nunca habrá separación."
+      ],
+      "text": "Vamos a la tierra de Emanuel,\nla trompeta ya nos llama a Sion.\nReinaremos siempre allí con él\ny nunca habrá separación.",
+      "rawTimestamp": "02:08:00",
+      "startMs": 128000,
+      "endMs": 155000,
+      "durationMs": 27000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "iQué! ¿Nunca más adiós?",
+        "No, inunca más adiós!",
+        "iQué! ¿Nunca más adiós?",
+        "No, inunca más adiós!"
+      ],
+      "text": "iQué! ¿Nunca más adiós?\nNo, inunca más adiós!\niQué! ¿Nunca más adiós?\nNo, inunca más adiós!",
+      "rawTimestamp": "02:35:00",
+      "startMs": 155000,
+      "endMs": 170000,
+      "durationMs": 15000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Reinaremos siempre allí",
+        "con él",
+        "y nunca habrá separación."
+      ],
+      "text": "Reinaremos siempre allí\ncon él\ny nunca habrá separación.",
+      "rawTimestamp": "02:50:00",
+      "startMs": 170000,
+      "endMs": 184000,
+      "durationMs": 14000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 9",
+      "lines": [
+        "Si pudiésemos cual Moisés mirar",
+        "la hermosa tierra más allá,",
+        "los placeres que este mundo da",
+        "no nos encantarían más."
+      ],
+      "text": "Si pudiésemos cual Moisés mirar\nla hermosa tierra más allá,\nlos placeres que este mundo da\nno nos encantarían más.",
+      "rawTimestamp": "03:04:00",
+      "startMs": 184000,
+      "endMs": 214000,
+      "durationMs": 30000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 10",
+      "lines": [
+        "Vamos a la tierra de Emanuel,",
+        "la trompeta ya nos llama a Sion.",
+        "Reinaremos siempre allí con él",
+        "y nunca habrá separación."
+      ],
+      "text": "Vamos a la tierra de Emanuel,\nla trompeta ya nos llama a Sion.\nReinaremos siempre allí con él\ny nunca habrá separación.",
+      "rawTimestamp": "03:34:00",
+      "startMs": 214000,
+      "endMs": 241000,
+      "durationMs": 27000
+    },
+    {
+      "index": 12,
+      "kind": "stanza",
+      "label": "Estrofa 11",
+      "lines": [
+        "iQué! ¿Nunca más adiós?",
+        "No, inunca más adiós!",
+        "iQué! ¿Nunca más adiós?",
+        "No, inunca más adiós!"
+      ],
+      "text": "iQué! ¿Nunca más adiós?\nNo, inunca más adiós!\niQué! ¿Nunca más adiós?\nNo, inunca más adiós!",
+      "rawTimestamp": "04:01:00",
+      "startMs": 241000,
+      "endMs": 255000,
+      "durationMs": 14000
+    },
+    {
+      "index": 13,
+      "kind": "stanza",
+      "label": "Estrofa 12",
+      "lines": [
+        "Reinaremos siempre allí",
+        "con él",
+        "y nunca habrá separación."
+      ],
+      "text": "Reinaremos siempre allí\ncon él\ny nunca habrá separación.",
+      "rawTimestamp": "04:15:00",
+      "startMs": 255000,
+      "endMs": 275905,
+      "durationMs": 20905
+    }
+  ]
+}

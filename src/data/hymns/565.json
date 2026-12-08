@@ -1,0 +1,185 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 565,
+  "paddedNumber": "565",
+  "title": "¡Ve, ve oh Sion!",
+  "bibleReference": "Isaías 52:7",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "565 - Ve, ve oh Sion.mp3",
+      "durationMs": 280529
+    },
+    "instrumental": {
+      "file": "565 - Ve, ve oh Sion.mp3",
+      "durationMs": 281078
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¡Ve, ve oh Sion!"
+      ],
+      "text": "¡Ve, ve oh Sion!",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 43000,
+      "durationMs": 43000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "iVe, ve oh Sion!, tu gran destino",
+        "cumple;",
+        "que Dios es luz al mundo proclamad;"
+      ],
+      "text": "iVe, ve oh Sion!, tu gran destino\ncumple;\nque Dios es luz al mundo proclamad;",
+      "rawTimestamp": "00:43:00",
+      "startMs": 43000,
+      "endMs": 63000,
+      "durationMs": 20000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "que el Hacedor de las naciones",
+        "quiere",
+        "que nadie muera en densa",
+        "oscuridad."
+      ],
+      "text": "que el Hacedor de las naciones\nquiere\nque nadie muera en densa\noscuridad.",
+      "rawTimestamp": "01:03:00",
+      "startMs": 63000,
+      "endMs": 81000,
+      "durationMs": 18000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Alegres nuevas al mundo dad,",
+        "nuevas de redención, de amor y",
+        "libertad."
+      ],
+      "text": "Alegres nuevas al mundo dad,\nnuevas de redención, de amor y\nlibertad.",
+      "rawTimestamp": "01:21:00",
+      "startMs": 81000,
+      "endMs": 100000,
+      "durationMs": 19000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Ve cuántos mi les yacen todavía",
+        "en las oscuras cárceles del mal;",
+        "no saben que de Cristo la agonía",
+        "fue para darles vida celestial."
+      ],
+      "text": "Ve cuántos mi les yacen todavía\nen las oscuras cárceles del mal;\nno saben que de Cristo la agonía\nfue para darles vida celestial.",
+      "rawTimestamp": "01:40:00",
+      "startMs": 100000,
+      "endMs": 139000,
+      "durationMs": 39000
+    },
+    {
+      "index": 6,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Alegres nuevas al mundo dad,",
+        "nuevas de redención, de amor y",
+        "libertad."
+      ],
+      "text": "Alegres nuevas al mundo dad,\nnuevas de redención, de amor y\nlibertad.",
+      "rawTimestamp": "02:19:00",
+      "startMs": 139000,
+      "endMs": 159000,
+      "durationMs": 20000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Es tu deber que salves de la muerte",
+        "las almas por las cuales él murió."
+      ],
+      "text": "Es tu deber que salves de la muerte\nlas almas por las cuales él murió.",
+      "rawTimestamp": "02:39:00",
+      "startMs": 159000,
+      "endMs": 179000,
+      "durationMs": 20000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Sé fiel, si no culpable quieres verte",
+        "de que se pierda lo que Dios",
+        "compró."
+      ],
+      "text": "Sé fiel, si no culpable quieres verte\nde que se pierda lo que Dios\ncompró.",
+      "rawTimestamp": "02:59:00",
+      "startMs": 179000,
+      "endMs": 197000,
+      "durationMs": 18000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Alegres nuevas al mundo dad,",
+        "nuevas de redención, de amor y",
+        "libertad."
+      ],
+      "text": "Alegres nuevas al mundo dad,\nnuevas de redención, de amor y\nlibertad.",
+      "rawTimestamp": "03:17:00",
+      "startMs": 197000,
+      "endMs": 217000,
+      "durationMs": 20000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Tus hijos manda con el gran mensaje;",
+        "con tu caudal impulso a ellos da.",
+        "En oración sustenta, fiel, sus almas,",
+        "que cuanto gastes Cristo pagará."
+      ],
+      "text": "Tus hijos manda con el gran mensaje;\ncon tu caudal impulso a ellos da.\nEn oración sustenta, fiel, sus almas,\nque cuanto gastes Cristo pagará.",
+      "rawTimestamp": "03:37:00",
+      "startMs": 217000,
+      "endMs": 255000,
+      "durationMs": 38000
+    },
+    {
+      "index": 11,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Alegres nuevas al mundo dad,",
+        "nuevas de redención, de amor y",
+        "libertad."
+      ],
+      "text": "Alegres nuevas al mundo dad,\nnuevas de redención, de amor y\nlibertad.",
+      "rawTimestamp": "04:15:00",
+      "startMs": 255000,
+      "endMs": 280529,
+      "durationMs": 25529
+    }
+  ]
+}

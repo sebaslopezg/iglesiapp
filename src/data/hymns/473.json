@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 473,
+  "paddedNumber": "473",
+  "title": "Háblame, y hablaré",
+  "bibleReference": "Romanos 14:7",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "473 - Hablame, y hablare.mp3",
+      "durationMs": 64559
+    },
+    "instrumental": {
+      "file": "473 - Hablame, y hablare.mp3",
+      "durationMs": 83304
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Háblame, y hablaré"
+      ],
+      "text": "Háblame, y hablaré",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Oh, háblame, y hablaré",
+        "cual eco vivo de tu voz.",
+        "Tal como me buscaste tú,",
+        "iré tras quien errante va."
+      ],
+      "text": "Oh, háblame, y hablaré\ncual eco vivo de tu voz.\nTal como me buscaste tú,\niré tras quien errante va.",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 33000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Oh, guíame, y guiaré",
+        "al pie que vacilante va.",
+        "Susténtame, y yo daré",
+        "maná al que hambriento está."
+      ],
+      "text": "Oh, guíame, y guiaré\nal pie que vacilante va.\nSusténtame, y yo daré\nmaná al que hambriento está.",
+      "rawTimestamp": "00:33:00",
+      "startMs": 33000,
+      "endMs": 55000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "Oh, afírmame, y ayudaré",
+        "a estar en pie en Roca fiel.",
+        "Sostenme, y extenderé",
+        "mi mano a quien va a caer."
+      ],
+      "text": "Oh, afírmame, y ayudaré\na estar en pie en Roca fiel.\nSostenme, y extenderé\nmi mano a quien va a caer.",
+      "rawTimestamp": "00:55:00",
+      "startMs": 55000,
+      "endMs": 64559,
+      "durationMs": 9559
+    }
+  ]
+}

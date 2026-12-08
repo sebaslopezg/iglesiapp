@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 326,
+  "paddedNumber": "326",
+  "title": "Un día yo he de faltar",
+  "bibleReference": "1 Corintios 13:12",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "326 - Un dia yo he de faltar.mp3",
+      "durationMs": 188212
+    },
+    "instrumental": {
+      "file": "326 - Un dia yo he de faltar.mp3",
+      "durationMs": 187690
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Un día yo he de faltar"
+      ],
+      "text": "Un día yo he de faltar",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Un día yo he de faltar",
+        "de mi lugar en esta grey;",
+        "mas iOh, qué gozo al despertar",
+        "en el palacio de mi Rey!"
+      ],
+      "text": "Un día yo he de faltar\nde mi lugar en esta grey;\nmas iOh, qué gozo al despertar\nen el palacio de mi Rey!",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 31000,
+      "durationMs": 21000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Y cara a cara le veré,",
+        "y viviré con él allí,",
+        "y para siempre cantaré:",
+        "\"Salvado por su gracia fui\"."
+      ],
+      "text": "Y cara a cara le veré,\ny viviré con él allí,\ny para siempre cantaré:\n\"Salvado por su gracia fui\".",
+      "rawTimestamp": "00:31:00",
+      "startMs": 31000,
+      "endMs": 53000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Un día a mí la muerte atroz",
+        "vendrá, mas cuándo, no lo sé;",
+        "solo esto sé, que con mi Dios",
+        "un sitio yo feliz tendré."
+      ],
+      "text": "Un día a mí la muerte atroz\nvendrá, mas cuándo, no lo sé;\nsolo esto sé, que con mi Dios\nun sitio yo feliz tendré.",
+      "rawTimestamp": "00:53:00",
+      "startMs": 53000,
+      "endMs": 75000,
+      "durationMs": 22000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Y cara a cara le veré,",
+        "y viviré con él allí,",
+        "y para siempre cantaré:",
+        "\"Salvado por su gracia fui\"."
+      ],
+      "text": "Y cara a cara le veré,\ny viviré con él allí,\ny para siempre cantaré:\n\"Salvado por su gracia fui\".",
+      "rawTimestamp": "01:15:00",
+      "startMs": 75000,
+      "endMs": 96000,
+      "durationMs": 21000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Un día yo, tal como el sol,",
+        "mi ocaso y fin tendré también;",
+        "mas cuando venga el Salvador,",
+        "su voz dirá: \"Ven, hijo, ven\"."
+      ],
+      "text": "Un día yo, tal como el sol,\nmi ocaso y fin tendré también;\nmas cuando venga el Salvador,\nsu voz dirá: \"Ven, hijo, ven\".",
+      "rawTimestamp": "01:36:00",
+      "startMs": 96000,
+      "endMs": 118000,
+      "durationMs": 22000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Y cara a cara le veré,",
+        "y viviré con él allí,",
+        "y para siempre cantaré:",
+        "\"Salvado por su gracia fui\"."
+      ],
+      "text": "Y cara a cara le veré,\ny viviré con él allí,\ny para siempre cantaré:\n\"Salvado por su gracia fui\".",
+      "rawTimestamp": "01:58:00",
+      "startMs": 118000,
+      "endMs": 139000,
+      "durationMs": 21000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "El día fausto aguardo yo,",
+        "y sé que pronto llegará;",
+        "vendrá en su gloria mi Señor",
+        "y a su mansión me llevará."
+      ],
+      "text": "El día fausto aguardo yo,\ny sé que pronto llegará;\nvendrá en su gloria mi Señor\ny a su mansión me llevará.",
+      "rawTimestamp": "02:19:00",
+      "startMs": 139000,
+      "endMs": 161000,
+      "durationMs": 22000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Y cara a cara le veré,",
+        "y viviré con él allí,",
+        "y para siempre cantaré:",
+        "\"Salvado por su gracia fui\"."
+      ],
+      "text": "Y cara a cara le veré,\ny viviré con él allí,\ny para siempre cantaré:\n\"Salvado por su gracia fui\".",
+      "rawTimestamp": "02:41:00",
+      "startMs": 161000,
+      "endMs": 188212,
+      "durationMs": 27212
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 459,
+  "paddedNumber": "459",
+  "title": "Háblame más de Cristo",
+  "bibleReference": "Juan 12:21",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "459 - Hablame mas de Cristo.mp3",
+      "durationMs": 164101
+    },
+    "instrumental": {
+      "file": "459 - Hablame mas de Cristo.mp3",
+      "durationMs": 163840
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Háblame más de Cristo"
+      ],
+      "text": "Háblame más de Cristo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 11000,
+      "durationMs": 11000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Quiero escuchar de aquel grande",
+        "amor",
+        "que en el Calvario Dios nos",
+        "mostró;"
+      ],
+      "text": "Quiero escuchar de aquel grande\namor\nque en el Calvario Dios nos\nmostró;",
+      "rawTimestamp": "00:11:00",
+      "startMs": 11000,
+      "endMs": 23000,
+      "durationMs": 12000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "quiero escuchar del buen",
+        "Salvador,",
+        "iháblame más de Cristo!"
+      ],
+      "text": "quiero escuchar del buen\nSalvador,\niháblame más de Cristo!",
+      "rawTimestamp": "00:23:00",
+      "startMs": 23000,
+      "endMs": 35000,
+      "durationMs": 12000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Quiero escuchar la historia fiel",
+        "de mi Jesús, mi Salvador;",
+        "quiero vivir tan solo por él,",
+        "iháblame más de Cristo!"
+      ],
+      "text": "Quiero escuchar la historia fiel\nde mi Jesús, mi Salvador;\nquiero vivir tan solo por él,\niháblame más de Cristo!",
+      "rawTimestamp": "00:35:00",
+      "startMs": 35000,
+      "endMs": 60000,
+      "durationMs": 25000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Cuando me asalte la tentación",
+        "y aviesas redes tienda a mi pie;",
+        "quiero tener en él protección,",
+        "i háblame más de Cristo!"
+      ],
+      "text": "Cuando me asalte la tentación\ny aviesas redes tienda a mi pie;\nquiero tener en él protección,\ni háblame más de Cristo!",
+      "rawTimestamp": "01:00:00",
+      "startMs": 60000,
+      "endMs": 84000,
+      "durationMs": 24000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Quiero escuchar la historia fiel",
+        "de mi Jesús, mi Salvador;",
+        "quiero vivir tan solo por él,",
+        "iháblame más de Cristo!"
+      ],
+      "text": "Quiero escuchar la historia fiel\nde mi Jesús, mi Salvador;\nquiero vivir tan solo por él,\niháblame más de Cristo!",
+      "rawTimestamp": "01:24:00",
+      "startMs": 84000,
+      "endMs": 109000,
+      "durationMs": 25000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Cuando en la lucha falte la fe",
+        "y el alma sienta desfallecer;"
+      ],
+      "text": "Cuando en la lucha falte la fe\ny el alma sienta desfallecer;",
+      "rawTimestamp": "01:49:00",
+      "startMs": 109000,
+      "endMs": 121000,
+      "durationMs": 12000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "quiero saber que ayuda tendré,",
+        "iháblame más de Cristo!"
+      ],
+      "text": "quiero saber que ayuda tendré,\niháblame más de Cristo!",
+      "rawTimestamp": "02:01:00",
+      "startMs": 121000,
+      "endMs": 133000,
+      "durationMs": 12000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Quiero escuchar la historia fiel",
+        "de mi Jesús, mi Salvador;",
+        "quiero vivir tan solo por él,",
+        "iháblame más de Cristo!"
+      ],
+      "text": "Quiero escuchar la historia fiel\nde mi Jesús, mi Salvador;\nquiero vivir tan solo por él,\niháblame más de Cristo!",
+      "rawTimestamp": "02:13:00",
+      "startMs": 133000,
+      "endMs": 164101,
+      "durationMs": 31101
+    }
+  ]
+}

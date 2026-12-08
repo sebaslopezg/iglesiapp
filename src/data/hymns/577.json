@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 577,
+  "paddedNumber": "577",
+  "title": "Yo quiero trabajar",
+  "bibleReference": "Mateo 21:28",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "577 - Yo quiero trabajar.mp3",
+      "durationMs": 149446
+    },
+    "instrumental": {
+      "file": "577 - Yo quiero trabajar.mp3",
+      "durationMs": 149917
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Yo quiero trabajar"
+      ],
+      "text": "Yo quiero trabajar",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Yo quiero trabajar por el Señor,",
+        "creyendo en su Palabra y en su",
+        "amor;"
+      ],
+      "text": "Yo quiero trabajar por el Señor,\ncreyendo en su Palabra y en su\namor;",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 20000,
+      "durationMs": 11000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "quiero, sí, cantar y orar,",
+        "y ocupado siempre estar",
+        "en la viña del Señor."
+      ],
+      "text": "quiero, sí, cantar y orar,\ny ocupado siempre estar\nen la viña del Señor.",
+      "rawTimestamp": "00:20:00",
+      "startMs": 20000,
+      "endMs": 31000,
+      "durationMs": 11000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Trabajar y orar",
+        "en la viña, en la viña del Señor;",
+        "sí, mi anhelo es orar,",
+        "y ocupado siempre estar",
+        "en la viña del Señor."
+      ],
+      "text": "Trabajar y orar\nen la viña, en la viña del Señor;\nsí, mi anhelo es orar,\ny ocupado siempre estar\nen la viña del Señor.",
+      "rawTimestamp": "00:31:00",
+      "startMs": 31000,
+      "endMs": 52000,
+      "durationMs": 21000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Yo quiero cada día trabajar,",
+        "y esclavos del pecado libertar,",
+        "llevarlos a Jesús,",
+        "nuestro guía, nuestra luz,",
+        "en la viña del Señor."
+      ],
+      "text": "Yo quiero cada día trabajar,\ny esclavos del pecado libertar,\nllevarlos a Jesús,\nnuestro guía, nuestra luz,\nen la viña del Señor.",
+      "rawTimestamp": "00:52:00",
+      "startMs": 52000,
+      "endMs": 74000,
+      "durationMs": 22000
+    },
+    {
+      "index": 6,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Trabajar y orar",
+        "en la viña, en la viña del Señor;",
+        "sí, mi anhelo es orar,",
+        "y ocupado siempre estar",
+        "en la viña del Señor."
+      ],
+      "text": "Trabajar y orar\nen la viña, en la viña del Señor;\nsí, mi anhelo es orar,\ny ocupado siempre estar\nen la viña del Señor.",
+      "rawTimestamp": "01:14:00",
+      "startMs": 74000,
+      "endMs": 96000,
+      "durationMs": 22000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Yo quiero ser obrero de valor,",
+        "confiando en el poder del",
+        "Salvador."
+      ],
+      "text": "Yo quiero ser obrero de valor,\nconfiando en el poder del\nSalvador.",
+      "rawTimestamp": "01:36:00",
+      "startMs": 96000,
+      "endMs": 108000,
+      "durationMs": 12000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Quien quiera trabajar",
+        "hallará también lugar",
+        "en la viña del Señor."
+      ],
+      "text": "Quien quiera trabajar\nhallará también lugar\nen la viña del Señor.",
+      "rawTimestamp": "01:48:00",
+      "startMs": 108000,
+      "endMs": 119000,
+      "durationMs": 11000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Trabajar y orar",
+        "en la viña, en la viña del Señor;",
+        "sí, mi anhelo es orar,",
+        "y ocupado siempre estar",
+        "en la viña del Señor."
+      ],
+      "text": "Trabajar y orar\nen la viña, en la viña del Señor;\nsí, mi anhelo es orar,\ny ocupado siempre estar\nen la viña del Señor.",
+      "rawTimestamp": "01:59:00",
+      "startMs": 119000,
+      "endMs": 149446,
+      "durationMs": 30446
+    }
+  ]
+}

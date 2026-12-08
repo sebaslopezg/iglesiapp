@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 550,
+  "paddedNumber": "550",
+  "title": "Día santo del Señor",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "550 - Dia santo del Senor.mp3",
+      "durationMs": 132388
+    },
+    "instrumental": {
+      "file": "550 - Dia santo del Senor.mp3",
+      "durationMs": 131918
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Día santo del Señor"
+      ],
+      "text": "Día santo del Señor",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Día santo del Señor,",
+        "iOh, cuán pronto en pasar!",
+        "Solo vino poco ha;",
+        "ya lo vemos terminar."
+      ],
+      "text": "Día santo del Señor,\niOh, cuán pronto en pasar!\nSolo vino poco ha;\nya lo vemos terminar.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 28000,
+      "durationMs": 20000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Y volando al cielo va,",
+        "fiel testigo allí será;",
+        "y volando al cielo va,",
+        "fiel testigo allí será."
+      ],
+      "text": "Y volando al cielo va,\nfiel testigo allí será;\ny volando al cielo va,\nfiel testigo allí será.",
+      "rawTimestamp": "00:28:00",
+      "startMs": 28000,
+      "endMs": 48000,
+      "durationMs": 20000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "¿Qué informe llevará",
+        "al celeste tribunal?",
+        "¿De maldades hablará?",
+        "¿de cuidado mundanal?"
+      ],
+      "text": "¿Qué informe llevará\nal celeste tribunal?\n¿De maldades hablará?\n¿de cuidado mundanal?",
+      "rawTimestamp": "00:48:00",
+      "startMs": 48000,
+      "endMs": 68000,
+      "durationMs": 20000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "¿O de santa adoración,",
+        "con Jesús en comunión?",
+        "¿O de santa adoración,",
+        "con Jesús en comunión?"
+      ],
+      "text": "¿O de santa adoración,\ncon Jesús en comunión?\n¿O de santa adoración,\ncon Jesús en comunión?",
+      "rawTimestamp": "01:08:00",
+      "startMs": 68000,
+      "endMs": 87000,
+      "durationMs": 19000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "iOh, perdónanos, Señor,",
+        "el mal uso de tu don!",
+        "Los preceptos de tu Ley",
+        "graba en nuestro corazón."
+      ],
+      "text": "iOh, perdónanos, Señor,\nel mal uso de tu don!\nLos preceptos de tu Ley\ngraba en nuestro corazón.",
+      "rawTimestamp": "01:27:00",
+      "startMs": 87000,
+      "endMs": 107000,
+      "durationMs": 20000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Es tu sábado, Señor,",
+        "sello santo de tu amor;",
+        "es tu sábado, Señor,",
+        "sello santo de tu amor."
+      ],
+      "text": "Es tu sábado, Señor,\nsello santo de tu amor;\nes tu sábado, Señor,\nsello santo de tu amor.",
+      "rawTimestamp": "01:47:00",
+      "startMs": 107000,
+      "endMs": 132388,
+      "durationMs": 25388
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 607,
+  "paddedNumber": "607",
+  "title": "Nítido rayo por Cristo",
+  "bibleReference": "Mateo 5:14",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "607 - Nitido rayo por Cristo.mp3",
+      "durationMs": 188996
+    },
+    "instrumental": {
+      "file": "607 - Nitido rayo por Cristo.mp3",
+      "durationMs": 189257
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Nítido rayo por Cristo"
+      ],
+      "text": "Nítido rayo por Cristo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 23000,
+      "durationMs": 23000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Nítido rayo por Cristo,",
+        "yo quiero siempre ser;",
+        "en todo quiero agradarle,",
+        "y hacerlo con placer."
+      ],
+      "text": "Nítido rayo por Cristo,\nyo quiero siempre ser;\nen todo quiero agradarle,\ny hacerlo con placer.",
+      "rawTimestamp": "00:23:00",
+      "startMs": 23000,
+      "endMs": 44000,
+      "durationMs": 21000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Un nítido rayo,",
+        "nítido rayo por Cristo.",
+        "Un nítido rayo,",
+        "nítido rayo seré."
+      ],
+      "text": "Un nítido rayo,\nnítido rayo por Cristo.\nUn nítido rayo,\nnítido rayo seré.",
+      "rawTimestamp": "00:44:00",
+      "startMs": 44000,
+      "endMs": 66000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "A Cristo quiero acercarme",
+        "en mi temprana edad;",
+        "por siempre quiero amarlo",
+        "y hacer su voluntad."
+      ],
+      "text": "A Cristo quiero acercarme\nen mi temprana edad;\npor siempre quiero amarlo\ny hacer su voluntad.",
+      "rawTimestamp": "01:06:00",
+      "startMs": 66000,
+      "endMs": 84000,
+      "durationMs": 18000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Un nítido rayo,",
+        "nítido rayo por Cristo.",
+        "Un nítido rayo,",
+        "nítido rayo seré."
+      ],
+      "text": "Un nítido rayo,\nnítido rayo por Cristo.\nUn nítido rayo,\nnítido rayo seré.",
+      "rawTimestamp": "01:24:00",
+      "startMs": 84000,
+      "endMs": 103000,
+      "durationMs": 19000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Nítido rayo en tinieblas",
+        "deseo siempre ser.",
+        "Almas perdidas a Cristo",
+        "anhelo conducir."
+      ],
+      "text": "Nítido rayo en tinieblas\ndeseo siempre ser.\nAlmas perdidas a Cristo\nanhelo conducir.",
+      "rawTimestamp": "01:43:00",
+      "startMs": 103000,
+      "endMs": 122000,
+      "durationMs": 19000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Un nítido rayo,",
+        "nítido rayo por Cristo.",
+        "Un nítido rayo,",
+        "nítido rayo seré."
+      ],
+      "text": "Un nítido rayo,\nnítido rayo por Cristo.\nUn nítido rayo,\nnítido rayo seré.",
+      "rawTimestamp": "02:02:00",
+      "startMs": 122000,
+      "endMs": 142000,
+      "durationMs": 20000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Una mansión en el cielo",
+        "fue Cristo a preparar;",
+        "y cuando venga a buscarme",
+        "con él iré a morar."
+      ],
+      "text": "Una mansión en el cielo\nfue Cristo a preparar;\ny cuando venga a buscarme\ncon él iré a morar.",
+      "rawTimestamp": "02:22:00",
+      "startMs": 142000,
+      "endMs": 161000,
+      "durationMs": 19000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Un nítido rayo,",
+        "nítido rayo por Cristo.",
+        "Un nítido rayo,",
+        "nítido rayo seré."
+      ],
+      "text": "Un nítido rayo,\nnítido rayo por Cristo.\nUn nítido rayo,\nnítido rayo seré.",
+      "rawTimestamp": "02:41:00",
+      "startMs": 161000,
+      "endMs": 188996,
+      "durationMs": 27996
+    }
+  ]
+}

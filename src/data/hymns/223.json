@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 223,
+  "paddedNumber": "223",
+  "title": "Oí la voz del Salvador",
+  "bibleReference": "1 Juan 7:37",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "223 - Oi la voz del Salvador.mp3",
+      "durationMs": 167027
+    },
+    "instrumental": {
+      "file": "223 - Oi la voz del Salvador.mp3",
+      "durationMs": 167236
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Oí la voz del Salvador"
+      ],
+      "text": "Oí la voz del Salvador",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 11000,
+      "durationMs": 11000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Oí la voz del Salvador",
+        "decir con tierno amor:",
+        "\" iOh, ven a mí, descansarás,",
+        "cargado pecador!\""
+      ],
+      "text": "Oí la voz del Salvador\ndecir con tierno amor:\n\" iOh, ven a mí, descansarás,\ncargado pecador!\"",
+      "rawTimestamp": "00:11:00",
+      "startMs": 11000,
+      "endMs": 36000,
+      "durationMs": 25000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Tal como estaba, a mi Jesús,",
+        "cansado acudí,",
+        "y luego dulce alivio y paz",
+        "por fe de él recibí."
+      ],
+      "text": "Tal como estaba, a mi Jesús,\ncansado acudí,\ny luego dulce alivio y paz\npor fe de él recibí.",
+      "rawTimestamp": "00:36:00",
+      "startMs": 36000,
+      "endMs": 61000,
+      "durationMs": 25000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Oí la voz del Salvador",
+        "decir: \"Venid, bebed;",
+        "yo soy la fuente de salud",
+        "que apaga toda sed\"."
+      ],
+      "text": "Oí la voz del Salvador\ndecir: \"Venid, bebed;\nyo soy la fuente de salud\nque apaga toda sed\".",
+      "rawTimestamp": "01:01:00",
+      "startMs": 61000,
+      "endMs": 88000,
+      "durationMs": 27000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Con sed de Dios, del vivo Dios,",
+        "busqué a Emanuel;",
+        "lo hallé; mi sed él apagó,",
+        "y ahora vivo en él."
+      ],
+      "text": "Con sed de Dios, del vivo Dios,\nbusqué a Emanuel;\nlo hallé; mi sed él apagó,\ny ahora vivo en él.",
+      "rawTimestamp": "01:28:00",
+      "startMs": 88000,
+      "endMs": 112000,
+      "durationMs": 24000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "Oí su dulce voz decir:",
+        "\"Del mundo soy la luz;",
+        "miradme a mí y salvos sed;",
+        "hay vida en mi cruz\"."
+      ],
+      "text": "Oí su dulce voz decir:\n\"Del mundo soy la luz;\nmiradme a mí y salvos sed;\nhay vida en mi cruz\".",
+      "rawTimestamp": "01:52:00",
+      "startMs": 112000,
+      "endMs": 139000,
+      "durationMs": 27000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "Mirando a Cristo, por la fe,",
+        "mi norte y sol hallé;",
+        "y en esa luz de vida, en él",
+        "por siempre viviré."
+      ],
+      "text": "Mirando a Cristo, por la fe,\nmi norte y sol hallé;\ny en esa luz de vida, en él\npor siempre viviré.",
+      "rawTimestamp": "02:19:00",
+      "startMs": 139000,
+      "endMs": 167027,
+      "durationMs": 28027
+    }
+  ]
+}

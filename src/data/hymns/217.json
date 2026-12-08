@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 217,
+  "paddedNumber": "217",
+  "title": "Bienvenida da Jesús",
+  "bibleReference": null,
+  "syncStatus": "repaired_from_mp3_tag",
+  "audio": {
+    "sung": {
+      "file": "217 - Bienvenida da Jesus.mp3",
+      "durationMs": 164310
+    },
+    "instrumental": {
+      "file": "217 - Bienvenida da Jesus.mp3",
+      "durationMs": 163944
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Bienvenida da Jesús"
+      ],
+      "text": "Bienvenida da Jesús",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 21000,
+      "durationMs": 21000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Bienvenida da Jesús",
+        "en los brazos de su amor",
+        "al que en busca de la luz",
+        "vague ciego y con temor."
+      ],
+      "text": "Bienvenida da Jesús\nen los brazos de su amor\nal que en busca de la luz\nvague ciego y con temor.",
+      "rawTimestamp": "00:21:00",
+      "startMs": 21000,
+      "endMs": 38000,
+      "durationMs": 17000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Volveremos a cantar:",
+        "\"Él recibe al pecador\".",
+        "Claro hacedlo resonar:",
+        "\"Él recibe al pecador\"."
+      ],
+      "text": "Volveremos a cantar:\n\"Él recibe al pecador\".\nClaro hacedlo resonar:\n\"Él recibe al pecador\".",
+      "rawTimestamp": "00:38:00",
+      "startMs": 38000,
+      "endMs": 63000,
+      "durationMs": 25000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "A sus pies descansarás;",
+        "ejercita en él tu fe;",
+        "de tus males sanarás;",
+        "a Jesús, tu amigo, ve."
+      ],
+      "text": "A sus pies descansarás;\nejercita en él tu fe;\nde tus males sanarás;\na Jesús, tu amigo, ve.",
+      "rawTimestamp": "01:03:00",
+      "startMs": 63000,
+      "endMs": 81000,
+      "durationMs": 18000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Volveremos a cantar:",
+        "\"Él recibe al pecador\".",
+        "Claro hacedlo resonar:",
+        "\"Él recibe al pecador\"."
+      ],
+      "text": "Volveremos a cantar:\n\"Él recibe al pecador\".\nClaro hacedlo resonar:\n\"Él recibe al pecador\".",
+      "rawTimestamp": "01:21:00",
+      "startMs": 81000,
+      "endMs": 105000,
+      "durationMs": 24000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Recibirte prometió,",
+        "date prisa en acudir;",
+        "necesitas como yo",
+        "vida que él te hará vivir."
+      ],
+      "text": "Recibirte prometió,\ndate prisa en acudir;\nnecesitas como yo\nvida que él te hará vivir.",
+      "rawTimestamp": "01:45:00",
+      "startMs": 105000,
+      "endMs": 124000,
+      "durationMs": 19000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Volveremos a cantar:",
+        "\"Él recibe al pecador\".",
+        "Claro hacedlo resonar:",
+        "\"Él recibe al pecador\"."
+      ],
+      "text": "Volveremos a cantar:\n\"Él recibe al pecador\".\nClaro hacedlo resonar:\n\"Él recibe al pecador\".",
+      "rawTimestamp": "02:04:00",
+      "startMs": 124000,
+      "endMs": 164310,
+      "durationMs": 40310
+    }
+  ]
+}

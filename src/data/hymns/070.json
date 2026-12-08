@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 70,
+  "paddedNumber": "070",
+  "title": "¡Nuestro Dios reina!",
+  "bibleReference": "Isaías 527",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "070 - Nuestro Dios reina.mp3",
+      "durationMs": 74579
+    },
+    "instrumental": {
+      "file": "070 - Nuestro Dios reina.mp3",
+      "durationMs": 74318
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¡Nuestro Dios reina!"
+      ],
+      "text": "¡Nuestro Dios reina!",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 15000,
+      "durationMs": 15000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Cuán bellos son los pies del que",
+        "anuncia",
+        "las nuevas de salvación;",
+        "que trae paz y un mensaje",
+        "animador:"
+      ],
+      "text": "Cuán bellos son los pies del que\nanuncia\nlas nuevas de salvación;\nque trae paz y un mensaje\nanimador:",
+      "rawTimestamp": "00:15:00",
+      "startMs": 15000,
+      "endMs": 42000,
+      "durationMs": 27000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "iNuestro Dios reina hoy!",
+        "iNuestro Dios reina hoy!",
+        "iNuestro Dios reina hoy!"
+      ],
+      "text": "iNuestro Dios reina hoy!\niNuestro Dios reina hoy!\niNuestro Dios reina hoy!",
+      "rawTimestamp": "00:42:00",
+      "startMs": 42000,
+      "endMs": 74579,
+      "durationMs": 32579
+    }
+  ]
+}

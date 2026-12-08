@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 215,
+  "paddedNumber": "215",
+  "title": "Con voz benigna te llama Jesús",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "215 - Con voz benigna te llama Jesus.mp3",
+      "durationMs": 123036
+    },
+    "instrumental": {
+      "file": "215 - Con voz benigna te llama Jesus.mp3",
+      "durationMs": 122880
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Con voz benigna te llama Jesús"
+      ],
+      "text": "Con voz benigna te llama Jesús",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Con voz benigna te llama Jesús:",
+        "invitación de puro amor.",
+        "¿Por qué le dejas en vano llamar?",
+        "¿Sordo serás, pecador?"
+      ],
+      "text": "Con voz benigna te llama Jesús:\ninvitación de puro amor.\n¿Por qué le dejas en vano llamar?\n¿Sordo serás, pecador?",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 26000,
+      "durationMs": 18000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Llámate hoy, llámate hoy,",
+        "hoy ven a Cristo y dile:",
+        "\"Mi alma te doy\"."
+      ],
+      "text": "Llámate hoy, llámate hoy,\nhoy ven a Cristo y dile:\n\"Mi alma te doy\".",
+      "rawTimestamp": "00:26:00",
+      "startMs": 26000,
+      "endMs": 45000,
+      "durationMs": 19000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "A los cansados invita Jesús;",
+        "él ve su afán, siente el dolor.",
+        "Tráele tu carga; te la quitará,",
+        "te sostendrá tu Señor."
+      ],
+      "text": "A los cansados invita Jesús;\nél ve su afán, siente el dolor.\nTráele tu carga; te la quitará,\nte sostendrá tu Señor.",
+      "rawTimestamp": "00:45:00",
+      "startMs": 45000,
+      "endMs": 63000,
+      "durationMs": 18000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Llámate hoy, llámate hoy,",
+        "hoy ven a Cristo y dile:",
+        "\"Mi alma te doy\"."
+      ],
+      "text": "Llámate hoy, llámate hoy,\nhoy ven a Cristo y dile:\n\"Mi alma te doy\".",
+      "rawTimestamp": "01:03:00",
+      "startMs": 63000,
+      "endMs": 82000,
+      "durationMs": 19000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "Siempre aguardándote",
+        "mira Jesús.",
+        "iTanto esperar, con tanto amor!"
+      ],
+      "text": "Siempre aguardándote\nmira Jesús.\niTanto esperar, con tanto amor!",
+      "rawTimestamp": "01:22:00",
+      "startMs": 82000,
+      "endMs": 92000,
+      "durationMs": 10000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "iVen, oh cargado, trayendo a sus",
+        "pies",
+        "tu tentación, tu dolor!"
+      ],
+      "text": "iVen, oh cargado, trayendo a sus\npies\ntu tentación, tu dolor!",
+      "rawTimestamp": "01:32:00",
+      "startMs": 92000,
+      "endMs": 100000,
+      "durationMs": 8000
+    },
+    {
+      "index": 8,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Llámate hoy, llámate hoy,",
+        "hoy ven a Cristo y dile:",
+        "\"Mi alma te doy\"."
+      ],
+      "text": "Llámate hoy, llámate hoy,\nhoy ven a Cristo y dile:\n\"Mi alma te doy\".",
+      "rawTimestamp": "01:40:00",
+      "startMs": 100000,
+      "endMs": 123036,
+      "durationMs": 23036
+    }
+  ]
+}

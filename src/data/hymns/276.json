@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 276,
+  "paddedNumber": "276",
+  "title": "Con nuestras mentes",
+  "bibleReference": "1 Corintios 6:19, 20",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "276 - Con nuestras mentes.mp3",
+      "durationMs": 152999
+    },
+    "instrumental": {
+      "file": "276 - Con nuestras mentes.mp3",
+      "durationMs": 152895
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Con nuestras mentes"
+      ],
+      "text": "Con nuestras mentes",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 5000,
+      "durationMs": 5000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Con nuestras mentes, oh Señor,",
+        "queremos dar loor.",
+        "Ven, Santo Espíritu de amor,",
+        "verdad impártenos."
+      ],
+      "text": "Con nuestras mentes, oh Señor,\nqueremos dar loor.\nVen, Santo Espíritu de amor,\nverdad impártenos.",
+      "rawTimestamp": "00:05:00",
+      "startMs": 5000,
+      "endMs": 29000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Que al buscar tu voluntad,",
+        "que en tu Palabra está,",
+        "podamos escuchar, oh Dios,",
+        "Tu clara y dulce voz."
+      ],
+      "text": "Que al buscar tu voluntad,\nque en tu Palabra está,\npodamos escuchar, oh Dios,\nTu clara y dulce voz.",
+      "rawTimestamp": "00:29:00",
+      "startMs": 29000,
+      "endMs": 53000,
+      "durationMs": 24000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Con nuestros cuerpos, oh Señor,",
+        "queremos dar loor.",
+        "Un templo somos para ti,",
+        "do siempre anhelas vivir."
+      ],
+      "text": "Con nuestros cuerpos, oh Señor,\nqueremos dar loor.\nUn templo somos para ti,\ndo siempre anhelas vivir.",
+      "rawTimestamp": "00:53:00",
+      "startMs": 53000,
+      "endMs": 76000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Nos entregamos ante aquel",
+        "que en una cruz murió.",
+        "Nos consagramos a servir",
+        "a nuestro Creador."
+      ],
+      "text": "Nos entregamos ante aquel\nque en una cruz murió.\nNos consagramos a servir\na nuestro Creador.",
+      "rawTimestamp": "01:16:00",
+      "startMs": 76000,
+      "endMs": 100000,
+      "durationMs": 24000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Con nuestro corazón, Señor,",
+        "queremos dar loor.",
+        "Mantennos puros para ver",
+        "tus sendas por la fe."
+      ],
+      "text": "Con nuestro corazón, Señor,\nqueremos dar loor.\nMantennos puros para ver\ntus sendas por la fe.",
+      "rawTimestamp": "01:40:00",
+      "startMs": 100000,
+      "endMs": 124000,
+      "durationMs": 24000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Nos inclinamos ante ti,",
+        "te damos nuestro ser.",
+        "Con mente, cuerpo y corazón",
+        "queremos obedecer."
+      ],
+      "text": "Nos inclinamos ante ti,\nte damos nuestro ser.\nCon mente, cuerpo y corazón\nqueremos obedecer.",
+      "rawTimestamp": "02:04:00",
+      "startMs": 124000,
+      "endMs": 152999,
+      "durationMs": 28999
+    }
+  ]
+}

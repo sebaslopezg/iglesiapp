@@ -1,0 +1,219 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 50,
+  "paddedNumber": "050",
+  "title": "Baja el sol",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "050 - Baja el sol.mp3",
+      "durationMs": 193619
+    },
+    "instrumental": {
+      "file": "050 - Baja el sol.mp3",
+      "durationMs": 193620
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Baja el sol"
+      ],
+      "text": "Baja el sol",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Baja el sol tras las montañas,",
+        "y la tarde ya llegó;",
+        "calma y quieta cae la noche;",
+        "otro día terminó;"
+      ],
+      "text": "Baja el sol tras las montañas,\ny la tarde ya llegó;\ncalma y quieta cae la noche;\notro día terminó;",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 27000,
+      "durationMs": 18000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "ya se fue con sus problemas,",
+        "viene otro anochecer;",
+        "más cercano está el día",
+        "cuando a Cristo he de ver."
+      ],
+      "text": "ya se fue con sus problemas,\nviene otro anochecer;\nmás cercano está el día\ncuando a Cristo he de ver.",
+      "rawTimestamp": "00:27:00",
+      "startMs": 27000,
+      "endMs": 45000,
+      "durationMs": 18000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Más cerca estoy,",
+        "más cerca estoy de mi hogar,",
+        "mi hogar celestial;"
+      ],
+      "text": "Más cerca estoy,\nmás cerca estoy de mi hogar,\nmi hogar celestial;",
+      "rawTimestamp": "00:45:00",
+      "startMs": 45000,
+      "endMs": 56000,
+      "durationMs": 11000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "más cerca del Edén",
+        "adonde pronto iré,",
+        "donde el gozo es eternal."
+      ],
+      "text": "más cerca del Edén\nadonde pronto iré,\ndonde el gozo es eternal.",
+      "rawTimestamp": "00:56:00",
+      "startMs": 56000,
+      "endMs": 68000,
+      "durationMs": 12000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Muy cansado el peregrino",
+        "ve el fin del día llegar,",
+        "porque del trabajo arduo",
+        "otra vez va a descansar."
+      ],
+      "text": "Muy cansado el peregrino\nve el fin del día llegar,\nporque del trabajo arduo\notra vez va a descansar.",
+      "rawTimestamp": "01:08:00",
+      "startMs": 68000,
+      "endMs": 87000,
+      "durationMs": 19000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Tal la vida en este mundo,",
+        "que me toca afrontar,",
+        "y las sombras de la noche",
+        "sé que pronto he de probar."
+      ],
+      "text": "Tal la vida en este mundo,\nque me toca afrontar,\ny las sombras de la noche\nsé que pronto he de probar.",
+      "rawTimestamp": "01:27:00",
+      "startMs": 87000,
+      "endMs": 104000,
+      "durationMs": 17000
+    },
+    {
+      "index": 8,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Más cerca estoy,",
+        "más cerca estoy de mi hogar,",
+        "mi hogar celestial;"
+      ],
+      "text": "Más cerca estoy,\nmás cerca estoy de mi hogar,\nmi hogar celestial;",
+      "rawTimestamp": "01:44:00",
+      "startMs": 104000,
+      "endMs": 115000,
+      "durationMs": 11000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "más cerca del Edén",
+        "adonde pronto iré,",
+        "donde el gozo es eternal."
+      ],
+      "text": "más cerca del Edén\nadonde pronto iré,\ndonde el gozo es eternal.",
+      "rawTimestamp": "01:55:00",
+      "startMs": 115000,
+      "endMs": 128000,
+      "durationMs": 13000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Otro día en el viaje",
+        "a mi hogar, el celestial;",
+        "ya más cerca está el río",
+        "claro como el cristal;"
+      ],
+      "text": "Otro día en el viaje\na mi hogar, el celestial;\nya más cerca está el río\nclaro como el cristal;",
+      "rawTimestamp": "02:08:00",
+      "startMs": 128000,
+      "endMs": 146000,
+      "durationMs": 18000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "ya el cielo se aclara,",
+        "puedo ver su áurea luz;",
+        "cada día más me acerco",
+        "a la patria de Jesús."
+      ],
+      "text": "ya el cielo se aclara,\npuedo ver su áurea luz;\ncada día más me acerco\na la patria de Jesús.",
+      "rawTimestamp": "02:26:00",
+      "startMs": 146000,
+      "endMs": 163000,
+      "durationMs": 17000
+    },
+    {
+      "index": 12,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Más cerca estoy,",
+        "más cerca estoy de mi hogar,",
+        "mi hogar celestial;"
+      ],
+      "text": "Más cerca estoy,\nmás cerca estoy de mi hogar,\nmi hogar celestial;",
+      "rawTimestamp": "02:43:00",
+      "startMs": 163000,
+      "endMs": 175000,
+      "durationMs": 12000
+    },
+    {
+      "index": 13,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "más cerca del Edén",
+        "adonde pronto iré,",
+        "donde el gozo es eternal."
+      ],
+      "text": "más cerca del Edén\nadonde pronto iré,\ndonde el gozo es eternal.",
+      "rawTimestamp": "02:55:00",
+      "startMs": 175000,
+      "endMs": 193619,
+      "durationMs": 18619
+    }
+  ]
+}

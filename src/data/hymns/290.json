@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 290,
+  "paddedNumber": "290",
+  "title": "Fuente de la vida eterna",
+  "bibleReference": "Juan 4:14",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "290 - Fuente de la vida eterna.mp3",
+      "durationMs": 145423
+    },
+    "instrumental": {
+      "file": "290 - Fuente de la vida eterna.mp3",
+      "durationMs": 145424
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Fuente de la vida eterna"
+      ],
+      "text": "Fuente de la vida eterna",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Fuente de la vida eterna",
+        "y de toda bendición,",
+        "ensalzar tu gracia tierna",
+        "debe todo corazón."
+      ],
+      "text": "Fuente de la vida eterna\ny de toda bendición,\nensalzar tu gracia tierna\ndebe todo corazón.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 32000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Tu piedad inagotable",
+        "se deleita en perdonar;",
+        "solo tú eres adorable;",
+        "gloria a ti debemos dar-"
+      ],
+      "text": "Tu piedad inagotable\nse deleita en perdonar;\nsolo tú eres adorable;\ngloria a ti debemos dar-",
+      "rawTimestamp": "00:32:00",
+      "startMs": 32000,
+      "endMs": 53000,
+      "durationMs": 21000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "De los cánticos celestes",
+        "te quisiéramos cantar,",
+        "entonados por las huestes",
+        "que viniste a rescatar."
+      ],
+      "text": "De los cánticos celestes\nte quisiéramos cantar,\nentonados por las huestes\nque viniste a rescatar.",
+      "rawTimestamp": "00:53:00",
+      "startMs": 53000,
+      "endMs": 75000,
+      "durationMs": 22000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "De los cielos descendiste",
+        "porque nos tuviste amor;",
+        "tierno te compadeciste",
+        "y nos diste tu favor."
+      ],
+      "text": "De los cielos descendiste\nporque nos tuviste amor;\ntierno te compadeciste\ny nos diste tu favor.",
+      "rawTimestamp": "01:15:00",
+      "startMs": 75000,
+      "endMs": 96000,
+      "durationMs": 21000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Toma nuestros corazones,",
+        "llénalos de tu verdad,",
+        "de tu Espíritu los dones,",
+        "y de toda santidad."
+      ],
+      "text": "Toma nuestros corazones,\nllénalos de tu verdad,\nde tu Espíritu los dones,\ny de toda santidad.",
+      "rawTimestamp": "01:36:00",
+      "startMs": 96000,
+      "endMs": 118000,
+      "durationMs": 22000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Guíanos en la obediencia,",
+        "humildad, amor y fe;",
+        "nos ampare tu clemencia;",
+        "Salvador, propicio sé."
+      ],
+      "text": "Guíanos en la obediencia,\nhumildad, amor y fe;\nnos ampare tu clemencia;\nSalvador, propicio sé.",
+      "rawTimestamp": "01:58:00",
+      "startMs": 118000,
+      "endMs": 145423,
+      "durationMs": 27423
+    }
+  ]
+}

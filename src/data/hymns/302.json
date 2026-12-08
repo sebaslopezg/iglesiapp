@@ -1,0 +1,225 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 302,
+  "paddedNumber": "302",
+  "title": "Grato es contar la historia",
+  "bibleReference": "Salmo 66:16",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "302 - Grato es contar la historia.mp3",
+      "durationMs": 278517
+    },
+    "instrumental": {
+      "file": "302 - Grato es contar la historia.mp3",
+      "durationMs": 278805
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Grato es contar la historia"
+      ],
+      "text": "Grato es contar la historia",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 25000,
+      "durationMs": 25000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Grato es contar la historia",
+        "de celestial favor,",
+        "de Cristo y de su gloria,",
+        "de Cristo y de su amor."
+      ],
+      "text": "Grato es contar la historia\nde celestial favor,\nde Cristo y de su gloria,\nde Cristo y de su amor.",
+      "rawTimestamp": "00:25:00",
+      "startMs": 25000,
+      "endMs": 46000,
+      "durationMs": 21000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Me agrada referirla,",
+        "pues sé que es la verdad;",
+        "y nada satisface",
+        "cual ella mi ansiedad."
+      ],
+      "text": "Me agrada referirla,\npues sé que es la verdad;\ny nada satisface\ncual ella mi ansiedad.",
+      "rawTimestamp": "00:46:00",
+      "startMs": 46000,
+      "endMs": 66000,
+      "durationMs": 20000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iCuán bella es esta historia!",
+        "Mi tema allá en la gloria",
+        "será ensalzar la historia",
+        "de Cristo y de su amor."
+      ],
+      "text": "iCuán bella es esta historia!\nMi tema allá en la gloria\nserá ensalzar la historia\nde Cristo y de su amor.",
+      "rawTimestamp": "01:06:00",
+      "startMs": 66000,
+      "endMs": 88000,
+      "durationMs": 22000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Grato es contar la historia",
+        "más bella que escuché,",
+        "más áurea, más hermosa",
+        "que cuanto yo soñé."
+      ],
+      "text": "Grato es contar la historia\nmás bella que escuché,\nmás áurea, más hermosa\nque cuanto yo soñé.",
+      "rawTimestamp": "01:28:00",
+      "startMs": 88000,
+      "endMs": 108000,
+      "durationMs": 20000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Contarla siempre anhelo,",
+        "pues hay quien nunca oyó",
+        "que, para redimirle,",
+        "el buen Jesús murió."
+      ],
+      "text": "Contarla siempre anhelo,\npues hay quien nunca oyó\nque, para redimirle,\nel buen Jesús murió.",
+      "rawTimestamp": "01:48:00",
+      "startMs": 108000,
+      "endMs": 129000,
+      "durationMs": 21000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iCuán bella es esta historia!",
+        "Mi tema allá en la gloria",
+        "será ensalzar la historia",
+        "de Cristo y de su amor."
+      ],
+      "text": "iCuán bella es esta historia!\nMi tema allá en la gloria\nserá ensalzar la historia\nde Cristo y de su amor.",
+      "rawTimestamp": "02:09:00",
+      "startMs": 129000,
+      "endMs": 149000,
+      "durationMs": 20000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Grato es contar la historia",
+        "que placentera es",
+        "y es más, al repetirla,",
+        "preciosa cada vez."
+      ],
+      "text": "Grato es contar la historia\nque placentera es\ny es más, al repetirla,\npreciosa cada vez.",
+      "rawTimestamp": "02:29:00",
+      "startMs": 149000,
+      "endMs": 170000,
+      "durationMs": 21000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "La historia, pues, que canto,",
+        "oíd con atención,",
+        "porque es mensaje santo",
+        "de eterna salvación."
+      ],
+      "text": "La historia, pues, que canto,\noíd con atención,\nporque es mensaje santo\nde eterna salvación.",
+      "rawTimestamp": "02:50:00",
+      "startMs": 170000,
+      "endMs": 191000,
+      "durationMs": 21000
+    },
+    {
+      "index": 10,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iCuán bella es esta historia!",
+        "Mi tema allá en la gloria",
+        "será ensalzar la historia",
+        "de Cristo y de su amor."
+      ],
+      "text": "iCuán bella es esta historia!\nMi tema allá en la gloria\nserá ensalzar la historia\nde Cristo y de su amor.",
+      "rawTimestamp": "03:11:00",
+      "startMs": 191000,
+      "endMs": 211000,
+      "durationMs": 20000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Grato es contar la historia",
+        "de todas la mejor,",
+        "que cuanto más se escucha,",
+        "infunde más amor."
+      ],
+      "text": "Grato es contar la historia\nde todas la mejor,\nque cuanto más se escucha,\ninfunde más amor.",
+      "rawTimestamp": "03:31:00",
+      "startMs": 211000,
+      "endMs": 232000,
+      "durationMs": 21000
+    },
+    {
+      "index": 12,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Y cuando allá en la gloria",
+        "entone mi cantar,",
+        "será la misma historia",
+        "que tanto supe amar."
+      ],
+      "text": "Y cuando allá en la gloria\nentone mi cantar,\nserá la misma historia\nque tanto supe amar.",
+      "rawTimestamp": "03:52:00",
+      "startMs": 232000,
+      "endMs": 253000,
+      "durationMs": 21000
+    },
+    {
+      "index": 13,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iCuán bella es esta historia!",
+        "Mi tema allá en la gloria",
+        "será ensalzar la historia",
+        "de Cristo y de su amor."
+      ],
+      "text": "iCuán bella es esta historia!\nMi tema allá en la gloria\nserá ensalzar la historia\nde Cristo y de su amor.",
+      "rawTimestamp": "04:13:00",
+      "startMs": 253000,
+      "endMs": 278517,
+      "durationMs": 25517
+    }
+  ]
+}

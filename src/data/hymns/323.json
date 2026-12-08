@@ -1,0 +1,221 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 323,
+  "paddedNumber": "323",
+  "title": "He de conocerle entonces",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "323 - He de conocerle entonces.mp3",
+      "durationMs": 229407
+    },
+    "instrumental": {
+      "file": "323 - He de conocerle entonces.mp3",
+      "durationMs": 228885
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "He de conocerle entonces"
+      ],
+      "text": "He de conocerle entonces",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 12000,
+      "durationMs": 12000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Cuando aquí los afanes de mi vida",
+        "cesen ya",
+        "y amanezca bella aurora celestial,"
+      ],
+      "text": "Cuando aquí los afanes de mi vida\ncesen ya\ny amanezca bella aurora celestial,",
+      "rawTimestamp": "00:12:00",
+      "startMs": 12000,
+      "endMs": 25000,
+      "durationMs": 13000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "en las playas eternas mi llegada",
+        "esperará",
+        "el Señor con bienvenida paternal."
+      ],
+      "text": "en las playas eternas mi llegada\nesperará\nel Señor con bienvenida paternal.",
+      "rawTimestamp": "00:25:00",
+      "startMs": 25000,
+      "endMs": 38000,
+      "durationMs": 13000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "He de conocerle entonces,",
+        "redimido, a su lado cuando esté;",
+        "por las señas de los clavos",
+        "en sus manos a Jesús conoceré."
+      ],
+      "text": "He de conocerle entonces,\nredimido, a su lado cuando esté;\npor las señas de los clavos\nen sus manos a Jesús conoceré.",
+      "rawTimestamp": "00:38:00",
+      "startMs": 38000,
+      "endMs": 65000,
+      "durationMs": 27000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "iOh!, qué gozo supremo cuando",
+        "pueda ver su faz",
+        "y en eterna vida estar con mi",
+        "Señor;"
+      ],
+      "text": "iOh!, qué gozo supremo cuando\npueda ver su faz\ny en eterna vida estar con mi\nSeñor;",
+      "rawTimestamp": "01:05:00",
+      "startMs": 65000,
+      "endMs": 78000,
+      "durationMs": 13000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "de su lado ya nunca me podrán",
+        "quitar jamás",
+        "los halagos de mi artero",
+        "tentador."
+      ],
+      "text": "de su lado ya nunca me podrán\nquitar jamás\nlos halagos de mi artero\ntentador.",
+      "rawTimestamp": "01:18:00",
+      "startMs": 78000,
+      "endMs": 92000,
+      "durationMs": 14000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "He de conocerle entonces,",
+        "redimido, a su lado cuando esté;",
+        "por las señas de los clavos",
+        "en sus manos a Jesús conoceré."
+      ],
+      "text": "He de conocerle entonces,\nredimido, a su lado cuando esté;\npor las señas de los clavos\nen sus manos a Jesús conoceré.",
+      "rawTimestamp": "01:32:00",
+      "startMs": 92000,
+      "endMs": 118000,
+      "durationMs": 26000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "He de ver a los míos que en la",
+        "tierra ya perdí",
+        "cuando en brazos de la muerte",
+        "los dejé;"
+      ],
+      "text": "He de ver a los míos que en la\ntierra ya perdí\ncuando en brazos de la muerte\nlos dejé;",
+      "rawTimestamp": "01:58:00",
+      "startMs": 118000,
+      "endMs": 131000,
+      "durationMs": 13000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "y aunque de ellos entonces con",
+        "dolor me despedí,",
+        "junto al trono de Jesús los hallaré."
+      ],
+      "text": "y aunque de ellos entonces con\ndolor me despedí,\njunto al trono de Jesús los hallaré.",
+      "rawTimestamp": "02:11:00",
+      "startMs": 131000,
+      "endMs": 144000,
+      "durationMs": 13000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "He de conocerle entonces,",
+        "redimido, a su lado cuando esté;",
+        "por las señas de los clavos",
+        "en sus manos a Jesús conoceré."
+      ],
+      "text": "He de conocerle entonces,\nredimido, a su lado cuando esté;\npor las señas de los clavos\nen sus manos a Jesús conoceré.",
+      "rawTimestamp": "02:24:00",
+      "startMs": 144000,
+      "endMs": 171000,
+      "durationMs": 27000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Al entrar por las puertas,",
+        "en la célica ciudad,",
+        "me uniré con los que allá",
+        "triunfantes van;"
+      ],
+      "text": "Al entrar por las puertas,\nen la célica ciudad,\nme uniré con los que allá\ntriunfantes van;",
+      "rawTimestamp": "02:51:00",
+      "startMs": 171000,
+      "endMs": 184000,
+      "durationMs": 13000
+    },
+    {
+      "index": 12,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "y del himno que alabe de mi Dios",
+        "la majestad,",
+        "los acentos por los siglos sonarán."
+      ],
+      "text": "y del himno que alabe de mi Dios\nla majestad,\nlos acentos por los siglos sonarán.",
+      "rawTimestamp": "03:04:00",
+      "startMs": 184000,
+      "endMs": 197000,
+      "durationMs": 13000
+    },
+    {
+      "index": 13,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "He de conocerle entonces,",
+        "redimido, a su lado cuando esté;",
+        "por las señas de los clavos",
+        "en sus manos a Jesús conoceré."
+      ],
+      "text": "He de conocerle entonces,\nredimido, a su lado cuando esté;\npor las señas de los clavos\nen sus manos a Jesús conoceré.",
+      "rawTimestamp": "03:17:00",
+      "startMs": 197000,
+      "endMs": 229407,
+      "durationMs": 32407
+    }
+  ]
+}

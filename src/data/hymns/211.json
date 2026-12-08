@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 211,
+  "paddedNumber": "211",
+  "title": "Fija tus ojos en Cristo",
+  "bibleReference": "Hebreos 12:2",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "211 - Fija tus ojos en Cristo.mp3",
+      "durationMs": 225306
+    },
+    "instrumental": {
+      "file": "211 - Fija tus ojos en Cristo.mp3",
+      "durationMs": 225567
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Fija tus ojos en Cristo"
+      ],
+      "text": "Fija tus ojos en Cristo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 23000,
+      "durationMs": 23000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Te sientes cansado y turbado,",
+        "sin luz en la oscuridad.",
+        "Contempla por fe al Maestro,",
+        "tendrás vida y libertad."
+      ],
+      "text": "Te sientes cansado y turbado,\nsin luz en la oscuridad.\nContempla por fe al Maestro,\ntendrás vida y libertad.",
+      "rawTimestamp": "00:23:00",
+      "startMs": 23000,
+      "endMs": 56000,
+      "durationMs": 33000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Fija tus ojos en Cristo",
+        "tan lleno de gracia y amor,",
+        "y lo terrenal sin valor será",
+        "a la luz del glorioso Señor."
+      ],
+      "text": "Fija tus ojos en Cristo\ntan lleno de gracia y amor,\ny lo terrenal sin valor será\na la luz del glorioso Señor.",
+      "rawTimestamp": "00:56:00",
+      "startMs": 56000,
+      "endMs": 89000,
+      "durationMs": 33000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "De muerte a vida eterna",
+        "pasé al seguir a Jesús.",
+        "Me libra de todo pecado",
+        "mediante su muerte en la cruz."
+      ],
+      "text": "De muerte a vida eterna\npasé al seguir a Jesús.\nMe libra de todo pecado\nmediante su muerte en la cruz.",
+      "rawTimestamp": "01:29:00",
+      "startMs": 89000,
+      "endMs": 122000,
+      "durationMs": 33000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Fija tus ojos en Cristo",
+        "tan lleno de gracia y amor,",
+        "y lo terrenal sin valor será",
+        "a la luz del glorioso Señor."
+      ],
+      "text": "Fija tus ojos en Cristo\ntan lleno de gracia y amor,\ny lo terrenal sin valor será\na la luz del glorioso Señor.",
+      "rawTimestamp": "02:02:00",
+      "startMs": 122000,
+      "endMs": 155000,
+      "durationMs": 33000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Jamás fallará su promesa;",
+        "con fe hazle tu petición.",
+        "Al mundo perdido anuncia",
+        "las nuevas de la salvación."
+      ],
+      "text": "Jamás fallará su promesa;\ncon fe hazle tu petición.\nAl mundo perdido anuncia\nlas nuevas de la salvación.",
+      "rawTimestamp": "02:35:00",
+      "startMs": 155000,
+      "endMs": 188000,
+      "durationMs": 33000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Fija tus ojos en Cristo",
+        "tan lleno de gracia y amor,",
+        "y lo terrenal sin valor será",
+        "a la luz del glorioso Señor."
+      ],
+      "text": "Fija tus ojos en Cristo\ntan lleno de gracia y amor,\ny lo terrenal sin valor será\na la luz del glorioso Señor.",
+      "rawTimestamp": "03:08:00",
+      "startMs": 188000,
+      "endMs": 225306,
+      "durationMs": 37306
+    }
+  ]
+}

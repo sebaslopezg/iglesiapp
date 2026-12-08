@@ -1,0 +1,113 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 504,
+  "paddedNumber": "504",
+  "title": "Señor de todos",
+  "bibleReference": "Hechos 10:34, 3",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "504 - Senor de todos.mp3",
+      "durationMs": 143960
+    },
+    "instrumental": {
+      "file": "504 - Senor de todos.mp3",
+      "durationMs": 143856
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Señor de todos"
+      ],
+      "text": "Señor de todos",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 11000,
+      "durationMs": 11000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Señor de todos, dame amor",
+        "por gentes de cualquier nación;",
+        "y que en todos pueda ver",
+        "a un hermano en ti, Señor."
+      ],
+      "text": "Señor de todos, dame amor\npor gentes de cualquier nación;\ny que en todos pueda ver\na un hermano en ti, Señor.",
+      "rawTimestamp": "00:11:00",
+      "startMs": 11000,
+      "endMs": 36000,
+      "durationMs": 25000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Derriba el muro divisor",
+        "entre tus hijos, mi Señor;",
+        "que a mi vecino pueda ayudar",
+        "y que nos una tu amor."
+      ],
+      "text": "Derriba el muro divisor\nentre tus hijos, mi Señor;\nque a mi vecino pueda ayudar\ny que nos una tu amor.",
+      "rawTimestamp": "00:36:00",
+      "startMs": 36000,
+      "endMs": 62000,
+      "durationMs": 26000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Perdóname si acaso erré",
+        "con acto vil o insensatez;",
+        "comprenda yo que cada traspié",
+        "te crucifica otra vez."
+      ],
+      "text": "Perdóname si acaso erré\ncon acto vil o insensatez;\ncomprenda yo que cada traspié\nte crucifica otra vez.",
+      "rawTimestamp": "01:02:00",
+      "startMs": 62000,
+      "endMs": 87000,
+      "durationMs": 25000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Hazme valiente para hablar",
+        "y defender del opresor;",
+        "y si yo mismo víctima soy,",
+        "ayúdame a perdonar."
+      ],
+      "text": "Hazme valiente para hablar\ny defender del opresor;\ny si yo mismo víctima soy,\nayúdame a perdonar.",
+      "rawTimestamp": "01:27:00",
+      "startMs": 87000,
+      "endMs": 113000,
+      "durationMs": 26000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Lléname con tu pleno amor,",
+        "colme tu Espíritu mi ser.",
+        "Que en cuanto toque con mi labor,",
+        "tu toque el mundo pueda ver."
+      ],
+      "text": "Lléname con tu pleno amor,\ncolme tu Espíritu mi ser.\nQue en cuanto toque con mi labor,\ntu toque el mundo pueda ver.",
+      "rawTimestamp": "01:53:00",
+      "startMs": 113000,
+      "endMs": 143960,
+      "durationMs": 30960
+    }
+  ]
+}

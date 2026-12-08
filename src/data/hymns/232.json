@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 232,
+  "paddedNumber": "232",
+  "title": "Entrégate en oración",
+  "bibleReference": "Filipenses 4:6",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "232 - Entregate en oracion.mp3",
+      "durationMs": 49293
+    },
+    "instrumental": {
+      "file": "232 - Entregate en oracion.mp3",
+      "durationMs": 49293
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Entrégate en oración"
+      ],
+      "text": "Entrégate en oración",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 12000,
+      "durationMs": 12000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Puedes hoy con Cristo a solas",
+        "conversar,",
+        "él te espera con sincero amor;"
+      ],
+      "text": "Puedes hoy con Cristo a solas\nconversar,\nél te espera con sincero amor;",
+      "rawTimestamp": "00:12:00",
+      "startMs": 12000,
+      "endMs": 26000,
+      "durationMs": 14000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "todas tus lágrimas puede",
+        "consolar.",
+        "Entrégate en oración."
+      ],
+      "text": "todas tus lágrimas puede\nconsolar.\nEntrégate en oración.",
+      "rawTimestamp": "00:26:00",
+      "startMs": 26000,
+      "endMs": 49293,
+      "durationMs": 23293
+    }
+  ]
+}

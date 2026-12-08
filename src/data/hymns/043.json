@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 43,
+  "paddedNumber": "043",
+  "title": "Agua de vida",
+  "bibleReference": "Apocalipsis 21:6",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "043 - Agua de vida.mp3",
+      "durationMs": 67605
+    },
+    "instrumental": {
+      "file": "043 - Agua de vida.mp3",
+      "durationMs": 88033
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Agua de vida"
+      ],
+      "text": "Agua de vida",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Agua de vida aquí encontré,",
+        "fuente de eterna salvación;",
+        "agua que siempre me saciará,",
+        "pues Jesús me renovará."
+      ],
+      "text": "Agua de vida aquí encontré,\nfuente de eterna salvación;\nagua que siempre me saciará,\npues Jesús me renovará.",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 32000,
+      "durationMs": 23000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Luego de tributar con fe",
+        "culto de gloria al Creador,",
+        "reconsagramos el corazón",
+        "al Señor que nos redimió. Amén."
+      ],
+      "text": "Luego de tributar con fe\nculto de gloria al Creador,\nreconsagramos el corazón\nal Señor que nos redimió. Amén.",
+      "rawTimestamp": "00:32:00",
+      "startMs": 32000,
+      "endMs": 67605,
+      "durationMs": 35605
+    }
+  ]
+}

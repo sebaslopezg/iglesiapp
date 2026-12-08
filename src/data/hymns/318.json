@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 318,
+  "paddedNumber": "318",
+  "title": "En la mansión de mi Señor",
+  "bibleReference": "Apocalipsis 21:4",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "318 - En la mansion de mi Senor.mp3",
+      "durationMs": 184607
+    },
+    "instrumental": {
+      "file": "318 - En la mansion de mi Senor.mp3",
+      "durationMs": 184607
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "En la mansión de mi Señor"
+      ],
+      "text": "En la mansión de mi Señor",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "En la mansión de mi Señor",
+        "no habrá ya más tribulación,",
+        "no habrá pesar, ningún dolor,",
+        "que me quebrante el corazón."
+      ],
+      "text": "En la mansión de mi Señor\nno habrá ya más tribulación,\nno habrá pesar, ningún dolor,\nque me quebrante el corazón.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 31000,
+      "durationMs": 21000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Allá no habrá tribulación,",
+        "ningún pesar, ningún dolor;",
+        "y entonaré feliz canción",
+        "de alabanza al Señor."
+      ],
+      "text": "Allá no habrá tribulación,\nningún pesar, ningún dolor;\ny entonaré feliz canción\nde alabanza al Señor.",
+      "rawTimestamp": "00:31:00",
+      "startMs": 31000,
+      "endMs": 53000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Resulta triste estar aquí",
+        "muy lejos de mi Redentor,",
+        "mas morarán con él allí",
+        "los redimidos por su amor."
+      ],
+      "text": "Resulta triste estar aquí\nmuy lejos de mi Redentor,\nmas morarán con él allí\nlos redimidos por su amor.",
+      "rawTimestamp": "00:53:00",
+      "startMs": 53000,
+      "endMs": 74000,
+      "durationMs": 21000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Allá no habrá tribulación,",
+        "ningún pesar, ningún dolor;",
+        "y entonaré feliz canción",
+        "de alabanza al Señor."
+      ],
+      "text": "Allá no habrá tribulación,\nningún pesar, ningún dolor;\ny entonaré feliz canción\nde alabanza al Señor.",
+      "rawTimestamp": "01:14:00",
+      "startMs": 74000,
+      "endMs": 95000,
+      "durationMs": 21000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Perfecto amor encontraré",
+        "en la mansión do Cristo está;",
+        "perfecta calma allí tendré,",
+        "y mi alma al fin descansará."
+      ],
+      "text": "Perfecto amor encontraré\nen la mansión do Cristo está;\nperfecta calma allí tendré,\ny mi alma al fin descansará.",
+      "rawTimestamp": "01:35:00",
+      "startMs": 95000,
+      "endMs": 116000,
+      "durationMs": 21000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Allá no habrá tribulación,",
+        "ningún pesar, ningún dolor;",
+        "y entonaré feliz canción",
+        "de alabanza al Señor."
+      ],
+      "text": "Allá no habrá tribulación,\nningún pesar, ningún dolor;\ny entonaré feliz canción\nde alabanza al Señor.",
+      "rawTimestamp": "01:56:00",
+      "startMs": 116000,
+      "endMs": 137000,
+      "durationMs": 21000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "En su presencia gozaré",
+        "su inmenso amor, su gran bondad;",
+        "feliz con Cristo reinaré",
+        "por toda la eternidad."
+      ],
+      "text": "En su presencia gozaré\nsu inmenso amor, su gran bondad;\nfeliz con Cristo reinaré\npor toda la eternidad.",
+      "rawTimestamp": "02:17:00",
+      "startMs": 137000,
+      "endMs": 158000,
+      "durationMs": 21000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Allá no habrá tribulación,",
+        "ningún pesar, ningún dolor;",
+        "y entonaré feliz canción",
+        "de alabanza al Señor."
+      ],
+      "text": "Allá no habrá tribulación,\nningún pesar, ningún dolor;\ny entonaré feliz canción\nde alabanza al Señor.",
+      "rawTimestamp": "02:38:00",
+      "startMs": 158000,
+      "endMs": 184607,
+      "durationMs": 26607
+    }
+  ]
+}

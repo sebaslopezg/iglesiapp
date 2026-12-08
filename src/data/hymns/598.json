@@ -1,0 +1,123 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 598,
+  "paddedNumber": "598",
+  "title": "Cristo, yo te seguiré",
+  "bibleReference": "Lucas 9:57",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "598 - Cristo, yo te seguire.mp3",
+      "durationMs": 104124
+    },
+    "instrumental": {
+      "file": "598 - Cristo, yo te seguire.mp3",
+      "durationMs": 103915
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Cristo, yo te seguiré"
+      ],
+      "text": "Cristo, yo te seguiré",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 13000,
+      "durationMs": 13000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Cristo, yo te seguiré;",
+        "óigote llamándome;",
+        "vengo ati con fe y amor,",
+        "y a tu mansión, Señor."
+      ],
+      "text": "Cristo, yo te seguiré;\nóigote llamándome;\nvengo ati con fe y amor,\ny a tu mansión, Señor.",
+      "rawTimestamp": "00:13:00",
+      "startMs": 13000,
+      "endMs": 28000,
+      "durationMs": 15000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Yo te seguiré, yo te seguiré,",
+        "yo te seguiré, bendito Salvador."
+      ],
+      "text": "Yo te seguiré, yo te seguiré,\nyo te seguiré, bendito Salvador.",
+      "rawTimestamp": "00:28:00",
+      "startMs": 28000,
+      "endMs": 42000,
+      "durationMs": 14000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Mis ojuelos no verán;",
+        "mis piecitos errarán;",
+        "débil me hallo en el vaivén;",
+        "mas tú eres mi sostén."
+      ],
+      "text": "Mis ojuelos no verán;\nmis piecitos errarán;\ndébil me hallo en el vaivén;\nmas tú eres mi sostén.",
+      "rawTimestamp": "00:42:00",
+      "startMs": 42000,
+      "endMs": 56000,
+      "durationMs": 14000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Yo te seguiré, yo te seguiré,",
+        "yo te seguiré, bendito Salvador."
+      ],
+      "text": "Yo te seguiré, yo te seguiré,\nyo te seguiré, bendito Salvador.",
+      "rawTimestamp": "00:56:00",
+      "startMs": 56000,
+      "endMs": 70000,
+      "durationMs": 14000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Cuando solo y triste estoy",
+        "siempre a ti, Jesús, yo voy;",
+        "y jqué gozo es para mí,",
+        "seguirte siempre a ti!"
+      ],
+      "text": "Cuando solo y triste estoy\nsiempre a ti, Jesús, yo voy;\ny jqué gozo es para mí,\nseguirte siempre a ti!",
+      "rawTimestamp": "01:10:00",
+      "startMs": 70000,
+      "endMs": 85000,
+      "durationMs": 15000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Yo te seguiré, yo te seguiré,",
+        "yo te seguiré, bendito Salvador."
+      ],
+      "text": "Yo te seguiré, yo te seguiré,\nyo te seguiré, bendito Salvador.",
+      "rawTimestamp": "01:25:00",
+      "startMs": 85000,
+      "endMs": 104124,
+      "durationMs": 19124
+    }
+  ]
+}

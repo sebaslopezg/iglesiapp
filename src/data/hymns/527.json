@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 527,
+  "paddedNumber": "527",
+  "title": "Señor Jehová, omnipotente Dios",
+  "bibleReference": "1 Timoteo 2:1, 2",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "527 - Senor Jehova, omnipotente Dios.mp3",
+      "durationMs": 138083
+    },
+    "instrumental": {
+      "file": "527 - Senor Jehova, omnipotente Dios.mp3",
+      "durationMs": 137247
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Señor Jehová, omnipotente Dios"
+      ],
+      "text": "Señor Jehová, omnipotente Dios",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 11",
+      "lines": [
+        "Señor Jehová, omnipotente Dios,",
+        "tú que los astros riges con poder,",
+        "oye clemente nuestra humilde voz,",
+        "nuestra oración hoy puedas",
+        "responder."
+      ],
+      "text": "Señor Jehová, omnipotente Dios,\ntú que los astros riges con poder,\noye clemente nuestra humilde voz,\nnuestra oración hoy puedas\nresponder.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 49000,
+      "durationMs": 41000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 12",
+      "lines": [
+        "A nuestra patria da tu bendición;",
+        "enséñanos tus leyes a guardar;",
+        "alumbra la conciencia y la razón,",
+        "y reina siempre tú en todo hogar."
+      ],
+      "text": "A nuestra patria da tu bendición;\nenséñanos tus leyes a guardar;\nalumbra la conciencia y la razón,\ny reina siempre tú en todo hogar.",
+      "rawTimestamp": "00:49:00",
+      "startMs": 49000,
+      "endMs": 91000,
+      "durationMs": 42000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "Danos valor al enfrentar el mal;",
+        "condúcenos por sendas de virtud.",
+        "Protégenos con mano paternal,",
+        "concédenos tu paz, consuelo y luz."
+      ],
+      "text": "Danos valor al enfrentar el mal;\ncondúcenos por sendas de virtud.\nProtégenos con mano paternal,\nconcédenos tu paz, consuelo y luz.",
+      "rawTimestamp": "01:31:00",
+      "startMs": 91000,
+      "endMs": 138083,
+      "durationMs": 47083
+    }
+  ]
+}

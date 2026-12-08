@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 397,
+  "paddedNumber": "397",
+  "title": "Oh buen Señor, velada está",
+  "bibleReference": "Salmo 16:11",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "397 - Oh buen Senor, velada esta.mp3",
+      "durationMs": 130455
+    },
+    "instrumental": {
+      "file": "397 - Oh buen Senor, velada esta.mp3",
+      "durationMs": 130351
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Oh buen Señor, velada está"
+      ],
+      "text": "Oh buen Señor, velada está",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 13000,
+      "durationMs": 13000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Oh buen Señor, velada está",
+        "tu santa forma aquí,",
+        "pues el pecado, oh Jehová,",
+        "te esconde hoy de mí."
+      ],
+      "text": "Oh buen Señor, velada está\ntu santa forma aquí,\npues el pecado, oh Jehová,\nte esconde hoy de mí.",
+      "rawTimestamp": "00:13:00",
+      "startMs": 13000,
+      "endMs": 41000,
+      "durationMs": 28000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Aunque no te distingo hoy,",
+        "sé que conmigo estás;",
+        "y si en afán o lucha estoy,",
+        "tu auxilio me darás."
+      ],
+      "text": "Aunque no te distingo hoy,\nsé que conmigo estás;\ny si en afán o lucha estoy,\ntu auxilio me darás.",
+      "rawTimestamp": "00:41:00",
+      "startMs": 41000,
+      "endMs": 68000,
+      "durationMs": 27000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Como un sueño nocturnal,",
+        "dorada ensoñación,",
+        "es tu presencia sin igual",
+        "la más feliz visión."
+      ],
+      "text": "Como un sueño nocturnal,\ndorada ensoñación,\nes tu presencia sin igual\nla más feliz visión.",
+      "rawTimestamp": "01:08:00",
+      "startMs": 68000,
+      "endMs": 96000,
+      "durationMs": 28000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Tu forma puedo percibir",
+        "en alas de la fe;",
+        "con tu influencia en mi vivir,",
+        "confiado andaré."
+      ],
+      "text": "Tu forma puedo percibir\nen alas de la fe;\ncon tu influencia en mi vivir,\nconfiado andaré.",
+      "rawTimestamp": "01:36:00",
+      "startMs": 96000,
+      "endMs": 130455,
+      "durationMs": 34455
+    }
+  ]
+}

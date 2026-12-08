@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 239,
+  "paddedNumber": "239",
+  "title": "De Dios vagaba lejos yo",
+  "bibleReference": "Salmo 51:1, 2",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "239 - De Dios vagaba lejos yo.mp3",
+      "durationMs": 194873
+    },
+    "instrumental": {
+      "file": "239 - De Dios vagaba lejos yo.mp3",
+      "durationMs": 195030
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "De Dios vagaba lejos yo"
+      ],
+      "text": "De Dios vagaba lejos yo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 11000,
+      "durationMs": 11000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "De Dios vagaba lejos yo,",
+        "vuelvo hoy a ti;",
+        "por sendas donde el mal reinó,",
+        "vuelvo hoy a ti."
+      ],
+      "text": "De Dios vagaba lejos yo,\nvuelvo hoy a ti;\npor sendas donde el mal reinó,\nvuelvo hoy a ti.",
+      "rawTimestamp": "00:11:00",
+      "startMs": 11000,
+      "endMs": 33000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Ya no más, oh Señor,",
+        "voy errando así;",
+        "a los brazos de tu amor,",
+        "Cristo, vuelvo, oh sí."
+      ],
+      "text": "Ya no más, oh Señor,\nvoy errando así;\na los brazos de tu amor,\nCristo, vuelvo, oh sí.",
+      "rawTimestamp": "00:33:00",
+      "startMs": 33000,
+      "endMs": 56000,
+      "durationMs": 23000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Cansado de pecar estoy,",
+        "vuelvo hoy a ti;",
+        "en ti espero desde hoy,",
+        "vuelvo hoy a ti."
+      ],
+      "text": "Cansado de pecar estoy,\nvuelvo hoy a ti;\nen ti espero desde hoy,\nvuelvo hoy a ti.",
+      "rawTimestamp": "00:56:00",
+      "startMs": 56000,
+      "endMs": 78000,
+      "durationMs": 22000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Ya no más, oh Señor,",
+        "voy errando así;",
+        "a los brazos de tu amor,",
+        "Cristo, vuelvo, oh sí."
+      ],
+      "text": "Ya no más, oh Señor,\nvoy errando así;\na los brazos de tu amor,\nCristo, vuelvo, oh sí.",
+      "rawTimestamp": "01:18:00",
+      "startMs": 78000,
+      "endMs": 101000,
+      "durationMs": 23000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Confío solo en esto yo,",
+        "vuelvo hoy a ti:",
+        "en que Jesús por mí murió;",
+        "vuelvo hoy a ti."
+      ],
+      "text": "Confío solo en esto yo,\nvuelvo hoy a ti:\nen que Jesús por mí murió;\nvuelvo hoy a ti.",
+      "rawTimestamp": "01:41:00",
+      "startMs": 101000,
+      "endMs": 124000,
+      "durationMs": 23000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Ya no más, oh Señor,",
+        "voy errando así;",
+        "a los brazos de tu amor,",
+        "Cristo, vuelvo, oh sí."
+      ],
+      "text": "Ya no más, oh Señor,\nvoy errando así;\na los brazos de tu amor,\nCristo, vuelvo, oh sí.",
+      "rawTimestamp": "02:04:00",
+      "startMs": 124000,
+      "endMs": 145000,
+      "durationMs": 21000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Limpiarme puedes, yo lo sé,",
+        "vuelvo hoy a ti;",
+        "pues, en tu sangre lávame,",
+        "vuelvo hoy a ti."
+      ],
+      "text": "Limpiarme puedes, yo lo sé,\nvuelvo hoy a ti;\npues, en tu sangre lávame,\nvuelvo hoy a ti.",
+      "rawTimestamp": "02:25:00",
+      "startMs": 145000,
+      "endMs": 167000,
+      "durationMs": 22000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Ya no más, oh Señor,",
+        "voy errando así;",
+        "a los brazos de tu amor,",
+        "Cristo, vuelvo, oh sí."
+      ],
+      "text": "Ya no más, oh Señor,\nvoy errando así;\na los brazos de tu amor,\nCristo, vuelvo, oh sí.",
+      "rawTimestamp": "02:47:00",
+      "startMs": 167000,
+      "endMs": 194873,
+      "durationMs": 27873
+    }
+  ]
+}

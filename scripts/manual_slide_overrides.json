@@ -1,0 +1,503 @@
+{
+  "18:3": {
+    "lines": [
+      "Ángeles, alabad. Alabadle, cielos.",
+      "Load a Jehová."
+    ],
+    "legitimateShort": true
+  },
+  "104:3": {
+    "kind": "chorus",
+    "label": "Coro",
+    "lines": [
+      "Cristo la tumba venció;",
+      "y con gran poder resucitó;",
+      "ha vencido a la muerte y el dolor;"
+    ]
+  },
+  "104:6": {
+    "kind": "chorus",
+    "label": "Coro",
+    "lines": [
+      "Cristo la tumba venció;",
+      "y con gran poder resucitó;",
+      "ha vencido a la muerte y el dolor;"
+    ]
+  },
+  "104:9": {
+    "kind": "chorus",
+    "label": "Coro",
+    "lines": [
+      "Cristo la tumba venció;",
+      "y con gran poder resucitó;",
+      "ha vencido a la muerte y el dolor;"
+    ]
+  },
+  "190:3": {
+    "kind": "chorus",
+    "label": "Coro",
+    "lines": [
+      "¡Cólmame! ¡Cólmame!",
+      "¡Ven ahora y cólmame!",
+      "¡Cólmame de tu presencia!",
+      "¡Ven, oh ven y cólmame!"
+    ]
+  },
+  "190:4": {
+    "kind": "stanza",
+    "label": "Estrofa 2",
+    "lines": [
+      "Santo Espíritu, lo puedes,",
+      "aunque cómo, no lo sé;",
+      "mas si tú mis ruegos oyes,",
+      "sé que puro yo seré."
+    ]
+  },
+  "190:5": {
+    "kind": "chorus",
+    "label": "Coro",
+    "lines": [
+      "¡Cólmame! ¡Cólmame!",
+      "¡Ven ahora y cólmame!",
+      "¡Cólmame de tu presencia!",
+      "¡Ven, oh ven y cólmame!"
+    ]
+  },
+  "190:7": {
+    "kind": "chorus",
+    "label": "Coro",
+    "lines": [
+      "¡Cólmame! ¡Cólmame!",
+      "¡Ven ahora y cólmame!",
+      "¡Cólmame de tu presencia!",
+      "¡Ven, oh ven y cólmame!"
+    ]
+  },
+  "190:9": {
+    "kind": "chorus",
+    "label": "Coro",
+    "lines": [
+      "¡Cólmame! ¡Cólmame!",
+      "¡Ven ahora y cólmame!",
+      "¡Cólmame de tu presencia!",
+      "¡Ven, oh ven y cólmame!"
+    ]
+  },
+  "191:7": {
+    "lines": [
+      "es para el pecador",
+      "la aurora celestial",
+      "el fiel Consolador."
+    ]
+  },
+  "193:9": {
+    "kind": "chorus",
+    "label": "Coro",
+    "lines": [
+      "Lluvias de gracia,",
+      "lluvias pedimos, Señor;",
+      "mándanos lluvias copiosas,",
+      "lluvias del Consolador."
+    ]
+  },
+  "195:7": {
+    "lines": [
+      "La mies es mucha, ¡oh, Señor!;",
+      "obreros faltan de valor.",
+      "Heme aquí, Espíritu consolador."
+    ]
+  },
+  "315:5": {
+    "lines": [
+      "Cristo ofrece limpiarnos hoy."
+    ],
+    "legitimateShort": true
+  },
+  "315:9": {
+    "lines": [
+      "Cristo ofrece limpiarnos hoy."
+    ],
+    "legitimateShort": true
+  },
+  "315:13": {
+    "lines": [
+      "Cristo ofrece limpiarnos hoy."
+    ],
+    "legitimateShort": true
+  },
+  "346:5": {
+    "kind": "stanza",
+    "label": "Estrofa 2",
+    "lines": [
+      "Del mundo oscuro ya salí:",
+      "de Cristo soy y mío es él;",
+      "su senda con placer seguí,",
+      "resuelto a serle siempre fiel."
+    ]
+  },
+  "357:6": {
+    "lines": [
+      "Jesús, tú eres la esperanza",
+      "que da la paz al corazón.",
+      "Jesús, tú eres la energía",
+      "que mueve la vida a la acción."
+    ]
+  },
+  "357:7": {
+    "kind": "stanza",
+    "label": "Estrofa 3",
+    "lines": [
+      "Jesús, tú eres mi camino,",
+      "verdad, vida y salvación.",
+      "Jesús, tú eres mi victoria,",
+      "motivo de mi adoración."
+    ]
+  },
+  "360:4": {
+    "kind": "stanza",
+    "label": "Estrofa 2",
+    "lines": [
+      "En nuestras luchas, en el dolor,",
+      "en tristes horas de gran tentación,",
+      "calma le infunde, santo vigor,",
+      "nuevos alientos al corazón."
+    ]
+  },
+  "362:4": {
+    "kind": "stanza",
+    "label": "Estrofa 2",
+    "lines": [
+      "Por mis pecados fui condenado,",
+      "mas hoy por Cristo soy perdonado;",
+      "del hondo abismo me levantó:",
+      "ya pertenezco a él."
+    ]
+  },
+  "362:6": {
+    "kind": "stanza",
+    "label": "Estrofa 3",
+    "lines": [
+      "Mi corazón palpita de gozo,",
+      "Cristo es de Dios el don más precioso;",
+      "por redimirme su sangre dio,",
+      "ya pertenezco a él."
+    ]
+  },
+  "365:2": {
+    "kind": "stanza",
+    "label": "Estrofa 1",
+    "lines": [
+      "Elevemos al Señor nuestros himnos de loor,",
+      "pues los campos visitó con su rica bendición."
+    ]
+  },
+  "371:3": {
+    "lines": [
+      "Gracias te doy por tu sacrificio",
+      "que me dio la salvación."
+    ]
+  },
+  "372:7": {
+    "kind": "stanza",
+    "label": "Estrofa 2",
+    "lines": [
+      "Quiero vivir, Señor,",
+      "para agradarte solo a ti;",
+      "y si algo puedo lograr",
+      "te daré la gloria, mi Salvador."
+    ]
+  },
+  "475:10": {
+    "kind": "stanza",
+    "label": "Estrofa 3",
+    "lines": [
+      "¡Oh, cuán dulce el descanso",
+      "ha de ser en nuestro hogar!",
+      "¡Ya se acerca Canaán!",
+      "¡Ya se acerca Canaán,"
+    ]
+  },
+  "475:11": {
+    "lines": [
+      "donde todas nuestras penas",
+      "ya no volverán jamás!",
+      "¡Cerca ya, ya se acerca Canaán!"
+    ]
+  },
+  "478:9": {
+    "lines": [
+      "Entonces el gozo tu llanto echará,",
+      "corona de gloria tendrás.",
+      "¡Hermano, sé fiel! Pronto escucharás"
+    ]
+  },
+  "507:4": {
+    "kind": "stanza",
+    "label": "Estrofa 2",
+    "lines": [
+      "Evita el pecado, procura agradar",
+      "a Dios, a quien debes por siempre ensalzar;",
+      "no manche tus labios impúdica voz;",
+      "preserva tu vida de ofensas a Dios."
+    ]
+  },
+  "514:2": {
+    "kind": "stanza",
+    "label": "Estrofa 1",
+    "lines": [
+      "¡Despertad, despertad, oh cristianos!",
+      "Vuestro sueño funesto dejad;",
+      "que el cruel enemigo os acecha,",
+      "y cautivos os quiere llevar."
+    ]
+  },
+  "521:2": {
+    "kind": "stanza",
+    "label": "Estrofa 1",
+    "lines": [
+      "Al Cristo ved,",
+      "de Dios el Hijo eterno;",
+      "ved al Señor,",
+      "el grande Creador;"
+    ]
+  },
+  "521:3": {
+    "lines": [
+      "todo abandona",
+      "por vivir cual siervo,",
+      "del mal rodeado",
+      "y presa del dolor."
+    ]
+  },
+  "521:5": {
+    "kind": "stanza",
+    "label": "Estrofa 2",
+    "lines": [
+      "En oración",
+      "tu alma hoy derrama",
+      "ante su trono",
+      "por el pecador;"
+    ]
+  },
+  "521:8": {
+    "kind": "stanza",
+    "label": "Estrofa 3",
+    "lines": [
+      "Consagra fiel",
+      "tus bienes, mayordomo,",
+      "que del Señor",
+      "manejas el caudal,"
+    ]
+  },
+  "521:9": {
+    "kind": "stanza",
+    "label": "Estrofa 3",
+    "lines": [
+      "para que puedan",
+      "por el mundo todo",
+      "salvarse almas",
+      "del poder del mal."
+    ]
+  },
+  "522:2": {
+    "kind": "stanza",
+    "label": "Estrofa 1",
+    "lines": [
+      "Suenen las palabras",
+      "del buen Salvador:",
+      "“¡Oh!, traedme el diezmo",
+      "al granero”."
+    ]
+  },
+  "522:3": {
+    "kind": "stanza",
+    "label": "Estrofa 1",
+    "lines": [
+      "Aclamad a Cristo Dueño",
+      "y Creador,",
+      "dadle lo mejor primero."
+    ]
+  },
+  "522:4": {
+    "kind": "chorus",
+    "label": "Coro",
+    "lines": [
+      "“Oh, traedme el diezmo",
+      "al granero,",
+      "probadme hoy”, dice",
+      "Jehová;"
+    ]
+  },
+  "522:6": {
+    "kind": "stanza",
+    "label": "Estrofa 2",
+    "lines": [
+      "Cristo nuevamente vuelve a decir:",
+      "“Con el diezmo y liberal ofrenda,"
+    ]
+  },
+  "522:7": {
+    "kind": "stanza",
+    "label": "Estrofa 2",
+    "lines": [
+      "muchos el mensaje hoy",
+      "podrán oír",
+      "y hallarán la santa senda”."
+    ]
+  },
+  "522:8": {
+    "kind": "chorus",
+    "label": "Coro",
+    "lines": [
+      "“Oh, traedme el diezmo",
+      "al granero,",
+      "probadme hoy”, dice",
+      "Jehová;"
+    ]
+  },
+  "522:10": {
+    "kind": "stanza",
+    "label": "Estrofa 3",
+    "lines": [
+      "Dad a Dios mejor y más",
+      "completo don:",
+      "vuestra vida entera y vuestra",
+      "hacienda."
+    ]
+  },
+  "522:11": {
+    "kind": "stanza",
+    "label": "Estrofa 3",
+    "lines": [
+      "Entregad a Cristo hoy el",
+      "corazón,",
+      "que es la más preciosa",
+      "ofrenda."
+    ]
+  },
+  "522:12": {
+    "kind": "chorus",
+    "label": "Coro",
+    "lines": [
+      "“Oh, traedme el diezmo",
+      "al granero,",
+      "probadme hoy”, dice",
+      "Jehová;"
+    ]
+  },
+  "523:2": {
+    "kind": "stanza",
+    "label": "Estrofa 1",
+    "lines": [
+      "Los sabios dan su ciencia,",
+      "los ricos plenitud,",
+      "algunos dan sus fuerzas y otros su salud."
+    ]
+  },
+  "523:4": {
+    "kind": "stanza",
+    "label": "Estrofa 2",
+    "lines": [
+      "El corazón amante, las alabanzas mil,",
+      "y ser perseverantes al ir en pos de él."
+    ]
+  },
+  "523:5": {
+    "kind": "stanza",
+    "label": "Estrofa 2",
+    "lines": [
+      "Son estos los tesoros que",
+      "damos al Señor,",
+      "sus hijos más humildes con",
+      "todo nuestro amor."
+    ]
+  },
+  "523:6": {
+    "kind": "stanza",
+    "label": "Estrofa 3",
+    "lines": [
+      "Y todos los deberes que nos",
+      "confiaron hoy",
+      "haremos con esfuerzo para",
+      "agradar a Dios."
+    ]
+  },
+  "524:2": {
+    "kind": "stanza",
+    "label": "Estrofa 1",
+    "lines": [
+      "Traían en silencio",
+      "presentes al Señor;",
+      "su amor humilde y puro",
+      "les daba gran valor;"
+    ]
+  },
+  "524:5": {
+    "kind": "stanza",
+    "label": "Estrofa 2",
+    "lines": [
+      "Aparte de los otros",
+      "un pobre viador",
+      "miraba cómo daban",
+      "tributos al Señor."
+    ]
+  },
+  "525:3": {
+    "kind": "stanza",
+    "label": "Estrofa 2",
+    "lines": [
+      "Queremos devolverte",
+      "el diezmo sin tardar;",
+      "por eso hoy, fielmente,",
+      "lo vamos a entregar."
+    ]
+  },
+  "525:4": {
+    "kind": "stanza",
+    "label": "Estrofa 3",
+    "lines": [
+      "Con gozo, nuestra ofrenda",
+      "te damos, oh Señor;",
+      "acéptala cual prenda",
+      "de todo nuestro amor."
+    ]
+  },
+  "609:7": {
+    "lines": [
+      "con él a la batalla",
+      "salid sin vacilar.",
+      "¡Vamos presto, compañeros,",
+      "vamos a luchar!"
+    ]
+  },
+  "609:10": {
+    "kind": "stanza",
+    "label": "Estrofa 3",
+    "lines": [
+      "Las armas invencibles",
+      "del Jefe guiador",
+      "son el evangelio",
+      "y su gran amor."
+    ]
+  },
+  "610:8": {
+    "kind": "stanza",
+    "label": "Estrofa 3",
+    "lines": [
+      "Tú nos diste aptitudes,",
+      "que debemos emplear;",
+      "nuestro tiempo todo es tuyo,",
+      "te queremos ayudar."
+    ]
+  },
+  "613:10": {
+    "kind": "stanza",
+    "label": "Estrofa 3",
+    "lines": [
+      "La victoria es nuestra ya,",
+      "Satanás vencido está.",
+      "A ninguno ha de faltar",
+      "voluntad, voluntad."
+    ]
+  }
+}

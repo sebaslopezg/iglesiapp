@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 462,
+  "paddedNumber": "462",
+  "title": "Dame a Cristo",
+  "bibleReference": "Mateo 16:26",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "462 - Dame a Cristo.mp3",
+      "durationMs": 153939
+    },
+    "instrumental": {
+      "file": "462 - Dame a Cristo.mp3",
+      "durationMs": 153731
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Dame a Cristo"
+      ],
+      "text": "Dame a Cristo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 28000,
+      "durationMs": 28000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "De mañana al despertar,",
+        "de mañana al despertar,",
+        "de mañana al despertar,",
+        "dame a Cristo."
+      ],
+      "text": "De mañana al despertar,\nde mañana al despertar,\nde mañana al despertar,\ndame a Cristo.",
+      "rawTimestamp": "00:28:00",
+      "startMs": 28000,
+      "endMs": 59000,
+      "durationMs": 31000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Dame a Cristo, dame a Cristo.",
+        "Nada más quiero yo, dame a",
+        "Cristo."
+      ],
+      "text": "Dame a Cristo, dame a Cristo.\nNada más quiero yo, dame a\nCristo.",
+      "rawTimestamp": "00:59:00",
+      "startMs": 59000,
+      "endMs": 89000,
+      "durationMs": 30000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "En la noche al descansar,",
+        "en la noche al descansar,",
+        "en la noche al descansar,",
+        "dame a Cristo."
+      ],
+      "text": "En la noche al descansar,\nen la noche al descansar,\nen la noche al descansar,\ndame a Cristo.",
+      "rawTimestamp": "01:29:00",
+      "startMs": 89000,
+      "endMs": 118000,
+      "durationMs": 29000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Dame a Cristo, dame a Cristo.",
+        "Nada más quiero yo, dame a",
+        "Cristo."
+      ],
+      "text": "Dame a Cristo, dame a Cristo.\nNada más quiero yo, dame a\nCristo.",
+      "rawTimestamp": "01:58:00",
+      "startMs": 118000,
+      "endMs": 153939,
+      "durationMs": 35939
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 261,
+  "paddedNumber": "261",
+  "title": "Salvador, a ti me rindo",
+  "bibleReference": "Lucas 14:33",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "261 - Salvador, a ti me rindo.mp3",
+      "durationMs": 216685
+    },
+    "instrumental": {
+      "file": "261 - Salvador, a ti me rindo.mp3",
+      "durationMs": 216163
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Salvador, a ti me rindo"
+      ],
+      "text": "Salvador, a ti me rindo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 21000,
+      "durationMs": 21000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Salvador, a ti me rindo,",
+        "obedezco sólo a ti.",
+        "Mi Guiador, mi Fortaleza,",
+        "todo encuentro, oh Cristo, en ti."
+      ],
+      "text": "Salvador, a ti me rindo,\nobedezco sólo a ti.\nMi Guiador, mi Fortaleza,\ntodo encuentro, oh Cristo, en ti.",
+      "rawTimestamp": "00:21:00",
+      "startMs": 21000,
+      "endMs": 45000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Yo me rindo a ti,",
+        "yo me rindo a ti;",
+        "mis flaquezas, mis pecados,",
+        "todo rindo a ti."
+      ],
+      "text": "Yo me rindo a ti,\nyo me rindo a ti;\nmis flaquezas, mis pecados,\ntodo rindo a ti.",
+      "rawTimestamp": "00:45:00",
+      "startMs": 45000,
+      "endMs": 68000,
+      "durationMs": 23000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Te confiesa su delito",
+        "mi contrito corazón.",
+        "Oye, Cristo, mi plegaria;",
+        "quiero en ti tener perdón."
+      ],
+      "text": "Te confiesa su delito\nmi contrito corazón.\nOye, Cristo, mi plegaria;\nquiero en ti tener perdón.",
+      "rawTimestamp": "01:08:00",
+      "startMs": 68000,
+      "endMs": 92000,
+      "durationMs": 24000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Yo me rindo a ti,",
+        "yo me rindo a ti;",
+        "mis flaquezas, mis pecados,",
+        "todo rindo a ti."
+      ],
+      "text": "Yo me rindo a ti,\nyo me rindo a ti;\nmis flaquezas, mis pecados,\ntodo rindo a ti.",
+      "rawTimestamp": "01:32:00",
+      "startMs": 92000,
+      "endMs": 115000,
+      "durationMs": 23000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "A tus pies, Señor, entrego",
+        "bienes, goces y placer.",
+        "Que tu Espíritu me llene,",
+        "y de ti sienta poder."
+      ],
+      "text": "A tus pies, Señor, entrego\nbienes, goces y placer.\nQue tu Espíritu me llene,\ny de ti sienta poder.",
+      "rawTimestamp": "01:55:00",
+      "startMs": 115000,
+      "endMs": 139000,
+      "durationMs": 24000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Yo me rindo a ti,",
+        "yo me rindo a ti;",
+        "mis flaquezas, mis pecados,",
+        "todo rindo a ti."
+      ],
+      "text": "Yo me rindo a ti,\nyo me rindo a ti;\nmis flaquezas, mis pecados,\ntodo rindo a ti.",
+      "rawTimestamp": "02:19:00",
+      "startMs": 139000,
+      "endMs": 161000,
+      "durationMs": 22000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "iOh, qué gozo encuentro en Cristo!",
+        "iCuánta paz a mi alma da!",
+        "A su causa me consagro,",
+        "y su amor mi amor será."
+      ],
+      "text": "iOh, qué gozo encuentro en Cristo!\niCuánta paz a mi alma da!\nA su causa me consagro,\ny su amor mi amor será.",
+      "rawTimestamp": "02:41:00",
+      "startMs": 161000,
+      "endMs": 186000,
+      "durationMs": 25000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Yo me rindo a ti,",
+        "yo me rindo a ti;",
+        "mis flaquezas, mis pecados,",
+        "todo rindo a ti."
+      ],
+      "text": "Yo me rindo a ti,\nyo me rindo a ti;\nmis flaquezas, mis pecados,\ntodo rindo a ti.",
+      "rawTimestamp": "03:06:00",
+      "startMs": 186000,
+      "endMs": 216685,
+      "durationMs": 30685
+    }
+  ]
+}

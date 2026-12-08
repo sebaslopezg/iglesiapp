@@ -1,0 +1,165 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 253,
+  "paddedNumber": "253",
+  "title": "Tuyo soy, Jesús",
+  "bibleReference": "Hebreos 10:22",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "253 - Tuyo soy, Jesus.mp3",
+      "durationMs": 206419
+    },
+    "instrumental": {
+      "file": "253 - Tuyo soy, Jesus.mp3",
+      "durationMs": 206054
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Tuyo soy, Jesús"
+      ],
+      "text": "Tuyo soy, Jesús",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Tuyo soy, Jesús, pues oítu voz",
+        "que en amor llamome a mí;",
+        "mas anhelo en alas de fe subir,",
+        "y más cerca estar de ti."
+      ],
+      "text": "Tuyo soy, Jesús, pues oítu voz\nque en amor llamome a mí;\nmas anhelo en alas de fe subir,\ny más cerca estar de ti.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 32000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Aún más cerca, cerca de tu cruz,",
+        "llévame, oh Salvador;",
+        "aún más cerca, cerca, cerca",
+        "de la luz",
+        "viva yo, joh buen Pastor!"
+      ],
+      "text": "Aún más cerca, cerca de tu cruz,\nllévame, oh Salvador;\naún más cerca, cerca, cerca\nde la luz\nviva yo, joh buen Pastor!",
+      "rawTimestamp": "00:32:00",
+      "startMs": 32000,
+      "endMs": 57000,
+      "durationMs": 25000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "A seguirte a ti me consagro hoy,",
+        "motivado por tu amor;",
+        "y mi espíritu, alma y cuerpo doy",
+        "por servirte, mi Señor."
+      ],
+      "text": "A seguirte a ti me consagro hoy,\nmotivado por tu amor;\ny mi espíritu, alma y cuerpo doy\npor servirte, mi Señor.",
+      "rawTimestamp": "00:57:00",
+      "startMs": 57000,
+      "endMs": 80000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Aún más cerca, cerca de tu cruz,",
+        "llévame, oh Salvador;",
+        "aún más cerca, cerca, cerca",
+        "de la luz",
+        "viva yo, joh buen Pastor!"
+      ],
+      "text": "Aún más cerca, cerca de tu cruz,\nllévame, oh Salvador;\naún más cerca, cerca, cerca\nde la luz\nviva yo, joh buen Pastor!",
+      "rawTimestamp": "01:20:00",
+      "startMs": 80000,
+      "endMs": 105000,
+      "durationMs": 25000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "iOh, cuán pura y santa delicia es",
+        "de tu comunión gozar;",
+        "conversar contigo y tu dulce voz",
+        "cada día escuchar!"
+      ],
+      "text": "iOh, cuán pura y santa delicia es\nde tu comunión gozar;\nconversar contigo y tu dulce voz\ncada día escuchar!",
+      "rawTimestamp": "01:45:00",
+      "startMs": 105000,
+      "endMs": 127000,
+      "durationMs": 22000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Aún más cerca, cerca de tu cruz,",
+        "llévame, oh Salvador;",
+        "aún más cerca, cerca, cerca",
+        "de la luz",
+        "viva yo, joh buen Pastor!"
+      ],
+      "text": "Aún más cerca, cerca de tu cruz,\nllévame, oh Salvador;\naún más cerca, cerca, cerca\nde la luz\nviva yo, joh buen Pastor!",
+      "rawTimestamp": "02:07:00",
+      "startMs": 127000,
+      "endMs": 152000,
+      "durationMs": 25000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "De tu gran amor no comprenderé",
+        "cuál es la profundidad,",
+        "hasta que contigo, Jesús, esté",
+        "en gloriosa eternidad."
+      ],
+      "text": "De tu gran amor no comprenderé\ncuál es la profundidad,\nhasta que contigo, Jesús, esté\nen gloriosa eternidad.",
+      "rawTimestamp": "02:32:00",
+      "startMs": 152000,
+      "endMs": 175000,
+      "durationMs": 23000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Aún más cerca, cerca de tu cruz,",
+        "llévame, oh Salvador;",
+        "aún más cerca, cerca, cerca",
+        "de la luz",
+        "viva yo, joh buen Pastor!"
+      ],
+      "text": "Aún más cerca, cerca de tu cruz,\nllévame, oh Salvador;\naún más cerca, cerca, cerca\nde la luz\nviva yo, joh buen Pastor!",
+      "rawTimestamp": "02:55:00",
+      "startMs": 175000,
+      "endMs": 206419,
+      "durationMs": 31419
+    }
+  ]
+}

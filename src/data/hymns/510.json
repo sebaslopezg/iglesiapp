@@ -1,0 +1,219 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 510,
+  "paddedNumber": "510",
+  "title": "¿Quién está por Cristo?",
+  "bibleReference": "Efesios 6:13",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "510 - Quien esta por Cristo.mp3",
+      "durationMs": 235520
+    },
+    "instrumental": {
+      "file": "510 - Quien esta por Cristo.mp3",
+      "durationMs": 235990
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¿Quién está por Cristo?"
+      ],
+      "text": "¿Quién está por Cristo?",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 16000,
+      "durationMs": 16000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "¿Quién está por Cristo? ¿Quién le",
+        "servirá?",
+        "A salvara otros ¿quién le ayudará?"
+      ],
+      "text": "¿Quién está por Cristo? ¿Quién le\nservirá?\nA salvara otros ¿quién le ayudará?",
+      "rawTimestamp": "00:16:00",
+      "startMs": 16000,
+      "endMs": 34000,
+      "durationMs": 18000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "¿Quién, dejando el mundo, contra",
+        "el error",
+        "luchará por siempre al lado del",
+        "Señor?"
+      ],
+      "text": "¿Quién, dejando el mundo, contra\nel error\nluchará por siempre al lado del\nSeñor?",
+      "rawTimestamp": "00:34:00",
+      "startMs": 34000,
+      "endMs": 52000,
+      "durationMs": 18000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Por su magna gracia,",
+        "su profundo amor,",
+        "yo estoy por Cristo:",
+        "es mi Rey, Señor."
+      ],
+      "text": "Por su magna gracia,\nsu profundo amor,\nyo estoy por Cristo:\nes mi Rey, Señor.",
+      "rawTimestamp": "00:52:00",
+      "startMs": 52000,
+      "endMs": 70000,
+      "durationMs": 18000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "No por la corona ni el galardón",
+        "entro en esta lucha contra el",
+        "tentador."
+      ],
+      "text": "No por la corona ni el galardón\nentro en esta lucha contra el\ntentador.",
+      "rawTimestamp": "01:10:00",
+      "startMs": 70000,
+      "endMs": 88000,
+      "durationMs": 18000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Por los pecadores Cristo se",
+        "entregó;",
+        "en llevarlos a sus pies me gozo yo."
+      ],
+      "text": "Por los pecadores Cristo se\nentregó;\nen llevarlos a sus pies me gozo yo.",
+      "rawTimestamp": "01:28:00",
+      "startMs": 88000,
+      "endMs": 105000,
+      "durationMs": 17000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Por su magna gracia,",
+        "su profundo amor,",
+        "yo estoy por Cristo:",
+        "es mi Rey, Señor."
+      ],
+      "text": "Por su magna gracia,\nsu profundo amor,\nyo estoy por Cristo:\nes mi Rey, Señor.",
+      "rawTimestamp": "01:45:00",
+      "startMs": 105000,
+      "endMs": 123000,
+      "durationMs": 18000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "No con oro o plata Cristo nos",
+        "compró,",
+        "sino con la sangre que en la cruz",
+        "vertió."
+      ],
+      "text": "No con oro o plata Cristo nos\ncompró,\nsino con la sangre que en la cruz\nvertió.",
+      "rawTimestamp": "02:03:00",
+      "startMs": 123000,
+      "endMs": 141000,
+      "durationMs": 18000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "Los que a él acuden bendecidos",
+        "son,",
+        "libertad reciben, limpio corazón."
+      ],
+      "text": "Los que a él acuden bendecidos\nson,\nlibertad reciben, limpio corazón.",
+      "rawTimestamp": "02:21:00",
+      "startMs": 141000,
+      "endMs": 159000,
+      "durationMs": 18000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 15",
+      "lines": [
+        "Por su magna gracia,",
+        "su profundo amor,",
+        "yo estoy por Cristo:",
+        "es mi Rey, Señor."
+      ],
+      "text": "Por su magna gracia,\nsu profundo amor,\nyo estoy por Cristo:\nes mi Rey, Señor.",
+      "rawTimestamp": "02:39:00",
+      "startMs": 159000,
+      "endMs": 176000,
+      "durationMs": 17000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "Rudo el conflicto sigue con Satán,",
+        "mas lo venceremos: Cristo es",
+        "Capitán."
+      ],
+      "text": "Rudo el conflicto sigue con Satán,\nmas lo venceremos: Cristo es\nCapitán.",
+      "rawTimestamp": "02:56:00",
+      "startMs": 176000,
+      "endMs": 195000,
+      "durationMs": 19000
+    },
+    {
+      "index": 12,
+      "kind": "stanza",
+      "label": "Estrofa 15",
+      "lines": [
+        "Su verdad eterna es nuestro",
+        "pabellón;",
+        "su presencia aviva todo corazón."
+      ],
+      "text": "Su verdad eterna es nuestro\npabellón;\nsu presencia aviva todo corazón.",
+      "rawTimestamp": "03:15:00",
+      "startMs": 195000,
+      "endMs": 212000,
+      "durationMs": 17000
+    },
+    {
+      "index": 13,
+      "kind": "stanza",
+      "label": "Estrofa 16",
+      "lines": [
+        "Por su magna gracia,",
+        "su profundo amor,",
+        "yo estoy por Cristo:",
+        "es mi Rey, Señor."
+      ],
+      "text": "Por su magna gracia,\nsu profundo amor,\nyo estoy por Cristo:\nes mi Rey, Señor.",
+      "rawTimestamp": "03:32:00",
+      "startMs": 212000,
+      "endMs": 235520,
+      "durationMs": 23520
+    }
+  ]
+}

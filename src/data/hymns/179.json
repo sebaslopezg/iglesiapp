@@ -1,0 +1,126 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 179,
+  "paddedNumber": "179",
+  "title": "¡Cristo viene! Aquel día se acerca",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "179 - Cristo viene Aquel dia se acerca.mp3",
+      "durationMs": 136150
+    },
+    "instrumental": {
+      "file": "179 - Cristo viene Aquel dia se acerca.mp3",
+      "durationMs": 136307
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¡Cristo viene! Aquel día se acerca"
+      ],
+      "text": "¡Cristo viene! Aquel día se acerca",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 15000,
+      "durationMs": 15000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "iCristo viene! Aquel día se acerca,",
+        "bien lo sé.",
+        "Renovemos la esperanza y",
+        "afirmemos nuestra fe."
+      ],
+      "text": "iCristo viene! Aquel día se acerca,\nbien lo sé.\nRenovemos la esperanza y\nafirmemos nuestra fe.",
+      "rawTimestamp": "00:15:00",
+      "startMs": 15000,
+      "endMs": 37000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "iCristo viene! iCristo viene!",
+        "iVen, oh Príncipe de paz! iVen,",
+        "oh Príncipe de paz!"
+      ],
+      "text": "iCristo viene! iCristo viene!\niVen, oh Príncipe de paz! iVen,\noh Príncipe de paz!",
+      "rawTimestamp": "00:37:00",
+      "startMs": 37000,
+      "endMs": 54000,
+      "durationMs": 17000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "De una cruz, dolor y angustia",
+        "nuestra tierra puede hablar.",
+        "Pero mirará tu gloria, cuando",
+        "vuelvas a reinar."
+      ],
+      "text": "De una cruz, dolor y angustia\nnuestra tierra puede hablar.\nPero mirará tu gloria, cuando\nvuelvas a reinar.",
+      "rawTimestamp": "00:54:00",
+      "startMs": 54000,
+      "endMs": 76000,
+      "durationMs": 22000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "iCristo viene! iCristo viene!",
+        "iVen, eterno Rey de luz! iVen,",
+        "eterno Rey de luz!"
+      ],
+      "text": "iCristo viene! iCristo viene!\niVen, eterno Rey de luz! iVen,\neterno Rey de luz!",
+      "rawTimestamp": "01:16:00",
+      "startMs": 76000,
+      "endMs": 92000,
+      "durationMs": 16000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "La bendita esperanza vibra en",
+        "nuestro corazón.",
+        "Compartamos nuestro gozo,",
+        "entonemos la canción:"
+      ],
+      "text": "La bendita esperanza vibra en\nnuestro corazón.\nCompartamos nuestro gozo,\nentonemos la canción:",
+      "rawTimestamp": "01:32:00",
+      "startMs": 92000,
+      "endMs": 114000,
+      "durationMs": 22000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "iCristo viene! iCristo viene!",
+        "iVen muy pronto, mi Jesús! iVen",
+        "muy pronto, mi Jesús!"
+      ],
+      "text": "iCristo viene! iCristo viene!\niVen muy pronto, mi Jesús! iVen\nmuy pronto, mi Jesús!",
+      "rawTimestamp": "01:54:00",
+      "startMs": 114000,
+      "endMs": 136150,
+      "durationMs": 22150
+    }
+  ]
+}

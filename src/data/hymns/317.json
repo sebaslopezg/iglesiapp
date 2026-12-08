@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 317,
+  "paddedNumber": "317",
+  "title": "En el hogar do nunca habrá",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "317 - En el hogar do nunca habra.mp3",
+      "durationMs": 156186
+    },
+    "instrumental": {
+      "file": "317 - En el hogar do nunca habra.mp3",
+      "durationMs": 156134
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "En el hogar do nunca habrá"
+      ],
+      "text": "En el hogar do nunca habrá",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "En el hogar do nunca habrá",
+        "tristeza, muerte ni dolor,",
+        "eterno gozo existirá,",
+        "es la promesa del Señor."
+      ],
+      "text": "En el hogar do nunca habrá\ntristeza, muerte ni dolor,\neterno gozo existirá,\nes la promesa del Señor.",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 33000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Velad y esperad al Salvador;",
+        "muy pronto vendrá el Redentor.",
+        "iVelad y orad! Vendrá el",
+        "Salvador."
+      ],
+      "text": "Velad y esperad al Salvador;\nmuy pronto vendrá el Redentor.\niVelad y orad! Vendrá el\nSalvador.",
+      "rawTimestamp": "00:33:00",
+      "startMs": 33000,
+      "endMs": 56000,
+      "durationMs": 23000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Si vuestra senda angosta es,",
+        "iseguid!, no os desaniméis;",
+        "felicidad habrá después",
+        "en el hogar donde estaréis."
+      ],
+      "text": "Si vuestra senda angosta es,\niseguid!, no os desaniméis;\nfelicidad habrá después\nen el hogar donde estaréis.",
+      "rawTimestamp": "00:56:00",
+      "startMs": 56000,
+      "endMs": 79000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Velad y esperad al Salvador;",
+        "muy pronto vendrá el Redentor.",
+        "iVelad y orad! Vendrá el",
+        "Salvador."
+      ],
+      "text": "Velad y esperad al Salvador;\nmuy pronto vendrá el Redentor.\niVelad y orad! Vendrá el\nSalvador.",
+      "rawTimestamp": "01:19:00",
+      "startMs": 79000,
+      "endMs": 102000,
+      "durationMs": 23000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Es tiempo de ir a trabajar",
+        "y dar las nuevas de salud",
+        "de Aquel que a todos ha de dar",
+        "hogar de eterna juventud."
+      ],
+      "text": "Es tiempo de ir a trabajar\ny dar las nuevas de salud\nde Aquel que a todos ha de dar\nhogar de eterna juventud.",
+      "rawTimestamp": "01:42:00",
+      "startMs": 102000,
+      "endMs": 125000,
+      "durationMs": 23000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Velad y esperad al Salvador;",
+        "muy pronto vendrá el Redentor.",
+        "iVelad y orad! Vendrá el",
+        "Salvador."
+      ],
+      "text": "Velad y esperad al Salvador;\nmuy pronto vendrá el Redentor.\niVelad y orad! Vendrá el\nSalvador.",
+      "rawTimestamp": "02:05:00",
+      "startMs": 125000,
+      "endMs": 156186,
+      "durationMs": 31186
+    }
+  ]
+}

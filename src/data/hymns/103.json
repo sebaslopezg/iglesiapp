@@ -1,0 +1,146 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 103,
+  "paddedNumber": "103",
+  "title": "Jesús resucitado",
+  "bibleReference": "Apocalipsis 1:17, 18",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "103 - Jesus resucitado.mp3",
+      "durationMs": 288209
+    },
+    "instrumental": {
+      "file": "103 - Jesus resucitado.mp3",
+      "durationMs": 287582
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Jesús resucitado"
+      ],
+      "text": "Jesús resucitado",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 39000,
+      "durationMs": 39000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 11",
+      "lines": [
+        "Jesús resucitado está en el",
+        "mundo hoy.",
+        "Los hombres no lo creen, mas",
+        "yo seguro estoy.",
+        "Su tierna mano siento y puedo",
+        "oír su voz,",
+        "y encuentro dondequiera al",
+        "Salvador."
+      ],
+      "text": "Jesús resucitado está en el\nmundo hoy.\nLos hombres no lo creen, mas\nyo seguro estoy.\nSu tierna mano siento y puedo\noír su voz,\ny encuentro dondequiera al\nSalvador.",
+      "rawTimestamp": "00:39:00",
+      "startMs": 39000,
+      "endMs": 78000,
+      "durationMs": 39000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 12",
+      "lines": [
+        "Jesús, Jesús, mi Cristo vive hoy.",
+        "Hablándome, mirándome,",
+        "conmigo va el Señor.",
+        "Jesús, Jesús, imparte salvación.",
+        "Contento voy, pues suyo soy:",
+        "ganó mi corazón."
+      ],
+      "text": "Jesús, Jesús, mi Cristo vive hoy.\nHablándome, mirándome,\nconmigo va el Señor.\nJesús, Jesús, imparte salvación.\nContento voy, pues suyo soy:\nganó mi corazón.",
+      "rawTimestamp": "01:18:00",
+      "startMs": 78000,
+      "endMs": 120000,
+      "durationMs": 42000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "Por dondequiera miro, lo",
+        "puedo contemplar.",
+        "Y si la angustia llena mi alma",
+        "de pesar,",
+        "yo sé que Cristo vive y al fin me",
+        "llevará",
+        "a la mansión del cielo,",
+        "donde él está."
+      ],
+      "text": "Por dondequiera miro, lo\npuedo contemplar.\nY si la angustia llena mi alma\nde pesar,\nyo sé que Cristo vive y al fin me\nllevará\na la mansión del cielo,\ndonde él está.",
+      "rawTimestamp": "02:00:00",
+      "startMs": 120000,
+      "endMs": 158000,
+      "durationMs": 38000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "Jesús, Jesús, mi Cristo vive hoy.",
+        "Hablándome, mirándome,",
+        "conmigo va el Señor.",
+        "Jesús, Jesús, imparte salvación.",
+        "Contento voy, pues suyo soy:",
+        "ganó mi corazón."
+      ],
+      "text": "Jesús, Jesús, mi Cristo vive hoy.\nHablándome, mirándome,\nconmigo va el Señor.\nJesús, Jesús, imparte salvación.\nContento voy, pues suyo soy:\nganó mi corazón.",
+      "rawTimestamp": "02:38:00",
+      "startMs": 158000,
+      "endMs": 200000,
+      "durationMs": 42000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "iAlégrate, cristiano! Tu voz",
+        "levanta ya",
+        "y canta aleluya al Padre celestial.",
+        "Nos trajo esperanza de eterna",
+        "salvación,",
+        "pues en su Hijo amado hay",
+        "redención."
+      ],
+      "text": "iAlégrate, cristiano! Tu voz\nlevanta ya\ny canta aleluya al Padre celestial.\nNos trajo esperanza de eterna\nsalvación,\npues en su Hijo amado hay\nredención.",
+      "rawTimestamp": "03:20:00",
+      "startMs": 200000,
+      "endMs": 238000,
+      "durationMs": 38000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "Jesús, Jesús, mi Cristo vive hoy.",
+        "Hablándome, mirándome,",
+        "conmigo va el Señor.",
+        "Jesús, Jesús, imparte salvación.",
+        "Contento voy, pues suyo soy:",
+        "ganó mi corazón."
+      ],
+      "text": "Jesús, Jesús, mi Cristo vive hoy.\nHablándome, mirándome,\nconmigo va el Señor.\nJesús, Jesús, imparte salvación.\nContento voy, pues suyo soy:\nganó mi corazón.",
+      "rawTimestamp": "03:58:00",
+      "startMs": 238000,
+      "endMs": 288209,
+      "durationMs": 50209
+    }
+  ]
+}

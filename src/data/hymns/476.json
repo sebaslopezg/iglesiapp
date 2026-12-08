@@ -1,0 +1,142 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 476,
+  "paddedNumber": "476",
+  "title": "¿Muy lejos el hogar está?",
+  "bibleReference": "Isaías 21:11, 12",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "476 - Muy lejos el hogar esta.mp3",
+      "durationMs": 165930
+    },
+    "instrumental": {
+      "file": "476 - Muy lejos el hogar esta.mp3",
+      "durationMs": 166191
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¿Muy lejos el hogar está?"
+      ],
+      "text": "¿Muy lejos el hogar está?",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 21000,
+      "durationMs": 21000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "\"¿Muy lejos el hogar está?\"",
+        "con ansia al guarda pregunté.",
+        "\"Muy pronto el día llegará",
+        "de contemplar al Rey\","
+      ],
+      "text": "\"¿Muy lejos el hogar está?\"\ncon ansia al guarda pregunté.\n\"Muy pronto el día llegará\nde contemplar al Rey\",",
+      "rawTimestamp": "00:21:00",
+      "startMs": 21000,
+      "endMs": 44000,
+      "durationMs": 23000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "me contestó; \"no llores más,",
+        "cercano está del viaje el fin;",
+        "alegre entonces entrarás",
+        "al celestial festín\"."
+      ],
+      "text": "me contestó; \"no llores más,\ncercano está del viaje el fin;\nalegre entonces entrarás\nal celestial festín\".",
+      "rawTimestamp": "00:44:00",
+      "startMs": 44000,
+      "endMs": 67000,
+      "durationMs": 23000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Señales muchas se ven ya,",
+        "en cielo, tierra y en el mar;",
+        "la aurora luego rayará,",
+        "del anhelado hogar."
+      ],
+      "text": "Señales muchas se ven ya,\nen cielo, tierra y en el mar;\nla aurora luego rayará,\ndel anhelado hogar.",
+      "rawTimestamp": "01:07:00",
+      "startMs": 67000,
+      "endMs": 90000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Consuélate, no llores más;",
+        "el Redentor enjugará",
+        "del siervo fiel las lágrimas;",
+        "descanso le dará."
+      ],
+      "text": "Consuélate, no llores más;\nel Redentor enjugará\ndel siervo fiel las lágrimas;\ndescanso le dará.",
+      "rawTimestamp": "01:30:00",
+      "startMs": 90000,
+      "endMs": 113000,
+      "durationMs": 23000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "Jesús en breve volverá,",
+        "iqué pensamiento",
+        "alentador!"
+      ],
+      "text": "Jesús en breve volverá,\niqué pensamiento\nalentador!",
+      "rawTimestamp": "01:53:00",
+      "startMs": 113000,
+      "endMs": 125000,
+      "durationMs": 12000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "La creación ansiosa está",
+        "de ver al Creador.",
+        "Entonces ya terminará",
+        "tristeza, muerte y dolor;"
+      ],
+      "text": "La creación ansiosa está\nde ver al Creador.\nEntonces ya terminará\ntristeza, muerte y dolor;",
+      "rawTimestamp": "02:05:00",
+      "startMs": 125000,
+      "endMs": 147000,
+      "durationMs": 22000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "un paraíso se abrirá",
+        "al pueblo del Señor."
+      ],
+      "text": "un paraíso se abrirá\nal pueblo del Señor.",
+      "rawTimestamp": "02:27:00",
+      "startMs": 147000,
+      "endMs": 165930,
+      "durationMs": 18930
+    }
+  ]
+}

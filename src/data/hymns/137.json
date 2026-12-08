@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 137,
+  "paddedNumber": "137",
+  "title": "De Jesús el nombre invoca",
+  "bibleReference": "Hechos 2:21",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "137 - De Jesus el nombre invoca.mp3",
+      "durationMs": 169012
+    },
+    "instrumental": {
+      "file": "137 - De Jesus el nombre invoca.mp3",
+      "durationMs": 169691
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "De Jesús el nombre invoca"
+      ],
+      "text": "De Jesús el nombre invoca",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 22000,
+      "durationMs": 22000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "De Jesús el nombre invoca,",
+        "heredero del dolor,",
+        "dulce hará tu amarga copa",
+        "con el néctar de su amor."
+      ],
+      "text": "De Jesús el nombre invoca,\nheredero del dolor,\ndulce hará tu amarga copa\ncon el néctar de su amor.",
+      "rawTimestamp": "00:22:00",
+      "startMs": 22000,
+      "endMs": 45000,
+      "durationMs": 23000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Suave luz, manantial",
+        "de esperanza, fe y amor;",
+        "sumo bien celestial",
+        "es Jesús, el Salvador."
+      ],
+      "text": "Suave luz, manantial\nde esperanza, fe y amor;\nsumo bien celestial\nes Jesús, el Salvador.",
+      "rawTimestamp": "00:45:00",
+      "startMs": 45000,
+      "endMs": 69000,
+      "durationMs": 24000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "De Jesús el nombre estima,",
+        "que te sirva de broquel;",
+        "alma débil, combatida,",
+        "hallarás asilo en él."
+      ],
+      "text": "De Jesús el nombre estima,\nque te sirva de broquel;\nalma débil, combatida,\nhallarás asilo en él.",
+      "rawTimestamp": "01:09:00",
+      "startMs": 69000,
+      "endMs": 92000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Suave luz, manantial",
+        "de esperanza, fe y amor;",
+        "sumo bien celestial",
+        "es Jesús, el Salvador."
+      ],
+      "text": "Suave luz, manantial\nde esperanza, fe y amor;\nsumo bien celestial\nes Jesús, el Salvador.",
+      "rawTimestamp": "01:32:00",
+      "startMs": 92000,
+      "endMs": 116000,
+      "durationMs": 24000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "De Jesús el nombre ensalza,",
+        "cuyo sin igual poder",
+        "del sepulcro nos levanta,",
+        "renovando nuestro ser."
+      ],
+      "text": "De Jesús el nombre ensalza,\ncuyo sin igual poder\ndel sepulcro nos levanta,\nrenovando nuestro ser.",
+      "rawTimestamp": "01:56:00",
+      "startMs": 116000,
+      "endMs": 139000,
+      "durationMs": 23000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Suave luz, manantial",
+        "de esperanza, fe y amor;",
+        "sumo bien celestial",
+        "es Jesús, el Salvador."
+      ],
+      "text": "Suave luz, manantial\nde esperanza, fe y amor;\nsumo bien celestial\nes Jesús, el Salvador.",
+      "rawTimestamp": "02:19:00",
+      "startMs": 139000,
+      "endMs": 169012,
+      "durationMs": 30012
+    }
+  ]
+}

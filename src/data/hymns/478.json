@@ -1,0 +1,171 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 478,
+  "paddedNumber": "478",
+  "title": "Sé fiel siempre, hermano",
+  "bibleReference": "Lucas 16:10",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "478 - Se fiel siempre, hermano.mp3",
+      "durationMs": 140826
+    },
+    "instrumental": {
+      "file": "478 - Se fiel siempre, hermano.mp3",
+      "durationMs": 140042
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Sé fiel siempre, hermano"
+      ],
+      "text": "Sé fiel siempre, hermano",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Sé fiel siempre, hermano, Jesús",
+        "volverá.",
+        "La espera se acerca al final."
+      ],
+      "text": "Sé fiel siempre, hermano, Jesús\nvolverá.\nLa espera se acerca al final.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 19000,
+      "durationMs": 11000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Muy pronto estarás junto a él más",
+        "allá,",
+        "cantando su himno triunfal.",
+        "Hermano, sé fiel, permanece leal"
+      ],
+      "text": "Muy pronto estarás junto a él más\nallá,\ncantando su himno triunfal.\nHermano, sé fiel, permanece leal",
+      "rawTimestamp": "00:19:00",
+      "startMs": 19000,
+      "endMs": 35000,
+      "durationMs": 16000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "al Hijo de Dios, que mostró",
+        "profundo, infinito amor, sin igual;",
+        "murió y el rescate pagó."
+      ],
+      "text": "al Hijo de Dios, que mostró\nprofundo, infinito amor, sin igual;\nmurió y el rescate pagó.",
+      "rawTimestamp": "00:35:00",
+      "startMs": 35000,
+      "endMs": 50000,
+      "durationMs": 15000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Sé fiel siempre, hermano. La Santa",
+        "Ciudad",
+        "que Cristo nos fue a preparar"
+      ],
+      "text": "Sé fiel siempre, hermano. La Santa\nCiudad\nque Cristo nos fue a preparar",
+      "rawTimestamp": "00:50:00",
+      "startMs": 50000,
+      "endMs": 61000,
+      "durationMs": 11000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "portales de perla abrirá en",
+        "brevedad,",
+        "con júbilo, de par en par."
+      ],
+      "text": "portales de perla abrirá en\nbrevedad,\ncon júbilo, de par en par.",
+      "rawTimestamp": "01:01:00",
+      "startMs": 61000,
+      "endMs": 71000,
+      "durationMs": 10000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Entonces, sé fiel, poco resta aquí",
+        "de tanta amargura y dolor.",
+        "La noche oscura de penas se irá.",
+        "Vendrá la mañana de luz."
+      ],
+      "text": "Entonces, sé fiel, poco resta aquí\nde tanta amargura y dolor.\nLa noche oscura de penas se irá.\nVendrá la mañana de luz.",
+      "rawTimestamp": "01:11:00",
+      "startMs": 71000,
+      "endMs": 92000,
+      "durationMs": 21000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "Sé fiel, siempre, hermano, que la",
+        "eternidad",
+        "tendrás tras luchar y vencer."
+      ],
+      "text": "Sé fiel, siempre, hermano, que la\neternidad\ntendrás tras luchar y vencer.",
+      "rawTimestamp": "01:32:00",
+      "startMs": 92000,
+      "endMs": 103000,
+      "durationMs": 11000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "Entonces el gozo tu llanto echará,",
+        "corona de gloria tendrás.",
+        "¡Hermano, sé fiel! Pronto escucharás"
+      ],
+      "text": "Entonces el gozo tu llanto echará,\ncorona de gloria tendrás.\n¡Hermano, sé fiel! Pronto escucharás",
+      "rawTimestamp": "01:43:00",
+      "startMs": 103000,
+      "endMs": 119000,
+      "durationMs": 16000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "al buen Salvador pronunciar:",
+        "\"Muy bien, siervo fiel,",
+        "es la hora de entrar",
+        "al gozo eternal del Señor\"."
+      ],
+      "text": "al buen Salvador pronunciar:\n\"Muy bien, siervo fiel,\nes la hora de entrar\nal gozo eternal del Señor\".",
+      "rawTimestamp": "01:59:00",
+      "startMs": 119000,
+      "endMs": 140826,
+      "durationMs": 21826
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 216,
+  "paddedNumber": "216",
+  "title": "Dios al pródigo llama",
+  "bibleReference": "Lucas 15",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "216 - Dios al prodigo llama.mp3",
+      "durationMs": 183928
+    },
+    "instrumental": {
+      "file": "216 - Dios al prodigo llama.mp3",
+      "durationMs": 184346
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Dios al pródigo llama"
+      ],
+      "text": "Dios al pródigo llama",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 12000,
+      "durationMs": 12000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Dios al pródigo llama que venga",
+        "sin tardar.",
+        "Oye pues su voz que hoy te",
+        "llama a ti."
+      ],
+      "text": "Dios al pródigo llama que venga\nsin tardar.\nOye pues su voz que hoy te\nllama a ti.",
+      "rawTimestamp": "00:12:00",
+      "startMs": 12000,
+      "endMs": 26000,
+      "durationMs": 14000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Aunque lejos vagabas del paternal",
+        "hogar,",
+        "amoroso llámate aún."
+      ],
+      "text": "Aunque lejos vagabas del paternal\nhogar,\namoroso llámate aún.",
+      "rawTimestamp": "00:26:00",
+      "startMs": 26000,
+      "endMs": 40000,
+      "durationMs": 14000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Llámate hoy a ti,",
+        "cansado pródigo, ven;",
+        "llámate hoy a ti,",
+        "cansado pródigo, ven."
+      ],
+      "text": "Llámate hoy a ti,\ncansado pródigo, ven;\nllámate hoy a ti,\ncansado pródigo, ven.",
+      "rawTimestamp": "00:40:00",
+      "startMs": 40000,
+      "endMs": 67000,
+      "durationMs": 27000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Tierno, amante, paciente,",
+        "tu Padre implora aún.",
+        "Oye pues su voz que hoy",
+        "te llama a ti."
+      ],
+      "text": "Tierno, amante, paciente,\ntu Padre implora aún.\nOye pues su voz que hoy\nte llama a ti.",
+      "rawTimestamp": "01:07:00",
+      "startMs": 67000,
+      "endMs": 82000,
+      "durationMs": 15000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Vuelve mientras abogue",
+        "porti el Espíritu;",
+        "amoroso llámate aún."
+      ],
+      "text": "Vuelve mientras abogue\nporti el Espíritu;\namoroso llámate aún.",
+      "rawTimestamp": "01:22:00",
+      "startMs": 82000,
+      "endMs": 95000,
+      "durationMs": 13000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Llámate hoy a ti,",
+        "cansado pródigo, ven;",
+        "llámate hoy a ti,",
+        "cansado pródigo, ven."
+      ],
+      "text": "Llámate hoy a ti,\ncansado pródigo, ven;\nllámate hoy a ti,\ncansado pródigo, ven.",
+      "rawTimestamp": "01:35:00",
+      "startMs": 95000,
+      "endMs": 123000,
+      "durationMs": 28000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Ven, recibe el abrazo del Padre",
+        "celestial.",
+        "Oye pues su voz que hoy te",
+        "llama a ti."
+      ],
+      "text": "Ven, recibe el abrazo del Padre\ncelestial.\nOye pues su voz que hoy te\nllama a ti.",
+      "rawTimestamp": "02:03:00",
+      "startMs": 123000,
+      "endMs": 137000,
+      "durationMs": 14000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Entra alegre al banquete que brinda,",
+        "sin igual;",
+        "amoroso llámate aún."
+      ],
+      "text": "Entra alegre al banquete que brinda,\nsin igual;\namoroso llámate aún.",
+      "rawTimestamp": "02:17:00",
+      "startMs": 137000,
+      "endMs": 150000,
+      "durationMs": 13000
+    },
+    {
+      "index": 10,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Llámate hoy a ti,",
+        "cansado pródigo, ven;",
+        "llámate hoy a ti,",
+        "cansado pródigo, ven."
+      ],
+      "text": "Llámate hoy a ti,\ncansado pródigo, ven;\nllámate hoy a ti,\ncansado pródigo, ven.",
+      "rawTimestamp": "02:30:00",
+      "startMs": 150000,
+      "endMs": 183928,
+      "durationMs": 33928
+    }
+  ]
+}

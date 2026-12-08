@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 107,
+  "paddedNumber": "107",
+  "title": "Canto el gran amor",
+  "bibleReference": "Gálatas 2:20",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "107 - Canto el gran amor.mp3",
+      "durationMs": 192731
+    },
+    "instrumental": {
+      "file": "107 - Canto el gran amor.mp3",
+      "durationMs": 192836
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Canto el gran amor"
+      ],
+      "text": "Canto el gran amor",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 11000,
+      "durationMs": 11000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Canto el gran amor de Aquel",
+        "que primero a mí me amó,",
+        "pues dejó la gloria allá",
+        "y en el Gólgota murió."
+      ],
+      "text": "Canto el gran amor de Aquel\nque primero a mí me amó,\npues dejó la gloria allá\ny en el Gólgota murió.",
+      "rawTimestamp": "00:11:00",
+      "startMs": 11000,
+      "endMs": 33000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Tal amor ensalzaré,",
+        "alabando al que murió",
+        "inmolado para que",
+        "vida eterna tenga yo."
+      ],
+      "text": "Tal amor ensalzaré,\nalabando al que murió\ninmolado para que\nvida eterna tenga yo.",
+      "rawTimestamp": "00:33:00",
+      "startMs": 33000,
+      "endMs": 56000,
+      "durationMs": 23000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Antes que llorara yo,",
+        "ya por mí lloraba él;",
+        "y antes que supiera orar,",
+        "él por mí gustó la hiel."
+      ],
+      "text": "Antes que llorara yo,\nya por mí lloraba él;\ny antes que supiera orar,\nél por mí gustó la hiel.",
+      "rawTimestamp": "00:56:00",
+      "startMs": 56000,
+      "endMs": 77000,
+      "durationMs": 21000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Tal amor ensalzaré,",
+        "alabando al que murió",
+        "inmolado para que",
+        "vida eterna tenga yo."
+      ],
+      "text": "Tal amor ensalzaré,\nalabando al que murió\ninmolado para que\nvida eterna tenga yo.",
+      "rawTimestamp": "01:17:00",
+      "startMs": 77000,
+      "endMs": 99000,
+      "durationMs": 22000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Este mundo nunca vio",
+        "tan profundo y santo amor,",
+        "que del mal me rescató",
+        "aliviando mi dolor."
+      ],
+      "text": "Este mundo nunca vio\ntan profundo y santo amor,\nque del mal me rescató\naliviando mi dolor.",
+      "rawTimestamp": "01:39:00",
+      "startMs": 99000,
+      "endMs": 121000,
+      "durationMs": 22000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Tal amor ensalzaré,",
+        "alabando al que murió",
+        "inmolado para que",
+        "vida eterna tenga yo."
+      ],
+      "text": "Tal amor ensalzaré,\nalabando al que murió\ninmolado para que\nvida eterna tenga yo.",
+      "rawTimestamp": "02:01:00",
+      "startMs": 121000,
+      "endMs": 143000,
+      "durationMs": 22000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Nada bueno se halla en mí.",
+        "¿Cómo puedes tanto amar?",
+        "Yo, Señor, me rindo a ti;",
+        "hazme, pues, mi amor mostrar."
+      ],
+      "text": "Nada bueno se halla en mí.\n¿Cómo puedes tanto amar?\nYo, Señor, me rindo a ti;\nhazme, pues, mi amor mostrar.",
+      "rawTimestamp": "02:23:00",
+      "startMs": 143000,
+      "endMs": 165000,
+      "durationMs": 22000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Tal amor ensalzaré,",
+        "alabando al que murió",
+        "inmolado para que",
+        "vida eterna tenga yo."
+      ],
+      "text": "Tal amor ensalzaré,\nalabando al que murió\ninmolado para que\nvida eterna tenga yo.",
+      "rawTimestamp": "02:45:00",
+      "startMs": 165000,
+      "endMs": 192731,
+      "durationMs": 27731
+    }
+  ]
+}

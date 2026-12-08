@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 287,
+  "paddedNumber": "287",
+  "title": "Rey de mi vida",
+  "bibleReference": "Filipenses 3:8",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "287 - Rey de mi vida.mp3",
+      "durationMs": 168280
+    },
+    "instrumental": {
+      "file": "287 - Rey de mi vida.mp3",
+      "durationMs": 167915
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Rey de mi vida"
+      ],
+      "text": "Rey de mi vida",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Rey de mi vida tú eres hoy;",
+        "en ti me gloriaré;",
+        "yo por tu cruz salvado soy:",
+        "no te olvidaré."
+      ],
+      "text": "Rey de mi vida tú eres hoy;\nen ti me gloriaré;\nyo por tu cruz salvado soy:\nno te olvidaré.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 36000,
+      "durationMs": 26000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Después de tu Getsemaní,",
+        "subiste a la cruz más cruel;",
+        "todo sufrió tu amor por mí:",
+        "yo quiero serte fiel."
+      ],
+      "text": "Después de tu Getsemaní,\nsubiste a la cruz más cruel;\ntodo sufrió tu amor por mí:\nyo quiero serte fiel.",
+      "rawTimestamp": "00:36:00",
+      "startMs": 36000,
+      "endMs": 61000,
+      "durationMs": 25000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Mas vi la luz amanecer",
+        "de la eternidad;",
+        "te vi, Señor, aparecer",
+        "con inmortalidad."
+      ],
+      "text": "Mas vi la luz amanecer\nde la eternidad;\nte vi, Señor, aparecer\ncon inmortalidad.",
+      "rawTimestamp": "01:01:00",
+      "startMs": 61000,
+      "endMs": 86000,
+      "durationMs": 25000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Después de tu Getsemaní,",
+        "subiste a la cruz más cruel;",
+        "todo sufrió tu amor por mí:",
+        "yo quiero serte fiel."
+      ],
+      "text": "Después de tu Getsemaní,\nsubiste a la cruz más cruel;\ntodo sufrió tu amor por mí:\nyo quiero serte fiel.",
+      "rawTimestamp": "01:26:00",
+      "startMs": 86000,
+      "endMs": 112000,
+      "durationMs": 26000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Rey de mi vida, Rey de luz,",
+        "en ti me gloriaré;",
+        "por mí moriste en la cruz:",
+        "no te olvidaré."
+      ],
+      "text": "Rey de mi vida, Rey de luz,\nen ti me gloriaré;\npor mí moriste en la cruz:\nno te olvidaré.",
+      "rawTimestamp": "01:52:00",
+      "startMs": 112000,
+      "endMs": 137000,
+      "durationMs": 25000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Después de tu Getsemaní,",
+        "subiste a la cruz más cruel;",
+        "todo sufrió tu amor por mí:",
+        "yo quiero serte fiel."
+      ],
+      "text": "Después de tu Getsemaní,\nsubiste a la cruz más cruel;\ntodo sufrió tu amor por mí:\nyo quiero serte fiel.",
+      "rawTimestamp": "02:17:00",
+      "startMs": 137000,
+      "endMs": 168280,
+      "durationMs": 31280
+    }
+  ]
+}

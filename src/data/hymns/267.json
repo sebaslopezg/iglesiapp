@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 267,
+  "paddedNumber": "267",
+  "title": "A la cruz de Cristo voy",
+  "bibleReference": "Filipenses 37",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "267 - A la cruz de Cristo voy.mp3",
+      "durationMs": 118204
+    },
+    "instrumental": {
+      "file": "267 - A la cruz de Cristo voy.mp3",
+      "durationMs": 118361
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "A la cruz de Cristo voy"
+      ],
+      "text": "A la cruz de Cristo voy",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 21000,
+      "durationMs": 21000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "A la cruz de Cristo voy.",
+        "Débil, pobre y ciego soy.",
+        "Mis riquezas nada son.",
+        "Necesito salvación."
+      ],
+      "text": "A la cruz de Cristo voy.\nDébil, pobre y ciego soy.\nMis riquezas nada son.\nNecesito salvación.",
+      "rawTimestamp": "00:21:00",
+      "startMs": 21000,
+      "endMs": 44000,
+      "durationMs": 23000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Cristo, a ti mi todo doy.",
+        "Tiempo, amigos, cuanto soy,",
+        "cuerpo y mente, tuyos son,",
+        "en eterna posesión."
+      ],
+      "text": "Cristo, a ti mi todo doy.\nTiempo, amigos, cuanto soy,\ncuerpo y mente, tuyos son,\nen eterna posesión.",
+      "rawTimestamp": "00:44:00",
+      "startMs": 44000,
+      "endMs": 67000,
+      "durationMs": 23000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Tu promesa es mi salud.",
+        "En tu sangre hallé virtud.",
+        "Pecador me siento hoy,",
+        "pero en Cristo salvo soy."
+      ],
+      "text": "Tu promesa es mi salud.\nEn tu sangre hallé virtud.\nPecador me siento hoy,\npero en Cristo salvo soy.",
+      "rawTimestamp": "01:07:00",
+      "startMs": 67000,
+      "endMs": 90000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Yo confío en ti, Señor,",
+        "mi bendito Salvador,",
+        "y me postro ante tu cruz.",
+        "Salva, oh sálvame, Jesús!"
+      ],
+      "text": "Yo confío en ti, Señor,\nmi bendito Salvador,\ny me postro ante tu cruz.\nSalva, oh sálvame, Jesús!",
+      "rawTimestamp": "01:30:00",
+      "startMs": 90000,
+      "endMs": 118204,
+      "durationMs": 28204
+    }
+  ]
+}

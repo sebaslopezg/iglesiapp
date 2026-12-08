@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 360,
+  "paddedNumber": "360",
+  "title": "En Jesucristo, mártir de paz",
+  "bibleReference": "Gálatas 1:3-5",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "360 - En Jesucristo, martir de paz.mp3",
+      "durationMs": 180950
+    },
+    "instrumental": {
+      "file": "360 - En Jesucristo, martir de paz.mp3",
+      "durationMs": 180898
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "En Jesucristo, mártir de paz"
+      ],
+      "text": "En Jesucristo, mártir de paz",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 12000,
+      "durationMs": 12000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "En Jesucristo, mártir de paz,",
+        "en horas negras y de tempestad,",
+        "hallan las almas dulce solaz,",
+        "grato consuelo, felicidad."
+      ],
+      "text": "En Jesucristo, mártir de paz,\nen horas negras y de tempestad,\nhallan las almas dulce solaz,\ngrato consuelo, felicidad.",
+      "rawTimestamp": "00:12:00",
+      "startMs": 12000,
+      "endMs": 39000,
+      "durationMs": 27000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Gloria cantemos al Redentor,",
+        "que por nosotros quiso morir;",
+        "y que la gracia del Salvador",
+        "siempre dirija nuestro vivir."
+      ],
+      "text": "Gloria cantemos al Redentor,\nque por nosotros quiso morir;\ny que la gracia del Salvador\nsiempre dirija nuestro vivir.",
+      "rawTimestamp": "00:39:00",
+      "startMs": 39000,
+      "endMs": 66000,
+      "durationMs": 27000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "En nuestras luchas, en el dolor,",
+        "en tristes horas de gran tentación,",
+        "calma le infunde, santo vigor,",
+        "nuevos alientos al corazón."
+      ],
+      "text": "En nuestras luchas, en el dolor,\nen tristes horas de gran tentación,\ncalma le infunde, santo vigor,\nnuevos alientos al corazón.",
+      "rawTimestamp": "01:06:00",
+      "startMs": 66000,
+      "endMs": 94000,
+      "durationMs": 28000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Gloria cantemos al Redentor,",
+        "que por nosotros quiso morir;",
+        "y que la gracia del Salvador",
+        "siempre dirija nuestro vivir."
+      ],
+      "text": "Gloria cantemos al Redentor,\nque por nosotros quiso morir;\ny que la gracia del Salvador\nsiempre dirija nuestro vivir.",
+      "rawTimestamp": "01:34:00",
+      "startMs": 94000,
+      "endMs": 120000,
+      "durationMs": 26000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Cuando en la lucha falte la fe",
+        "y esté el alma por desfallecer,",
+        "Cristo nos dice: \"Siempre os are",
+        "gracia divina, santo poder\".a'i '"
+      ],
+      "text": "Cuando en la lucha falte la fe\ny esté el alma por desfallecer,\nCristo nos dice: \"Siempre os are\ngracia divina, santo poder\".a'i '",
+      "rawTimestamp": "02:00:00",
+      "startMs": 120000,
+      "endMs": 148000,
+      "durationMs": 28000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Gloria cantemos al Redentor,",
+        "que por nosotros quiso morir;",
+        "y que la gracia del Salvador",
+        "siempre dirija nuestro vivir."
+      ],
+      "text": "Gloria cantemos al Redentor,\nque por nosotros quiso morir;\ny que la gracia del Salvador\nsiempre dirija nuestro vivir.",
+      "rawTimestamp": "02:28:00",
+      "startMs": 148000,
+      "endMs": 180950,
+      "durationMs": 32950
+    }
+  ]
+}

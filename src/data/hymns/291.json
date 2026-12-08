@@ -1,0 +1,165 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 291,
+  "paddedNumber": "291",
+  "title": "Perdido, fui a mi Jesús",
+  "bibleReference": "Efesios 2:1-6",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "291 - Perdido, fui a mi Jesus.mp3",
+      "durationMs": 194978
+    },
+    "instrumental": {
+      "file": "291 - Perdido, fui a mi Jesus.mp3",
+      "durationMs": 195239
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Perdido, fui a mi Jesús"
+      ],
+      "text": "Perdido, fui a mi Jesús",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Perdido, fui a mi Jesús.",
+        "Él vio mi condición;",
+        "en mi alma derramó su luz;",
+        "su amor me dio perdón."
+      ],
+      "text": "Perdido, fui a mi Jesús.\nÉl vio mi condición;\nen mi alma derramó su luz;\nsu amor me dio perdón.",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 32000,
+      "durationMs": 23000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Fue primero en la cruz donde",
+        "yo vi la luz,",
+        "y mi carga de pecado dejé;",
+        "fue allí porfe do vi a Jesús,",
+        "y siempre con él feliz seré."
+      ],
+      "text": "Fue primero en la cruz donde\nyo vi la luz,\ny mi carga de pecado dejé;\nfue allí porfe do vi a Jesús,\ny siempre con él feliz seré.",
+      "rawTimestamp": "00:32:00",
+      "startMs": 32000,
+      "endMs": 54000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "En cruenta cruz mi Salvador",
+        "su sangre derramó",
+        "por este pobre pecador",
+        "a quien así salvó."
+      ],
+      "text": "En cruenta cruz mi Salvador\nsu sangre derramó\npor este pobre pecador\na quien así salvó.",
+      "rawTimestamp": "00:54:00",
+      "startMs": 54000,
+      "endMs": 77000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Fue primero en la cruz donde",
+        "yo vi la luz,",
+        "y mi carga de pecado dejé;",
+        "fue allí porfe do vi a Jesús,",
+        "y siempre con él feliz seré."
+      ],
+      "text": "Fue primero en la cruz donde\nyo vi la luz,\ny mi carga de pecado dejé;\nfue allí porfe do vi a Jesús,\ny siempre con él feliz seré.",
+      "rawTimestamp": "01:17:00",
+      "startMs": 77000,
+      "endMs": 100000,
+      "durationMs": 23000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Venció la muerte, jqué poder!,",
+        "y el Padre le exaltó",
+        "al trono, para interceder",
+        "portales cual soy yo."
+      ],
+      "text": "Venció la muerte, jqué poder!,\ny el Padre le exaltó\nal trono, para interceder\nportales cual soy yo.",
+      "rawTimestamp": "01:40:00",
+      "startMs": 100000,
+      "endMs": 122000,
+      "durationMs": 22000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Fue primero en la cruz donde",
+        "yo vi la luz,",
+        "y mi carga de pecado dejé;",
+        "fue allí porfe do vi a Jesús,",
+        "y siempre con él feliz seré."
+      ],
+      "text": "Fue primero en la cruz donde\nyo vi la luz,\ny mi carga de pecado dejé;\nfue allí porfe do vi a Jesús,\ny siempre con él feliz seré.",
+      "rawTimestamp": "02:02:00",
+      "startMs": 122000,
+      "endMs": 145000,
+      "durationMs": 23000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Aunque él se fue, conmigo está",
+        "el fiel Consolador,",
+        "el guía que me llevará",
+        "al reino del Señor."
+      ],
+      "text": "Aunque él se fue, conmigo está\nel fiel Consolador,\nel guía que me llevará\nal reino del Señor.",
+      "rawTimestamp": "02:25:00",
+      "startMs": 145000,
+      "endMs": 167000,
+      "durationMs": 22000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Fue primero en la cruz donde",
+        "yo vi la luz,",
+        "y mi carga de pecado dejé;",
+        "fue allí porfe do vi a Jesús,",
+        "y siempre con él feliz seré."
+      ],
+      "text": "Fue primero en la cruz donde\nyo vi la luz,\ny mi carga de pecado dejé;\nfue allí porfe do vi a Jesús,\ny siempre con él feliz seré.",
+      "rawTimestamp": "02:47:00",
+      "startMs": 167000,
+      "endMs": 194978,
+      "durationMs": 27978
+    }
+  ]
+}

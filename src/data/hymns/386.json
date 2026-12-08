@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 386,
+  "paddedNumber": "386",
+  "title": "Hay un lugar de paz",
+  "bibleReference": "Marcos 6:31",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "386 - Hay un lugar de paz.mp3",
+      "durationMs": 126694
+    },
+    "instrumental": {
+      "file": "386 - Hay un lugar de paz.mp3",
+      "durationMs": 126903
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Hay un lugar de paz"
+      ],
+      "text": "Hay un lugar de paz",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 25000,
+      "durationMs": 25000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Hay un lugar de paz,",
+        "de sin igual solaz,",
+        "do Cristo alivio a mi",
+        "alma da."
+      ],
+      "text": "Hay un lugar de paz,\nde sin igual solaz,\ndo Cristo alivio a mi\nalma da.",
+      "rawTimestamp": "00:25:00",
+      "startMs": 25000,
+      "endMs": 48000,
+      "durationMs": 23000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Sólo con él allí,",
+        "lejos del arduo frenesí,",
+        "le entrego mi ansiedad.",
+        "Voy al jardín a orar,"
+      ],
+      "text": "Sólo con él allí,\nlejos del arduo frenesí,\nle entrego mi ansiedad.\nVoy al jardín a orar,",
+      "rawTimestamp": "00:48:00",
+      "startMs": 48000,
+      "endMs": 77000,
+      "durationMs": 29000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "al monte a meditar",
+        "y nuevas fuerzas recibir.",
+        "De allí saldré por fe"
+      ],
+      "text": "al monte a meditar\ny nuevas fuerzas recibir.\nDe allí saldré por fe",
+      "rawTimestamp": "01:17:00",
+      "startMs": 77000,
+      "endMs": 99000,
+      "durationMs": 22000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "para servir donde él",
+        "me lleve,",
+        "brindando su amor."
+      ],
+      "text": "para servir donde él\nme lleve,\nbrindando su amor.",
+      "rawTimestamp": "01:39:00",
+      "startMs": 99000,
+      "endMs": 126694,
+      "durationMs": 27694
+    }
+  ]
+}

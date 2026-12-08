@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 42,
+  "paddedNumber": "042",
+  "title": "Queda, Señor",
+  "bibleReference": "Efesios 3:17",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "042 - Queda, Senor.mp3",
+      "durationMs": 83790
+    },
+    "instrumental": {
+      "file": "042 - Queda, Senor.mp3",
+      "durationMs": 65254
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Queda, Señor"
+      ],
+      "text": "Queda, Señor",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 19000,
+      "durationMs": 19000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Queda, Señor, en este corazón;",
+        "dame tu paz y lléname de amor;",
+        "que tu influencia permanezca",
+        "en mí;"
+      ],
+      "text": "Queda, Señor, en este corazón;\ndame tu paz y lléname de amor;\nque tu influencia permanezca\nen mí;",
+      "rawTimestamp": "00:19:00",
+      "startMs": 19000,
+      "endMs": 43000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "viva por siempre con tu",
+        "bendición. Amén."
+      ],
+      "text": "viva por siempre con tu\nbendición. Amén.",
+      "rawTimestamp": "00:43:00",
+      "startMs": 43000,
+      "endMs": 83790,
+      "durationMs": 40790
+    }
+  ]
+}

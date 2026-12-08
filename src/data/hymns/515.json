@@ -1,0 +1,158 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 515,
+  "paddedNumber": "515",
+  "title": "Despliegue el cristiano su santa bandera",
+  "bibleReference": "1 Timoteo 6:12",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "515 - Despliegue el cristiano su santa bandera.mp3",
+      "durationMs": 112457
+    },
+    "instrumental": {
+      "file": "515 - Despliegue el cristiano su santa bandera.mp3",
+      "durationMs": 112980
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Despliegue el cristiano su santa bandera"
+      ],
+      "text": "Despliegue el cristiano su santa bandera",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 11",
+      "lines": [
+        "Despliegue el cristiano su santa",
+        "bandera",
+        "ymuéstrela ufano al mundo falaz;"
+      ],
+      "text": "Despliegue el cristiano su santa\nbandera\nymuéstrela ufano al mundo falaz;",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 20000,
+      "durationMs": 12000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 11",
+      "lines": [
+        "soldados valientes, el triunfo os",
+        "espera,",
+        "seguid vuestra lucha constante y",
+        "tenaz."
+      ],
+      "text": "soldados valientes, el triunfo os\nespera,\nseguid vuestra lucha constante y\ntenaz.",
+      "rawTimestamp": "00:20:00",
+      "startMs": 20000,
+      "endMs": 32000,
+      "durationMs": 12000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 12",
+      "lines": [
+        "Despliegue el cristiano su santa",
+        "bandera",
+        "y luzca en el frente de audaz",
+        "torreón;"
+      ],
+      "text": "Despliegue el cristiano su santa\nbandera\ny luzca en el frente de audaz\ntorreón;",
+      "rawTimestamp": "00:32:00",
+      "startMs": 32000,
+      "endMs": 43000,
+      "durationMs": 11000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 12",
+      "lines": [
+        "el monte y el valle, la hermosa",
+        "pradera",
+        "contemplen ondeando su gran",
+        "pabellón."
+      ],
+      "text": "el monte y el valle, la hermosa\npradera\ncontemplen ondeando su gran\npabellón.",
+      "rawTimestamp": "00:43:00",
+      "startMs": 43000,
+      "endMs": 54000,
+      "durationMs": 11000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "Despliegue el cristiano su santa",
+        "bandera,",
+        "predique a los pueblos el Libro",
+        "inmortal;"
+      ],
+      "text": "Despliegue el cristiano su santa\nbandera,\npredique a los pueblos el Libro\ninmortal;",
+      "rawTimestamp": "00:54:00",
+      "startMs": 54000,
+      "endMs": 66000,
+      "durationMs": 12000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "presente a los hombres la luz",
+        "verdadera",
+        "que vierte ese claro, luci ente fanal."
+      ],
+      "text": "presente a los hombres la luz\nverdadera\nque vierte ese claro, luci ente fanal.",
+      "rawTimestamp": "01:06:00",
+      "startMs": 66000,
+      "endMs": 78000,
+      "durationMs": 12000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "Despliegue el cristiano su santa",
+        "bandera",
+        "y muéstrese bravo, batiéndose",
+        "fiel;"
+      ],
+      "text": "Despliegue el cristiano su santa\nbandera\ny muéstrese bravo, batiéndose\nfiel;",
+      "rawTimestamp": "01:18:00",
+      "startMs": 78000,
+      "endMs": 89000,
+      "durationMs": 11000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "ni montes ni fosos serán su barrera,",
+        "pues lucha a su lado el divino",
+        "Emanuel."
+      ],
+      "text": "ni montes ni fosos serán su barrera,\npues lucha a su lado el divino\nEmanuel.",
+      "rawTimestamp": "01:29:00",
+      "startMs": 89000,
+      "endMs": 112457,
+      "durationMs": 23457
+    }
+  ]
+}

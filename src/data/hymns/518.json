@@ -1,0 +1,278 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 518,
+  "paddedNumber": "518",
+  "title": "Jesús está buscando voluntarios hoy",
+  "bibleReference": "2 Corintios 10",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "518 - Jesus esta buscando voluntarios hoy.mp3",
+      "durationMs": 308036
+    },
+    "instrumental": {
+      "file": "518 - Jesus esta buscando voluntarios hoy.mp3",
+      "durationMs": 308036
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Jesús está buscando voluntarios hoy"
+      ],
+      "text": "Jesús está buscando voluntarios hoy",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 17000,
+      "durationMs": 17000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Jesús está buscando voluntarios",
+        "hoy,",
+        "que a la ruda lucha luego puedan"
+      ],
+      "text": "Jesús está buscando voluntarios\nhoy,\nque a la ruda lucha luego puedan",
+      "rawTimestamp": "00:17:00",
+      "startMs": 17000,
+      "endMs": 35000,
+      "durationMs": 18000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "¿quién está dispuesto a escuchar",
+        "su voz",
+        "siendo voluntario, listo a",
+        "combatir?"
+      ],
+      "text": "¿quién está dispuesto a escuchar\nsu voz\nsiendo voluntario, listo a\ncombatir?",
+      "rawTimestamp": "00:35:00",
+      "startMs": 35000,
+      "endMs": 52000,
+      "durationMs": 17000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "De Cristo voluntario tú puedes ser;",
+        "otros ya se alistan, hazlo tú;"
+      ],
+      "text": "De Cristo voluntario tú puedes ser;\notros ya se alistan, hazlo tú;",
+      "rawTimestamp": "00:52:00",
+      "startMs": 52000,
+      "endMs": 70000,
+      "durationMs": 18000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Cristo es nuestro Jefe, no hay por",
+        "qué temer.",
+        "¿Quieres ser un voluntario de",
+        "Jesús?"
+      ],
+      "text": "Cristo es nuestro Jefe, no hay por\nqué temer.\n¿Quieres ser un voluntario de\nJesús?",
+      "rawTimestamp": "01:10:00",
+      "startMs": 70000,
+      "endMs": 88000,
+      "durationMs": 18000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Nos cercan las tinieblas densas",
+        "del error,",
+        "vamos sobre abismos hondos de",
+        "maldad;"
+      ],
+      "text": "Nos cercan las tinieblas densas\ndel error,\nvamos sobre abismos hondos de\nmaldad;",
+      "rawTimestamp": "01:28:00",
+      "startMs": 88000,
+      "endMs": 106000,
+      "durationMs": 18000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "para destruirlas llama el Salvador",
+        "muchos voluntarios que amen la",
+        "verdad."
+      ],
+      "text": "para destruirlas llama el Salvador\nmuchos voluntarios que amen la\nverdad.",
+      "rawTimestamp": "01:46:00",
+      "startMs": 106000,
+      "endMs": 124000,
+      "durationMs": 18000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "De Cristo voluntario tú puedes ser;",
+        "otros ya se alistan, hazlo tú;"
+      ],
+      "text": "De Cristo voluntario tú puedes ser;\notros ya se alistan, hazlo tú;",
+      "rawTimestamp": "02:04:00",
+      "startMs": 124000,
+      "endMs": 141000,
+      "durationMs": 17000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Cristo es nuestro Jefe, no hay por",
+        "qué temer.",
+        "¿Quieres ser un voluntario de",
+        "Jesús?"
+      ],
+      "text": "Cristo es nuestro Jefe, no hay por\nqué temer.\n¿Quieres ser un voluntario de\nJesús?",
+      "rawTimestamp": "02:21:00",
+      "startMs": 141000,
+      "endMs": 159000,
+      "durationMs": 18000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "La lucha es contra el vicio, la",
+        "pereza, el mal,",
+        "contra la ignorancia de la Ley de",
+        "Dios;"
+      ],
+      "text": "La lucha es contra el vicio, la\npereza, el mal,\ncontra la ignorancia de la Ley de\nDios;",
+      "rawTimestamp": "02:39:00",
+      "startMs": 159000,
+      "endMs": 177000,
+      "durationMs": 18000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "es una campaña que no tiene",
+        "igual;",
+        "¿quieres ir a ella, deJesús en pos?"
+      ],
+      "text": "es una campaña que no tiene\nigual;\n¿quieres ir a ella, deJesús en pos?",
+      "rawTimestamp": "02:57:00",
+      "startMs": 177000,
+      "endMs": 195000,
+      "durationMs": 18000
+    },
+    {
+      "index": 12,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "De Cristo voluntario tú puedes ser;",
+        "otros ya se alistan, hazlo tú;"
+      ],
+      "text": "De Cristo voluntario tú puedes ser;\notros ya se alistan, hazlo tú;",
+      "rawTimestamp": "03:15:00",
+      "startMs": 195000,
+      "endMs": 213000,
+      "durationMs": 18000
+    },
+    {
+      "index": 13,
+      "kind": "stanza",
+      "label": "Estrofa 15",
+      "lines": [
+        "Cristo es nuestro Jefe, no hay por",
+        "qué temer.",
+        "¿Quieres ser un voluntario de",
+        "Jesús?"
+      ],
+      "text": "Cristo es nuestro Jefe, no hay por\nqué temer.\n¿Quieres ser un voluntario de\nJesús?",
+      "rawTimestamp": "03:33:00",
+      "startMs": 213000,
+      "endMs": 230000,
+      "durationMs": 17000
+    },
+    {
+      "index": 14,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "El triunfo significa que domine el",
+        "bien,",
+        "que los hombres se amen, y que la",
+        "verdad"
+      ],
+      "text": "El triunfo significa que domine el\nbien,\nque los hombres se amen, y que la\nverdad",
+      "rawTimestamp": "03:50:00",
+      "startMs": 230000,
+      "endMs": 248000,
+      "durationMs": 18000
+    },
+    {
+      "index": 15,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "reine en las conciencias, siendo su",
+        "sostén,",
+        "y ha de ser, si ayudas, una",
+        "realidad."
+      ],
+      "text": "reine en las conciencias, siendo su\nsostén,\ny ha de ser, si ayudas, una\nrealidad.",
+      "rawTimestamp": "04:08:00",
+      "startMs": 248000,
+      "endMs": 266000,
+      "durationMs": 18000
+    },
+    {
+      "index": 16,
+      "kind": "stanza",
+      "label": "Estrofa 15",
+      "lines": [
+        "De Cristo voluntario tú puedes ser;",
+        "otros ya se alistan, hazlo tú;"
+      ],
+      "text": "De Cristo voluntario tú puedes ser;\notros ya se alistan, hazlo tú;",
+      "rawTimestamp": "04:26:00",
+      "startMs": 266000,
+      "endMs": 283000,
+      "durationMs": 17000
+    },
+    {
+      "index": 17,
+      "kind": "stanza",
+      "label": "Estrofa 16",
+      "lines": [
+        "Cristo es nuestro Jefe, no hay por",
+        "qué temer.",
+        "¿Quieres ser un voluntario de",
+        "Jesús?"
+      ],
+      "text": "Cristo es nuestro Jefe, no hay por\nqué temer.\n¿Quieres ser un voluntario de\nJesús?",
+      "rawTimestamp": "04:43:00",
+      "startMs": 283000,
+      "endMs": 308036,
+      "durationMs": 25036
+    }
+  ]
+}

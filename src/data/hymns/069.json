@@ -1,0 +1,252 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 69,
+  "paddedNumber": "069",
+  "title": "Señor, mi Dios",
+  "bibleReference": "Salmo 8:1",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "069 - Senor, mi Dios.mp3",
+      "durationMs": 224783
+    },
+    "instrumental": {
+      "file": "069 - Senor, mi Dios.mp3",
+      "durationMs": 224366
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Señor, mi Dios"
+      ],
+      "text": "Señor, mi Dios",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 13000,
+      "durationMs": 13000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Señor, mi Dios, al contemplar los",
+        "cielos",
+        "y astros mil girando en derredor,"
+      ],
+      "text": "Señor, mi Dios, al contemplar los\ncielos\ny astros mil girando en derredor,",
+      "rawTimestamp": "00:13:00",
+      "startMs": 13000,
+      "endMs": 26000,
+      "durationMs": 13000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "y al oírte en retumbantes truenos,",
+        "y al contemplar el sol en su",
+        "esplendor,"
+      ],
+      "text": "y al oírte en retumbantes truenos,\ny al contemplar el sol en su\nesplendor,",
+      "rawTimestamp": "00:26:00",
+      "startMs": 26000,
+      "endMs": 38000,
+      "durationMs": 12000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Te amo y proclamo por tu gran",
+        "poder:",
+        "cuán grande eres, joh Jehová!"
+      ],
+      "text": "Te amo y proclamo por tu gran\npoder:\ncuán grande eres, joh Jehová!",
+      "rawTimestamp": "00:38:00",
+      "startMs": 38000,
+      "endMs": 50000,
+      "durationMs": 12000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Te exalto a ti con toda mi alma",
+        "y ser:",
+        "i Grande eres tú!",
+        "- iGrande eres tú!"
+      ],
+      "text": "Te exalto a ti con toda mi alma\ny ser:\ni Grande eres tú!\n- iGrande eres tú!",
+      "rawTimestamp": "00:50:00",
+      "startMs": 50000,
+      "endMs": 65000,
+      "durationMs": 15000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Al contemplar arroyos y florestas,",
+        "los pajarillos oigo en su cantar,",
+        "y alrededor percibo mil bellezas,",
+        "y brisa suave viene a refrescar."
+      ],
+      "text": "Al contemplar arroyos y florestas,\nlos pajarillos oigo en su cantar,\ny alrededor percibo mil bellezas,\ny brisa suave viene a refrescar.",
+      "rawTimestamp": "01:05:00",
+      "startMs": 65000,
+      "endMs": 89000,
+      "durationMs": 24000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Te amo y proclamo por tu gran",
+        "poder:",
+        "cuán grande eres, joh Jehová!"
+      ],
+      "text": "Te amo y proclamo por tu gran\npoder:\ncuán grande eres, joh Jehová!",
+      "rawTimestamp": "01:29:00",
+      "startMs": 89000,
+      "endMs": 101000,
+      "durationMs": 12000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Te exalto a ti con toda mi alma",
+        "y ser:",
+        "i Grande eres tú!",
+        "- iGrande eres tú!"
+      ],
+      "text": "Te exalto a ti con toda mi alma\ny ser:\ni Grande eres tú!\n- iGrande eres tú!",
+      "rawTimestamp": "01:41:00",
+      "startMs": 101000,
+      "endMs": 115000,
+      "durationMs": 14000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Y cuando pienso en ti, Señor",
+        "querido,",
+        "quien por mis culpas en penosa",
+        "cruz"
+      ],
+      "text": "Y cuando pienso en ti, Señor\nquerido,\nquien por mis culpas en penosa\ncruz",
+      "rawTimestamp": "01:55:00",
+      "startMs": 115000,
+      "endMs": 128000,
+      "durationMs": 13000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "dolor sufriste que hombre no ha",
+        "sufrido,",
+        "icuánto te quiero, amado y buen",
+        "Jesús!"
+      ],
+      "text": "dolor sufriste que hombre no ha\nsufrido,\nicuánto te quiero, amado y buen\nJesús!",
+      "rawTimestamp": "02:08:00",
+      "startMs": 128000,
+      "endMs": 140000,
+      "durationMs": 12000
+    },
+    {
+      "index": 11,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Te amo y proclamo por tu gran",
+        "poder:",
+        "cuán grande eres, joh Jehová!"
+      ],
+      "text": "Te amo y proclamo por tu gran\npoder:\ncuán grande eres, joh Jehová!",
+      "rawTimestamp": "02:20:00",
+      "startMs": 140000,
+      "endMs": 152000,
+      "durationMs": 12000
+    },
+    {
+      "index": 12,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Te exalto a ti con toda mi alma",
+        "y ser:",
+        "i Grande eres tú!",
+        "- iGrande eres tú!"
+      ],
+      "text": "Te exalto a ti con toda mi alma\ny ser:\ni Grande eres tú!\n- iGrande eres tú!",
+      "rawTimestamp": "02:32:00",
+      "startMs": 152000,
+      "endMs": 166000,
+      "durationMs": 14000
+    },
+    {
+      "index": 13,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Y cuando vengas en brillante",
+        "gloria",
+        "me llevarás con gozo a mi hogar.",
+        "Te alabaré por darme la victoria;",
+        "tu gran poder y gloria he de cantar."
+      ],
+      "text": "Y cuando vengas en brillante\ngloria\nme llevarás con gozo a mi hogar.\nTe alabaré por darme la victoria;\ntu gran poder y gloria he de cantar.",
+      "rawTimestamp": "02:46:00",
+      "startMs": 166000,
+      "endMs": 191000,
+      "durationMs": 25000
+    },
+    {
+      "index": 14,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Te amo y proclamo por tu gran",
+        "poder:",
+        "cuán grande eres, joh Jehová!"
+      ],
+      "text": "Te amo y proclamo por tu gran\npoder:\ncuán grande eres, joh Jehová!",
+      "rawTimestamp": "03:11:00",
+      "startMs": 191000,
+      "endMs": 203000,
+      "durationMs": 12000
+    },
+    {
+      "index": 15,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Te exalto a ti con toda mi alma",
+        "y ser:",
+        "i Grande eres tú!",
+        "- iGrande eres tú!"
+      ],
+      "text": "Te exalto a ti con toda mi alma\ny ser:\ni Grande eres tú!\n- iGrande eres tú!",
+      "rawTimestamp": "03:23:00",
+      "startMs": 203000,
+      "endMs": 224783,
+      "durationMs": 21783
+    }
+  ]
+}

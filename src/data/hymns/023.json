@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 23,
+  "paddedNumber": "023",
+  "title": "¡Silencio! ¡Silencio!",
+  "bibleReference": "Salmo 46:10",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "023 - Silencio Silencio.mp3",
+      "durationMs": 162638
+    },
+    "instrumental": {
+      "file": "023 - Silencio Silencio.mp3",
+      "durationMs": 162377
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¡Silencio! ¡Silencio!"
+      ],
+      "text": "¡Silencio! ¡Silencio!",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Silencio! Silencio!",
+        "en este lugar;",
+        "isilencio! silencio",
+        "habéis de guardar."
+      ],
+      "text": "Silencio! Silencio!\nen este lugar;\nisilencio! silencio\nhabéis de guardar.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 34000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Quedad en silencio",
+        "en este lugar;",
+        "silencio, silencio",
+        "guardad al orar."
+      ],
+      "text": "Quedad en silencio\nen este lugar;\nsilencio, silencio\nguardad al orar.",
+      "rawTimestamp": "00:34:00",
+      "startMs": 34000,
+      "endMs": 59000,
+      "durationMs": 25000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Silencio! Silencio!",
+        "Es tiempo de orar,",
+        "la gracia divina",
+        "podréis disfrutar."
+      ],
+      "text": "Silencio! Silencio!\nEs tiempo de orar,\nla gracia divina\npodréis disfrutar.",
+      "rawTimestamp": "00:59:00",
+      "startMs": 59000,
+      "endMs": 83000,
+      "durationMs": 24000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Quedad en silencio",
+        "en este lugar;",
+        "silencio, silencio",
+        "guardad al orar."
+      ],
+      "text": "Quedad en silencio\nen este lugar;\nsilencio, silencio\nguardad al orar.",
+      "rawTimestamp": "01:23:00",
+      "startMs": 83000,
+      "endMs": 107000,
+      "durationMs": 24000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Silencio! Silencio!",
+        "su amor recordad.",
+        "A Dios, pues, postrados,",
+        "honor tributad."
+      ],
+      "text": "Silencio! Silencio!\nsu amor recordad.\nA Dios, pues, postrados,\nhonor tributad.",
+      "rawTimestamp": "01:47:00",
+      "startMs": 107000,
+      "endMs": 131000,
+      "durationMs": 24000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Quedad en silencio",
+        "en este lugar;",
+        "silencio, silencio",
+        "guardad al orar."
+      ],
+      "text": "Quedad en silencio\nen este lugar;\nsilencio, silencio\nguardad al orar.",
+      "rawTimestamp": "02:11:00",
+      "startMs": 131000,
+      "endMs": 162638,
+      "durationMs": 31638
+    }
+  ]
+}

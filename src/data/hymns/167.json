@@ -1,0 +1,174 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 167,
+  "paddedNumber": "167",
+  "title": "¿Quién en deslumbrante gloria?",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "167 - Quien en deslumbrante gloria.mp3",
+      "durationMs": 202605
+    },
+    "instrumental": {
+      "file": "167 - Quien en deslumbrante gloria.mp3",
+      "durationMs": 202501
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¿Quién en deslumbrante gloria?"
+      ],
+      "text": "¿Quién en deslumbrante gloria?",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 18000,
+      "durationMs": 18000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "¿Quién en deslumbrante gloria",
+        "con sus huestes está?",
+        "¿Quién con célica armadura",
+        "delante de ellos va?"
+      ],
+      "text": "¿Quién en deslumbrante gloria\ncon sus huestes está?\n¿Quién con célica armadura\ndelante de ellos va?",
+      "rawTimestamp": "00:18:00",
+      "startMs": 18000,
+      "endMs": 38000,
+      "durationMs": 20000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iVe adelante, Señor, supremo",
+        "Rey!",
+        "En gloria sublime y santa",
+        "majestad."
+      ],
+      "text": "iVe adelante, Señor, supremo\nRey!\nEn gloria sublime y santa\nmajestad.",
+      "rawTimestamp": "00:38:00",
+      "startMs": 38000,
+      "endMs": 58000,
+      "durationMs": 20000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "iVe adelante, a la victoria, ve!,",
+        "que cielo y tierra tuyos son,",
+        "Señor, supremo Rey."
+      ],
+      "text": "iVe adelante, a la victoria, ve!,\nque cielo y tierra tuyos son,\nSeñor, supremo Rey.",
+      "rawTimestamp": "00:58:00",
+      "startMs": 58000,
+      "endMs": 78000,
+      "durationMs": 20000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Canta, pueblo remanente,",
+        "presto salvo serás;",
+        "pronto fin tendrán tus pruebas",
+        "si con el Rey estás."
+      ],
+      "text": "Canta, pueblo remanente,\npresto salvo serás;\npronto fin tendrán tus pruebas\nsi con el Rey estás.",
+      "rawTimestamp": "01:18:00",
+      "startMs": 78000,
+      "endMs": 97000,
+      "durationMs": 19000
+    },
+    {
+      "index": 6,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iVe adelante, Señor, supremo",
+        "Rey!",
+        "En gloria sublime y santa",
+        "majestad."
+      ],
+      "text": "iVe adelante, Señor, supremo\nRey!\nEn gloria sublime y santa\nmajestad.",
+      "rawTimestamp": "01:37:00",
+      "startMs": 97000,
+      "endMs": 117000,
+      "durationMs": 20000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "iVe adelante, a la victoria, ve!,",
+        "que cielo y tierra tuyos son,",
+        "Señor, supremo Rey."
+      ],
+      "text": "iVe adelante, a la victoria, ve!,\nque cielo y tierra tuyos son,\nSeñor, supremo Rey.",
+      "rawTimestamp": "01:57:00",
+      "startMs": 117000,
+      "endMs": 137000,
+      "durationMs": 20000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Oh, ven pronto, santo día",
+        "de esplendor sin igual,",
+        "cuando en hermosura vuelva",
+        "Jesús, Rey eternal."
+      ],
+      "text": "Oh, ven pronto, santo día\nde esplendor sin igual,\ncuando en hermosura vuelva\nJesús, Rey eternal.",
+      "rawTimestamp": "02:17:00",
+      "startMs": 137000,
+      "endMs": 157000,
+      "durationMs": 20000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iVe adelante, Señor, supremo",
+        "Rey!",
+        "En gloria sublime y santa",
+        "majestad."
+      ],
+      "text": "iVe adelante, Señor, supremo\nRey!\nEn gloria sublime y santa\nmajestad.",
+      "rawTimestamp": "02:37:00",
+      "startMs": 157000,
+      "endMs": 176000,
+      "durationMs": 19000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "iVe adelante, a la victoria, ve!,",
+        "que cielo y tierra tuyos son,",
+        "Señor, supremo Rey."
+      ],
+      "text": "iVe adelante, a la victoria, ve!,\nque cielo y tierra tuyos son,\nSeñor, supremo Rey.",
+      "rawTimestamp": "02:56:00",
+      "startMs": 176000,
+      "endMs": 202605,
+      "durationMs": 26605
+    }
+  ]
+}

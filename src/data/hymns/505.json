@@ -1,0 +1,145 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 505,
+  "paddedNumber": "505",
+  "title": "Hijo del reino",
+  "bibleReference": "Romanos 13:11",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "505 - Hijo del reino.mp3",
+      "durationMs": 119719
+    },
+    "instrumental": {
+      "file": "505 - Hijo del reino.mp3",
+      "durationMs": 119719
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Hijo del reino"
+      ],
+      "text": "Hijo del reino",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 12000,
+      "durationMs": 12000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 11",
+      "lines": [
+        "Hijo del reino, ¿por qué estás",
+        "durmiendo,",
+        "cuando a la vista se halla",
+        "tu hogar?"
+      ],
+      "text": "Hijo del reino, ¿por qué estás\ndurmiendo,\ncuando a la vista se halla\ntu hogar?",
+      "rawTimestamp": "00:12:00",
+      "startMs": 12000,
+      "endMs": 24000,
+      "durationMs": 12000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 12",
+      "lines": [
+        "Presto levántate, ciñe",
+        "tus armas;",
+        "en el conflicto tendrás",
+        "que luchar."
+      ],
+      "text": "Presto levántate, ciñe\ntus armas;\nen el conflicto tendrás\nque luchar.",
+      "rawTimestamp": "00:24:00",
+      "startMs": 24000,
+      "endMs": 37000,
+      "durationMs": 13000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "Hijo del reino, ¿por qué",
+        "tardas tanto,",
+        "cuando delante el premio"
+      ],
+      "text": "Hijo del reino, ¿por qué\ntardas tanto,\ncuando delante el premio",
+      "rawTimestamp": "00:37:00",
+      "startMs": 37000,
+      "endMs": 49000,
+      "durationMs": 12000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "Álzate, vístete, Cristo",
+        "se acerca;",
+        "sal a su encuentro,",
+        "recibe atu Rey."
+      ],
+      "text": "Álzate, vístete, Cristo\nse acerca;\nsal a su encuentro,\nrecibe atu Rey.",
+      "rawTimestamp": "00:49:00",
+      "startMs": 49000,
+      "endMs": 61000,
+      "durationMs": 12000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "No sigas más tras placeres",
+        "mundanos:",
+        "ves que su encanto",
+        "pasando se va;"
+      ],
+      "text": "No sigas más tras placeres\nmundanos:\nves que su encanto\npasando se va;",
+      "rawTimestamp": "01:01:00",
+      "startMs": 61000,
+      "endMs": 73000,
+      "durationMs": 12000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "rompe los lazos con",
+        "que estás atado;",
+        "a Cristo acude, que",
+        "te amparará."
+      ],
+      "text": "rompe los lazos con\nque estás atado;\na Cristo acude, que\nte amparará.",
+      "rawTimestamp": "01:13:00",
+      "startMs": 73000,
+      "endMs": 85000,
+      "durationMs": 12000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "Fija tu vista constante en el Cielo;",
+        "pasa la noche de tribulación;",
+        "sobre las cúspides ya rompe el alba;,",
+        "ihijo del reino, prorrumpe en",
+        "canción!"
+      ],
+      "text": "Fija tu vista constante en el Cielo;\npasa la noche de tribulación;\nsobre las cúspides ya rompe el alba;,\nihijo del reino, prorrumpe en\ncanción!",
+      "rawTimestamp": "01:25:00",
+      "startMs": 85000,
+      "endMs": 119719,
+      "durationMs": 34719
+    }
+  ]
+}

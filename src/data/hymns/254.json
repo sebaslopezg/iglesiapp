@@ -1,0 +1,216 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 254,
+  "paddedNumber": "254",
+  "title": "Anhelo ser limpio",
+  "bibleReference": "Isaías 1:18",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "254 - Anhelo ser limpio.mp3",
+      "durationMs": 203076
+    },
+    "instrumental": {
+      "file": "254 - Anhelo ser limpio.mp3",
+      "durationMs": 203494
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Anhelo ser limpio"
+      ],
+      "text": "Anhelo ser limpio",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 14000,
+      "durationMs": 14000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Anhelo ser limpio y completo,",
+        "Jesús;",
+        "que mores en mi alma en tu fúlgida",
+        "luz."
+      ],
+      "text": "Anhelo ser limpio y completo,\nJesús;\nque mores en mi alma en tu fúlgida\nluz.",
+      "rawTimestamp": "00:14:00",
+      "startMs": 14000,
+      "endMs": 29000,
+      "durationMs": 15000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Mis ídolos rompe, los que antes",
+        "amé.",
+        "iOh!, lávame y blanco cual nieve",
+        "seré."
+      ],
+      "text": "Mis ídolos rompe, los que antes\namé.\niOh!, lávame y blanco cual nieve\nseré.",
+      "rawTimestamp": "00:29:00",
+      "startMs": 29000,
+      "endMs": 44000,
+      "durationMs": 15000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Que solo así ser limpio podré.",
+        "iOh!, lávame tú, y cual nieve",
+        "seré."
+      ],
+      "text": "Que solo así ser limpio podré.\niOh!, lávame tú, y cual nieve\nseré.",
+      "rawTimestamp": "00:44:00",
+      "startMs": 44000,
+      "endMs": 59000,
+      "durationMs": 15000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "iOh, mírame desde tu trono de",
+        "amor!",
+        "Haz mi sacrificio completo, Señor."
+      ],
+      "text": "iOh, mírame desde tu trono de\namor!\nHaz mi sacrificio completo, Señor.",
+      "rawTimestamp": "00:59:00",
+      "startMs": 59000,
+      "endMs": 75000,
+      "durationMs": 16000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Te quiero rendir cuanto soy,",
+        "cuanto sé.",
+        "Pues lávame y blanco cual nieve",
+        "seré."
+      ],
+      "text": "Te quiero rendir cuanto soy,\ncuanto sé.\nPues lávame y blanco cual nieve\nseré.",
+      "rawTimestamp": "01:15:00",
+      "startMs": 75000,
+      "endMs": 90000,
+      "durationMs": 15000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Que solo así ser limpio podré.",
+        "iOh!, lávame tú, y cual nieve",
+        "seré."
+      ],
+      "text": "Que solo así ser limpio podré.\niOh!, lávame tú, y cual nieve\nseré.",
+      "rawTimestamp": "01:30:00",
+      "startMs": 90000,
+      "endMs": 105000,
+      "durationMs": 15000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Jesús, te suplico, postrado a tus",
+        "pies,",
+        "tu propia, perfecta justicia me des."
+      ],
+      "text": "Jesús, te suplico, postrado a tus\npies,\ntu propia, perfecta justicia me des.",
+      "rawTimestamp": "01:45:00",
+      "startMs": 105000,
+      "endMs": 121000,
+      "durationMs": 16000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Tu sangre expiatoria, la veo porfe.",
+        "iOh!, lávame y blanco cual nieve",
+        "seré."
+      ],
+      "text": "Tu sangre expiatoria, la veo porfe.\niOh!, lávame y blanco cual nieve\nseré.",
+      "rawTimestamp": "02:01:00",
+      "startMs": 121000,
+      "endMs": 136000,
+      "durationMs": 15000
+    },
+    {
+      "index": 10,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Que solo así ser limpio podré.",
+        "iOh!, lávame tú, y cual nieve",
+        "seré."
+      ],
+      "text": "Que solo así ser limpio podré.\niOh!, lávame tú, y cual nieve\nseré.",
+      "rawTimestamp": "02:16:00",
+      "startMs": 136000,
+      "endMs": 152000,
+      "durationMs": 16000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Ve cómo paciente te espero aquí.",
+        "Un corazón nuevo pon dentro",
+        "de mí."
+      ],
+      "text": "Ve cómo paciente te espero aquí.\nUn corazón nuevo pon dentro\nde mí.",
+      "rawTimestamp": "02:32:00",
+      "startMs": 152000,
+      "endMs": 167000,
+      "durationMs": 15000
+    },
+    {
+      "index": 12,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Jamás rechazaste al que a ti fue.",
+        "Pues lávame y blanco cual nieve",
+        "seré."
+      ],
+      "text": "Jamás rechazaste al que a ti fue.\nPues lávame y blanco cual nieve\nseré.",
+      "rawTimestamp": "02:47:00",
+      "startMs": 167000,
+      "endMs": 182000,
+      "durationMs": 15000
+    },
+    {
+      "index": 13,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Que solo así ser limpio podré.",
+        "iOh!, lávame tú, y cual nieve",
+        "seré."
+      ],
+      "text": "Que solo así ser limpio podré.\niOh!, lávame tú, y cual nieve\nseré.",
+      "rawTimestamp": "03:02:00",
+      "startMs": 182000,
+      "endMs": 203076,
+      "durationMs": 21076
+    }
+  ]
+}

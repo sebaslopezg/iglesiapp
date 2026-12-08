@@ -1,0 +1,121 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 588,
+  "paddedNumber": "588",
+  "title": "Ven, alma que lloras",
+  "bibleReference": "Mateo 5:4",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "588 - Ven, alma que lloras.mp3",
+      "durationMs": 163422
+    },
+    "instrumental": {
+      "file": "588 - Ven, alma que lloras.mp3",
+      "durationMs": 163318
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Ven, alma que lloras"
+      ],
+      "text": "Ven, alma que lloras",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Ven, alma que lloras, ven al",
+        "Salvador;",
+        "en tus tristes horas dile tu dolor."
+      ],
+      "text": "Ven, alma que lloras, ven al\nSalvador;\nen tus tristes horas dile tu dolor.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 34000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Sí, dile tu duelo; ven tal como estás;",
+        "habla sin recelo, y no llores más."
+      ],
+      "text": "Sí, dile tu duelo; ven tal como estás;\nhabla sin recelo, y no llores más.",
+      "rawTimestamp": "00:34:00",
+      "startMs": 34000,
+      "endMs": 58000,
+      "durationMs": 24000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Penas y tristezas, di las al Señor;",
+        "crueles desventuras, lágrimas y",
+        "error;"
+      ],
+      "text": "Penas y tristezas, di las al Señor;\ncrueles desventuras, lágrimas y\nerror;",
+      "rawTimestamp": "00:58:00",
+      "startMs": 58000,
+      "endMs": 82000,
+      "durationMs": 24000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "en su tierno seno tú descansarás;",
+        "ven, Cristo es bueno, y no llores",
+        "más."
+      ],
+      "text": "en su tierno seno tú descansarás;\nven, Cristo es bueno, y no llores\nmás.",
+      "rawTimestamp": "01:22:00",
+      "startMs": 82000,
+      "endMs": 106000,
+      "durationMs": 24000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Guía al extraviado, muéstrale tu",
+        "luz.",
+        "Lleva al angustiado al manso Jesús."
+      ],
+      "text": "Guía al extraviado, muéstrale tu\nluz.\nLleva al angustiado al manso Jesús.",
+      "rawTimestamp": "01:46:00",
+      "startMs": 106000,
+      "endMs": 130000,
+      "durationMs": 24000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "La bendita nueva de celeste paz",
+        "al triste, pues, lleva, y no llores más."
+      ],
+      "text": "La bendita nueva de celeste paz\nal triste, pues, lleva, y no llores más.",
+      "rawTimestamp": "02:10:00",
+      "startMs": 130000,
+      "endMs": 163422,
+      "durationMs": 33422
+    }
+  ]
+}

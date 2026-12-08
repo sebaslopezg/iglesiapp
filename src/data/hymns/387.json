@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 387,
+  "paddedNumber": "387",
+  "title": "Aparte del mundo",
+  "bibleReference": "Marcos 6:31",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "387 - Aparte del mundo.mp3",
+      "durationMs": 149446
+    },
+    "instrumental": {
+      "file": "387 - Aparte del mundo.mp3",
+      "durationMs": 149603
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Aparte del mundo"
+      ],
+      "text": "Aparte del mundo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 13000,
+      "durationMs": 13000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Aparte del mundo, Señor,",
+        "me retiro,",
+        "de lucha y tumultos ansioso",
+        "de huir;"
+      ],
+      "text": "Aparte del mundo, Señor,\nme retiro,\nde lucha y tumultos ansioso\nde huir;",
+      "rawTimestamp": "00:13:00",
+      "startMs": 13000,
+      "endMs": 29000,
+      "durationMs": 16000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "de escenas horribles do",
+        "el mal victorioso",
+        "extiende sus redes y se",
+        "hace servir."
+      ],
+      "text": "de escenas horribles do\nel mal victorioso\nextiende sus redes y se\nhace servir.",
+      "rawTimestamp": "00:29:00",
+      "startMs": 29000,
+      "endMs": 45000,
+      "durationMs": 16000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "El sitio apartado, la sombra",
+        "tranquila,",
+        "convienen al culto de ruego",
+        "y loor;"
+      ],
+      "text": "El sitio apartado, la sombra\ntranquila,\nconvienen al culto de ruego\ny loor;",
+      "rawTimestamp": "00:45:00",
+      "startMs": 45000,
+      "endMs": 60000,
+      "durationMs": 15000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "tu mano divina los hizo,",
+        "sin duda,",
+        "en bien del que humilde",
+        "te sigue, Señor."
+      ],
+      "text": "tu mano divina los hizo,\nsin duda,\nen bien del que humilde\nte sigue, Señor.",
+      "rawTimestamp": "01:00:00",
+      "startMs": 60000,
+      "endMs": 76000,
+      "durationMs": 16000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Allí, si tu aliento inspira",
+        "a mi alma,",
+        "y llega la gracia mi pecho",
+        "a tocar,"
+      ],
+      "text": "Allí, si tu aliento inspira\na mi alma,\ny llega la gracia mi pecho\na tocar,",
+      "rawTimestamp": "01:16:00",
+      "startMs": 76000,
+      "endMs": 92000,
+      "durationMs": 16000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "mis labios podrán, en tu",
+        "altar encendidos,",
+        "cantar alabanza a tu gloria",
+        "sin par."
+      ],
+      "text": "mis labios podrán, en tu\naltar encendidos,\ncantar alabanza a tu gloria\nsin par.",
+      "rawTimestamp": "01:32:00",
+      "startMs": 92000,
+      "endMs": 108000,
+      "durationMs": 16000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Te debo tributos de amor",
+        "y de gracias",
+        "por este abundante y",
+        "glorioso festín,"
+      ],
+      "text": "Te debo tributos de amor\ny de gracias\npor este abundante y\nglorioso festín,",
+      "rawTimestamp": "01:48:00",
+      "startMs": 108000,
+      "endMs": 125000,
+      "durationMs": 17000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "y cantos que puedan oírse",
+        "en los cielos",
+        "por años sin cuento, por",
+        "siglos sin fin."
+      ],
+      "text": "y cantos que puedan oírse\nen los cielos\npor años sin cuento, por\nsiglos sin fin.",
+      "rawTimestamp": "02:05:00",
+      "startMs": 125000,
+      "endMs": 149446,
+      "durationMs": 24446
+    }
+  ]
+}

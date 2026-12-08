@@ -1,0 +1,177 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 551,
+  "paddedNumber": "551",
+  "title": "Embajador soy de mi Rey",
+  "bibleReference": "2 Corintios 5:20",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "551 - Embajador soy de mi Rey.mp3",
+      "durationMs": 168124
+    },
+    "instrumental": {
+      "file": "551 - Embajador soy de mi Rey.mp3",
+      "durationMs": 167602
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Embajador soy de mi Rey"
+      ],
+      "text": "Embajador soy de mi Rey",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 11000,
+      "durationMs": 11000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Soy peregrino aquí;",
+        "no hallo do morar;",
+        "en áurea playa está",
+        "mi muy lejano hogar;"
+      ],
+      "text": "Soy peregrino aquí;\nno hallo do morar;\nen áurea playa está\nmi muy lejano hogar;",
+      "rawTimestamp": "00:11:00",
+      "startMs": 11000,
+      "endMs": 24000,
+      "durationMs": 13000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "yo soy embajador",
+        "del reino allende el mar;",
+        "embajador soy de mi Rey."
+      ],
+      "text": "yo soy embajador\ndel reino allende el mar;\nembajador soy de mi Rey.",
+      "rawTimestamp": "00:24:00",
+      "startMs": 24000,
+      "endMs": 36000,
+      "durationMs": 12000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Mensaje traigo que anunciar,",
+        "que aun ángeles quisieran dar.",
+        "\"Reconciliaos hoy\",",
+        "es la divina voz,",
+        "\"reconciliaos hoy con Dios\""
+      ],
+      "text": "Mensaje traigo que anunciar,\nque aun ángeles quisieran dar.\n\"Reconciliaos hoy\",\nes la divina voz,\n\"reconciliaos hoy con Dios\"",
+      "rawTimestamp": "00:36:00",
+      "startMs": 36000,
+      "endMs": 61000,
+      "durationMs": 25000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Mi Rey implora a los",
+        "de senda mundanal",
+        "que se arrepientan del",
+        "pecado tan fatal;"
+      ],
+      "text": "Mi Rey implora a los\nde senda mundanal\nque se arrepientan del\npecado tan fatal;",
+      "rawTimestamp": "01:01:00",
+      "startMs": 61000,
+      "endMs": 75000,
+      "durationMs": 14000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "que presten atención",
+        "al ruego celestial;",
+        "embajador soy de mi Rey."
+      ],
+      "text": "que presten atención\nal ruego celestial;\nembajador soy de mi Rey.",
+      "rawTimestamp": "01:15:00",
+      "startMs": 75000,
+      "endMs": 86000,
+      "durationMs": 11000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Mensaje traigo que anunciar,",
+        "que aun ángeles quisieran dar.",
+        "\"Reconciliaos hoy\",",
+        "es la divina voz,",
+        "\"reconciliaos hoy con Dios\""
+      ],
+      "text": "Mensaje traigo que anunciar,\nque aun ángeles quisieran dar.\n\"Reconciliaos hoy\",\nes la divina voz,\n\"reconciliaos hoy con Dios\"",
+      "rawTimestamp": "01:26:00",
+      "startMs": 86000,
+      "endMs": 111000,
+      "durationMs": 25000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Más bello es mi hogar",
+        "que el valle de Sarón;",
+        "hay plena paz y amor",
+        "en toda su extensión;"
+      ],
+      "text": "Más bello es mi hogar\nque el valle de Sarón;\nhay plena paz y amor\nen toda su extensión;",
+      "rawTimestamp": "01:51:00",
+      "startMs": 111000,
+      "endMs": 125000,
+      "durationMs": 14000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "y porque allí tengáis",
+        "eterna posesión,",
+        "embajador soy de mi Rey."
+      ],
+      "text": "y porque allí tengáis\neterna posesión,\nembajador soy de mi Rey.",
+      "rawTimestamp": "02:05:00",
+      "startMs": 125000,
+      "endMs": 136000,
+      "durationMs": 11000
+    },
+    {
+      "index": 10,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Mensaje traigo que anunciar,",
+        "que aun ángeles quisieran dar.",
+        "\"Reconciliaos hoy\",",
+        "es la divina voz,",
+        "\"reconciliaos hoy con Dios\""
+      ],
+      "text": "Mensaje traigo que anunciar,\nque aun ángeles quisieran dar.\n\"Reconciliaos hoy\",\nes la divina voz,\n\"reconciliaos hoy con Dios\"",
+      "rawTimestamp": "02:16:00",
+      "startMs": 136000,
+      "endMs": 168124,
+      "durationMs": 32124
+    }
+  ]
+}

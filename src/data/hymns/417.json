@@ -1,0 +1,153 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 417,
+  "paddedNumber": "417",
+  "title": "Dame la fe de mi Jesús",
+  "bibleReference": "Judas 13",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "417 - Dame la fe de mi Jesus.mp3",
+      "durationMs": 188630
+    },
+    "instrumental": {
+      "file": "417 - Dame la fe de mi Jesus.mp3",
+      "durationMs": 188839
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Dame la fe de mi Jesús"
+      ],
+      "text": "Dame la fe de mi Jesús",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 15000,
+      "durationMs": 15000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Dame la fe de mi Jesús,",
+        "es mi oración, oh buen Señor:",
+        "la fe que al alma da la paz,"
+      ],
+      "text": "Dame la fe de mi Jesús,\nes mi oración, oh buen Señor:\nla fe que al alma da la paz,",
+      "rawTimestamp": "00:15:00",
+      "startMs": 15000,
+      "endMs": 35000,
+      "durationMs": 20000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "la fe que salva de temor;",
+        "fe de los santos galardón,",
+        "gloriosa fe de salvación."
+      ],
+      "text": "la fe que salva de temor;\nfe de los santos galardón,\ngloriosa fe de salvación.",
+      "rawTimestamp": "00:35:00",
+      "startMs": 35000,
+      "endMs": 57000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Dame la fe que trae poder,",
+        "que a los demonios da terror;",
+        "que fieras no podrán vencer,"
+      ],
+      "text": "Dame la fe que trae poder,\nque a los demonios da terror;\nque fieras no podrán vencer,",
+      "rawTimestamp": "00:57:00",
+      "startMs": 57000,
+      "endMs": 77000,
+      "durationMs": 20000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "ni dominarla el opresor;",
+        "fe de los santos galardón,",
+        "gloriosa fe de salvación."
+      ],
+      "text": "ni dominarla el opresor;\nfe de los santos galardón,\ngloriosa fe de salvación.",
+      "rawTimestamp": "01:17:00",
+      "startMs": 77000,
+      "endMs": 99000,
+      "durationMs": 22000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Dame la fe que vencerá,",
+        "bendita fe de mi Jesús.",
+        "Dame la fe que fijará"
+      ],
+      "text": "Dame la fe que vencerá,\nbendita fe de mi Jesús.\nDame la fe que fijará",
+      "rawTimestamp": "01:39:00",
+      "startMs": 99000,
+      "endMs": 119000,
+      "durationMs": 20000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "mi vista en su divina cruz;",
+        "fe de los santos galardón,",
+        "gloriosa fe de salvación."
+      ],
+      "text": "mi vista en su divina cruz;\nfe de los santos galardón,\ngloriosa fe de salvación.",
+      "rawTimestamp": "01:59:00",
+      "startMs": 119000,
+      "endMs": 138000,
+      "durationMs": 19000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Dame la fe que da el valor,",
+        "que ayuda al débil a triunfar,",
+        "que todo sufre con amor"
+      ],
+      "text": "Dame la fe que da el valor,\nque ayuda al débil a triunfar,\nque todo sufre con amor",
+      "rawTimestamp": "02:18:00",
+      "startMs": 138000,
+      "endMs": 159000,
+      "durationMs": 21000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "y puede en el dolor cantar;",
+        "fe de los santos galardón,",
+        "gloriosa fe de salvación."
+      ],
+      "text": "y puede en el dolor cantar;\nfe de los santos galardón,\ngloriosa fe de salvación.",
+      "rawTimestamp": "02:39:00",
+      "startMs": 159000,
+      "endMs": 188630,
+      "durationMs": 29630
+    }
+  ]
+}

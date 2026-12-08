@@ -1,0 +1,177 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 415,
+  "paddedNumber": "415",
+  "title": "Salvo en los tiernos brazos",
+  "bibleReference": "Deuteronomio 33:27",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "415 - Salvo en los tiernos brazos.mp3",
+      "durationMs": 194769
+    },
+    "instrumental": {
+      "file": "415 - Salvo en los tiernos brazos.mp3",
+      "durationMs": 195082
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Salvo en los tiernos brazos"
+      ],
+      "text": "Salvo en los tiernos brazos",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 7000,
+      "durationMs": 7000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Salvo en los tiernos brazos",
+        "de mi Jesús seré,",
+        "y en su amoroso pecho",
+        "siempre reposaré."
+      ],
+      "text": "Salvo en los tiernos brazos\nde mi Jesús seré,\ny en su amoroso pecho\nsiempre reposaré.",
+      "rawTimestamp": "00:07:00",
+      "startMs": 7000,
+      "endMs": 27000,
+      "durationMs": 20000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Este es sin duda el eco",
+        "de celestial canción,",
+        "que de inefable gozo",
+        "llena mi corazón."
+      ],
+      "text": "Este es sin duda el eco\nde celestial canción,\nque de inefable gozo\nllena mi corazón.",
+      "rawTimestamp": "00:27:00",
+      "startMs": 27000,
+      "endMs": 47000,
+      "durationMs": 20000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Salvo en los tiernos brazos",
+        "de mi Jesús seré,",
+        "y en su amoroso pecho",
+        "siempre reposaré."
+      ],
+      "text": "Salvo en los tiernos brazos\nde mi Jesús seré,\ny en su amoroso pecho\nsiempre reposaré.",
+      "rawTimestamp": "00:47:00",
+      "startMs": 47000,
+      "endMs": 68000,
+      "durationMs": 21000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "En sus amantes brazos",
+        "hallo solicitud;",
+        "líbrame de tristeza,",
+        "líbrame de inquietud."
+      ],
+      "text": "En sus amantes brazos\nhallo solicitud;\nlíbrame de tristeza,\nlíbrame de inquietud.",
+      "rawTimestamp": "01:08:00",
+      "startMs": 68000,
+      "endMs": 88000,
+      "durationMs": 20000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Y si vinieren pruebas,",
+        "fáci les pasarán;",
+        "lágrimas si vertiere,",
+        "pronto se enjugarán."
+      ],
+      "text": "Y si vinieren pruebas,\nfáci les pasarán;\nlágrimas si vertiere,\npronto se enjugarán.",
+      "rawTimestamp": "01:28:00",
+      "startMs": 88000,
+      "endMs": 108000,
+      "durationMs": 20000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Salvo en los tiernos brazos",
+        "de mi Jesús seré,",
+        "y en su amoroso pecho",
+        "siempre reposaré."
+      ],
+      "text": "Salvo en los tiernos brazos\nde mi Jesús seré,\ny en su amoroso pecho\nsiempre reposaré.",
+      "rawTimestamp": "01:48:00",
+      "startMs": 108000,
+      "endMs": 128000,
+      "durationMs": 20000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Y cruzaré la noche",
+        "lóbrega, sin temor,",
+        "hasta que venga el día",
+        "de perennal fulgor."
+      ],
+      "text": "Y cruzaré la noche\nlóbrega, sin temor,\nhasta que venga el día\nde perennal fulgor.",
+      "rawTimestamp": "02:08:00",
+      "startMs": 128000,
+      "endMs": 148000,
+      "durationMs": 20000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "iCuán placentero entonces",
+        "con él será morar,",
+        "y en la mansión de gloria",
+        "siempre con él reinar!"
+      ],
+      "text": "iCuán placentero entonces\ncon él será morar,\ny en la mansión de gloria\nsiempre con él reinar!",
+      "rawTimestamp": "02:28:00",
+      "startMs": 148000,
+      "endMs": 168000,
+      "durationMs": 20000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 9",
+      "lines": [
+        "Salvo en los tiernos brazos",
+        "de mi Jesús seré,",
+        "y en su amoroso pecho",
+        "siempre reposaré."
+      ],
+      "text": "Salvo en los tiernos brazos\nde mi Jesús seré,\ny en su amoroso pecho\nsiempre reposaré.",
+      "rawTimestamp": "02:48:00",
+      "startMs": 168000,
+      "endMs": 194769,
+      "durationMs": 26769
+    }
+  ]
+}

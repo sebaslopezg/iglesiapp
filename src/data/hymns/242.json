@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 242,
+  "paddedNumber": "242",
+  "title": "Una es, Señor, mi petición",
+  "bibleReference": "Salmo 51:2",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "242 - Una es, Senor, mi peticion.mp3",
+      "durationMs": 184659
+    },
+    "instrumental": {
+      "file": "242 - Una es, Senor, mi peticion.mp3",
+      "durationMs": 184660
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Una es, Señor, mi petición"
+      ],
+      "text": "Una es, Señor, mi petición",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 5000,
+      "durationMs": 5000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Una es, Señor, mi petición,",
+        "pues en mi senda infiel erré:",
+        "sea por agua o en crisol,",
+        "iOh, límpiame!, iOh, límpiame!"
+      ],
+      "text": "Una es, Señor, mi petición,\npues en mi senda infiel erré:\nsea por agua o en crisol,\niOh, límpiame!, iOh, límpiame!",
+      "rawTimestamp": "00:05:00",
+      "startMs": 5000,
+      "endMs": 27000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh, límpiame de mi maldad",
+        "en tu crisol, si he menester!",
+        "No importa el medio, oh Señor,",
+        "iOh, límpiame!, iOh, límpiame!"
+      ],
+      "text": "iOh, límpiame de mi maldad\nen tu crisol, si he menester!\nNo importa el medio, oh Señor,\niOh, límpiame!, iOh, límpiame!",
+      "rawTimestamp": "00:27:00",
+      "startMs": 27000,
+      "endMs": 48000,
+      "durationMs": 21000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Si al alma das más luz, Señor,",
+        "agradecido cantaré;",
+        "pero de un puro corazón",
+        "más gozaré, más gozaré."
+      ],
+      "text": "Si al alma das más luz, Señor,\nagradecido cantaré;\npero de un puro corazón\nmás gozaré, más gozaré.",
+      "rawTimestamp": "00:48:00",
+      "startMs": 48000,
+      "endMs": 70000,
+      "durationMs": 22000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh, límpiame de mi maldad",
+        "en tu crisol, si he menester!",
+        "No importa el medio, oh Señor,",
+        "iOh, límpiame!, iOh, límpiame!"
+      ],
+      "text": "iOh, límpiame de mi maldad\nen tu crisol, si he menester!\nNo importa el medio, oh Señor,\niOh, límpiame!, iOh, límpiame!",
+      "rawTimestamp": "01:10:00",
+      "startMs": 70000,
+      "endMs": 92000,
+      "durationMs": 22000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Solo en el limpio corazón",
+        "podrá tu faz resp landecer",
+        "y ser completa la visión",
+        "de tu poder, de tu poder"
+      ],
+      "text": "Solo en el limpio corazón\npodrá tu faz resp landecer\ny ser completa la visión\nde tu poder, de tu poder",
+      "rawTimestamp": "01:32:00",
+      "startMs": 92000,
+      "endMs": 113000,
+      "durationMs": 21000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh, límpiame de mi maldad",
+        "en tu crisol, si he menester!",
+        "No importa el medio, oh Señor,",
+        "iOh, límpiame!, iOh, límpiame!"
+      ],
+      "text": "iOh, límpiame de mi maldad\nen tu crisol, si he menester!\nNo importa el medio, oh Señor,\niOh, límpiame!, iOh, límpiame!",
+      "rawTimestamp": "01:53:00",
+      "startMs": 113000,
+      "endMs": 135000,
+      "durationMs": 22000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Quiero mi senda enderezar,",
+        "libre del mal ser quiero hoy;",
+        "pero sin ti vano es luchar,",
+        "indigno soy, indigno soy."
+      ],
+      "text": "Quiero mi senda enderezar,\nlibre del mal ser quiero hoy;\npero sin ti vano es luchar,\nindigno soy, indigno soy.",
+      "rawTimestamp": "02:15:00",
+      "startMs": 135000,
+      "endMs": 157000,
+      "durationMs": 22000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh, límpiame de mi maldad",
+        "en tu crisol, si he menester!",
+        "No importa el medio, oh Señor,",
+        "iOh, límpiame!, iOh, límpiame!"
+      ],
+      "text": "iOh, límpiame de mi maldad\nen tu crisol, si he menester!\nNo importa el medio, oh Señor,\niOh, límpiame!, iOh, límpiame!",
+      "rawTimestamp": "02:37:00",
+      "startMs": 157000,
+      "endMs": 184659,
+      "durationMs": 27659
+    }
+  ]
+}

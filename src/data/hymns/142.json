@@ -1,0 +1,211 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 142,
+  "paddedNumber": "142",
+  "title": "Venid, cantad, de gozo en plenitud",
+  "bibleReference": "Isaías 44:23",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "142 - Venid, cantad, de gozo en plenitud.mp3",
+      "durationMs": 241894
+    },
+    "instrumental": {
+      "file": "142 - Venid, cantad, de gozo en plenitud.mp3",
+      "durationMs": 241110
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Venid, cantad, de gozo en plenitud"
+      ],
+      "text": "Venid, cantad, de gozo en plenitud",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 15000,
+      "durationMs": 15000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Venid, cantad, de gozo en",
+        "plenitud,",
+        "y dad loor al que su sangre dio;"
+      ],
+      "text": "Venid, cantad, de gozo en\nplenitud,\ny dad loor al que su sangre dio;",
+      "rawTimestamp": "00:15:00",
+      "startMs": 15000,
+      "endMs": 33000,
+      "durationMs": 18000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "en ella luego nos lavó,",
+        "de nuestra lepra nos limpió,",
+        "y así libronos de la esclavitud."
+      ],
+      "text": "en ella luego nos lavó,\nde nuestra lepra nos limpió,\ny así libronos de la esclavitud.",
+      "rawTimestamp": "00:33:00",
+      "startMs": 33000,
+      "endMs": 49000,
+      "durationMs": 16000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Él nos libró de culpabilidad,",
+        "y redimionos por la eternidad;",
+        "con ángeles del cielo nos igualó;"
+      ],
+      "text": "Él nos libró de culpabilidad,\ny redimionos por la eternidad;\ncon ángeles del cielo nos igualó;",
+      "rawTimestamp": "00:49:00",
+      "startMs": 49000,
+      "endMs": 75000,
+      "durationMs": 26000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "precioso Salvador el que por nos",
+        "murió."
+      ],
+      "text": "precioso Salvador el que por nos\nmurió.",
+      "rawTimestamp": "01:15:00",
+      "startMs": 75000,
+      "endMs": 85000,
+      "durationMs": 10000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "El Dios de amor, que vino acá a",
+        "sufrir",
+        "llevando en sí por nos la",
+        "maldición,"
+      ],
+      "text": "El Dios de amor, que vino acá a\nsufrir\nllevando en sí por nos la\nmaldición,",
+      "rawTimestamp": "01:25:00",
+      "startMs": 85000,
+      "endMs": 102000,
+      "durationMs": 17000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "en vez de eterna perdición,",
+        "nos proporciona salvación,",
+        "que sin él nadie puede conseguir."
+      ],
+      "text": "en vez de eterna perdición,\nnos proporciona salvación,\nque sin él nadie puede conseguir.",
+      "rawTimestamp": "01:42:00",
+      "startMs": 102000,
+      "endMs": 118000,
+      "durationMs": 16000
+    },
+    {
+      "index": 8,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Él nos libró de culpabilidad,",
+        "y redimionos por la eternidad;",
+        "con ángeles del cielo nos igualó;"
+      ],
+      "text": "Él nos libró de culpabilidad,\ny redimionos por la eternidad;\ncon ángeles del cielo nos igualó;",
+      "rawTimestamp": "01:58:00",
+      "startMs": 118000,
+      "endMs": 144000,
+      "durationMs": 26000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "precioso Salvador el que por nos",
+        "murió."
+      ],
+      "text": "precioso Salvador el que por nos\nmurió.",
+      "rawTimestamp": "02:24:00",
+      "startMs": 144000,
+      "endMs": 153000,
+      "durationMs": 9000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Honor y gloria en todo su",
+        "esplendor",
+        "serán el fin de quien siga a Jesús."
+      ],
+      "text": "Honor y gloria en todo su\nesplendor\nserán el fin de quien siga a Jesús.",
+      "rawTimestamp": "02:33:00",
+      "startMs": 153000,
+      "endMs": 170000,
+      "durationMs": 17000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Si toma en pos de él su cruz",
+        "y es guiado por su luz,",
+        "tendrá el sello de su Salvador."
+      ],
+      "text": "Si toma en pos de él su cruz\ny es guiado por su luz,\ntendrá el sello de su Salvador.",
+      "rawTimestamp": "02:50:00",
+      "startMs": 170000,
+      "endMs": 187000,
+      "durationMs": 17000
+    },
+    {
+      "index": 12,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Él nos libró de culpabilidad,",
+        "y redimionos por la eternidad;",
+        "con ángeles del cielo nos igualó;"
+      ],
+      "text": "Él nos libró de culpabilidad,\ny redimionos por la eternidad;\ncon ángeles del cielo nos igualó;",
+      "rawTimestamp": "03:07:00",
+      "startMs": 187000,
+      "endMs": 212000,
+      "durationMs": 25000
+    },
+    {
+      "index": 13,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "precioso Salvador el que por nos",
+        "murió."
+      ],
+      "text": "precioso Salvador el que por nos\nmurió.",
+      "rawTimestamp": "03:32:00",
+      "startMs": 212000,
+      "endMs": 241894,
+      "durationMs": 29894
+    }
+  ]
+}

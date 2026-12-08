@@ -1,0 +1,219 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 388,
+  "paddedNumber": "388",
+  "title": "Debo decir a Cristo",
+  "bibleReference": "Mateo 11:28",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "388 - Debo decir a Cristo.mp3",
+      "durationMs": 174890
+    },
+    "instrumental": {
+      "file": "388 - Debo decir a Cristo.mp3",
+      "durationMs": 174472
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Debo decir a Cristo"
+      ],
+      "text": "Debo decir a Cristo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 11000,
+      "durationMs": 11000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Debo decir a Cristo mis",
+        "pruebas;",
+        "solo no puedo cargas llevar."
+      ],
+      "text": "Debo decir a Cristo mis\npruebas;\nsolo no puedo cargas llevar.",
+      "rawTimestamp": "00:11:00",
+      "startMs": 11000,
+      "endMs": 24000,
+      "durationMs": 13000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Cristo me ayuda en mis",
+        "angustias;",
+        "pues con amor me puede",
+        "cuidar."
+      ],
+      "text": "Cristo me ayuda en mis\nangustias;\npues con amor me puede\ncuidar.",
+      "rawTimestamp": "00:24:00",
+      "startMs": 24000,
+      "endMs": 37000,
+      "durationMs": 13000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Debo decir a Cristo mis",
+        "penas;",
+        "solo no puedo cargas",
+        "llevar."
+      ],
+      "text": "Debo decir a Cristo mis\npenas;\nsolo no puedo cargas\nllevar.",
+      "rawTimestamp": "00:37:00",
+      "startMs": 37000,
+      "endMs": 51000,
+      "durationMs": 14000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Debo decir a Cristo",
+        "mis penas;",
+        "solo Jesús las puede aliviar."
+      ],
+      "text": "Debo decir a Cristo\nmis penas;\nsolo Jesús las puede aliviar.",
+      "rawTimestamp": "00:51:00",
+      "startMs": 51000,
+      "endMs": 64000,
+      "durationMs": 13000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Debo decirle mis",
+        "aflicciones;",
+        "él es mi Amigo fiel y leal."
+      ],
+      "text": "Debo decirle mis\naflicciones;\nél es mi Amigo fiel y leal.",
+      "rawTimestamp": "01:04:00",
+      "startMs": 64000,
+      "endMs": 77000,
+      "durationMs": 13000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Cuando le pido, Cristo me",
+        "escucha;",
+        "calma mis penas, borra",
+        "mi mal."
+      ],
+      "text": "Cuando le pido, Cristo me\nescucha;\ncalma mis penas, borra\nmi mal.",
+      "rawTimestamp": "01:17:00",
+      "startMs": 77000,
+      "endMs": 90000,
+      "durationMs": 13000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Debo decir a Cristo mis",
+        "penas;",
+        "solo no puedo cargas",
+        "llevar."
+      ],
+      "text": "Debo decir a Cristo mis\npenas;\nsolo no puedo cargas\nllevar.",
+      "rawTimestamp": "01:30:00",
+      "startMs": 90000,
+      "endMs": 103000,
+      "durationMs": 13000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Debo decir a Cristo",
+        "mis penas;",
+        "solo Jesús las puede aliviar."
+      ],
+      "text": "Debo decir a Cristo\nmis penas;\nsolo Jesús las puede aliviar.",
+      "rawTimestamp": "01:43:00",
+      "startMs": 103000,
+      "endMs": 116000,
+      "durationMs": 13000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 9",
+      "lines": [
+        "Las atracciones que el",
+        "mundo ofrece,",
+        "tientan mi alma para pecar."
+      ],
+      "text": "Las atracciones que el\nmundo ofrece,\ntientan mi alma para pecar.",
+      "rawTimestamp": "01:56:00",
+      "startMs": 116000,
+      "endMs": 129000,
+      "durationMs": 13000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 10",
+      "lines": [
+        "Solo con Cristo llego a ser",
+        "fuerte",
+        "y por su gracia puedo",
+        "triunfar."
+      ],
+      "text": "Solo con Cristo llego a ser\nfuerte\ny por su gracia puedo\ntriunfar.",
+      "rawTimestamp": "02:09:00",
+      "startMs": 129000,
+      "endMs": 143000,
+      "durationMs": 14000
+    },
+    {
+      "index": 12,
+      "kind": "stanza",
+      "label": "Estrofa 11",
+      "lines": [
+        "Debo decir a Cristo mis",
+        "penas;",
+        "solo no puedo cargas",
+        "llevar."
+      ],
+      "text": "Debo decir a Cristo mis\npenas;\nsolo no puedo cargas\nllevar.",
+      "rawTimestamp": "02:23:00",
+      "startMs": 143000,
+      "endMs": 156000,
+      "durationMs": 13000
+    },
+    {
+      "index": 13,
+      "kind": "stanza",
+      "label": "Estrofa 12",
+      "lines": [
+        "Debo decir a Cristo",
+        "mis penas;",
+        "solo Jesús las puede aliviar."
+      ],
+      "text": "Debo decir a Cristo\nmis penas;\nsolo Jesús las puede aliviar.",
+      "rawTimestamp": "02:36:00",
+      "startMs": 156000,
+      "endMs": 174890,
+      "durationMs": 18890
+    }
+  ]
+}

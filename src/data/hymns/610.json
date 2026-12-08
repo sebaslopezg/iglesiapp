@@ -1,0 +1,225 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 610,
+  "paddedNumber": "610",
+  "title": "Escuchamos tu llamada",
+  "bibleReference": "1 Timoteo 40:12",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "610 - Escuchamos tu llamada.mp3",
+      "durationMs": 243618
+    },
+    "instrumental": {
+      "file": "610 - Escuchamos tu llamada.mp3",
+      "durationMs": 243304
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Escuchamos tu llamada"
+      ],
+      "text": "Escuchamos tu llamada",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 17000,
+      "durationMs": 17000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Escuchamos tu llamada,",
+        "respondemos con placer;",
+        "una lealtad constante,",
+        "nuestro voto debe ser."
+      ],
+      "text": "Escuchamos tu llamada,\nrespondemos con placer;\nuna lealtad constante,\nnuestro voto debe ser.",
+      "rawTimestamp": "00:17:00",
+      "startMs": 17000,
+      "endMs": 36000,
+      "durationMs": 19000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "A ti, oh Jesús, damos todo",
+        "nuestro ser,",
+        "pues la juventud redimiste",
+        "para ti."
+      ],
+      "text": "A ti, oh Jesús, damos todo\nnuestro ser,\npues la juventud redimiste\npara ti.",
+      "rawTimestamp": "00:36:00",
+      "startMs": 36000,
+      "endMs": 53000,
+      "durationMs": 17000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Con talentos consagrados",
+        "empeñados en servir,",
+        "la juventud del mundo, de Cristo ha",
+        "de ser."
+      ],
+      "text": "Con talentos consagrados\nempeñados en servir,\nla juventud del mundo, de Cristo ha\nde ser.",
+      "rawTimestamp": "00:53:00",
+      "startMs": 53000,
+      "endMs": 72000,
+      "durationMs": 19000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Dondequiera tú nos guíes,",
+        "vengan pruebas o desdén,",
+        "seguiremos tu llamada;",
+        "solo da la orden: \"Ven\"."
+      ],
+      "text": "Dondequiera tú nos guíes,\nvengan pruebas o desdén,\nseguiremos tu llamada;\nsolo da la orden: \"Ven\".",
+      "rawTimestamp": "01:12:00",
+      "startMs": 72000,
+      "endMs": 91000,
+      "durationMs": 19000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "A ti, oh Jesús, damos todo",
+        "nuestro ser,",
+        "pues la juventud redimiste",
+        "para ti."
+      ],
+      "text": "A ti, oh Jesús, damos todo\nnuestro ser,\npues la juventud redimiste\npara ti.",
+      "rawTimestamp": "01:31:00",
+      "startMs": 91000,
+      "endMs": 108000,
+      "durationMs": 17000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Con talentos consagrados",
+        "empeñados en servir,",
+        "la juventud del mundo, de Cristo ha",
+        "de ser."
+      ],
+      "text": "Con talentos consagrados\nempeñados en servir,\nla juventud del mundo, de Cristo ha\nde ser.",
+      "rawTimestamp": "01:48:00",
+      "startMs": 108000,
+      "endMs": 126000,
+      "durationMs": 18000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Tú nos diste aptitudes,",
+        "que debemos emplear;",
+        "nuestro tiempo todo es tuyo,",
+        "te queremos ayudar."
+      ],
+      "text": "Tú nos diste aptitudes,\nque debemos emplear;\nnuestro tiempo todo es tuyo,\nte queremos ayudar.",
+      "rawTimestamp": "02:06:00",
+      "startMs": 126000,
+      "endMs": 145000,
+      "durationMs": 19000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "A ti, oh Jesús, damos todo",
+        "nuestro ser,",
+        "pues la juventud redimiste",
+        "para ti."
+      ],
+      "text": "A ti, oh Jesús, damos todo\nnuestro ser,\npues la juventud redimiste\npara ti.",
+      "rawTimestamp": "02:25:00",
+      "startMs": 145000,
+      "endMs": 162000,
+      "durationMs": 17000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Con talentos consagrados",
+        "empeñados en servir,",
+        "la juventud del mundo, de Cristo ha",
+        "de ser."
+      ],
+      "text": "Con talentos consagrados\nempeñados en servir,\nla juventud del mundo, de Cristo ha\nde ser.",
+      "rawTimestamp": "02:42:00",
+      "startMs": 162000,
+      "endMs": 181000,
+      "durationMs": 19000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Danos una gran tarea;",
+        "la esperamos hoy, Señor.",
+        "Con placer la cumpliremos,",
+        "con arrojo y sin temor."
+      ],
+      "text": "Danos una gran tarea;\nla esperamos hoy, Señor.\nCon placer la cumpliremos,\ncon arrojo y sin temor.",
+      "rawTimestamp": "03:01:00",
+      "startMs": 181000,
+      "endMs": 200000,
+      "durationMs": 19000
+    },
+    {
+      "index": 12,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "A ti, oh Jesús, damos todo",
+        "nuestro ser,",
+        "pues la juventud redimiste",
+        "para ti."
+      ],
+      "text": "A ti, oh Jesús, damos todo\nnuestro ser,\npues la juventud redimiste\npara ti.",
+      "rawTimestamp": "03:20:00",
+      "startMs": 200000,
+      "endMs": 217000,
+      "durationMs": 17000
+    },
+    {
+      "index": 13,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Con talentos consagrados",
+        "empeñados en servir,",
+        "la juventud del mundo, de Cristo ha",
+        "de ser."
+      ],
+      "text": "Con talentos consagrados\nempeñados en servir,\nla juventud del mundo, de Cristo ha\nde ser.",
+      "rawTimestamp": "03:37:00",
+      "startMs": 217000,
+      "endMs": 243618,
+      "durationMs": 26618
+    }
+  ]
+}

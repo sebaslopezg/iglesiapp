@@ -1,0 +1,207 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 358,
+  "paddedNumber": "358",
+  "title": "En el seno de mi alma",
+  "bibleReference": "Isaías 26:3",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "358 - En el seno de mi alma.mp3",
+      "durationMs": 261694
+    },
+    "instrumental": {
+      "file": "358 - En el seno de mi alma.mp3",
+      "durationMs": 260989
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "En el seno de mi alma"
+      ],
+      "text": "En el seno de mi alma",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 12000,
+      "durationMs": 12000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "En el seno de mi alma una dulce",
+        "quietud",
+        "se difunde embargando mi"
+      ],
+      "text": "En el seno de mi alma una dulce\nquietud\nse difunde embargando mi",
+      "rawTimestamp": "00:12:00",
+      "startMs": 12000,
+      "endMs": 27000,
+      "durationMs": 15000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "una calma infinita que solo",
+        "podrán",
+        "los amados de Dios comprende."
+      ],
+      "text": "una calma infinita que solo\npodrán\nlos amados de Dios comprende.",
+      "rawTimestamp": "00:27:00",
+      "startMs": 27000,
+      "endMs": 41000,
+      "durationMs": 14000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Paz, paz, cuán dulce paz",
+        "la que da nuestro Padre eternal;",
+        "le ruego que inunden por siempre",
+        "mi ser",
+        ".SWsvndas de amor"
+      ],
+      "text": "Paz, paz, cuán dulce paz\nla que da nuestro Padre eternal;\nle ruego que inunden por siempre\nmi ser\n.SWsvndas de amor",
+      "rawTimestamp": "00:41:00",
+      "startMs": 41000,
+      "endMs": 70000,
+      "durationMs": 29000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "iQué tesoro yo tengo en la paz que",
+        "me dio!",
+        "En el fondo de mi alma ha de es a"
+      ],
+      "text": "iQué tesoro yo tengo en la paz que\nme dio!\nEn el fondo de mi alma ha de es a",
+      "rawTimestamp": "01:10:00",
+      "startMs": 70000,
+      "endMs": 84000,
+      "durationMs": 14000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "tan seguro que nadie quitarlo",
+        "podrá,",
+        "mi entras vea los siglos pasar."
+      ],
+      "text": "tan seguro que nadie quitarlo\npodrá,\nmi entras vea los siglos pasar.",
+      "rawTimestamp": "01:24:00",
+      "startMs": 84000,
+      "endMs": 98000,
+      "durationMs": 14000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Paz, paz, cuán dulce paz",
+        "la que da nuestro Padre eternal;",
+        "le ruego que inunden por siempre",
+        "mi ser",
+        ".SWsvndas de amor"
+      ],
+      "text": "Paz, paz, cuán dulce paz\nla que da nuestro Padre eternal;\nle ruego que inunden por siempre\nmi ser\n.SWsvndas de amor",
+      "rawTimestamp": "01:38:00",
+      "startMs": 98000,
+      "endMs": 127000,
+      "durationMs": 29000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Esta paz inefable consuelo me da,",
+        "pues descanso tan solo en Jesús;",
+        "y en peligro mi alma ya nunca",
+        "estará,",
+        "..pOrgue estoy inundado en su, luz."
+      ],
+      "text": "Esta paz inefable consuelo me da,\npues descanso tan solo en Jesús;\ny en peligro mi alma ya nunca\nestará,\n..pOrgue estoy inundado en su, luz.",
+      "rawTimestamp": "02:07:00",
+      "startMs": 127000,
+      "endMs": 154000,
+      "durationMs": 27000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Paz, paz, cuán dulce paz",
+        "la que da nuestro Padre eternal;",
+        "le ruego que inunden por siempre",
+        "mi ser",
+        ".SWsvndas de amor"
+      ],
+      "text": "Paz, paz, cuán dulce paz\nla que da nuestro Padre eternal;\nle ruego que inunden por siempre\nmi ser\n.SWsvndas de amor",
+      "rawTimestamp": "02:34:00",
+      "startMs": 154000,
+      "endMs": 181000,
+      "durationMs": 27000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Alma triste, que en rudo conflicto",
+        "sola y débil, tu senda al seguir,"
+      ],
+      "text": "Alma triste, que en rudo conflicto\nsola y débil, tu senda al seguir,",
+      "rawTimestamp": "03:01:00",
+      "startMs": 181000,
+      "endMs": 193000,
+      "durationMs": 12000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "haz de Cristo tu amigo, que fiel",
+        "siempre es,",
+        "y su paz tú podrás recibir."
+      ],
+      "text": "haz de Cristo tu amigo, que fiel\nsiempre es,\ny su paz tú podrás recibir.",
+      "rawTimestamp": "03:13:00",
+      "startMs": 193000,
+      "endMs": 207000,
+      "durationMs": 14000
+    },
+    {
+      "index": 12,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Paz, paz, cuán dulce paz",
+        "la que da nuestro Padre eternal;",
+        "le ruego que inunden por siempre",
+        "mi ser",
+        ".SWsvndas de amor"
+      ],
+      "text": "Paz, paz, cuán dulce paz\nla que da nuestro Padre eternal;\nle ruego que inunden por siempre\nmi ser\n.SWsvndas de amor",
+      "rawTimestamp": "03:27:00",
+      "startMs": 207000,
+      "endMs": 261694,
+      "durationMs": 54694
+    }
+  ]
+}

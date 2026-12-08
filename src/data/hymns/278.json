@@ -1,0 +1,181 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 278,
+  "paddedNumber": "278",
+  "title": "¿Puede el mundo ver a Jesús en mi?",
+  "bibleReference": "2 Corintios 3:2, 3",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "278 - Puede el mundo ver a Jesus en mi.mp3",
+      "durationMs": 142498
+    },
+    "instrumental": {
+      "file": "278 - Puede el mundo ver a Jesus en mi.mp3",
+      "durationMs": 142498
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¿Puede el mundo ver a Jesús en mi?"
+      ],
+      "text": "¿Puede el mundo ver a Jesús en mi?",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "¿Vivo hoy tan cerca de mi Jesús,",
+        "a pesar del mundo y su maldad,"
+      ],
+      "text": "¿Vivo hoy tan cerca de mi Jesús,\na pesar del mundo y su maldad,",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 20000,
+      "durationMs": 11000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "hasta el punto que en mí se pueda",
+        "ver",
+        "un reflejo de su luz?"
+      ],
+      "text": "hasta el punto que en mí se pueda\nver\nun reflejo de su luz?",
+      "rawTimestamp": "00:20:00",
+      "startMs": 20000,
+      "endMs": 30000,
+      "durationMs": 10000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "¿Puede el mundo ver a Jesús en",
+        "¿Puede el mundo ver a Jesús en"
+      ],
+      "text": "¿Puede el mundo ver a Jesús en\n¿Puede el mundo ver a Jesús en",
+      "rawTimestamp": "00:30:00",
+      "startMs": 30000,
+      "endMs": 41000,
+      "durationMs": 11000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "¿Me comporto como él? Sus",
+        "pisadas ¿sigo aquí?",
+        "¿Puede el mundo ver a Jesús en"
+      ],
+      "text": "¿Me comporto como él? Sus\npisadas ¿sigo aquí?\n¿Puede el mundo ver a Jesús en",
+      "rawTimestamp": "00:41:00",
+      "startMs": 41000,
+      "endMs": 52000,
+      "durationMs": 11000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "¿Amo yo a mi prójimo cual Jesús,",
+        "no importa cuál sea su color?",
+        "¿Y mi mano extiendo para ayudar",
+        "al que lucha por ser fiel?"
+      ],
+      "text": "¿Amo yo a mi prójimo cual Jesús,\nno importa cuál sea su color?\n¿Y mi mano extiendo para ayudar\nal que lucha por ser fiel?",
+      "rawTimestamp": "00:52:00",
+      "startMs": 52000,
+      "endMs": 73000,
+      "durationMs": 21000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "¿Puede el mundo ver a Jesús en",
+        "¿Puede el mundo ver a Jesús en"
+      ],
+      "text": "¿Puede el mundo ver a Jesús en\n¿Puede el mundo ver a Jesús en",
+      "rawTimestamp": "01:13:00",
+      "startMs": 73000,
+      "endMs": 83000,
+      "durationMs": 10000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "¿Me comporto como él? Sus",
+        "pisadas ¿sigo aquí?",
+        "¿Puede el mundo ver a Jesús en"
+      ],
+      "text": "¿Me comporto como él? Sus\npisadas ¿sigo aquí?\n¿Puede el mundo ver a Jesús en",
+      "rawTimestamp": "01:23:00",
+      "startMs": 83000,
+      "endMs": 95000,
+      "durationMs": 12000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Como un libro abierto mi vida es",
+        "y en él las gentes mis actos ven:",
+        "Si son buenos, los guiarán a él;",
+        "y si no, las perderán."
+      ],
+      "text": "Como un libro abierto mi vida es\ny en él las gentes mis actos ven:\nSi son buenos, los guiarán a él;\ny si no, las perderán.",
+      "rawTimestamp": "01:35:00",
+      "startMs": 95000,
+      "endMs": 116000,
+      "durationMs": 21000
+    },
+    {
+      "index": 10,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "¿Puede el mundo ver a Jesús en",
+        "¿Puede el mundo ver a Jesús en"
+      ],
+      "text": "¿Puede el mundo ver a Jesús en\n¿Puede el mundo ver a Jesús en",
+      "rawTimestamp": "01:56:00",
+      "startMs": 116000,
+      "endMs": 126000,
+      "durationMs": 10000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "¿Me comporto como él? Sus",
+        "pisadas ¿sigo aquí?",
+        "¿Puede el mundo ver a Jesús en"
+      ],
+      "text": "¿Me comporto como él? Sus\npisadas ¿sigo aquí?\n¿Puede el mundo ver a Jesús en",
+      "rawTimestamp": "02:06:00",
+      "startMs": 126000,
+      "endMs": 142498,
+      "durationMs": 16498
+    }
+  ]
+}

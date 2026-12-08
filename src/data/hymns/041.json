@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 41,
+  "paddedNumber": "041",
+  "title": "Gracia, amor y comunión",
+  "bibleReference": "2 Corintios 13:14",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "041 - Gracia, amor y comunion.mp3",
+      "durationMs": 63827
+    },
+    "instrumental": {
+      "file": "041 - Gracia, amor y comunion.mp3",
+      "durationMs": 81998
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Gracia, amor y comunión"
+      ],
+      "text": "Gracia, amor y comunión",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 20000,
+      "durationMs": 20000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Que la gracia de Jesús, el amor",
+        "de Dios el Padre",
+        "y la comunión del Espíritu nos",
+        "llenen hoy."
+      ],
+      "text": "Que la gracia de Jesús, el amor\nde Dios el Padre\ny la comunión del Espíritu nos\nllenen hoy.",
+      "rawTimestamp": "00:20:00",
+      "startMs": 20000,
+      "endMs": 41000,
+      "durationMs": 21000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Que la gracia de Jesús, el amor",
+        "de Dios el Padre",
+        "y la comunión del Espíritu eternal"
+      ],
+      "text": "Que la gracia de Jesús, el amor\nde Dios el Padre\ny la comunión del Espíritu eternal",
+      "rawTimestamp": "00:41:00",
+      "startMs": 41000,
+      "endMs": 61000,
+      "durationMs": 20000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "perduren por siempre en nuestro",
+        "corazón."
+      ],
+      "text": "perduren por siempre en nuestro\ncorazón.",
+      "rawTimestamp": "01:01:00",
+      "startMs": 61000,
+      "endMs": 63827,
+      "durationMs": 2827
+    }
+  ]
+}

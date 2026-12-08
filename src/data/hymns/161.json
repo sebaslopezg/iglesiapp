@@ -1,0 +1,171 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 161,
+  "paddedNumber": "161",
+  "title": "¡Oh! cuán gratas las nuevas",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "161 - Oh cuan gratas las nuevas.mp3",
+      "durationMs": 206158
+    },
+    "instrumental": {
+      "file": "161 - Oh cuan gratas las nuevas.mp3",
+      "durationMs": 206524
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¡Oh! cuán gratas las nuevas"
+      ],
+      "text": "¡Oh! cuán gratas las nuevas",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 30000,
+      "durationMs": 30000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "iOh! cuán gratas las nuevas al",
+        "peregrino aquí,",
+        "en destierro obligado a vagar:"
+      ],
+      "text": "iOh! cuán gratas las nuevas al\nperegrino aquí,\nen destierro obligado a vagar:",
+      "rawTimestamp": "00:30:00",
+      "startMs": 30000,
+      "endMs": 44000,
+      "durationMs": 14000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "\"He aquí, pronto en gloria tu",
+        "Salvador ven drá,",
+        "y podrás en su reino entrar\"."
+      ],
+      "text": "\"He aquí, pronto en gloria tu\nSalvador ven drá,\ny podrás en su reino entrar\".",
+      "rawTimestamp": "00:44:00",
+      "startMs": 44000,
+      "endMs": 57000,
+      "durationMs": 13000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Sí, viene, viene, viene, esto sé;",
+        "a la tierra Jesús vendrá;",
+        "y los peregrinos a la gloria irán,",
+        "a su reino el Señor los guiará."
+      ],
+      "text": "Sí, viene, viene, viene, esto sé;\na la tierra Jesús vendrá;\ny los peregrinos a la gloria irán,\na su reino el Señor los guiará.",
+      "rawTimestamp": "00:57:00",
+      "startMs": 57000,
+      "endMs": 86000,
+      "durationMs": 29000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Los sepulcros de cuantos en",
+        "Cristo duermen ya,",
+        "otra vez todos se han de abrir;"
+      ],
+      "text": "Los sepulcros de cuantos en\nCristo duermen ya,\notra vez todos se han de abrir;",
+      "rawTimestamp": "01:26:00",
+      "startMs": 86000,
+      "endMs": 100000,
+      "durationMs": 14000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "los millones también que en el",
+        "mar profundo están",
+        "volverán otra vez a vivir."
+      ],
+      "text": "los millones también que en el\nmar profundo están\nvolverán otra vez a vivir.",
+      "rawTimestamp": "01:40:00",
+      "startMs": 100000,
+      "endMs": 112000,
+      "durationMs": 12000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Sí, viene, viene, viene, esto sé;",
+        "a la tierra Jesús vendrá;",
+        "y los peregrinos a la gloria irán,",
+        "a su reino el Señor los guiará."
+      ],
+      "text": "Sí, viene, viene, viene, esto sé;\na la tierra Jesús vendrá;\ny los peregrinos a la gloria irán,\na su reino el Señor los guiará.",
+      "rawTimestamp": "01:52:00",
+      "startMs": 112000,
+      "endMs": 142000,
+      "durationMs": 30000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Nos veremos allá en el nuevo",
+        "Edén feliz;",
+        "el \"adiós\" no diremos jamás;"
+      ],
+      "text": "Nos veremos allá en el nuevo\nEdén feliz;\nel \"adiós\" no diremos jamás;",
+      "rawTimestamp": "02:22:00",
+      "startMs": 142000,
+      "endMs": 155000,
+      "durationMs": 13000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "pues del norte y del sur los",
+        "salvados llegarán,",
+        "a morar en el reino de paz."
+      ],
+      "text": "pues del norte y del sur los\nsalvados llegarán,\na morar en el reino de paz.",
+      "rawTimestamp": "02:35:00",
+      "startMs": 155000,
+      "endMs": 168000,
+      "durationMs": 13000
+    },
+    {
+      "index": 10,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Sí, viene, viene, viene, esto sé;",
+        "a la tierra Jesús vendrá;",
+        "y los peregrinos a la gloria irán,",
+        "a su reino el Señor los guiará."
+      ],
+      "text": "Sí, viene, viene, viene, esto sé;\na la tierra Jesús vendrá;\ny los peregrinos a la gloria irán,\na su reino el Señor los guiará.",
+      "rawTimestamp": "02:48:00",
+      "startMs": 168000,
+      "endMs": 206158,
+      "durationMs": 38158
+    }
+  ]
+}

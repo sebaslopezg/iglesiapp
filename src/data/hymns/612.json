@@ -1,0 +1,154 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 612,
+  "paddedNumber": "612",
+  "title": "Jesús te necesita hoy",
+  "bibleReference": "2 Timoteo 1:7, 8",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "612 - Jesus te necesita hoy.mp3",
+      "durationMs": 93361
+    },
+    "instrumental": {
+      "file": "612 - Jesus te necesita hoy.mp3",
+      "durationMs": 73195
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Jesús te necesita hoy"
+      ],
+      "text": "Jesús te necesita hoy",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Jesús te necesita hoy, cristiana",
+        "juventud;",
+        "tu fuerza solicita, tu celo y tu virtud."
+      ],
+      "text": "Jesús te necesita hoy, cristiana\njuventud;\ntu fuerza solicita, tu celo y tu virtud.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 19000,
+      "durationMs": 11000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "La frente, pues, levanta y empuña",
+        "con valor",
+        "la enseña sacrosanta de Cristo, tu",
+        "Señor."
+      ],
+      "text": "La frente, pues, levanta y empuña\ncon valor\nla enseña sacrosanta de Cristo, tu\nSeñor.",
+      "rawTimestamp": "00:19:00",
+      "startMs": 19000,
+      "endMs": 29000,
+      "durationMs": 10000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Adelante, cristiana juventud;",
+        "adelante, vamos, vamos todos con",
+        "valor."
+      ],
+      "text": "Adelante, cristiana juventud;\nadelante, vamos, vamos todos con\nvalor.",
+      "rawTimestamp": "00:29:00",
+      "startMs": 29000,
+      "endMs": 38000,
+      "durationMs": 9000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Adelante, cristiana juventud;",
+        "adelante, jóvenes, i id a luchar!"
+      ],
+      "text": "Adelante, cristiana juventud;\nadelante, jóvenes, i id a luchar!",
+      "rawTimestamp": "00:38:00",
+      "startMs": 38000,
+      "endMs": 48000,
+      "durationMs": 10000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "A noble lucha llama hoy)esús tu",
+        "Salvador;",
+        "levántate y proclama los dones de",
+        "su amor."
+      ],
+      "text": "A noble lucha llama hoy)esús tu\nSalvador;\nlevántate y proclama los dones de\nsu amor.",
+      "rawTimestamp": "00:48:00",
+      "startMs": 48000,
+      "endMs": 58000,
+      "durationMs": 10000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Si siembra desalientos el malo con",
+        "su voz,",
+        "oculta tus lamentos, que va contigo",
+        "Dios."
+      ],
+      "text": "Si siembra desalientos el malo con\nsu voz,\noculta tus lamentos, que va contigo\nDios.",
+      "rawTimestamp": "00:58:00",
+      "startMs": 58000,
+      "endMs": 68000,
+      "durationMs": 10000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Adelante, cristiana juventud;",
+        "adelante, vamos, vamos todos con",
+        "valor."
+      ],
+      "text": "Adelante, cristiana juventud;\nadelante, vamos, vamos todos con\nvalor.",
+      "rawTimestamp": "01:08:00",
+      "startMs": 68000,
+      "endMs": 78000,
+      "durationMs": 10000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Adelante, cristiana juventud;",
+        "adelante, jóvenes, i id a luchar!"
+      ],
+      "text": "Adelante, cristiana juventud;\nadelante, jóvenes, i id a luchar!",
+      "rawTimestamp": "01:18:00",
+      "startMs": 78000,
+      "endMs": 93361,
+      "durationMs": 15361
+    }
+  ]
+}

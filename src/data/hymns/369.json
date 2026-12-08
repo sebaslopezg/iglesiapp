@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 369,
+  "paddedNumber": "369",
+  "title": "Gratitud y alabanza",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "369 - Gratitud y alabanza.mp3",
+      "durationMs": 57103
+    },
+    "instrumental": {
+      "file": "369 - Gratitud y alabanza.mp3",
+      "durationMs": 57051
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Gratitud y alabanza"
+      ],
+      "text": "Gratitud y alabanza",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Gracias por tus bendiciones,",
+        "Señor;",
+        "te alabamos portodo buen don;",
+        "gozo llena nuestra alma hoy."
+      ],
+      "text": "Gracias por tus bendiciones,\nSeñor;\nte alabamos portodo buen don;\ngozo llena nuestra alma hoy.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 57103,
+      "durationMs": 49103
+    }
+  ]
+}

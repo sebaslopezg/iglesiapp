@@ -1,0 +1,158 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 446,
+  "paddedNumber": "446",
+  "title": "Más cerca, oh Dios, de ti",
+  "bibleReference": "Génesis 28:13-16",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "446 - Mas cerca, oh Dios, de ti.mp3",
+      "durationMs": 236930
+    },
+    "instrumental": {
+      "file": "446 - Mas cerca, oh Dios, de ti.mp3",
+      "durationMs": 237296
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Más cerca, oh Dios, de ti"
+      ],
+      "text": "Más cerca, oh Dios, de ti",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 28000,
+      "durationMs": 28000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Más cerca, oh Dios, de ti quiero",
+        "morar;",
+        "aunque sobre una cruz",
+        "me hayan de alzar."
+      ],
+      "text": "Más cerca, oh Dios, de ti quiero\nmorar;\naunque sobre una cruz\nme hayan de alzar.",
+      "rawTimestamp": "00:28:00",
+      "startMs": 28000,
+      "endMs": 51000,
+      "durationMs": 23000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Entonaré allí este himno con",
+        "fervor:",
+        "Más cerca, oh Dios, de ti, más",
+        "cerca, sí."
+      ],
+      "text": "Entonaré allí este himno con\nfervor:\nMás cerca, oh Dios, de ti, más\ncerca, sí.",
+      "rawTimestamp": "00:51:00",
+      "startMs": 51000,
+      "endMs": 76000,
+      "durationMs": 25000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Si cual viajero voy con ansiedad,",
+        "medroso al ver cerrar la",
+        "oscuridad,"
+      ],
+      "text": "Si cual viajero voy con ansiedad,\nmedroso al ver cerrar la\noscuridad,",
+      "rawTimestamp": "01:16:00",
+      "startMs": 76000,
+      "endMs": 99000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "aún en mi soñar me harás sentir",
+        "que estoy",
+        "más cerca, oh Dios, de ti, más",
+        "cerca, sí."
+      ],
+      "text": "aún en mi soñar me harás sentir\nque estoy\nmás cerca, oh Dios, de ti, más\ncerca, sí.",
+      "rawTimestamp": "01:39:00",
+      "startMs": 99000,
+      "endMs": 125000,
+      "durationMs": 26000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Después, al despertar, a ti por fe",
+        "de mi aflicción altar elevaré.",
+        "Cercano sentiré el ángel del",
+        "Señor."
+      ],
+      "text": "Después, al despertar, a ti por fe\nde mi aflicción altar elevaré.\nCercano sentiré el ángel del\nSeñor.",
+      "rawTimestamp": "02:05:00",
+      "startMs": 125000,
+      "endMs": 161000,
+      "durationMs": 36000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Más cerca, oh Dios, de ti, más",
+        "cerca, sí."
+      ],
+      "text": "Más cerca, oh Dios, de ti, más\ncerca, sí.",
+      "rawTimestamp": "02:41:00",
+      "startMs": 161000,
+      "endMs": 174000,
+      "durationMs": 13000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Y cuando en tu mansión vea tu",
+        "faz,",
+        "y estrellas, luna y sol yo",
+        "deje atrás,"
+      ],
+      "text": "Y cuando en tu mansión vea tu\nfaz,\ny estrellas, luna y sol yo\ndeje atrás,",
+      "rawTimestamp": "02:54:00",
+      "startMs": 174000,
+      "endMs": 198000,
+      "durationMs": 24000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "gozoso entonaré canción eterna",
+        "allí:",
+        "Más cerca, oh Dios, de ti, más",
+        "cerca, sí."
+      ],
+      "text": "gozoso entonaré canción eterna\nallí:\nMás cerca, oh Dios, de ti, más\ncerca, sí.",
+      "rawTimestamp": "03:18:00",
+      "startMs": 198000,
+      "endMs": 236930,
+      "durationMs": 38930
+    }
+  ]
+}

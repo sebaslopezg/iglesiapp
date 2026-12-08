@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 109,
+  "paddedNumber": "109",
+  "title": "Un buen amigo tengo yo",
+  "bibleReference": "Proverbios 18:24",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "109 - Un buen amigo tengo yo.mp3",
+      "durationMs": 155820
+    },
+    "instrumental": {
+      "file": "109 - Un buen amigo tengo yo.mp3",
+      "durationMs": 156134
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Un buen amigo tengo yo"
+      ],
+      "text": "Un buen amigo tengo yo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 15000,
+      "durationMs": 15000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Un buen amigo tengo yo,",
+        "su amor salvó mi vida;",
+        "y por su muerte gozo hoy",
+        "tal gracia inmerecida."
+      ],
+      "text": "Un buen amigo tengo yo,\nsu amor salvó mi vida;\ny por su muerte gozo hoy\ntal gracia inmerecida.",
+      "rawTimestamp": "00:15:00",
+      "startMs": 15000,
+      "endMs": 33000,
+      "durationMs": 18000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Y con el lazo de este amor,",
+        "que nunca se ha cortado,",
+        "seguro puedo siempre andar,",
+        "a él estoy ligado."
+      ],
+      "text": "Y con el lazo de este amor,\nque nunca se ha cortado,\nseguro puedo siempre andar,\na él estoy ligado.",
+      "rawTimestamp": "00:33:00",
+      "startMs": 33000,
+      "endMs": 50000,
+      "durationMs": 17000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Un buen amigo tengo yo,",
+        "el ser me dio al crearme,",
+        "y a sí mismo se entregó",
+        "a fin de rescatarme."
+      ],
+      "text": "Un buen amigo tengo yo,\nel ser me dio al crearme,\ny a sí mismo se entregó\na fin de rescatarme.",
+      "rawTimestamp": "00:50:00",
+      "startMs": 50000,
+      "endMs": 66000,
+      "durationMs": 16000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Pues, cuanto tengo es todo de él,",
+        "él mismo me lo ha dado;",
+        "mi vida, fuerza y corazón,",
+        "a él le he entregado."
+      ],
+      "text": "Pues, cuanto tengo es todo de él,\nél mismo me lo ha dado;\nmi vida, fuerza y corazón,\na él le he entregado.",
+      "rawTimestamp": "01:06:00",
+      "startMs": 66000,
+      "endMs": 84000,
+      "durationMs": 18000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Un buen amigo tengo yo,",
+        "el Todopoderoso,",
+        "que quiere al fin llevarme a mí",
+        "a su hogar glorioso."
+      ],
+      "text": "Un buen amigo tengo yo,\nel Todopoderoso,\nque quiere al fin llevarme a mí\na su hogar glorioso.",
+      "rawTimestamp": "01:24:00",
+      "startMs": 84000,
+      "endMs": 101000,
+      "durationMs": 17000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Para animar mi vida aquí,",
+        "me deja ver su gloria,",
+        "y con la ayuda que me da",
+        "yo gano la victoria."
+      ],
+      "text": "Para animar mi vida aquí,\nme deja ver su gloria,\ny con la ayuda que me da\nyo gano la victoria.",
+      "rawTimestamp": "01:41:00",
+      "startMs": 101000,
+      "endMs": 118000,
+      "durationMs": 17000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Un buen amigo tengo yo,",
+        "tan fiel y tan amante;",
+        "mi sabio consejero es,",
+        "mi protector constante."
+      ],
+      "text": "Un buen amigo tengo yo,\ntan fiel y tan amante;\nmi sabio consejero es,\nmi protector constante.",
+      "rawTimestamp": "01:58:00",
+      "startMs": 118000,
+      "endMs": 134000,
+      "durationMs": 16000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "De quien al mundo tanto amó,",
+        "jamás podrá apartarme",
+        "ni el mundo, ni la muerte,",
+        "pues soy suyo para siempre."
+      ],
+      "text": "De quien al mundo tanto amó,\njamás podrá apartarme\nni el mundo, ni la muerte,\npues soy suyo para siempre.",
+      "rawTimestamp": "02:14:00",
+      "startMs": 134000,
+      "endMs": 155820,
+      "durationMs": 21820
+    }
+  ]
+}

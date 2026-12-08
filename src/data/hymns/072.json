@@ -1,0 +1,171 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 72,
+  "paddedNumber": "072",
+  "title": "Fue un milagro",
+  "bibleReference": "Salmo 106:8",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "072 - Fue un milagro.mp3",
+      "durationMs": 183040
+    },
+    "instrumental": {
+      "file": "072 - Fue un milagro.mp3",
+      "durationMs": 183040
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Fue un milagro"
+      ],
+      "text": "Fue un milagro",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Mi Padre omnipotente es;",
+        "negarlo no podré.",
+        "Dios de milagros y poder,",
+        "doquier lo puedo ver."
+      ],
+      "text": "Mi Padre omnipotente es;\nnegarlo no podré.\nDios de milagros y poder,\ndoquier lo puedo ver.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 27000,
+      "durationMs": 19000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Fue un milagro que los astros",
+        "ordenó,",
+        "y este mundo en su sitio instaló."
+      ],
+      "text": "Fue un milagro que los astros\nordenó,\ny este mundo en su sitio instaló.",
+      "rawTimestamp": "00:27:00",
+      "startMs": 27000,
+      "endMs": 45000,
+      "durationMs": 18000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Mas cuando me salvó y me",
+        "redimió",
+        "fue el mayor milagro de su amor."
+      ],
+      "text": "Mas cuando me salvó y me\nredimió\nfue el mayor milagro de su amor.",
+      "rawTimestamp": "00:45:00",
+      "startMs": 45000,
+      "endMs": 65000,
+      "durationMs": 20000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Si bien su gloria aquí mostró,",
+        "me cuesta comprender",
+        "las maravillas de su amor,",
+        "su trono y su poder."
+      ],
+      "text": "Si bien su gloria aquí mostró,\nme cuesta comprender\nlas maravillas de su amor,\nsu trono y su poder.",
+      "rawTimestamp": "01:05:00",
+      "startMs": 65000,
+      "endMs": 84000,
+      "durationMs": 19000
+    },
+    {
+      "index": 6,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Fue un milagro que los astros",
+        "ordenó,",
+        "y este mundo en su sitio instaló."
+      ],
+      "text": "Fue un milagro que los astros\nordenó,\ny este mundo en su sitio instaló.",
+      "rawTimestamp": "01:24:00",
+      "startMs": 84000,
+      "endMs": 102000,
+      "durationMs": 18000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Mas cuando me salvó y me",
+        "redimió",
+        "fue el mayor milagro de su amor."
+      ],
+      "text": "Mas cuando me salvó y me\nredimió\nfue el mayor milagro de su amor.",
+      "rawTimestamp": "01:42:00",
+      "startMs": 102000,
+      "endMs": 121000,
+      "durationMs": 19000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "La Biblia me revela hoy",
+        "que todo lo creó;",
+        "las aves y la bella flor",
+        "proclaman su amor."
+      ],
+      "text": "La Biblia me revela hoy\nque todo lo creó;\nlas aves y la bella flor\nproclaman su amor.",
+      "rawTimestamp": "02:01:00",
+      "startMs": 121000,
+      "endMs": 141000,
+      "durationMs": 20000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Fue un milagro que los astros",
+        "ordenó,",
+        "y este mundo en su sitio instaló."
+      ],
+      "text": "Fue un milagro que los astros\nordenó,\ny este mundo en su sitio instaló.",
+      "rawTimestamp": "02:21:00",
+      "startMs": 141000,
+      "endMs": 159000,
+      "durationMs": 18000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Mas cuando me salvó y me",
+        "redimió",
+        "fue el mayor milagro de su amor."
+      ],
+      "text": "Mas cuando me salvó y me\nredimió\nfue el mayor milagro de su amor.",
+      "rawTimestamp": "02:39:00",
+      "startMs": 159000,
+      "endMs": 183040,
+      "durationMs": 24040
+    }
+  ]
+}

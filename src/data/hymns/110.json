@@ -1,0 +1,173 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 110,
+  "paddedNumber": "110",
+  "title": "Cristo es el mejor amigo",
+  "bibleReference": "1 Juan 15:13",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "110 - Cristo es el mejor amigo.mp3",
+      "durationMs": 210834
+    },
+    "instrumental": {
+      "file": "110 - Cristo es el mejor amigo.mp3",
+      "durationMs": 210939
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Cristo es el mejor amigo"
+      ],
+      "text": "Cristo es el mejor amigo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 14000,
+      "durationMs": 14000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Cristo es el mejor amigo",
+        "cuando triste o tentado estés;",
+        "colmará de bendición",
+        "tu afligido corazón.",
+        "Cristo es el mejor amigo."
+      ],
+      "text": "Cristo es el mejor amigo\ncuando triste o tentado estés;\ncolmará de bendición\ntu afligido corazón.\nCristo es el mejor amigo.",
+      "rawTimestamp": "00:14:00",
+      "startMs": 14000,
+      "endMs": 37000,
+      "durationMs": 23000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cristo es el mejor amigo,",
+        "Cristo es el mejor amigo.",
+        "Él tus súplicas oirá",
+        "y tu carga llevará.",
+        "iOh, es Cristo el",
+        "mejor amigo!"
+      ],
+      "text": "Cristo es el mejor amigo,\nCristo es el mejor amigo.\nÉl tus súplicas oirá\ny tu carga llevará.\niOh, es Cristo el\nmejor amigo!",
+      "rawTimestamp": "00:37:00",
+      "startMs": 37000,
+      "endMs": 61000,
+      "durationMs": 24000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "En Jesús fiel amigo encuentro;",
+        "paz perfecta y plena a mi alma da.",
+        "Apoyado en él estoy,",
+        "mi confianza a él le doy.",
+        "Cristo es el mejor amigo."
+      ],
+      "text": "En Jesús fiel amigo encuentro;\npaz perfecta y plena a mi alma da.\nApoyado en él estoy,\nmi confianza a él le doy.\nCristo es el mejor amigo.",
+      "rawTimestamp": "01:01:00",
+      "startMs": 61000,
+      "endMs": 85000,
+      "durationMs": 24000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cristo es el mejor amigo,",
+        "Cristo es el mejor amigo.",
+        "Él tus súplicas oirá",
+        "y tu carga llevará.",
+        "iOh, es Cristo el",
+        "mejor amigo!"
+      ],
+      "text": "Cristo es el mejor amigo,\nCristo es el mejor amigo.\nÉl tus súplicas oirá\ny tu carga llevará.\niOh, es Cristo el\nmejor amigo!",
+      "rawTimestamp": "01:25:00",
+      "startMs": 85000,
+      "endMs": 110000,
+      "durationMs": 25000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "Aunque ande en algún peligro,",
+        "o en el valle de la muerte esté,",
+        "ningún mal me alcanzará,",
+        "pues Jesús me amparará.",
+        "Cristo es el mejor amigo."
+      ],
+      "text": "Aunque ande en algún peligro,\no en el valle de la muerte esté,\nningún mal me alcanzará,\npues Jesús me amparará.\nCristo es el mejor amigo.",
+      "rawTimestamp": "01:50:00",
+      "startMs": 110000,
+      "endMs": 133000,
+      "durationMs": 23000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cristo es el mejor amigo,",
+        "Cristo es el mejor amigo.",
+        "Él tus súplicas oirá",
+        "y tu carga llevará.",
+        "iOh, es Cristo el",
+        "mejor amigo!"
+      ],
+      "text": "Cristo es el mejor amigo,\nCristo es el mejor amigo.\nÉl tus súplicas oirá\ny tu carga llevará.\niOh, es Cristo el\nmejor amigo!",
+      "rawTimestamp": "02:13:00",
+      "startMs": 133000,
+      "endMs": 157000,
+      "durationMs": 24000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "Cuando estemos al fin reunidos",
+        "con los redimidos más allá,",
+        "cantaremos con fervor",
+        "en presencia del Señor:",
+        "Cristo es el mejor amigo."
+      ],
+      "text": "Cuando estemos al fin reunidos\ncon los redimidos más allá,\ncantaremos con fervor\nen presencia del Señor:\nCristo es el mejor amigo.",
+      "rawTimestamp": "02:37:00",
+      "startMs": 157000,
+      "endMs": 182000,
+      "durationMs": 25000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cristo es el mejor amigo,",
+        "Cristo es el mejor amigo.",
+        "Él tus súplicas oirá",
+        "y tu carga llevará.",
+        "iOh, es Cristo el",
+        "mejor amigo!"
+      ],
+      "text": "Cristo es el mejor amigo,\nCristo es el mejor amigo.\nÉl tus súplicas oirá\ny tu carga llevará.\niOh, es Cristo el\nmejor amigo!",
+      "rawTimestamp": "03:02:00",
+      "startMs": 182000,
+      "endMs": 210834,
+      "durationMs": 28834
+    }
+  ]
+}

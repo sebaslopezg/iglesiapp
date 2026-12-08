@@ -1,0 +1,93 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 364,
+  "paddedNumber": "364",
+  "title": "Jesús da paz",
+  "bibleReference": "Efesios 2:14",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "364 - Jesus da paz.mp3",
+      "durationMs": 112614
+    },
+    "instrumental": {
+      "file": "364 - Jesus da paz.mp3",
+      "durationMs": 112875
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Jesús da paz"
+      ],
+      "text": "Jesús da paz",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Jesús da paz,",
+        "y derriba cualquier pared",
+        "de división; nos trae paz."
+      ],
+      "text": "Jesús da paz,\ny derriba cualquier pared\nde división; nos trae paz.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 34000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Jesús da paz,",
+        "y derriba cualquier pared",
+        "de división; nos trae paz."
+      ],
+      "text": "Jesús da paz,\ny derriba cualquier pared\nde división; nos trae paz.",
+      "rawTimestamp": "00:34:00",
+      "startMs": 34000,
+      "endMs": 58000,
+      "durationMs": 24000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "A él entrega hoy",
+        "toda tu ansiedad;",
+        "te cuidará, paz te dará."
+      ],
+      "text": "A él entrega hoy\ntoda tu ansiedad;\nte cuidará, paz te dará.",
+      "rawTimestamp": "00:58:00",
+      "startMs": 58000,
+      "endMs": 82000,
+      "durationMs": 24000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "A él entrega hoy",
+        "toda tu ansiedad;",
+        "te cuidará, paz te dará."
+      ],
+      "text": "A él entrega hoy\ntoda tu ansiedad;\nte cuidará, paz te dará.",
+      "rawTimestamp": "01:22:00",
+      "startMs": 82000,
+      "endMs": 112614,
+      "durationMs": 30614
+    }
+  ]
+}

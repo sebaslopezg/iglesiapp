@@ -1,0 +1,174 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 231,
+  "paddedNumber": "231",
+  "title": "Todo en el altar",
+  "bibleReference": "Proverbios 23:26",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "231 - Todo en el altar.mp3",
+      "durationMs": 208352
+    },
+    "instrumental": {
+      "file": "231 - Todo en el altar.mp3",
+      "durationMs": 209058
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Todo en el altar"
+      ],
+      "text": "Todo en el altar",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 21000,
+      "durationMs": 21000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "¿Anhelaste la paz y crecer",
+        "en la fe?",
+        "¿bendiciones de Cristo",
+        "obtener?"
+      ],
+      "text": "¿Anhelaste la paz y crecer\nen la fe?\n¿bendiciones de Cristo\nobtener?",
+      "rawTimestamp": "00:21:00",
+      "startMs": 21000,
+      "endMs": 36000,
+      "durationMs": 15000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Todo esto tendrás cuando",
+        "rindas tu ser",
+        "por completo a Jesús en",
+        "su altar."
+      ],
+      "text": "Todo esto tendrás cuando\nrindas tu ser\npor completo a Jesús en\nsu altar.",
+      "rawTimestamp": "00:36:00",
+      "startMs": 36000,
+      "endMs": 51000,
+      "durationMs": 15000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "¿Entregaste tu vida entera a Dios?",
+        "¿Le diste tu fiel corazón?",
+        "Él te bendecirá yte hará descansar,",
+        "y su paz te dará una canción."
+      ],
+      "text": "¿Entregaste tu vida entera a Dios?\n¿Le diste tu fiel corazón?\nÉl te bendecirá yte hará descansar,\ny su paz te dará una canción.",
+      "rawTimestamp": "00:51:00",
+      "startMs": 51000,
+      "endMs": 81000,
+      "durationMs": 30000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Si caminas con Dios en",
+        "la luz de verdad,",
+        "tendrás paz y poder al andar."
+      ],
+      "text": "Si caminas con Dios en\nla luz de verdad,\ntendrás paz y poder al andar.",
+      "rawTimestamp": "01:21:00",
+      "startMs": 81000,
+      "endMs": 95000,
+      "durationMs": 14000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Vivirás, pues, feliz; gozarás",
+        "libertad;",
+        "si tu vida está en el altar."
+      ],
+      "text": "Vivirás, pues, feliz; gozarás\nlibertad;\nsi tu vida está en el altar.",
+      "rawTimestamp": "01:35:00",
+      "startMs": 95000,
+      "endMs": 110000,
+      "durationMs": 15000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "¿Entregaste tu vida entera a Dios?",
+        "¿Le diste tu fiel corazón?",
+        "Él te bendecirá yte hará descansar,",
+        "y su paz te dará una canción."
+      ],
+      "text": "¿Entregaste tu vida entera a Dios?\n¿Le diste tu fiel corazón?\nÉl te bendecirá yte hará descansar,\ny su paz te dará una canción.",
+      "rawTimestamp": "01:50:00",
+      "startMs": 110000,
+      "endMs": 139000,
+      "durationMs": 29000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "¿Quién podrá de su amor la",
+        "grandeza contar?",
+        "iCuán feliz con tu Dios estarás!"
+      ],
+      "text": "¿Quién podrá de su amor la\ngrandeza contar?\niCuán feliz con tu Dios estarás!",
+      "rawTimestamp": "02:19:00",
+      "startMs": 139000,
+      "endMs": 154000,
+      "durationMs": 15000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Pues te llama el Pastor con",
+        "su voz celestial,",
+        "pon tu vida entera en",
+        "su altar."
+      ],
+      "text": "Pues te llama el Pastor con\nsu voz celestial,\npon tu vida entera en\nsu altar.",
+      "rawTimestamp": "02:34:00",
+      "startMs": 154000,
+      "endMs": 169000,
+      "durationMs": 15000
+    },
+    {
+      "index": 10,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "¿Entregaste tu vida entera a Dios?",
+        "¿Le diste tu fiel corazón?",
+        "Él te bendecirá yte hará descansar,",
+        "y su paz te dará una canción."
+      ],
+      "text": "¿Entregaste tu vida entera a Dios?\n¿Le diste tu fiel corazón?\nÉl te bendecirá yte hará descansar,\ny su paz te dará una canción.",
+      "rawTimestamp": "02:49:00",
+      "startMs": 169000,
+      "endMs": 208352,
+      "durationMs": 39352
+    }
+  ]
+}

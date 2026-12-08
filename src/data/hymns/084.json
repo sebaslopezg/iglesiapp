@@ -1,0 +1,145 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 84,
+  "paddedNumber": "084",
+  "title": "Ve, dilo en las montañas",
+  "bibleReference": "Lucas 2:15-20",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "084 - Ve, dilo en las montanas.mp3",
+      "durationMs": 138449
+    },
+    "instrumental": {
+      "file": "084 - Ve, dilo en las montanas.mp3",
+      "durationMs": 138449
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Ve, dilo en las montañas"
+      ],
+      "text": "Ve, dilo en las montañas",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Ve, dilo en las montañas,",
+        "en todas partes, por doquier.",
+        "Ve, dilo en las montañas:",
+        "que Cristo, el Rey, nació."
+      ],
+      "text": "Ve, dilo en las montañas,\nen todas partes, por doquier.\nVe, dilo en las montañas:\nque Cristo, el Rey, nació.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 25000,
+      "durationMs": 17000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Pastores muy piadosos,",
+        "con gran admiración,",
+        "oyeron, jubilosos,",
+        "del don de Salvación."
+      ],
+      "text": "Pastores muy piadosos,\ncon gran admiración,\noyeron, jubilosos,\ndel don de Salvación.",
+      "rawTimestamp": "00:25:00",
+      "startMs": 25000,
+      "endMs": 44000,
+      "durationMs": 19000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Ve, dilo en las montañas,",
+        "en todas partes, por doquier.",
+        "Ve, dilo en las montañas:",
+        "que Cristo, el Rey, nació."
+      ],
+      "text": "Ve, dilo en las montañas,\nen todas partes, por doquier.\nVe, dilo en las montañas:\nque Cristo, el Rey, nació.",
+      "rawTimestamp": "00:44:00",
+      "startMs": 44000,
+      "endMs": 61000,
+      "durationMs": 17000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "En esa noche oscura",
+        "los alumbró gran luz;",
+        "y luego, con premura,",
+        "buscaron a Jesús."
+      ],
+      "text": "En esa noche oscura\nlos alumbró gran luz;\ny luego, con premura,\nbuscaron a Jesús.",
+      "rawTimestamp": "01:01:00",
+      "startMs": 61000,
+      "endMs": 80000,
+      "durationMs": 19000
+    },
+    {
+      "index": 6,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Ve, dilo en las montañas,",
+        "en todas partes, por doquier.",
+        "Ve, dilo en las montañas:",
+        "que Cristo, el Rey, nació."
+      ],
+      "text": "Ve, dilo en las montañas,\nen todas partes, por doquier.\nVe, dilo en las montañas:\nque Cristo, el Rey, nació.",
+      "rawTimestamp": "01:20:00",
+      "startMs": 80000,
+      "endMs": 97000,
+      "durationMs": 17000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Doquiera que estemos",
+        "debemos proclamar",
+        "que, en Cristo, hoy podemos",
+        "la redención gozar."
+      ],
+      "text": "Doquiera que estemos\ndebemos proclamar\nque, en Cristo, hoy podemos\nla redención gozar.",
+      "rawTimestamp": "01:37:00",
+      "startMs": 97000,
+      "endMs": 116000,
+      "durationMs": 19000
+    },
+    {
+      "index": 8,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Ve, dilo en las montañas,",
+        "en todas partes, por doquier.",
+        "Ve, dilo en las montañas:",
+        "que Cristo, el Rey, nació."
+      ],
+      "text": "Ve, dilo en las montañas,\nen todas partes, por doquier.\nVe, dilo en las montañas:\nque Cristo, el Rey, nació.",
+      "rawTimestamp": "01:56:00",
+      "startMs": 116000,
+      "endMs": 138449,
+      "durationMs": 22449
+    }
+  ]
+}

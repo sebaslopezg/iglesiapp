@@ -1,0 +1,154 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 251,
+  "paddedNumber": "251",
+  "title": "No yo, sino él",
+  "bibleReference": "Gálatas 2:20",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "251 - No yo, sino el.mp3",
+      "durationMs": 203232
+    },
+    "instrumental": {
+      "file": "251 - No yo, sino el.mp3",
+      "durationMs": 203076
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "No yo, sino él"
+      ],
+      "text": "No yo, sino él",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 21000,
+      "durationMs": 21000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "No yo, sino él, reciba amor y",
+        "honra;",
+        "no yo, sino él, en mí ha de reinar;"
+      ],
+      "text": "No yo, sino él, reciba amor y\nhonra;\nno yo, sino él, en mí ha de reinar;",
+      "rawTimestamp": "00:21:00",
+      "startMs": 21000,
+      "endMs": 43000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "no yo, sino él, en todo cuanto",
+        "haga;",
+        "no yo, sino él, en todo mi pensar."
+      ],
+      "text": "no yo, sino él, en todo cuanto\nhaga;\nno yo, sino él, en todo mi pensar.",
+      "rawTimestamp": "00:43:00",
+      "startMs": 43000,
+      "endMs": 65000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "No yo, sino él, a confortar mis",
+        "penas;",
+        "no yo, sino él, mis llantos a",
+        "enjugar;"
+      ],
+      "text": "No yo, sino él, a confortar mis\npenas;\nno yo, sino él, mis llantos a\nenjugar;",
+      "rawTimestamp": "01:05:00",
+      "startMs": 65000,
+      "endMs": 88000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "no yo, sino él, a aligerar mis cargas,",
+        "no yo, sino él, mi duda a disipar."
+      ],
+      "text": "no yo, sino él, a aligerar mis cargas,\nno yo, sino él, mi duda a disipar.",
+      "rawTimestamp": "01:28:00",
+      "startMs": 88000,
+      "endMs": 110000,
+      "durationMs": 22000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Jesús, no más diré palabra",
+        "ociosa;",
+        "Jesús, no más, quisiera yo pecar;"
+      ],
+      "text": "Jesús, no más diré palabra\nociosa;\nJesús, no más, quisiera yo pecar;",
+      "rawTimestamp": "01:50:00",
+      "startMs": 110000,
+      "endMs": 132000,
+      "durationMs": 22000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Jesús, no más, me venza el",
+        "orgullo;",
+        "Jesús, no más, inspire el \"yo\"",
+        "mi hablar."
+      ],
+      "text": "Jesús, no más, me venza el\norgullo;\nJesús, no más, inspire el \"yo\"\nmi hablar.",
+      "rawTimestamp": "02:12:00",
+      "startMs": 132000,
+      "endMs": 154000,
+      "durationMs": 22000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "No yo, sino él, lo que me falta",
+        "suple;",
+        "no yo, sino él, da fuerza y sanidad;"
+      ],
+      "text": "No yo, sino él, lo que me falta\nsuple;\nno yo, sino él, da fuerza y sanidad;",
+      "rawTimestamp": "02:34:00",
+      "startMs": 154000,
+      "endMs": 176000,
+      "durationMs": 22000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Jesús a ti, mi espíritu, alma y",
+        "cuerpo,",
+        "lo rindo hoy por la eternidad."
+      ],
+      "text": "Jesús a ti, mi espíritu, alma y\ncuerpo,\nlo rindo hoy por la eternidad.",
+      "rawTimestamp": "02:56:00",
+      "startMs": 176000,
+      "endMs": 203232,
+      "durationMs": 27232
+    }
+  ]
+}

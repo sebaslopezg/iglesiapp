@@ -1,0 +1,143 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 299,
+  "paddedNumber": "299",
+  "title": "Hay vida en mirar",
+  "bibleReference": "Isaías 45:22",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "299 - Hay vida en mirar.mp3",
+      "durationMs": 159712
+    },
+    "instrumental": {
+      "file": "299 - Hay vida en mirar.mp3",
+      "durationMs": 159399
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Hay vida en mirar"
+      ],
+      "text": "Hay vida en mirar",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Hay vida en mirar a la santa cruz.",
+        "Dice Jesús: \"Miradme a mí\".",
+        "Nada el mundo y sus glorias son;",
+        "tesoros brillantes se ven allí."
+      ],
+      "text": "Hay vida en mirar a la santa cruz.\nDice Jesús: \"Miradme a mí\".\nNada el mundo y sus glorias son;\ntesoros brillantes se ven allí.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 34000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh, mirad, pues hallaréis",
+        "vida eterna allá en la cruz!",
+        "Salvación recibiréis",
+        "en el Redentor, Jesús."
+      ],
+      "text": "iOh, mirad, pues hallaréis\nvida eterna allá en la cruz!\nSalvación recibiréis\nen el Redentor, Jesús.",
+      "rawTimestamp": "00:34:00",
+      "startMs": 34000,
+      "endMs": 58000,
+      "durationMs": 24000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Y cuando miré a mi Salvador,",
+        "dulces sonrisas él me dio;",
+        "hoy del maligno soy vencedor,",
+        "mirando a la cruz do Jesús murió."
+      ],
+      "text": "Y cuando miré a mi Salvador,\ndulces sonrisas él me dio;\nhoy del maligno soy vencedor,\nmirando a la cruz do Jesús murió.",
+      "rawTimestamp": "00:58:00",
+      "startMs": 58000,
+      "endMs": 82000,
+      "durationMs": 24000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh, mirad, pues hallaréis",
+        "vida eterna allá en la cruz!",
+        "Salvación recibiréis",
+        "en el Redentor, Jesús."
+      ],
+      "text": "iOh, mirad, pues hallaréis\nvida eterna allá en la cruz!\nSalvación recibiréis\nen el Redentor, Jesús.",
+      "rawTimestamp": "01:22:00",
+      "startMs": 82000,
+      "endMs": 105000,
+      "durationMs": 23000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Mirando a Jesús, siempre",
+        "confiaré",
+        "en sus promesas y poder;"
+      ],
+      "text": "Mirando a Jesús, siempre\nconfiaré\nen sus promesas y poder;",
+      "rawTimestamp": "01:45:00",
+      "startMs": 105000,
+      "endMs": 118000,
+      "durationMs": 13000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "nunca vencido del mal seré;",
+        "el Cielo me ayuda a",
+        "obedecer."
+      ],
+      "text": "nunca vencido del mal seré;\nel Cielo me ayuda a\nobedecer.",
+      "rawTimestamp": "01:58:00",
+      "startMs": 118000,
+      "endMs": 130000,
+      "durationMs": 12000
+    },
+    {
+      "index": 8,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh, mirad, pues hallaréis",
+        "vida eterna allá en la cruz!",
+        "Salvación recibiréis",
+        "en el Redentor, Jesús."
+      ],
+      "text": "iOh, mirad, pues hallaréis\nvida eterna allá en la cruz!\nSalvación recibiréis\nen el Redentor, Jesús.",
+      "rawTimestamp": "02:10:00",
+      "startMs": 130000,
+      "endMs": 159712,
+      "durationMs": 29712
+    }
+  ]
+}

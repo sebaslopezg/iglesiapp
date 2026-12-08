@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 120,
+  "paddedNumber": "120",
+  "title": "¡Cuánto me alegra!",
+  "bibleReference": "Juan 150:9",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "120 - Cuanto me alegra.mp3",
+      "durationMs": 141400
+    },
+    "instrumental": {
+      "file": "120 - Cuanto me alegra.mp3",
+      "durationMs": 141140
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¡Cuánto me alegra!"
+      ],
+      "text": "¡Cuánto me alegra!",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 19000,
+      "durationMs": 19000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "iCuánto me alegra que nuestro Señor",
+        "diera su vida por el pecador!",
+        "Hizo sin par maravillas aquí,",
+        "y la más grande es que me ama a mí."
+      ],
+      "text": "iCuánto me alegra que nuestro Señor\ndiera su vida por el pecador!\nHizo sin par maravillas aquí,\ny la más grande es que me ama a mí.",
+      "rawTimestamp": "00:19:00",
+      "startMs": 19000,
+      "endMs": 38000,
+      "durationMs": 19000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iQué maravilla! Me ama Jesús,",
+        "me ama Jesús, me ama Jesús.",
+        "iQué maravilla! Me ama Jesús;",
+        "sí, me ama aun a mí."
+      ],
+      "text": "iQué maravilla! Me ama Jesús,\nme ama Jesús, me ama Jesús.\niQué maravilla! Me ama Jesús;\nsí, me ama aun a mí.",
+      "rawTimestamp": "00:38:00",
+      "startMs": 38000,
+      "endMs": 58000,
+      "durationMs": 20000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Aunque vagaba olvidándome de él,",
+        "él me siguió porque siempre es fiel;",
+        "presto a sus brazos amantes volví",
+        "al recordar que Jesús me ama a mí."
+      ],
+      "text": "Aunque vagaba olvidándome de él,\nél me siguió porque siempre es fiel;\npresto a sus brazos amantes volví\nal recordar que Jesús me ama a mí.",
+      "rawTimestamp": "00:58:00",
+      "startMs": 58000,
+      "endMs": 77000,
+      "durationMs": 19000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iQué maravilla! Me ama Jesús,",
+        "me ama Jesús, me ama Jesús.",
+        "iQué maravilla! Me ama Jesús;",
+        "sí, me ama aun a mí."
+      ],
+      "text": "iQué maravilla! Me ama Jesús,\nme ama Jesús, me ama Jesús.\niQué maravilla! Me ama Jesús;\nsí, me ama aun a mí.",
+      "rawTimestamp": "01:17:00",
+      "startMs": 77000,
+      "endMs": 96000,
+      "durationMs": 19000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Cuando en el cielo ver pueda a Jesús,",
+        "ya revestido de gloriosa luz,",
+        "entonaré mi himno eterno allí:",
+        "\"iQué maravilla! iJesús me ama a mí!\""
+      ],
+      "text": "Cuando en el cielo ver pueda a Jesús,\nya revestido de gloriosa luz,\nentonaré mi himno eterno allí:\n\"iQué maravilla! iJesús me ama a mí!\"",
+      "rawTimestamp": "01:36:00",
+      "startMs": 96000,
+      "endMs": 116000,
+      "durationMs": 20000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iQué maravilla! Me ama Jesús,",
+        "me ama Jesús, me ama Jesús.",
+        "iQué maravilla! Me ama Jesús;",
+        "sí, me ama aun a mí."
+      ],
+      "text": "iQué maravilla! Me ama Jesús,\nme ama Jesús, me ama Jesús.\niQué maravilla! Me ama Jesús;\nsí, me ama aun a mí.",
+      "rawTimestamp": "01:56:00",
+      "startMs": 116000,
+      "endMs": 141400,
+      "durationMs": 25400
+    }
+  ]
+}

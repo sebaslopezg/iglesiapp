@@ -1,0 +1,176 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 374,
+  "paddedNumber": "374",
+  "title": "Dulce comunión",
+  "bibleReference": "1 Juan 1:3",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "374 - Dulce comunion.mp3",
+      "durationMs": 148663
+    },
+    "instrumental": {
+      "file": "374 - Dulce comunion.mp3",
+      "durationMs": 148454
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Dulce comunión"
+      ],
+      "text": "Dulce comunión",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Dulce comunión",
+        "la que gozo ya",
+        "en los brazos de mi",
+        "Salvador."
+      ],
+      "text": "Dulce comunión\nla que gozo ya\nen los brazos de mi\nSalvador.",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 21000,
+      "durationMs": 12000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "iQué gran bendición",
+        "en su paz me da!",
+        "iOh!, yo siento en mí su",
+        "tierno amor."
+      ],
+      "text": "iQué gran bendición\nen su paz me da!\niOh!, yo siento en mí su\ntierno amor.",
+      "rawTimestamp": "00:21:00",
+      "startMs": 21000,
+      "endMs": 32000,
+      "durationMs": 11000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Libre, salvo",
+        "de cuitas, penas y dolor;",
+        "libre, salvo,",
+        "en los brazos de mi Salvador."
+      ],
+      "text": "Libre, salvo\nde cuitas, penas y dolor;\nlibre, salvo,\nen los brazos de mi Salvador.",
+      "rawTimestamp": "00:32:00",
+      "startMs": 32000,
+      "endMs": 54000,
+      "durationMs": 22000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "iCuán dulce es vivir,",
+        "cuán dulce es gozar",
+        "en los brazos de mi",
+        "Salvador!"
+      ],
+      "text": "iCuán dulce es vivir,\ncuán dulce es gozar\nen los brazos de mi\nSalvador!",
+      "rawTimestamp": "00:54:00",
+      "startMs": 54000,
+      "endMs": 65000,
+      "durationMs": 11000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Quiero estar con él",
+        "en su eterno hogar,",
+        "siendo objeto de su",
+        "tierno amor."
+      ],
+      "text": "Quiero estar con él\nen su eterno hogar,\nsiendo objeto de su\ntierno amor.",
+      "rawTimestamp": "01:05:00",
+      "startMs": 65000,
+      "endMs": 76000,
+      "durationMs": 11000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Libre, salvo",
+        "de cuitas, penas y dolor;",
+        "libre, salvo,",
+        "en los brazos de mi Salvador."
+      ],
+      "text": "Libre, salvo\nde cuitas, penas y dolor;\nlibre, salvo,\nen los brazos de mi Salvador.",
+      "rawTimestamp": "01:16:00",
+      "startMs": 76000,
+      "endMs": 98000,
+      "durationMs": 22000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "No habré de temer",
+        "ni aun desconfiar,",
+        "en los brazos de mi",
+        "Salvador."
+      ],
+      "text": "No habré de temer\nni aun desconfiar,\nen los brazos de mi\nSalvador.",
+      "rawTimestamp": "01:38:00",
+      "startMs": 98000,
+      "endMs": 109000,
+      "durationMs": 11000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "En él puedo yo",
+        "bien seguro estar",
+        "de los lazos del vil tentador."
+      ],
+      "text": "En él puedo yo\nbien seguro estar\nde los lazos del vil tentador.",
+      "rawTimestamp": "01:49:00",
+      "startMs": 109000,
+      "endMs": 120000,
+      "durationMs": 11000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 9",
+      "lines": [
+        "Libre, salvo",
+        "de cuitas, penas y dolor;",
+        "libre, salvo,",
+        "en los brazos de mi Salvador."
+      ],
+      "text": "Libre, salvo\nde cuitas, penas y dolor;\nlibre, salvo,\nen los brazos de mi Salvador.",
+      "rawTimestamp": "02:00:00",
+      "startMs": 120000,
+      "endMs": 148663,
+      "durationMs": 28663
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 148,
+  "paddedNumber": "148",
+  "title": "Solo Cristo",
+  "bibleReference": "Juan 6:68",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "148 - Solo Cristo.mp3",
+      "durationMs": 56947
+    },
+    "instrumental": {
+      "file": "148 - Solo Cristo.mp3",
+      "durationMs": 56947
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Solo Cristo"
+      ],
+      "text": "Solo Cristo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 16000,
+      "durationMs": 16000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Solo Cristo, solo él",
+        "me redime, me da paz.",
+        "El anhelo de mi ser",
+        "tan solo Cristo suplirá."
+      ],
+      "text": "Solo Cristo, solo él\nme redime, me da paz.\nEl anhelo de mi ser\ntan solo Cristo suplirá.",
+      "rawTimestamp": "00:16:00",
+      "startMs": 16000,
+      "endMs": 56947,
+      "durationMs": 40947
+    }
+  ]
+}

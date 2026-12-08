@@ -1,0 +1,127 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 430,
+  "paddedNumber": "430",
+  "title": "Solo no estoy",
+  "bibleReference": "Isaías 41:10",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "430 - Solo no estoy.mp3",
+      "durationMs": 147252
+    },
+    "instrumental": {
+      "file": "430 - Solo no estoy.mp3",
+      "durationMs": 145842
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Solo no estoy"
+      ],
+      "text": "Solo no estoy",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 11000,
+      "durationMs": 11000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Solo no estoy, pues Cristo",
+        "me acompaña",
+        "por todas partes dondequiera",
+        "voy."
+      ],
+      "text": "Solo no estoy, pues Cristo\nme acompaña\npor todas partes dondequiera\nvoy.",
+      "rawTimestamp": "00:11:00",
+      "startMs": 11000,
+      "endMs": 26000,
+      "durationMs": 15000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Mi corazón se alegra con su gracia;",
+        "a cuantos quieran él les da su",
+        "amor."
+      ],
+      "text": "Mi corazón se alegra con su gracia;\na cuantos quieran él les da su\namor.",
+      "rawTimestamp": "00:26:00",
+      "startMs": 26000,
+      "endMs": 39000,
+      "durationMs": 13000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Solo no estoy, Jesús está a mi lado;",
+        "en él hallé amigo sin igual.",
+        "De tal amigo apoyo y guía tengo;",
+        "solo no estoy, Jesús conmigo está"
+      ],
+      "text": "Solo no estoy, Jesús está a mi lado;\nen él hallé amigo sin igual.\nDe tal amigo apoyo y guía tengo;\nsolo no estoy, Jesús conmigo está",
+      "rawTimestamp": "00:39:00",
+      "startMs": 39000,
+      "endMs": 67000,
+      "durationMs": 28000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Solo no estoy, incluso en la",
+        "tormenta,",
+        "cuando me acosan vientos de",
+        "aflicción."
+      ],
+      "text": "Solo no estoy, incluso en la\ntormenta,\ncuando me acosan vientos de\naflicción.",
+      "rawTimestamp": "01:07:00",
+      "startMs": 67000,
+      "endMs": 81000,
+      "durationMs": 14000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Seguro estoy pues sé que va",
+        "conmigo",
+        "y en sus brazos él me llevará."
+      ],
+      "text": "Seguro estoy pues sé que va\nconmigo\ny en sus brazos él me llevará.",
+      "rawTimestamp": "01:21:00",
+      "startMs": 81000,
+      "endMs": 95000,
+      "durationMs": 14000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Solo no estoy, Jesús está a mi lado;",
+        "en él hallé amigo sin igual.",
+        "De tal amigo apoyo y guía tengo;",
+        "solo no estoy, Jesús conmigo está"
+      ],
+      "text": "Solo no estoy, Jesús está a mi lado;\nen él hallé amigo sin igual.\nDe tal amigo apoyo y guía tengo;\nsolo no estoy, Jesús conmigo está",
+      "rawTimestamp": "01:35:00",
+      "startMs": 95000,
+      "endMs": 147252,
+      "durationMs": 52252
+    }
+  ]
+}

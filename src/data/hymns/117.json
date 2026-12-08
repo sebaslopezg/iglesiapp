@@ -1,0 +1,141 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 117,
+  "paddedNumber": "117",
+  "title": "No sé por qué",
+  "bibleReference": "1 Timoteo 1:15",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "117 - No se por que.mp3",
+      "durationMs": 283402
+    },
+    "instrumental": {
+      "file": "117 - No se por que.mp3",
+      "durationMs": 284082
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "No sé por qué"
+      ],
+      "text": "No sé por qué",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 21000,
+      "durationMs": 21000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "No sé por qué el que recibe",
+        "adoración",
+        "dio tanto amor por la humanidad,",
+        "por qué Jesús, como Pastor amante,",
+        "salió a buscar al que se descarrió."
+      ],
+      "text": "No sé por qué el que recibe\nadoración\ndio tanto amor por la humanidad,\npor qué Jesús, como Pastor amante,\nsalió a buscar al que se descarrió.",
+      "rawTimestamp": "00:21:00",
+      "startMs": 21000,
+      "endMs": 63000,
+      "durationMs": 42000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Pero esto sé: que es hijo de María,",
+        "y que en pesebre humilde él",
+        "durmió;",
+        "y que vivió y trabajó en Nazaret;",
+        "así llegó al mundo mi buen",
+        "Salvador."
+      ],
+      "text": "Pero esto sé: que es hijo de María,\ny que en pesebre humilde él\ndurmió;\ny que vivió y trabajó en Nazaret;\nasí llegó al mundo mi buen\nSalvador.",
+      "rawTimestamp": "01:03:00",
+      "startMs": 63000,
+      "endMs": 107000,
+      "durationMs": 44000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "No sé por qué tan silencioso fue",
+        "al sufrir",
+        "y con su paz la gracia nos mostró.",
+        "Su corazón fue traspasado en",
+        "la cruz,",
+        "y el dolor su vida",
+        "coronó."
+      ],
+      "text": "No sé por qué tan silencioso fue\nal sufrir\ny con su paz la gracia nos mostró.\nSu corazón fue traspasado en\nla cruz,\ny el dolor su vida\ncoronó.",
+      "rawTimestamp": "01:47:00",
+      "startMs": 107000,
+      "endMs": 148000,
+      "durationMs": 41000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Pero esto sé: que Cristo sana el",
+        "corazón,",
+        "limpia el pecado y calma la",
+        "ansiedad,",
+        "al quebrantado alivia sus pesares,",
+        "porque aún está en el",
+        "mundo el Salvador."
+      ],
+      "text": "Pero esto sé: que Cristo sana el\ncorazón,\nlimpia el pecado y calma la\nansiedad,\nal quebrantado alivia sus pesares,\nporque aún está en el\nmundo el Salvador.",
+      "rawTimestamp": "02:28:00",
+      "startMs": 148000,
+      "endMs": 191000,
+      "durationMs": 43000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "No entiendo cómo es que el",
+        "Salvador Jesús",
+        "a las naciones recuperará,",
+        "ni cómo suple las necesidades",
+        "del pecador, del sabio y del fiel."
+      ],
+      "text": "No entiendo cómo es que el\nSalvador Jesús\na las naciones recuperará,\nni cómo suple las necesidades\ndel pecador, del sabio y del fiel.",
+      "rawTimestamp": "03:11:00",
+      "startMs": 191000,
+      "endMs": 233000,
+      "durationMs": 42000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Pero esto sé: su gloria todos",
+        "mirarán,",
+        "recogerá el grano que sembró,",
+        "día feliz será estar en su esplendor",
+        "cuando conozcan en el",
+        "mundo al Salvador."
+      ],
+      "text": "Pero esto sé: su gloria todos\nmirarán,\nrecogerá el grano que sembró,\ndía feliz será estar en su esplendor\ncuando conozcan en el\nmundo al Salvador.",
+      "rawTimestamp": "03:53:00",
+      "startMs": 233000,
+      "endMs": 283402,
+      "durationMs": 50402
+    }
+  ]
+}

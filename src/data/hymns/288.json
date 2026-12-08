@@ -1,0 +1,166 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 288,
+  "paddedNumber": "288",
+  "title": "Al contemplarte, mi Salvador",
+  "bibleReference": "Isaías 1:18",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "288 - Al contemplarte, mi Salvador.mp3",
+      "durationMs": 220134
+    },
+    "instrumental": {
+      "file": "288 - Al contemplarte, mi Salvador.mp3",
+      "durationMs": 220029
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Al contemplarte, mi Salvador"
+      ],
+      "text": "Al contemplarte, mi Salvador",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Al contemplarte, mi Salvador,",
+        "y al meditar en tu gran amor,",
+        "veo en mi vida mucho pecar.",
+        "Tómala, Cristo, quiero triunfar."
+      ],
+      "text": "Al contemplarte, mi Salvador,\ny al meditar en tu gran amor,\nveo en mi vida mucho pecar.\nTómala, Cristo, quiero triunfar.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 36000,
+      "durationMs": 26000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cubre mi vida, Cristo Jesús.",
+        "Blanca cual nieve la hace",
+        "tu luz.",
+        "Tuya es mi vida, soypecador,",
+        "pero en tu nombre soy vencedor."
+      ],
+      "text": "Cubre mi vida, Cristo Jesús.\nBlanca cual nieve la hace\ntu luz.\nTuya es mi vida, soypecador,\npero en tu nombre soy vencedor.",
+      "rawTimestamp": "00:36:00",
+      "startMs": 36000,
+      "endMs": 61000,
+      "durationMs": 25000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Hondas heridas de transgresión",
+        "manchan mi vida sin",
+        "tu perdón.",
+        "Cúbreme, Cristo, mora en mí,",
+        "—-—vive tu vida, vívela en mí."
+      ],
+      "text": "Hondas heridas de transgresión\nmanchan mi vida sin\ntu perdón.\nCúbreme, Cristo, mora en mí,\n—-—vive tu vida, vívela en mí.",
+      "rawTimestamp": "01:01:00",
+      "startMs": 61000,
+      "endMs": 87000,
+      "durationMs": 26000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cubre mi vida, Cristo Jesús.",
+        "Blanca cual nieve la hace",
+        "tu luz.",
+        "Tuya es mi vida, soypecador,",
+        "pero en tu nombre soy vencedor."
+      ],
+      "text": "Cubre mi vida, Cristo Jesús.\nBlanca cual nieve la hace\ntu luz.\nTuya es mi vida, soypecador,\npero en tu nombre soy vencedor.",
+      "rawTimestamp": "01:27:00",
+      "startMs": 87000,
+      "endMs": 112000,
+      "durationMs": 25000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Dame la dicha de tu perdón,",
+        "dame tu manto de salvación",
+        "Cristo, lo acepto, dejo el pecar,",
+        "dame las fuerzas para triunfar."
+      ],
+      "text": "Dame la dicha de tu perdón,\ndame tu manto de salvación\nCristo, lo acepto, dejo el pecar,\ndame las fuerzas para triunfar.",
+      "rawTimestamp": "01:52:00",
+      "startMs": 112000,
+      "endMs": 137000,
+      "durationMs": 25000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cubre mi vida, Cristo Jesús.",
+        "Blanca cual nieve la hace",
+        "tu luz.",
+        "Tuya es mi vida, soypecador,",
+        "pero en tu nombre soy vencedor."
+      ],
+      "text": "Cubre mi vida, Cristo Jesús.\nBlanca cual nieve la hace\ntu luz.\nTuya es mi vida, soypecador,\npero en tu nombre soy vencedor.",
+      "rawTimestamp": "02:17:00",
+      "startMs": 137000,
+      "endMs": 163000,
+      "durationMs": 26000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Reconciliado portu morir,",
+        "justificado portu vivir,",
+        "santificado portu poder,",
+        "glorificado al verte volver."
+      ],
+      "text": "Reconciliado portu morir,\njustificado portu vivir,\nsantificado portu poder,\nglorificado al verte volver.",
+      "rawTimestamp": "02:43:00",
+      "startMs": 163000,
+      "endMs": 189000,
+      "durationMs": 26000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cubre mi vida, Cristo Jesús.",
+        "Blanca cual nieve la hace",
+        "tu luz.",
+        "Tuya es mi vida, soypecador,",
+        "pero en tu nombre soy vencedor."
+      ],
+      "text": "Cubre mi vida, Cristo Jesús.\nBlanca cual nieve la hace\ntu luz.\nTuya es mi vida, soypecador,\npero en tu nombre soy vencedor.",
+      "rawTimestamp": "03:09:00",
+      "startMs": 189000,
+      "endMs": 220134,
+      "durationMs": 31134
+    }
+  ]
+}

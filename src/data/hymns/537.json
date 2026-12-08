@@ -1,0 +1,101 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 537,
+  "paddedNumber": "537",
+  "title": "Sábado santo",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "537 - Sabado santo.mp3",
+      "durationMs": 185704
+    },
+    "instrumental": {
+      "file": "537 - Sabado santo.mp3",
+      "durationMs": 185913
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Sábado santo"
+      ],
+      "text": "Sábado santo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 14000,
+      "durationMs": 14000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Sábado santo de Jehová",
+        "es este día de solaz.",
+        "En él adoro al Hacedor,",
+        "y halla mi alma así la paz,",
+        "y halla mi alma así la paz."
+      ],
+      "text": "Sábado santo de Jehová\nes este día de solaz.\nEn él adoro al Hacedor,\ny halla mi alma así la paz,\ny halla mi alma así la paz.",
+      "rawTimestamp": "00:14:00",
+      "startMs": 14000,
+      "endMs": 54000,
+      "durationMs": 40000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Todas sus horas santas son;",
+        "nunca las vivo para mí,",
+        "y nada vil perturba así",
+        "mi comunión feliz con Dios,",
+        "mi comunión feliz con Dios."
+      ],
+      "text": "Todas sus horas santas son;\nnunca las vivo para mí,\ny nada vil perturba así\nmi comunión feliz con Dios,\nmi comunión feliz con Dios.",
+      "rawTimestamp": "00:54:00",
+      "startMs": 54000,
+      "endMs": 93000,
+      "durationMs": 39000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Esta delicia semanal",
+        "es anticipo aquí de Sion;",
+        "me acerca al trono celestial",
+        "al alentar mi devoción,",
+        "al alentar mi devoción."
+      ],
+      "text": "Esta delicia semanal\nes anticipo aquí de Sion;\nme acerca al trono celestial\nal alentar mi devoción,\nal alentar mi devoción.",
+      "rawTimestamp": "01:33:00",
+      "startMs": 93000,
+      "endMs": 131000,
+      "durationMs": 38000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Todo pesar olvido hoy;",
+        "dejo también mi cruel afán.",
+        "Del sábado es autor Jesús:",
+        "ríndole entonces culto a él,",
+        "ríndole entonces culto a él."
+      ],
+      "text": "Todo pesar olvido hoy;\ndejo también mi cruel afán.\nDel sábado es autor Jesús:\nríndole entonces culto a él,\nríndole entonces culto a él.",
+      "rawTimestamp": "02:11:00",
+      "startMs": 131000,
+      "endMs": 185704,
+      "durationMs": 54704
+    }
+  ]
+}

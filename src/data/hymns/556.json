@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 556,
+  "paddedNumber": "556",
+  "title": "Yo quiero siempre brillar",
+  "bibleReference": "Mateo 5:14-16",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "556 - Yo quiero siempre brillar.mp3",
+      "durationMs": 36963
+    },
+    "instrumental": {
+      "file": "556 - Yo quiero siempre brillar.mp3",
+      "durationMs": 37016
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Yo quiero siempre brillar"
+      ],
+      "text": "Yo quiero siempre brillar",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Yo quiero siempre brillar,",
+        "siempre por Cristo brillar;",
+        "en un mundo sin luz,",
+        "quiero ser de Jesús."
+      ],
+      "text": "Yo quiero siempre brillar,\nsiempre por Cristo brillar;\nen un mundo sin luz,\nquiero ser de Jesús.",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 20000,
+      "durationMs": 11000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Yo quiero siempre brillar,",
+        "siempre por Cristo brillar;",
+        "hasta su venida en luz."
+      ],
+      "text": "Yo quiero siempre brillar,\nsiempre por Cristo brillar;\nhasta su venida en luz.",
+      "rawTimestamp": "00:20:00",
+      "startMs": 20000,
+      "endMs": 36963,
+      "durationMs": 16963
+    }
+  ]
+}

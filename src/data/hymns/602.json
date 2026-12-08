@@ -1,0 +1,177 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 602,
+  "paddedNumber": "602",
+  "title": "Es el amor divino",
+  "bibleReference": "Juan 4:8",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "602 - Es el amor divino.mp3",
+      "durationMs": 169587
+    },
+    "instrumental": {
+      "file": "602 - Es el amor divino.mp3",
+      "durationMs": 169535
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Es el amor divino"
+      ],
+      "text": "Es el amor divino",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 18000,
+      "durationMs": 18000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Es el amor divino",
+        "mi gozo y mi placer,",
+        "allana mi camino",
+        "y me hace obedecer."
+      ],
+      "text": "Es el amor divino\nmi gozo y mi placer,\nallana mi camino\ny me hace obedecer.",
+      "rawTimestamp": "00:18:00",
+      "startMs": 18000,
+      "endMs": 34000,
+      "durationMs": 16000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Dios es amor,",
+        "soy su pequeñuelo;",
+        "quiero ser santo",
+        "como es él."
+      ],
+      "text": "Dios es amor,\nsoy su pequeñuelo;\nquiero ser santo\ncomo es él.",
+      "rawTimestamp": "00:34:00",
+      "startMs": 34000,
+      "endMs": 49000,
+      "durationMs": 15000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Es el amor divino",
+        "mi gozo y mi placer,",
+        "allana mi camino",
+        "y me hace obedecer."
+      ],
+      "text": "Es el amor divino\nmi gozo y mi placer,\nallana mi camino\ny me hace obedecer.",
+      "rawTimestamp": "00:49:00",
+      "startMs": 49000,
+      "endMs": 65000,
+      "durationMs": 16000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Del triste mundo lleno",
+        "de muerte y dolor,",
+        "quisiera yo llevar a Dios",
+        "un pobre pecador."
+      ],
+      "text": "Del triste mundo lleno\nde muerte y dolor,\nquisiera yo llevar a Dios\nun pobre pecador.",
+      "rawTimestamp": "01:05:00",
+      "startMs": 65000,
+      "endMs": 81000,
+      "durationMs": 16000
+    },
+    {
+      "index": 6,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Dios es amor,",
+        "soy su pequeñuelo;",
+        "quiero ser santo",
+        "como es él."
+      ],
+      "text": "Dios es amor,\nsoy su pequeñuelo;\nquiero ser santo\ncomo es él.",
+      "rawTimestamp": "01:21:00",
+      "startMs": 81000,
+      "endMs": 96000,
+      "durationMs": 15000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Es el amor divino",
+        "mi gozo y mi placer,",
+        "allana mi camino",
+        "y me hace obedecer."
+      ],
+      "text": "Es el amor divino\nmi gozo y mi placer,\nallana mi camino\ny me hace obedecer.",
+      "rawTimestamp": "01:36:00",
+      "startMs": 96000,
+      "endMs": 113000,
+      "durationMs": 17000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Y cuando vaya al cielo",
+        "con Cristo, mi Señor,",
+        "allí por siempre cantaré",
+        "de Dios y de su amor."
+      ],
+      "text": "Y cuando vaya al cielo\ncon Cristo, mi Señor,\nallí por siempre cantaré\nde Dios y de su amor.",
+      "rawTimestamp": "01:53:00",
+      "startMs": 113000,
+      "endMs": 130000,
+      "durationMs": 17000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Dios es amor,",
+        "soy su pequeñuelo;",
+        "quiero ser santo",
+        "como es él."
+      ],
+      "text": "Dios es amor,\nsoy su pequeñuelo;\nquiero ser santo\ncomo es él.",
+      "rawTimestamp": "02:10:00",
+      "startMs": 130000,
+      "endMs": 145000,
+      "durationMs": 15000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Es el amor divino",
+        "mi gozo y mi placer,",
+        "allana mi camino",
+        "y me hace obedecer."
+      ],
+      "text": "Es el amor divino\nmi gozo y mi placer,\nallana mi camino\ny me hace obedecer.",
+      "rawTimestamp": "02:25:00",
+      "startMs": 145000,
+      "endMs": 169587,
+      "durationMs": 24587
+    }
+  ]
+}

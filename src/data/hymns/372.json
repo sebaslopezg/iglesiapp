@@ -1,0 +1,143 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 372,
+  "paddedNumber": "372",
+  "title": "¿Cómo agradecer?",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "372 - Como agradecer.mp3",
+      "durationMs": 182935
+    },
+    "instrumental": {
+      "file": "372 - Como agradecer.mp3",
+      "durationMs": 183144
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¿Cómo agradecer?"
+      ],
+      "text": "¿Cómo agradecer?",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "¿Cómo agradecer",
+        "lo que hiciste en mi favor?",
+        "Aunque indigno soy,",
+        "me salvaste por tu gran amor."
+      ],
+      "text": "¿Cómo agradecer\nlo que hiciste en mi favor?\nAunque indigno soy,\nme salvaste por tu gran amor.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 37000,
+      "durationMs": 29000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Las voces de un millón",
+        "de seres",
+        "no alcanzan para agradecer;"
+      ],
+      "text": "Las voces de un millón\nde seres\nno alcanzan para agradecer;",
+      "rawTimestamp": "00:37:00",
+      "startMs": 37000,
+      "endMs": 50000,
+      "durationMs": 13000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "pues lo que soy,",
+        "y lo que espero ser,",
+        "lo debo todo a ti."
+      ],
+      "text": "pues lo que soy,\ny lo que espero ser,\nlo debo todo a ti.",
+      "rawTimestamp": "00:50:00",
+      "startMs": 50000,
+      "endMs": 65000,
+      "durationMs": 15000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "A Dios sea gloria,",
+        "a Dios sea gloria,",
+        "a Dios sea gloria,",
+        "itanto hizo por mí!"
+      ],
+      "text": "A Dios sea gloria,\na Dios sea gloria,\na Dios sea gloria,\nitanto hizo por mí!",
+      "rawTimestamp": "01:05:00",
+      "startMs": 65000,
+      "endMs": 92000,
+      "durationMs": 27000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Me salvó con su sangre,",
+        "me libró del pecado;",
+        "a Dios sea gloria,",
+        "itanto hizo por mí!"
+      ],
+      "text": "Me salvó con su sangre,\nme libró del pecado;\na Dios sea gloria,\nitanto hizo por mí!",
+      "rawTimestamp": "01:32:00",
+      "startMs": 92000,
+      "endMs": 119000,
+      "durationMs": 27000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Quiero vivir, Señor,",
+        "para agradarte solo a ti;",
+        "y si algo puedo lograr",
+        "te daré la gloria, mi Salvador."
+      ],
+      "text": "Quiero vivir, Señor,\npara agradarte solo a ti;\ny si algo puedo lograr\nte daré la gloria, mi Salvador.",
+      "rawTimestamp": "01:59:00",
+      "startMs": 119000,
+      "endMs": 148000,
+      "durationMs": 29000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Me salvó con su sangre,",
+        "me libró del pecado;",
+        "a Dios sea gloria",
+        "itanto hizo por mí!"
+      ],
+      "text": "Me salvó con su sangre,\nme libró del pecado;\na Dios sea gloria\nitanto hizo por mí!",
+      "rawTimestamp": "02:28:00",
+      "startMs": 148000,
+      "endMs": 182935,
+      "durationMs": 34935
+    }
+  ]
+}

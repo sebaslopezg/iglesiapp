@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 539,
+  "paddedNumber": "539",
+  "title": "¡Oh, día delicioso!",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "539 - Oh, dia delicioso.mp3",
+      "durationMs": 175307
+    },
+    "instrumental": {
+      "file": "539 - Oh, dia delicioso.mp3",
+      "durationMs": 175256
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¡Oh, día delicioso!"
+      ],
+      "text": "¡Oh, día delicioso!",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 22000,
+      "durationMs": 22000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "iOh, día delicioso",
+        "de gozo, amor y paz;",
+        "de llantos y pesares",
+        "el bálsamo eficaz!"
+      ],
+      "text": "iOh, día delicioso\nde gozo, amor y paz;\nde llantos y pesares\nel bálsamo eficaz!",
+      "rawTimestamp": "00:22:00",
+      "startMs": 22000,
+      "endMs": 47000,
+      "durationMs": 25000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "En ti, postrados ante",
+        "el trono celestial,",
+        "cantamos: \" Santo, santo!\"",
+        "loando al Eternal."
+      ],
+      "text": "En ti, postrados ante\nel trono celestial,\ncantamos: \" Santo, santo!\"\nloando al Eternal.",
+      "rawTimestamp": "00:47:00",
+      "startMs": 47000,
+      "endMs": 71000,
+      "durationMs": 24000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Seguro puerto eres",
+        "en toda tempestad,",
+        "jardín do corren ríos",
+        "de luz y santidad."
+      ],
+      "text": "Seguro puerto eres\nen toda tempestad,\njardín do corren ríos\nde luz y santidad.",
+      "rawTimestamp": "01:11:00",
+      "startMs": 71000,
+      "endMs": 96000,
+      "durationMs": 25000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Divina fuente eres",
+        "en yermo terrenal,",
+        "la cumbre de donde vemos",
+        "la patria celestial."
+      ],
+      "text": "Divina fuente eres\nen yermo terrenal,\nla cumbre de donde vemos\nla patria celestial.",
+      "rawTimestamp": "01:36:00",
+      "startMs": 96000,
+      "endMs": 120000,
+      "durationMs": 24000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Tus horas son sagradas,",
+        "de santa reflexión,",
+        "en que del mundo al cielo",
+        "se eleva la atención;"
+      ],
+      "text": "Tus horas son sagradas,\nde santa reflexión,\nen que del mundo al cielo\nse eleva la atención;",
+      "rawTimestamp": "02:00:00",
+      "startMs": 120000,
+      "endMs": 144000,
+      "durationMs": 24000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "sacando gracias nuevas",
+        "de ti al reposar,",
+        "tu plenitud buscamos",
+        "en nuestro eterno hogar."
+      ],
+      "text": "sacando gracias nuevas\nde ti al reposar,\ntu plenitud buscamos\nen nuestro eterno hogar.",
+      "rawTimestamp": "02:24:00",
+      "startMs": 144000,
+      "endMs": 175307,
+      "durationMs": 31307
+    }
+  ]
+}

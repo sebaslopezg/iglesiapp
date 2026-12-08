@@ -1,0 +1,273 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 8,
+  "paddedNumber": "008",
+  "title": "¡Suenen dulces himnos!",
+  "bibleReference": "Isaías 52:9",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "008 - Suenen dulces himnos.mp3",
+      "durationMs": 186018
+    },
+    "instrumental": {
+      "file": "008 - Suenen dulces himnos.mp3",
+      "durationMs": 185496
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¡Suenen dulces himnos!"
+      ],
+      "text": "¡Suenen dulces himnos!",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Suenen dulces himnos gratos al",
+        "Señor",
+        "y óiganse en concierto universal!"
+      ],
+      "text": "Suenen dulces himnos gratos al\nSeñor\ny óiganse en concierto universal!",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 19000,
+      "durationMs": 10000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Desde el alto cielo baja el Salvador",
+        "para beneficio del mortal."
+      ],
+      "text": "Desde el alto cielo baja el Salvador\npara beneficio del mortal.",
+      "rawTimestamp": "00:19:00",
+      "startMs": 19000,
+      "endMs": 30000,
+      "durationMs": 11000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "iGloria!, jgloria sea a nuestro",
+        "Dios!",
+        "iGloria!, sí, cantemos a una voz."
+      ],
+      "text": "iGloria!, jgloria sea a nuestro\nDios!\niGloria!, sí, cantemos a una voz.",
+      "rawTimestamp": "00:30:00",
+      "startMs": 30000,
+      "endMs": 41000,
+      "durationMs": 11000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Y el cantar de gloria que se oyó",
+        "en Belén,",
+        "sea nuestro cántico también."
+      ],
+      "text": "Y el cantar de gloria que se oyó\nen Belén,\nsea nuestro cántico también.",
+      "rawTimestamp": "00:41:00",
+      "startMs": 41000,
+      "endMs": 52000,
+      "durationMs": 11000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Montes y collados fluyan leche",
+        "y miel,",
+        "y abundancia esparzan y solaz."
+      ],
+      "text": "Montes y collados fluyan leche\ny miel,\ny abundancia esparzan y solaz.",
+      "rawTimestamp": "00:52:00",
+      "startMs": 52000,
+      "endMs": 62000,
+      "durationMs": 10000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Gócense los pueblos, gócese",
+        "Israel,",
+        "que a la tierra viene ya la paz."
+      ],
+      "text": "Gócense los pueblos, gócese\nIsrael,\nque a la tierra viene ya la paz.",
+      "rawTimestamp": "01:02:00",
+      "startMs": 62000,
+      "endMs": 73000,
+      "durationMs": 11000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "iGloria!, jgloria sea a nuestro",
+        "Dios!",
+        "iGloria!, sí, cantemos a una voz."
+      ],
+      "text": "iGloria!, jgloria sea a nuestro\nDios!\niGloria!, sí, cantemos a una voz.",
+      "rawTimestamp": "01:13:00",
+      "startMs": 73000,
+      "endMs": 84000,
+      "durationMs": 11000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Y el cantar de gloria que se oyó",
+        "en Belén,",
+        "sea nuestro cántico también."
+      ],
+      "text": "Y el cantar de gloria que se oyó\nen Belén,\nsea nuestro cántico también.",
+      "rawTimestamp": "01:24:00",
+      "startMs": 84000,
+      "endMs": 94000,
+      "durationMs": 10000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 9",
+      "lines": [
+        "Salte, de alegría lleno el",
+        "corazón,",
+        "la abatida y pobre humanidad;"
+      ],
+      "text": "Salte, de alegría lleno el\ncorazón,\nla abatida y pobre humanidad;",
+      "rawTimestamp": "01:34:00",
+      "startMs": 94000,
+      "endMs": 104000,
+      "durationMs": 10000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 10",
+      "lines": [
+        "Dios se compadece viendo su",
+        "aflicción",
+        "y le muestra buena voluntad."
+      ],
+      "text": "Dios se compadece viendo su\naflicción\ny le muestra buena voluntad.",
+      "rawTimestamp": "01:44:00",
+      "startMs": 104000,
+      "endMs": 115000,
+      "durationMs": 11000
+    },
+    {
+      "index": 12,
+      "kind": "stanza",
+      "label": "Estrofa 11",
+      "lines": [
+        "iGloria!, jgloria sea a nuestro",
+        "Dios!",
+        "iGloria!, sí, cantemos a una voz."
+      ],
+      "text": "iGloria!, jgloria sea a nuestro\nDios!\niGloria!, sí, cantemos a una voz.",
+      "rawTimestamp": "01:55:00",
+      "startMs": 115000,
+      "endMs": 126000,
+      "durationMs": 11000
+    },
+    {
+      "index": 13,
+      "kind": "stanza",
+      "label": "Estrofa 12",
+      "lines": [
+        "Y el cantar de gloria que se oyó",
+        "en Belén,",
+        "sea nuestro cántico también."
+      ],
+      "text": "Y el cantar de gloria que se oyó\nen Belén,\nsea nuestro cántico también.",
+      "rawTimestamp": "02:06:00",
+      "startMs": 126000,
+      "endMs": 137000,
+      "durationMs": 11000
+    },
+    {
+      "index": 14,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "Vibre en nuestros pechos noble",
+        "gratitud",
+        "hacia quien nos brinda",
+        "redención;"
+      ],
+      "text": "Vibre en nuestros pechos noble\ngratitud\nhacia quien nos brinda\nredención;",
+      "rawTimestamp": "02:17:00",
+      "startMs": 137000,
+      "endMs": 147000,
+      "durationMs": 10000
+    },
+    {
+      "index": 15,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "y a Jesús el Cristo, que nos da",
+        "salud,",
+        "tributemos nuestra adoración."
+      ],
+      "text": "y a Jesús el Cristo, que nos da\nsalud,\ntributemos nuestra adoración.",
+      "rawTimestamp": "02:27:00",
+      "startMs": 147000,
+      "endMs": 158000,
+      "durationMs": 11000
+    },
+    {
+      "index": 16,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "iGloria!, jgloria sea a nuestro",
+        "Dios!",
+        "iGloria!, sí, cantemos a una voz."
+      ],
+      "text": "iGloria!, jgloria sea a nuestro\nDios!\niGloria!, sí, cantemos a una voz.",
+      "rawTimestamp": "02:38:00",
+      "startMs": 158000,
+      "endMs": 169000,
+      "durationMs": 11000
+    },
+    {
+      "index": 17,
+      "kind": "stanza",
+      "label": "Estrofa 15",
+      "lines": [
+        "Y el cantar de gloria que se oyó",
+        "en Belén,",
+        "sea nuestro cántico también."
+      ],
+      "text": "Y el cantar de gloria que se oyó\nen Belén,\nsea nuestro cántico también.",
+      "rawTimestamp": "02:49:00",
+      "startMs": 169000,
+      "endMs": 186018,
+      "durationMs": 17018
+    }
+  ]
+}

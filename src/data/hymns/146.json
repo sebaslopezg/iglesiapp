@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 146,
+  "paddedNumber": "146",
+  "title": "Ni en la tierra",
+  "bibleReference": "Filipenses 2:9-1",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "146 - Ni en la tierra.mp3",
+      "durationMs": 92787
+    },
+    "instrumental": {
+      "file": "146 - Ni en la tierra.mp3",
+      "durationMs": 72620
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Ni en la tierra"
+      ],
+      "text": "Ni en la tierra",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 11000,
+      "durationMs": 11000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Ni en la tierra ni en el cielo",
+        "nombre hay como el de Jesús;",
+        "sobre todo siempre reina,",
+        "él es solo eterna luz."
+      ],
+      "text": "Ni en la tierra ni en el cielo\nnombre hay como el de Jesús;\nsobre todo siempre reina,\nél es solo eterna luz.",
+      "rawTimestamp": "00:11:00",
+      "startMs": 11000,
+      "endMs": 37000,
+      "durationMs": 26000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Es Jesús mi gran sustento,",
+        "Pan divino y celestial;",
+        "de mis dichas y mi gozo,",
+        "es el rico manantial."
+      ],
+      "text": "Es Jesús mi gran sustento,\nPan divino y celestial;\nde mis dichas y mi gozo,\nes el rico manantial.",
+      "rawTimestamp": "00:37:00",
+      "startMs": 37000,
+      "endMs": 62000,
+      "durationMs": 25000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Infinita es su ternura.",
+        "¿Quién la puede agotar?",
+        "Con los ángeles, hoy quiero",
+        "su grandeza pregonar."
+      ],
+      "text": "Infinita es su ternura.\n¿Quién la puede agotar?\nCon los ángeles, hoy quiero\nsu grandeza pregonar.",
+      "rawTimestamp": "01:02:00",
+      "startMs": 62000,
+      "endMs": 92787,
+      "durationMs": 30787
+    }
+  ]
+}

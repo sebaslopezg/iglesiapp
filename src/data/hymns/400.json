@@ -1,0 +1,165 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 400,
+  "paddedNumber": "400",
+  "title": "Castillo fuerte es nuestro Dios",
+  "bibleReference": "Salmo 46:1, 2, 7",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "400 - Castillo fuerte es nuestro Dios.mp3",
+      "durationMs": 266240
+    },
+    "instrumental": {
+      "file": "400 - Castillo fuerte es nuestro Dios.mp3",
+      "durationMs": 266971
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Castillo fuerte es nuestro Dios"
+      ],
+      "text": "Castillo fuerte es nuestro Dios",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Castillo fuerte es nuestro Dios;",
+        "defensa y buen escudo.",
+        "Con su poder nos librará",
+        "en este trance agudo."
+      ],
+      "text": "Castillo fuerte es nuestro Dios;\ndefensa y buen escudo.\nCon su poder nos librará\nen este trance agudo.",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 40000,
+      "durationMs": 31000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Con furia y con afán",
+        "acósanos Satán.",
+        "Por armas deja ver",
+        "astucia y gran poder;",
+        "cual él no hay en la tierra."
+      ],
+      "text": "Con furia y con afán\nacósanos Satán.\nPor armas deja ver\nastucia y gran poder;\ncual él no hay en la tierra.",
+      "rawTimestamp": "00:40:00",
+      "startMs": 40000,
+      "endMs": 72000,
+      "durationMs": 32000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Luchar aquí sin el Señor,",
+        "cuán vano hubiera sido.",
+        "Mas por nosotros pugnará",
+        "de Dios el Escogido."
+      ],
+      "text": "Luchar aquí sin el Señor,\ncuán vano hubiera sido.\nMas por nosotros pugnará\nde Dios el Escogido.",
+      "rawTimestamp": "01:12:00",
+      "startMs": 72000,
+      "endMs": 102000,
+      "durationMs": 30000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "¿Sabéis quién es? Jesús,",
+        "el que venció en la cruz;",
+        "Señor de Sebaoth,",
+        "omnipotente Dios,",
+        "él triunfa en la batalla."
+      ],
+      "text": "¿Sabéis quién es? Jesús,\nel que venció en la cruz;\nSeñor de Sebaoth,\nomnipotente Dios,\nél triunfa en la batalla.",
+      "rawTimestamp": "01:42:00",
+      "startMs": 102000,
+      "endMs": 134000,
+      "durationMs": 32000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Aun cuando estén demonios mil",
+        "prontos a devorarnos,",
+        "no temeremos, porque Dios",
+        "vendrá a defendernos."
+      ],
+      "text": "Aun cuando estén demonios mil\nprontos a devorarnos,\nno temeremos, porque Dios\nvendrá a defendernos.",
+      "rawTimestamp": "02:14:00",
+      "startMs": 134000,
+      "endMs": 164000,
+      "durationMs": 30000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Que muestre su vigor",
+        "Satán, y su furor;",
+        "dañarnos no podrá,",
+        "pues condenado está",
+        "por la Palabra santa."
+      ],
+      "text": "Que muestre su vigor\nSatán, y su furor;\ndañarnos no podrá,\npues condenado está\npor la Palabra santa.",
+      "rawTimestamp": "02:44:00",
+      "startMs": 164000,
+      "endMs": 196000,
+      "durationMs": 32000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Sin destruir la dejará,",
+        "aunque mal de su grado:",
+        "es la Palabra del Señor",
+        "que lucha a nuestro lado."
+      ],
+      "text": "Sin destruir la dejará,\naunque mal de su grado:\nes la Palabra del Señor\nque lucha a nuestro lado.",
+      "rawTimestamp": "03:16:00",
+      "startMs": 196000,
+      "endMs": 227000,
+      "durationMs": 31000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Si llevan con furor",
+        "los bienes, vida, honor,",
+        "no habremos de temer;",
+        "todo ha de perecer,",
+        "de Dios el reino queda."
+      ],
+      "text": "Si llevan con furor\nlos bienes, vida, honor,\nno habremos de temer;\ntodo ha de perecer,\nde Dios el reino queda.",
+      "rawTimestamp": "03:47:00",
+      "startMs": 227000,
+      "endMs": 266240,
+      "durationMs": 39240
+    }
+  ]
+}

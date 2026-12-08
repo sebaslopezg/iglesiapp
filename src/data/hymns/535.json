@@ -1,0 +1,123 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 535,
+  "paddedNumber": "535",
+  "title": "Las faenas terminadas",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "535 - Las faenas terminadas.mp3",
+      "durationMs": 115592
+    },
+    "instrumental": {
+      "file": "535 - Las faenas terminadas.mp3",
+      "durationMs": 115540
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Las faenas terminadas"
+      ],
+      "text": "Las faenas terminadas",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Las faenas terminadas,",
+        "con el nocturnal telón",
+        "que de los celestes atrios"
+      ],
+      "text": "Las faenas terminadas,\ncon el nocturnal telón\nque de los celestes atrios",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 28000,
+      "durationMs": 18000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "ya desciende en bendición,",
+        "viene el sábado glorioso,",
+        "de lo alto el rico don."
+      ],
+      "text": "ya desciende en bendición,\nviene el sábado glorioso,\nde lo alto el rico don.",
+      "rawTimestamp": "00:28:00",
+      "startMs": 28000,
+      "endMs": 44000,
+      "durationMs": 16000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Depongamos toda carga,",
+        "toda cuita, todo afán;",
+        "y pidamos ante el Padre,"
+      ],
+      "text": "Depongamos toda carga,\ntoda cuita, todo afán;\ny pidamos ante el Padre,",
+      "rawTimestamp": "00:44:00",
+      "startMs": 44000,
+      "endMs": 61000,
+      "durationMs": 17000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "do sus hijos hoy están,",
+        "en el sábado glorioso,",
+        "el divino y vivo pan."
+      ],
+      "text": "do sus hijos hoy están,\nen el sábado glorioso,\nel divino y vivo pan.",
+      "rawTimestamp": "01:01:00",
+      "startMs": 61000,
+      "endMs": 78000,
+      "durationMs": 17000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Padre, tu favor concede;",
+        "por la noche guárdanos;",
+        "que sintamos tu presencia;"
+      ],
+      "text": "Padre, tu favor concede;\npor la noche guárdanos;\nque sintamos tu presencia;",
+      "rawTimestamp": "01:18:00",
+      "startMs": 78000,
+      "endMs": 95000,
+      "durationMs": 17000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "con la luz despiértanos",
+        "en el sábado bendito,",
+        "tu preciado día, oh Dios."
+      ],
+      "text": "con la luz despiértanos\nen el sábado bendito,\ntu preciado día, oh Dios.",
+      "rawTimestamp": "01:35:00",
+      "startMs": 95000,
+      "endMs": 115592,
+      "durationMs": 20592
+    }
+  ]
+}

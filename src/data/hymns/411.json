@@ -1,0 +1,169 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 411,
+  "paddedNumber": "411",
+  "title": "Bajo sus alas",
+  "bibleReference": "Salmo 91:4",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "411 - Bajo sus alas.mp3",
+      "durationMs": 228832
+    },
+    "instrumental": {
+      "file": "411 - Bajo sus alas.mp3",
+      "durationMs": 228415
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Bajo sus alas"
+      ],
+      "text": "Bajo sus alas",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 17000,
+      "durationMs": 17000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Bajo sus alas iseguro descanso!",
+        "Aunque anochece y amaga el",
+        "turbión,"
+      ],
+      "text": "Bajo sus alas iseguro descanso!\nAunque anochece y amaga el\nturbión,",
+      "rawTimestamp": "00:17:00",
+      "startMs": 17000,
+      "endMs": 34000,
+      "durationMs": 17000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "en él confío, su brazo me guarda;",
+        "hijo soy de su eternal redención."
+      ],
+      "text": "en él confío, su brazo me guarda;\nhijo soy de su eternal redención.",
+      "rawTimestamp": "00:34:00",
+      "startMs": 34000,
+      "endMs": 50000,
+      "durationMs": 16000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Salvo en Jesús, salvo en Jesús,",
+        "¿quién de él podrá apartarme?",
+        "Bajo sus alas siempre estaré",
+        "salvo y seguro por siempre."
+      ],
+      "text": "Salvo en Jesús, salvo en Jesús,\n¿quién de él podrá apartarme?\nBajo sus alas siempre estaré\nsalvo y seguro por siempre.",
+      "rawTimestamp": "00:50:00",
+      "startMs": 50000,
+      "endMs": 82000,
+      "durationMs": 32000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Bajo sus alas jeterno refugio!",
+        "Tanto lo anhela este fiel corazón."
+      ],
+      "text": "Bajo sus alas jeterno refugio!\nTanto lo anhela este fiel corazón.",
+      "rawTimestamp": "01:22:00",
+      "startMs": 82000,
+      "endMs": 98000,
+      "durationMs": 16000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Si para mí no hay remedio en la",
+        "tierra,",
+        "Cristo me sana y me da bendición."
+      ],
+      "text": "Si para mí no hay remedio en la\ntierra,\nCristo me sana y me da bendición.",
+      "rawTimestamp": "01:38:00",
+      "startMs": 98000,
+      "endMs": 114000,
+      "durationMs": 16000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Salvo en Jesús, salvo en Jesús,",
+        "¿quién de él podrá apartarme?",
+        "Bajo sus alas siempre estaré",
+        "salvo y seguro por siempre."
+      ],
+      "text": "Salvo en Jesús, salvo en Jesús,\n¿quién de él podrá apartarme?\nBajo sus alas siempre estaré\nsalvo y seguro por siempre.",
+      "rawTimestamp": "01:54:00",
+      "startMs": 114000,
+      "endMs": 146000,
+      "durationMs": 32000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Bajo sus alas placer indecible!",
+        "Me escondo aquí mientras pase",
+        "mi afán."
+      ],
+      "text": "Bajo sus alas placer indecible!\nMe escondo aquí mientras pase\nmi afán.",
+      "rawTimestamp": "02:26:00",
+      "startMs": 146000,
+      "endMs": 163000,
+      "durationMs": 17000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Fiel protección de mi fiero",
+        "enemigo,",
+        "paz y salud me proporcionarán."
+      ],
+      "text": "Fiel protección de mi fiero\nenemigo,\npaz y salud me proporcionarán.",
+      "rawTimestamp": "02:43:00",
+      "startMs": 163000,
+      "endMs": 179000,
+      "durationMs": 16000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Salvo en Jesús, salvo en Jesús,",
+        "¿quién de él podrá apartarme?",
+        "Bajo sus alas siempre estaré",
+        "salvo y seguro por siempre."
+      ],
+      "text": "Salvo en Jesús, salvo en Jesús,\n¿quién de él podrá apartarme?\nBajo sus alas siempre estaré\nsalvo y seguro por siempre.",
+      "rawTimestamp": "02:59:00",
+      "startMs": 179000,
+      "endMs": 228832,
+      "durationMs": 49832
+    }
+  ]
+}

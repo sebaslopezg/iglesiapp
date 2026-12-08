@@ -1,0 +1,217 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 488,
+  "paddedNumber": "488",
+  "title": "Al andar con Jesús",
+  "bibleReference": "Romanos 1:5",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "488 - Al andar con Jesus.mp3",
+      "durationMs": 197329
+    },
+    "instrumental": {
+      "file": "488 - Al andar con Jesus.mp3",
+      "durationMs": 197329
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Al andar con Jesús"
+      ],
+      "text": "Al andar con Jesús",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 13000,
+      "durationMs": 13000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Al andar con Jesús",
+        "en su fúlgida luz,",
+        "en mi senda su gloria veré;",
+        "y su voz he de oír,"
+      ],
+      "text": "Al andar con Jesús\nen su fúlgida luz,\nen mi senda su gloria veré;\ny su voz he de oír,",
+      "rawTimestamp": "00:13:00",
+      "startMs": 13000,
+      "endMs": 32000,
+      "durationMs": 19000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "pues promete vivir",
+        "con aquel que obedece porfe."
+      ],
+      "text": "pues promete vivir\ncon aquel que obedece porfe.",
+      "rawTimestamp": "00:32:00",
+      "startMs": 32000,
+      "endMs": 43000,
+      "durationMs": 11000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Su santa Ley",
+        "obedezco por fe,",
+        "y feliz para siempre",
+        "con Jesús estaré."
+      ],
+      "text": "Su santa Ley\nobedezco por fe,\ny feliz para siempre\ncon Jesús estaré.",
+      "rawTimestamp": "00:43:00",
+      "startMs": 43000,
+      "endMs": 59000,
+      "durationMs": 16000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Si trabajo y penar",
+        "tengo aquí que cargar,",
+        "fortaleza en Jesús obtendré;"
+      ],
+      "text": "Si trabajo y penar\ntengo aquí que cargar,\nfortaleza en Jesús obtendré;",
+      "rawTimestamp": "00:59:00",
+      "startMs": 59000,
+      "endMs": 73000,
+      "durationMs": 14000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "pues alivia su amor",
+        "mi afán, mi dolor,",
+        "cuando ve que obedezco por fe."
+      ],
+      "text": "pues alivia su amor\nmi afán, mi dolor,\ncuando ve que obedezco por fe.",
+      "rawTimestamp": "01:13:00",
+      "startMs": 73000,
+      "endMs": 88000,
+      "durationMs": 15000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Su santa Ley",
+        "obedezco por fe,",
+        "y feliz para siempre",
+        "con Jesús estaré."
+      ],
+      "text": "Su santa Ley\nobedezco por fe,\ny feliz para siempre\ncon Jesús estaré.",
+      "rawTimestamp": "01:28:00",
+      "startMs": 88000,
+      "endMs": 104000,
+      "durationMs": 16000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Nunca pude saber",
+        "de su amor el placer",
+        "hasta que todo a Cristo entregué."
+      ],
+      "text": "Nunca pude saber\nde su amor el placer\nhasta que todo a Cristo entregué.",
+      "rawTimestamp": "01:44:00",
+      "startMs": 104000,
+      "endMs": 118000,
+      "durationMs": 14000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Su bondad, su favor,",
+        "su poder redentor",
+        "goza aquel que obedece porfe."
+      ],
+      "text": "Su bondad, su favor,\nsu poder redentor\ngoza aquel que obedece porfe.",
+      "rawTimestamp": "01:58:00",
+      "startMs": 118000,
+      "endMs": 132000,
+      "durationMs": 14000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Su santa Ley",
+        "obedezco por fe,",
+        "y feliz para siempre",
+        "con Jesús estaré."
+      ],
+      "text": "Su santa Ley\nobedezco por fe,\ny feliz para siempre\ncon Jesús estaré.",
+      "rawTimestamp": "02:12:00",
+      "startMs": 132000,
+      "endMs": 148000,
+      "durationMs": 16000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Fiel amigo él es;",
+        "sentareme a sus pies,",
+        "y a su lado el camino andaré."
+      ],
+      "text": "Fiel amigo él es;\nsentareme a sus pies,\ny a su lado el camino andaré.",
+      "rawTimestamp": "02:28:00",
+      "startMs": 148000,
+      "endMs": 162000,
+      "durationMs": 14000
+    },
+    {
+      "index": 12,
+      "kind": "stanza",
+      "label": "Estrofa 9",
+      "lines": [
+        "Lo que él diga, haré,",
+        "donde él quiera, iré,",
+        "sin temor obedezco por fe."
+      ],
+      "text": "Lo que él diga, haré,\ndonde él quiera, iré,\nsin temor obedezco por fe.",
+      "rawTimestamp": "02:42:00",
+      "startMs": 162000,
+      "endMs": 177000,
+      "durationMs": 15000
+    },
+    {
+      "index": 13,
+      "kind": "stanza",
+      "label": "Estrofa 10",
+      "lines": [
+        "Su santa Ley",
+        "obedezco por fe,",
+        "y feliz para siempre",
+        "con Jesús estaré."
+      ],
+      "text": "Su santa Ley\nobedezco por fe,\ny feliz para siempre\ncon Jesús estaré.",
+      "rawTimestamp": "02:57:00",
+      "startMs": 177000,
+      "endMs": 197329,
+      "durationMs": 20329
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 356,
+  "paddedNumber": "356",
+  "title": "Gozo es conocer a Cristo",
+  "bibleReference": "Salmo 16:11",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "356 - Gozo es conocer a Cristo.mp3",
+      "durationMs": 74266
+    },
+    "instrumental": {
+      "file": "356 - Gozo es conocer a Cristo.mp3",
+      "durationMs": 74214
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Gozo es conocer a Cristo"
+      ],
+      "text": "Gozo es conocer a Cristo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 5000,
+      "durationMs": 5000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Gozo es conocer a Cristo,",
+        "permaneciendo fiel y listo,",
+        "siempre andando en sus sendas.",
+        "Gozo es el Señor."
+      ],
+      "text": "Gozo es conocer a Cristo,\npermaneciendo fiel y listo,\nsiempre andando en sus sendas.\nGozo es el Señor.",
+      "rawTimestamp": "00:05:00",
+      "startMs": 5000,
+      "endMs": 22000,
+      "durationMs": 17000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Gozo es ser de él testigo,",
+        "gozo es Cristo por amigo;",
+        "y disfrutar de su presencia;",
+        "gozo es el Señor."
+      ],
+      "text": "Gozo es ser de él testigo,\ngozo es Cristo por amigo;\ny disfrutar de su presencia;\ngozo es el Señor.",
+      "rawTimestamp": "00:22:00",
+      "startMs": 22000,
+      "endMs": 38000,
+      "durationMs": 16000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Alegre estoy,",
+        "no importa si hay aflicción;",
+        "ya sé el secreto:",
+        "Es Cristo en mi ser."
+      ],
+      "text": "Alegre estoy,\nno importa si hay aflicción;\nya sé el secreto:\nEs Cristo en mi ser.",
+      "rawTimestamp": "00:38:00",
+      "startMs": 38000,
+      "endMs": 54000,
+      "durationMs": 16000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Gozo es Cristo a mi lado;",
+        "tengo alivio del pecado,",
+        "pronto iré al santo cielo.",
+        "Gozo es el Señor."
+      ],
+      "text": "Gozo es Cristo a mi lado;\ntengo alivio del pecado,\npronto iré al santo cielo.\nGozo es el Señor.",
+      "rawTimestamp": "00:54:00",
+      "startMs": 54000,
+      "endMs": 74266,
+      "durationMs": 20266
+    }
+  ]
+}

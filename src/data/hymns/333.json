@@ -1,0 +1,215 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 333,
+  "paddedNumber": "333",
+  "title": "Aunque en esta vida",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "333 - Aunque en esta vida.mp3",
+      "durationMs": 197067
+    },
+    "instrumental": {
+      "file": "333 - Aunque en esta vida.mp3",
+      "durationMs": 197068
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Aunque en esta vida"
+      ],
+      "text": "Aunque en esta vida",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 5000,
+      "durationMs": 5000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Aunque en esta vida fáltenme",
+        "riquezas,",
+        "sé que allá en la gloria tengo mi",
+        "mansión."
+      ],
+      "text": "Aunque en esta vida fáltenme\nriquezas,\nsé que allá en la gloria tengo mi\nmansión.",
+      "rawTimestamp": "00:05:00",
+      "startMs": 5000,
+      "endMs": 21000,
+      "durationMs": 16000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Alma tan perdida entre las",
+        "pobrezas,",
+        "de mí Jesucristo tuvo compasión."
+      ],
+      "text": "Alma tan perdida entre las\npobrezas,\nde mí Jesucristo tuvo compasión.",
+      "rawTimestamp": "00:21:00",
+      "startMs": 21000,
+      "endMs": 36000,
+      "durationMs": 15000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Más allá del sol, más allá del sol,",
+        "yo tengo un hogar, hogar",
+        "bello hogar más allá del sol."
+      ],
+      "text": "Más allá del sol, más allá del sol,\nyo tengo un hogar, hogar\nbello hogar más allá del sol.",
+      "rawTimestamp": "00:36:00",
+      "startMs": 36000,
+      "endMs": 51000,
+      "durationMs": 15000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Más allá del sol, más allá del sol,",
+        "yo tengo un hogar, hogar",
+        "bello hogar más allá del sol."
+      ],
+      "text": "Más allá del sol, más allá del sol,\nyo tengo un hogar, hogar\nbello hogar más allá del sol.",
+      "rawTimestamp": "00:51:00",
+      "startMs": 51000,
+      "endMs": 66000,
+      "durationMs": 15000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Así por el mundo yo voy",
+        "caminando,",
+        "pruebas me rodean y hay",
+        "tentación."
+      ],
+      "text": "Así por el mundo yo voy\ncaminando,\npruebas me rodean y hay\ntentación.",
+      "rawTimestamp": "01:06:00",
+      "startMs": 66000,
+      "endMs": 82000,
+      "durationMs": 16000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Pero Jesucristo, que me está",
+        "probando,",
+        "llevarame salvo hasta su mansión."
+      ],
+      "text": "Pero Jesucristo, que me está\nprobando,\nllevarame salvo hasta su mansión.",
+      "rawTimestamp": "01:22:00",
+      "startMs": 82000,
+      "endMs": 97000,
+      "durationMs": 15000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Más allá del sol, más allá del sol,",
+        "yo tengo un hogar, hogar",
+        "bello hogar más allá del sol."
+      ],
+      "text": "Más allá del sol, más allá del sol,\nyo tengo un hogar, hogar\nbello hogar más allá del sol.",
+      "rawTimestamp": "01:37:00",
+      "startMs": 97000,
+      "endMs": 112000,
+      "durationMs": 15000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Más allá del sol, más allá del sol,",
+        "yo tengo un hogar, hogar",
+        "bello hogar más allá del sol."
+      ],
+      "text": "Más allá del sol, más allá del sol,\nyo tengo un hogar, hogar\nbello hogar más allá del sol.",
+      "rawTimestamp": "01:52:00",
+      "startMs": 112000,
+      "endMs": 127000,
+      "durationMs": 15000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 9",
+      "lines": [
+        "Cristo a cada raza del linaje",
+        "humano",
+        "puede impartirle plena salvación."
+      ],
+      "text": "Cristo a cada raza del linaje\nhumano\npuede impartirle plena salvación.",
+      "rawTimestamp": "02:07:00",
+      "startMs": 127000,
+      "endMs": 143000,
+      "durationMs": 16000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 10",
+      "lines": [
+        "Y una bella casa hecha por",
+        "su mano",
+        "fue a prepararle a la santa Sion."
+      ],
+      "text": "Y una bella casa hecha por\nsu mano\nfue a prepararle a la santa Sion.",
+      "rawTimestamp": "02:23:00",
+      "startMs": 143000,
+      "endMs": 158000,
+      "durationMs": 15000
+    },
+    {
+      "index": 12,
+      "kind": "stanza",
+      "label": "Estrofa 11",
+      "lines": [
+        "Más allá del sol, más allá del sol,",
+        "yo tengo un hogar, hogar",
+        "bello hogar más allá del sol."
+      ],
+      "text": "Más allá del sol, más allá del sol,\nyo tengo un hogar, hogar\nbello hogar más allá del sol.",
+      "rawTimestamp": "02:38:00",
+      "startMs": 158000,
+      "endMs": 173000,
+      "durationMs": 15000
+    },
+    {
+      "index": 13,
+      "kind": "stanza",
+      "label": "Estrofa 12",
+      "lines": [
+        "Más allá del sol, más allá del sol,",
+        "yo tengo un hogar, hogar",
+        "bello hogar más allá del sol."
+      ],
+      "text": "Más allá del sol, más allá del sol,\nyo tengo un hogar, hogar\nbello hogar más allá del sol.",
+      "rawTimestamp": "02:53:00",
+      "startMs": 173000,
+      "endMs": 197067,
+      "durationMs": 24067
+    }
+  ]
+}

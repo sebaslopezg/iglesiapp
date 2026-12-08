@@ -1,0 +1,126 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 17,
+  "paddedNumber": "017",
+  "title": "Oh Padre, eterno Dios",
+  "bibleReference": "Salmo 86:1",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "017 - Oh Padre, eterno Dios.mp3",
+      "durationMs": 106031
+    },
+    "instrumental": {
+      "file": "017 - Oh Padre, eterno Dios.mp3",
+      "durationMs": 106188
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Oh Padre, eterno Dios"
+      ],
+      "text": "Oh Padre, eterno Dios",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 12000,
+      "durationMs": 12000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Oh Padre, eterno Dios,",
+        "alzamos nuestra voz",
+        "en gratitud",
+        "por lo que tú nos das"
+      ],
+      "text": "Oh Padre, eterno Dios,\nalzamos nuestra voz\nen gratitud\npor lo que tú nos das",
+      "rawTimestamp": "00:12:00",
+      "startMs": 12000,
+      "endMs": 31000,
+      "durationMs": 19000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "con sin igual amor,",
+        "y hallamos dulce paz",
+        "en ti, Señor."
+      ],
+      "text": "con sin igual amor,\ny hallamos dulce paz\nen ti, Señor.",
+      "rawTimestamp": "00:31:00",
+      "startMs": 31000,
+      "endMs": 42000,
+      "durationMs": 11000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Bendito Salvador,",
+        "te damos con amor",
+        "el corazón;",
+        "acepta, oh Señor,"
+      ],
+      "text": "Bendito Salvador,\nte damos con amor\nel corazón;\nacepta, oh Señor,",
+      "rawTimestamp": "00:42:00",
+      "startMs": 42000,
+      "endMs": 60000,
+      "durationMs": 18000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "lo que en tu altar",
+        "venimos a ofrendar",
+        "cual vivo don."
+      ],
+      "text": "lo que en tu altar\nvenimos a ofrendar\ncual vivo don.",
+      "rawTimestamp": "01:00:00",
+      "startMs": 60000,
+      "endMs": 71000,
+      "durationMs": 11000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Espíritu de Dios,",
+        "escucha nuestra voz,",
+        "y en tu bondad"
+      ],
+      "text": "Espíritu de Dios,\nescucha nuestra voz,\ny en tu bondad",
+      "rawTimestamp": "01:11:00",
+      "startMs": 71000,
+      "endMs": 85000,
+      "durationMs": 14000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "derrama en nuestro ser",
+        "divina claridad,",
+        "copiosa bendición",
+        "y santidad."
+      ],
+      "text": "derrama en nuestro ser\ndivina claridad,\ncopiosa bendición\ny santidad.",
+      "rawTimestamp": "01:25:00",
+      "startMs": 85000,
+      "endMs": 106031,
+      "durationMs": 21031
+    }
+  ]
+}

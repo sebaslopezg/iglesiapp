@@ -1,0 +1,177 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 124,
+  "paddedNumber": "124",
+  "title": "Ama el Pastor sus ovejas",
+  "bibleReference": "Isaías 40:11",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "124 - Ama el Pastor sus ovejas.mp3",
+      "durationMs": 238602
+    },
+    "instrumental": {
+      "file": "124 - Ama el Pastor sus ovejas.mp3",
+      "durationMs": 239125
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Ama el Pastor sus ovejas"
+      ],
+      "text": "Ama el Pastor sus ovejas",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 22000,
+      "durationMs": 22000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Ama el Pastor sus ovejas",
+        "con un amor paternal;",
+        "ama el Pastor su rebaño",
+        "con un amor sin igual."
+      ],
+      "text": "Ama el Pastor sus ovejas\ncon un amor paternal;\nama el Pastor su rebaño\ncon un amor sin igual.",
+      "rawTimestamp": "00:22:00",
+      "startMs": 22000,
+      "endMs": 45000,
+      "durationMs": 23000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Ama el Pastor a las otras",
+        "que descarriadas están,",
+        "y conmovido las busca",
+        "por dondequiera que van."
+      ],
+      "text": "Ama el Pastor a las otras\nque descarriadas están,\ny conmovido las busca\npor dondequiera que van.",
+      "rawTimestamp": "00:45:00",
+      "startMs": 45000,
+      "endMs": 68000,
+      "durationMs": 23000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Por el desierto errabundas",
+        "las ve sufrir penas mil,",
+        "y en sus brazos las lleva,",
+        "tierno, de vuelta al redil."
+      ],
+      "text": "Por el desierto errabundas\nlas ve sufrir penas mil,\ny en sus brazos las lleva,\ntierno, de vuelta al redil.",
+      "rawTimestamp": "01:08:00",
+      "startMs": 68000,
+      "endMs": 92000,
+      "durationMs": 24000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Ama el Pastor sus corderos;",
+        "ama muy tierno el Pastor",
+        "a los que errantes, heridos,",
+        "se oye gemir de dolor."
+      ],
+      "text": "Ama el Pastor sus corderos;\nama muy tierno el Pastor\na los que errantes, heridos,\nse oye gemir de dolor.",
+      "rawTimestamp": "01:32:00",
+      "startMs": 92000,
+      "endMs": 115000,
+      "durationMs": 23000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Ved al Pastor conmovido",
+        "por los collados buscar,",
+        "y los corderos en hombros",
+        "vedlo llevando al hogar."
+      ],
+      "text": "Ved al Pastor conmovido\npor los collados buscar,\ny los corderos en hombros\nvedlo llevando al hogar.",
+      "rawTimestamp": "01:55:00",
+      "startMs": 115000,
+      "endMs": 138000,
+      "durationMs": 23000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Por el desierto errabundas",
+        "las ve sufrir penas mil,",
+        "y en sus brazos las lleva,",
+        "tierno, de vuelta al redil."
+      ],
+      "text": "Por el desierto errabundas\nlas ve sufrir penas mil,\ny en sus brazos las lleva,\ntierno, de vuelta al redil.",
+      "rawTimestamp": "02:18:00",
+      "startMs": 138000,
+      "endMs": 162000,
+      "durationMs": 24000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Son delicados tus pastos,",
+        "tranquilas tus aguas son;",
+        "henos aquí, joh Maestro!,",
+        "Danos hoy tu bendición."
+      ],
+      "text": "Son delicados tus pastos,\ntranquilas tus aguas son;\nhenos aquí, joh Maestro!,\nDanos hoy tu bendición.",
+      "rawTimestamp": "02:42:00",
+      "startMs": 162000,
+      "endMs": 186000,
+      "durationMs": 24000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Haz que seamos fervientes,",
+        "llénanos de santo amor",
+        "por las ovejas perdidas",
+        "de tu redil, buen Pastor."
+      ],
+      "text": "Haz que seamos fervientes,\nllénanos de santo amor\npor las ovejas perdidas\nde tu redil, buen Pastor.",
+      "rawTimestamp": "03:06:00",
+      "startMs": 186000,
+      "endMs": 210000,
+      "durationMs": 24000
+    },
+    {
+      "index": 10,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Por el desierto errabundas",
+        "las ve sufrir penas mil,",
+        "y en sus brazos las lleva,",
+        "tierno, de vuelta al redil."
+      ],
+      "text": "Por el desierto errabundas\nlas ve sufrir penas mil,\ny en sus brazos las lleva,\ntierno, de vuelta al redil.",
+      "rawTimestamp": "03:30:00",
+      "startMs": 210000,
+      "endMs": 238602,
+      "durationMs": 28602
+    }
+  ]
+}

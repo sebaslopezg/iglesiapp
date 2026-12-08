@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 193,
+  "paddedNumber": "193",
+  "title": "Dios nos ha dado promesa",
+  "bibleReference": "Ezequiel 34:26",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "193 - Dios nos ha dado promesa.mp3",
+      "durationMs": 163213
+    },
+    "instrumental": {
+      "file": "193 - Dios nos ha dado promesa.mp3",
+      "durationMs": 162900
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Dios nos ha dado promesa"
+      ],
+      "text": "Dios nos ha dado promesa",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 13000,
+      "durationMs": 13000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Dios nos ha dado promesa:",
+        "luvias de gracia enviaré,",
+        "dones que os den fortaleza,",
+        "gran bendición os daré\"."
+      ],
+      "text": "Dios nos ha dado promesa:\nluvias de gracia enviaré,\ndones que os den fortaleza,\ngran bendición os daré\".",
+      "rawTimestamp": "00:13:00",
+      "startMs": 13000,
+      "endMs": 31000,
+      "durationMs": 18000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Lluvias de gracia,",
+        "lluvias pedimos, Señor;",
+        "k.mándanos lluvias copiosas,",
+        "lluvias del Consolador."
+      ],
+      "text": "Lluvias de gracia,\nlluvias pedimos, Señor;\nk.mándanos lluvias copiosas,\nlluvias del Consolador.",
+      "rawTimestamp": "00:31:00",
+      "startMs": 31000,
+      "endMs": 49000,
+      "durationMs": 18000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 12",
+      "lines": [
+        "Cristo nos dio la promesa",
+        "del Santo Consolador;",
+        "paz y perdón y pureza,",
+        "para su gloria y honor."
+      ],
+      "text": "Cristo nos dio la promesa\ndel Santo Consolador;\npaz y perdón y pureza,\npara su gloria y honor.",
+      "rawTimestamp": "00:49:00",
+      "startMs": 49000,
+      "endMs": 67000,
+      "durationMs": 18000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Lluvias de gracia,",
+        "lluvias pedimos, Señor;",
+        "k.mándanos lluvias copiosas,",
+        "lluvias del Consolador."
+      ],
+      "text": "Lluvias de gracia,\nlluvias pedimos, Señor;\nk.mándanos lluvias copiosas,\nlluvias del Consolador.",
+      "rawTimestamp": "01:07:00",
+      "startMs": 67000,
+      "endMs": 85000,
+      "durationMs": 18000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "Dios nuestro, a todo creyente",
+        "uestra tu amor y poder;",
+        "tú eres de gracia la fuente,",
+        "llenas de paz nuestro ser."
+      ],
+      "text": "Dios nuestro, a todo creyente\nuestra tu amor y poder;\ntú eres de gracia la fuente,\nllenas de paz nuestro ser.",
+      "rawTimestamp": "01:25:00",
+      "startMs": 85000,
+      "endMs": 103000,
+      "durationMs": 18000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Lluvias de gracia,",
+        "lluvias pedimos, Señor;",
+        "k.mándanos lluvias copiosas,",
+        "lluvias del Consolador."
+      ],
+      "text": "Lluvias de gracia,\nlluvias pedimos, Señor;\nk.mándanos lluvias copiosas,\nlluvias del Consolador.",
+      "rawTimestamp": "01:43:00",
+      "startMs": 103000,
+      "endMs": 122000,
+      "durationMs": 19000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "Obra en tus siervos piadosos",
+        "celo, virtud y valor;",
+        "del tentador victoriosos",
+        "salgan contigo,"
+      ],
+      "text": "Obra en tus siervos piadosos\ncelo, virtud y valor;\ndel tentador victoriosos\nsalgan contigo,",
+      "rawTimestamp": "02:02:00",
+      "startMs": 122000,
+      "endMs": 140000,
+      "durationMs": 18000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Lluvias de gracia,",
+        "lluvias pedimos, Señor;",
+        "mándanos lluvias copiosas,",
+        "lluvias del Consolador."
+      ],
+      "text": "Lluvias de gracia,\nlluvias pedimos, Señor;\nmándanos lluvias copiosas,\nlluvias del Consolador.",
+      "rawTimestamp": "02:20:00",
+      "startMs": 140000,
+      "endMs": 163213,
+      "durationMs": 23213
+    }
+  ]
+}

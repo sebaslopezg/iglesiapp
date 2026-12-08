@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 1,
+  "paddedNumber": "001",
+  "title": "Cantad alegres al Señor",
+  "bibleReference": "Salmo 100:1-5",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "001 - Cantad alegres al Senor.mp3",
+      "durationMs": 144170
+    },
+    "instrumental": {
+      "file": "001 - Cantad alegres al Senor.mp3",
+      "durationMs": 143282
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Cantad alegres al Señor"
+      ],
+      "text": "Cantad alegres al Señor",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 24000,
+      "durationMs": 24000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Cantad alegres al Señor,",
+        "mortales todos por doquier;",
+        "servidle siempre con fervor,",
+        "obedecedle con placer."
+      ],
+      "text": "Cantad alegres al Señor,\nmortales todos por doquier;\nservidle siempre con fervor,\nobedecedle con placer.",
+      "rawTimestamp": "00:24:00",
+      "startMs": 24000,
+      "endMs": 62000,
+      "durationMs": 38000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Con gratitud canción alzad",
+        "al Hacedor que el ser os dio;",
+        "al Dios excelso venerad,",
+        "que como Padre nos amó."
+      ],
+      "text": "Con gratitud canción alzad\nal Hacedor que el ser os dio;\nal Dios excelso venerad,\nque como Padre nos amó.",
+      "rawTimestamp": "01:02:00",
+      "startMs": 62000,
+      "endMs": 98000,
+      "durationMs": 36000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Su pueblo somos: salvará",
+        "a los que busquen al Señor;",
+        "ninguno de ellos dejará;",
+        "él los ampara con su amor."
+      ],
+      "text": "Su pueblo somos: salvará\na los que busquen al Señor;\nninguno de ellos dejará;\nél los ampara con su amor.",
+      "rawTimestamp": "01:38:00",
+      "startMs": 98000,
+      "endMs": 144170,
+      "durationMs": 46170
+    }
+  ]
+}

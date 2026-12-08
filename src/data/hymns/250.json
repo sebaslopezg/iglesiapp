@@ -1,0 +1,168 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 250,
+  "paddedNumber": "250",
+  "title": "Padre, a tus pies me postro",
+  "bibleReference": "Ezequiel 36:25-27",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "250 - Padre, a tus pies me postro.mp3",
+      "durationMs": 176770
+    },
+    "instrumental": {
+      "file": "250 - Padre, a tus pies me postro.mp3",
+      "durationMs": 176771
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Padre, a tus pies me postro"
+      ],
+      "text": "Padre, a tus pies me postro",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Padre, a tus pies me postro;",
+        "rompe mis prisiones duras;",
+        "oh, responde mientras llamo;",
+        "pon tu Espíritu en mí."
+      ],
+      "text": "Padre, a tus pies me postro;\nrompe mis prisiones duras;\noh, responde mientras llamo;\npon tu Espíritu en mí.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 33000,
+      "durationMs": 23000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Pon tu Espíritu en mi alma;",
+        "hazme lo que ser debiera;",
+        "hazme puro en todo,"
+      ],
+      "text": "Pon tu Espíritu en mi alma;\nhazme lo que ser debiera;\nhazme puro en todo,",
+      "rawTimestamp": "00:33:00",
+      "startMs": 33000,
+      "endMs": 48000,
+      "durationMs": 15000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "libre del pecado;",
+        "pon tu Espíritu en mí."
+      ],
+      "text": "libre del pecado;\npon tu Espíritu en mí.",
+      "rawTimestamp": "00:48:00",
+      "startMs": 48000,
+      "endMs": 57000,
+      "durationMs": 9000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Mientras Cristo intercede,",
+        "mientras oro yo humilde,",
+        "lo que necesito dame;",
+        "pon tu Espíritu en mí."
+      ],
+      "text": "Mientras Cristo intercede,\nmientras oro yo humilde,\nlo que necesito dame;\npon tu Espíritu en mí.",
+      "rawTimestamp": "00:57:00",
+      "startMs": 57000,
+      "endMs": 80000,
+      "durationMs": 23000
+    },
+    {
+      "index": 6,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Pon tu Espíritu en mi alma;",
+        "hazme lo que ser debiera;",
+        "hazme puro en todo,"
+      ],
+      "text": "Pon tu Espíritu en mi alma;\nhazme lo que ser debiera;\nhazme puro en todo,",
+      "rawTimestamp": "01:20:00",
+      "startMs": 80000,
+      "endMs": 95000,
+      "durationMs": 15000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "libre del pecado;",
+        "pon tu Espíritu en mí."
+      ],
+      "text": "libre del pecado;\npon tu Espíritu en mí.",
+      "rawTimestamp": "01:35:00",
+      "startMs": 95000,
+      "endMs": 103000,
+      "durationMs": 8000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "No deseo ofenderte,",
+        "viviré para agradarte",
+        "y en el corazón guardarte;",
+        "pon tu Espíritu en mí."
+      ],
+      "text": "No deseo ofenderte,\nviviré para agradarte\ny en el corazón guardarte;\npon tu Espíritu en mí.",
+      "rawTimestamp": "01:43:00",
+      "startMs": 103000,
+      "endMs": 126000,
+      "durationMs": 23000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Pon tu Espíritu en mi alma;",
+        "hazme lo que ser debiera;",
+        "hazme puro en todo,"
+      ],
+      "text": "Pon tu Espíritu en mi alma;\nhazme lo que ser debiera;\nhazme puro en todo,",
+      "rawTimestamp": "02:06:00",
+      "startMs": 126000,
+      "endMs": 141000,
+      "durationMs": 15000
+    },
+    {
+      "index": 10,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "libre del pecado;",
+        "pon tu Espíritu en mí."
+      ],
+      "text": "libre del pecado;\npon tu Espíritu en mí.",
+      "rawTimestamp": "02:21:00",
+      "startMs": 141000,
+      "endMs": 176770,
+      "durationMs": 35770
+    }
+  ]
+}

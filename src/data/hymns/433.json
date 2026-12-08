@@ -1,0 +1,162 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 433,
+  "paddedNumber": "433",
+  "title": "Conmigo marcha un ángel",
+  "bibleReference": "Salmo 34:7",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "433 - Conmigo marcha un angel.mp3",
+      "durationMs": 241580
+    },
+    "instrumental": {
+      "file": "433 - Conmigo marcha un angel.mp3",
+      "durationMs": 240483
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Conmigo marcha un ángel"
+      ],
+      "text": "Conmigo marcha un ángel",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 13000,
+      "durationMs": 13000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "La ruta es larga y cruenta,",
+        "es difícil ver el fin;",
+        "pero mi alma entona un canto",
+        "pues conmigo un ángel va."
+      ],
+      "text": "La ruta es larga y cruenta,\nes difícil ver el fin;\npero mi alma entona un canto\npues conmigo un ángel va.",
+      "rawTimestamp": "00:13:00",
+      "startMs": 13000,
+      "endMs": 40000,
+      "durationMs": 27000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "La noche es negra y turbia,",
+        "no la alumbra débil luz;",
+        "pero mi alma entona un canto",
+        "pues conmigo un ángel va."
+      ],
+      "text": "La noche es negra y turbia,\nno la alumbra débil luz;\npero mi alma entona un canto\npues conmigo un ángel va.",
+      "rawTimestamp": "00:40:00",
+      "startMs": 40000,
+      "endMs": 65000,
+      "durationMs": 25000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Me cuida de la tentación,",
+        "me cuida por su amor.",
+        "Si oro, también ora él;",
+        "va siempre junto a mí."
+      ],
+      "text": "Me cuida de la tentación,\nme cuida por su amor.\nSi oro, también ora él;\nva siempre junto a mí.",
+      "rawTimestamp": "01:05:00",
+      "startMs": 65000,
+      "endMs": 90000,
+      "durationMs": 25000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Me olvidan mis amigos",
+        "y muy solo puedo estar;",
+        "pero mi alma entona un canto",
+        "pues conmigo un ángel va."
+      ],
+      "text": "Me olvidan mis amigos\ny muy solo puedo estar;\npero mi alma entona un canto\npues conmigo un ángel va.",
+      "rawTimestamp": "01:30:00",
+      "startMs": 90000,
+      "endMs": 117000,
+      "durationMs": 27000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Si nubes me rodean",
+        "y una carga he de llevar,",
+        "con valor y fe prosigo",
+        "pues conmigo un ángel va."
+      ],
+      "text": "Si nubes me rodean\ny una carga he de llevar,\ncon valor y fe prosigo\npues conmigo un ángel va.",
+      "rawTimestamp": "01:57:00",
+      "startMs": 117000,
+      "endMs": 143000,
+      "durationMs": 26000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Un día la tristeza",
+        "puede mi alma inundar,",
+        "pero seguiré confiando",
+        "que a mi lado el ángel va."
+      ],
+      "text": "Un día la tristeza\npuede mi alma inundar,\npero seguiré confiando\nque a mi lado el ángel va.",
+      "rawTimestamp": "02:23:00",
+      "startMs": 143000,
+      "endMs": 169000,
+      "durationMs": 26000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Conmigo a la montaña va,",
+        "conmigo sobre el mar.",
+        "No hay miedo ni ningún temor;",
+        "va el ángel junto a mí."
+      ],
+      "text": "Conmigo a la montaña va,\nconmigo sobre el mar.\nNo hay miedo ni ningún temor;\nva el ángel junto a mí.",
+      "rawTimestamp": "02:49:00",
+      "startMs": 169000,
+      "endMs": 193000,
+      "durationMs": 24000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "El fin ha de llegar",
+        "y mi Salvador vendrá;",
+        "y mis ojos han de abrirse,",
+        "y a mi ángel yo veré",
+        "que hoy junto a mí está."
+      ],
+      "text": "El fin ha de llegar\ny mi Salvador vendrá;\ny mis ojos han de abrirse,\ny a mi ángel yo veré\nque hoy junto a mí está.",
+      "rawTimestamp": "03:13:00",
+      "startMs": 193000,
+      "endMs": 241580,
+      "durationMs": 48580
+    }
+  ]
+}

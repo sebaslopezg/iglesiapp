@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 355,
+  "paddedNumber": "355",
+  "title": "Yo voy feliz",
+  "bibleReference": "Isaías 125",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "355 - Yo voy feliz.mp3",
+      "durationMs": 132545
+    },
+    "instrumental": {
+      "file": "355 - Yo voy feliz.mp3",
+      "durationMs": 132545
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Yo voy feliz"
+      ],
+      "text": "Yo voy feliz",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 16000,
+      "durationMs": 16000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Aquel en cuyo corazón",
+        "reside el santo amor,",
+        "de gozo siempre la canción",
+        "eleva al Salvador."
+      ],
+      "text": "Aquel en cuyo corazón\nreside el santo amor,\nde gozo siempre la canción\neleva al Salvador.",
+      "rawTimestamp": "00:16:00",
+      "startMs": 16000,
+      "endMs": 35000,
+      "durationMs": 19000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Yo voy feliz con Cristo, el Rey,",
+        "mi Salvador, mi Protector.",
+        "Yo voy feliz con Cristo, el Rey-",
+        "mis cargas Jesús me quitó."
+      ],
+      "text": "Yo voy feliz con Cristo, el Rey,\nmi Salvador, mi Protector.\nYo voy feliz con Cristo, el Rey-\nmis cargas Jesús me quitó.",
+      "rawTimestamp": "00:35:00",
+      "startMs": 35000,
+      "endMs": 53000,
+      "durationMs": 18000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Jesús me ama, bien lo sé,",
+        "pues oye mi clamor;",
+        "y si lo sigo por la fe",
+        "será mi Redentor."
+      ],
+      "text": "Jesús me ama, bien lo sé,\npues oye mi clamor;\ny si lo sigo por la fe\nserá mi Redentor.",
+      "rawTimestamp": "00:53:00",
+      "startMs": 53000,
+      "endMs": 71000,
+      "durationMs": 18000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Yo voy feliz con Cristo, el Rey,",
+        "mi Salvador, mi Protector.",
+        "Yo voy feliz con Cristo, el Rey-",
+        "mis cargas Jesús me quitó."
+      ],
+      "text": "Yo voy feliz con Cristo, el Rey,\nmi Salvador, mi Protector.\nYo voy feliz con Cristo, el Rey-\nmis cargas Jesús me quitó.",
+      "rawTimestamp": "01:11:00",
+      "startMs": 71000,
+      "endMs": 89000,
+      "durationMs": 18000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "La vida aquí terminará,",
+        "el fin ha de llegar;",
+        "mas la promesa fiel será:",
+        "Jesús me salvará."
+      ],
+      "text": "La vida aquí terminará,\nel fin ha de llegar;\nmas la promesa fiel será:\nJesús me salvará.",
+      "rawTimestamp": "01:29:00",
+      "startMs": 89000,
+      "endMs": 108000,
+      "durationMs": 19000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Yo voy feliz con Cristo, el Rey,",
+        "mi Salvador, mi Protector.",
+        "Yo voy feliz con Cristo, el Rey-",
+        "mis cargas Jesús me quitó."
+      ],
+      "text": "Yo voy feliz con Cristo, el Rey,\nmi Salvador, mi Protector.\nYo voy feliz con Cristo, el Rey-\nmis cargas Jesús me quitó.",
+      "rawTimestamp": "01:48:00",
+      "startMs": 108000,
+      "endMs": 132545,
+      "durationMs": 24545
+    }
+  ]
+}

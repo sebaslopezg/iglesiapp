@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 233,
+  "paddedNumber": "233",
+  "title": "Ven a la Fuente de vida",
+  "bibleReference": "Juan 4:14",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "233 - Ven a la Fuente de vida.mp3",
+      "durationMs": 194507
+    },
+    "instrumental": {
+      "file": "233 - Ven a la Fuente de vida.mp3",
+      "durationMs": 194299
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Ven a la Fuente de vida"
+      ],
+      "text": "Ven a la Fuente de vida",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 18000,
+      "durationMs": 18000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Ven a la Fuente de vida,",
+        "ven al amante Jesús;",
+        "paz y perdón te ofrece.",
+        "Ven, pues, al pie de la cruz."
+      ],
+      "text": "Ven a la Fuente de vida,\nven al amante Jesús;\npaz y perdón te ofrece.\nVen, pues, al pie de la cruz.",
+      "rawTimestamp": "00:18:00",
+      "startMs": 18000,
+      "endMs": 37000,
+      "durationMs": 19000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Ven aJesús, ven a Jesús,",
+        "ven a los pies de la cruz sin tardar;",
+        "paz y perdón te ofrece.",
+        "Ven, no le dejes pasar."
+      ],
+      "text": "Ven aJesús, ven a Jesús,\nven a los pies de la cruz sin tardar;\npaz y perdón te ofrece.\nVen, no le dejes pasar.",
+      "rawTimestamp": "00:37:00",
+      "startMs": 37000,
+      "endMs": 56000,
+      "durationMs": 19000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Ven al Señor, ven ahora:",
+        "consuelo y paz hallarás;",
+        "vida de gozo y de calma",
+        "en tu Maestro tendrás."
+      ],
+      "text": "Ven al Señor, ven ahora:\nconsuelo y paz hallarás;\nvida de gozo y de calma\nen tu Maestro tendrás.",
+      "rawTimestamp": "00:56:00",
+      "startMs": 56000,
+      "endMs": 75000,
+      "durationMs": 19000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Ven aJesús, ven a Jesús,",
+        "ven a los pies de la cruz sin tardar;",
+        "paz y perdón te ofrece.",
+        "Ven, no le dejes pasar."
+      ],
+      "text": "Ven aJesús, ven a Jesús,\nven a los pies de la cruz sin tardar;\npaz y perdón te ofrece.\nVen, no le dejes pasar.",
+      "rawTimestamp": "01:15:00",
+      "startMs": 75000,
+      "endMs": 95000,
+      "durationMs": 20000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Tal como estás, ven ahora,",
+        "tráele tu carga a él;",
+        "oye su voz que te implora;",
+        "Cristo Jesús siempre es fiel."
+      ],
+      "text": "Tal como estás, ven ahora,\ntráele tu carga a él;\noye su voz que te implora;\nCristo Jesús siempre es fiel.",
+      "rawTimestamp": "01:35:00",
+      "startMs": 95000,
+      "endMs": 114000,
+      "durationMs": 19000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Ven aJesús, ven a Jesús,",
+        "ven a los pies de la cruz sin tardar;",
+        "paz y perdón te ofrece.",
+        "Ven, no le dejes pasar."
+      ],
+      "text": "Ven aJesús, ven a Jesús,\nven a los pies de la cruz sin tardar;\npaz y perdón te ofrece.\nVen, no le dejes pasar.",
+      "rawTimestamp": "01:54:00",
+      "startMs": 114000,
+      "endMs": 135000,
+      "durationMs": 21000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "iOh, cuán preciosa promesa",
+        "te hace tu buen Salvador!",
+        "Vida tendrás para siempre",
+        "junto atu Dios y Señor."
+      ],
+      "text": "iOh, cuán preciosa promesa\nte hace tu buen Salvador!\nVida tendrás para siempre\njunto atu Dios y Señor.",
+      "rawTimestamp": "02:15:00",
+      "startMs": 135000,
+      "endMs": 154000,
+      "durationMs": 19000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Ven aJesús, ven a Jesús,",
+        "ven a los pies de la cruz sin tardar;",
+        "paz y perdón te ofrece.",
+        "Ven, no le dejes pasar."
+      ],
+      "text": "Ven aJesús, ven a Jesús,\nven a los pies de la cruz sin tardar;\npaz y perdón te ofrece.\nVen, no le dejes pasar.",
+      "rawTimestamp": "02:34:00",
+      "startMs": 154000,
+      "endMs": 194507,
+      "durationMs": 40507
+    }
+  ]
+}

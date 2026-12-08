@@ -1,0 +1,158 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 195,
+  "paddedNumber": "195",
+  "title": "Abre mis ojos a la luz",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "195 - Abre mis ojos a la luz.mp3",
+      "durationMs": 182935
+    },
+    "instrumental": {
+      "file": "195 - Abre mis ojos a la luz.mp3",
+      "durationMs": 182988
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Abre mis ojos a la luz"
+      ],
+      "text": "Abre mis ojos a la luz",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Abre mis ojos a la luz;",
+        "u rostro quiero ver, Jesús.",
+        "Pon en mi corazón tu bondad,",
+        "y dame paz y santidad."
+      ],
+      "text": "Abre mis ojos a la luz;\nu rostro quiero ver, Jesús.\nPon en mi corazón tu bondad,\ny dame paz y santidad.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 31000,
+      "durationMs": 21000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Humildemente acudo a ti,",
+        "porque tu tierna voz oí.",
+        "Mi guía sé, Espíritu consolador.s"
+      ],
+      "text": "Humildemente acudo a ti,\nporque tu tierna voz oí.\nMi guía sé, Espíritu consolador.s",
+      "rawTimestamp": "00:31:00",
+      "startMs": 31000,
+      "endMs": 51000,
+      "durationMs": 20000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 12",
+      "lines": [
+        "Abre mi oído a tu verdad;",
+        "yo quiero oír con claridad",
+        "bellas palabras de dulce amor, «",
+        "iOh, mi bendito Salvador!"
+      ],
+      "text": "Abre mi oído a tu verdad;\nyo quiero oír con claridad\nbellas palabras de dulce amor, «\niOh, mi bendito Salvador!",
+      "rawTimestamp": "00:51:00",
+      "startMs": 51000,
+      "endMs": 72000,
+      "durationMs": 21000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "Consagro a ti mi frágil ser;",
+        "u voluntad yo quiero hacer-",
+        "Llena mi ser, Espíritu consolador."
+      ],
+      "text": "Consagro a ti mi frágil ser;\nu voluntad yo quiero hacer-\nLlena mi ser, Espíritu consolador.",
+      "rawTimestamp": "01:12:00",
+      "startMs": 72000,
+      "endMs": 93000,
+      "durationMs": 21000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "Abre mis labios para hablar",
+        "y a todo el mundo proclamar",
+        "que tú viniste a rescatar",
+        "al más indigno pecador."
+      ],
+      "text": "Abre mis labios para hablar\ny a todo el mundo proclamar\nque tú viniste a rescatar\nal más indigno pecador.",
+      "rawTimestamp": "01:33:00",
+      "startMs": 93000,
+      "endMs": 114000,
+      "durationMs": 21000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "La mies es mucha, ¡oh, Señor!;",
+        "obreros faltan de valor.",
+        "Heme aquí, Espíritu consolador."
+      ],
+      "text": "La mies es mucha, ¡oh, Señor!;\nobreros faltan de valor.\nHeme aquí, Espíritu consolador.",
+      "rawTimestamp": "01:54:00",
+      "startMs": 114000,
+      "endMs": 134000,
+      "durationMs": 20000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "Abre mi mente para ver",
+        "ás de tu amor y gran poder.",
+        "Haz que en la lucha pueda",
+        "triunfar",
+        "—y en tus caminos fiel andar"
+      ],
+      "text": "Abre mi mente para ver\nás de tu amor y gran poder.\nHaz que en la lucha pueda\ntriunfar\n—y en tus caminos fiel andar",
+      "rawTimestamp": "02:14:00",
+      "startMs": 134000,
+      "endMs": 155000,
+      "durationMs": 21000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 15",
+      "lines": [
+        "De mi alma escudo siempre sé",
+        "y aumenta mi valor y fe.",
+        "Mi mano ten, Espíritu consolador."
+      ],
+      "text": "De mi alma escudo siempre sé\ny aumenta mi valor y fe.\nMi mano ten, Espíritu consolador.",
+      "rawTimestamp": "02:35:00",
+      "startMs": 155000,
+      "endMs": 182935,
+      "durationMs": 27935
+    }
+  ]
+}

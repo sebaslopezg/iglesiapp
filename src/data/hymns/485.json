@@ -1,0 +1,136 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 485,
+  "paddedNumber": "485",
+  "title": "Unidos en verdad",
+  "bibleReference": "Juan 17:21",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "485 - Unidos en verdad.mp3",
+      "durationMs": 123402
+    },
+    "instrumental": {
+      "file": "485 - Unidos en verdad.mp3",
+      "durationMs": 123455
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Unidos en verdad"
+      ],
+      "text": "Unidos en verdad",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 11000,
+      "durationMs": 11000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Por nuestro Señor, unidos en",
+        "verdad,",
+        "lo adoramos con fervor."
+      ],
+      "text": "Por nuestro Señor, unidos en\nverdad,\nlo adoramos con fervor.",
+      "rawTimestamp": "00:11:00",
+      "startMs": 11000,
+      "endMs": 25000,
+      "durationMs": 14000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Gozo da vivir unidos por la fe;",
+        "siempre Jesús nos guiará."
+      ],
+      "text": "Gozo da vivir unidos por la fe;\nsiempre Jesús nos guiará.",
+      "rawTimestamp": "00:25:00",
+      "startMs": 25000,
+      "endMs": 38000,
+      "durationMs": 13000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Vamos al cielo, Jesús nos espera;",
+        "hay un lugar para ti."
+      ],
+      "text": "Vamos al cielo, Jesús nos espera;\nhay un lugar para ti.",
+      "rawTimestamp": "00:38:00",
+      "startMs": 38000,
+      "endMs": 51000,
+      "durationMs": 13000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Contigo, yo quiero cantar en el",
+        "cielo;",
+        "vamos, mi hermano, al hogar."
+      ],
+      "text": "Contigo, yo quiero cantar en el\ncielo;\nvamos, mi hermano, al hogar.",
+      "rawTimestamp": "00:51:00",
+      "startMs": 51000,
+      "endMs": 65000,
+      "durationMs": 14000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Al gran capitán habremos de seguir;",
+        "la gran victoria cerca está.",
+        "Sin vacilación al cielo vamos, sí;",
+        "que nadie falte allá."
+      ],
+      "text": "Al gran capitán habremos de seguir;\nla gran victoria cerca está.\nSin vacilación al cielo vamos, sí;\nque nadie falte allá.",
+      "rawTimestamp": "01:05:00",
+      "startMs": 65000,
+      "endMs": 91000,
+      "durationMs": 26000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Vamos al cielo, Jesús nos espera;",
+        "hay un lugar para ti."
+      ],
+      "text": "Vamos al cielo, Jesús nos espera;\nhay un lugar para ti.",
+      "rawTimestamp": "01:31:00",
+      "startMs": 91000,
+      "endMs": 105000,
+      "durationMs": 14000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Contigo, yo quiero cantar en el",
+        "cielo;",
+        "vamos, mi hermano, al hogar."
+      ],
+      "text": "Contigo, yo quiero cantar en el\ncielo;\nvamos, mi hermano, al hogar.",
+      "rawTimestamp": "01:45:00",
+      "startMs": 105000,
+      "endMs": 123402,
+      "durationMs": 18402
+    }
+  ]
+}

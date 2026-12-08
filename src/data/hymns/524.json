@@ -1,0 +1,172 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 524,
+  "paddedNumber": "524",
+  "title": "Traían en silencio presentes al Señor",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "524 - Traian en silencio presentes al Senor.mp3",
+      "durationMs": 184137
+    },
+    "instrumental": {
+      "file": "524 - Traian en silencio presentes al Senor.mp3",
+      "durationMs": 183980
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Traían en silencio presentes al Señor"
+      ],
+      "text": "Traían en silencio presentes al Señor",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 16000,
+      "durationMs": 16000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Traían en silencio",
+        "presentes al Señor;",
+        "su amor humilde y puro",
+        "les daba gran valor;"
+      ],
+      "text": "Traían en silencio\npresentes al Señor;\nsu amor humilde y puro\nles daba gran valor;",
+      "rawTimestamp": "00:16:00",
+      "startMs": 16000,
+      "endMs": 34000,
+      "durationMs": 18000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "palabras de consuelo",
+        "y hechos de bondad;",
+        "Jesúslos recibía",
+        "porsu sinceridad."
+      ],
+      "text": "palabras de consuelo\ny hechos de bondad;\nJesúslos recibía\nporsu sinceridad.",
+      "rawTimestamp": "00:34:00",
+      "startMs": 34000,
+      "endMs": 52000,
+      "durationMs": 18000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "¿Quisieras daraffis!o",
+        "elmás precioso don?",
+        "mi-Maes!ro,"
+      ],
+      "text": "¿Quisieras daraffis!o\nelmás precioso don?\nmi-Maes!ro,",
+      "rawTimestamp": "00:52:00",
+      "startMs": 52000,
+      "endMs": 70000,
+      "durationMs": 18000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Aparte de los otros",
+        "un pobre viador",
+        "miraba cómo daban",
+        "tributos al Señor."
+      ],
+      "text": "Aparte de los otros\nun pobre viador\nmiraba cómo daban\ntributos al Señor.",
+      "rawTimestamp": "01:10:00",
+      "startMs": 70000,
+      "endMs": 88000,
+      "durationMs": 18000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Él nada poseía;",
+        "sentíagran amor;",
+        "cuánto"
+      ],
+      "text": "Él nada poseía;\nsentíagran amor;\ncuánto",
+      "rawTimestamp": "01:28:00",
+      "startMs": 88000,
+      "endMs": 106000,
+      "durationMs": 18000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "¿Quisieras daraffis!o",
+        "elmás precioso don?",
+        "mi-Maes!ro,"
+      ],
+      "text": "¿Quisieras daraffis!o\nelmás precioso don?\nmi-Maes!ro,",
+      "rawTimestamp": "01:46:00",
+      "startMs": 106000,
+      "endMs": 124000,
+      "durationMs": 18000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "\"Señor\"', clamó ell ombre,",
+        "\"aceptatú midon, y",
+        "acepttlo quetengo:",
+        "mitnste corazóntl:"
+      ],
+      "text": "\"Señor\"', clamó ell ombre,\n\"aceptatú midon, y\nacepttlo quetengo:\nmitnste corazóntl:",
+      "rawTimestamp": "02:04:00",
+      "startMs": 124000,
+      "endMs": 142000,
+      "durationMs": 18000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Le dijoel buen",
+        "al pobre viador",
+        "es este el"
+      ],
+      "text": "Le dijoel buen\nal pobre viador\nes este el",
+      "rawTimestamp": "02:22:00",
+      "startMs": 142000,
+      "endMs": 160000,
+      "durationMs": 18000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "¿Quisieras daraffis!o",
+        "elmás precioso don?",
+        "mi-Maes!ro,"
+      ],
+      "text": "¿Quisieras daraffis!o\nelmás precioso don?\nmi-Maes!ro,",
+      "rawTimestamp": "02:40:00",
+      "startMs": 160000,
+      "endMs": 184137,
+      "durationMs": 24137
+    }
+  ]
+}

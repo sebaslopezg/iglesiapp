@@ -1,0 +1,210 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 311,
+  "paddedNumber": "311",
+  "title": "Cuando junte Jesús las naciones",
+  "bibleReference": "Mateo 25:31, 32",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "311 - Cuando junte Jesus las naciones.mp3",
+      "durationMs": 144170
+    },
+    "instrumental": {
+      "file": "311 - Cuando junte Jesus las naciones.mp3",
+      "durationMs": 144065
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Cuando junte Jesús las naciones"
+      ],
+      "text": "Cuando junte Jesús las naciones",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 17000,
+      "durationMs": 17000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Cuando junte Jesús las naciones",
+        "que ante él han de comparecer;"
+      ],
+      "text": "Cuando junte Jesús las naciones\nque ante él han de comparecer;",
+      "rawTimestamp": "00:17:00",
+      "startMs": 17000,
+      "endMs": 28000,
+      "durationMs": 11000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "¿Cómo hemos de estar en el",
+        "juicio,",
+        "el fallo del Juez al saber?"
+      ],
+      "text": "¿Cómo hemos de estar en el\njuicio,\nel fallo del Juez al saber?",
+      "rawTimestamp": "00:28:00",
+      "startMs": 28000,
+      "endMs": 38000,
+      "durationMs": 10000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Juntará todo el trigo en su troje,",
+        "mas el viento el tamo esparcirá."
+      ],
+      "text": "Juntará todo el trigo en su troje,\nmas el viento el tamo esparcirá.",
+      "rawTimestamp": "00:38:00",
+      "startMs": 38000,
+      "endMs": 48000,
+      "durationMs": 10000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "¿Cómo hemos de estar en el",
+        "juicio",
+        "del gran día que pronto",
+        "vendrá?"
+      ],
+      "text": "¿Cómo hemos de estar en el\njuicio\ndel gran día que pronto\nvendrá?",
+      "rawTimestamp": "00:48:00",
+      "startMs": 48000,
+      "endMs": 59000,
+      "durationMs": 11000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "¿Del Señor las palabras oiremos:",
+        "\"Bien hecho, mi buen siervo fiel\"?"
+      ],
+      "text": "¿Del Señor las palabras oiremos:\n\"Bien hecho, mi buen siervo fiel\"?",
+      "rawTimestamp": "00:59:00",
+      "startMs": 59000,
+      "endMs": 69000,
+      "durationMs": 10000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "¿O temblando de espanto,",
+        "seremos",
+        "borrados del libro por él?"
+      ],
+      "text": "¿O temblando de espanto,\nseremos\nborrados del libro por él?",
+      "rawTimestamp": "01:09:00",
+      "startMs": 69000,
+      "endMs": 79000,
+      "durationMs": 10000
+    },
+    {
+      "index": 8,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Juntará todo el trigo en su troje,",
+        "mas el viento el tamo esparcirá."
+      ],
+      "text": "Juntará todo el trigo en su troje,\nmas el viento el tamo esparcirá.",
+      "rawTimestamp": "01:19:00",
+      "startMs": 79000,
+      "endMs": 89000,
+      "durationMs": 10000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "¿Cómo hemos de estar en el",
+        "juicio",
+        "del gran día que pronto",
+        "vendrá?"
+      ],
+      "text": "¿Cómo hemos de estar en el\njuicio\ndel gran día que pronto\nvendrá?",
+      "rawTimestamp": "01:29:00",
+      "startMs": 89000,
+      "endMs": 100000,
+      "durationMs": 11000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Mirará complacido a sus hijos,",
+        "su sello en sus frentes verá;"
+      ],
+      "text": "Mirará complacido a sus hijos,\nsu sello en sus frentes verá;",
+      "rawTimestamp": "01:40:00",
+      "startMs": 100000,
+      "endMs": 109000,
+      "durationMs": 9000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "mientras ellos de hinojos le",
+        "adoren,",
+        "coronas de luz les pondrá."
+      ],
+      "text": "mientras ellos de hinojos le\nadoren,\ncoronas de luz les pondrá.",
+      "rawTimestamp": "01:49:00",
+      "startMs": 109000,
+      "endMs": 120000,
+      "durationMs": 11000
+    },
+    {
+      "index": 12,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Juntará todo el trigo en su troje,",
+        "mas el viento el tamo esparcirá."
+      ],
+      "text": "Juntará todo el trigo en su troje,\nmas el viento el tamo esparcirá.",
+      "rawTimestamp": "02:00:00",
+      "startMs": 120000,
+      "endMs": 130000,
+      "durationMs": 10000
+    },
+    {
+      "index": 13,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "¿Cómo hemos de estar en el",
+        "juicio",
+        "del gran día que pronto",
+        "vendrá?"
+      ],
+      "text": "¿Cómo hemos de estar en el\njuicio\ndel gran día que pronto\nvendrá?",
+      "rawTimestamp": "02:10:00",
+      "startMs": 130000,
+      "endMs": 144170,
+      "durationMs": 14170
+    }
+  ]
+}

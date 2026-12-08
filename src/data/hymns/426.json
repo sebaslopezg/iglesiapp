@@ -1,0 +1,169 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 426,
+  "paddedNumber": "426",
+  "title": "Tengo paz",
+  "bibleReference": "Isaías 26:3",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "426 - Tengo paz.mp3",
+      "durationMs": 228832
+    },
+    "instrumental": {
+      "file": "426 - Tengo paz.mp3",
+      "durationMs": 228624
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Tengo paz"
+      ],
+      "text": "Tengo paz",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 21000,
+      "durationMs": 21000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Si paz como un río inunda mi ser,",
+        "o pruebas azotan mi fe;"
+      ],
+      "text": "Si paz como un río inunda mi ser,\no pruebas azotan mi fe;",
+      "rawTimestamp": "00:21:00",
+      "startMs": 21000,
+      "endMs": 40000,
+      "durationMs": 19000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "no importa mi suerte, seguro",
+        "estaré,",
+        "pues mi alma está en paz con",
+        "mi Dios."
+      ],
+      "text": "no importa mi suerte, seguro\nestaré,\npues mi alma está en paz con\nmi Dios.",
+      "rawTimestamp": "00:40:00",
+      "startMs": 40000,
+      "endMs": 60000,
+      "durationMs": 20000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Tengo paz con mi Dios;",
+        "tengo paz, tengo paz con mi",
+        "Dios."
+      ],
+      "text": "Tengo paz con mi Dios;\ntengo paz, tengo paz con mi\nDios.",
+      "rawTimestamp": "01:00:00",
+      "startMs": 60000,
+      "endMs": 82000,
+      "durationMs": 22000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Mi mal ha ocultado su rostro de",
+        "mí;",
+        "mas Cristo clavolo en la cruz;"
+      ],
+      "text": "Mi mal ha ocultado su rostro de\nmí;\nmas Cristo clavolo en la cruz;",
+      "rawTimestamp": "01:22:00",
+      "startMs": 82000,
+      "endMs": 101000,
+      "durationMs": 19000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "perdón alcancé, su amor me",
+        "salvó.",
+        "iGloria a Dios, hoy mi alma está",
+        "en paz!"
+      ],
+      "text": "perdón alcancé, su amor me\nsalvó.\niGloria a Dios, hoy mi alma está\nen paz!",
+      "rawTimestamp": "01:41:00",
+      "startMs": 101000,
+      "endMs": 121000,
+      "durationMs": 20000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Tengo paz con mi Dios;",
+        "tengo paz, tengo paz con mi",
+        "Dios."
+      ],
+      "text": "Tengo paz con mi Dios;\ntengo paz, tengo paz con mi\nDios.",
+      "rawTimestamp": "02:01:00",
+      "startMs": 121000,
+      "endMs": 143000,
+      "durationMs": 22000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Señor, apresura el día final;",
+        "las nubes partirse veré.",
+        "Vendrá el Señor, la trompeta",
+        "oiré."
+      ],
+      "text": "Señor, apresura el día final;\nlas nubes partirse veré.\nVendrá el Señor, la trompeta\noiré.",
+      "rawTimestamp": "02:23:00",
+      "startMs": 143000,
+      "endMs": 173000,
+      "durationMs": 30000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "iGloria a Dios, hoy mi alma está",
+        "en paz!"
+      ],
+      "text": "iGloria a Dios, hoy mi alma está\nen paz!",
+      "rawTimestamp": "02:53:00",
+      "startMs": 173000,
+      "endMs": 182000,
+      "durationMs": 9000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Tengo paz con mi Dios;",
+        "tengo paz, tengo paz con mi",
+        "Dios."
+      ],
+      "text": "Tengo paz con mi Dios;\ntengo paz, tengo paz con mi\nDios.",
+      "rawTimestamp": "03:02:00",
+      "startMs": 182000,
+      "endMs": 228832,
+      "durationMs": 46832
+    }
+  ]
+}

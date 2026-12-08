@@ -1,0 +1,168 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 280,
+  "paddedNumber": "280",
+  "title": "Ser semejante a Jesus",
+  "bibleReference": "Filipenses 3:10",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "280 - Ser semejante a Jesus.mp3",
+      "durationMs": 136045
+    },
+    "instrumental": {
+      "file": "280 - Ser semejante a Jesus.mp3",
+      "durationMs": 136307
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Ser semejante a Jesus"
+      ],
+      "text": "Ser semejante a Jesus",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 14000,
+      "durationMs": 14000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Ser semejante a Jesús es lo que",
+        "más deseo en la vida.",
+        "Ser semejante a Jesús es el ansia",
+        "sincera de todo mi ser."
+      ],
+      "text": "Ser semejante a Jesús es lo que\nmás deseo en la vida.\nSer semejante a Jesús es el ansia\nsincera de todo mi ser.",
+      "rawTimestamp": "00:14:00",
+      "startMs": 14000,
+      "endMs": 32000,
+      "durationMs": 18000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Ser semejante a Jesús: la ilusión",
+        "para mí más querida."
+      ],
+      "text": "Ser semejante a Jesús: la ilusión\npara mí más querida.",
+      "rawTimestamp": "00:32:00",
+      "startMs": 32000,
+      "endMs": 41000,
+      "durationMs": 9000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Para hallar en la vida alegría y",
+        "poder,",
+        "quiero ser más semejante a Jesús."
+      ],
+      "text": "Para hallar en la vida alegría y\npoder,\nquiero ser más semejante a Jesús.",
+      "rawTimestamp": "00:41:00",
+      "startMs": 41000,
+      "endMs": 52000,
+      "durationMs": 11000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Ser semejante a Jesús es el punto",
+        "inicial de partida.",
+        "Ser semejante a Jesús es la ruta",
+        "segura de mi caminar."
+      ],
+      "text": "Ser semejante a Jesús es el punto\ninicial de partida.\nSer semejante a Jesús es la ruta\nsegura de mi caminar.",
+      "rawTimestamp": "00:52:00",
+      "startMs": 52000,
+      "endMs": 71000,
+      "durationMs": 19000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Ser semejante a Jesús: el destino",
+        "final de mi vida."
+      ],
+      "text": "Ser semejante a Jesús: el destino\nfinal de mi vida.",
+      "rawTimestamp": "01:11:00",
+      "startMs": 71000,
+      "endMs": 79000,
+      "durationMs": 8000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Para hallar en la vida alegría y",
+        "poder,",
+        "quiero ser más semejante a Jesús."
+      ],
+      "text": "Para hallar en la vida alegría y\npoder,\nquiero ser más semejante a Jesús.",
+      "rawTimestamp": "01:19:00",
+      "startMs": 79000,
+      "endMs": 91000,
+      "durationMs": 12000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Ser semejante a Jesús es mi diaria",
+        "comida y bebida.",
+        "Ser semejante a Jesús: el modelo",
+        "perfecto que quiero imitar."
+      ],
+      "text": "Ser semejante a Jesús es mi diaria\ncomida y bebida.\nSer semejante a Jesús: el modelo\nperfecto que quiero imitar.",
+      "rawTimestamp": "01:31:00",
+      "startMs": 91000,
+      "endMs": 109000,
+      "durationMs": 18000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Ser semejante a Jesús es el canto",
+        "que entona mi vida."
+      ],
+      "text": "Ser semejante a Jesús es el canto\nque entona mi vida.",
+      "rawTimestamp": "01:49:00",
+      "startMs": 109000,
+      "endMs": 118000,
+      "durationMs": 9000
+    },
+    {
+      "index": 10,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Para hallar en la vida alegría y",
+        "poder,",
+        "quiero ser más semejante a Jesús."
+      ],
+      "text": "Para hallar en la vida alegría y\npoder,\nquiero ser más semejante a Jesús.",
+      "rawTimestamp": "01:58:00",
+      "startMs": 118000,
+      "endMs": 136045,
+      "durationMs": 18045
+    }
+  ]
+}

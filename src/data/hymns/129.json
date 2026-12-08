@@ -1,0 +1,217 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 129,
+  "paddedNumber": "129",
+  "title": "Cual Jesús no hay otro nombre",
+  "bibleReference": "Filipenses 2:9",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "129 - Cual Jesus no hay otro nombre.mp3",
+      "durationMs": 186331
+    },
+    "instrumental": {
+      "file": "129 - Cual Jesus no hay otro nombre.mp3",
+      "durationMs": 186488
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Cual Jesús no hay otro nombre"
+      ],
+      "text": "Cual Jesús no hay otro nombre",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "No hay nombre en esta tierra",
+        "cual el nombre de Jesús;",
+        "fuente es para el cristiano",
+        "de perdón, justicia y luz."
+      ],
+      "text": "No hay nombre en esta tierra\ncual el nombre de Jesús;\nfuente es para el cristiano\nde perdón, justicia y luz.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 31000,
+      "durationMs": 21000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Jesús, Jesús,",
+        "cual Jesús no hay otro",
+        "nombre;"
+      ],
+      "text": "Jesús, Jesús,\ncual Jesús no hay otro\nnombre;",
+      "rawTimestamp": "00:31:00",
+      "startMs": 31000,
+      "endMs": 42000,
+      "durationMs": 11000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Jesús, Jesús,",
+        "cual Jesús no hay otro",
+        "nombre."
+      ],
+      "text": "Jesús, Jesús,\ncual Jesús no hay otro\nnombre.",
+      "rawTimestamp": "00:42:00",
+      "startMs": 42000,
+      "endMs": 53000,
+      "durationMs": 11000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Mi esperanza es ver su gloria",
+        "cuando vuelva vencedor,",
+        "y ensalzar tan digno nombre",
+        "es mi tema inspirador."
+      ],
+      "text": "Mi esperanza es ver su gloria\ncuando vuelva vencedor,\ny ensalzar tan digno nombre\nes mi tema inspirador.",
+      "rawTimestamp": "00:53:00",
+      "startMs": 53000,
+      "endMs": 74000,
+      "durationMs": 21000
+    },
+    {
+      "index": 6,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Jesús, Jesús,",
+        "cual Jesús no hay otro",
+        "nombre;"
+      ],
+      "text": "Jesús, Jesús,\ncual Jesús no hay otro\nnombre;",
+      "rawTimestamp": "01:14:00",
+      "startMs": 74000,
+      "endMs": 85000,
+      "durationMs": 11000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Jesús, Jesús,",
+        "cual Jesús no hay otro",
+        "nombre."
+      ],
+      "text": "Jesús, Jesús,\ncual Jesús no hay otro\nnombre.",
+      "rawTimestamp": "01:25:00",
+      "startMs": 85000,
+      "endMs": 96000,
+      "durationMs": 11000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Si en su dilatada viña",
+        "quiere que trabaje yo,",
+        "bastará ir en su nombre",
+        "para hacer lo que mandó."
+      ],
+      "text": "Si en su dilatada viña\nquiere que trabaje yo,\nbastará ir en su nombre\npara hacer lo que mandó.",
+      "rawTimestamp": "01:36:00",
+      "startMs": 96000,
+      "endMs": 116000,
+      "durationMs": 20000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Jesús, Jesús,",
+        "cual Jesús no hay otro",
+        "nombre;"
+      ],
+      "text": "Jesús, Jesús,\ncual Jesús no hay otro\nnombre;",
+      "rawTimestamp": "01:56:00",
+      "startMs": 116000,
+      "endMs": 127000,
+      "durationMs": 11000
+    },
+    {
+      "index": 10,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Jesús, Jesús,",
+        "cual Jesús no hay otro",
+        "nombre."
+      ],
+      "text": "Jesús, Jesús,\ncual Jesús no hay otro\nnombre.",
+      "rawTimestamp": "02:07:00",
+      "startMs": 127000,
+      "endMs": 138000,
+      "durationMs": 11000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Si la mano de la muerte",
+        "con su frío siento en mí,",
+        "al oír su santo nombre",
+        "nada temeré allí."
+      ],
+      "text": "Si la mano de la muerte\ncon su frío siento en mí,\nal oír su santo nombre\nnada temeré allí.",
+      "rawTimestamp": "02:18:00",
+      "startMs": 138000,
+      "endMs": 159000,
+      "durationMs": 21000
+    },
+    {
+      "index": 12,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Jesús, Jesús,",
+        "cual Jesús no hay otro",
+        "nombre;"
+      ],
+      "text": "Jesús, Jesús,\ncual Jesús no hay otro\nnombre;",
+      "rawTimestamp": "02:39:00",
+      "startMs": 159000,
+      "endMs": 170000,
+      "durationMs": 11000
+    },
+    {
+      "index": 13,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Jesús, Jesús,",
+        "cual Jesús no hay otro",
+        "nombre."
+      ],
+      "text": "Jesús, Jesús,\ncual Jesús no hay otro\nnombre.",
+      "rawTimestamp": "02:50:00",
+      "startMs": 170000,
+      "endMs": 186331,
+      "durationMs": 16331
+    }
+  ]
+}

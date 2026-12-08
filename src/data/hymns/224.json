@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 224,
+  "paddedNumber": "224",
+  "title": "Oí la voz del buen Jesús",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "224 - Oi la voz del buen Jesus.mp3",
+      "durationMs": 221335
+    },
+    "instrumental": {
+      "file": "224 - Oi la voz del buen Jesus.mp3",
+      "durationMs": 221492
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Oí la voz del buen Jesús"
+      ],
+      "text": "Oí la voz del buen Jesús",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Oí la voz del buen Jesús:",
+        "\"Sígueme, sígueme, sígueme.",
+        "Te guiaré a eterna luz.",
+        "Sígueme, sígueme, sígueme."
+      ],
+      "text": "Oí la voz del buen Jesús:\n\"Sígueme, sígueme, sígueme.\nTe guiaré a eterna luz.\nSígueme, sígueme, sígueme.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 36000,
+      "durationMs": 26000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Porti la Ley toda cumplí,",
+        "por ti la amarga hiel bebí,",
+        "por ti la muerte cruel sufrí.",
+        "Sígueme, sígueme, sígueme\"."
+      ],
+      "text": "Porti la Ley toda cumplí,\npor ti la amarga hiel bebí,\npor ti la muerte cruel sufrí.\nSígueme, sígueme, sígueme\".",
+      "rawTimestamp": "00:36:00",
+      "startMs": 36000,
+      "endMs": 61000,
+      "durationMs": 25000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "\"Oh, deja atrás el vil pecado.",
+        "Sígueme, sígueme, sígueme.",
+        "Hogar celeste he preparado.",
+        "Sígueme, sígueme, sígueme."
+      ],
+      "text": "\"Oh, deja atrás el vil pecado.\nSígueme, sígueme, sígueme.\nHogar celeste he preparado.\nSígueme, sígueme, sígueme.",
+      "rawTimestamp": "01:01:00",
+      "startMs": 61000,
+      "endMs": 87000,
+      "durationMs": 26000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Oh, cuántas veces te llamé,",
+        "y quebraste tú mi santa Ley,",
+        "mas fiador por ti quedé.",
+        "Sígueme, sígueme, sígueme\"."
+      ],
+      "text": "Oh, cuántas veces te llamé,\ny quebraste tú mi santa Ley,\nmas fiador por ti quedé.\nSígueme, sígueme, sígueme\".",
+      "rawTimestamp": "01:27:00",
+      "startMs": 87000,
+      "endMs": 113000,
+      "durationMs": 26000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "\"En mí tú puedes descansar.",
+        "Sígueme, sígueme, sígueme.",
+        "Tus penas ven a entregar.",
+        "Sígueme, sígueme, sígueme."
+      ],
+      "text": "\"En mí tú puedes descansar.\nSígueme, sígueme, sígueme.\nTus penas ven a entregar.\nSígueme, sígueme, sígueme.",
+      "rawTimestamp": "01:53:00",
+      "startMs": 113000,
+      "endMs": 137000,
+      "durationMs": 24000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "Yo soy tu Dios, tu Salvador;",
+        "y te amo mucho, pecador.",
+        "Ya deja todo tu temor.",
+        "Sígueme, sígueme, sígueme\"."
+      ],
+      "text": "Yo soy tu Dios, tu Salvador;\ny te amo mucho, pecador.\nYa deja todo tu temor.\nSígueme, sígueme, sígueme\".",
+      "rawTimestamp": "02:17:00",
+      "startMs": 137000,
+      "endMs": 163000,
+      "durationMs": 26000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 15",
+      "lines": [
+        "Sí, mi Jesús, te seguiré.",
+        "Seguiré, seguiré, seguiré.",
+        "Por ti yo todo dejaré.",
+        "Dejaré, dejaré, dejaré."
+      ],
+      "text": "Sí, mi Jesús, te seguiré.\nSeguiré, seguiré, seguiré.\nPor ti yo todo dejaré.\nDejaré, dejaré, dejaré.",
+      "rawTimestamp": "02:43:00",
+      "startMs": 163000,
+      "endMs": 188000,
+      "durationMs": 25000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 16",
+      "lines": [
+        "Muy débil soy y sin valor;",
+        "sin ti no puedo andar, Señor.",
+        "Mas lléname de tu vigor.",
+        "Seguiré, seguiré, seguiré."
+      ],
+      "text": "Muy débil soy y sin valor;\nsin ti no puedo andar, Señor.\nMas lléname de tu vigor.\nSeguiré, seguiré, seguiré.",
+      "rawTimestamp": "03:08:00",
+      "startMs": 188000,
+      "endMs": 221335,
+      "durationMs": 33335
+    }
+  ]
+}

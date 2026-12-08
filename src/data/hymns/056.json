@@ -1,0 +1,51 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 56,
+  "paddedNumber": "056",
+  "title": "De tal manera amó",
+  "bibleReference": "Juan 3:16",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "056 - De tal manera amo.mp3",
+      "durationMs": 49972
+    },
+    "instrumental": {
+      "file": "056 - De tal manera amo.mp3",
+      "durationMs": 49868
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "De tal manera amó"
+      ],
+      "text": "De tal manera amó",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 14000,
+      "durationMs": 14000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "De tal manera amó al mundo",
+        "nuestro Dios",
+        "que ha dado a su Hijo, Cristo el Señor;",
+        "que todos los que en él confían en",
+        "verdad,",
+        "tienen vida eternal."
+      ],
+      "text": "De tal manera amó al mundo\nnuestro Dios\nque ha dado a su Hijo, Cristo el Señor;\nque todos los que en él confían en\nverdad,\ntienen vida eternal.",
+      "rawTimestamp": "00:14:00",
+      "startMs": 14000,
+      "endMs": 49972,
+      "durationMs": 35972
+    }
+  ]
+}

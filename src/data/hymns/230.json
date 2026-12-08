@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 230,
+  "paddedNumber": "230",
+  "title": "Abre tu corazón",
+  "bibleReference": "Apocalipsis 3:20",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "230 - Abre tu corazon.mp3",
+      "durationMs": 61685
+    },
+    "instrumental": {
+      "file": "230 - Abre tu corazon.mp3",
+      "durationMs": 80431
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Abre tu corazón"
+      ],
+      "text": "Abre tu corazón",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 14000,
+      "durationMs": 14000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Abre tu corazón, abre",
+        "tu corazón.",
+        "Jesús entrará, y él te salvará",
+        "si abres tu corazón."
+      ],
+      "text": "Abre tu corazón, abre\ntu corazón.\nJesús entrará, y él te salvará\nsi abres tu corazón.",
+      "rawTimestamp": "00:14:00",
+      "startMs": 14000,
+      "endMs": 43000,
+      "durationMs": 29000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Abro mi corazón, abro",
+        "mi corazón.",
+        "Ven, entra, Jesús; dame",
+        "gozo y luz,",
+        "te abro mi corazón."
+      ],
+      "text": "Abro mi corazón, abro\nmi corazón.\nVen, entra, Jesús; dame\ngozo y luz,\nte abro mi corazón.",
+      "rawTimestamp": "00:43:00",
+      "startMs": 43000,
+      "endMs": 61685,
+      "durationMs": 18685
+    }
+  ]
+}

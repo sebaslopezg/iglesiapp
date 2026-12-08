@@ -1,0 +1,219 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 270,
+  "paddedNumber": "270",
+  "title": "Meditar en Jesús",
+  "bibleReference": "Efesios 3:17-19",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "270 - Meditar en Jesus.mp3",
+      "durationMs": 210416
+    },
+    "instrumental": {
+      "file": "270 - Meditar en Jesus.mp3",
+      "durationMs": 210939
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Meditar en Jesús"
+      ],
+      "text": "Meditar en Jesús",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 12000,
+      "durationMs": 12000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Meditar en Jesús ha de ser",
+        "mi afán:",
+        "me amó siendo yo un pecador;"
+      ],
+      "text": "Meditar en Jesús ha de ser\nmi afán:\nme amó siendo yo un pecador;",
+      "rawTimestamp": "00:12:00",
+      "startMs": 12000,
+      "endMs": 25000,
+      "durationMs": 13000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "él ganó para mí la diadema",
+        "celestial,",
+        "en la cruz, do mostrome",
+        "su amor."
+      ],
+      "text": "él ganó para mí la diadema\ncelestial,\nen la cruz, do mostrome\nsu amor.",
+      "rawTimestamp": "00:25:00",
+      "startMs": 25000,
+      "endMs": 38000,
+      "durationMs": 13000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Ven, ven, buen Jesús.",
+        "Mora en mi corazón,",
+        "lléname de santidad,",
+        "pues contigo deseo andar."
+      ],
+      "text": "Ven, ven, buen Jesús.\nMora en mi corazón,\nlléname de santidad,\npues contigo deseo andar.",
+      "rawTimestamp": "00:38:00",
+      "startMs": 38000,
+      "endMs": 60000,
+      "durationMs": 22000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Consultar a Jesús ha de ser",
+        "mi afán,",
+        "y Jesús me dará su clara luz,"
+      ],
+      "text": "Consultar a Jesús ha de ser\nmi afán,\ny Jesús me dará su clara luz,",
+      "rawTimestamp": "01:00:00",
+      "startMs": 60000,
+      "endMs": 74000,
+      "durationMs": 14000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Sin Jesús, y por mí, nada quiero",
+        "practicar;",
+        "mis acciones inspire",
+        "Jesús."
+      ],
+      "text": "Sin Jesús, y por mí, nada quiero\npracticar;\nmis acciones inspire\nJesús.",
+      "rawTimestamp": "01:14:00",
+      "startMs": 74000,
+      "endMs": 87000,
+      "durationMs": 13000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Ven, ven, buen Jesús.",
+        "Mora en mi corazón,",
+        "lléname de santidad,",
+        "pues contigo deseo andar."
+      ],
+      "text": "Ven, ven, buen Jesús.\nMora en mi corazón,\nlléname de santidad,\npues contigo deseo andar.",
+      "rawTimestamp": "01:27:00",
+      "startMs": 87000,
+      "endMs": 109000,
+      "durationMs": 22000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Predicar a Jesús ha de ser mi",
+        "afán,",
+        "y Jesús me dará fuerza y poder."
+      ],
+      "text": "Predicar a Jesús ha de ser mi\nafán,\ny Jesús me dará fuerza y poder.",
+      "rawTimestamp": "01:49:00",
+      "startMs": 109000,
+      "endMs": 122000,
+      "durationMs": 13000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Sin Jesús y su amor, vano fuera",
+        "trabajar;",
+        "de Jesús en la cruz, hablaré."
+      ],
+      "text": "Sin Jesús y su amor, vano fuera\ntrabajar;\nde Jesús en la cruz, hablaré.",
+      "rawTimestamp": "02:02:00",
+      "startMs": 122000,
+      "endMs": 135000,
+      "durationMs": 13000
+    },
+    {
+      "index": 10,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Ven, ven, buen Jesús.",
+        "Mora en mi corazón,",
+        "lléname de santidad,",
+        "pues contigo deseo andar."
+      ],
+      "text": "Ven, ven, buen Jesús.\nMora en mi corazón,\nlléname de santidad,\npues contigo deseo andar.",
+      "rawTimestamp": "02:15:00",
+      "startMs": 135000,
+      "endMs": 157000,
+      "durationMs": 22000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Imitar a Jesús ha de ser mi afán.",
+        "En Jesús quiero mi modelo ver."
+      ],
+      "text": "Imitar a Jesús ha de ser mi afán.\nEn Jesús quiero mi modelo ver.",
+      "rawTimestamp": "02:37:00",
+      "startMs": 157000,
+      "endMs": 171000,
+      "durationMs": 14000
+    },
+    {
+      "index": 12,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Sin mirar a Jesús, nada bueno",
+        "puedo hacer;",
+        "mas fijándome en él,",
+        "todo es bien."
+      ],
+      "text": "Sin mirar a Jesús, nada bueno\npuedo hacer;\nmas fijándome en él,\ntodo es bien.",
+      "rawTimestamp": "02:51:00",
+      "startMs": 171000,
+      "endMs": 185000,
+      "durationMs": 14000
+    },
+    {
+      "index": 13,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Ven, ven, buen Jesús.",
+        "Mora en mi corazón,",
+        "lléname de santidad,",
+        "pues contigo deseo andar."
+      ],
+      "text": "Ven, ven, buen Jesús.\nMora en mi corazón,\nlléname de santidad,\npues contigo deseo andar.",
+      "rawTimestamp": "03:05:00",
+      "startMs": 185000,
+      "endMs": 210416,
+      "durationMs": 25416
+    }
+  ]
+}

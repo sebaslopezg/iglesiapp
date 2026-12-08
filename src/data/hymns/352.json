@@ -1,0 +1,157 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 352,
+  "paddedNumber": "352",
+  "title": "Gozaos, Cristo es Rey",
+  "bibleReference": "Filipenses 4:4",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "352 - Gozaos, Cristo es Rey.mp3",
+      "durationMs": 171415
+    },
+    "instrumental": {
+      "file": "352 - Gozaos, Cristo es Rey.mp3",
+      "durationMs": 170893
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Gozaos, Cristo es Rey"
+      ],
+      "text": "Gozaos, Cristo es Rey",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Gozaos, Cristo es Rey,",
+        "brindadle todo honor.",
+        "Gozaos y cantad",
+        "por siempre su loor."
+      ],
+      "text": "Gozaos, Cristo es Rey,\nbrindadle todo honor.\nGozaos y cantad\npor siempre su loor.",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 32000,
+      "durationMs": 23000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Alzad la voz,",
+        "os digo que os gocéis",
+        "de todo corazón."
+      ],
+      "text": "Alzad la voz,\nos digo que os gocéis\nde todo corazón.",
+      "rawTimestamp": "00:32:00",
+      "startMs": 32000,
+      "endMs": 48000,
+      "durationMs": 16000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Jesús, el Salvador,",
+        "ya reina con amor.",
+        "Lavó las manchas",
+        "ascendió con gran honor."
+      ],
+      "text": "Jesús, el Salvador,\nya reina con amor.\nLavó las manchas\nascendió con gran honor.",
+      "rawTimestamp": "00:48:00",
+      "startMs": 48000,
+      "endMs": 71000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Alzad la voz,",
+        "os digo que os gocéis",
+        "de todo corazón."
+      ],
+      "text": "Alzad la voz,\nos digo que os gocéis\nde todo corazón.",
+      "rawTimestamp": "01:11:00",
+      "startMs": 71000,
+      "endMs": 87000,
+      "durationMs": 16000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Su reino es eternal",
+        "y nunca fallará;",
+        "la llave de la muerte",
+        "en su mano está."
+      ],
+      "text": "Su reino es eternal\ny nunca fallará;\nla llave de la muerte\nen su mano está.",
+      "rawTimestamp": "01:27:00",
+      "startMs": 87000,
+      "endMs": 109000,
+      "durationMs": 22000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Alzad la voz,",
+        "os digo que os gocéis",
+        "de todo corazón."
+      ],
+      "text": "Alzad la voz,\nos digo que os gocéis\nde todo corazón.",
+      "rawTimestamp": "01:49:00",
+      "startMs": 109000,
+      "endMs": 126000,
+      "durationMs": 17000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Gozaos y esperad,",
+        "muy pronto el Juez vendrá;",
+        "a su hogar eterno",
+        "él os llevará."
+      ],
+      "text": "Gozaos y esperad,\nmuy pronto el Juez vendrá;\na su hogar eterno\nél os llevará.",
+      "rawTimestamp": "02:06:00",
+      "startMs": 126000,
+      "endMs": 148000,
+      "durationMs": 22000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Alzad la voz,",
+        "os digo que os gocéis",
+        "de todo corazón."
+      ],
+      "text": "Alzad la voz,\nos digo que os gocéis\nde todo corazón.",
+      "rawTimestamp": "02:28:00",
+      "startMs": 148000,
+      "endMs": 171415,
+      "durationMs": 23415
+    }
+  ]
+}

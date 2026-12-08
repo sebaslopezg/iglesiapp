@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 483,
+  "paddedNumber": "483",
+  "title": "Cuando al cielo lleguemos",
+  "bibleReference": "Filipenses 3:13, 14",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "483 - Cuando al cielo lleguemos.mp3",
+      "durationMs": 129097
+    },
+    "instrumental": {
+      "file": "483 - Cuando al cielo lleguemos.mp3",
+      "durationMs": 129306
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Cuando al cielo lleguemos"
+      ],
+      "text": "Cuando al cielo lleguemos",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Todos juntos de Jesús cantemos,",
+        "su misericordia y su bondad.",
+        "En mansiones celestiales",
+        "nos prepara un bello hogar."
+      ],
+      "text": "Todos juntos de Jesús cantemos,\nsu misericordia y su bondad.\nEn mansiones celestiales\nnos prepara un bello hogar.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 27000,
+      "durationMs": 19000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Cuando al cielo lleguemos,",
+        "idía alegre, bendito aquel será!",
+        "Cuando a Dios veamos,",
+        "iVictoria! vamos a cantar."
+      ],
+      "text": "Cuando al cielo lleguemos,\nidía alegre, bendito aquel será!\nCuando a Dios veamos,\niVictoria! vamos a cantar.",
+      "rawTimestamp": "00:27:00",
+      "startMs": 27000,
+      "endMs": 47000,
+      "durationMs": 20000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Mientras juntos peregrinamos,",
+        "nubes oscurecerán el sol.",
+        "Pero cuando el viaje acabe,",
+        "no habrá sombras ni dolor."
+      ],
+      "text": "Mientras juntos peregrinamos,\nnubes oscurecerán el sol.\nPero cuando el viaje acabe,\nno habrá sombras ni dolor.",
+      "rawTimestamp": "00:47:00",
+      "startMs": 47000,
+      "endMs": 65000,
+      "durationMs": 18000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Cuando al cielo lleguemos,",
+        "idía alegre, bendito aquel será!",
+        "Cuando a Dios veamos,",
+        "iVictoria! vamos a cantar."
+      ],
+      "text": "Cuando al cielo lleguemos,\nidía alegre, bendito aquel será!\nCuando a Dios veamos,\niVictoria! vamos a cantar.",
+      "rawTimestamp": "01:05:00",
+      "startMs": 65000,
+      "endMs": 85000,
+      "durationMs": 20000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "Adelante, el premio nos espera:",
+        "contemplar a nuestro Salvador,",
+        "ingresar por los portales,",
+        "y en las calles de oro andar."
+      ],
+      "text": "Adelante, el premio nos espera:\ncontemplar a nuestro Salvador,\ningresar por los portales,\ny en las calles de oro andar.",
+      "rawTimestamp": "01:25:00",
+      "startMs": 85000,
+      "endMs": 104000,
+      "durationMs": 19000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "Cuando al cielo lleguemos,",
+        "idía alegre, bendito aquel será!",
+        "Cuando a Dios veamos,",
+        "iVictoria! vamos a cantar."
+      ],
+      "text": "Cuando al cielo lleguemos,\nidía alegre, bendito aquel será!\nCuando a Dios veamos,\niVictoria! vamos a cantar.",
+      "rawTimestamp": "01:44:00",
+      "startMs": 104000,
+      "endMs": 129097,
+      "durationMs": 25097
+    }
+  ]
+}

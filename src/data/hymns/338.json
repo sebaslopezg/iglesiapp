@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 338,
+  "paddedNumber": "338",
+  "title": "Las riberas de dicha inmortal",
+  "bibleReference": "Apocalipsis 22:1-5",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "338 - Las riberas de dicha inmortal.mp3",
+      "durationMs": 150909
+    },
+    "instrumental": {
+      "file": "338 - Las riberas de dicha inmortal.mp3",
+      "durationMs": 150021
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Las riberas de dicha inmortal"
+      ],
+      "text": "Las riberas de dicha inmortal",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 18000,
+      "durationMs": 18000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Las riberas de dicha inmortal,",
+        "la mansión de indecible placer,",
+        "la bellísima luz celestial,",
+        "icuántas glorias iremos a ver!"
+      ],
+      "text": "Las riberas de dicha inmortal,\nla mansión de indecible placer,\nla bellísima luz celestial,\nicuántas glorias iremos a ver!",
+      "rawTimestamp": "00:18:00",
+      "startMs": 18000,
+      "endMs": 39000,
+      "durationMs": 21000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "En aquel porvenir",
+        "que divisa con júbilo el fiel,",
+        "más allá del Jordán,",
+        "en la patria do reina Emanuel."
+      ],
+      "text": "En aquel porvenir\nque divisa con júbilo el fiel,\nmás allá del Jordán,\nen la patria do reina Emanuel.",
+      "rawTimestamp": "00:39:00",
+      "startMs": 39000,
+      "endMs": 60000,
+      "durationMs": 21000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Cada santo de Dios gozará,",
+        "deslumbrante en pureza y candor;",
+        "del Cordero en pos andará,",
+        "cantará alabanzas de amor."
+      ],
+      "text": "Cada santo de Dios gozará,\ndeslumbrante en pureza y candor;\ndel Cordero en pos andará,\ncantará alabanzas de amor.",
+      "rawTimestamp": "01:00:00",
+      "startMs": 60000,
+      "endMs": 82000,
+      "durationMs": 22000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "En aquel porvenir",
+        "que divisa con júbilo el fiel,",
+        "más allá del Jordán,",
+        "en la patria do reina Emanuel."
+      ],
+      "text": "En aquel porvenir\nque divisa con júbilo el fiel,\nmás allá del Jordán,\nen la patria do reina Emanuel.",
+      "rawTimestamp": "01:22:00",
+      "startMs": 82000,
+      "endMs": 103000,
+      "durationMs": 21000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "De mi viaje la terminación",
+        "tan feliz, ya no tarda en llegar.",
+        "Efectuada mi transformación,",
+        "con Jesús para siempre he",
+        "de estar."
+      ],
+      "text": "De mi viaje la terminación\ntan feliz, ya no tarda en llegar.\nEfectuada mi transformación,\ncon Jesús para siempre he\nde estar.",
+      "rawTimestamp": "01:43:00",
+      "startMs": 103000,
+      "endMs": 124000,
+      "durationMs": 21000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "En aquel porvenir",
+        "que divisa con júbilo el fiel,",
+        "más allá del Jordán,",
+        "en la patria do reina Emanuel."
+      ],
+      "text": "En aquel porvenir\nque divisa con júbilo el fiel,\nmás allá del Jordán,\nen la patria do reina Emanuel.",
+      "rawTimestamp": "02:04:00",
+      "startMs": 124000,
+      "endMs": 150909,
+      "durationMs": 26909
+    }
+  ]
+}

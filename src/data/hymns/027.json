@@ -1,0 +1,153 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 27,
+  "paddedNumber": "027",
+  "title": "¡Oh Pastor divino, escucha!",
+  "bibleReference": "Ezequiel 34:1",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "027 - Oh Pastor divino, escucha.mp3",
+      "durationMs": 138083
+    },
+    "instrumental": {
+      "file": "027 - Oh Pastor divino, escucha.mp3",
+      "durationMs": 138553
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¡Oh Pastor divino, escucha!"
+      ],
+      "text": "¡Oh Pastor divino, escucha!",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "iOh Pastor divino!, escucha",
+        "a los que en este buen lugar,",
+        "como ovejas, congregados",
+        "te venimos a buscar."
+      ],
+      "text": "iOh Pastor divino!, escucha\na los que en este buen lugar,\ncomo ovejas, congregados\nte venimos a buscar.",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 29000,
+      "durationMs": 20000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Ven, oh Cristo; ven, oh Cristo,",
+        "tu rebaño a apacentar."
+      ],
+      "text": "Ven, oh Cristo; ven, oh Cristo,\ntu rebaño a apacentar.",
+      "rawTimestamp": "00:29:00",
+      "startMs": 29000,
+      "endMs": 39000,
+      "durationMs": 10000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Al perdido en el pecado,",
+        "su peligro harás sentir;",
+        "llama al pobre seducido,",
+        "déjale tu voz oír."
+      ],
+      "text": "Al perdido en el pecado,\nsu peligro harás sentir;\nllama al pobre seducido,\ndéjale tu voz oír.",
+      "rawTimestamp": "00:39:00",
+      "startMs": 39000,
+      "endMs": 60000,
+      "durationMs": 21000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Al enfermo, al enfermo,",
+        "pronto dígnate acudir."
+      ],
+      "text": "Al enfermo, al enfermo,\npronto dígnate acudir.",
+      "rawTimestamp": "01:00:00",
+      "startMs": 60000,
+      "endMs": 72000,
+      "durationMs": 12000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Guía al triste y fatigado",
+        "al aprisco del Señor;",
+        "cría al tierno corderito",
+        "a tu lado, buen Pastor,"
+      ],
+      "text": "Guía al triste y fatigado\nal aprisco del Señor;\ncría al tierno corderito\na tu lado, buen Pastor,",
+      "rawTimestamp": "01:12:00",
+      "startMs": 72000,
+      "endMs": 91000,
+      "durationMs": 19000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "con los pastos, con los pastos",
+        "de celeste y dulce amor."
+      ],
+      "text": "con los pastos, con los pastos\nde celeste y dulce amor.",
+      "rawTimestamp": "01:31:00",
+      "startMs": 91000,
+      "endMs": 102000,
+      "durationMs": 11000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "iOh Jesús!, escucha el ruego",
+        "y esta humilde petición.",
+        "Ven a henchir a tu rebaño",
+        "de sincera devoción."
+      ],
+      "text": "iOh Jesús!, escucha el ruego\ny esta humilde petición.\nVen a henchir a tu rebaño\nde sincera devoción.",
+      "rawTimestamp": "01:42:00",
+      "startMs": 102000,
+      "endMs": 122000,
+      "durationMs": 20000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Cantaremos, cantaremos",
+        "tu benigna protección."
+      ],
+      "text": "Cantaremos, cantaremos\ntu benigna protección.",
+      "rawTimestamp": "02:02:00",
+      "startMs": 122000,
+      "endMs": 138083,
+      "durationMs": 16083
+    }
+  ]
+}

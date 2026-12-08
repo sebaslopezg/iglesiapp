@@ -1,0 +1,177 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 339,
+  "paddedNumber": "339",
+  "title": "A veces oigo un himno",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "339 - A veces oigo un himno.mp3",
+      "durationMs": 191556
+    },
+    "instrumental": {
+      "file": "339 - A veces oigo un himno.mp3",
+      "durationMs": 191556
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "A veces oigo un himno"
+      ],
+      "text": "A veces oigo un himno",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 24000,
+      "durationMs": 24000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "A veces oigo un himno",
+        "cual yo jamás oí:",
+        "es cántico divino,",
+        "igual no conocí;"
+      ],
+      "text": "A veces oigo un himno\ncual yo jamás oí:\nes cántico divino,\nigual no conocí;",
+      "rawTimestamp": "00:24:00",
+      "startMs": 24000,
+      "endMs": 42000,
+      "durationMs": 18000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "es santa melodía",
+        "que expresa tierno amor;",
+        "es célica armonía",
+        "que exalta al Creador."
+      ],
+      "text": "es santa melodía\nque expresa tierno amor;\nes célica armonía\nque exalta al Creador.",
+      "rawTimestamp": "00:42:00",
+      "startMs": 42000,
+      "endMs": 59000,
+      "durationMs": 17000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "iOh, música divina!",
+        "iOh, canto del Edén!",
+        "Es eco de la bella,",
+        "feliz Jerusalén."
+      ],
+      "text": "iOh, música divina!\niOh, canto del Edén!\nEs eco de la bella,\nfeliz Jerusalén.",
+      "rawTimestamp": "00:59:00",
+      "startMs": 59000,
+      "endMs": 78000,
+      "durationMs": 19000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "iQué dulce paz yo gozo",
+        "oyendo un canto tal!",
+        "El mundo tenebroso",
+        "olvido y todo mal."
+      ],
+      "text": "iQué dulce paz yo gozo\noyendo un canto tal!\nEl mundo tenebroso\nolvido y todo mal.",
+      "rawTimestamp": "01:18:00",
+      "startMs": 78000,
+      "endMs": 95000,
+      "durationMs": 17000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Más dulce que las voces",
+        "del viento y del mar",
+        "es el cantar que llega",
+        "del trono celestial."
+      ],
+      "text": "Más dulce que las voces\ndel viento y del mar\nes el cantar que llega\ndel trono celestial.",
+      "rawTimestamp": "01:35:00",
+      "startMs": 95000,
+      "endMs": 113000,
+      "durationMs": 18000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "iOh, música divina!",
+        "iOh, canto del Edén!",
+        "Es eco de la bella,",
+        "feliz Jerusalén."
+      ],
+      "text": "iOh, música divina!\niOh, canto del Edén!\nEs eco de la bella,\nfeliz Jerusalén.",
+      "rawTimestamp": "01:53:00",
+      "startMs": 113000,
+      "endMs": 131000,
+      "durationMs": 18000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "El cántico sublime",
+        "cual sueño llega a mí;",
+        "paréceme su ritmo",
+        "cual brisas del jardín."
+      ],
+      "text": "El cántico sublime\ncual sueño llega a mí;\nparéceme su ritmo\ncual brisas del jardín.",
+      "rawTimestamp": "02:11:00",
+      "startMs": 131000,
+      "endMs": 148000,
+      "durationMs": 17000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "iDichoso pensamiento!:",
+        "salvado yo seré,",
+        "y con los redimidos",
+        "el himno entonaré."
+      ],
+      "text": "iDichoso pensamiento!:\nsalvado yo seré,\ny con los redimidos\nel himno entonaré.",
+      "rawTimestamp": "02:28:00",
+      "startMs": 148000,
+      "endMs": 166000,
+      "durationMs": 18000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "iOh, música divina!",
+        "iOh, canto del Edén!",
+        "Es eco de la bella,",
+        "feliz Jerusalén."
+      ],
+      "text": "iOh, música divina!\niOh, canto del Edén!\nEs eco de la bella,\nfeliz Jerusalén.",
+      "rawTimestamp": "02:46:00",
+      "startMs": 166000,
+      "endMs": 191556,
+      "durationMs": 25556
+    }
+  ]
+}

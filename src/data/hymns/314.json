@@ -1,0 +1,127 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 314,
+  "paddedNumber": "314",
+  "title": "Cristo, Rey Omnipotente",
+  "bibleReference": "Daniel 7:9-14",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "314 - Cristo, Rey Omnipotente.mp3",
+      "durationMs": 123559
+    },
+    "instrumental": {
+      "file": "314 - Cristo, Rey Omnipotente.mp3",
+      "durationMs": 123559
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Cristo, Rey Omnipotente"
+      ],
+      "text": "Cristo, Rey Omnipotente",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Cristo, Rey omnipotente,",
+        "vi ctorioso ascendió;",
+        "con sus manos extendidas",
+        "impartiendo bendición."
+      ],
+      "text": "Cristo, Rey omnipotente,\nvi ctorioso ascendió;\ncon sus manos extendidas\nimpartiendo bendición.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 29000,
+      "durationMs": 21000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Fue de ángeles su hueste",
+        "cuando al cielo ascendió;",
+        "cuando al cielo ascendió."
+      ],
+      "text": "Fue de ángeles su hueste\ncuando al cielo ascendió;\ncuando al cielo ascendió.",
+      "rawTimestamp": "00:29:00",
+      "startMs": 29000,
+      "endMs": 44000,
+      "durationMs": 15000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Vio Daniel la hora delJuicio",
+        "y los libros del Señor.",
+        "En su trono Dios espera",
+        "que descienda el Redentor."
+      ],
+      "text": "Vio Daniel la hora delJuicio\ny los libros del Señor.\nEn su trono Dios espera\nque descienda el Redentor.",
+      "rawTimestamp": "00:44:00",
+      "startMs": 44000,
+      "endMs": 64000,
+      "durationMs": 20000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Ya se acerca, ya se acerca,",
+        "en las nubes viene ya;",
+        "en las nubes viene ya."
+      ],
+      "text": "Ya se acerca, ya se acerca,\nen las nubes viene ya;\nen las nubes viene ya.",
+      "rawTimestamp": "01:04:00",
+      "startMs": 64000,
+      "endMs": 80000,
+      "durationMs": 16000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Cúmplese lo revelado,",
+        "la trompeta suena ya.",
+        "Buenos, malos, se",
+        "deslumbran",
+        "al mirar su majestad."
+      ],
+      "text": "Cúmplese lo revelado,\nla trompeta suena ya.\nBuenos, malos, se\ndeslumbran\nal mirar su majestad.",
+      "rawTimestamp": "01:20:00",
+      "startMs": 80000,
+      "endMs": 100000,
+      "durationMs": 20000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Ya regresa, ya regresa,",
+        "en las nubes viene ya;",
+        "en las nubes viene ya."
+      ],
+      "text": "Ya regresa, ya regresa,\nen las nubes viene ya;\nen las nubes viene ya.",
+      "rawTimestamp": "01:40:00",
+      "startMs": 100000,
+      "endMs": 123559,
+      "durationMs": 23559
+    }
+  ]
+}

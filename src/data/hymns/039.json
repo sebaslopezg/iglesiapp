@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 39,
+  "paddedNumber": "039",
+  "title": "Despide hoy tu grey",
+  "bibleReference": "Salmo 119:165",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "039 - Despide hoy tu grey.mp3",
+      "durationMs": 54334
+    },
+    "instrumental": {
+      "file": "039 - Despide hoy tu grey.mp3",
+      "durationMs": 54178
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Despide hoy tu grey"
+      ],
+      "text": "Despide hoy tu grey",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Despide hoy tu grey",
+        "en paz y bendición,",
+        "y las palabras de tu Ley",
+        "conserve el corazón."
+      ],
+      "text": "Despide hoy tu grey\nen paz y bendición,\ny las palabras de tu Ley\nconserve el corazón.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 27000,
+      "durationMs": 19000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Enséñanos, Señor,",
+        "tu Ley a meditar,",
+        "vivir unidos en amor,",
+        "y en él por siempre andar."
+      ],
+      "text": "Enséñanos, Señor,\ntu Ley a meditar,\nvivir unidos en amor,\ny en él por siempre andar.",
+      "rawTimestamp": "00:27:00",
+      "startMs": 27000,
+      "endMs": 54334,
+      "durationMs": 27334
+    }
+  ]
+}

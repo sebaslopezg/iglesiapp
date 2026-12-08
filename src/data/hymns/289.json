@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 289,
+  "paddedNumber": "289",
+  "title": "¿Qué me puede dar perdón?",
+  "bibleReference": "Efesios 1:7",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "289 - Que me puede dar perdon.mp3",
+      "durationMs": 143177
+    },
+    "instrumental": {
+      "file": "289 - Que me puede dar perdon.mp3",
+      "durationMs": 142968
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¿Qué me puede dar perdón?"
+      ],
+      "text": "¿Qué me puede dar perdón?",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "¿Qué me puede dar perdón?",
+        "Solo de Jesús la sangre.",
+        "¿Y un nuevo corazón?",
+        "Solo de Jesús la sangre."
+      ],
+      "text": "¿Qué me puede dar perdón?\nSolo de Jesús la sangre.\n¿Y un nuevo corazón?\nSolo de Jesús la sangre.",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 31000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Precioso es el raudal",
+        "que limpia todo mal.",
+        "No hay otro manantial",
+        "sino de Jesús la sangre."
+      ],
+      "text": "Precioso es el raudal\nque limpia todo mal.\nNo hay otro manantial\nsino de Jesús la sangre.",
+      "rawTimestamp": "00:31:00",
+      "startMs": 31000,
+      "endMs": 52000,
+      "durationMs": 21000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Fue rescate eficaz",
+        "solo de Jesús la sangre.",
+        "Trajo santidad y paz",
+        "solo de Jesús la sangre."
+      ],
+      "text": "Fue rescate eficaz\nsolo de Jesús la sangre.\nTrajo santidad y paz\nsolo de Jesús la sangre.",
+      "rawTimestamp": "00:52:00",
+      "startMs": 52000,
+      "endMs": 73000,
+      "durationMs": 21000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Precioso es el raudal",
+        "que limpia todo mal.",
+        "No hay otro manantial",
+        "sino de Jesús la sangre."
+      ],
+      "text": "Precioso es el raudal\nque limpia todo mal.\nNo hay otro manantial\nsino de Jesús la sangre.",
+      "rawTimestamp": "01:13:00",
+      "startMs": 73000,
+      "endMs": 94000,
+      "durationMs": 21000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Cantaré junto a sus pies,",
+        "solo de Jesús la sangre.",
+        "El Cordero digno es.",
+        "Solo de Jesús la sangre."
+      ],
+      "text": "Cantaré junto a sus pies,\nsolo de Jesús la sangre.\nEl Cordero digno es.\nSolo de Jesús la sangre.",
+      "rawTimestamp": "01:34:00",
+      "startMs": 94000,
+      "endMs": 115000,
+      "durationMs": 21000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Precioso es el raudal",
+        "que limpia todo mal.",
+        "No hay otro manantial",
+        "sino de Jesús la sangre."
+      ],
+      "text": "Precioso es el raudal\nque limpia todo mal.\nNo hay otro manantial\nsino de Jesús la sangre.",
+      "rawTimestamp": "01:55:00",
+      "startMs": 115000,
+      "endMs": 143177,
+      "durationMs": 28177
+    }
+  ]
+}

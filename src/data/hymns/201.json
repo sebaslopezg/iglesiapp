@@ -1,0 +1,126 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 201,
+  "paddedNumber": "201",
+  "title": "Canción del Espíritu",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "201 - Cancion del Espiritu.mp3",
+      "durationMs": 186749
+    },
+    "instrumental": {
+      "file": "201 - Cancion del Espiritu.mp3",
+      "durationMs": 186749
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Canción del Espíritu"
+      ],
+      "text": "Canción del Espíritu",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 7000,
+      "durationMs": 7000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Oh, deja que el Señor te envuelva",
+        "con su Espíritu de amor;",
+        "satisfaga hoy tu alma y corazón."
+      ],
+      "text": "Oh, deja que el Señor te envuelva\ncon su Espíritu de amor;\nsatisfaga hoy tu alma y corazón.",
+      "rawTimestamp": "00:07:00",
+      "startMs": 7000,
+      "endMs": 29000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Entrégale lo que él te indique,",
+        "y su Espíritu vendrá",
+        "sobre ti y vida nueva te dará."
+      ],
+      "text": "Entrégale lo que él te indique,\ny su Espíritu vendrá\nsobre ti y vida nueva te dará.",
+      "rawTimestamp": "00:29:00",
+      "startMs": 29000,
+      "endMs": 51000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Cristo, iOh, Cristo!",
+        "en y llénanos.",
+        "Cristo, iOh, Cristo!",
+        "Llénanos de ti."
+      ],
+      "text": "Cristo, iOh, Cristo!\nen y llénanos.\nCristo, iOh, Cristo!\nLlénanos de ti.",
+      "rawTimestamp": "00:51:00",
+      "startMs": 51000,
+      "endMs": 92000,
+      "durationMs": 41000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Alzamos nuestra voz con gozo,",
+        "uestra alabanza a ti;",
+        "con dulzura te entregamos nuestro",
+        "ser."
+      ],
+      "text": "Alzamos nuestra voz con gozo,\nuestra alabanza a ti;\ncon dulzura te entregamos nuestro\nser.",
+      "rawTimestamp": "01:32:00",
+      "startMs": 92000,
+      "endMs": 114000,
+      "durationMs": 22000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Entrega toda tu tristeza",
+        "en el nombre deJesús,",
+        "abundante vida hoy tendrás en él."
+      ],
+      "text": "Entrega toda tu tristeza\nen el nombre deJesús,\nabundante vida hoy tendrás en él.",
+      "rawTimestamp": "01:54:00",
+      "startMs": 114000,
+      "endMs": 137000,
+      "durationMs": 23000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cristo, iOh, Cristo!",
+        "en y llénanos.",
+        "Cristo, iOh, Cristo!",
+        "Llénanos de ti."
+      ],
+      "text": "Cristo, iOh, Cristo!\nen y llénanos.\nCristo, iOh, Cristo!\nLlénanos de ti.",
+      "rawTimestamp": "02:17:00",
+      "startMs": 137000,
+      "endMs": 186749,
+      "durationMs": 49749
+    }
+  ]
+}

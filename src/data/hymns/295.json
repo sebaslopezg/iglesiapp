@@ -1,0 +1,131 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 295,
+  "paddedNumber": "295",
+  "title": "Las manos, Padre",
+  "bibleReference": "Romanos 10:13",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "295 - Las manos, Padre.mp3",
+      "durationMs": 132127
+    },
+    "instrumental": {
+      "file": "295 - Las manos, Padre.mp3",
+      "durationMs": 131762
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Las manos, Padre"
+      ],
+      "text": "Las manos, Padre",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Las manos, Padre, extiendo",
+        "a ti;",
+        "mi fiel ayuda sé.",
+        "Si tú no cuidas ya de mí,",
+        "¿a quién y adónde iré?"
+      ],
+      "text": "Las manos, Padre, extiendo\na ti;\nmi fiel ayuda sé.\nSi tú no cuidas ya de mí,\n¿a quién y adónde iré?",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 28000,
+      "durationMs": 20000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Yo creo que en el Gólgota",
+        "Jesús por mí murió,",
+        "y con su sangre, del pecar",
+        "a mi alma libertó."
+      ],
+      "text": "Yo creo que en el Gólgota\nJesús por mí murió,\ny con su sangre, del pecar\na mi alma libertó.",
+      "rawTimestamp": "00:28:00",
+      "startMs": 28000,
+      "endMs": 48000,
+      "durationMs": 20000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "En tu Hijo amado creo yo,",
+        "conozco tu poder.",
+        "iOh!, suple mi necesidad,",
+        "renueva tú mi ser."
+      ],
+      "text": "En tu Hijo amado creo yo,\nconozco tu poder.\niOh!, suple mi necesidad,\nrenueva tú mi ser.",
+      "rawTimestamp": "00:48:00",
+      "startMs": 48000,
+      "endMs": 67000,
+      "durationMs": 19000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Yo creo que en el Gólgota",
+        "Jesús por mí murió,",
+        "y con su sangre, del pecar",
+        "a mi alma libertó."
+      ],
+      "text": "Yo creo que en el Gólgota\nJesús por mí murió,\ny con su sangre, del pecar\na mi alma libertó.",
+      "rawTimestamp": "01:07:00",
+      "startMs": 67000,
+      "endMs": 87000,
+      "durationMs": 20000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Los ojos alzo a ti, Señor,",
+        "Autor tú de la fe.",
+        "iOh!, dame el tan precioso",
+        "don,",
+        "pues sin él yo moriré."
+      ],
+      "text": "Los ojos alzo a ti, Señor,\nAutor tú de la fe.\niOh!, dame el tan precioso\ndon,\npues sin él yo moriré.",
+      "rawTimestamp": "01:27:00",
+      "startMs": 87000,
+      "endMs": 107000,
+      "durationMs": 20000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Yo creo que en el Gólgota",
+        "Jesús por mí murió,",
+        "y con su sangre, del pecar",
+        "a mi alma libertó."
+      ],
+      "text": "Yo creo que en el Gólgota\nJesús por mí murió,\ny con su sangre, del pecar\na mi alma libertó.",
+      "rawTimestamp": "01:47:00",
+      "startMs": 107000,
+      "endMs": 132127,
+      "durationMs": 25127
+    }
+  ]
+}

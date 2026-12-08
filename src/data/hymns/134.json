@@ -1,0 +1,172 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 134,
+  "paddedNumber": "134",
+  "title": "Cual mirra fragante",
+  "bibleReference": "Apocalipsis 19:6",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "134 - Cual mirra fragante.mp3",
+      "durationMs": 196878
+    },
+    "instrumental": {
+      "file": "134 - Cual mirra fragante.mp3",
+      "durationMs": 197538
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Cual mirra fragante"
+      ],
+      "text": "Cual mirra fragante",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 11000,
+      "durationMs": 11000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Cual mirra fragante que exhala",
+        "su olor",
+        "y ricos perfumes esparce en redor,"
+      ],
+      "text": "Cual mirra fragante que exhala\nsu olor\ny ricos perfumes esparce en redor,",
+      "rawTimestamp": "00:11:00",
+      "startMs": 11000,
+      "endMs": 30000,
+      "durationMs": 19000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "tu nombre, joh Amado!, a mi",
+        "corazón",
+        "lo llena de gozo, transpórtalo a Sion."
+      ],
+      "text": "tu nombre, joh Amado!, a mi\ncorazón\nlo llena de gozo, transpórtalo a Sion.",
+      "rawTimestamp": "00:30:00",
+      "startMs": 30000,
+      "endMs": 51000,
+      "durationMs": 21000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Aleluya, aleluya",
+        "al Cordero de Dios;",
+        "aleluya al Amado,",
+        "al bendito Jesús."
+      ],
+      "text": "Aleluya, aleluya\nal Cordero de Dios;\naleluya al Amado,\nal bendito Jesús.",
+      "rawTimestamp": "00:51:00",
+      "startMs": 51000,
+      "endMs": 71000,
+      "durationMs": 20000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Cual voz amigable que al triste",
+        "viador",
+        "en bosque perdido le inspira valor,"
+      ],
+      "text": "Cual voz amigable que al triste\nviador\nen bosque perdido le inspira valor,",
+      "rawTimestamp": "01:11:00",
+      "startMs": 71000,
+      "endMs": 90000,
+      "durationMs": 19000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "tu nombre me anima y me hace",
+        "saber",
+        "que ofreces, piadoso, rescate",
+        "a mi ser."
+      ],
+      "text": "tu nombre me anima y me hace\nsaber\nque ofreces, piadoso, rescate\na mi ser.",
+      "rawTimestamp": "01:30:00",
+      "startMs": 90000,
+      "endMs": 110000,
+      "durationMs": 20000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Aleluya, aleluya",
+        "al Cordero de Dios;",
+        "aleluya al Amado,",
+        "al bendito Jesús."
+      ],
+      "text": "Aleluya, aleluya\nal Cordero de Dios;\naleluya al Amado,\nal bendito Jesús.",
+      "rawTimestamp": "01:50:00",
+      "startMs": 110000,
+      "endMs": 129000,
+      "durationMs": 19000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Cual luz que, brillando del alto",
+        "fanal,",
+        "al nauta en la noche señala el canal,"
+      ],
+      "text": "Cual luz que, brillando del alto\nfanal,\nal nauta en la noche señala el canal,",
+      "rawTimestamp": "02:09:00",
+      "startMs": 129000,
+      "endMs": 148000,
+      "durationMs": 19000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "tu nombre, esparciendo benéfica",
+        "luz,",
+        "al cielo me lleva, bendito Jesús."
+      ],
+      "text": "tu nombre, esparciendo benéfica\nluz,\nal cielo me lleva, bendito Jesús.",
+      "rawTimestamp": "02:28:00",
+      "startMs": 148000,
+      "endMs": 169000,
+      "durationMs": 21000
+    },
+    {
+      "index": 10,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Aleluya, aleluya",
+        "al Cordero de Dios;",
+        "aleluya al Amado,",
+        "al bendito Jesús."
+      ],
+      "text": "Aleluya, aleluya\nal Cordero de Dios;\naleluya al Amado,\nal bendito Jesús.",
+      "rawTimestamp": "02:49:00",
+      "startMs": 169000,
+      "endMs": 196878,
+      "durationMs": 27878
+    }
+  ]
+}

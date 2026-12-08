@@ -70,9 +70,26 @@ pub struct ProjectedVerse {
     pub text: String,
 }
 
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct ProjectedHymnSlide {
+    pub hymn_number: u32,
+    pub padded_number: String,
+    pub title: String,
+    #[serde(default)]
+    pub bible_reference: Option<String>,
+    pub slide_index: u32,
+    pub slide_count: u32,
+    pub kind: String, // "cover" | "stanza" | "chorus" | "bridge" | "ending"
+    pub label: String,
+    pub lines: Vec<String>,
+    pub text: String,
+}
+
 #[derive(Debug, Clone, Serialize, Deserialize, Default)]
 pub struct ProjectorState {
     pub verse: Option<ProjectedVerse>,
+    #[serde(default)]
+    pub hymn_slide: Option<ProjectedHymnSlide>,
     pub style: ProjectorStyle,
     pub is_blanked: bool,
 }

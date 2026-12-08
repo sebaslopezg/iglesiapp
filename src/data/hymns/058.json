@@ -1,0 +1,153 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 58,
+  "paddedNumber": "058",
+  "title": "Grande es el amor divino",
+  "bibleReference": "Efesios 2:4, 5",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "058 - Grande es el amor divino.mp3",
+      "durationMs": 158406
+    },
+    "instrumental": {
+      "file": "058 - Grande es el amor divino.mp3",
+      "durationMs": 158407
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Grande es el amor divino"
+      ],
+      "text": "Grande es el amor divino",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Grande es el amor divino,",
+        "es más amplio que el mar.",
+        "iQué bondad en su justicia!",
+        "Vino el mundo a libertar."
+      ],
+      "text": "Grande es el amor divino,\nes más amplio que el mar.\niQué bondad en su justicia!\nVino el mundo a libertar.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 31000,
+      "durationMs": 23000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Él nos llama con amor;",
+        "iOh, sigamos al Señor!"
+      ],
+      "text": "Él nos llama con amor;\niOh, sigamos al Señor!",
+      "rawTimestamp": "00:31:00",
+      "startMs": 31000,
+      "endMs": 43000,
+      "durationMs": 12000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "En la sangre del Maestro",
+        "hay poder de salvación,",
+        "sanidad hay para el alma,",
+        "y del mal hay protección."
+      ],
+      "text": "En la sangre del Maestro\nhay poder de salvación,\nsanidad hay para el alma,\ny del mal hay protección.",
+      "rawTimestamp": "00:43:00",
+      "startMs": 43000,
+      "endMs": 67000,
+      "durationMs": 24000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Él nos llama con amor;",
+        "iOh, sigamos al Señor!"
+      ],
+      "text": "Él nos llama con amor;\niOh, sigamos al Señor!",
+      "rawTimestamp": "01:07:00",
+      "startMs": 67000,
+      "endMs": 79000,
+      "durationMs": 12000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Mas, oh cuánto limitamos",
+        "por la débil comprensión",
+        "su poder, su magna gracia,",
+        "despreciando su gran don."
+      ],
+      "text": "Mas, oh cuánto limitamos\npor la débil comprensión\nsu poder, su magna gracia,\ndespreciando su gran don.",
+      "rawTimestamp": "01:19:00",
+      "startMs": 79000,
+      "endMs": 103000,
+      "durationMs": 24000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Él nos llama con amor;",
+        "iOh, sigamos al Señor!"
+      ],
+      "text": "Él nos llama con amor;\niOh, sigamos al Señor!",
+      "rawTimestamp": "01:43:00",
+      "startMs": 103000,
+      "endMs": 116000,
+      "durationMs": 13000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Respondamos prestamente",
+        "al llamado de Jesús;",
+        "redimionos ampliamente",
+        "por su muerte en la cruz."
+      ],
+      "text": "Respondamos prestamente\nal llamado de Jesús;\nredimionos ampliamente\npor su muerte en la cruz.",
+      "rawTimestamp": "01:56:00",
+      "startMs": 116000,
+      "endMs": 139000,
+      "durationMs": 23000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Él nos llama con amor;",
+        "iOh, sigamos al Señor!"
+      ],
+      "text": "Él nos llama con amor;\niOh, sigamos al Señor!",
+      "rawTimestamp": "02:19:00",
+      "startMs": 139000,
+      "endMs": 158406,
+      "durationMs": 19406
+    }
+  ]
+}

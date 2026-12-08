@@ -1,0 +1,93 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 479,
+  "paddedNumber": "479",
+  "title": "De la mano, Señor",
+  "bibleReference": "Isaías 41:13",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "479 - De la mano, Senor.mp3",
+      "durationMs": 119196
+    },
+    "instrumental": {
+      "file": "479 - De la mano, Senor.mp3",
+      "durationMs": 119353
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "De la mano, Señor"
+      ],
+      "text": "De la mano, Señor",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 22000,
+      "durationMs": 22000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "De la mano, Señor, guíame",
+        "cual pastor,",
+        "pues cansado me siento del mal;"
+      ],
+      "text": "De la mano, Señor, guíame\ncual pastor,\npues cansado me siento del mal;",
+      "rawTimestamp": "00:22:00",
+      "startMs": 22000,
+      "endMs": 45000,
+      "durationMs": 23000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "en la noche sin luz, ven a mí, buen",
+        "Jesús,",
+        "guíame al hogar celestial."
+      ],
+      "text": "en la noche sin luz, ven a mí, buen\nJesús,\nguíame al hogar celestial.",
+      "rawTimestamp": "00:45:00",
+      "startMs": 45000,
+      "endMs": 68000,
+      "durationMs": 23000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Cuando vague sin paz, sé Jesús mi",
+        "solaz;",
+        "y al sentir que mi vida se va,"
+      ],
+      "text": "Cuando vague sin paz, sé Jesús mi\nsolaz;\ny al sentir que mi vida se va,",
+      "rawTimestamp": "01:08:00",
+      "startMs": 68000,
+      "endMs": 91000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "oye tú mi clamor, y sostenme",
+        "Señor;",
+        "guíame al hogar celestial."
+      ],
+      "text": "oye tú mi clamor, y sostenme\nSeñor;\nguíame al hogar celestial.",
+      "rawTimestamp": "01:31:00",
+      "startMs": 91000,
+      "endMs": 119196,
+      "durationMs": 28196
+    }
+  ]
+}

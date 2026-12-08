@@ -1,0 +1,280 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 384,
+  "paddedNumber": "384",
+  "title": "El jardín de oración",
+  "bibleReference": "Mateo 26:36",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "384 - El jardin de oracion.mp3",
+      "durationMs": 249704
+    },
+    "instrumental": {
+      "file": "384 - El jardin de oracion.mp3",
+      "durationMs": 249861
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "El jardín de oración"
+      ],
+      "text": "El jardín de oración",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 21000,
+      "durationMs": 21000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Hay jardín memorable",
+        "y hermoso,",
+        "do las rosas exhalan su olor;"
+      ],
+      "text": "Hay jardín memorable\ny hermoso,\ndo las rosas exhalan su olor;",
+      "rawTimestamp": "00:21:00",
+      "startMs": 21000,
+      "endMs": 35000,
+      "durationMs": 14000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "allí Cristo en santo reposo",
+        "levantó su plegaria de",
+        "amor."
+      ],
+      "text": "allí Cristo en santo reposo\nlevantó su plegaria de\namor.",
+      "rawTimestamp": "00:35:00",
+      "startMs": 35000,
+      "endMs": 49000,
+      "durationMs": 14000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Oh, qué bello jardín, el",
+        "jardín de oración",
+        "donde el alma se encuentra",
+        "con Dios."
+      ],
+      "text": "Oh, qué bello jardín, el\njardín de oración\ndonde el alma se encuentra\ncon Dios.",
+      "rawTimestamp": "00:49:00",
+      "startMs": 49000,
+      "endMs": 63000,
+      "durationMs": 14000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Allí miro al Señor y escucho",
+        "su voz,",
+        "en la hora de la oración."
+      ],
+      "text": "Allí miro al Señor y escucho\nsu voz,\nen la hora de la oración.",
+      "rawTimestamp": "01:03:00",
+      "startMs": 63000,
+      "endMs": 77000,
+      "durationMs": 14000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Un vergel de eternal",
+        "primavera",
+        "porque Dios allí da",
+        "bendición."
+      ],
+      "text": "Un vergel de eternal\nprimavera\nporque Dios allí da\nbendición.",
+      "rawTimestamp": "01:17:00",
+      "startMs": 77000,
+      "endMs": 91000,
+      "durationMs": 14000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Es el sitio do Cristo me",
+        "espera,",
+        "el bendito rincón de",
+        "oración."
+      ],
+      "text": "Es el sitio do Cristo me\nespera,\nel bendito rincón de\noración.",
+      "rawTimestamp": "01:31:00",
+      "startMs": 91000,
+      "endMs": 104000,
+      "durationMs": 13000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Oh, qué bello jardín, el",
+        "jardín de oración",
+        "donde el alma se encuentra",
+        "con Dios."
+      ],
+      "text": "Oh, qué bello jardín, el\njardín de oración\ndonde el alma se encuentra\ncon Dios.",
+      "rawTimestamp": "01:44:00",
+      "startMs": 104000,
+      "endMs": 118000,
+      "durationMs": 14000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Allí miro al Señor y escucho",
+        "su voz,",
+        "en la hora de la oración."
+      ],
+      "text": "Allí miro al Señor y escucho\nsu voz,\nen la hora de la oración.",
+      "rawTimestamp": "01:58:00",
+      "startMs": 118000,
+      "endMs": 132000,
+      "durationMs": 14000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Hay un huerto do Cristo me",
+        "ofrece",
+        "mis penurias y cargas quitar."
+      ],
+      "text": "Hay un huerto do Cristo me\nofrece\nmis penurias y cargas quitar.",
+      "rawTimestamp": "02:12:00",
+      "startMs": 132000,
+      "endMs": 146000,
+      "durationMs": 14000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 9",
+      "lines": [
+        "Allí el gozo del cielo",
+        "florece",
+        "y mi copa se ve rebosar."
+      ],
+      "text": "Allí el gozo del cielo\nflorece\ny mi copa se ve rebosar.",
+      "rawTimestamp": "02:26:00",
+      "startMs": 146000,
+      "endMs": 160000,
+      "durationMs": 14000
+    },
+    {
+      "index": 12,
+      "kind": "stanza",
+      "label": "Estrofa 10",
+      "lines": [
+        "Oh, qué bello jardín, el",
+        "jardín de oración",
+        "donde el alma se encuentr",
+        "con Dios."
+      ],
+      "text": "Oh, qué bello jardín, el\njardín de oración\ndonde el alma se encuentr\ncon Dios.",
+      "rawTimestamp": "02:40:00",
+      "startMs": 160000,
+      "endMs": 173000,
+      "durationMs": 13000
+    },
+    {
+      "index": 13,
+      "kind": "stanza",
+      "label": "Estrofa 11",
+      "lines": [
+        "Allí miro al Señor y escucho",
+        "su voz,",
+        "en la hora de la oración."
+      ],
+      "text": "Allí miro al Señor y escucho\nsu voz,\nen la hora de la oración.",
+      "rawTimestamp": "02:53:00",
+      "startMs": 173000,
+      "endMs": 187000,
+      "durationMs": 14000
+    },
+    {
+      "index": 14,
+      "kind": "stanza",
+      "label": "Estrofa 12",
+      "lines": [
+        "Es el sitio do Cristo",
+        "te invita",
+        "a implorar su bondad",
+        "y perdón."
+      ],
+      "text": "Es el sitio do Cristo\nte invita\na implorar su bondad\ny perdón.",
+      "rawTimestamp": "03:07:00",
+      "startMs": 187000,
+      "endMs": 201000,
+      "durationMs": 14000
+    },
+    {
+      "index": 15,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "Es allí donde el alma",
+        "contrita",
+        "se recoge con fe y devoción."
+      ],
+      "text": "Es allí donde el alma\ncontrita\nse recoge con fe y devoción.",
+      "rawTimestamp": "03:21:00",
+      "startMs": 201000,
+      "endMs": 215000,
+      "durationMs": 14000
+    },
+    {
+      "index": 16,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "Oh, qué bello jardín, el",
+        "jardín de oración",
+        "donde el alma se encuentr",
+        "con Dios."
+      ],
+      "text": "Oh, qué bello jardín, el\njardín de oración\ndonde el alma se encuentr\ncon Dios.",
+      "rawTimestamp": "03:35:00",
+      "startMs": 215000,
+      "endMs": 229000,
+      "durationMs": 14000
+    },
+    {
+      "index": 17,
+      "kind": "stanza",
+      "label": "Estrofa 15",
+      "lines": [
+        "Allí miro al Señor y escucho",
+        "su voz,",
+        "en la hora de la oración."
+      ],
+      "text": "Allí miro al Señor y escucho\nsu voz,\nen la hora de la oración.",
+      "rawTimestamp": "03:49:00",
+      "startMs": 229000,
+      "endMs": 249704,
+      "durationMs": 20704
+    }
+  ]
+}

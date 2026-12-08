@@ -1,0 +1,169 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 97,
+  "paddedNumber": "097",
+  "title": "En el monte Calvario",
+  "bibleReference": "Gálatas 6:14",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "097 - En el monte Calvario.mp3",
+      "durationMs": 273450
+    },
+    "instrumental": {
+      "file": "097 - En el monte Calvario.mp3",
+      "durationMs": 273084
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "En el monte Calvario"
+      ],
+      "text": "En el monte Calvario",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 14000,
+      "durationMs": 14000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "En el monte Calvario estaba una",
+        "cruz,",
+        "emblema de afrenta y dolor,",
+        "y yo amo esa cruz do murió mi",
+        "Jesús",
+        "por salvar al más vil pecador."
+      ],
+      "text": "En el monte Calvario estaba una\ncruz,\nemblema de afrenta y dolor,\ny yo amo esa cruz do murió mi\nJesús\npor salvar al más vil pecador.",
+      "rawTimestamp": "00:14:00",
+      "startMs": 14000,
+      "endMs": 45000,
+      "durationMs": 31000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh! yo siempre amaré esa cruz,",
+        "en sus triunfos mi gloria será;",
+        "y algún día en vez de una cruz,",
+        "mi corona Jesús me dará."
+      ],
+      "text": "iOh! yo siempre amaré esa cruz,\nen sus triunfos mi gloria será;\ny algún día en vez de una cruz,\nmi corona Jesús me dará.",
+      "rawTimestamp": "00:45:00",
+      "startMs": 45000,
+      "endMs": 76000,
+      "durationMs": 31000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Y aunque el mundo desprecie",
+        "la cruz de Jesús,",
+        "para mí tiene suma atracción,",
+        "pues en ella llevó el Cordero",
+        "de Dios",
+        "de mi alma la condenación."
+      ],
+      "text": "Y aunque el mundo desprecie\nla cruz de Jesús,\npara mí tiene suma atracción,\npues en ella llevó el Cordero\nde Dios\nde mi alma la condenación.",
+      "rawTimestamp": "01:16:00",
+      "startMs": 76000,
+      "endMs": 108000,
+      "durationMs": 32000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh! yo siempre amaré esa cruz,",
+        "en sus triunfos mi gloria será;",
+        "y algún día en vez de una cruz,",
+        "mi corona Jesús me dará."
+      ],
+      "text": "iOh! yo siempre amaré esa cruz,\nen sus triunfos mi gloria será;\ny algún día en vez de una cruz,\nmi corona Jesús me dará.",
+      "rawTimestamp": "01:48:00",
+      "startMs": 108000,
+      "endMs": 139000,
+      "durationMs": 31000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "En la cruz de Jesús do su sangre",
+        "vertió,",
+        "hermosura contemplo sin par;",
+        "pues en ella triunfante a la",
+        "muerte venció,",
+        "y mi ser puede santificar."
+      ],
+      "text": "En la cruz de Jesús do su sangre\nvertió,\nhermosura contemplo sin par;\npues en ella triunfante a la\nmuerte venció,\ny mi ser puede santificar.",
+      "rawTimestamp": "02:19:00",
+      "startMs": 139000,
+      "endMs": 171000,
+      "durationMs": 32000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh! yo siempre amaré esa cruz,",
+        "en sus triunfos mi gloria será;",
+        "y algún día en vez de una cruz,",
+        "mi corona Jesús me dará."
+      ],
+      "text": "iOh! yo siempre amaré esa cruz,\nen sus triunfos mi gloria será;\ny algún día en vez de una cruz,\nmi corona Jesús me dará.",
+      "rawTimestamp": "02:51:00",
+      "startMs": 171000,
+      "endMs": 202000,
+      "durationMs": 31000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Yo seré siempre fiel a la cruz",
+        "de Jesús,",
+        "su oprobio con él llevaré,",
+        "y algún día feliz con los santos",
+        "en luz",
+        "para siempre su gloria veré."
+      ],
+      "text": "Yo seré siempre fiel a la cruz\nde Jesús,\nsu oprobio con él llevaré,\ny algún día feliz con los santos\nen luz\npara siempre su gloria veré.",
+      "rawTimestamp": "03:22:00",
+      "startMs": 202000,
+      "endMs": 234000,
+      "durationMs": 32000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh! yo siempre amaré esa cruz,",
+        "en sus triunfos mi gloria será;",
+        "y algún día en vez de una cruz,",
+        "mi corona Jesús me dará."
+      ],
+      "text": "iOh! yo siempre amaré esa cruz,\nen sus triunfos mi gloria será;\ny algún día en vez de una cruz,\nmi corona Jesús me dará.",
+      "rawTimestamp": "03:54:00",
+      "startMs": 234000,
+      "endMs": 273450,
+      "durationMs": 39450
+    }
+  ]
+}

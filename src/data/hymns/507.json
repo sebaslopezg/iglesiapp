@@ -1,0 +1,131 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 507,
+  "paddedNumber": "507",
+  "title": "Tentado, no cedas",
+  "bibleReference": "Mateo 26:41",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "507 - Tentado, no cedas.mp3",
+      "durationMs": 177972
+    },
+    "instrumental": {
+      "file": "507 - Tentado, no cedas.mp3",
+      "durationMs": 177711
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Tentado, no cedas"
+      ],
+      "text": "Tentado, no cedas",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 7000,
+      "durationMs": 7000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 11",
+      "lines": [
+        "Tentado, no cedas; ceder es pecar;",
+        "más fácil sería luchando triunfar.",
+        "iValor!, pues, resuelto, domina tu",
+        "mal;",
+        "Dios puede librarte de asalto",
+        "mortal."
+      ],
+      "text": "Tentado, no cedas; ceder es pecar;\nmás fácil sería luchando triunfar.\niValor!, pues, resuelto, domina tu\nmal;\nDios puede librarte de asalto\nmortal.",
+      "rawTimestamp": "00:07:00",
+      "startMs": 7000,
+      "endMs": 44000,
+      "durationMs": 37000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 12",
+      "lines": [
+        "En Jesús, pues, confía;",
+        "en sus brazos tu alma",
+        "hallará dulce calma;",
+        "él te hará vencedor."
+      ],
+      "text": "En Jesús, pues, confía;\nen sus brazos tu alma\nhallará dulce calma;\nél te hará vencedor.",
+      "rawTimestamp": "00:44:00",
+      "startMs": 44000,
+      "endMs": 62000,
+      "durationMs": 18000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Evita el pecado, procura agradar",
+        "a Dios, a quien debes por siempre ensalzar;",
+        "no manche tus labios impúdica voz;",
+        "preserva tu vida de ofensas a Dios."
+      ],
+      "text": "Evita el pecado, procura agradar\na Dios, a quien debes por siempre ensalzar;\nno manche tus labios impúdica voz;\npreserva tu vida de ofensas a Dios.",
+      "rawTimestamp": "01:02:00",
+      "startMs": 62000,
+      "endMs": 98000,
+      "durationMs": 36000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "En Jesús, pues, confía;",
+        "en sus brazos tu alma",
+        "hallará dulce calma;",
+        "él te hará vencedor."
+      ],
+      "text": "En Jesús, pues, confía;\nen sus brazos tu alma\nhallará dulce calma;\nél te hará vencedor.",
+      "rawTimestamp": "01:38:00",
+      "startMs": 98000,
+      "endMs": 117000,
+      "durationMs": 19000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "Amante, benigno y enérgico sé;",
+        "en Cristo, tu amigo, pon toda tu fe;",
+        "rinde a Dios tu vida, ríndele tu ser;",
+        "corona te espera y vas a vencer."
+      ],
+      "text": "Amante, benigno y enérgico sé;\nen Cristo, tu amigo, pon toda tu fe;\nrinde a Dios tu vida, ríndele tu ser;\ncorona te espera y vas a vencer.",
+      "rawTimestamp": "01:57:00",
+      "startMs": 117000,
+      "endMs": 153000,
+      "durationMs": 36000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "En Jesús, pues, confía;",
+        "en sus brazos tu alma",
+        "hallará dulce calma;",
+        "él te hará vencedor."
+      ],
+      "text": "En Jesús, pues, confía;\nen sus brazos tu alma\nhallará dulce calma;\nél te hará vencedor.",
+      "rawTimestamp": "02:33:00",
+      "startMs": 153000,
+      "endMs": 177972,
+      "durationMs": 24972
+    }
+  ]
+}

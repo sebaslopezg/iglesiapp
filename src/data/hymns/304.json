@@ -1,0 +1,225 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 304,
+  "paddedNumber": "304",
+  "title": "Mi Redentor, el Rey de gloria",
+  "bibleReference": "Job 19",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "304 - Mi Redentor, el Rey de gloria.mp3",
+      "durationMs": 275696
+    },
+    "instrumental": {
+      "file": "304 - Mi Redentor, el Rey de gloria.mp3",
+      "durationMs": 275749
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Mi Redentor, el Rey de gloria"
+      ],
+      "text": "Mi Redentor, el Rey de gloria",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 14000,
+      "durationMs": 14000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Mi Redentor, el Rey de gloria,",
+        "que vive yo seguro estoy;",
+        "y da coronas de victoria;",
+        "a recibir la mía voy."
+      ],
+      "text": "Mi Redentor, el Rey de gloria,\nque vive yo seguro estoy;\ny da coronas de victoria;\na recibir la mía voy.",
+      "rawTimestamp": "00:14:00",
+      "startMs": 14000,
+      "endMs": 40000,
+      "durationMs": 26000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Que permanezca, no pidáis,",
+        "entre el bullicio y",
+        "el vaivén;",
+        "el mundo hoy dejar quisiera,"
+      ],
+      "text": "Que permanezca, no pidáis,\nentre el bullicio y\nel vaivén;\nel mundo hoy dejar quisiera,",
+      "rawTimestamp": "00:40:00",
+      "startMs": 40000,
+      "endMs": 59000,
+      "durationMs": 19000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "aun cuando fuese cual Edén.",
+        "El día, nada más,",
+        "aguardo en",
+        "que el Rey me diga: \"Hijo, ven\"."
+      ],
+      "text": "aun cuando fuese cual Edén.\nEl día, nada más,\naguardo en\nque el Rey me diga: \"Hijo, ven\".",
+      "rawTimestamp": "00:59:00",
+      "startMs": 59000,
+      "endMs": 80000,
+      "durationMs": 21000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "En mi Señor Jesús confío,",
+        "su sangre clama a mi favor;",
+        "es dueño él de mi albedrío,",
+        "estar con él es lo mejor."
+      ],
+      "text": "En mi Señor Jesús confío,\nsu sangre clama a mi favor;\nes dueño él de mi albedrío,\nestar con él es lo mejor.",
+      "rawTimestamp": "01:20:00",
+      "startMs": 80000,
+      "endMs": 107000,
+      "durationMs": 27000
+    },
+    {
+      "index": 6,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Que permanezca, no pidáis,",
+        "entre el bullicio y",
+        "el vaivén;",
+        "el mundo hoy dejar quisiera,"
+      ],
+      "text": "Que permanezca, no pidáis,\nentre el bullicio y\nel vaivén;\nel mundo hoy dejar quisiera,",
+      "rawTimestamp": "01:47:00",
+      "startMs": 107000,
+      "endMs": 126000,
+      "durationMs": 19000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "aun cuando fuese cual Edén.",
+        "El día, nada más,",
+        "aguardo en",
+        "que el Rey me diga: \"Hijo, ven\"."
+      ],
+      "text": "aun cuando fuese cual Edén.\nEl día, nada más,\naguardo en\nque el Rey me diga: \"Hijo, ven\".",
+      "rawTimestamp": "02:06:00",
+      "startMs": 126000,
+      "endMs": 145000,
+      "durationMs": 19000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "De tanto amor me maravillo,",
+        "y no me canso de cantar;",
+        "me libertó de mi peligro,",
+        "sufriendo todo en mi lugar."
+      ],
+      "text": "De tanto amor me maravillo,\ny no me canso de cantar;\nme libertó de mi peligro,\nsufriendo todo en mi lugar.",
+      "rawTimestamp": "02:25:00",
+      "startMs": 145000,
+      "endMs": 169000,
+      "durationMs": 24000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Que permanezca, no pidáis,",
+        "entre el bullicio y",
+        "el vaivén;",
+        "el mundo hoy dejar quisiera,"
+      ],
+      "text": "Que permanezca, no pidáis,\nentre el bullicio y\nel vaivén;\nel mundo hoy dejar quisiera,",
+      "rawTimestamp": "02:49:00",
+      "startMs": 169000,
+      "endMs": 187000,
+      "durationMs": 18000
+    },
+    {
+      "index": 10,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "aun cuando fuese cual Edén.",
+        "El día, nada más,",
+        "aguardo en",
+        "que el Rey me diga: \"Hijo, ven\"."
+      ],
+      "text": "aun cuando fuese cual Edén.\nEl día, nada más,\naguardo en\nque el Rey me diga: \"Hijo, ven\".",
+      "rawTimestamp": "03:07:00",
+      "startMs": 187000,
+      "endMs": 206000,
+      "durationMs": 19000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Consuélome en su larga ausen I",
+        "pensando: Pronto volverá;",
+        "entonces su gloriosa herencia",
+        "a cada fiel Jesús dará."
+      ],
+      "text": "Consuélome en su larga ausen I\npensando: Pronto volverá;\nentonces su gloriosa herencia\na cada fiel Jesús dará.",
+      "rawTimestamp": "03:26:00",
+      "startMs": 206000,
+      "endMs": 230000,
+      "durationMs": 24000
+    },
+    {
+      "index": 12,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Que permanezca, no pidáis,",
+        "entre el bullicio y",
+        "el vaivén;",
+        "el mundo hoy dejar quisiera,"
+      ],
+      "text": "Que permanezca, no pidáis,\nentre el bullicio y\nel vaivén;\nel mundo hoy dejar quisiera,",
+      "rawTimestamp": "03:50:00",
+      "startMs": 230000,
+      "endMs": 248000,
+      "durationMs": 18000
+    },
+    {
+      "index": 13,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "aun cuando fuese cual Edén.",
+        "El día, nada más,",
+        "aguardo en",
+        "que el Rey me diga: \"Hijo, ven\"."
+      ],
+      "text": "aun cuando fuese cual Edén.\nEl día, nada más,\naguardo en\nque el Rey me diga: \"Hijo, ven\".",
+      "rawTimestamp": "04:08:00",
+      "startMs": 248000,
+      "endMs": 275696,
+      "durationMs": 27696
+    }
+  ]
+}

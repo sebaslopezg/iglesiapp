@@ -1,0 +1,154 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 154,
+  "paddedNumber": "154",
+  "title": "Dad gloria al Cordero Rey",
+  "bibleReference": "Apocalipsis 5:1",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "154 - Dad gloria al Cordero Rey.mp3",
+      "durationMs": 142236
+    },
+    "instrumental": {
+      "file": "154 - Dad gloria al Cordero Rey.mp3",
+      "durationMs": 141923
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Dad gloria al Cordero Rey"
+      ],
+      "text": "Dad gloria al Cordero Rey",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Dad gloria al Cordero Rey,",
+        "suprema potestad;",
+        "de su divino amor la Ley"
+      ],
+      "text": "Dad gloria al Cordero Rey,\nsuprema potestad;\nde su divino amor la Ley",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 23000,
+      "durationMs": 14000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "postrados aceptad,",
+        "de su divino amor la Ley",
+        "postrados aceptad."
+      ],
+      "text": "postrados aceptad,\nde su divino amor la Ley\npostrados aceptad.",
+      "rawTimestamp": "00:23:00",
+      "startMs": 23000,
+      "endMs": 41000,
+      "durationMs": 18000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Vosotros, hijos de Israel,",
+        "residuo de su grey,",
+        "loores dad a Emanuel"
+      ],
+      "text": "Vosotros, hijos de Israel,\nresiduo de su grey,\nloores dad a Emanuel",
+      "rawTimestamp": "00:41:00",
+      "startMs": 41000,
+      "endMs": 55000,
+      "durationMs": 14000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "y proclamadle Rey,",
+        "loores dad a Emanuel",
+        "y proclamadle Rey."
+      ],
+      "text": "y proclamadle Rey,\nloores dad a Emanuel\ny proclamadle Rey.",
+      "rawTimestamp": "00:55:00",
+      "startMs": 55000,
+      "endMs": 73000,
+      "durationMs": 18000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Naciones todas, escuchad",
+        "y obedeced su Ley",
+        "de gracia, amor y santidad,"
+      ],
+      "text": "Naciones todas, escuchad\ny obedeced su Ley\nde gracia, amor y santidad,",
+      "rawTimestamp": "01:13:00",
+      "startMs": 73000,
+      "endMs": 87000,
+      "durationMs": 14000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "y proclamadle Rey,",
+        "de gracia, amor y santidad,",
+        "y proclamadle Rey."
+      ],
+      "text": "y proclamadle Rey,\nde gracia, amor y santidad,\ny proclamadle Rey.",
+      "rawTimestamp": "01:27:00",
+      "startMs": 87000,
+      "endMs": 105000,
+      "durationMs": 18000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Dios quiera que con los que",
+        "están",
+        "del trono en derredor,",
+        "con cantos por la eternidad"
+      ],
+      "text": "Dios quiera que con los que\nestán\ndel trono en derredor,\ncon cantos por la eternidad",
+      "rawTimestamp": "01:45:00",
+      "startMs": 105000,
+      "endMs": 119000,
+      "durationMs": 14000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "a Cristo demos honor,",
+        "con cantos por la eternidad",
+        "a Cristo demos honor."
+      ],
+      "text": "a Cristo demos honor,\ncon cantos por la eternidad\na Cristo demos honor.",
+      "rawTimestamp": "01:59:00",
+      "startMs": 119000,
+      "endMs": 142236,
+      "durationMs": 23236
+    }
+  ]
+}

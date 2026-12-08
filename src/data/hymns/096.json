@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 96,
+  "paddedNumber": "096",
+  "title": "Al contemplar la excelsa cruz",
+  "bibleReference": "Lucas 23:33",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "096 - Al contemplar la excelsa cruz.mp3",
+      "durationMs": 158720
+    },
+    "instrumental": {
+      "file": "096 - Al contemplar la excelsa cruz.mp3",
+      "durationMs": 158720
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Al contemplar la excelsa cruz"
+      ],
+      "text": "Al contemplar la excelsa cruz",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Al contemplar la excelsa cruz",
+        "do el Rey de gloria sucumbió,",
+        "lo que antes parecía luz",
+        "sin vacilar hoy dejo yo."
+      ],
+      "text": "Al contemplar la excelsa cruz\ndo el Rey de gloria sucumbió,\nlo que antes parecía luz\nsin vacilar hoy dejo yo.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 45000,
+      "durationMs": 37000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "No me permitas, Dios, gloriar,",
+        "más que en la muerte del Señor;",
+        "lo que más pueda ambicionar",
+        "lo doy gozoso por su amor."
+      ],
+      "text": "No me permitas, Dios, gloriar,\nmás que en la muerte del Señor;\nlo que más pueda ambicionar\nlo doy gozoso por su amor.",
+      "rawTimestamp": "00:45:00",
+      "startMs": 45000,
+      "endMs": 81000,
+      "durationMs": 36000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Si la riqueza terrenal",
+        "pudiera yo a mis plantas ver,",
+        "pequeña ofrenda mundanal",
+        "sería el írsela a ceder."
+      ],
+      "text": "Si la riqueza terrenal\npudiera yo a mis plantas ver,\npequeña ofrenda mundanal\nsería el írsela a ceder.",
+      "rawTimestamp": "01:21:00",
+      "startMs": 81000,
+      "endMs": 117000,
+      "durationMs": 36000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Aquel dolor tan grande y cruel",
+        "que así sufrió mi Salvador",
+        "demanda que consagre a él",
+        "mi ser, mi vida y mi amor."
+      ],
+      "text": "Aquel dolor tan grande y cruel\nque así sufrió mi Salvador\ndemanda que consagre a él\nmi ser, mi vida y mi amor.",
+      "rawTimestamp": "01:57:00",
+      "startMs": 117000,
+      "endMs": 158720,
+      "durationMs": 41720
+    }
+  ]
+}

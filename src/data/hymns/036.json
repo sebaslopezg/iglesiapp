@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 36,
+  "paddedNumber": "036",
+  "title": "¡Oh, Dios, que oyes cada oración!",
+  "bibleReference": "Salmo 66:19, 20",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "036 - Oh, Dios, que oyes cada oracion.mp3",
+      "durationMs": 74266
+    },
+    "instrumental": {
+      "file": "036 - Oh, Dios, que oyes cada oracion.mp3",
+      "durationMs": 74266
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¡Oh, Dios, que oyes cada oración!"
+      ],
+      "text": "¡Oh, Dios, que oyes cada oración!",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 15000,
+      "durationMs": 15000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "iOh, Dios, que oyes cada oración,",
+        "escucha nuestra humilde petición!"
+      ],
+      "text": "iOh, Dios, que oyes cada oración,\nescucha nuestra humilde petición!",
+      "rawTimestamp": "00:15:00",
+      "startMs": 15000,
+      "endMs": 38000,
+      "durationMs": 23000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Tú, que eres vida, gozo y solaz;",
+        "danos tu gracia y tu dulce paz.",
+        "Amén."
+      ],
+      "text": "Tú, que eres vida, gozo y solaz;\ndanos tu gracia y tu dulce paz.\nAmén.",
+      "rawTimestamp": "00:38:00",
+      "startMs": 38000,
+      "endMs": 74266,
+      "durationMs": 36266
+    }
+  ]
+}

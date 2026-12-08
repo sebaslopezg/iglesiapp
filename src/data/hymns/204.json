@@ -1,0 +1,171 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 204,
+  "paddedNumber": "204",
+  "title": "Oh, cantádmelas otra vez",
+  "bibleReference": "1 Juan 6:63",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "204 - Oh, cantadmelas otra vez.mp3",
+      "durationMs": 174890
+    },
+    "instrumental": {
+      "file": "204 - Oh, cantadmelas otra vez.mp3",
+      "durationMs": 174237
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Oh, cantádmelas otra vez"
+      ],
+      "text": "Oh, cantádmelas otra vez",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 21000,
+      "durationMs": 21000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Oh, cantádmelas otra vez,",
+        "bellas palabras de vida;",
+        "hallo en ellas mi gozo y luz,",
+        "bellas palabras de vida."
+      ],
+      "text": "Oh, cantádmelas otra vez,\nbellas palabras de vida;\nhallo en ellas mi gozo y luz,\nbellas palabras de vida.",
+      "rawTimestamp": "00:21:00",
+      "startMs": 21000,
+      "endMs": 41000,
+      "durationMs": 20000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Sí, de luz y vida;",
+        "son sostén y guía."
+      ],
+      "text": "Sí, de luz y vida;\nson sostén y guía.",
+      "rawTimestamp": "00:41:00",
+      "startMs": 41000,
+      "endMs": 51000,
+      "durationMs": 10000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iQué bellas son! iQué bellas son!",
+        "Bellas palabras de vida.",
+        "iQué bellas son! iQué bellas son!",
+        "Bellas palabras de vida."
+      ],
+      "text": "iQué bellas son! iQué bellas son!\nBellas palabras de vida.\niQué bellas son! iQué bellas son!\nBellas palabras de vida.",
+      "rawTimestamp": "00:51:00",
+      "startMs": 51000,
+      "endMs": 70000,
+      "durationMs": 19000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Jesucristo a todos da",
+        "bellas palabras de vida;",
+        "hoy escúchalas pecador,",
+        "bellas palabras de vida."
+      ],
+      "text": "Jesucristo a todos da\nbellas palabras de vida;\nhoy escúchalas pecador,\nbellas palabras de vida.",
+      "rawTimestamp": "01:10:00",
+      "startMs": 70000,
+      "endMs": 90000,
+      "durationMs": 20000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Bondadoso te salva,",
+        "y al cielo te llama."
+      ],
+      "text": "Bondadoso te salva,\ny al cielo te llama.",
+      "rawTimestamp": "01:30:00",
+      "startMs": 90000,
+      "endMs": 100000,
+      "durationMs": 10000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iQué bellas son! iQué bellas son!",
+        "Bellas palabras de vida.",
+        "iQué bellas son! iQué bellas son!",
+        "Bellas palabras de vida."
+      ],
+      "text": "iQué bellas son! iQué bellas son!\nBellas palabras de vida.\niQué bellas son! iQué bellas son!\nBellas palabras de vida.",
+      "rawTimestamp": "01:40:00",
+      "startMs": 100000,
+      "endMs": 119000,
+      "durationMs": 19000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Grato el cántico sonará:",
+        "bellas palabras de vida;",
+        "tus pecados perdonará,",
+        "bellas palabras de vida."
+      ],
+      "text": "Grato el cántico sonará:\nbellas palabras de vida;\ntus pecados perdonará,\nbellas palabras de vida.",
+      "rawTimestamp": "01:59:00",
+      "startMs": 119000,
+      "endMs": 140000,
+      "durationMs": 21000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Sí, de luz y vida;",
+        "son sostén y guía."
+      ],
+      "text": "Sí, de luz y vida;\nson sostén y guía.",
+      "rawTimestamp": "02:20:00",
+      "startMs": 140000,
+      "endMs": 150000,
+      "durationMs": 10000
+    },
+    {
+      "index": 10,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iQué bellas son! iQué bellas son!",
+        "Bellas palabras de vida.",
+        "iQué bellas son! iQué bellas son!",
+        "Bellas palabras de vida."
+      ],
+      "text": "iQué bellas son! iQué bellas son!\nBellas palabras de vida.\niQué bellas son! iQué bellas son!\nBellas palabras de vida.",
+      "rawTimestamp": "02:30:00",
+      "startMs": 150000,
+      "endMs": 174890,
+      "durationMs": 24890
+    }
+  ]
+}

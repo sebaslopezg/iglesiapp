@@ -1,0 +1,123 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 127,
+  "paddedNumber": "127",
+  "title": "Cristo, nombre dulce",
+  "bibleReference": "Hechos 4:12",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "127 - Cristo, nombre dulce.mp3",
+      "durationMs": 112614
+    },
+    "instrumental": {
+      "file": "127 - Cristo, nombre dulce.mp3",
+      "durationMs": 112144
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Cristo, nombre dulce"
+      ],
+      "text": "Cristo, nombre dulce",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 25000,
+      "durationMs": 25000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Cristo, nombre dulce para mí;",
+        "Cristo, escuchas siempre mi",
+        "oración."
+      ],
+      "text": "Cristo, nombre dulce para mí;\nCristo, escuchas siempre mi\noración.",
+      "rawTimestamp": "00:25:00",
+      "startMs": 25000,
+      "endMs": 37000,
+      "durationMs": 12000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Oh, Cristo, tú me levantas si caí;",
+        "es muy dulce tu nombre, mi",
+        "Jesús."
+      ],
+      "text": "Oh, Cristo, tú me levantas si caí;\nes muy dulce tu nombre, mi\nJesús.",
+      "rawTimestamp": "00:37:00",
+      "startMs": 37000,
+      "endMs": 52000,
+      "durationMs": 15000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Cristo, alabarte es mi placer,",
+        "Cristo, primero y último eres tú.",
+        "Oh, Cristo, por mí moriste en la",
+        "cruz;"
+      ],
+      "text": "Cristo, alabarte es mi placer,\nCristo, primero y último eres tú.\nOh, Cristo, por mí moriste en la\ncruz;",
+      "rawTimestamp": "00:52:00",
+      "startMs": 52000,
+      "endMs": 70000,
+      "durationMs": 18000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "es muy dulce tu nombre, mi",
+        "Jesús."
+      ],
+      "text": "es muy dulce tu nombre, mi\nJesús.",
+      "rawTimestamp": "01:10:00",
+      "startMs": 70000,
+      "endMs": 79000,
+      "durationMs": 9000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Cristo, eres Rey que volverá;",
+        "Cristo, necesitamos tu amor.",
+        "Oh, Cristo, a ti cantamos con",
+        "fervor;"
+      ],
+      "text": "Cristo, eres Rey que volverá;\nCristo, necesitamos tu amor.\nOh, Cristo, a ti cantamos con\nfervor;",
+      "rawTimestamp": "01:19:00",
+      "startMs": 79000,
+      "endMs": 98000,
+      "durationMs": 19000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "es muy dulce tu nombre, mi",
+        "Jesús."
+      ],
+      "text": "es muy dulce tu nombre, mi\nJesús.",
+      "rawTimestamp": "01:38:00",
+      "startMs": 98000,
+      "endMs": 112614,
+      "durationMs": 14614
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 245,
+  "paddedNumber": "245",
+  "title": "Cúmplase, oh Cristo, tu voluntad",
+  "bibleReference": "Mateo 26:42",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "245 - Cumplase, oh Cristo, tu voluntad.mp3",
+      "durationMs": 130455
+    },
+    "instrumental": {
+      "file": "245 - Cumplase, oh Cristo, tu voluntad.mp3",
+      "durationMs": 128418
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Cúmplase, oh Cristo, tu voluntad"
+      ],
+      "text": "Cúmplase, oh Cristo, tu voluntad",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 12000,
+      "durationMs": 12000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Cúmplase, oh Cristo, tu voluntad.",
+        "Solo tú puedes mi alma salvar.",
+        "Cual alfarero, para tu honor",
+        "vasija útil hazme, Señor."
+      ],
+      "text": "Cúmplase, oh Cristo, tu voluntad.\nSolo tú puedes mi alma salvar.\nCual alfarero, para tu honor\nvasija útil hazme, Señor.",
+      "rawTimestamp": "00:12:00",
+      "startMs": 12000,
+      "endMs": 40000,
+      "durationMs": 28000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Cúmplase, oh Cristo, tu voluntad.",
+        "Quita de mi alma toda maldad.",
+        "Cual blanca nieve hazla fulgir,",
+        "yfiel y humilde hazme vivir."
+      ],
+      "text": "Cúmplase, oh Cristo, tu voluntad.\nQuita de mi alma toda maldad.\nCual blanca nieve hazla fulgir,\nyfiel y humilde hazme vivir.",
+      "rawTimestamp": "00:40:00",
+      "startMs": 40000,
+      "endMs": 68000,
+      "durationMs": 28000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Cúmplase, oh Cristo, tu voluntad.",
+        "Toda dolencia puedes sanar;",
+        "cuitas, pesares, con tu poder",
+        "quieres hacerlos desvanecer."
+      ],
+      "text": "Cúmplase, oh Cristo, tu voluntad.\nToda dolencia puedes sanar;\ncuitas, pesares, con tu poder\nquieres hacerlos desvanecer.",
+      "rawTimestamp": "01:08:00",
+      "startMs": 68000,
+      "endMs": 96000,
+      "durationMs": 28000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Cúmplase, oh Cristo, tu voluntad.",
+        "Mora en mi alma, dame tu paz,",
+        "para que el mundo vea tu amor,",
+        "tu obra perfecta, buen Salvador."
+      ],
+      "text": "Cúmplase, oh Cristo, tu voluntad.\nMora en mi alma, dame tu paz,\npara que el mundo vea tu amor,\ntu obra perfecta, buen Salvador.",
+      "rawTimestamp": "01:36:00",
+      "startMs": 96000,
+      "endMs": 130455,
+      "durationMs": 34455
+    }
+  ]
+}

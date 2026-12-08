@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 152,
+  "paddedNumber": "152",
+  "title": "A ti, Jesús",
+  "bibleReference": "Salmo 116:1, 2",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "152 - A ti, Jesus.mp3",
+      "durationMs": 72490
+    },
+    "instrumental": {
+      "file": "152 - A ti, Jesus.mp3",
+      "durationMs": 92238
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "A ti, Jesús"
+      ],
+      "text": "A ti, Jesús",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 12000,
+      "durationMs": 12000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "A ti, Jesús, alzaré mi voz,",
+        "para adorarte, mi Salvador."
+      ],
+      "text": "A ti, Jesús, alzaré mi voz,\npara adorarte, mi Salvador.",
+      "rawTimestamp": "00:12:00",
+      "startMs": 12000,
+      "endMs": 39000,
+      "durationMs": 27000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Acepta hoy, mi Rey y Señor,",
+        "el humilde don de mi amor",
+        "en oración."
+      ],
+      "text": "Acepta hoy, mi Rey y Señor,\nel humilde don de mi amor\nen oración.",
+      "rawTimestamp": "00:39:00",
+      "startMs": 39000,
+      "endMs": 72490,
+      "durationMs": 33490
+    }
+  ]
+}

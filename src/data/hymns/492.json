@@ -1,0 +1,175 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 492,
+  "paddedNumber": "492",
+  "title": "¡Trabajad! ¡Trabajad!",
+  "bibleReference": "Hageo 2:4",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "492 - Trabajad Trabajad.mp3",
+      "durationMs": 177450
+    },
+    "instrumental": {
+      "file": "492 - Trabajad Trabajad.mp3",
+      "durationMs": 177032
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¡Trabajad! ¡Trabajad!"
+      ],
+      "text": "¡Trabajad! ¡Trabajad!",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 22000,
+      "durationMs": 22000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "iTrabajad! iTrabajad! Somos",
+        "siervos de Dios;",
+        "seguiremos la senda que Cristo",
+        "trazó."
+      ],
+      "text": "iTrabajad! iTrabajad! Somos\nsiervos de Dios;\nseguiremos la senda que Cristo\ntrazó.",
+      "rawTimestamp": "00:22:00",
+      "startMs": 22000,
+      "endMs": 35000,
+      "durationMs": 13000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Recibiendo el poder que su Espíritu",
+        "da,",
+        "el deber que nos toca cumplido",
+        "será."
+      ],
+      "text": "Recibiendo el poder que su Espíritu\nda,\nel deber que nos toca cumplido\nserá.",
+      "rawTimestamp": "00:35:00",
+      "startMs": 35000,
+      "endMs": 48000,
+      "durationMs": 13000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "iTrabajad! iTrabajad!",
+        "i Esperad y velad!",
+        "Siempre orad y confiad!,",
+        "que Cristo pronto volverá."
+      ],
+      "text": "iTrabajad! iTrabajad!\ni Esperad y velad!\nSiempre orad y confiad!,\nque Cristo pronto volverá.",
+      "rawTimestamp": "00:48:00",
+      "startMs": 48000,
+      "endMs": 72000,
+      "durationMs": 24000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "iTrabajad! iTrabajad! Hay que dar",
+        "de comer",
+        "al que pan de la vida quisiere tener."
+      ],
+      "text": "iTrabajad! iTrabajad! Hay que dar\nde comer\nal que pan de la vida quisiere tener.",
+      "rawTimestamp": "01:12:00",
+      "startMs": 72000,
+      "endMs": 85000,
+      "durationMs": 13000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Hay enfermos que irán a los pies",
+        "del Señor",
+        "al saber que por gracia los sana su",
+        "amor."
+      ],
+      "text": "Hay enfermos que irán a los pies\ndel Señor\nal saber que por gracia los sana su\namor.",
+      "rawTimestamp": "01:25:00",
+      "startMs": 85000,
+      "endMs": 98000,
+      "durationMs": 13000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "iTrabajad! iTrabajad!",
+        "i Esperad y velad!",
+        "Siempre orad y confiad!,",
+        "que Cristo pronto volverá."
+      ],
+      "text": "iTrabajad! iTrabajad!\ni Esperad y velad!\nSiempre orad y confiad!,\nque Cristo pronto volverá.",
+      "rawTimestamp": "01:38:00",
+      "startMs": 98000,
+      "endMs": 123000,
+      "durationMs": 25000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "iTrabajad! iTrabajad! Fortaleza",
+        "pedid;",
+        "el reinado del mal con valor",
+        "combatid;"
+      ],
+      "text": "iTrabajad! iTrabajad! Fortaleza\npedid;\nel reinado del mal con valor\ncombatid;",
+      "rawTimestamp": "02:03:00",
+      "startMs": 123000,
+      "endMs": 135000,
+      "durationMs": 12000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "conducid sus cautivos al Libertador",
+        "y decid que por gracia redime su",
+        "amor."
+      ],
+      "text": "conducid sus cautivos al Libertador\ny decid que por gracia redime su\namor.",
+      "rawTimestamp": "02:15:00",
+      "startMs": 135000,
+      "endMs": 149000,
+      "durationMs": 14000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "iTrabajad! iTrabajad!",
+        "i Esperad y velad!",
+        "Siempre orad y confiad!,",
+        "que Cristo pronto volverá."
+      ],
+      "text": "iTrabajad! iTrabajad!\ni Esperad y velad!\nSiempre orad y confiad!,\nque Cristo pronto volverá.",
+      "rawTimestamp": "02:29:00",
+      "startMs": 149000,
+      "endMs": 177450,
+      "durationMs": 28450
+    }
+  ]
+}

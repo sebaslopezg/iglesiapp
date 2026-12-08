@@ -1,0 +1,101 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 113,
+  "paddedNumber": "113",
+  "title": "Amor que no me dejaáas",
+  "bibleReference": "Jeremías 31:3",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "113 - Amor que no me dejaras.mp3",
+      "durationMs": 145580
+    },
+    "instrumental": {
+      "file": "113 - Amor que no me dejaras.mp3",
+      "durationMs": 144744
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Amor que no me dejaáas"
+      ],
+      "text": "Amor que no me dejaáas",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 11000,
+      "durationMs": 11000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Amor que no me dejarás,",
+        "descansa mi alma siempre en ti;",
+        "es tuya y tú la guardarás,",
+        "y en tu regazo acogedor",
+        "la paz encontrará."
+      ],
+      "text": "Amor que no me dejarás,\ndescansa mi alma siempre en ti;\nes tuya y tú la guardarás,\ny en tu regazo acogedor\nla paz encontrará.",
+      "rawTimestamp": "00:11:00",
+      "startMs": 11000,
+      "endMs": 42000,
+      "durationMs": 31000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "iOh Luz que en mi sendero vas!,",
+        "mi antorcha débil rindo a ti;",
+        "su luz apaga el corazón,",
+        "seguro de encontrar en ti",
+        "más bello resplandor."
+      ],
+      "text": "iOh Luz que en mi sendero vas!,\nmi antorcha débil rindo a ti;\nsu luz apaga el corazón,\nseguro de encontrar en ti\nmás bello resplandor.",
+      "rawTimestamp": "00:42:00",
+      "startMs": 42000,
+      "endMs": 75000,
+      "durationMs": 33000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "iOh tú el Gozo!, que pormí",
+        "sufriste aquí mortal dolor;",
+        "tras la tormenta el arco vi,",
+        "y la mañana, yo lo sé,",
+        "sin lágrimas será."
+      ],
+      "text": "iOh tú el Gozo!, que pormí\nsufriste aquí mortal dolor;\ntras la tormenta el arco vi,\ny la mañana, yo lo sé,\nsin lágrimas será.",
+      "rawTimestamp": "01:15:00",
+      "startMs": 75000,
+      "endMs": 106000,
+      "durationMs": 31000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "iOh Cruz que miro sin cesar!,",
+        "mi orgullo, gloria y vanidad,",
+        "al polvo dejo por hallar",
+        "la vida que en su sangre dio",
+        "Jesús, mi Salvador."
+      ],
+      "text": "iOh Cruz que miro sin cesar!,\nmi orgullo, gloria y vanidad,\nal polvo dejo por hallar\nla vida que en su sangre dio\nJesús, mi Salvador.",
+      "rawTimestamp": "01:46:00",
+      "startMs": 106000,
+      "endMs": 145580,
+      "durationMs": 39580
+    }
+  ]
+}

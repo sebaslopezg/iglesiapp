@@ -1,0 +1,128 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 52,
+  "paddedNumber": "052",
+  "title": "Señor Jesús, el día ya se fue",
+  "bibleReference": "Lucas 24:29",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "052 - Senor Jesus, el dia ya se fue.mp3",
+      "durationMs": 174680
+    },
+    "instrumental": {
+      "file": "052 - Senor Jesus, el dia ya se fue.mp3",
+      "durationMs": 174524
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Señor Jesús, el día ya se fue"
+      ],
+      "text": "Señor Jesús, el día ya se fue",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Señor Jesús, el día ya se fue;",
+        "la noche cierra, oh, conmigo sé;",
+        "al desvalido, portu compasión",
+        "dale tu amparo y consolación."
+      ],
+      "text": "Señor Jesús, el día ya se fue;\nla noche cierra, oh, conmigo sé;\nal desvalido, portu compasión\ndale tu amparo y consolación.",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 49000,
+      "durationMs": 40000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Veloz el día nuestro huyendo va,",
+        "su gloria, sus ensueños pasan ya;",
+        "mudanza y muerte veo en redor;",
+        "no mudas tú: conmigo sé, Señor."
+      ],
+      "text": "Veloz el día nuestro huyendo va,\nsu gloria, sus ensueños pasan ya;\nmudanza y muerte veo en redor;\nno mudas tú: conmigo sé, Señor.",
+      "rawTimestamp": "00:49:00",
+      "startMs": 49000,
+      "endMs": 89000,
+      "durationMs": 40000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Tu gracia en todo el día he",
+        "menester.",
+        "¿Quién otro puede al tentador",
+        "vencer?"
+      ],
+      "text": "Tu gracia en todo el día he\nmenester.\n¿Quién otro puede al tentador\nvencer?",
+      "rawTimestamp": "01:29:00",
+      "startMs": 89000,
+      "endMs": 109000,
+      "durationMs": 20000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "¿Qué otro amante guía",
+        "encontraré?",
+        "En sombra o sol, Señor,",
+        "conmigo sé."
+      ],
+      "text": "¿Qué otro amante guía\nencontraré?\nEn sombra o sol, Señor,\nconmigo sé.",
+      "rawTimestamp": "01:49:00",
+      "startMs": 109000,
+      "endMs": 129000,
+      "durationMs": 20000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Que vea al fin en mi postrer",
+        "visión",
+        "de luz la senda que me lleve a",
+        "Sion,"
+      ],
+      "text": "Que vea al fin en mi postrer\nvisión\nde luz la senda que me lleve a\nSion,",
+      "rawTimestamp": "02:09:00",
+      "startMs": 129000,
+      "endMs": 149000,
+      "durationMs": 20000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "do alegre cantaré al triunfar la fe:",
+        "\"Jesús conmigo en vida y muerte",
+        "fue\"."
+      ],
+      "text": "do alegre cantaré al triunfar la fe:\n\"Jesús conmigo en vida y muerte\nfue\".",
+      "rawTimestamp": "02:29:00",
+      "startMs": 149000,
+      "endMs": 174680,
+      "durationMs": 25680
+    }
+  ]
+}

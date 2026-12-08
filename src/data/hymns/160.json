@@ -1,0 +1,228 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 160,
+  "paddedNumber": "160",
+  "title": "Viene otra vez nuestro Salvador",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "160 - Viene otra vez nuestro Salvador.mp3",
+      "durationMs": 241005
+    },
+    "instrumental": {
+      "file": "160 - Viene otra vez nuestro Salvador.mp3",
+      "durationMs": 241627
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Viene otra vez nuestro Salvador"
+      ],
+      "text": "Viene otra vez nuestro Salvador",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 16000,
+      "durationMs": 16000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Viene otra vez nuestro",
+        "Salvador,",
+        "iOh, si ya fuera hoy!,",
+        "para reinar con poder y",
+        "amor,"
+      ],
+      "text": "Viene otra vez nuestro\nSalvador,\niOh, si ya fuera hoy!,\npara reinar con poder y\namor,",
+      "rawTimestamp": "00:16:00",
+      "startMs": 16000,
+      "endMs": 31000,
+      "durationMs": 15000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "iOh, si ya fuera hoy!",
+        "Su fiel iglesia ataviada está",
+        "con vestiduras de esplendor,",
+        "y en busca del Esposo va.",
+        "iOh, si ya fuera hoy!"
+      ],
+      "text": "iOh, si ya fuera hoy!\nSu fiel iglesia ataviada está\ncon vestiduras de esplendor,\ny en busca del Esposo va.\niOh, si ya fuera hoy!",
+      "rawTimestamp": "00:31:00",
+      "startMs": 31000,
+      "endMs": 53000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iGloria!, igloria!",
+        "Gozo sin fin traerá.",
+        "iGloria!, igloria!",
+        "al coronarle Rey."
+      ],
+      "text": "iGloria!, igloria!\nGozo sin fin traerá.\niGloria!, igloria!\nal coronarle Rey.",
+      "rawTimestamp": "00:53:00",
+      "startMs": 53000,
+      "endMs": 71000,
+      "durationMs": 18000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "iGloria!, igloria!",
+        "La senda preparad.",
+        "iGloria!, igloria!",
+        "Cristo viene otra vez."
+      ],
+      "text": "iGloria!, igloria!\nLa senda preparad.\niGloria!, igloria!\nCristo viene otra vez.",
+      "rawTimestamp": "01:11:00",
+      "startMs": 71000,
+      "endMs": 90000,
+      "durationMs": 19000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Acabará el poder de Satán,",
+        "iOh, si ya fuera hoy!",
+        "Negras tristezas no se verán,",
+        "iOh, si ya fuera hoy!"
+      ],
+      "text": "Acabará el poder de Satán,\niOh, si ya fuera hoy!\nNegras tristezas no se verán,\niOh, si ya fuera hoy!",
+      "rawTimestamp": "01:30:00",
+      "startMs": 90000,
+      "endMs": 108000,
+      "durationMs": 18000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Todos los justos con Cristo irán,",
+        "a las mansiones de su Señor.",
+        "¿Cuándo estas glorias",
+        "llegarán?",
+        "iOh, si ya fuera hoy!"
+      ],
+      "text": "Todos los justos con Cristo irán,\na las mansiones de su Señor.\n¿Cuándo estas glorias\nllegarán?\niOh, si ya fuera hoy!",
+      "rawTimestamp": "01:48:00",
+      "startMs": 108000,
+      "endMs": 126000,
+      "durationMs": 18000
+    },
+    {
+      "index": 8,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iGloria!, igloria!",
+        "Gozo sin fin traerá.",
+        "iGloria!, igloria!",
+        "al coronarle Rey."
+      ],
+      "text": "iGloria!, igloria!\nGozo sin fin traerá.\niGloria!, igloria!\nal coronarle Rey.",
+      "rawTimestamp": "02:06:00",
+      "startMs": 126000,
+      "endMs": 144000,
+      "durationMs": 18000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "iGloria!, igloria!",
+        "La senda preparad.",
+        "iGloria!, igloria!",
+        "Cristo viene otra vez."
+      ],
+      "text": "iGloria!, igloria!\nLa senda preparad.\niGloria!, igloria!\nCristo viene otra vez.",
+      "rawTimestamp": "02:24:00",
+      "startMs": 144000,
+      "endMs": 162000,
+      "durationMs": 18000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Fieles a él nos debiera hallar",
+        "si regresara hoy;",
+        "todos velando con gozo y paz",
+        "si regresara hoy."
+      ],
+      "text": "Fieles a él nos debiera hallar\nsi regresara hoy;\ntodos velando con gozo y paz\nsi regresara hoy.",
+      "rawTimestamp": "02:42:00",
+      "startMs": 162000,
+      "endMs": 181000,
+      "durationMs": 19000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Multiplicadas señales hay;",
+        "en el oriente se ve el albor,",
+        "ya más cercano el tiempo está.",
+        "iOh, si ya fuera hoy!"
+      ],
+      "text": "Multiplicadas señales hay;\nen el oriente se ve el albor,\nya más cercano el tiempo está.\niOh, si ya fuera hoy!",
+      "rawTimestamp": "03:01:00",
+      "startMs": 181000,
+      "endMs": 199000,
+      "durationMs": 18000
+    },
+    {
+      "index": 12,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iGloria!, igloria!",
+        "Gozo sin fin traerá.",
+        "iGloria!, igloria!",
+        "al coronarle Rey."
+      ],
+      "text": "iGloria!, igloria!\nGozo sin fin traerá.\niGloria!, igloria!\nal coronarle Rey.",
+      "rawTimestamp": "03:19:00",
+      "startMs": 199000,
+      "endMs": 217000,
+      "durationMs": 18000
+    },
+    {
+      "index": 13,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "iGloria!, igloria!",
+        "La senda preparad.",
+        "iGloria!, igloria!",
+        "Cristo viene otra vez."
+      ],
+      "text": "iGloria!, igloria!\nLa senda preparad.\niGloria!, igloria!\nCristo viene otra vez.",
+      "rawTimestamp": "03:37:00",
+      "startMs": 217000,
+      "endMs": 241005,
+      "durationMs": 24005
+    }
+  ]
+}

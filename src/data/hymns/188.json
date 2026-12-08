@@ -1,0 +1,192 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 188,
+  "paddedNumber": "188",
+  "title": "Gran alegría",
+  "bibleReference": "Isaías 35:10",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "188 - Gran alegria.mp3",
+      "durationMs": 158406
+    },
+    "instrumental": {
+      "file": "188 - Gran alegria.mp3",
+      "durationMs": 158459
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Gran alegría"
+      ],
+      "text": "Gran alegría",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Gran alegría inundó mi corazón",
+        "cuando escuché que Cristo",
+        "pronto volverá."
+      ],
+      "text": "Gran alegría inundó mi corazón\ncuando escuché que Cristo\npronto volverá.",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 20000,
+      "durationMs": 11000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Gran alegría y emoción llenó mi",
+        "ser",
+        "por lo que Cristo hizo y hará por",
+        "mí."
+      ],
+      "text": "Gran alegría y emoción llenó mi\nser\npor lo que Cristo hizo y hará por\nmí.",
+      "rawTimestamp": "00:20:00",
+      "startMs": 20000,
+      "endMs": 30000,
+      "durationMs": 10000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Doquiera yo puedo ver dolor,",
+        "personas que sufren sin amor,",
+        "muriendo de hambre o",
+        "enfermedad,"
+      ],
+      "text": "Doquiera yo puedo ver dolor,\npersonas que sufren sin amor,\nmuriendo de hambre o\nenfermedad,",
+      "rawTimestamp": "00:30:00",
+      "startMs": 30000,
+      "endMs": 46000,
+      "durationMs": 16000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "luchando apenas por vivir.",
+        "Hay muchos que quieren resolver",
+        "los males del mundo sin saber",
+        "que solo en Cristo existe el poder",
+        "que puede cambiar la realidad."
+      ],
+      "text": "luchando apenas por vivir.\nHay muchos que quieren resolver\nlos males del mundo sin saber\nque solo en Cristo existe el poder\nque puede cambiar la realidad.",
+      "rawTimestamp": "00:46:00",
+      "startMs": 46000,
+      "endMs": 70000,
+      "durationMs": 24000
+    },
+    {
+      "index": 6,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Gran alegría inundó mi corazón",
+        "cuando escuché que Cristo",
+        "pronto volverá."
+      ],
+      "text": "Gran alegría inundó mi corazón\ncuando escuché que Cristo\npronto volverá.",
+      "rawTimestamp": "01:10:00",
+      "startMs": 70000,
+      "endMs": 81000,
+      "durationMs": 11000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Gran alegría y emoción llenó mi",
+        "ser",
+        "por lo que Cristo hizo y hará por",
+        "mí."
+      ],
+      "text": "Gran alegría y emoción llenó mi\nser\npor lo que Cristo hizo y hará por\nmí.",
+      "rawTimestamp": "01:21:00",
+      "startMs": 81000,
+      "endMs": 91000,
+      "durationMs": 10000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "En breve habrá de terminar",
+        "el mundo y toda vanidad;",
+        "el mal y el pecado pronto",
+        "acabarán;",
+        "Jesús volverá y reinará."
+      ],
+      "text": "En breve habrá de terminar\nel mundo y toda vanidad;\nel mal y el pecado pronto\nacabarán;\nJesús volverá y reinará.",
+      "rawTimestamp": "01:31:00",
+      "startMs": 91000,
+      "endMs": 111000,
+      "durationMs": 20000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Un cielo hermoso puedo ver,",
+        "mirando por medio de la fe.",
+        "El brillo del mundo se apagará;",
+        "la luz de Jesús me alumbrará."
+      ],
+      "text": "Un cielo hermoso puedo ver,\nmirando por medio de la fe.\nEl brillo del mundo se apagará;\nla luz de Jesús me alumbrará.",
+      "rawTimestamp": "01:51:00",
+      "startMs": 111000,
+      "endMs": 131000,
+      "durationMs": 20000
+    },
+    {
+      "index": 10,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Gran alegría inundó mi corazón",
+        "cuando escuché que Cristo",
+        "pronto volverá."
+      ],
+      "text": "Gran alegría inundó mi corazón\ncuando escuché que Cristo\npronto volverá.",
+      "rawTimestamp": "02:11:00",
+      "startMs": 131000,
+      "endMs": 141000,
+      "durationMs": 10000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Gran alegría y emoción llenó mi",
+        "ser",
+        "por lo que Cristo hizo y hará por",
+        "mí."
+      ],
+      "text": "Gran alegría y emoción llenó mi\nser\npor lo que Cristo hizo y hará por\nmí.",
+      "rawTimestamp": "02:21:00",
+      "startMs": 141000,
+      "endMs": 158406,
+      "durationMs": 17406
+    }
+  ]
+}

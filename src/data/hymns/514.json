@@ -1,0 +1,164 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 514,
+  "paddedNumber": "514",
+  "title": "¡Despertad, despertad, oh cristianos!",
+  "bibleReference": "Efesios 6:13-18",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "514 - Despertad, despertad, oh cristianos.mp3",
+      "durationMs": 190458
+    },
+    "instrumental": {
+      "file": "514 - Despertad, despertad, oh cristianos.mp3",
+      "durationMs": 190877
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¡Despertad, despertad, oh cristianos!"
+      ],
+      "text": "¡Despertad, despertad, oh cristianos!",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "¡Despertad, despertad, oh cristianos!",
+        "Vuestro sueño funesto dejad;",
+        "que el cruel enemigo os acecha,",
+        "y cautivos os quiere llevar."
+      ],
+      "text": "¡Despertad, despertad, oh cristianos!\nVuestro sueño funesto dejad;\nque el cruel enemigo os acecha,\ny cautivos os quiere llevar.",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 31000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "iDespertad!, las tinieblas pasaron;",
+        "de la noche no sois hijos ya,",
+        "mas lo sois de la luzy del día,",
+        "y tenéis el deber de luchar."
+      ],
+      "text": "iDespertad!, las tinieblas pasaron;\nde la noche no sois hijos ya,\nmas lo sois de la luzy del día,\ny tenéis el deber de luchar.",
+      "rawTimestamp": "00:31:00",
+      "startMs": 31000,
+      "endMs": 53000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Despertad, preparad vuestras",
+        "armas,",
+        "vuestros lomos ceñid de verdad,",
+        "y calzad vuestros pies, aprestados",
+        "con el grato evangelio de paz."
+      ],
+      "text": "Despertad, preparad vuestras\narmas,\nvuestros lomos ceñid de verdad,\ny calzad vuestros pies, aprestados\ncon el grato evangelio de paz.",
+      "rawTimestamp": "00:53:00",
+      "startMs": 53000,
+      "endMs": 75000,
+      "durationMs": 22000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Basta ya de profundas tinieblas,",
+        "basta ya de pereza mortal;",
+        "irevestid, revestid vuestro pecho",
+        "con (a cota de fe y caridad!"
+      ],
+      "text": "Basta ya de profundas tinieblas,\nbasta ya de pereza mortal;\nirevestid, revestid vuestro pecho\ncon (a cota de fe y caridad!",
+      "rawTimestamp": "01:15:00",
+      "startMs": 75000,
+      "endMs": 97000,
+      "durationMs": 22000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "La gloriosa armadura de Cristo",
+        "acudid con valor a tomar,",
+        "confiando en que el dardo",
+        "enemigo",
+        "impotente se ha de quebrar."
+      ],
+      "text": "La gloriosa armadura de Cristo\nacudid con valor a tomar,\nconfiando en que el dardo\nenemigo\nimpotente se ha de quebrar.",
+      "rawTimestamp": "01:37:00",
+      "startMs": 97000,
+      "endMs": 119000,
+      "durationMs": 22000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "iOh cristianos, antorchas del",
+        "mundo!,",
+        "de esperanza el yelmo tomad,",
+        "levantad de la fe el escudo,",
+        "y sin miedo corred a luchar.'"
+      ],
+      "text": "iOh cristianos, antorchas del\nmundo!,\nde esperanza el yelmo tomad,\nlevantad de la fe el escudo,\ny sin miedo corred a luchar.'",
+      "rawTimestamp": "01:59:00",
+      "startMs": 119000,
+      "endMs": 141000,
+      "durationMs": 22000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "No temáis, pues de Dios revestidos,",
+        "¿qué enemigo venceros podrá,",
+        "si tomáis por espada la Biblia,",
+        "la Palabra del Dios de verdad?"
+      ],
+      "text": "No temáis, pues de Dios revestidos,\n¿qué enemigo venceros podrá,\nsi tomáis por espada la Biblia,\nla Palabra del Dios de verdad?",
+      "rawTimestamp": "02:21:00",
+      "startMs": 141000,
+      "endMs": 164000,
+      "durationMs": 23000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 15",
+      "lines": [
+        "En la cruz hallaréis la bandera,",
+        "en Jesús hallaréis Capitán;",
+        "en el cielo obtendréis la corona:",
+        "iA luchar! iA luchar! iA luchar!"
+      ],
+      "text": "En la cruz hallaréis la bandera,\nen Jesús hallaréis Capitán;\nen el cielo obtendréis la corona:\niA luchar! iA luchar! iA luchar!",
+      "rawTimestamp": "02:44:00",
+      "startMs": 164000,
+      "endMs": 190458,
+      "durationMs": 26458
+    }
+  ]
+}

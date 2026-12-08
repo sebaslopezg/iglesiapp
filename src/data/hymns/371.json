@@ -1,0 +1,124 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 371,
+  "paddedNumber": "371",
+  "title": "Jesús te ama",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "371 - Jesus te ama.mp3",
+      "durationMs": 126067
+    },
+    "instrumental": {
+      "file": "371 - Jesus te ama.mp3",
+      "durationMs": 125962
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Jesús te ama"
+      ],
+      "text": "Jesús te ama",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 11000,
+      "durationMs": 11000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Gracias te doy por darme",
+        "esperanza",
+        "que muy pronto volverás."
+      ],
+      "text": "Gracias te doy por darme\nesperanza\nque muy pronto volverás.",
+      "rawTimestamp": "00:11:00",
+      "startMs": 11000,
+      "endMs": 25000,
+      "durationMs": 14000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Gracias te doy por tu sacrificio",
+        "que me dio la salvación."
+      ],
+      "text": "Gracias te doy por tu sacrificio\nque me dio la salvación.",
+      "rawTimestamp": "00:25:00",
+      "startMs": 25000,
+      "endMs": 38000,
+      "durationMs": 13000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Jesús te ama, Jesús en la cruz",
+        "lo demostró.",
+        "Jesús hoy te invita: Dame",
+        "tu corazón."
+      ],
+      "text": "Jesús te ama, Jesús en la cruz\nlo demostró.\nJesús hoy te invita: Dame\ntu corazón.",
+      "rawTimestamp": "00:38:00",
+      "startMs": 38000,
+      "endMs": 65000,
+      "durationMs": 27000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Gracias te doy por darte",
+        "alabanza",
+        "y feliz poder cantar"
+      ],
+      "text": "Gracias te doy por darte\nalabanza\ny feliz poder cantar",
+      "rawTimestamp": "01:05:00",
+      "startMs": 65000,
+      "endMs": 79000,
+      "durationMs": 14000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Gracias te doy por la",
+        "vida eterna",
+        "que en breve he de gozar."
+      ],
+      "text": "Gracias te doy por la\nvida eterna\nque en breve he de gozar.",
+      "rawTimestamp": "01:19:00",
+      "startMs": 79000,
+      "endMs": 92000,
+      "durationMs": 13000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Jesús te ama, Jesús en la cruz",
+        "lo demostró.",
+        "Jesús hoy te invita: Dame",
+        "tu corazón."
+      ],
+      "text": "Jesús te ama, Jesús en la cruz\nlo demostró.\nJesús hoy te invita: Dame\ntu corazón.",
+      "rawTimestamp": "01:32:00",
+      "startMs": 92000,
+      "endMs": 126067,
+      "durationMs": 34067
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 513,
+  "paddedNumber": "513",
+  "title": "Honra al hombre de valor",
+  "bibleReference": "Daniel 1:8, 9",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "513 - Honra al hombre de valor.mp3",
+      "durationMs": 108591
+    },
+    "instrumental": {
+      "file": "513 - Honra al hombre de valor.mp3",
+      "durationMs": 108173
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Honra al hombre de valor"
+      ],
+      "text": "Honra al hombre de valor",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 24000,
+      "durationMs": 24000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 11",
+      "lines": [
+        "Honra al hombre de valor,",
+        "pronto a obedecer",
+        "el mandato del Señor,",
+        "tal cual lo fue Daniel."
+      ],
+      "text": "Honra al hombre de valor,\npronto a obedecer\nel mandato del Señor,\ntal cual lo fue Daniel.",
+      "rawTimestamp": "00:24:00",
+      "startMs": 24000,
+      "endMs": 38000,
+      "durationMs": 14000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 12",
+      "lines": [
+        "A Daniel imita;",
+        "dalo a conocer;",
+        "muéstrate resuelto y firme,",
+        "aunque solo estés."
+      ],
+      "text": "A Daniel imita;\ndalo a conocer;\nmuéstrate resuelto y firme,\naunque solo estés.",
+      "rawTimestamp": "00:38:00",
+      "startMs": 38000,
+      "endMs": 51000,
+      "durationMs": 13000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "Muchos yacen sin valor,",
+        "que pudieran ser",
+        "nobles héroes del Señor,",
+        "tal cual lo fue Daniel."
+      ],
+      "text": "Muchos yacen sin valor,\nque pudieran ser\nnobles héroes del Señor,\ntal cual lo fue Daniel.",
+      "rawTimestamp": "00:51:00",
+      "startMs": 51000,
+      "endMs": 64000,
+      "durationMs": 13000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "A Daniel imita;",
+        "dalo a conocer;",
+        "muéstrate resuelto y firme,",
+        "aunque solo estés."
+      ],
+      "text": "A Daniel imita;\ndalo a conocer;\nmuéstrate resuelto y firme,\naunque solo estés.",
+      "rawTimestamp": "01:04:00",
+      "startMs": 64000,
+      "endMs": 77000,
+      "durationMs": 13000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "Lucha en nombre del Señor",
+        "sin desfallecer.",
+        "Sé en la lucha vencedor,",
+        "tal cual lo fue Daniel."
+      ],
+      "text": "Lucha en nombre del Señor\nsin desfallecer.\nSé en la lucha vencedor,\ntal cual lo fue Daniel.",
+      "rawTimestamp": "01:17:00",
+      "startMs": 77000,
+      "endMs": 91000,
+      "durationMs": 14000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "A Daniel imita;",
+        "dalo a conocer;",
+        "muéstrate resuelto y firme,",
+        "aunque solo estés."
+      ],
+      "text": "A Daniel imita;\ndalo a conocer;\nmuéstrate resuelto y firme,\naunque solo estés.",
+      "rawTimestamp": "01:31:00",
+      "startMs": 91000,
+      "endMs": 108591,
+      "durationMs": 17591
+    }
+  ]
+}

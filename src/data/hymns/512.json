@@ -1,0 +1,171 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 512,
+  "paddedNumber": "512",
+  "title": "Nunca estéis desanimados",
+  "bibleReference": "Santiago 1:2, 3",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "512 - Nunca esteis desanimados.mp3",
+      "durationMs": 188421
+    },
+    "instrumental": {
+      "file": "512 - Nunca esteis desanimados.mp3",
+      "durationMs": 188369
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Nunca estéis desanimados"
+      ],
+      "text": "Nunca estéis desanimados",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 17000,
+      "durationMs": 17000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Nunca estéis desanimados:",
+        "gracia divina obtendréis;",
+        "Cristo os sostiene en la lucha,",
+        "y en su poder triunfaréis."
+      ],
+      "text": "Nunca estéis desanimados:\ngracia divina obtendréis;\nCristo os sostiene en la lucha,\ny en su poder triunfaréis.",
+      "rawTimestamp": "00:17:00",
+      "startMs": 17000,
+      "endMs": 36000,
+      "durationMs": 19000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Nunca os rindáis, nunca os rindáis,",
+        "nunca os rindáis en las pruebas;",
+        "Cristo las desterrará;"
+      ],
+      "text": "Nunca os rindáis, nunca os rindáis,\nnunca os rindáis en las pruebas;\nCristo las desterrará;",
+      "rawTimestamp": "00:36:00",
+      "startMs": 36000,
+      "endMs": 54000,
+      "durationMs": 18000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "fiad en Jesús, fiad en Jesús;",
+        "cuanto más duras las luchas,",
+        "tanto más gracia os dará."
+      ],
+      "text": "fiad en Jesús, fiad en Jesús;\ncuanto más duras las luchas,\ntanto más gracia os dará.",
+      "rawTimestamp": "00:54:00",
+      "startMs": 54000,
+      "endMs": 72000,
+      "durationMs": 18000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Si os oprimen las cargas,",
+        "si es sombrío el vivir,",
+        "ved hacia el lado risueño,",
+        "vuestro camino al seguir."
+      ],
+      "text": "Si os oprimen las cargas,\nsi es sombrío el vivir,\nved hacia el lado risueño,\nvuestro camino al seguir.",
+      "rawTimestamp": "01:12:00",
+      "startMs": 72000,
+      "endMs": 91000,
+      "durationMs": 19000
+    },
+    {
+      "index": 6,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Nunca os rindáis, nunca os rindáis,",
+        "nunca os rindáis en las pruebas;",
+        "Cristo las desterrará;"
+      ],
+      "text": "Nunca os rindáis, nunca os rindáis,\nnunca os rindáis en las pruebas;\nCristo las desterrará;",
+      "rawTimestamp": "01:31:00",
+      "startMs": 91000,
+      "endMs": 109000,
+      "durationMs": 18000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "fiad en Jesús, fiad en Jesús;",
+        "cuanto más duras las luchas,",
+        "tanto más gracia os dará."
+      ],
+      "text": "fiad en Jesús, fiad en Jesús;\ncuanto más duras las luchas,\ntanto más gracia os dará.",
+      "rawTimestamp": "01:49:00",
+      "startMs": 109000,
+      "endMs": 127000,
+      "durationMs": 18000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "Nunca estéis desanimados:",
+        "su brazo os sostendrá;",
+        "siempre confiad en su gracia;",
+        "vuestro luchar premiará."
+      ],
+      "text": "Nunca estéis desanimados:\nsu brazo os sostendrá;\nsiempre confiad en su gracia;\nvuestro luchar premiará.",
+      "rawTimestamp": "02:07:00",
+      "startMs": 127000,
+      "endMs": 146000,
+      "durationMs": 19000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Nunca os rindáis, nunca os rindáis,",
+        "nunca os rindáis en las pruebas;",
+        "Cristo las desterrará;"
+      ],
+      "text": "Nunca os rindáis, nunca os rindáis,\nnunca os rindáis en las pruebas;\nCristo las desterrará;",
+      "rawTimestamp": "02:26:00",
+      "startMs": 146000,
+      "endMs": 164000,
+      "durationMs": 18000
+    },
+    {
+      "index": 10,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "fiad en Jesús, fiad en Jesús;",
+        "cuanto más duras las luchas,",
+        "tanto más gracia os dará."
+      ],
+      "text": "fiad en Jesús, fiad en Jesús;\ncuanto más duras las luchas,\ntanto más gracia os dará.",
+      "rawTimestamp": "02:44:00",
+      "startMs": 164000,
+      "endMs": 188421,
+      "durationMs": 24421
+    }
+  ]
+}

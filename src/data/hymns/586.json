@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 586,
+  "paddedNumber": "586",
+  "title": "En memoria de mí",
+  "bibleReference": "Lucas 22",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "586 - En memoria de mi.mp3",
+      "durationMs": 184555
+    },
+    "instrumental": {
+      "file": "586 - En memoria de mi.mp3",
+      "durationMs": 184712
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "En memoria de mí"
+      ],
+      "text": "En memoria de mí",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "En memoria de mí, esto haced:",
+        "hoy comed este pan, con unción.",
+        "En memoria de mí, todos bebed",
+        "la copa de comunión."
+      ],
+      "text": "En memoria de mí, esto haced:\nhoy comed este pan, con unción.\nEn memoria de mí, todos bebed\nla copa de comunión.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 48000,
+      "durationMs": 38000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "En memoria de mí, bien haced;",
+        "al enfermo sanad con amor.",
+        "En memoria de mí, doquiera vais"
+      ],
+      "text": "En memoria de mí, bien haced;\nal enfermo sanad con amor.\nEn memoria de mí, doquiera vais",
+      "rawTimestamp": "00:48:00",
+      "startMs": 48000,
+      "endMs": 76000,
+      "durationMs": 28000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "llevad consolación, paz y perdón.",
+        "Nuevo pacto hago hoy,",
+        "mi sangre y cuerpo os doy;"
+      ],
+      "text": "llevad consolación, paz y perdón.\nNuevo pacto hago hoy,\nmi sangre y cuerpo os doy;",
+      "rawTimestamp": "01:16:00",
+      "startMs": 76000,
+      "endMs": 106000,
+      "durationMs": 30000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "ofrenda preciosa de salvación",
+        "y perdón eternal.",
+        "En memoria de mí, que os améis"
+      ],
+      "text": "ofrenda preciosa de salvación\ny perdón eternal.\nEn memoria de mí, que os améis",
+      "rawTimestamp": "01:46:00",
+      "startMs": 106000,
+      "endMs": 135000,
+      "durationMs": 29000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "como yo, con amor fraternal.",
+        "En memoria de mí, amad a Dios",
+        "de corazón, amad a Dios, a Dios.",
+        "En memoria de mí."
+      ],
+      "text": "como yo, con amor fraternal.\nEn memoria de mí, amad a Dios\nde corazón, amad a Dios, a Dios.\nEn memoria de mí.",
+      "rawTimestamp": "02:15:00",
+      "startMs": 135000,
+      "endMs": 184555,
+      "durationMs": 49555
+    }
+  ]
+}

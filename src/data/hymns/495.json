@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 495,
+  "paddedNumber": "495",
+  "title": "Mi deber",
+  "bibleReference": "1 Corintios 9:16",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "495 - Mi deber.mp3",
+      "durationMs": 148715
+    },
+    "instrumental": {
+      "file": "495 - Mi deber.mp3",
+      "durationMs": 149081
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Mi deber"
+      ],
+      "text": "Mi deber",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 28000,
+      "durationMs": 28000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Amar a alguien con más intenso",
+        "amor,",
+        "y hoy guiar al que errante va;"
+      ],
+      "text": "Amar a alguien con más intenso\namor,\ny hoy guiar al que errante va;",
+      "rawTimestamp": "00:28:00",
+      "startMs": 28000,
+      "endMs": 44000,
+      "durationMs": 16000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "orar con noble pensamiento a",
+        "Dios",
+        "y un dulce sonreír,"
+      ],
+      "text": "orar con noble pensamiento a\nDios\ny un dulce sonreír,",
+      "rawTimestamp": "00:44:00",
+      "startMs": 44000,
+      "endMs": 55000,
+      "durationMs": 11000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "hasta el atardecer,",
+        "es mi deber."
+      ],
+      "text": "hasta el atardecer,\nes mi deber.",
+      "rawTimestamp": "00:55:00",
+      "startMs": 55000,
+      "endMs": 67000,
+      "durationMs": 12000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Buscar verdad cual ciego busca",
+        "luz;",
+        "hacer mejor desde el amanecer;",
+        "cuidar mi corazón para Jesús;"
+      ],
+      "text": "Buscar verdad cual ciego busca\nluz;\nhacer mejor desde el amanecer;\ncuidar mi corazón para Jesús;",
+      "rawTimestamp": "01:07:00",
+      "startMs": 67000,
+      "endMs": 89000,
+      "durationMs": 22000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "y a su divina voz,",
+        "si (lama, responder,",
+        "es mi deber."
+      ],
+      "text": "y a su divina voz,\nsi (lama, responder,\nes mi deber.",
+      "rawTimestamp": "01:29:00",
+      "startMs": 89000,
+      "endMs": 106000,
+      "durationMs": 17000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Luego, al comparecer ante él allí,",
+        "cuando acabada aquí mi obra",
+        "esté,",
+        "le rendiré homenaje a sus pies,"
+      ],
+      "text": "Luego, al comparecer ante él allí,\ncuando acabada aquí mi obra\nesté,\nle rendiré homenaje a sus pies,",
+      "rawTimestamp": "01:46:00",
+      "startMs": 106000,
+      "endMs": 128000,
+      "durationMs": 22000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "dentro de la ciudad,",
+        "donde él coronará",
+        "mi gran deber."
+      ],
+      "text": "dentro de la ciudad,\ndonde él coronará\nmi gran deber.",
+      "rawTimestamp": "02:08:00",
+      "startMs": 128000,
+      "endMs": 148715,
+      "durationMs": 20715
+    }
+  ]
+}

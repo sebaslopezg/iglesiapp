@@ -1,0 +1,133 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 331,
+  "paddedNumber": "331",
+  "title": "La mañana gloriosa",
+  "bibleReference": "Apocalipsis 21:23",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "331 - La manana gloriosa.mp3",
+      "durationMs": 109061
+    },
+    "instrumental": {
+      "file": "331 - La manana gloriosa.mp3",
+      "durationMs": 109061
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "La mañana gloriosa"
+      ],
+      "text": "La mañana gloriosa",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 12000,
+      "durationMs": 12000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Cuán gloriosa será la mañana",
+        "cuando venga Jesús el Salvador;",
+        "cuando todos, unidos como",
+        "hermanos,",
+        "bienvenida daremos al Señor."
+      ],
+      "text": "Cuán gloriosa será la mañana\ncuando venga Jesús el Salvador;\ncuando todos, unidos como\nhermanos,\nbienvenida daremos al Señor.",
+      "rawTimestamp": "00:12:00",
+      "startMs": 12000,
+      "endMs": 32000,
+      "durationMs": 20000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "No habrá necesidad de la luz",
+        "el resplandor;",
+        "ni el sol dará su luz, ni tampoco",
+        "su calor."
+      ],
+      "text": "No habrá necesidad de la luz\nel resplandor;\nni el sol dará su luz, ni tampoco\nsu calor.",
+      "rawTimestamp": "00:32:00",
+      "startMs": 32000,
+      "endMs": 43000,
+      "durationMs": 11000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Allí llanto no habrá, ni tristeza,",
+        "ni dolor;",
+        "porque entonces Jesús, el Rey",
+        "del cielo,",
+        "para siempre será el Consolador."
+      ],
+      "text": "Allí llanto no habrá, ni tristeza,\nni dolor;\nporque entonces Jesús, el Rey\ndel cielo,\npara siempre será el Consolador.",
+      "rawTimestamp": "00:43:00",
+      "startMs": 43000,
+      "endMs": 58000,
+      "durationMs": 15000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Esperamos la mañana gloriosa",
+        "para dar la bienvenida al Dios de",
+        "amor.",
+        "Donde todo será color de rosa,",
+        "en la santa presencia del Señor."
+      ],
+      "text": "Esperamos la mañana gloriosa\npara dar la bienvenida al Dios de\namor.\nDonde todo será color de rosa,\nen la santa presencia del Señor.",
+      "rawTimestamp": "00:58:00",
+      "startMs": 58000,
+      "endMs": 79000,
+      "durationMs": 21000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "No habrá necesidad de la luz",
+        "el resplandor;",
+        "ni el sol dará su luz, ni tampoco",
+        "su calor."
+      ],
+      "text": "No habrá necesidad de la luz\nel resplandor;\nni el sol dará su luz, ni tampoco\nsu calor.",
+      "rawTimestamp": "01:19:00",
+      "startMs": 79000,
+      "endMs": 89000,
+      "durationMs": 10000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Allí llanto no habrá, ni tristeza,",
+        "ni dolor;",
+        "porque entonces Jesús, el Rey",
+        "del cielo,",
+        "para siempre será el Consolador."
+      ],
+      "text": "Allí llanto no habrá, ni tristeza,\nni dolor;\nporque entonces Jesús, el Rey\ndel cielo,\npara siempre será el Consolador.",
+      "rawTimestamp": "01:29:00",
+      "startMs": 89000,
+      "endMs": 109061,
+      "durationMs": 20061
+    }
+  ]
+}

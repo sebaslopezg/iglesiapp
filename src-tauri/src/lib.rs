@@ -1,5 +1,6 @@
 mod bible_db;
 mod books;
+mod hymnal;
 mod projector;
 
 use bible_db::{CatalogEntry, RemoteLanguageGroup, VerseRow, VersionInfo};
@@ -198,6 +199,18 @@ fn read_text_file(file_path: String) -> Result<String, String> {
 pub fn run() {
     tauri::Builder::default()
         .manage(ManagedProjectorState(Mutex::new(ProjectorState::default())))
+        .setup(|app| {
+            let hymnal_state = hymnal::init_hymnal_state(app.handle());
+            app.manage(hymnal::ManagedHymnalState(Mutex::new(hymnal_state)));
+            Ok(())
+        })
+        .register_asynchronous_uri_scheme_protocol("hymnal", |ctx, request, responder| {
+            let app = ctx.app_handle().clone();
+            tauri::async_runtime::spawn_blocking(move || {
+                let response = hymnal::handle_hymnal_request(&app, request);
+                responder.respond(response);
+            });
+        })
         .plugin(tauri_plugin_opener::init())
         .plugin(tauri_plugin_dialog::init())
         .plugin(tauri_plugin_process::init())
@@ -232,7 +245,10 @@ pub fn run() {
             projector::save_projector_background_image,
             projector::save_projector_background_data_url,
             projector::load_projector_background_image,
-            projector::clear_projector_background_image
+            projector::clear_projector_background_image,
+            hymnal::get_hymnal_audio_folders,
+            hymnal::set_hymnal_audio_folder,
+            hymnal::clear_hymnal_audio_folder
         ])
         .run(tauri::generate_context!())
         .expect("error while running tauri application");

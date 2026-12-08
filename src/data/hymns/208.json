@@ -1,0 +1,153 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 208,
+  "paddedNumber": "208",
+  "title": "¡Santa Biblia!",
+  "bibleReference": "2 Timoteo 3:16",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "208 - Santa Biblia.mp3",
+      "durationMs": 136150
+    },
+    "instrumental": {
+      "file": "208 - Santa Biblia.mp3",
+      "durationMs": 135784
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¡Santa Biblia!"
+      ],
+      "text": "¡Santa Biblia!",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Santa Biblia!, para mí",
+        "eres un tesoro aquí.",
+        "Tú contienes con verdad",
+        "la divina voluntad;"
+      ],
+      "text": "Santa Biblia!, para mí\neres un tesoro aquí.\nTú contienes con verdad\nla divina voluntad;",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 30000,
+      "durationMs": 20000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "tú me dices lo que soy,",
+        "de quién vine y a quién voy."
+      ],
+      "text": "tú me dices lo que soy,\nde quién vine y a quién voy.",
+      "rawTimestamp": "00:30:00",
+      "startMs": 30000,
+      "endMs": 40000,
+      "durationMs": 10000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Tú reprendes mi dudar;",
+        "tú me exhortas sin cesar.",
+        "Eres faro que a mi pie",
+        "va guiando, por la fe,"
+      ],
+      "text": "Tú reprendes mi dudar;\ntú me exhortas sin cesar.\nEres faro que a mi pie\nva guiando, por la fe,",
+      "rawTimestamp": "00:40:00",
+      "startMs": 40000,
+      "endMs": 60000,
+      "durationMs": 20000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "a las fuentes del amor",
+        "del benigno Salvador."
+      ],
+      "text": "a las fuentes del amor\ndel benigno Salvador.",
+      "rawTimestamp": "01:00:00",
+      "startMs": 60000,
+      "endMs": 70000,
+      "durationMs": 10000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Eres la infalible voz",
+        "del Espíritu de Dios,",
+        "que vigor al alma da",
+        "cuando en aflicción está."
+      ],
+      "text": "Eres la infalible voz\ndel Espíritu de Dios,\nque vigor al alma da\ncuando en aflicción está.",
+      "rawTimestamp": "01:10:00",
+      "startMs": 70000,
+      "endMs": 90000,
+      "durationMs": 20000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Tú me enseñas a triunfar",
+        "de la muerte y el pecar."
+      ],
+      "text": "Tú me enseñas a triunfar\nde la muerte y el pecar.",
+      "rawTimestamp": "01:30:00",
+      "startMs": 90000,
+      "endMs": 101000,
+      "durationMs": 11000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Por tu santa letra sé",
+        "que con Cristo reinaré.",
+        "Yo, que tan indigno soy,",
+        "portu luz al cielo voy."
+      ],
+      "text": "Por tu santa letra sé\nque con Cristo reinaré.\nYo, que tan indigno soy,\nportu luz al cielo voy.",
+      "rawTimestamp": "01:41:00",
+      "startMs": 101000,
+      "endMs": 120000,
+      "durationMs": 19000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Santa Biblia!, para mí",
+        "eres un tesoro aquí."
+      ],
+      "text": "Santa Biblia!, para mí\neres un tesoro aquí.",
+      "rawTimestamp": "02:00:00",
+      "startMs": 120000,
+      "endMs": 136150,
+      "durationMs": 16150
+    }
+  ]
+}

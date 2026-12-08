@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 409,
+  "paddedNumber": "409",
+  "title": "Si mi debíl fe flaqueare",
+  "bibleReference": "Isaías 41:10",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "409 - Si mi debil fe flaqueare.mp3",
+      "durationMs": 187637
+    },
+    "instrumental": {
+      "file": "409 - Si mi debil fe flaqueare.mp3",
+      "durationMs": 187899
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Si mi debíl fe flaqueare"
+      ],
+      "text": "Si mi debíl fe flaqueare",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 19000,
+      "durationMs": 19000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Si mi débil fe flaqueare,",
+        "él me sostendrá.",
+        "Si el mal me amenazare,",
+        "él me sostendrá."
+      ],
+      "text": "Si mi débil fe flaqueare,\nél me sostendrá.\nSi el mal me amenazare,\nél me sostendrá.",
+      "rawTimestamp": "00:19:00",
+      "startMs": 19000,
+      "endMs": 39000,
+      "durationMs": 20000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Él me sostendrá,",
+        "él me sostendrá.",
+        "Porque me ama el Salvador,",
+        "él me sostendrá."
+      ],
+      "text": "Él me sostendrá,\nél me sostendrá.\nPorque me ama el Salvador,\nél me sostendrá.",
+      "rawTimestamp": "00:39:00",
+      "startMs": 39000,
+      "endMs": 59000,
+      "durationMs": 20000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Nunca yo podré afirmarme",
+        "con tan débil fe;",
+        "mas él puede dirigirme,",
+        "y me sostendrá."
+      ],
+      "text": "Nunca yo podré afirmarme\ncon tan débil fe;\nmas él puede dirigirme,\ny me sostendrá.",
+      "rawTimestamp": "00:59:00",
+      "startMs": 59000,
+      "endMs": 80000,
+      "durationMs": 21000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Él me sostendrá,",
+        "él me sostendrá.",
+        "Porque me ama el Salvador,",
+        "él me sostendrá."
+      ],
+      "text": "Él me sostendrá,\nél me sostendrá.\nPorque me ama el Salvador,\nél me sostendrá.",
+      "rawTimestamp": "01:20:00",
+      "startMs": 80000,
+      "endMs": 100000,
+      "durationMs": 20000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Son su gozo y complacencia",
+        "cuantos él salvó,",
+        "y al salvarme su clemencia,",
+        "él me sostendrá."
+      ],
+      "text": "Son su gozo y complacencia\ncuantos él salvó,\ny al salvarme su clemencia,\nél me sostendrá.",
+      "rawTimestamp": "01:40:00",
+      "startMs": 100000,
+      "endMs": 121000,
+      "durationMs": 21000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Él me sostendrá,",
+        "él me sostendrá.",
+        "Porque me ama el Salvador,",
+        "él me sostendrá."
+      ],
+      "text": "Él me sostendrá,\nél me sostendrá.\nPorque me ama el Salvador,\nél me sostendrá.",
+      "rawTimestamp": "02:01:00",
+      "startMs": 121000,
+      "endMs": 141000,
+      "durationMs": 20000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Él no quiso ver perdida",
+        "mi alma en la maldad;",
+        "dio su sangre por mi vida,",
+        "y él me sostendrá."
+      ],
+      "text": "Él no quiso ver perdida\nmi alma en la maldad;\ndio su sangre por mi vida,\ny él me sostendrá.",
+      "rawTimestamp": "02:21:00",
+      "startMs": 141000,
+      "endMs": 162000,
+      "durationMs": 21000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Él me sostendrá,",
+        "él me sostendrá.",
+        "Porque me ama el Salvador,",
+        "él me sostendrá."
+      ],
+      "text": "Él me sostendrá,\nél me sostendrá.\nPorque me ama el Salvador,\nél me sostendrá.",
+      "rawTimestamp": "02:42:00",
+      "startMs": 162000,
+      "endMs": 187637,
+      "durationMs": 25637
+    }
+  ]
+}

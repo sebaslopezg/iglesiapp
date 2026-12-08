@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 194,
+  "paddedNumber": "194",
+  "title": "Vive en mí",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "194 - Vive en mi.mp3",
+      "durationMs": 155507
+    },
+    "instrumental": {
+      "file": "194 - Vive en mi.mp3",
+      "durationMs": 155298
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Vive en mí"
+      ],
+      "text": "Vive en mí",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Vive, Santo Espíritu,",
+        "en este pobre ser;",
+        "que tu fuego celestial",
+        "transforme mi existir."
+      ],
+      "text": "Vive, Santo Espíritu,\nen este pobre ser;\nque tu fuego celestial\ntransforme mi existir.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 33000,
+      "durationMs": 23000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Vive en mí, vive en mí,",
+        "Santo y fiel Consolador.",
+        "Limpia del mal mi corazón;",
+        "llénalo siempre de tu amor.—"
+      ],
+      "text": "Vive en mí, vive en mí,\nSanto y fiel Consolador.\nLimpia del mal mi corazón;\nllénalo siempre de tu amor.—",
+      "rawTimestamp": "00:33:00",
+      "startMs": 33000,
+      "endMs": 57000,
+      "durationMs": 24000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Habla, Santo Espíritu,",
+        "áblame con poder;",
+        "al escuchar tu dulce voz,",
+        "consagre ati mi ser."
+      ],
+      "text": "Habla, Santo Espíritu,\náblame con poder;\nal escuchar tu dulce voz,\nconsagre ati mi ser.",
+      "rawTimestamp": "00:57:00",
+      "startMs": 57000,
+      "endMs": 79000,
+      "durationMs": 22000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Vive en mí, vive en mí,",
+        "Santo y fiel Consolador.",
+        "Limpia del mal mi corazón;",
+        "llénalo siempre de tu amor.—"
+      ],
+      "text": "Vive en mí, vive en mí,\nSanto y fiel Consolador.\nLimpia del mal mi corazón;\nllénalo siempre de tu amor.—",
+      "rawTimestamp": "01:19:00",
+      "startMs": 79000,
+      "endMs": 104000,
+      "durationMs": 25000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Santo, Santo Espíritu,",
+        "lléname de fervor,",
+        "para servirte con amor,",
+        "y sea yo vencedor."
+      ],
+      "text": "Santo, Santo Espíritu,\nlléname de fervor,\npara servirte con amor,\ny sea yo vencedor.",
+      "rawTimestamp": "01:44:00",
+      "startMs": 104000,
+      "endMs": 126000,
+      "durationMs": 22000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Vive en mí, vive en mí,",
+        "Santo y fiel Consolador.",
+        "Limpia del mal mi corazón;",
+        "llénalo siempre de tu amor.—"
+      ],
+      "text": "Vive en mí, vive en mí,\nSanto y fiel Consolador.\nLimpia del mal mi corazón;\nllénalo siempre de tu amor.—",
+      "rawTimestamp": "02:06:00",
+      "startMs": 126000,
+      "endMs": 155507,
+      "durationMs": 29507
+    }
+  ]
+}

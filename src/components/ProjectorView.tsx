@@ -1,6 +1,7 @@
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
-import { listen } from "@tauri-apps/api/event";
+import { emit, listen } from "@tauri-apps/api/event";
 import {
+  closeProjectorWindow,
   fetchProjectorState,
   ProjectorState,
   setProjectorVisibility,
@@ -8,6 +9,7 @@ import {
 
 const DEFAULT_STATE: ProjectorState = {
   verse: null,
+  hymn_slide: null,
   style: {
     background_color: "#000000",
     text_color: "#ffffff",
@@ -29,6 +31,11 @@ export function ProjectorView() {
 
   const containerRef = useRef<HTMLDivElement | null>(null);
   const textRef = useRef<HTMLDivElement | null>(null);
+  const isHymnActiveRef = useRef(false);
+
+  useEffect(() => {
+    isHymnActiveRef.current = Boolean(state.hymn_slide);
+  }, [state.hymn_slide]);
 
   useEffect(() => {
     let unlisten: (() => void) | undefined;
@@ -45,7 +52,12 @@ export function ProjectorView() {
 
     function handleKeyDown(event: KeyboardEvent) {
       if (event.key === "Escape") {
-        setProjectorVisibility(false).catch(() => {});
+        if (isHymnActiveRef.current) {
+          emit("hymnal:escape-stop").catch(() => {});
+          closeProjectorWindow().catch(() => {});
+        } else {
+          setProjectorVisibility(false).catch(() => {});
+        }
       }
     }
     window.addEventListener("keydown", handleKeyDown);
@@ -70,14 +82,25 @@ export function ProjectorView() {
   useLayoutEffect(() => {
     const container = containerRef.current;
     const textEl = textRef.current;
-    if (!container || !textEl || !state.verse || state.is_blanked) return;
+    if (
+      !container ||
+      !textEl ||
+      state.is_blanked ||
+      (!state.verse && !state.hymn_slide)
+    ) {
+      return;
+    }
 
     const maxHeight = container.clientHeight;
     const maxWidth = container.clientWidth;
     if (maxHeight <= 0 || maxWidth <= 0) return;
 
     let low = 20;
-    let high = 180;
+    let high = state.hymn_slide
+      ? state.hymn_slide.kind === "cover"
+        ? 140
+        : 120
+      : 180;
     let best = low;
 
     while (low <= high) {
@@ -97,11 +120,28 @@ export function ProjectorView() {
 
     textEl.style.fontSize = `${best}px`;
     setFittedFontSize(best);
-  }, [state.verse, state.style.font_family, state.is_blanked, resizeTick]);
+  }, [
+    state.verse,
+    state.hymn_slide,
+    state.style.font_family,
+    state.is_blanked,
+    resizeTick,
+  ]);
 
-  const showVerse = Boolean(state.verse && !state.is_blanked);
+  const hymnSlide = state.hymn_slide ?? null;
+  const showHymn = Boolean(hymnSlide && !state.is_blanked);
+  const showVerse = Boolean(!hymnSlide && state.verse && !state.is_blanked);
   const hasBgImage = Boolean(state.style.background_image);
   const imageFilter = `blur(${state.style.bg_blur}px) brightness(${state.style.bg_brightness}%) contrast(${state.style.bg_contrast}%) saturate(${state.style.bg_saturate}%)`;
+  const textShadow = hasBgImage ? "0 3px 18px rgba(0, 0, 0, 0.55)" : "none";
+
+  const hymnLyricLines = hymnSlide
+    ? hymnSlide.lines.length > 0
+      ? hymnSlide.lines
+      : hymnSlide.text.trim().length > 0
+        ? hymnSlide.text.split("\n")
+        : []
+    : [];
 
   return (
     <div
@@ -133,13 +173,76 @@ export function ProjectorView() {
         ref={containerRef}
         className="relative z-10 flex min-h-0 flex-1 items-center justify-center overflow-hidden"
       >
+        {showHymn && hymnSlide && hymnSlide.kind === "cover" && (
+          <div
+            ref={textRef}
+            style={{
+              fontSize: `${fittedFontSize}px`,
+              lineHeight: 1.2,
+              textShadow,
+            }}
+            className="flex w-full flex-col items-center justify-center gap-[0.35em] break-words text-center"
+          >
+            <span
+              style={{
+                fontSize: "0.34em",
+                backgroundColor:
+                  "color-mix(in srgb, currentColor 12%, transparent)",
+                borderColor:
+                  "color-mix(in srgb, currentColor 28%, transparent)",
+              }}
+              className="inline-flex items-center rounded-full border px-[0.75em] py-[0.2em] font-bold tracking-wider tabular-nums"
+            >
+              #{hymnSlide.padded_number}
+            </span>
+
+            <h1 className="font-bold tracking-tight">{hymnSlide.title}</h1>
+
+            {hymnSlide.bible_reference && (
+              <p
+                style={{ fontSize: "0.38em" }}
+                className="mt-[0.15em] font-semibold tracking-wide opacity-80"
+              >
+                {hymnSlide.bible_reference}
+              </p>
+            )}
+          </div>
+        )}
+
+        {showHymn && hymnSlide && hymnSlide.kind !== "cover" && (
+          <div
+            ref={textRef}
+            style={{
+              fontSize: `${fittedFontSize}px`,
+              lineHeight: 1.32,
+              textShadow,
+            }}
+            className="w-full break-words text-center font-semibold tracking-tight"
+          >
+            {hymnLyricLines.length > 0 ? (
+              <div className="space-y-[0.22em]">
+                {hymnLyricLines.map((line, idx) => (
+                  <p key={idx}>{line}</p>
+                ))}
+              </div>
+            ) : (
+              <div className="space-y-[0.3em]">
+                <p className="font-bold">{hymnSlide.title}</p>
+                <p style={{ fontSize: "0.55em" }} className="opacity-75">
+                  {hymnSlide.label}
+                </p>
+              </div>
+            )}
+          </div>
+        )}
+
         {showVerse && state.verse && (
           <div
             ref={textRef}
             style={{
               fontSize: `${fittedFontSize}px`,
               lineHeight: 1.28,
-              textShadow: hasBgImage ? "0 3px 18px rgba(0, 0, 0, 0.55)" : "none",
+              textShadow,
             }}
             className="w-full break-words text-center font-semibold tracking-tight"
           >
@@ -148,12 +251,30 @@ export function ProjectorView() {
         )}
       </div>
 
+      {showHymn && hymnSlide && hymnSlide.kind !== "cover" && (
+        <footer className="relative z-10 mt-6 shrink-0 text-center">
+          <p
+            style={{
+              fontSize: "clamp(18px, 2.2vw, 38px)",
+              textShadow: hasBgImage
+                ? "0 2px 12px rgba(0, 0, 0, 0.55)"
+                : "none",
+            }}
+            className="font-bold tracking-wide opacity-85"
+          >
+            #{hymnSlide.padded_number} · {hymnSlide.title} · {hymnSlide.label}
+          </p>
+        </footer>
+      )}
+
       {showVerse && state.verse && (
         <footer className="relative z-10 mt-6 shrink-0 text-center">
           <p
             style={{
               fontSize: "clamp(20px, 2.4vw, 42px)",
-              textShadow: hasBgImage ? "0 2px 12px rgba(0, 0, 0, 0.55)" : "none",
+              textShadow: hasBgImage
+                ? "0 2px 12px rgba(0, 0, 0, 0.55)"
+                : "none",
             }}
             className="font-bold tracking-wide opacity-85"
           >

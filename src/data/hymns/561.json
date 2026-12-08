@@ -1,0 +1,162 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 561,
+  "paddedNumber": "561",
+  "title": "Oigo del Señor la voz llamando",
+  "bibleReference": "Isaías 6:8",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "561 - Oigo del Senor la voz llamando.mp3",
+      "durationMs": 209423
+    },
+    "instrumental": {
+      "file": "561 - Oigo del Senor la voz llamando.mp3",
+      "durationMs": 209476
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Oigo del Señor la voz llamando"
+      ],
+      "text": "Oigo del Señor la voz llamando",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 11000,
+      "durationMs": 11000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Oigo del Señor la voz llamando:",
+        "\"¿Quién irá este día a trabajar?",
+        "¿Quién me traerá a los perdidos?",
+        "¿Quién la senda angosta mostrará?\""
+      ],
+      "text": "Oigo del Señor la voz llamando:\n\"¿Quién irá este día a trabajar?\n¿Quién me traerá a los perdidos?\n¿Quién la senda angosta mostrará?\"",
+      "rawTimestamp": "00:11:00",
+      "startMs": 11000,
+      "endMs": 34000,
+      "durationMs": 23000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Habla, oh Dios, háblame;",
+        "habla, y pronto te contestaré;",
+        "habla, oh Dios, háblame,",
+        "habla, y yo respondo: \"Heme aquí\"."
+      ],
+      "text": "Habla, oh Dios, háblame;\nhabla, y pronto te contestaré;\nhabla, oh Dios, háblame,\nhabla, y yo respondo: \"Heme aquí\".",
+      "rawTimestamp": "00:34:00",
+      "startMs": 34000,
+      "endMs": 59000,
+      "durationMs": 25000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Cuando el mismo Dios tocó al",
+        "profeta,",
+        "dándole un nuevo corazón,",
+        "y este oyó la voz que le llamaba:",
+        "\"Heme aquí\", él pronto contestó."
+      ],
+      "text": "Cuando el mismo Dios tocó al\nprofeta,\ndándole un nuevo corazón,\ny este oyó la voz que le llamaba:\n\"Heme aquí\", él pronto contestó.",
+      "rawTimestamp": "00:59:00",
+      "startMs": 59000,
+      "endMs": 82000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Habla, oh Dios, háblame;",
+        "habla, y pronto te contestaré;",
+        "habla, oh Dios, háblame,",
+        "habla, y yo respondo: \"Heme aquí\"."
+      ],
+      "text": "Habla, oh Dios, háblame;\nhabla, y pronto te contestaré;\nhabla, oh Dios, háblame,\nhabla, y yo respondo: \"Heme aquí\".",
+      "rawTimestamp": "01:22:00",
+      "startMs": 82000,
+      "endMs": 107000,
+      "durationMs": 25000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Muchos miles y millones mueren,",
+        "en la más completa oscuridad;",
+        "anda pronto tú a rescatarlos;",
+        "di: \"Maestro, voy con voluntad\""
+      ],
+      "text": "Muchos miles y millones mueren,\nen la más completa oscuridad;\nanda pronto tú a rescatarlos;\ndi: \"Maestro, voy con voluntad\"",
+      "rawTimestamp": "01:47:00",
+      "startMs": 107000,
+      "endMs": 131000,
+      "durationMs": 24000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Habla, oh Dios, háblame;",
+        "habla, y pronto te contestaré;",
+        "habla, oh Dios, háblame,",
+        "habla, y yo respondo: \"Heme aquí\"."
+      ],
+      "text": "Habla, oh Dios, háblame;\nhabla, y pronto te contestaré;\nhabla, oh Dios, háblame,\nhabla, y yo respondo: \"Heme aquí\".",
+      "rawTimestamp": "02:11:00",
+      "startMs": 131000,
+      "endMs": 155000,
+      "durationMs": 24000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Pronto el Redentor vendrá en gloria,",
+        "las trompetas lo anunciarán;",
+        "y entonces se oirá al Maestro",
+        "que dirá: \"Bien hecho, siervo fiel\"."
+      ],
+      "text": "Pronto el Redentor vendrá en gloria,\nlas trompetas lo anunciarán;\ny entonces se oirá al Maestro\nque dirá: \"Bien hecho, siervo fiel\".",
+      "rawTimestamp": "02:35:00",
+      "startMs": 155000,
+      "endMs": 179000,
+      "durationMs": 24000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Habla, oh Dios, háblame;",
+        "habla, y pronto te contestaré;",
+        "habla, oh Dios, háblame,",
+        "habla, y yo respondo: \"Heme aquí\"."
+      ],
+      "text": "Habla, oh Dios, háblame;\nhabla, y pronto te contestaré;\nhabla, oh Dios, háblame,\nhabla, y yo respondo: \"Heme aquí\".",
+      "rawTimestamp": "02:59:00",
+      "startMs": 179000,
+      "endMs": 209423,
+      "durationMs": 30423
+    }
+  ]
+}

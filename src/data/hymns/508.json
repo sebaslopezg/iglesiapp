@@ -1,0 +1,147 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 508,
+  "paddedNumber": "508",
+  "title": "Contendamos siempre por nuestra fe",
+  "bibleReference": "Apocalipsis 3:21",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "508 - Contendamos siempre por nuestra fe.mp3",
+      "durationMs": 175360
+    },
+    "instrumental": {
+      "file": "508 - Contendamos siempre por nuestra fe.mp3",
+      "durationMs": 175412
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Contendamos siempre por nuestra fe"
+      ],
+      "text": "Contendamos siempre por nuestra fe",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 30000,
+      "durationMs": 30000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 11",
+      "lines": [
+        "Contendamos siempre por",
+        "nuestra fe,",
+        "aunque ruja el mundo en",
+        "derredor;"
+      ],
+      "text": "Contendamos siempre por\nnuestra fe,\naunque ruja el mundo en\nderredor;",
+      "rawTimestamp": "00:30:00",
+      "startMs": 30000,
+      "endMs": 42000,
+      "durationMs": 12000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 11",
+      "lines": [
+        "nunca el tentador nos podrá",
+        "vencer,",
+        "pues nos librará el Señor."
+      ],
+      "text": "nunca el tentador nos podrá\nvencer,\npues nos librará el Señor.",
+      "rawTimestamp": "00:42:00",
+      "startMs": 42000,
+      "endMs": 53000,
+      "durationMs": 11000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 12",
+      "lines": [
+        "Si vencemos aquí, reinaremos allí,",
+        "en la gloria celestial;",
+        "si llevamos la cruz por amor de",
+        "Jesús,",
+        "la corona él nos dará."
+      ],
+      "text": "Si vencemos aquí, reinaremos allí,\nen la gloria celestial;\nsi llevamos la cruz por amor de\nJesús,\nla corona él nos dará.",
+      "rawTimestamp": "00:53:00",
+      "startMs": 53000,
+      "endMs": 77000,
+      "durationMs": 24000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "No seamos tibios de corazón,",
+        "ni dejemos nunca el primer amor;",
+        "mantengamos firme la profesión",
+        "de (a fe del Salvador."
+      ],
+      "text": "No seamos tibios de corazón,\nni dejemos nunca el primer amor;\nmantengamos firme la profesión\nde (a fe del Salvador.",
+      "rawTimestamp": "01:17:00",
+      "startMs": 77000,
+      "endMs": 99000,
+      "durationMs": 22000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "Si vencemos aquí, reinaremos allí,",
+        "en la gloria celestial;",
+        "si llevamos la cruz por amor de",
+        "Jesús,",
+        "la corona él nos dará."
+      ],
+      "text": "Si vencemos aquí, reinaremos allí,\nen la gloria celestial;\nsi llevamos la cruz por amor de\nJesús,\nla corona él nos dará.",
+      "rawTimestamp": "01:39:00",
+      "startMs": 99000,
+      "endMs": 123000,
+      "durationMs": 24000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "Procuremos todos la santidad,",
+        "sin la cual ninguno verá al Señor;",
+        "gozo, paz y eterna felicidad",
+        "Cristo da al vencedor."
+      ],
+      "text": "Procuremos todos la santidad,\nsin la cual ninguno verá al Señor;\ngozo, paz y eterna felicidad\nCristo da al vencedor.",
+      "rawTimestamp": "02:03:00",
+      "startMs": 123000,
+      "endMs": 145000,
+      "durationMs": 22000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "Si vencemos aquí, reinaremos allí,",
+        "en la gloria celestial;",
+        "si llevamos la cruz por amor de",
+        "Jesús,",
+        "la corona él nos dará."
+      ],
+      "text": "Si vencemos aquí, reinaremos allí,\nen la gloria celestial;\nsi llevamos la cruz por amor de\nJesús,\nla corona él nos dará.",
+      "rawTimestamp": "02:25:00",
+      "startMs": 145000,
+      "endMs": 175360,
+      "durationMs": 30360
+    }
+  ]
+}

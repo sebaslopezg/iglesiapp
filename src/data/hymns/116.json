@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 116,
+  "paddedNumber": "116",
+  "title": "Cristo está a mi lado",
+  "bibleReference": "Efesios 3:19",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "116 - Cristo esta a mi lado.mp3",
+      "durationMs": 193776
+    },
+    "instrumental": {
+      "file": "116 - Cristo esta a mi lado.mp3",
+      "durationMs": 194220
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Cristo está a mi lado"
+      ],
+      "text": "Cristo está a mi lado",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Muchas veces me pregunto:",
+        "¿Por qué él me ama a mí?",
+        "Tantas veces yo fallé,",
+        "sin embargo me ama."
+      ],
+      "text": "Muchas veces me pregunto:\n¿Por qué él me ama a mí?\nTantas veces yo fallé,\nsin embargo me ama.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 39000,
+      "durationMs": 29000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Cuando estoy desanimado",
+        "y cuando todo va mal,",
+        "Cristo viene a mi lado",
+        "y me da su paz."
+      ],
+      "text": "Cuando estoy desanimado\ny cuando todo va mal,\nCristo viene a mi lado\ny me da su paz.",
+      "rawTimestamp": "00:39:00",
+      "startMs": 39000,
+      "endMs": 68000,
+      "durationMs": 29000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cristo está a mi lado;",
+        "nunca me dejará.",
+        "Nadie puede amarme",
+        "como mi Jesús."
+      ],
+      "text": "Cristo está a mi lado;\nnunca me dejará.\nNadie puede amarme\ncomo mi Jesús.",
+      "rawTimestamp": "01:08:00",
+      "startMs": 68000,
+      "endMs": 96000,
+      "durationMs": 28000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Cada día miro alrededor",
+        "y puedo contemplar",
+        "pruebas de un amor sin par",
+        "que nunca fallará."
+      ],
+      "text": "Cada día miro alrededor\ny puedo contemplar\npruebas de un amor sin par\nque nunca fallará.",
+      "rawTimestamp": "01:36:00",
+      "startMs": 96000,
+      "endMs": 125000,
+      "durationMs": 29000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Su Palabra me revela",
+        "milagros de gran poder;",
+        "y de todos el más grande",
+        "es su amor por mí."
+      ],
+      "text": "Su Palabra me revela\nmilagros de gran poder;\ny de todos el más grande\nes su amor por mí.",
+      "rawTimestamp": "02:05:00",
+      "startMs": 125000,
+      "endMs": 155000,
+      "durationMs": 30000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cristo está a mi lado;",
+        "nunca me dejará.",
+        "Nadie puede amarme",
+        "como mi Jesús."
+      ],
+      "text": "Cristo está a mi lado;\nnunca me dejará.\nNadie puede amarme\ncomo mi Jesús.",
+      "rawTimestamp": "02:35:00",
+      "startMs": 155000,
+      "endMs": 193776,
+      "durationMs": 38776
+    }
+  ]
+}

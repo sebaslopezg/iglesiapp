@@ -1,0 +1,156 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 2,
+  "paddedNumber": "002",
+  "title": "Da gloria al Señor",
+  "bibleReference": "Salmo 29:2",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "002 - Da gloria al Senor.mp3",
+      "durationMs": 157727
+    },
+    "instrumental": {
+      "file": "002 - Da gloria al Senor.mp3",
+      "durationMs": 158250
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Da gloria al Señor"
+      ],
+      "text": "Da gloria al Señor",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 16000,
+      "durationMs": 16000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Da gloria al Señor, de rodillas",
+        "adórale",
+        "en la hermosura de su santidad,"
+      ],
+      "text": "Da gloria al Señor, de rodillas\nadórale\nen la hermosura de su santidad,",
+      "rawTimestamp": "00:16:00",
+      "startMs": 16000,
+      "endMs": 32000,
+      "durationMs": 16000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "tu plena obediencia cual oro",
+        "ofreciéndole",
+        "con el incienso de grata",
+        "humildad."
+      ],
+      "text": "tu plena obediencia cual oro\nofreciéndole\ncon el incienso de grata\nhumildad.",
+      "rawTimestamp": "00:32:00",
+      "startMs": 32000,
+      "endMs": 50000,
+      "durationMs": 18000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "La carga del mal deposita hoy a",
+        "sus pies,",
+        "la llevará sobre su corazón;"
+      ],
+      "text": "La carga del mal deposita hoy a\nsus pies,\nla llevará sobre su corazón;",
+      "rawTimestamp": "00:50:00",
+      "startMs": 50000,
+      "endMs": 66000,
+      "durationMs": 16000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "tus penas te quitará, limpiando",
+        "tus lágrimas,",
+        "guiando tus pies a mayor",
+        "bendición."
+      ],
+      "text": "tus penas te quitará, limpiando\ntus lágrimas,\nguiando tus pies a mayor\nbendición.",
+      "rawTimestamp": "01:06:00",
+      "startMs": 66000,
+      "endMs": 85000,
+      "durationMs": 19000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "En sus santos atrios adonde",
+        "convídate,",
+        "aunque eres pobre no temas",
+        "entrar;"
+      ],
+      "text": "En sus santos atrios adonde\nconvídate,\naunque eres pobre no temas\nentrar;",
+      "rawTimestamp": "01:25:00",
+      "startMs": 85000,
+      "endMs": 100000,
+      "durationMs": 15000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "la firme, constante fe y el puro,",
+        "sencillo amor:",
+        "tales ofrendas pon sobre el altar."
+      ],
+      "text": "la firme, constante fe y el puro,\nsencillo amor:\ntales ofrendas pon sobre el altar.",
+      "rawTimestamp": "01:40:00",
+      "startMs": 100000,
+      "endMs": 119000,
+      "durationMs": 19000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Y cuando tus dones le entregues",
+        "a tu Señor,",
+        "por su Hijo amado los aceptará;"
+      ],
+      "text": "Y cuando tus dones le entregues\na tu Señor,\npor su Hijo amado los aceptará;",
+      "rawTimestamp": "01:59:00",
+      "startMs": 119000,
+      "endMs": 135000,
+      "durationMs": 16000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "ytras noche lúgubre habrá aurora",
+        "espléndida:",
+        "gozo, alegría y paz te dará."
+      ],
+      "text": "ytras noche lúgubre habrá aurora\nespléndida:\ngozo, alegría y paz te dará.",
+      "rawTimestamp": "02:15:00",
+      "startMs": 135000,
+      "endMs": 157727,
+      "durationMs": 22727
+    }
+  ]
+}

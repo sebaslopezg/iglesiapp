@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 9,
+  "paddedNumber": "009",
+  "title": "Alabemos al Señor",
+  "bibleReference": "Salmo 106:48",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "009 - Alabemos al Senor.mp3",
+      "durationMs": 58305
+    },
+    "instrumental": {
+      "file": "009 - Alabemos al Senor.mp3",
+      "durationMs": 58149
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Alabemos al Señor"
+      ],
+      "text": "Alabemos al Señor",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Alabemos al Señor;",
+        "demos gloria al Señor.",
+        "Aleluya, amén,",
+        "aleluya, amén."
+      ],
+      "text": "Alabemos al Señor;\ndemos gloria al Señor.\nAleluya, amén,\naleluya, amén.",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 31000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Prediquemos de su amor;",
+        "anunciemos su perdón.",
+        "Aleluya, amén,",
+        "aleluya, amén."
+      ],
+      "text": "Prediquemos de su amor;\nanunciemos su perdón.\nAleluya, amén,\naleluya, amén.",
+      "rawTimestamp": "00:31:00",
+      "startMs": 31000,
+      "endMs": 58305,
+      "durationMs": 27305
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 71,
+  "paddedNumber": "071",
+  "title": "Cada cosa hermosa",
+  "bibleReference": "Salmo 104",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "071 - Cada cosa hermosa.mp3",
+      "durationMs": 208875
+    },
+    "instrumental": {
+      "file": "071 - Cada cosa hermosa.mp3",
+      "durationMs": 208666
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Cada cosa hermosa"
+      ],
+      "text": "Cada cosa hermosa",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 19000,
+      "durationMs": 19000
+    },
+    {
+      "index": 2,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cada cosa hermosa aquí",
+        "y todo su esplendor,",
+        "es la obra sin igual",
+        "del grande Creador."
+      ],
+      "text": "Cada cosa hermosa aquí\ny todo su esplendor,\nes la obra sin igual\ndel grande Creador.",
+      "rawTimestamp": "00:19:00",
+      "startMs": 19000,
+      "endMs": 39000,
+      "durationMs": 20000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "A cada flor que se abre,",
+        "al ave musical,",
+        "vistió de tonos bellos,",
+        "el Padre celestial."
+      ],
+      "text": "A cada flor que se abre,\nal ave musical,\nvistió de tonos bellos,\nel Padre celestial.",
+      "rawTimestamp": "00:39:00",
+      "startMs": 39000,
+      "endMs": 59000,
+      "durationMs": 20000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cada cosa hermosa aquí",
+        "y todo su esplendor,",
+        "es la obra sin igual",
+        "del grande Creador."
+      ],
+      "text": "Cada cosa hermosa aquí\ny todo su esplendor,\nes la obra sin igual\ndel grande Creador.",
+      "rawTimestamp": "00:59:00",
+      "startMs": 59000,
+      "endMs": 79000,
+      "durationMs": 20000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Montañas majestuosas,",
+        "el río al correr,",
+        "la paz del sol poniente,",
+        "el bello amanecer."
+      ],
+      "text": "Montañas majestuosas,\nel río al correr,\nla paz del sol poniente,\nel bello amanecer.",
+      "rawTimestamp": "01:19:00",
+      "startMs": 79000,
+      "endMs": 100000,
+      "durationMs": 21000
+    },
+    {
+      "index": 6,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cada cosa hermosa aquí",
+        "y todo su esplendor,",
+        "es la obra sin igual",
+        "del grande Creador."
+      ],
+      "text": "Cada cosa hermosa aquí\ny todo su esplendor,\nes la obra sin igual\ndel grande Creador.",
+      "rawTimestamp": "01:40:00",
+      "startMs": 100000,
+      "endMs": 120000,
+      "durationMs": 20000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "El viento del invierno,",
+        "la brisa estival,",
+        "los frutos en el huerto,",
+        "el fresco manantial."
+      ],
+      "text": "El viento del invierno,\nla brisa estival,\nlos frutos en el huerto,\nel fresco manantial.",
+      "rawTimestamp": "02:00:00",
+      "startMs": 120000,
+      "endMs": 140000,
+      "durationMs": 20000
+    },
+    {
+      "index": 8,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cada cosa hermosa aquí",
+        "y todo su esplendor,",
+        "es la obra sin igual",
+        "del grande Creador."
+      ],
+      "text": "Cada cosa hermosa aquí\ny todo su esplendor,\nes la obra sin igual\ndel grande Creador.",
+      "rawTimestamp": "02:20:00",
+      "startMs": 140000,
+      "endMs": 161000,
+      "durationMs": 21000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Nos concedió la vista",
+        "y labios para hablar",
+        "del Creador eterno",
+        "que tanto pudo amar."
+      ],
+      "text": "Nos concedió la vista\ny labios para hablar\ndel Creador eterno\nque tanto pudo amar.",
+      "rawTimestamp": "02:41:00",
+      "startMs": 161000,
+      "endMs": 182000,
+      "durationMs": 21000
+    },
+    {
+      "index": 10,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cada cosa hermosa aquí",
+        "y todo su esplendor,",
+        "es la obra sin igual",
+        "del grande Creador."
+      ],
+      "text": "Cada cosa hermosa aquí\ny todo su esplendor,\nes la obra sin igual\ndel grande Creador.",
+      "rawTimestamp": "03:02:00",
+      "startMs": 182000,
+      "endMs": 208875,
+      "durationMs": 26875
+    }
+  ]
+}

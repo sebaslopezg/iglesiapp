@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 256,
+  "paddedNumber": "256",
+  "title": "Jesús, yo he prometido",
+  "bibleReference": "Deuteronomio 13:4",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "256 - Jesus, yo he prometido.mp3",
+      "durationMs": 216947
+    },
+    "instrumental": {
+      "file": "256 - Jesus, yo he prometido.mp3",
+      "durationMs": 216790
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Jesús, yo he prometido"
+      ],
+      "text": "Jesús, yo he prometido",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 11000,
+      "durationMs": 11000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Jesús, yo he prometido",
+        "servirte con amor;",
+        "concédeme tu gracia,",
+        "mi amigo y Salvador."
+      ],
+      "text": "Jesús, yo he prometido\nservirte con amor;\nconcédeme tu gracia,\nmi amigo y Salvador.",
+      "rawTimestamp": "00:11:00",
+      "startMs": 11000,
+      "endMs": 36000,
+      "durationMs": 25000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "No temeré la lucha",
+        "si tú a mi lado estás,",
+        "ni perderé el camino",
+        "si tú alumbrando vas."
+      ],
+      "text": "No temeré la lucha\nsi tú a mi lado estás,\nni perderé el camino\nsi tú alumbrando vas.",
+      "rawTimestamp": "00:36:00",
+      "startMs": 36000,
+      "endMs": 61000,
+      "durationMs": 25000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "El mundo está acechando",
+        "y abunda en tentación,",
+        "sutil es el engaño",
+        "y loca la pasión;"
+      ],
+      "text": "El mundo está acechando\ny abunda en tentación,\nsutil es el engaño\ny loca la pasión;",
+      "rawTimestamp": "01:01:00",
+      "startMs": 61000,
+      "endMs": 86000,
+      "durationMs": 25000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "acércate, Maestro,",
+        "revela tu piedad",
+        "y escuda, fiel, mi alma",
+        "de toda iniquidad."
+      ],
+      "text": "acércate, Maestro,\nrevela tu piedad\ny escuda, fiel, mi alma\nde toda iniquidad.",
+      "rawTimestamp": "01:26:00",
+      "startMs": 86000,
+      "endMs": 111000,
+      "durationMs": 25000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Si ves mi mente errando",
+        "del necio mal en pos,",
+        "concédeme que escuche,",
+        "Señor, tu clara voz."
+      ],
+      "text": "Si ves mi mente errando\ndel necio mal en pos,\nconcédeme que escuche,\nSeñor, tu clara voz.",
+      "rawTimestamp": "01:51:00",
+      "startMs": 111000,
+      "endMs": 136000,
+      "durationMs": 25000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Aliéntame en la lucha,",
+        "mi espíritu sostén,",
+        "confórtame si temo,",
+        "impúlsame en el bien."
+      ],
+      "text": "Aliéntame en la lucha,\nmi espíritu sostén,\nconfórtame si temo,\nimpúlsame en el bien.",
+      "rawTimestamp": "02:16:00",
+      "startMs": 136000,
+      "endMs": 160000,
+      "durationMs": 24000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Jesús, tú has prometido",
+        "a todo aquel que va",
+        "siguiendo tus pisadas,",
+        "que al cielo llegará."
+      ],
+      "text": "Jesús, tú has prometido\na todo aquel que va\nsiguiendo tus pisadas,\nque al cielo llegará.",
+      "rawTimestamp": "02:40:00",
+      "startMs": 160000,
+      "endMs": 185000,
+      "durationMs": 25000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Sostenme en el camino,",
+        "y al fin, con dulce amor,",
+        "trasládame a tu gloria,",
+        "mi amigo y Salvador."
+      ],
+      "text": "Sostenme en el camino,\ny al fin, con dulce amor,\ntrasládame a tu gloria,\nmi amigo y Salvador.",
+      "rawTimestamp": "03:05:00",
+      "startMs": 185000,
+      "endMs": 216947,
+      "durationMs": 31947
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 169,
+  "paddedNumber": "169",
+  "title": "Cuando suene la trompeta",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "169 - Cuando suene la trompeta.mp3",
+      "durationMs": 182047
+    },
+    "instrumental": {
+      "file": "169 - Cuando suene la trompeta.mp3",
+      "durationMs": 182361
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Cuando suene la trompeta"
+      ],
+      "text": "Cuando suene la trompeta",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 29000,
+      "durationMs": 29000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Cuando suene la trompeta en el",
+        "día del Señor,",
+        "su esplendor y eterna claridad",
+        "veré;"
+      ],
+      "text": "Cuando suene la trompeta en el\ndía del Señor,\nsu esplendor y eterna claridad\nveré;",
+      "rawTimestamp": "00:29:00",
+      "startMs": 29000,
+      "endMs": 40000,
+      "durationMs": 11000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "cuando lleguen los salvados",
+        "ante el magno Redentor,",
+        "y se pase lista, yo responderé."
+      ],
+      "text": "cuando lleguen los salvados\nante el magno Redentor,\ny se pase lista, yo responderé.",
+      "rawTimestamp": "00:40:00",
+      "startMs": 40000,
+      "endMs": 51000,
+      "durationMs": 11000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cuando allá se pase lista,",
+        "cuando allá se pase lista,",
+        "cuando allá se pase lista",
+        "y mi nombre llamen, yo",
+        "responderé."
+      ],
+      "text": "Cuando allá se pase lista,\ncuando allá se pase lista,\ncuando allá se pase lista\ny mi nombre llamen, yo\nresponderé.",
+      "rawTimestamp": "00:51:00",
+      "startMs": 51000,
+      "endMs": 76000,
+      "durationMs": 25000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Resucitarán gloriosos los que",
+        "duermen en Jesús,",
+        "las delicias celestiales a gozar;"
+      ],
+      "text": "Resucitarán gloriosos los que\nduermen en Jesús,\nlas delicias celestiales a gozar;",
+      "rawTimestamp": "01:16:00",
+      "startMs": 76000,
+      "endMs": 88000,
+      "durationMs": 12000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "y triunfantes entrarán en las",
+        "mansiones de la luz;",
+        "para mí también habrá un dulce",
+        "hogar."
+      ],
+      "text": "y triunfantes entrarán en las\nmansiones de la luz;\npara mí también habrá un dulce\nhogar.",
+      "rawTimestamp": "01:28:00",
+      "startMs": 88000,
+      "endMs": 98000,
+      "durationMs": 10000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cuando allá se pase lista,",
+        "cuando allá se pase lista,",
+        "cuando allá se pase lista",
+        "y mi nombre llamen, yo",
+        "responderé."
+      ],
+      "text": "Cuando allá se pase lista,\ncuando allá se pase lista,\ncuando allá se pase lista\ny mi nombre llamen, yo\nresponderé.",
+      "rawTimestamp": "01:38:00",
+      "startMs": 98000,
+      "endMs": 128000,
+      "durationMs": 30000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Trabajemos, pues, por Cristo,",
+        "pregonando su amor,",
+        "mientras dure nuestra vida",
+        "terrenal;"
+      ],
+      "text": "Trabajemos, pues, por Cristo,\npregonando su amor,\nmientras dure nuestra vida\nterrenal;",
+      "rawTimestamp": "02:08:00",
+      "startMs": 128000,
+      "endMs": 141000,
+      "durationMs": 13000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "y al fin de la jornada, con los",
+        "santos del Señor",
+        "entraremos en la patria celestial."
+      ],
+      "text": "y al fin de la jornada, con los\nsantos del Señor\nentraremos en la patria celestial.",
+      "rawTimestamp": "02:21:00",
+      "startMs": 141000,
+      "endMs": 152000,
+      "durationMs": 11000
+    },
+    {
+      "index": 10,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cuando allá se pase lista,",
+        "cuando allá se pase lista,",
+        "cuando allá se pase lista",
+        "y mi nombre llamen, yo",
+        "responderé."
+      ],
+      "text": "Cuando allá se pase lista,\ncuando allá se pase lista,\ncuando allá se pase lista\ny mi nombre llamen, yo\nresponderé.",
+      "rawTimestamp": "02:32:00",
+      "startMs": 152000,
+      "endMs": 182047,
+      "durationMs": 30047
+    }
+  ]
+}

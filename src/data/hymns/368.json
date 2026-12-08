@@ -1,0 +1,153 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 368,
+  "paddedNumber": "368",
+  "title": "Padre amado",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "368 - Padre amado.mp3",
+      "durationMs": 156656
+    },
+    "instrumental": {
+      "file": "368 - Padre amado.mp3",
+      "durationMs": 157205
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Padre amado"
+      ],
+      "text": "Padre amado",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 16000,
+      "durationMs": 16000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Padre amado,",
+        "te agradezco por tus planes,",
+        "grandes sueños tienes para mí."
+      ],
+      "text": "Padre amado,\nte agradezco por tus planes,\ngrandes sueños tienes para mí.",
+      "rawTimestamp": "00:16:00",
+      "startMs": 16000,
+      "endMs": 32000,
+      "durationMs": 16000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Tú me guías por las sendas de",
+        "esta vi da,",
+        "a tu lado nada faltará."
+      ],
+      "text": "Tú me guías por las sendas de\nesta vi da,\na tu lado nada faltará.",
+      "rawTimestamp": "00:32:00",
+      "startMs": 32000,
+      "endMs": 47000,
+      "durationMs": 15000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Yo te amo más que a todo;",
+        "si estoy débil, tú eres fuerte",
+        "y a mi lado estás."
+      ],
+      "text": "Yo te amo más que a todo;\nsi estoy débil, tú eres fuerte\ny a mi lado estás.",
+      "rawTimestamp": "00:47:00",
+      "startMs": 47000,
+      "endMs": 63000,
+      "durationMs": 16000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Te agradezco, Padre amado,",
+        "porque unes nuestras vidas",
+        "a tu corazón."
+      ],
+      "text": "Te agradezco, Padre amado,\nporque unes nuestras vidas\na tu corazón.",
+      "rawTimestamp": "01:03:00",
+      "startMs": 63000,
+      "endMs": 80000,
+      "durationMs": 17000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Padre amado,",
+        "te agradezco por tus planes,",
+        "grandes sueños tienes para mí."
+      ],
+      "text": "Padre amado,\nte agradezco por tus planes,\ngrandes sueños tienes para mí.",
+      "rawTimestamp": "01:20:00",
+      "startMs": 80000,
+      "endMs": 97000,
+      "durationMs": 17000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Tú me guías por las sendas de",
+        "esta vi da,",
+        "a tu lado nada faltará."
+      ],
+      "text": "Tú me guías por las sendas de\nesta vi da,\na tu lado nada faltará.",
+      "rawTimestamp": "01:37:00",
+      "startMs": 97000,
+      "endMs": 113000,
+      "durationMs": 16000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Yo te amo más que a todo;",
+        "si estoy débil, tu gran fuerza",
+        "nunca fallará."
+      ],
+      "text": "Yo te amo más que a todo;\nsi estoy débil, tu gran fuerza\nnunca fallará.",
+      "rawTimestamp": "01:53:00",
+      "startMs": 113000,
+      "endMs": 129000,
+      "durationMs": 16000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Portu gracia, te imploro",
+        "que transformes hoy mi vida",
+        "con tu bendición."
+      ],
+      "text": "Portu gracia, te imploro\nque transformes hoy mi vida\ncon tu bendición.",
+      "rawTimestamp": "02:09:00",
+      "startMs": 129000,
+      "endMs": 156656,
+      "durationMs": 27656
+    }
+  ]
+}

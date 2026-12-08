@@ -1,0 +1,131 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 174,
+  "paddedNumber": "174",
+  "title": "Mira los hitos",
+  "bibleReference": "Daniel 2:31-44",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "174 - Mira los hitos.mp3",
+      "durationMs": 147670
+    },
+    "instrumental": {
+      "file": "174 - Mira los hitos.mp3",
+      "durationMs": 148088
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Mira los hitos"
+      ],
+      "text": "Mira los hitos",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Mira los hitos de la humanidad,",
+        "mira los hitos, su continuidad.",
+        "Cuatro imperios han pasado ya,",
+        "y desde ahora mira el porvenir."
+      ],
+      "text": "Mira los hitos de la humanidad,\nmira los hitos, su continuidad.\nCuatro imperios han pasado ya,\ny desde ahora mira el porvenir.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 32000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Mira los hitos, proféticas señales,",
+        "del gran mensaje dado a Daniel.",
+        "Mira los hitos, proféticas señales,",
+        "de aquel profeta fiel."
+      ],
+      "text": "Mira los hitos, proféticas señales,\ndel gran mensaje dado a Daniel.\nMira los hitos, proféticas señales,\nde aquel profeta fiel.",
+      "rawTimestamp": "00:32:00",
+      "startMs": 32000,
+      "endMs": 54000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "De Babilonia gran reinado vio,",
+        "luego el persa su lugar quitó.",
+        "Después, los griegos, Roma",
+        "imperial",
+        "y las naciones de la actualidad."
+      ],
+      "text": "De Babilonia gran reinado vio,\nluego el persa su lugar quitó.\nDespués, los griegos, Roma\nimperial\ny las naciones de la actualidad.",
+      "rawTimestamp": "00:54:00",
+      "startMs": 54000,
+      "endMs": 75000,
+      "durationMs": 21000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Mira los hitos, proféticas señales,",
+        "del gran mensaje dado a Daniel.",
+        "Mira los hitos, proféticas señales,",
+        "de aquel profeta fiel."
+      ],
+      "text": "Mira los hitos, proféticas señales,\ndel gran mensaje dado a Daniel.\nMira los hitos, proféticas señales,\nde aquel profeta fiel.",
+      "rawTimestamp": "01:15:00",
+      "startMs": 75000,
+      "endMs": 97000,
+      "durationMs": 22000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "La Roca eterna desmenuzará",
+        "todos los reinos de la",
+        "humanidad.",
+        "Y Jesucristo establecerá",
+        "su reino eterno, nuestra heredad."
+      ],
+      "text": "La Roca eterna desmenuzará\ntodos los reinos de la\nhumanidad.\nY Jesucristo establecerá\nsu reino eterno, nuestra heredad.",
+      "rawTimestamp": "01:37:00",
+      "startMs": 97000,
+      "endMs": 118000,
+      "durationMs": 21000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Mira los hitos, proféticas señales,",
+        "del gran mensaje dado a Daniel.",
+        "Mira los hitos, proféticas señales,",
+        "de aquel profeta fiel."
+      ],
+      "text": "Mira los hitos, proféticas señales,\ndel gran mensaje dado a Daniel.\nMira los hitos, proféticas señales,\nde aquel profeta fiel.",
+      "rawTimestamp": "01:58:00",
+      "startMs": 118000,
+      "endMs": 147670,
+      "durationMs": 29670
+    }
+  ]
+}

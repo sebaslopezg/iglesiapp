@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 198,
+  "paddedNumber": "198",
+  "title": "Desciende, Espíritu de amor",
+  "bibleReference": "Mateo 3:16",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "198 - Desciende, Espiritu de amor.mp3",
+      "durationMs": 135418
+    },
+    "instrumental": {
+      "file": "198 - Desciende, Espiritu de amor.mp3",
+      "durationMs": 135367
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Desciende, Espíritu de amor"
+      ],
+      "text": "Desciende, Espíritu de amor",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 14000,
+      "durationMs": 14000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Desciende, Espíritu de amor,",
+        "aloma celestial,",
+        "promesa fiel del Salvador,",
+        "e gracia manantial."
+      ],
+      "text": "Desciende, Espíritu de amor,\naloma celestial,\npromesa fiel del Salvador,\ne gracia manantial.",
+      "rawTimestamp": "00:14:00",
+      "startMs": 14000,
+      "endMs": 43000,
+      "durationMs": 29000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Aviva nuestra escasa fe,",
+        "concédenos salud;",
+        "benigno, guía nuestro pie",
+        "por sendas de virtud."
+      ],
+      "text": "Aviva nuestra escasa fe,\nconcédenos salud;\nbenigno, guía nuestro pie\npor sendas de virtud.",
+      "rawTimestamp": "00:43:00",
+      "startMs": 43000,
+      "endMs": 72000,
+      "durationMs": 29000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Consuela nuestro corazón",
+        "phabita siempre en él;",
+        "concédele el precioso don",
+        "e serte siempre fiel."
+      ],
+      "text": "Consuela nuestro corazón\nphabita siempre en él;\nconcédele el precioso don\ne serte siempre fiel.",
+      "rawTimestamp": "01:12:00",
+      "startMs": 72000,
+      "endMs": 100000,
+      "durationMs": 28000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "A nuestro Padre, celestial;",
+        "al Hijo, autor del bien,",
+        "al Santo Espíritu eternal,",
+        "sea la gloria. Amén"
+      ],
+      "text": "A nuestro Padre, celestial;\nal Hijo, autor del bien,\nal Santo Espíritu eternal,\nsea la gloria. Amén",
+      "rawTimestamp": "01:40:00",
+      "startMs": 100000,
+      "endMs": 135418,
+      "durationMs": 35418
+    }
+  ]
+}

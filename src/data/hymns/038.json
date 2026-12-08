@@ -1,0 +1,93 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 38,
+  "paddedNumber": "038",
+  "title": "Que Dios te guarde",
+  "bibleReference": "Génesis 31:49",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "038 - Que Dios te guarde.mp3",
+      "durationMs": 113397
+    },
+    "instrumental": {
+      "file": "038 - Que Dios te guarde.mp3",
+      "durationMs": 113241
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Que Dios te guarde"
+      ],
+      "text": "Que Dios te guarde",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 16000,
+      "durationMs": 16000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Que Dios te guarde dondequiera",
+        "estés,",
+        "que te proteja con su tierno amor;"
+      ],
+      "text": "Que Dios te guarde dondequiera\nestés,\nque te proteja con su tierno amor;",
+      "rawTimestamp": "00:16:00",
+      "startMs": 16000,
+      "endMs": 35000,
+      "durationMs": 19000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "guíe tus pasos por doquiera vas;",
+        "que Dios te guarde al separarnos,",
+        "que Dios te guarde."
+      ],
+      "text": "guíe tus pasos por doquiera vas;\nque Dios te guarde al separarnos,\nque Dios te guarde.",
+      "rawTimestamp": "00:35:00",
+      "startMs": 35000,
+      "endMs": 61000,
+      "durationMs": 26000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Que Dios te guarde, vele sobre ti,",
+        "que te acompañe, cuide tu andar.",
+        "Que cada día puedas ver su faz;"
+      ],
+      "text": "Que Dios te guarde, vele sobre ti,\nque te acompañe, cuide tu andar.\nQue cada día puedas ver su faz;",
+      "rawTimestamp": "01:01:00",
+      "startMs": 61000,
+      "endMs": 90000,
+      "durationMs": 29000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "que Dios te guarde hasta",
+        "encontrarnos,",
+        "que Dios te guarde."
+      ],
+      "text": "que Dios te guarde hasta\nencontrarnos,\nque Dios te guarde.",
+      "rawTimestamp": "01:30:00",
+      "startMs": 90000,
+      "endMs": 113397,
+      "durationMs": 23397
+    }
+  ]
+}

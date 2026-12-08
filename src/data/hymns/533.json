@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 533,
+  "paddedNumber": "533",
+  "title": "Cuán bueno y agradable",
+  "bibleReference": "Salmo 133:1",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "533 - Cuan bueno y agradable.mp3",
+      "durationMs": 60865
+    },
+    "instrumental": {
+      "file": "533 - Cuan bueno y agradable.mp3",
+      "durationMs": 60970
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Cuán bueno y agradable"
+      ],
+      "text": "Cuán bueno y agradable",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "iCuán bueno y agradable,",
+        "ver a hermanos juntos!",
+        "iCuán bueno y agradable,",
+        "ver a hermanos juntos!"
+      ],
+      "text": "iCuán bueno y agradable,\nver a hermanos juntos!\niCuán bueno y agradable,\nver a hermanos juntos!",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 32000,
+      "durationMs": 23000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Siempre unidos,",
+        "todos en armonía,",
+        "los hermanos en fraternal unión."
+      ],
+      "text": "Siempre unidos,\ntodos en armonía,\nlos hermanos en fraternal unión.",
+      "rawTimestamp": "00:32:00",
+      "startMs": 32000,
+      "endMs": 60865,
+      "durationMs": 28865
+    }
+  ]
+}

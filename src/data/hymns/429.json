@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 429,
+  "paddedNumber": "429",
+  "title": "Él puede",
+  "bibleReference": "Hebreos 7:25",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "429 - El puede.mp3",
+      "durationMs": 58984
+    },
+    "instrumental": {
+      "file": "429 - El puede.mp3",
+      "durationMs": 59037
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Él puede"
+      ],
+      "text": "Él puede",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Él puede, él puede, yo sé que",
+        "él puede;",
+        "yo sé que Cristo puede salvarme",
+        "del mal."
+      ],
+      "text": "Él puede, él puede, yo sé que\nél puede;\nyo sé que Cristo puede salvarme\ndel mal.",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 20000,
+      "durationMs": 11000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Él puede, él puede, yo sé que él",
+        "puede;",
+        "yo sé que Cristo puede salvarme",
+        "del mal."
+      ],
+      "text": "Él puede, él puede, yo sé que él\npuede;\nyo sé que Cristo puede salvarme\ndel mal.",
+      "rawTimestamp": "00:20:00",
+      "startMs": 20000,
+      "endMs": 30000,
+      "durationMs": 10000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Sanó al quebrantado, al muerto",
+        "levantó;",
+        "él hizo al cojo caminar, y al ciego",
+        "vista dio."
+      ],
+      "text": "Sanó al quebrantado, al muerto\nlevantó;\nél hizo al cojo caminar, y al ciego\nvista dio.",
+      "rawTimestamp": "00:30:00",
+      "startMs": 30000,
+      "endMs": 42000,
+      "durationMs": 12000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Él puede, él puede, yo sé que él",
+        "puede;",
+        "yo sé que Cristo puede salvarme",
+        "del mal."
+      ],
+      "text": "Él puede, él puede, yo sé que él\npuede;\nyo sé que Cristo puede salvarme\ndel mal.",
+      "rawTimestamp": "00:42:00",
+      "startMs": 42000,
+      "endMs": 58984,
+      "durationMs": 16984
+    }
+  ]
+}

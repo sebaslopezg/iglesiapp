@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 222,
+  "paddedNumber": "222",
+  "title": "Del trono celestial",
+  "bibleReference": "Filipenses 2:5-8",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "222 - Del trono celestial.mp3",
+      "durationMs": 219768
+    },
+    "instrumental": {
+      "file": "222 - Del trono celestial.mp3",
+      "durationMs": 219611
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Del trono celestial"
+      ],
+      "text": "Del trono celestial",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 24000,
+      "durationMs": 24000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Del trono celestial",
+        "al mundo descendí,",
+        "sed y hambre padecí",
+        "cual mísero mortal."
+      ],
+      "text": "Del trono celestial\nal mundo descendí,\nsed y hambre padecí\ncual mísero mortal.",
+      "rawTimestamp": "00:24:00",
+      "startMs": 24000,
+      "endMs": 46000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Y todo fue porti, por ti.",
+        "¿Qué has hecho tú por mí?",
+        "Y todo fue porti, por ti.",
+        "¿Qué has hecho tú por mí?"
+      ],
+      "text": "Y todo fue porti, por ti.\n¿Qué has hecho tú por mí?\nY todo fue porti, por ti.\n¿Qué has hecho tú por mí?",
+      "rawTimestamp": "00:46:00",
+      "startMs": 46000,
+      "endMs": 70000,
+      "durationMs": 24000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Por darte ta salud",
+        "en cruenta cruz morí;",
+        "tu sustituto fui",
+        "en dura esclavitud."
+      ],
+      "text": "Por darte ta salud\nen cruenta cruz morí;\ntu sustituto fui\nen dura esclavitud.",
+      "rawTimestamp": "01:10:00",
+      "startMs": 70000,
+      "endMs": 92000,
+      "durationMs": 22000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Y todo fue porti, por ti.",
+        "¿Qué has hecho tú por mí?",
+        "Y todo fue porti, por ti.",
+        "¿Qué has hecho tú por mí?"
+      ],
+      "text": "Y todo fue porti, por ti.\n¿Qué has hecho tú por mí?\nY todo fue porti, por ti.\n¿Qué has hecho tú por mí?",
+      "rawTimestamp": "01:32:00",
+      "startMs": 92000,
+      "endMs": 116000,
+      "durationMs": 24000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Del Padre celestial,",
+        "completa bendición,",
+        "eterna salvación,",
+        "delicia perennal"
+      ],
+      "text": "Del Padre celestial,\ncompleta bendición,\neterna salvación,\ndelicia perennal",
+      "rawTimestamp": "01:56:00",
+      "startMs": 116000,
+      "endMs": 138000,
+      "durationMs": 22000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "te doy de gracia a ti, a ti.",
+        "¿Y huyes tú de mí?",
+        "Te doy de gracia a ti, a ti",
+        "¿Y huyes tú de mí?"
+      ],
+      "text": "te doy de gracia a ti, a ti.\n¿Y huyes tú de mí?\nTe doy de gracia a ti, a ti\n¿Y huyes tú de mí?",
+      "rawTimestamp": "02:18:00",
+      "startMs": 138000,
+      "endMs": 162000,
+      "durationMs": 24000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Los lazos de Satán",
+        "quebranta, pecador,",
+        "y el néctar de mi amor",
+        "tus labios probarán."
+      ],
+      "text": "Los lazos de Satán\nquebranta, pecador,\ny el néctar de mi amor\ntus labios probarán.",
+      "rawTimestamp": "02:42:00",
+      "startMs": 162000,
+      "endMs": 184000,
+      "durationMs": 22000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "No dudes, ven a mí, a mí.",
+        "iJesús, me rindo a ti!",
+        "No dudes, ven a mí, a mí.",
+        "iJesús, me rindo a ti!"
+      ],
+      "text": "No dudes, ven a mí, a mí.\niJesús, me rindo a ti!\nNo dudes, ven a mí, a mí.\niJesús, me rindo a ti!",
+      "rawTimestamp": "03:04:00",
+      "startMs": 184000,
+      "endMs": 219768,
+      "durationMs": 35768
+    }
+  ]
+}

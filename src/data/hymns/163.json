@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 163,
+  "paddedNumber": "163",
+  "title": "Cristo viene, esto es cierto",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "163 - Cristo viene, esto es cierto.mp3",
+      "durationMs": 182831
+    },
+    "instrumental": {
+      "file": "163 - Cristo viene, esto es cierto.mp3",
+      "durationMs": 182831
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Cristo viene, esto es cierto"
+      ],
+      "text": "Cristo viene, esto es cierto",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 7000,
+      "durationMs": 7000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Cristo viene, esto es cierto,",
+        "porque lo ha dejado escrito;",
+        "siempre fiel a su promesa,",
+        "por los suyos ya regresa."
+      ],
+      "text": "Cristo viene, esto es cierto,\nporque lo ha dejado escrito;\nsiempre fiel a su promesa,\npor los suyos ya regresa.",
+      "rawTimestamp": "00:07:00",
+      "startMs": 7000,
+      "endMs": 24000,
+      "durationMs": 17000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "iVedle ya, ved al Señor!",
+        "tráelos de la tumba triste,",
+        "de inmortalidad los viste.",
+        "iSí, vendrá! iOh, sí, vendrá!"
+      ],
+      "text": "iVedle ya, ved al Señor!\ntráelos de la tumba triste,\nde inmortalidad los viste.\niSí, vendrá! iOh, sí, vendrá!",
+      "rawTimestamp": "00:24:00",
+      "startMs": 24000,
+      "endMs": 49000,
+      "durationMs": 25000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "El que en Gólgota muriendo",
+        "dio su vida bendiciendo,",
+        "vi ene ya resplandeciente,",
+        "en las nubes, imponente."
+      ],
+      "text": "El que en Gólgota muriendo\ndio su vida bendiciendo,\nvi ene ya resplandeciente,\nen las nubes, imponente.",
+      "rawTimestamp": "00:49:00",
+      "startMs": 49000,
+      "endMs": 66000,
+      "durationMs": 17000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "iVedle ya, ved al Señor!",
+        "Vedle ya venir en gloria,",
+        "coronado de victoria.",
+        "iSí, vendrá! iOh, sí, vendrá!"
+      ],
+      "text": "iVedle ya, ved al Señor!\nVedle ya venir en gloria,\ncoronado de victoria.\niSí, vendrá! iOh, sí, vendrá!",
+      "rawTimestamp": "01:06:00",
+      "startMs": 66000,
+      "endMs": 91000,
+      "durationMs": 25000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Las espinas, de despecho,",
+        "rayos rojos se han hecho,",
+        "y la caña se ha vuelto",
+        "regio cetro de su imperio."
+      ],
+      "text": "Las espinas, de despecho,\nrayos rojos se han hecho,\ny la caña se ha vuelto\nregio cetro de su imperio.",
+      "rawTimestamp": "01:31:00",
+      "startMs": 91000,
+      "endMs": 108000,
+      "durationMs": 17000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "iVedle ya, ved al Señor!",
+        "Síguenle ángeles gloriosos,",
+        "escuadrones majestuosos.",
+        "iSí, vendrá! iOh, sí, vendrá!"
+      ],
+      "text": "iVedle ya, ved al Señor!\nSíguenle ángeles gloriosos,\nescuadrones majestuosos.\niSí, vendrá! iOh, sí, vendrá!",
+      "rawTimestamp": "01:48:00",
+      "startMs": 108000,
+      "endMs": 134000,
+      "durationMs": 26000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "iAy! de aquel que no haya ido",
+        "a Jesús ni recibido",
+        "ropa santa, regalada,",
+        "para bodas adornada."
+      ],
+      "text": "iAy! de aquel que no haya ido\na Jesús ni recibido\nropa santa, regalada,\npara bodas adornada.",
+      "rawTimestamp": "02:14:00",
+      "startMs": 134000,
+      "endMs": 151000,
+      "durationMs": 17000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "iVedle ya, ved al Señor!",
+        "iAl encuentro del Esposo!",
+        "Es el día más dichoso.",
+        "iSí, vendrá! iOh, sí, vendrá!"
+      ],
+      "text": "iVedle ya, ved al Señor!\niAl encuentro del Esposo!\nEs el día más dichoso.\niSí, vendrá! iOh, sí, vendrá!",
+      "rawTimestamp": "02:31:00",
+      "startMs": 151000,
+      "endMs": 182831,
+      "durationMs": 31831
+    }
+  ]
+}

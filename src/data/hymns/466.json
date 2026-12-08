@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 466,
+  "paddedNumber": "466",
+  "title": "Guíame, ¡oh Salvador!",
+  "bibleReference": "Salmo 27:9",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "466 - Guiame, oh Salvador.mp3",
+      "durationMs": 167706
+    },
+    "instrumental": {
+      "file": "466 - Guiame, oh Salvador.mp3",
+      "durationMs": 167184
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Guíame, ¡oh Salvador!"
+      ],
+      "text": "Guíame, ¡oh Salvador!",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 21000,
+      "durationMs": 21000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Guíame, joh Salvador!,",
+        "por la senda de salud.",
+        "A tu lado no hay temor;",
+        "solo hay gozo, paz, quietud."
+      ],
+      "text": "Guíame, joh Salvador!,\npor la senda de salud.\nA tu lado no hay temor;\nsolo hay gozo, paz, quietud.",
+      "rawTimestamp": "00:21:00",
+      "startMs": 21000,
+      "endMs": 45000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "iCristo! iCristo!",
+        "iNo me dejes, oh Señor!",
+        "Siendo tú mi guía fiel,",
+        "saldré más que vencedor."
+      ],
+      "text": "iCristo! iCristo!\niNo me dejes, oh Señor!\nSiendo tú mi guía fiel,\nsaldré más que vencedor.",
+      "rawTimestamp": "00:45:00",
+      "startMs": 45000,
+      "endMs": 68000,
+      "durationMs": 23000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "No me dejes, joh Señor!,",
+        "mientras en el mundo esté.",
+        "Haz que arribe, sin temor,",
+        "donde en ti descansaré."
+      ],
+      "text": "No me dejes, joh Señor!,\nmientras en el mundo esté.\nHaz que arribe, sin temor,\ndonde en ti descansaré.",
+      "rawTimestamp": "01:08:00",
+      "startMs": 68000,
+      "endMs": 91000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "iCristo! iCristo!",
+        "iNo me dejes, oh Señor!",
+        "Siendo tú mi guía fiel,",
+        "saldré más que vencedor."
+      ],
+      "text": "iCristo! iCristo!\niNo me dejes, oh Señor!\nSiendo tú mi guía fiel,\nsaldré más que vencedor.",
+      "rawTimestamp": "01:31:00",
+      "startMs": 91000,
+      "endMs": 115000,
+      "durationMs": 24000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Tú, de mi alma salvación",
+        "en la ruda tempestad,",
+        "al venir la tentación,",
+        "ique me libre tu piedad!"
+      ],
+      "text": "Tú, de mi alma salvación\nen la ruda tempestad,\nal venir la tentación,\nique me libre tu piedad!",
+      "rawTimestamp": "01:55:00",
+      "startMs": 115000,
+      "endMs": 138000,
+      "durationMs": 23000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "iCristo! iCristo!",
+        "iNo me dejes, oh Señor!",
+        "Siendo tú mi guía fiel,",
+        "saldré más que vencedor."
+      ],
+      "text": "iCristo! iCristo!\niNo me dejes, oh Señor!\nSiendo tú mi guía fiel,\nsaldré más que vencedor.",
+      "rawTimestamp": "02:18:00",
+      "startMs": 138000,
+      "endMs": 167706,
+      "durationMs": 29706
+    }
+  ]
+}

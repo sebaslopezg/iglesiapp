@@ -1,0 +1,173 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 301,
+  "paddedNumber": "301",
+  "title": "Cristo es mi amante Salvador",
+  "bibleReference": "Juan 15:13",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "301 - Cristo es mi amante Salvador.mp3",
+      "durationMs": 189675
+    },
+    "instrumental": {
+      "file": "301 - Cristo es mi amante Salvador.mp3",
+      "durationMs": 190145
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Cristo es mi amante Salvador"
+      ],
+      "text": "Cristo es mi amante Salvador",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Cristo es mi amante Salvador,",
+        "mi bien, mi paz, mi luz;",
+        "pues demostró su grande amor",
+        "muriendo allá en la cruz."
+      ],
+      "text": "Cristo es mi amante Salvador,\nmi bien, mi paz, mi luz;\npues demostró su grande amor\nmuriendo allá en la cruz.",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 30000,
+      "durationMs": 21000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Cuando estoy triste encuentro",
+        "consolador y amigo fiel;"
+      ],
+      "text": "Cuando estoy triste encuentro\nconsolador y amigo fiel;",
+      "rawTimestamp": "00:30:00",
+      "startMs": 30000,
+      "endMs": 42000,
+      "durationMs": 12000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "consolador, amigo fiel",
+        "esJesÚS."
+      ],
+      "text": "consolador, amigo fiel\nesJesÚS.",
+      "rawTimestamp": "00:42:00",
+      "startMs": 42000,
+      "endMs": 52000,
+      "durationMs": 10000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Cristo es mi amante Salvador,",
+        "su sangre me compró;",
+        "por sus heridas y dolor",
+        "perfecta paz me dio."
+      ],
+      "text": "Cristo es mi amante Salvador,\nsu sangre me compró;\npor sus heridas y dolor\nperfecta paz me dio.",
+      "rawTimestamp": "00:52:00",
+      "startMs": 52000,
+      "endMs": 74000,
+      "durationMs": 22000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Dicha inmortal con él tendré,",
+        "y para siempre reinaré,",
+        "dicha inmortal allítendré",
+        "con Jesús."
+      ],
+      "text": "Dicha inmortal con él tendré,\ny para siempre reinaré,\ndicha inmortal allítendré\ncon Jesús.",
+      "rawTimestamp": "01:14:00",
+      "startMs": 74000,
+      "endMs": 97000,
+      "durationMs": 23000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Cristo es mi amante Salvador,",
+        "mi etemo Redentor.",
+        "jamás podré satisfacer",
+        "la deuda de su amor!"
+      ],
+      "text": "Cristo es mi amante Salvador,\nmi etemo Redentor.\njamás podré satisfacer\nla deuda de su amor!",
+      "rawTimestamp": "01:37:00",
+      "startMs": 97000,
+      "endMs": 118000,
+      "durationMs": 21000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Le seguiré, pues, en la luz,",
+        "no temeré llevar su cruz,",
+        "no temeré llevar la cruz",
+        "de Jesús."
+      ],
+      "text": "Le seguiré, pues, en la luz,\nno temeré llevar su cruz,\nno temeré llevar la cruz\nde Jesús.",
+      "rawTimestamp": "01:58:00",
+      "startMs": 118000,
+      "endMs": 140000,
+      "durationMs": 22000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Cristo es mi amante Salvador.",
+        "Por él salvado soy;",
+        "la Roca es de la eternidad",
+        "en quien seguro estoy."
+      ],
+      "text": "Cristo es mi amante Salvador.\nPor él salvado soy;\nla Roca es de la eternidad\nen quien seguro estoy.",
+      "rawTimestamp": "02:20:00",
+      "startMs": 140000,
+      "endMs": 162000,
+      "durationMs": 22000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Gloria inmortal con él tendré,",
+        "y para siempre reinaré,",
+        "gloria inmortal allítendré",
+        "con Jesús."
+      ],
+      "text": "Gloria inmortal con él tendré,\ny para siempre reinaré,\ngloria inmortal allítendré\ncon Jesús.",
+      "rawTimestamp": "02:42:00",
+      "startMs": 162000,
+      "endMs": 189675,
+      "durationMs": 27675
+    }
+  ]
+}

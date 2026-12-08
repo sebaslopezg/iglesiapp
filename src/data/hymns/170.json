@@ -1,0 +1,169 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 170,
+  "paddedNumber": "170",
+  "title": "La segunda venida de Cristo",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "170 - La segunda venida de Cristo.mp3",
+      "durationMs": 235258
+    },
+    "instrumental": {
+      "file": "170 - La segunda venida de Cristo.mp3",
+      "durationMs": 235468
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "La segunda venida de Cristo"
+      ],
+      "text": "La segunda venida de Cristo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "La segunda venida de Cristo",
+        "un suceso imponente será,",
+        "tan grandioso cual nunca fue visto;",
+        "más glori oso jamás se verá.",
+        "De los cielos el Hijo del hombre"
+      ],
+      "text": "La segunda venida de Cristo\nun suceso imponente será,\ntan grandioso cual nunca fue visto;\nmás glori oso jamás se verá.\nDe los cielos el Hijo del hombre",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 37000,
+      "durationMs": 27000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "en la gloria del Padre vendrá;",
+        "\"Verdadero y Fiel\" es su nombre,",
+        "y el cetro del reino tendrá,",
+        "\"Verdadero y Fiel\" es su nombre,",
+        "y el cetro del reino tendrá."
+      ],
+      "text": "en la gloria del Padre vendrá;\n\"Verdadero y Fiel\" es su nombre,\ny el cetro del reino tendrá,\n\"Verdadero y Fiel\" es su nombre,\ny el cetro del reino tendrá.",
+      "rawTimestamp": "00:37:00",
+      "startMs": 37000,
+      "endMs": 64000,
+      "durationMs": 27000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Cual relámpago, luce del este",
+        "una nube con luz de crisol,",
+        "cuyo brillo, que alcanza al oeste,",
+        "sobrepuja los rayos del sol;",
+        "es la hueste de ángeles santos,"
+      ],
+      "text": "Cual relámpago, luce del este\nuna nube con luz de crisol,\ncuyo brillo, que alcanza al oeste,\nsobrepuja los rayos del sol;\nes la hueste de ángeles santos,",
+      "rawTimestamp": "01:04:00",
+      "startMs": 64000,
+      "endMs": 91000,
+      "durationMs": 27000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "refulgentes de gloria y luz,",
+        "que escoltan y loan con cantos",
+        "al invicto y glorioso Jesús,",
+        "que escoltan y loan con cantos",
+        "al invicto y glorioso Jesús."
+      ],
+      "text": "refulgentes de gloria y luz,\nque escoltan y loan con cantos\nal invicto y glorioso Jesús,\nque escoltan y loan con cantos\nal invicto y glorioso Jesús.",
+      "rawTimestamp": "01:31:00",
+      "startMs": 91000,
+      "endMs": 118000,
+      "durationMs": 27000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Los impíos de miedo se espantan",
+        "y perecen al ver al Señor;",
+        "mas los justos las manos levantan",
+        "hacia Cristo, su buen Redentor.",
+        "Contemp (ando sus gratos fulgores,"
+      ],
+      "text": "Los impíos de miedo se espantan\ny perecen al ver al Señor;\nmas los justos las manos levantan\nhacia Cristo, su buen Redentor.\nContemp (ando sus gratos fulgores,",
+      "rawTimestamp": "01:58:00",
+      "startMs": 118000,
+      "endMs": 145000,
+      "durationMs": 27000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "le aclaman con férvida voz:",
+        "\"Rey de reyes, Señor de señores;",
+        "mil hosannas al Hijo de Dios\",",
+        "\"Rey de reyes, Señor de señores;",
+        "mil hosannas al Hijo de Dios\"."
+      ],
+      "text": "le aclaman con férvida voz:\n\"Rey de reyes, Señor de señores;\nmil hosannas al Hijo de Dios\",\n\"Rey de reyes, Señor de señores;\nmil hosannas al Hijo de Dios\".",
+      "rawTimestamp": "02:25:00",
+      "startMs": 145000,
+      "endMs": 172000,
+      "durationMs": 27000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Del sepulcro los lazos quebranta",
+        "que ataban al pobre mortal;",
+        "a sus santos Jesús los levanta",
+        "revestidos de luz inmortal.",
+        "Y los lleva consigo al cielo,"
+      ],
+      "text": "Del sepulcro los lazos quebranta\nque ataban al pobre mortal;\na sus santos Jesús los levanta\nrevestidos de luz inmortal.\nY los lleva consigo al cielo,",
+      "rawTimestamp": "02:52:00",
+      "startMs": 172000,
+      "endMs": 199000,
+      "durationMs": 27000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "los corona y palmas les da,",
+        "y entonces disfrutan sin velo",
+        "la presencia del Dios Jehová,",
+        "y entonces disfrutan sin velo",
+        "la presencia del Dios Jehová."
+      ],
+      "text": "los corona y palmas les da,\ny entonces disfrutan sin velo\nla presencia del Dios Jehová,\ny entonces disfrutan sin velo\nla presencia del Dios Jehová.",
+      "rawTimestamp": "03:19:00",
+      "startMs": 199000,
+      "endMs": 235258,
+      "durationMs": 36258
+    }
+  ]
+}

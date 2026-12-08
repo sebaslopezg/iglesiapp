@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 439,
+  "paddedNumber": "439",
+  "title": "¡Oh!, quién pudiera andar con Dios",
+  "bibleReference": "Génesis 6:9",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "439 - Oh, quien pudiera andar con Dios.mp3",
+      "durationMs": 117838
+    },
+    "instrumental": {
+      "file": "439 - Oh, quien pudiera andar con Dios.mp3",
+      "durationMs": 117891
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¡Oh!, quién pudiera andar con Dios"
+      ],
+      "text": "¡Oh!, quién pudiera andar con Dios",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 15000,
+      "durationMs": 15000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "iOh!, quién pudiera andar con",
+        "Dios,",
+        "su dulce paz gozar,"
+      ],
+      "text": "iOh!, quién pudiera andar con\nDios,\nsu dulce paz gozar,",
+      "rawTimestamp": "00:15:00",
+      "startMs": 15000,
+      "endMs": 32000,
+      "durationMs": 17000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "volviendo a ver de nuevo",
+        "el sol",
+        "de santidad y amor."
+      ],
+      "text": "volviendo a ver de nuevo\nel sol\nde santidad y amor.",
+      "rawTimestamp": "00:32:00",
+      "startMs": 32000,
+      "endMs": 48000,
+      "durationMs": 16000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "iOh!, tiempo aquel en que oí",
+        "la dulce voz de Dios;",
+        "su fiel acento de amor",
+        "oyó mi corazón."
+      ],
+      "text": "iOh!, tiempo aquel en que oí\nla dulce voz de Dios;\nsu fiel acento de amor\noyó mi corazón.",
+      "rawTimestamp": "00:48:00",
+      "startMs": 48000,
+      "endMs": 80000,
+      "durationMs": 32000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Contrito hoy me acerco a ti,",
+        "pidi endo tu merced.",
+        "Perdona el pecado vil",
+        "con que te contristé."
+      ],
+      "text": "Contrito hoy me acerco a ti,\npidi endo tu merced.\nPerdona el pecado vil\ncon que te contristé.",
+      "rawTimestamp": "01:20:00",
+      "startMs": 80000,
+      "endMs": 117838,
+      "durationMs": 37838
+    }
+  ]
+}

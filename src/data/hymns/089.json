@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 89,
+  "paddedNumber": "089",
+  "title": "Cristianos alegraos hoy",
+  "bibleReference": "Mateo 2:10",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "089 - Cristianos alegraos hoy.mp3",
+      "durationMs": 122723
+    },
+    "instrumental": {
+      "file": "089 - Cristianos alegraos hoy.mp3",
+      "durationMs": 122462
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Cristianos alegraos hoy"
+      ],
+      "text": "Cristianos alegraos hoy",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 6000,
+      "durationMs": 6000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Cristianos, alegraos hoy",
+        "con alma, corazón y voz.",
+        "Ha nacido hoy Jesús,",
+        "presten todos atención."
+      ],
+      "text": "Cristianos, alegraos hoy\ncon alma, corazón y voz.\nHa nacido hoy Jesús,\npresten todos atención.",
+      "rawTimestamp": "00:06:00",
+      "startMs": 6000,
+      "endMs": 23000,
+      "durationMs": 17000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Buey y asno acompañan",
+        "al bebé en el mesón.",
+        "Cristo ya nació,",
+        "Cristo ya nació."
+      ],
+      "text": "Buey y asno acompañan\nal bebé en el mesón.\nCristo ya nació,\nCristo ya nació.",
+      "rawTimestamp": "00:23:00",
+      "startMs": 23000,
+      "endMs": 39000,
+      "durationMs": 16000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Cristianos, alegraos hoy",
+        "con alma, corazón y voz.",
+        "Escuchad la bendición,",
+        "fue por esto que él nació."
+      ],
+      "text": "Cristianos, alegraos hoy\ncon alma, corazón y voz.\nEscuchad la bendición,\nfue por esto que él nació.",
+      "rawTimestamp": "00:39:00",
+      "startMs": 39000,
+      "endMs": 56000,
+      "durationMs": 17000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Las ventanas de los cielos",
+        "al nacer él las abrió.",
+        "Cristo ya nació,",
+        "Cristo ya nació."
+      ],
+      "text": "Las ventanas de los cielos\nal nacer él las abrió.\nCristo ya nació,\nCristo ya nació.",
+      "rawTimestamp": "00:56:00",
+      "startMs": 56000,
+      "endMs": 73000,
+      "durationMs": 17000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Cristianos, alegraos hoy",
+        "con alma, corazón y voz.",
+        "No más miedo a morir:",
+        "él nos vino a salvar."
+      ],
+      "text": "Cristianos, alegraos hoy\ncon alma, corazón y voz.\nNo más miedo a morir:\nél nos vino a salvar.",
+      "rawTimestamp": "01:13:00",
+      "startMs": 73000,
+      "endMs": 90000,
+      "durationMs": 17000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Él nos llama a todos hoy,",
+        "la vida eterna quiere dar-",
+        "Cristo ya nació,",
+        "Cristo ya nació."
+      ],
+      "text": "Él nos llama a todos hoy,\nla vida eterna quiere dar-\nCristo ya nació,\nCristo ya nació.",
+      "rawTimestamp": "01:30:00",
+      "startMs": 90000,
+      "endMs": 122723,
+      "durationMs": 32723
+    }
+  ]
+}

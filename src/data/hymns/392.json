@@ -1,0 +1,177 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 392,
+  "paddedNumber": "392",
+  "title": "Hay quien vela mis pisadas",
+  "bibleReference": "Salmo 23:4",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "392 - Hay quien vela mis pisadas.mp3",
+      "durationMs": 208352
+    },
+    "instrumental": {
+      "file": "392 - Hay quien vela mis pisadas.mp3",
+      "durationMs": 208666
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Hay quien vela mis pisadas"
+      ],
+      "text": "Hay quien vela mis pisadas",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Hay quien vela mis pisadas",
+        "en la sombra y en la luz;",
+        "por las sendas escarpadas",
+        "me acompañará Jesús."
+      ],
+      "text": "Hay quien vela mis pisadas\nen la sombra y en la luz;\npor las sendas escarpadas\nme acompañará Jesús.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 30000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Por los valles, por los montes,",
+        "do me lleva su bondad,",
+        "miro yo los horizontes",
+        "de una nueva claridad."
+      ],
+      "text": "Por los valles, por los montes,\ndo me lleva su bondad,\nmiro yo los horizontes\nde una nueva claridad.",
+      "rawTimestamp": "00:30:00",
+      "startMs": 30000,
+      "endMs": 51000,
+      "durationMs": 21000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Hay quien vela mis pisadas",
+        "y mi senda trazará.",
+        "A las célicas moradas",
+        "es Jesús quien me guiará."
+      ],
+      "text": "Hay quien vela mis pisadas\ny mi senda trazará.\nA las célicas moradas\nes Jesús quien me guiará.",
+      "rawTimestamp": "00:51:00",
+      "startMs": 51000,
+      "endMs": 73000,
+      "durationMs": 22000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Hay contacto que me explica",
+        "la presencia del Señor;",
+        "él mis penas santifica",
+        "y me libra del temor."
+      ],
+      "text": "Hay contacto que me explica\nla presencia del Señor;\nél mis penas santifica\ny me libra del temor.",
+      "rawTimestamp": "01:13:00",
+      "startMs": 73000,
+      "endMs": 94000,
+      "durationMs": 21000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Cristo con su mano herida",
+        "protección me puede dar",
+        "cuando cruzo de la vida",
+        "el inquieto y fiero mar."
+      ],
+      "text": "Cristo con su mano herida\nprotección me puede dar\ncuando cruzo de la vida\nel inquieto y fiero mar.",
+      "rawTimestamp": "01:34:00",
+      "startMs": 94000,
+      "endMs": 116000,
+      "durationMs": 22000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Hay quien vela mis pisadas",
+        "y mi senda trazará.",
+        "A las célicas moradas",
+        "es Jesús quien me guiará."
+      ],
+      "text": "Hay quien vela mis pisadas\ny mi senda trazará.\nA las célicas moradas\nes Jesús quien me guiará.",
+      "rawTimestamp": "01:56:00",
+      "startMs": 116000,
+      "endMs": 137000,
+      "durationMs": 21000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Tengo Amigo, fiel y amante,",
+        "de infinita compasión,",
+        "que confi ere paz constante",
+        "al contrito corazón."
+      ],
+      "text": "Tengo Amigo, fiel y amante,\nde infinita compasión,\nque confi ere paz constante\nal contrito corazón.",
+      "rawTimestamp": "02:17:00",
+      "startMs": 137000,
+      "endMs": 159000,
+      "durationMs": 22000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "En su amor hay eficacia,",
+        "es amigo siempre fiel,",
+        "hay en él verdad y gracia,",
+        "es mi escudo y mi broquel."
+      ],
+      "text": "En su amor hay eficacia,\nes amigo siempre fiel,\nhay en él verdad y gracia,\nes mi escudo y mi broquel.",
+      "rawTimestamp": "02:39:00",
+      "startMs": 159000,
+      "endMs": 180000,
+      "durationMs": 21000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 9",
+      "lines": [
+        "Hay quien vela mis pisadas",
+        "y mi senda trazará.",
+        "A las célicas moradas",
+        "es Jesús quien me guiará."
+      ],
+      "text": "Hay quien vela mis pisadas\ny mi senda trazará.\nA las célicas moradas\nes Jesús quien me guiará.",
+      "rawTimestamp": "03:00:00",
+      "startMs": 180000,
+      "endMs": 208352,
+      "durationMs": 28352
+    }
+  ]
+}

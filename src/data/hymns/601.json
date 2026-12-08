@@ -1,0 +1,154 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 601,
+  "paddedNumber": "601",
+  "title": "Cuando leo en la Biblia",
+  "bibleReference": "Mateo 19:14",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "601 - Cuando leo en la Biblia.mp3",
+      "durationMs": 121025
+    },
+    "instrumental": {
+      "file": "601 - Cuando leo en la Biblia.mp3",
+      "durationMs": 120607
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Cuando leo en la Biblia"
+      ],
+      "text": "Cuando leo en la Biblia",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 11000,
+      "durationMs": 11000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Cuando leo en la Biblia",
+        "cómo llama Jesús",
+        "y bendice a los niños con amor,"
+      ],
+      "text": "Cuando leo en la Biblia\ncómo llama Jesús\ny bendice a los niños con amor,",
+      "rawTimestamp": "00:11:00",
+      "startMs": 11000,
+      "endMs": 25000,
+      "durationMs": 14000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "yo también quisiera estar,",
+        "y con ellos descansar",
+        "en los brazos del tierno Salvador."
+      ],
+      "text": "yo también quisiera estar,\ny con ellos descansar\nen los brazos del tierno Salvador.",
+      "rawTimestamp": "00:25:00",
+      "startMs": 25000,
+      "endMs": 38000,
+      "durationMs": 13000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Ver quisiera sus manos",
+        "sobre mí reposar,",
+        "cariñosos abrazos de él sentir;"
+      ],
+      "text": "Ver quisiera sus manos\nsobre mí reposar,\ncariñosos abrazos de él sentir;",
+      "rawTimestamp": "00:38:00",
+      "startMs": 38000,
+      "endMs": 51000,
+      "durationMs": 13000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "su mirada disfrutar,",
+        "las palabras escuchar:",
+        "\"A los niños dejad a mí venir\"."
+      ],
+      "text": "su mirada disfrutar,\nlas palabras escuchar:\n\"A los niños dejad a mí venir\".",
+      "rawTimestamp": "00:51:00",
+      "startMs": 51000,
+      "endMs": 64000,
+      "durationMs": 13000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "iCuántos hay que no saben",
+        "de la bella mansión,",
+        "y no quieren a Cristo recibir!"
+      ],
+      "text": "iCuántos hay que no saben\nde la bella mansión,\ny no quieren a Cristo recibir!",
+      "rawTimestamp": "01:04:00",
+      "startMs": 64000,
+      "endMs": 77000,
+      "durationMs": 13000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Les quisiera yo mostrar",
+        "que para ellos hay lugar",
+        "en el cielo, do los convida a ir."
+      ],
+      "text": "Les quisiera yo mostrar\nque para ellos hay lugar\nen el cielo, do los convida a ir.",
+      "rawTimestamp": "01:17:00",
+      "startMs": 77000,
+      "endMs": 90000,
+      "durationMs": 13000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Yo espero aquel día",
+        "venturoso, sin fin,",
+        "el más grande, el más lúcido, el",
+        "mejor,"
+      ],
+      "text": "Yo espero aquel día\nventuroso, sin fin,\nel más grande, el más lúcido, el\nmejor,",
+      "rawTimestamp": "01:30:00",
+      "startMs": 90000,
+      "endMs": 103000,
+      "durationMs": 13000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "cuando de toda nación,",
+        "niños mil sin distinción",
+        "a los brazos acudan del Señor."
+      ],
+      "text": "cuando de toda nación,\nniños mil sin distinción\na los brazos acudan del Señor.",
+      "rawTimestamp": "01:43:00",
+      "startMs": 103000,
+      "endMs": 121025,
+      "durationMs": 18025
+    }
+  ]
+}

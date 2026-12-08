@@ -1,0 +1,125 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 11,
+  "paddedNumber": "011",
+  "title": "Alma, bendice al Señor",
+  "bibleReference": "Salmo 103:1-6",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "011 - Alma, bendice al Senor.mp3",
+      "durationMs": 139076
+    },
+    "instrumental": {
+      "file": "011 - Alma, bendice al Senor.mp3",
+      "durationMs": 139024
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Alma, bendice al Señor"
+      ],
+      "text": "Alma, bendice al Señor",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 15000,
+      "durationMs": 15000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Alma, bendice al Señor, Rey",
+        "potente de gloria;",
+        "de sus mercedes esté viva en ti la",
+        "memoria."
+      ],
+      "text": "Alma, bendice al Señor, Rey\npotente de gloria;\nde sus mercedes esté viva en ti la\nmemoria.",
+      "rawTimestamp": "00:15:00",
+      "startMs": 15000,
+      "endMs": 37000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "iOh, despertad! Y con salterio",
+        "entonad",
+        "himnos de honor y victoria."
+      ],
+      "text": "iOh, despertad! Y con salterio\nentonad\nhimnos de honor y victoria.",
+      "rawTimestamp": "00:37:00",
+      "startMs": 37000,
+      "endMs": 54000,
+      "durationMs": 17000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Alma, bendice al Señor que a los",
+        "cielos gobierna,",
+        "yte conduce paciente con mano",
+        "paterna;"
+      ],
+      "text": "Alma, bendice al Señor que a los\ncielos gobierna,\nyte conduce paciente con mano\npaterna;",
+      "rawTimestamp": "00:54:00",
+      "startMs": 54000,
+      "endMs": 75000,
+      "durationMs": 21000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "te perdonó, de todo mal te libró,",
+        "porque su gracia es eterna."
+      ],
+      "text": "te perdonó, de todo mal te libró,\nporque su gracia es eterna.",
+      "rawTimestamp": "01:15:00",
+      "startMs": 75000,
+      "endMs": 92000,
+      "durationMs": 17000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Alma, bendice al Señor, de tu vida",
+        "es la fuente",
+        "que te creó, y en salud te sostiene",
+        "clemente;"
+      ],
+      "text": "Alma, bendice al Señor, de tu vida\nes la fuente\nque te creó, y en salud te sostiene\nclemente;",
+      "rawTimestamp": "01:32:00",
+      "startMs": 92000,
+      "endMs": 113000,
+      "durationMs": 21000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "tu defensor en todo trance y",
+        "dolor;",
+        "su diestra es omnipotente."
+      ],
+      "text": "tu defensor en todo trance y\ndolor;\nsu diestra es omnipotente.",
+      "rawTimestamp": "01:53:00",
+      "startMs": 113000,
+      "endMs": 139076,
+      "durationMs": 26076
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 452,
+  "paddedNumber": "452",
+  "title": "Contigo quiero andar",
+  "bibleReference": "Génesis 522",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "452 - Contigo quiero andar.mp3",
+      "durationMs": 164937
+    },
+    "instrumental": {
+      "file": "452 - Contigo quiero andar.mp3",
+      "durationMs": 164885
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Contigo quiero andar"
+      ],
+      "text": "Contigo quiero andar",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 19000,
+      "durationMs": 19000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Contigo quiero andar, oh Dios,",
+        "tal como Enoc, en pos de ti.",
+        "Mi temblorosa mano ten;"
+      ],
+      "text": "Contigo quiero andar, oh Dios,\ntal como Enoc, en pos de ti.\nMi temblorosa mano ten;",
+      "rawTimestamp": "00:19:00",
+      "startMs": 19000,
+      "endMs": 40000,
+      "durationMs": 21000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "tu voz ya calme el vaivén.",
+        "La senda oscura al transitar,",
+        "Jesús, contigo quiero andar."
+      ],
+      "text": "tu voz ya calme el vaivén.\nLa senda oscura al transitar,\nJesús, contigo quiero andar.",
+      "rawTimestamp": "00:40:00",
+      "startMs": 40000,
+      "endMs": 62000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "No puedo solo andar, Señor:",
+        "tormentas rugen en redor,",
+        "rodéanme engaños mil,",
+        "me acosa el enemigo vil."
+      ],
+      "text": "No puedo solo andar, Señor:\ntormentas rugen en redor,\nrodéanme engaños mil,\nme acosa el enemigo vil.",
+      "rawTimestamp": "01:02:00",
+      "startMs": 62000,
+      "endMs": 89000,
+      "durationMs": 27000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "iOh, calma el borrascoso mar!",
+        "Jesús, contigo quiero andar."
+      ],
+      "text": "iOh, calma el borrascoso mar!\nJesús, contigo quiero andar.",
+      "rawTimestamp": "01:29:00",
+      "startMs": 89000,
+      "endMs": 103000,
+      "durationMs": 14000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Mi mano ten, pues; de hoy en",
+        "más,",
+        "del mundo el mal dejando",
+        "atrás,"
+      ],
+      "text": "Mi mano ten, pues; de hoy en\nmás,\ndel mundo el mal dejando\natrás,",
+      "rawTimestamp": "01:43:00",
+      "startMs": 103000,
+      "endMs": 117000,
+      "durationMs": 14000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "valiente seguiré tu luz,",
+        "con la bandera de la cruz.",
+        "Espero en Sion poder entrar,",
+        "do yo contigo quiero andar."
+      ],
+      "text": "valiente seguiré tu luz,\ncon la bandera de la cruz.\nEspero en Sion poder entrar,\ndo yo contigo quiero andar.",
+      "rawTimestamp": "01:57:00",
+      "startMs": 117000,
+      "endMs": 164937,
+      "durationMs": 47937
+    }
+  ]
+}

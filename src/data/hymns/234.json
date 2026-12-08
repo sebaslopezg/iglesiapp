@@ -1,0 +1,174 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 234,
+  "paddedNumber": "234",
+  "title": "¿Temes que en la lucha?",
+  "bibleReference": "Juan 14:23",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "234 - Temes que en la lucha.mp3",
+      "durationMs": 145267
+    },
+    "instrumental": {
+      "file": "234 - Temes que en la lucha.mp3",
+      "durationMs": 145110
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¿Temes que en la lucha?"
+      ],
+      "text": "¿Temes que en la lucha?",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "¿Temes que en la lucha",
+        "no podrás vencer?,",
+        "¿que con las tinieblas",
+        "has de contender?"
+      ],
+      "text": "¿Temes que en la lucha\nno podrás vencer?,\n¿que con las tinieblas\nhas de contender?",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 20000,
+      "durationMs": 11000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Abre, pues, la puerta",
+        "de tu corazón,",
+        "deja al Salvador entrar."
+      ],
+      "text": "Abre, pues, la puerta\nde tu corazón,\ndeja al Salvador entrar.",
+      "rawTimestamp": "00:20:00",
+      "startMs": 20000,
+      "endMs": 30000,
+      "durationMs": 10000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Deja al Salvador entrar,",
+        "deja al Salvador entrar;",
+        "abre, pues, la puerta de tu corazón,",
+        "y entrará el Salvador."
+      ],
+      "text": "Deja al Salvador entrar,\ndeja al Salvador entrar;\nabre, pues, la puerta de tu corazón,\ny entrará el Salvador.",
+      "rawTimestamp": "00:30:00",
+      "startMs": 30000,
+      "endMs": 52000,
+      "durationMs": 22000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "¿Es tu fe muy débil en",
+        "la oscuridad?",
+        "¿Son tus fuerzas pocas contra",
+        "la maldad?"
+      ],
+      "text": "¿Es tu fe muy débil en\nla oscuridad?\n¿Son tus fuerzas pocas contra\nla maldad?",
+      "rawTimestamp": "00:52:00",
+      "startMs": 52000,
+      "endMs": 64000,
+      "durationMs": 12000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Abre, pues, la puerta de",
+        "tu corazón,",
+        "deja al Salvador entrar."
+      ],
+      "text": "Abre, pues, la puerta de\ntu corazón,\ndeja al Salvador entrar.",
+      "rawTimestamp": "01:04:00",
+      "startMs": 64000,
+      "endMs": 74000,
+      "durationMs": 10000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Deja al Salvador entrar,",
+        "deja al Salvador entrar;",
+        "abre, pues, la puerta de tu corazón,",
+        "y entrará el Salvador."
+      ],
+      "text": "Deja al Salvador entrar,\ndeja al Salvador entrar;\nabre, pues, la puerta de tu corazón,\ny entrará el Salvador.",
+      "rawTimestamp": "01:14:00",
+      "startMs": 74000,
+      "endMs": 96000,
+      "durationMs": 22000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "¿Quieres ir gozándote en",
+        "la senda aquí?",
+        "¿Quieres que el Señorte",
+        "utilice a ti?"
+      ],
+      "text": "¿Quieres ir gozándote en\nla senda aquí?\n¿Quieres que el Señorte\nutilice a ti?",
+      "rawTimestamp": "01:36:00",
+      "startMs": 96000,
+      "endMs": 107000,
+      "durationMs": 11000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Abre, pues, la puerta",
+        "de tu corazón,",
+        "deja al Salvador entrar."
+      ],
+      "text": "Abre, pues, la puerta\nde tu corazón,\ndeja al Salvador entrar.",
+      "rawTimestamp": "01:47:00",
+      "startMs": 107000,
+      "endMs": 118000,
+      "durationMs": 11000
+    },
+    {
+      "index": 10,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Deja al Salvador entrar,",
+        "deja al Salvador entrar;",
+        "abre, pues, la puerta de tu corazón,",
+        "y entrará el Salvador."
+      ],
+      "text": "Deja al Salvador entrar,\ndeja al Salvador entrar;\nabre, pues, la puerta de tu corazón,\ny entrará el Salvador.",
+      "rawTimestamp": "01:58:00",
+      "startMs": 118000,
+      "endMs": 145267,
+      "durationMs": 27267
+    }
+  ]
+}

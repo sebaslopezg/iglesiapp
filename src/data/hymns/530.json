@@ -1,0 +1,101 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 530,
+  "paddedNumber": "530",
+  "title": "Somos un pequeño pueblo muy feliz",
+  "bibleReference": "Lucas 12:32",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "530 - Somos un pequeno pueblo muy feliz.mp3",
+      "durationMs": 75154
+    },
+    "instrumental": {
+      "file": "530 - Somos un pequeno pueblo muy feliz.mp3",
+      "durationMs": 75207
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Somos un pequeño pueblo muy feliz"
+      ],
+      "text": "Somos un pequeño pueblo muy feliz",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Somos un pequeño pueblo muy",
+        "feliz,",
+        "somos un pequeño pueblo muy",
+        "feliz."
+      ],
+      "text": "Somos un pequeño pueblo muy\nfeliz,\nsomos un pequeño pueblo muy\nfeliz.",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 18000,
+      "durationMs": 9000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Cristo es nuestro Salvador",
+        "y muy pronto volverá.",
+        "Somos un pequeño pueblo muy",
+        "feliz."
+      ],
+      "text": "Cristo es nuestro Salvador\ny muy pronto volverá.\nSomos un pequeño pueblo muy\nfeliz.",
+      "rawTimestamp": "00:18:00",
+      "startMs": 18000,
+      "endMs": 29000,
+      "durationMs": 11000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Hay señales del regreso de Jesús,",
+        "pues hay guerras, hay temor y",
+        "ansiedad;",
+        "pestes y hambre por doquier,",
+        "y aumenta la maldad;",
+        "pronto Cristo nos traerá liberación."
+      ],
+      "text": "Hay señales del regreso de Jesús,\npues hay guerras, hay temor y\nansiedad;\npestes y hambre por doquier,\ny aumenta la maldad;\npronto Cristo nos traerá liberación.",
+      "rawTimestamp": "00:29:00",
+      "startMs": 29000,
+      "endMs": 49000,
+      "durationMs": 20000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Poco falta para el día del Señor,",
+        "late nuestro corazón con emoción.",
+        "Pronto vamos a elevar",
+        "la mirada para ver",
+        "a Jesús viniendo en gloria y",
+        "majestad."
+      ],
+      "text": "Poco falta para el día del Señor,\nlate nuestro corazón con emoción.\nPronto vamos a elevar\nla mirada para ver\na Jesús viniendo en gloria y\nmajestad.",
+      "rawTimestamp": "00:49:00",
+      "startMs": 49000,
+      "endMs": 75154,
+      "durationMs": 26154
+    }
+  ]
+}

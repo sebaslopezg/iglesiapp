@@ -1,0 +1,281 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 191,
+  "paddedNumber": "191",
+  "title": "La nueva proclamad",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "191 - La nueva proclamad.mp3",
+      "durationMs": 314122
+    },
+    "instrumental": {
+      "file": "191 - La nueva proclamad.mp3",
+      "durationMs": 314697
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "La nueva proclamad"
+      ],
+      "text": "La nueva proclamad",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "La nueva proclamad",
+        "doquier que el hombre esté,",
+        "doquier haya aflicción,",
+        "miserias y dolor;"
+      ],
+      "text": "La nueva proclamad\ndoquier que el hombre esté,\ndoquier haya aflicción,\nmiserias y dolor;",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 28000,
+      "durationMs": 19000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "cristianos, anunciad",
+        "que el Padre nos envió",
+        "elfiel Consolador."
+      ],
+      "text": "cristianos, anunciad\nque el Padre nos envió\nelfiel Consolador.",
+      "rawTimestamp": "00:28:00",
+      "startMs": 28000,
+      "endMs": 45000,
+      "durationMs": 17000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Al mundo vino ya",
+        "el fiel Consolador",
+        "que Dios nos prometió,",
+        "la prenda de su amor;"
+      ],
+      "text": "Al mundo vino ya\nel fiel Consolador\nque Dios nos prometió,\nla prenda de su amor;",
+      "rawTimestamp": "00:45:00",
+      "startMs": 45000,
+      "endMs": 65000,
+      "durationMs": 20000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "doquier que el hombre esté,",
+        "decid que descendió",
+        "el fiel Consolador."
+      ],
+      "text": "doquier que el hombre esté,\ndecid que descendió\nel fiel Consolador.",
+      "rawTimestamp": "01:05:00",
+      "startMs": 65000,
+      "endMs": 84000,
+      "durationMs": 19000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "La noche ya pasó;",
+        ".rillando está la luz",
+        "que habrá de disipar",
+        "lás sombras del terror;"
+      ],
+      "text": "La noche ya pasó;\n.rillando está la luz\nque habrá de disipar\nlás sombras del terror;",
+      "rawTimestamp": "01:24:00",
+      "startMs": 84000,
+      "endMs": 103000,
+      "durationMs": 19000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "es para el pecador",
+        "la aurora celestial",
+        "el fiel Consolador."
+      ],
+      "text": "es para el pecador\nla aurora celestial\nel fiel Consolador.",
+      "rawTimestamp": "01:43:00",
+      "startMs": 103000,
+      "endMs": 120000,
+      "durationMs": 17000
+    },
+    {
+      "index": 8,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Al mundo vino ya",
+        "el fiel Consolador",
+        "que Dios nos prometió,",
+        "la prenda de su amor;"
+      ],
+      "text": "Al mundo vino ya\nel fiel Consolador\nque Dios nos prometió,\nla prenda de su amor;",
+      "rawTimestamp": "02:00:00",
+      "startMs": 120000,
+      "endMs": 139000,
+      "durationMs": 19000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "doquier que el hombre esté,",
+        "decid que descendió",
+        "el fiel Consolador."
+      ],
+      "text": "doquier que el hombre esté,\ndecid que descendió\nel fiel Consolador.",
+      "rawTimestamp": "02:19:00",
+      "startMs": 139000,
+      "endMs": 158000,
+      "durationMs": 19000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "Es él quien da salud",
+        "y plena libertad",
+        "a los que encadenó",
+        "e fiero tentador;"
+      ],
+      "text": "Es él quien da salud\ny plena libertad\na los que encadenó\ne fiero tentador;",
+      "rawTimestamp": "02:38:00",
+      "startMs": 158000,
+      "endMs": 177000,
+      "durationMs": 19000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "los rotos hierros hoy",
+        "dirán que vino ya",
+        "el fiel Consolador."
+      ],
+      "text": "los rotos hierros hoy\ndirán que vino ya\nel fiel Consolador.",
+      "rawTimestamp": "02:57:00",
+      "startMs": 177000,
+      "endMs": 195000,
+      "durationMs": 18000
+    },
+    {
+      "index": 12,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Al mundo vino ya",
+        "el fiel Consolador",
+        "que Dios nos prometió,",
+        "la prenda de su amor;"
+      ],
+      "text": "Al mundo vino ya\nel fiel Consolador\nque Dios nos prometió,\nla prenda de su amor;",
+      "rawTimestamp": "03:15:00",
+      "startMs": 195000,
+      "endMs": 214000,
+      "durationMs": 19000
+    },
+    {
+      "index": 13,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "doquier que el hombre esté,",
+        "decid que descendió",
+        "el fiel Consolador."
+      ],
+      "text": "doquier que el hombre esté,\ndecid que descendió\nel fiel Consolador.",
+      "rawTimestamp": "03:34:00",
+      "startMs": 214000,
+      "endMs": 232000,
+      "durationMs": 18000
+    },
+    {
+      "index": 14,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "Mi lengua mueve tú,",
+        "que sepa hablar aquí",
+        "del don que recibí,",
+        "oh grande Dios de amor,"
+      ],
+      "text": "Mi lengua mueve tú,\nque sepa hablar aquí\ndel don que recibí,\noh grande Dios de amor,",
+      "rawTimestamp": "03:52:00",
+      "startMs": 232000,
+      "endMs": 252000,
+      "durationMs": 20000
+    },
+    {
+      "index": 15,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "al renovar en mí",
+        "a imagen celestial",
+        "el fiel Consolador."
+      ],
+      "text": "al renovar en mí\na imagen celestial\nel fiel Consolador.",
+      "rawTimestamp": "04:12:00",
+      "startMs": 252000,
+      "endMs": 269000,
+      "durationMs": 17000
+    },
+    {
+      "index": 16,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Al mundo vino ya",
+        "el fiel Consolador",
+        "que Dios nos prometió,",
+        "la prenda de su amor;"
+      ],
+      "text": "Al mundo vino ya\nel fiel Consolador\nque Dios nos prometió,\nla prenda de su amor;",
+      "rawTimestamp": "04:29:00",
+      "startMs": 269000,
+      "endMs": 289000,
+      "durationMs": 20000
+    },
+    {
+      "index": 17,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "doquier que el hombre esté,",
+        "decid que descendió",
+        "el fiel Consolador."
+      ],
+      "text": "doquier que el hombre esté,\ndecid que descendió\nel fiel Consolador.",
+      "rawTimestamp": "04:49:00",
+      "startMs": 289000,
+      "endMs": 314122,
+      "durationMs": 25122
+    }
+  ]
+}

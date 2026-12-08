@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 484,
+  "paddedNumber": "484",
+  "title": "Busca al Señor",
+  "bibleReference": "Colosenses 3:1, 2",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "484 - Busca al Senor.mp3",
+      "durationMs": 153992
+    },
+    "instrumental": {
+      "file": "484 - Busca al Senor.mp3",
+      "durationMs": 153783
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Busca al Señor"
+      ],
+      "text": "Busca al Señor",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 19000,
+      "durationMs": 19000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Mi hermano, eleva tu alma",
+        "hacia lo mejor.",
+        "Deja lo que es pasajero,",
+        "busca al Señor."
+      ],
+      "text": "Mi hermano, eleva tu alma\nhacia lo mejor.\nDeja lo que es pasajero,\nbusca al Señor.",
+      "rawTimestamp": "00:19:00",
+      "startMs": 19000,
+      "endMs": 40000,
+      "durationMs": 21000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Esta tierra pasará,",
+        "ella nada puede dar-",
+        "Ya es hora de elevarse",
+        "al celeste hogar."
+      ],
+      "text": "Esta tierra pasará,\nella nada puede dar-\nYa es hora de elevarse\nal celeste hogar.",
+      "rawTimestamp": "00:40:00",
+      "startMs": 40000,
+      "endMs": 62000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Como un río corre al mar",
+        "sin interrupción;",
+        "como un astro en su curso",
+        "va sin variación;"
+      ],
+      "text": "Como un río corre al mar\nsin interrupción;\ncomo un astro en su curso\nva sin variación;",
+      "rawTimestamp": "01:02:00",
+      "startMs": 62000,
+      "endMs": 83000,
+      "durationMs": 21000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "el que aceptó al Señor",
+        "busca contemplar su faz;",
+        "tiende hacia el cielo siempre,",
+        "y recibe paz."
+      ],
+      "text": "el que aceptó al Señor\nbusca contemplar su faz;\ntiende hacia el cielo siempre,\ny recibe paz.",
+      "rawTimestamp": "01:23:00",
+      "startMs": 83000,
+      "endMs": 105000,
+      "durationMs": 22000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "Peregrino, enjuga el llanto,",
+        "hacia el premio vas.",
+        "Pronto al Salvador viniendo",
+        "en gran luz verás."
+      ],
+      "text": "Peregrino, enjuga el llanto,\nhacia el premio vas.\nPronto al Salvador viniendo\nen gran luz verás.",
+      "rawTimestamp": "01:45:00",
+      "startMs": 105000,
+      "endMs": 126000,
+      "durationMs": 21000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "Ya muy poco tardará,",
+        "el hogar más cerca está.",
+        "Quedarán atrás las penas,",
+        "gozo nos dará."
+      ],
+      "text": "Ya muy poco tardará,\nel hogar más cerca está.\nQuedarán atrás las penas,\ngozo nos dará.",
+      "rawTimestamp": "02:06:00",
+      "startMs": 126000,
+      "endMs": 153992,
+      "durationMs": 27992
+    }
+  ]
+}

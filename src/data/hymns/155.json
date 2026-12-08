@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 155,
+  "paddedNumber": "155",
+  "title": "En Sion Jesús hoy reina",
+  "bibleReference": "Salmo 97:1",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "155 - En Sion Jesus hoy reina.mp3",
+      "durationMs": 152633
+    },
+    "instrumental": {
+      "file": "155 - En Sion Jesus hoy reina.mp3",
+      "durationMs": 152163
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "En Sion Jesús hoy reina"
+      ],
+      "text": "En Sion Jesús hoy reina",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 16000,
+      "durationMs": 16000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "En Sion Jesús hoy reina, alégrate,",
+        "mortal,",
+        "y ve con devoción y fe al trono",
+        "celestial."
+      ],
+      "text": "En Sion Jesús hoy reina, alégrate,\nmortal,\ny ve con devoción y fe al trono\ncelestial.",
+      "rawTimestamp": "00:16:00",
+      "startMs": 16000,
+      "endMs": 38000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "En Sion Jesús hoy reina en gloria y",
+        "majestad,",
+        "venid, oh poderosos, y su gloria",
+        "proclamad."
+      ],
+      "text": "En Sion Jesús hoy reina en gloria y\nmajestad,\nvenid, oh poderosos, y su gloria\nproclamad.",
+      "rawTimestamp": "00:38:00",
+      "startMs": 38000,
+      "endMs": 60000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "En Sion Jesús hoy reina cual infinito",
+        "ser,",
+        "los mares y abismos él gobierna",
+        "con poder."
+      ],
+      "text": "En Sion Jesús hoy reina cual infinito\nser,\nlos mares y abismos él gobierna\ncon poder.",
+      "rawTimestamp": "01:00:00",
+      "startMs": 60000,
+      "endMs": 82000,
+      "durationMs": 22000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "iOh, todo el universo alabe al",
+        "Salvador!",
+        "Proclámenle los pueblos cual",
+        "amante Redentor."
+      ],
+      "text": "iOh, todo el universo alabe al\nSalvador!\nProclámenle los pueblos cual\namante Redentor.",
+      "rawTimestamp": "01:22:00",
+      "startMs": 82000,
+      "endMs": 104000,
+      "durationMs": 22000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "En Sion Jesús hoy reina, del orbe",
+        "es regidor.",
+        "iVenid con regocijo y adoradle con",
+        "fervor!"
+      ],
+      "text": "En Sion Jesús hoy reina, del orbe\nes regidor.\niVenid con regocijo y adoradle con\nfervor!",
+      "rawTimestamp": "01:44:00",
+      "startMs": 104000,
+      "endMs": 126000,
+      "durationMs": 22000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Y ante su grandeza venid con santa",
+        "unción.",
+        "Venid y coronadle Rey con toda",
+        "devoción."
+      ],
+      "text": "Y ante su grandeza venid con santa\nunción.\nVenid y coronadle Rey con toda\ndevoción.",
+      "rawTimestamp": "02:06:00",
+      "startMs": 126000,
+      "endMs": 152633,
+      "durationMs": 26633
+    }
+  ]
+}

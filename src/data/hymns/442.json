@@ -1,0 +1,114 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 442,
+  "paddedNumber": "442",
+  "title": "¡Oh! ¡Maestro y Salvador!",
+  "bibleReference": "2 Corintios 12",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "442 - Oh Maestro y Salvador.mp3",
+      "durationMs": 141453
+    },
+    "instrumental": {
+      "file": "442 - Oh Maestro y Salvador.mp3",
+      "durationMs": 141244
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¡Oh! ¡Maestro y Salvador!"
+      ],
+      "text": "¡Oh! ¡Maestro y Salvador!",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 17000,
+      "durationMs": 17000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "iOh! iMaestro y Salvador!,",
+        "no me dejes desmayar;",
+        "en tu gracia y en tu amor",
+        "solo fío sin cesar,",
+        "solo fío sin cesar."
+      ],
+      "text": "iOh! iMaestro y Salvador!,\nno me dejes desmayar;\nen tu gracia y en tu amor\nsolo fío sin cesar,\nsolo fío sin cesar.",
+      "rawTimestamp": "00:17:00",
+      "startMs": 17000,
+      "endMs": 45000,
+      "durationMs": 28000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Pobre y débil sé que soy,",
+        "lo confieso, mi Señor.",
+        "A tus pies rendido estoy,",
+        "dame fuerzas y valor,",
+        "dame fuerzas y valor."
+      ],
+      "text": "Pobre y débil sé que soy,\nlo confieso, mi Señor.\nA tus pies rendido estoy,\ndame fuerzas y valor,\ndame fuerzas y valor.",
+      "rawTimestamp": "00:45:00",
+      "startMs": 45000,
+      "endMs": 72000,
+      "durationMs": 27000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Dime tú lo que he de ser,",
+        "las palabras que he de",
+        "hablar,"
+      ],
+      "text": "Dime tú lo que he de ser,\nlas palabras que he de\nhablar,",
+      "rawTimestamp": "01:12:00",
+      "startMs": 72000,
+      "endMs": 82000,
+      "durationMs": 10000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "lo que siempre debo hacer,",
+        "mientras voy hacia el hogar,",
+        "mientras voy hacia el hogar."
+      ],
+      "text": "lo que siempre debo hacer,\nmientras voy hacia el hogar,\nmientras voy hacia el hogar.",
+      "rawTimestamp": "01:22:00",
+      "startMs": 82000,
+      "endMs": 99000,
+      "durationMs": 17000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Solo así feliz seré",
+        "en mi vida espiritual;",
+        "solo así morar podré",
+        "en la patria celestial,",
+        "en la patria celestial."
+      ],
+      "text": "Solo así feliz seré\nen mi vida espiritual;\nsolo así morar podré\nen la patria celestial,\nen la patria celestial.",
+      "rawTimestamp": "01:39:00",
+      "startMs": 99000,
+      "endMs": 141453,
+      "durationMs": 42453
+    }
+  ]
+}

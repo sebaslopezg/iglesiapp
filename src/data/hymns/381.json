@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 381,
+  "paddedNumber": "381",
+  "title": "De mañana veo su faz",
+  "bibleReference": "Salmo 55:17",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "381 - De manana veo su faz.mp3",
+      "durationMs": 47464
+    },
+    "instrumental": {
+      "file": "381 - De manana veo su faz.mp3",
+      "durationMs": 46994
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "De mañana veo su faz"
+      ],
+      "text": "De mañana veo su faz",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 11000,
+      "durationMs": 11000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "De mañana, veo su faz;",
+        "en la tarde, me da solaz;",
+        "siendo oscuro, su voz da luz;",
+        "por doquiera yo voy con Jesú"
+      ],
+      "text": "De mañana, veo su faz;\nen la tarde, me da solaz;\nsiendo oscuro, su voz da luz;\npor doquiera yo voy con Jesú",
+      "rawTimestamp": "00:11:00",
+      "startMs": 11000,
+      "endMs": 47464,
+      "durationMs": 36464
+    }
+  ]
+}

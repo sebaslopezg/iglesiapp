@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 584,
+  "paddedNumber": "584",
+  "title": "Amémonos, hermanos",
+  "bibleReference": "1 Juan 411",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "584 - Amemonos, hermanos.mp3",
+      "durationMs": 190981
+    },
+    "instrumental": {
+      "file": "584 - Amemonos, hermanos.mp3",
+      "durationMs": 190511
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Amémonos, hermanos"
+      ],
+      "text": "Amémonos, hermanos",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 26000,
+      "durationMs": 26000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Amémonos, hermanos,",
+        "con tierno y puro amor;",
+        "pues somos (a familia",
+        "de nuestro Padre, Dios."
+      ],
+      "text": "Amémonos, hermanos,\ncon tierno y puro amor;\npues somos (a familia\nde nuestro Padre, Dios.",
+      "rawTimestamp": "00:26:00",
+      "startMs": 26000,
+      "endMs": 52000,
+      "durationMs": 26000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Amémonos, hermanos,",
+        "lo quiere el Salvador,",
+        "que su preciosa sangre",
+        "por todos derramó."
+      ],
+      "text": "Amémonos, hermanos,\nlo quiere el Salvador,\nque su preciosa sangre\npor todos derramó.",
+      "rawTimestamp": "00:52:00",
+      "startMs": 52000,
+      "endMs": 77000,
+      "durationMs": 25000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Amémonos, hermanos,",
+        "en dulce comunión,",
+        "y paz y afecto y gracia",
+        "dará el Consolador."
+      ],
+      "text": "Amémonos, hermanos,\nen dulce comunión,\ny paz y afecto y gracia\ndará el Consolador.",
+      "rawTimestamp": "01:17:00",
+      "startMs": 77000,
+      "endMs": 103000,
+      "durationMs": 26000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Amémonos, hermanos,",
+        "y en nuestra santa unión",
+        "no existan asperezas",
+        "ni discordante voz."
+      ],
+      "text": "Amémonos, hermanos,\ny en nuestra santa unión\nno existan asperezas\nni discordante voz.",
+      "rawTimestamp": "01:43:00",
+      "startMs": 103000,
+      "endMs": 129000,
+      "durationMs": 26000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Amémonos, hermanos,",
+        "y al mundo pecador",
+        "mostremos cómo viven",
+        "los que salvados son."
+      ],
+      "text": "Amémonos, hermanos,\ny al mundo pecador\nmostremos cómo viven\nlos que salvados son.",
+      "rawTimestamp": "02:09:00",
+      "startMs": 129000,
+      "endMs": 154000,
+      "durationMs": 25000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Amémonos, hermanos,",
+        "de todo corazón;",
+        "lo ordena Dios, el Padre:",
+        "su Ley es ley de amor."
+      ],
+      "text": "Amémonos, hermanos,\nde todo corazón;\nlo ordena Dios, el Padre:\nsu Ley es ley de amor.",
+      "rawTimestamp": "02:34:00",
+      "startMs": 154000,
+      "endMs": 190981,
+      "durationMs": 36981
+    }
+  ]
+}

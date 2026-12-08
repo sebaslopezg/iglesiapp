@@ -1,0 +1,162 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 221,
+  "paddedNumber": "221",
+  "title": "Puertas abiertas encontrarán",
+  "bibleReference": "Mateo 25:10-12",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "221 - Puertas abiertas encontraran.mp3",
+      "durationMs": 163683
+    },
+    "instrumental": {
+      "file": "221 - Puertas abiertas encontraran.mp3",
+      "durationMs": 163474
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Puertas abiertas encontrarán"
+      ],
+      "text": "Puertas abiertas encontrarán",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Puertas abiertas encontrarán,",
+        "unos sí, otros no;",
+        "de alguien las glorias sin fin",
+        "serán.",
+        "¿Y tú? ¿y yo? ¿Y tú? ¿y yo?"
+      ],
+      "text": "Puertas abiertas encontrarán,\nunos sí, otros no;\nde alguien las glorias sin fin\nserán.\n¿Y tú? ¿y yo? ¿Y tú? ¿y yo?",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 26000,
+      "durationMs": 18000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Calles de oro, mar de cristal,",
+        "pleno reposo, perfecto amor.",
+        "Unos tendrán celestial hogar:",
+        "¿Y tú? ¿y yo? ¿Y tú? ¿y yo?"
+      ],
+      "text": "Calles de oro, mar de cristal,\npleno reposo, perfecto amor.\nUnos tendrán celestial hogar:\n¿Y tú? ¿y yo? ¿Y tú? ¿y yo?",
+      "rawTimestamp": "00:26:00",
+      "startMs": 26000,
+      "endMs": 45000,
+      "durationMs": 19000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Fieles discípulos de Jesús,",
+        "unos sí, otros no,",
+        "logran corona en vez de cruz.",
+        "¿Y tú? ¿y yo? ¿Y tú? ¿y yo?"
+      ],
+      "text": "Fieles discípulos de Jesús,\nunos sí, otros no,\nlogran corona en vez de cruz.\n¿Y tú? ¿y yo? ¿Y tú? ¿y yo?",
+      "rawTimestamp": "00:45:00",
+      "startMs": 45000,
+      "endMs": 63000,
+      "durationMs": 18000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Mora el Rey en gloriosa luz,",
+        "con él no puede haber dolor,",
+        "de alguien es esta beatitud:",
+        "¿Y tú? ¿y yo? ¿Y tú? ¿y yo?"
+      ],
+      "text": "Mora el Rey en gloriosa luz,\ncon él no puede haber dolor,\nde alguien es esta beatitud:\n¿Y tú? ¿y yo? ¿Y tú? ¿y yo?",
+      "rawTimestamp": "01:03:00",
+      "startMs": 63000,
+      "endMs": 82000,
+      "durationMs": 19000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Puertas cerradas encontrarán,",
+        "unos sí, otros no;",
+        "\"No te conozco\", escucharán.",
+        "¿Y tú? ¿y yo? ¿Y tú? ¿y yo?"
+      ],
+      "text": "Puertas cerradas encontrarán,\nunos sí, otros no;\n\"No te conozco\", escucharán.\n¿Y tú? ¿y yo? ¿Y tú? ¿y yo?",
+      "rawTimestamp": "01:22:00",
+      "startMs": 82000,
+      "endMs": 100000,
+      "durationMs": 18000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Ciegos y sordos, no creen hoy,",
+        "tarde sabrán de su grande error,",
+        "el que desdeñan será su Juez:",
+        "¿Y tú? ¿y yo? ¿Y tú? ¿y yo?"
+      ],
+      "text": "Ciegos y sordos, no creen hoy,\ntarde sabrán de su grande error,\nel que desdeñan será su Juez:\n¿Y tú? ¿y yo? ¿Y tú? ¿y yo?",
+      "rawTimestamp": "01:40:00",
+      "startMs": 100000,
+      "endMs": 119000,
+      "durationMs": 19000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Son herederos del porvenir,",
+        "unos sí, otros no;",
+        "los que procuran por Dios vivir.",
+        "¿Y tú? ¿y yo? ¿Y tú? ¿y yo?"
+      ],
+      "text": "Son herederos del porvenir,\nunos sí, otros no;\nlos que procuran por Dios vivir.\n¿Y tú? ¿y yo? ¿Y tú? ¿y yo?",
+      "rawTimestamp": "01:59:00",
+      "startMs": 119000,
+      "endMs": 138000,
+      "durationMs": 19000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Cuando concluya la dura lid,",
+        "en compañía del Salvador",
+        "alguien será sin cesar feliz:",
+        "¿Y tú? ¿y yo? ¿Y tú? ¿y yo?"
+      ],
+      "text": "Cuando concluya la dura lid,\nen compañía del Salvador\nalguien será sin cesar feliz:\n¿Y tú? ¿y yo? ¿Y tú? ¿y yo?",
+      "rawTimestamp": "02:18:00",
+      "startMs": 138000,
+      "endMs": 163683,
+      "durationMs": 25683
+    }
+  ]
+}

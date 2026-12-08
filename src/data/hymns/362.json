@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 362,
+  "paddedNumber": "362",
+  "title": "Con sin igual amor",
+  "bibleReference": "Romanos 5:8",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "362 - Con sin igual amor.mp3",
+      "durationMs": 174576
+    },
+    "instrumental": {
+      "file": "362 - Con sin igual amor.mp3",
+      "durationMs": 174524
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Con sin igual amor"
+      ],
+      "text": "Con sin igual amor",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 17000,
+      "durationMs": 17000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Con sin igual amor Cristo me ama,",
+        "su dulce paz en mi alma derrama,",
+        "y por salvarme su vida dio:",
+        "ya pertenezco a él."
+      ],
+      "text": "Con sin igual amor Cristo me ama,\nsu dulce paz en mi alma derrama,\ny por salvarme su vida dio:\nya pertenezco a él.",
+      "rawTimestamp": "00:17:00",
+      "startMs": 17000,
+      "endMs": 42000,
+      "durationMs": 25000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Ya pertenezco a Cristo,",
+        "icuán pura es su amistad!",
+        "Por las edades durará,",
+        "y por la eternidad."
+      ],
+      "text": "Ya pertenezco a Cristo,\nicuán pura es su amistad!\nPor las edades durará,\ny por la eternidad.",
+      "rawTimestamp": "00:42:00",
+      "startMs": 42000,
+      "endMs": 68000,
+      "durationMs": 26000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Por mis pecados fui condenado,",
+        "mas hoy por Cristo soy perdonado;",
+        "del hondo abismo me levantó:",
+        "ya pertenezco a él."
+      ],
+      "text": "Por mis pecados fui condenado,\nmas hoy por Cristo soy perdonado;\ndel hondo abismo me levantó:\nya pertenezco a él.",
+      "rawTimestamp": "01:08:00",
+      "startMs": 68000,
+      "endMs": 93000,
+      "durationMs": 25000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Ya pertenezco a Cristo,",
+        "icuán pura es su amistad!",
+        "Por las edades durará,",
+        "y por la eternidad."
+      ],
+      "text": "Ya pertenezco a Cristo,\nicuán pura es su amistad!\nPor las edades durará,\ny por la eternidad.",
+      "rawTimestamp": "01:33:00",
+      "startMs": 93000,
+      "endMs": 119000,
+      "durationMs": 26000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Mi corazón palpita de gozo,",
+        "Cristo es de Dios el don más precioso;",
+        "por redimirme su sangre dio,",
+        "ya pertenezco a él."
+      ],
+      "text": "Mi corazón palpita de gozo,\nCristo es de Dios el don más precioso;\npor redimirme su sangre dio,\nya pertenezco a él.",
+      "rawTimestamp": "01:59:00",
+      "startMs": 119000,
+      "endMs": 143000,
+      "durationMs": 24000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Ya pertenezco a Cristo,",
+        "icuán pura es su amistad!",
+        "Por las edades durará,",
+        "y por la eternidad."
+      ],
+      "text": "Ya pertenezco a Cristo,\nicuán pura es su amistad!\nPor las edades durará,\ny por la eternidad.",
+      "rawTimestamp": "02:23:00",
+      "startMs": 143000,
+      "endMs": 174576,
+      "durationMs": 31576
+    }
+  ]
+}

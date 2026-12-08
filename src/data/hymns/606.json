@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 606,
+  "paddedNumber": "606",
+  "title": "Llama Jesús, el Buen Pastor",
+  "bibleReference": "Mateo 10:6",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "606 - Llama Jesus, el Buen Pastor.mp3",
+      "durationMs": 157936
+    },
+    "instrumental": {
+      "file": "606 - Llama Jesus, el Buen Pastor.mp3",
+      "durationMs": 158041
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Llama Jesús, el Buen Pastor"
+      ],
+      "text": "Llama Jesús, el Buen Pastor",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Llama Jesús, el Buen Pastor,",
+        "a los corderos con amor.",
+        "Tantas ovejas lejos van,",
+        "de su redil vagando están."
+      ],
+      "text": "Llama Jesús, el Buen Pastor,\na los corderos con amor.\nTantas ovejas lejos van,\nde su redil vagando están.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 32000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Búscalos, llámalos,",
+        "los niñitos trae al Salvador.",
+        "Búscalos, llámalos,",
+        "los niñitos trae a Cristo."
+      ],
+      "text": "Búscalos, llámalos,\nlos niñitos trae al Salvador.\nBúscalos, llámalos,\nlos niñitos trae a Cristo.",
+      "rawTimestamp": "00:32:00",
+      "startMs": 32000,
+      "endMs": 56000,
+      "durationMs": 24000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "¿Quién al Pastor ayudará",
+        "y a los corderos buscará?",
+        "¿Quién al redil los traerá,",
+        "do protegidos los tendrá?"
+      ],
+      "text": "¿Quién al Pastor ayudará\ny a los corderos buscará?\n¿Quién al redil los traerá,\ndo protegidos los tendrá?",
+      "rawTimestamp": "00:56:00",
+      "startMs": 56000,
+      "endMs": 79000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Búscalos, llámalos,",
+        "los niñitos trae al Salvador.",
+        "Búscalos, llámalos,",
+        "los niñitos trae a Cristo."
+      ],
+      "text": "Búscalos, llámalos,\nlos niñitos trae al Salvador.\nBúscalos, llámalos,\nlos niñitos trae a Cristo.",
+      "rawTimestamp": "01:19:00",
+      "startMs": 79000,
+      "endMs": 102000,
+      "durationMs": 23000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Por el desierto lejos van,",
+        "y en el frío errando están.",
+        "Pues, el Señor te dice a ti:",
+        "\"Mis corderitos trae a mí\"."
+      ],
+      "text": "Por el desierto lejos van,\ny en el frío errando están.\nPues, el Señor te dice a ti:\n\"Mis corderitos trae a mí\".",
+      "rawTimestamp": "01:42:00",
+      "startMs": 102000,
+      "endMs": 126000,
+      "durationMs": 24000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Búscalos, llámalos,",
+        "los niñitos trae al Salvador.",
+        "Búscalos, llámalos,",
+        "los niñitos trae a Cristo."
+      ],
+      "text": "Búscalos, llámalos,\nlos niñitos trae al Salvador.\nBúscalos, llámalos,\nlos niñitos trae a Cristo.",
+      "rawTimestamp": "02:06:00",
+      "startMs": 126000,
+      "endMs": 157936,
+      "durationMs": 31936
+    }
+  ]
+}

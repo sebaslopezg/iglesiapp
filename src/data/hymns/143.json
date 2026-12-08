@@ -1,0 +1,122 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 143,
+  "paddedNumber": "143",
+  "title": "Digno eres tú",
+  "bibleReference": "Apocalipsis 5:9",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "143 - Digno eres tu.mp3",
+      "durationMs": 141610
+    },
+    "instrumental": {
+      "file": "143 - Digno eres tu.mp3",
+      "durationMs": 141453
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Digno eres tú"
+      ],
+      "text": "Digno eres tú",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 14000,
+      "durationMs": 14000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Eres la Perla de valor;",
+        "eres la Rosa de Sarón;",
+        "eres mi Salvador."
+      ],
+      "text": "Eres la Perla de valor;\neres la Rosa de Sarón;\neres mi Salvador.",
+      "rawTimestamp": "00:14:00",
+      "startMs": 14000,
+      "endMs": 29000,
+      "durationMs": 15000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Eres la Roca de poder,",
+        "el Manantial para mi",
+        "sed;",
+        "contigo venceré."
+      ],
+      "text": "Eres la Roca de poder,\nel Manantial para mi\nsed;\ncontigo venceré.",
+      "rawTimestamp": "00:29:00",
+      "startMs": 29000,
+      "endMs": 44000,
+      "durationMs": 15000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cristo, mi Señor, digno eres tú.",
+        "Cristo, mi Señor, digno eres tú."
+      ],
+      "text": "Cristo, mi Señor, digno eres tú.\nCristo, mi Señor, digno eres tú.",
+      "rawTimestamp": "00:44:00",
+      "startMs": 44000,
+      "endMs": 75000,
+      "durationMs": 31000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Cuando tropiezo, cerca estás;",
+        "tu fuerte brazo es mi sostén;",
+        "eres mi Salvador."
+      ],
+      "text": "Cuando tropiezo, cerca estás;\ntu fuerte brazo es mi sostén;\neres mi Salvador.",
+      "rawTimestamp": "01:15:00",
+      "startMs": 75000,
+      "endMs": 91000,
+      "durationMs": 16000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Cuando regreses triunfador",
+        "llévame salvo a tu mansión;",
+        "contigo venceré."
+      ],
+      "text": "Cuando regreses triunfador\nllévame salvo a tu mansión;\ncontigo venceré.",
+      "rawTimestamp": "01:31:00",
+      "startMs": 91000,
+      "endMs": 104000,
+      "durationMs": 13000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cristo, mi Señor, digno eres tú.",
+        "Cristo, mi Señor, digno eres tú."
+      ],
+      "text": "Cristo, mi Señor, digno eres tú.\nCristo, mi Señor, digno eres tú.",
+      "rawTimestamp": "01:44:00",
+      "startMs": 104000,
+      "endMs": 141610,
+      "durationMs": 37610
+    }
+  ]
+}

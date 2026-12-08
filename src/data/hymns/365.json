@@ -1,0 +1,127 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 365,
+  "paddedNumber": "365",
+  "title": "Elevemos al Señor",
+  "bibleReference": "Mateo 13:24-30",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "365 - Elevemos al Senor.mp3",
+      "durationMs": 151432
+    },
+    "instrumental": {
+      "file": "365 - Elevemos al Senor.mp3",
+      "durationMs": 151745
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Elevemos al Señor"
+      ],
+      "text": "Elevemos al Señor",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 13000,
+      "durationMs": 13000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Elevemos al Señor nuestros himnos de loor,",
+        "pues los campos visitó con su rica bendición."
+      ],
+      "text": "Elevemos al Señor nuestros himnos de loor,\npues los campos visitó con su rica bendición.",
+      "rawTimestamp": "00:13:00",
+      "startMs": 13000,
+      "endMs": 34000,
+      "durationMs": 21000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Ya la siega terminó, la cosecha",
+        "se guardó;",
+        "el invierno llegará, pero nada",
+        "faltará."
+      ],
+      "text": "Ya la siega terminó, la cosecha\nse guardó;\nel invierno llegará, pero nada\nfaltará.",
+      "rawTimestamp": "00:34:00",
+      "startMs": 34000,
+      "endMs": 57000,
+      "durationMs": 23000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Este mundo es de Dios, el eterno",
+        "Sembrador;",
+        "y en su mies han de crecer hasta et",
+        "fin el mal y el bien."
+      ],
+      "text": "Este mundo es de Dios, el eterno\nSembrador;\ny en su mies han de crecer hasta et\nfin el mal y el bien.",
+      "rawTimestamp": "00:57:00",
+      "startMs": 57000,
+      "endMs": 79000,
+      "durationMs": 22000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Todo grano brotará, flor y espiga",
+        "crecerá;",
+        "Oh, Señor, queremos ser, el buen",
+        "trigo en tu mies."
+      ],
+      "text": "Todo grano brotará, flor y espiga\ncrecerá;\nOh, Señor, queremos ser, el buen\ntrigo en tu mies.",
+      "rawTimestamp": "01:19:00",
+      "startMs": 79000,
+      "endMs": 102000,
+      "durationMs": 23000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Ven, Señor, a recoger la cosecha",
+        "de tu haber;",
+        "junta al pueblo en tu alfolí, tenlo",
+        "siempre unido a ti."
+      ],
+      "text": "Ven, Señor, a recoger la cosecha\nde tu haber;\njunta al pueblo en tu alfolí, tenlo\nsiempre unido a ti.",
+      "rawTimestamp": "01:42:00",
+      "startMs": 102000,
+      "endMs": 124000,
+      "durationMs": 22000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Libre ya de su pecar y sin penas",
+        "que pasar;",
+        "ven, levanta, oh Señor, la cosecha",
+        "de tu amor."
+      ],
+      "text": "Libre ya de su pecar y sin penas\nque pasar;\nven, levanta, oh Señor, la cosecha\nde tu amor.",
+      "rawTimestamp": "02:04:00",
+      "startMs": 124000,
+      "endMs": 151432,
+      "durationMs": 27432
+    }
+  ]
+}

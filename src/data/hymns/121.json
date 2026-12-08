@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 121,
+  "paddedNumber": "121",
+  "title": "Es Jesucristo la vida, la luz",
+  "bibleReference": "Juan 1:4",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "121 - Es Jesucristo la vida, la luz.mp3",
+      "durationMs": 188160
+    },
+    "instrumental": {
+      "file": "121 - Es Jesucristo la vida, la luz.mp3",
+      "durationMs": 188108
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Es Jesucristo la vida, la luz"
+      ],
+      "text": "Es Jesucristo la vida, la luz",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 17000,
+      "durationMs": 17000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Es Jesucristo la vida, la luz;",
+        "trae del cielo la eterna verdad;",
+        "mártir divino que muere en la cruz",
+        "por darnos libertad."
+      ],
+      "text": "Es Jesucristo la vida, la luz;\ntrae del cielo la eterna verdad;\nmártir divino que muere en la cruz\npor darnos libertad.",
+      "rawTimestamp": "00:17:00",
+      "startMs": 17000,
+      "endMs": 43000,
+      "durationMs": 26000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cristo es Pastor, Enviado,",
+        "divino Emanuel.",
+        "Él me conduce por sendas de paz",
+        "como a su oveja fiel."
+      ],
+      "text": "Cristo es Pastor, Enviado,\ndivino Emanuel.\nÉl me conduce por sendas de paz\ncomo a su oveja fiel.",
+      "rawTimestamp": "00:43:00",
+      "startMs": 43000,
+      "endMs": 69000,
+      "durationMs": 26000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Quita del alma la negra maldad,",
+        "limpia benigno el infiel corazón;",
+        "es su carácter de suma bondad,",
+        "la misma compasión."
+      ],
+      "text": "Quita del alma la negra maldad,\nlimpia benigno el infiel corazón;\nes su carácter de suma bondad,\nla misma compasión.",
+      "rawTimestamp": "01:09:00",
+      "startMs": 69000,
+      "endMs": 94000,
+      "durationMs": 25000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cristo es Pastor, Enviado,",
+        "divino Emanuel.",
+        "Él me conduce por sendas de paz",
+        "como a su oveja fiel."
+      ],
+      "text": "Cristo es Pastor, Enviado,\ndivino Emanuel.\nÉl me conduce por sendas de paz\ncomo a su oveja fiel.",
+      "rawTimestamp": "01:34:00",
+      "startMs": 94000,
+      "endMs": 125000,
+      "durationMs": 31000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Fuente preciosa de gracia y salud,",
+        "agua que limpia de toda maldad.",
+        "Quiere llenarnos de su plenitud",
+        "y de su santidad."
+      ],
+      "text": "Fuente preciosa de gracia y salud,\nagua que limpia de toda maldad.\nQuiere llenarnos de su plenitud\ny de su santidad.",
+      "rawTimestamp": "02:05:00",
+      "startMs": 125000,
+      "endMs": 155000,
+      "durationMs": 30000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cristo es Pastor, Enviado,",
+        "divino Emanuel.",
+        "Él me conduce por sendas de paz",
+        "como a su oveja fiel."
+      ],
+      "text": "Cristo es Pastor, Enviado,\ndivino Emanuel.\nÉl me conduce por sendas de paz\ncomo a su oveja fiel.",
+      "rawTimestamp": "02:35:00",
+      "startMs": 155000,
+      "endMs": 188160,
+      "durationMs": 33160
+    }
+  ]
+}

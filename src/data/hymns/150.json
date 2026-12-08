@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 150,
+  "paddedNumber": "150",
+  "title": "A Cristo doy mi canto",
+  "bibleReference": "Salmo 34:1-3",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "150 - A Cristo doy mi canto.mp3",
+      "durationMs": 168698
+    },
+    "instrumental": {
+      "file": "150 - A Cristo doy mi canto.mp3",
+      "durationMs": 168490
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "A Cristo doy mi canto"
+      ],
+      "text": "A Cristo doy mi canto",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 17000,
+      "durationMs": 17000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "A Cristo doy mi canto:",
+        "él salva el alma mía,",
+        "me libra del quebranto",
+        "y con amor me guía."
+      ],
+      "text": "A Cristo doy mi canto:\nél salva el alma mía,\nme libra del quebranto\ny con amor me guía.",
+      "rawTimestamp": "00:17:00",
+      "startMs": 17000,
+      "endMs": 34810,
+      "durationMs": 17810
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Ensalce pues mi canto",
+        "su sacrosanta historia.",
+        "Es hoy mi anhelo santo",
+        "mirar, Jesús, tu gloria."
+      ],
+      "text": "Ensalce pues mi canto\nsu sacrosanta historia.\nEs hoy mi anhelo santo\nmirar, Jesús, tu gloria.",
+      "rawTimestamp": "00:34:81",
+      "startMs": 34810,
+      "endMs": 52000,
+      "durationMs": 17190
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Jamás dolor ni agravios",
+        "enlutarán mi mente;",
+        "refréscanse mis labios",
+        "con aguas de su fuente."
+      ],
+      "text": "Jamás dolor ni agravios\nenlutarán mi mente;\nrefréscanse mis labios\ncon aguas de su fuente.",
+      "rawTimestamp": "00:52:00",
+      "startMs": 52000,
+      "endMs": 70320,
+      "durationMs": 18320
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Ensalce pues mi canto",
+        "su sacrosanta historia.",
+        "Es hoy mi anhelo santo",
+        "mirar, Jesús, tu gloria."
+      ],
+      "text": "Ensalce pues mi canto\nsu sacrosanta historia.\nEs hoy mi anhelo santo\nmirar, Jesús, tu gloria.",
+      "rawTimestamp": "01:10:32",
+      "startMs": 70320,
+      "endMs": 87000,
+      "durationMs": 16680
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Su amor me ha bendecido",
+        "y alegra el alma mía;",
+        "su nombre es en mi oído",
+        "dulcísima armonía."
+      ],
+      "text": "Su amor me ha bendecido\ny alegra el alma mía;\nsu nombre es en mi oído\ndulcísima armonía.",
+      "rawTimestamp": "01:27:00",
+      "startMs": 87000,
+      "endMs": 105600,
+      "durationMs": 18600
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Ensalce pues mi canto",
+        "su sacrosanta historia.",
+        "Es hoy mi anhelo santo",
+        "mirar, Jesús, tu gloria."
+      ],
+      "text": "Ensalce pues mi canto\nsu sacrosanta historia.\nEs hoy mi anhelo santo\nmirar, Jesús, tu gloria.",
+      "rawTimestamp": "01:45:60",
+      "startMs": 105600,
+      "endMs": 124000,
+      "durationMs": 18400
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Me gozo en alabarle;",
+        "y cuando deje el suelo,",
+        "por siempre he de exaltarle",
+        "con ángeles del cielo."
+      ],
+      "text": "Me gozo en alabarle;\ny cuando deje el suelo,\npor siempre he de exaltarle\ncon ángeles del cielo.",
+      "rawTimestamp": "02:04:00",
+      "startMs": 124000,
+      "endMs": 143360,
+      "durationMs": 19360
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Ensalce pues mi canto",
+        "su sacrosanta historia.",
+        "Es hoy mi anhelo santo",
+        "mirar, Jesús, tu gloria."
+      ],
+      "text": "Ensalce pues mi canto\nsu sacrosanta historia.\nEs hoy mi anhelo santo\nmirar, Jesús, tu gloria.",
+      "rawTimestamp": "02:23:36",
+      "startMs": 143360,
+      "endMs": 168698,
+      "durationMs": 25338
+    }
+  ]
+}

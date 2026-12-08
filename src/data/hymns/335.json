@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 335,
+  "paddedNumber": "335",
+  "title": "Mi hogar celestial",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "335 - Mi hogar celestial.mp3",
+      "durationMs": 188578
+    },
+    "instrumental": {
+      "file": "335 - Mi hogar celestial.mp3",
+      "durationMs": 188421
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Mi hogar celestial"
+      ],
+      "text": "Mi hogar celestial",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 25000,
+      "durationMs": 25000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Hay en el cielo un dulce hogar,",
+        "donde prefiero yo morar;",
+        "Jesús, mi Señor, me prepara allí",
+        "un hogar, un bellísimo hogar."
+      ],
+      "text": "Hay en el cielo un dulce hogar,\ndonde prefiero yo morar;\nJesús, mi Señor, me prepara allí\nun hogar, un bellísimo hogar.",
+      "rawTimestamp": "00:25:00",
+      "startMs": 25000,
+      "endMs": 51000,
+      "durationMs": 26000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Bello hogar, dulce hogar,",
+        "donde anhelo estar.",
+        "Miro al fulgor de la patria de luz:",
+        "mi dulce hogar."
+      ],
+      "text": "Bello hogar, dulce hogar,\ndonde anhelo estar.\nMiro al fulgor de la patria de luz:\nmi dulce hogar.",
+      "rawTimestamp": "00:51:00",
+      "startMs": 51000,
+      "endMs": 78000,
+      "durationMs": 27000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Con mis amados me veré;",
+        "a Cristo allí coronaré;",
+        "loor le daré por la eternidad",
+        "en mi hogar, mi bellísimo hogar."
+      ],
+      "text": "Con mis amados me veré;\na Cristo allí coronaré;\nloor le daré por la eternidad\nen mi hogar, mi bellísimo hogar.",
+      "rawTimestamp": "01:18:00",
+      "startMs": 78000,
+      "endMs": 104000,
+      "durationMs": 26000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Bello hogar, dulce hogar,",
+        "donde anhelo estar.",
+        "Miro al fulgor de la patria de luz:",
+        "mi dulce hogar."
+      ],
+      "text": "Bello hogar, dulce hogar,\ndonde anhelo estar.\nMiro al fulgor de la patria de luz:\nmi dulce hogar.",
+      "rawTimestamp": "01:44:00",
+      "startMs": 104000,
+      "endMs": 131000,
+      "durationMs": 27000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "La vida es breve, pronto iré",
+        "a estar con mi glorioso Rey;",
+        "con clara visión puedo contemplar",
+        "mi hogar, mi bellísimo hogar."
+      ],
+      "text": "La vida es breve, pronto iré\na estar con mi glorioso Rey;\ncon clara visión puedo contemplar\nmi hogar, mi bellísimo hogar.",
+      "rawTimestamp": "02:11:00",
+      "startMs": 131000,
+      "endMs": 157000,
+      "durationMs": 26000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Bello hogar, dulce hogar,",
+        "donde anhelo estar.",
+        "Miro al fulgor de la patria de luz:",
+        "mi dulce hogar."
+      ],
+      "text": "Bello hogar, dulce hogar,\ndonde anhelo estar.\nMiro al fulgor de la patria de luz:\nmi dulce hogar.",
+      "rawTimestamp": "02:37:00",
+      "startMs": 157000,
+      "endMs": 188578,
+      "durationMs": 31578
+    }
+  ]
+}

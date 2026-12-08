@@ -1,0 +1,210 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 412,
+  "paddedNumber": "412",
+  "title": "Todas las promesas",
+  "bibleReference": "2 Pedro 1:3, 4",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "412 - Todas las promesas.mp3",
+      "durationMs": 126067
+    },
+    "instrumental": {
+      "file": "412 - Todas las promesas.mp3",
+      "durationMs": 125806
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Todas las promesas"
+      ],
+      "text": "Todas las promesas",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 6000,
+      "durationMs": 6000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Todas la promesas del Señor",
+        "Jesús",
+        "son apoyo poderoso de mi fe."
+      ],
+      "text": "Todas la promesas del Señor\nJesús\nson apoyo poderoso de mi fe.",
+      "rawTimestamp": "00:06:00",
+      "startMs": 6000,
+      "endMs": 16000,
+      "durationMs": 10000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Mientras luche aquí buscando yo",
+        "su luz,",
+        "siempre en sus promesas confiara"
+      ],
+      "text": "Mientras luche aquí buscando yo\nsu luz,\nsiempre en sus promesas confiara",
+      "rawTimestamp": "00:16:00",
+      "startMs": 16000,
+      "endMs": 24000,
+      "durationMs": 8000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Grandes, fieles,",
+        "todas las promesas que el Señor",
+        "ha dado;"
+      ],
+      "text": "Grandes, fieles,\ntodas las promesas que el Señor\nha dado;",
+      "rawTimestamp": "00:24:00",
+      "startMs": 24000,
+      "endMs": 34000,
+      "durationMs": 10000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "grandes, fieles,",
+        "en ellas yo por siempre confiaré."
+      ],
+      "text": "grandes, fieles,\nen ellas yo por siempre confiaré.",
+      "rawTimestamp": "00:34:00",
+      "startMs": 34000,
+      "endMs": 43000,
+      "durationMs": 9000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Todas sus promesas para el",
+        "hombre fiel,",
+        "el Señor, por su Palabra, cumplirá\""
+      ],
+      "text": "Todas sus promesas para el\nhombre fiel,\nel Señor, por su Palabra, cumplirá\"",
+      "rawTimestamp": "00:43:00",
+      "startMs": 43000,
+      "endMs": 52000,
+      "durationMs": 9000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "y confiado sé que para siempre",
+        "dulce paz mi vida gozará."
+      ],
+      "text": "y confiado sé que para siempre\ndulce paz mi vida gozará.",
+      "rawTimestamp": "00:52:00",
+      "startMs": 52000,
+      "endMs": 60000,
+      "durationMs": 8000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Grandes, fieles,",
+        "todas las promesas que el Señor",
+        "ha dado;"
+      ],
+      "text": "Grandes, fieles,\ntodas las promesas que el Señor\nha dado;",
+      "rawTimestamp": "01:00:00",
+      "startMs": 60000,
+      "endMs": 70000,
+      "durationMs": 10000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "grandes, fieles,",
+        "en ellas yo por siempre confiaré."
+      ],
+      "text": "grandes, fieles,\nen ellas yo por siempre confiaré.",
+      "rawTimestamp": "01:10:00",
+      "startMs": 70000,
+      "endMs": 78000,
+      "durationMs": 8000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Todas las promesas del Señor",
+        "serán",
+        "gozo y fuerza en nuestra vida",
+        "terrenal;"
+      ],
+      "text": "Todas las promesas del Señor\nserán\ngozo y fuerza en nuestra vida\nterrenal;",
+      "rawTimestamp": "01:18:00",
+      "startMs": 78000,
+      "endMs": 88000,
+      "durationMs": 10000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "ellas en la dura lid nos",
+        "sostendrán,",
+        "y triunfar podremos sobre el mal."
+      ],
+      "text": "ellas en la dura lid nos\nsostendrán,\ny triunfar podremos sobre el mal.",
+      "rawTimestamp": "01:28:00",
+      "startMs": 88000,
+      "endMs": 96000,
+      "durationMs": 8000
+    },
+    {
+      "index": 12,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Grandes, fieles,",
+        "todas las promesas que el Señor",
+        "ha dado;"
+      ],
+      "text": "Grandes, fieles,\ntodas las promesas que el Señor\nha dado;",
+      "rawTimestamp": "01:36:00",
+      "startMs": 96000,
+      "endMs": 106000,
+      "durationMs": 10000
+    },
+    {
+      "index": 13,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "grandes, fieles,",
+        "en ellas yo por siempre confiaré."
+      ],
+      "text": "grandes, fieles,\nen ellas yo por siempre confiaré.",
+      "rawTimestamp": "01:46:00",
+      "startMs": 106000,
+      "endMs": 126067,
+      "durationMs": 20067
+    }
+  ]
+}

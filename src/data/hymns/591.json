@@ -1,0 +1,221 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 591,
+  "paddedNumber": "591",
+  "title": "Todo es bello en el hogar",
+  "bibleReference": "Efesios 5:25",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "591 - Todo es bello en el hogar.mp3",
+      "durationMs": 235833
+    },
+    "instrumental": {
+      "file": "591 - Todo es bello en el hogar.mp3",
+      "durationMs": 236095
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Todo es bello en el hogar"
+      ],
+      "text": "Todo es bello en el hogar",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Todo es bello en el hogar cuando",
+        "hay amor;",
+        "nada allí podrá dañar cuando",
+        "hay amor."
+      ],
+      "text": "Todo es bello en el hogar cuando\nhay amor;\nnada allí podrá dañar cuando\nhay amor.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 27000,
+      "durationMs": 19000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Paz y gozo se hallarán, fuerzas se",
+        "restaurarán",
+        "y el Señor será el Guardián cuando",
+        "hay amor."
+      ],
+      "text": "Paz y gozo se hallarán, fuerzas se\nrestaurarán\ny el Señor será el Guardián cuando\nhay amor.",
+      "rawTimestamp": "00:27:00",
+      "startMs": 27000,
+      "endMs": 45000,
+      "durationMs": 18000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Con amor, con amor,",
+        "todo es bello en derredor cuando",
+        "hay amor."
+      ],
+      "text": "Con amor, con amor,\ntodo es bello en derredor cuando\nhay amor.",
+      "rawTimestamp": "00:45:00",
+      "startMs": 45000,
+      "endMs": 63000,
+      "durationMs": 18000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Hasta en chozas hay placer cuando",
+        "hay amor;",
+        "odio y mal no puede haber cuando",
+        "hay amor."
+      ],
+      "text": "Hasta en chozas hay placer cuando\nhay amor;\nodio y mal no puede haber cuando\nhay amor.",
+      "rawTimestamp": "01:03:00",
+      "startMs": 63000,
+      "endMs": 82000,
+      "durationMs": 19000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Cada rosa en el jardín, los claveles y",
+        "el jazmín",
+        "a mis males ponen fin cuando hay",
+        "amor."
+      ],
+      "text": "Cada rosa en el jardín, los claveles y\nel jazmín\na mis males ponen fin cuando hay\namor.",
+      "rawTimestamp": "01:22:00",
+      "startMs": 82000,
+      "endMs": 100000,
+      "durationMs": 18000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Con amor, con amor,",
+        "todo es bello en derredor cuando",
+        "hay amor."
+      ],
+      "text": "Con amor, con amor,\ntodo es bello en derredor cuando\nhay amor.",
+      "rawTimestamp": "01:40:00",
+      "startMs": 100000,
+      "endMs": 119000,
+      "durationMs": 19000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Tiene el labio su canción cuando",
+        "hay amor;",
+        "llega el cielo al corazón cuando",
+        "hay amor."
+      ],
+      "text": "Tiene el labio su canción cuando\nhay amor;\nllega el cielo al corazón cuando\nhay amor.",
+      "rawTimestamp": "01:59:00",
+      "startMs": 119000,
+      "endMs": 137000,
+      "durationMs": 18000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "El riacho al murmurar y las aves al",
+        "cantar",
+        "nos inspiran sin cesar cuando hay",
+        "amor."
+      ],
+      "text": "El riacho al murmurar y las aves al\ncantar\nnos inspiran sin cesar cuando hay\namor.",
+      "rawTimestamp": "02:17:00",
+      "startMs": 137000,
+      "endMs": 155000,
+      "durationMs": 18000
+    },
+    {
+      "index": 10,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Con amor, con amor,",
+        "todo es bello en derredor cuando",
+        "hay amor."
+      ],
+      "text": "Con amor, con amor,\ntodo es bello en derredor cuando\nhay amor.",
+      "rawTimestamp": "02:35:00",
+      "startMs": 155000,
+      "endMs": 174000,
+      "durationMs": 19000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Mi Jesús, te ruego hoy más de ese",
+        "amor.",
+        "Ya que tuyo siempre soy, dame ese",
+        "amor."
+      ],
+      "text": "Mi Jesús, te ruego hoy más de ese\namor.\nYa que tuyo siempre soy, dame ese\namor.",
+      "rawTimestamp": "02:54:00",
+      "startMs": 174000,
+      "endMs": 192000,
+      "durationMs": 18000
+    },
+    {
+      "index": 12,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Los que tienes en tu grey siempre",
+        "andan en tu Ley",
+        "yte honran como Rey portu",
+        "gran amor."
+      ],
+      "text": "Los que tienes en tu grey siempre\nandan en tu Ley\nyte honran como Rey portu\ngran amor.",
+      "rawTimestamp": "03:12:00",
+      "startMs": 192000,
+      "endMs": 211000,
+      "durationMs": 19000
+    },
+    {
+      "index": 13,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Con amor, con amor,",
+        "todo es bello en derredor cuando",
+        "hay amor."
+      ],
+      "text": "Con amor, con amor,\ntodo es bello en derredor cuando\nhay amor.",
+      "rawTimestamp": "03:31:00",
+      "startMs": 211000,
+      "endMs": 235833,
+      "durationMs": 24833
+    }
+  ]
+}

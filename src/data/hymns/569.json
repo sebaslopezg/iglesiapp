@@ -1,0 +1,262 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 569,
+  "paddedNumber": "569",
+  "title": "Id y predicad el evangelio",
+  "bibleReference": "Mateo 28:19, 20",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "569 - Id y predicad el evangelio.mp3",
+      "durationMs": 190929
+    },
+    "instrumental": {
+      "file": "569 - Id y predicad el evangelio.mp3",
+      "durationMs": 191295
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Id y predicad el evangelio"
+      ],
+      "text": "Id y predicad el evangelio",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Oíd, oíd lo que nos manda el",
+        "Salvador:",
+        "\"Marchad, marchad, y proclamad",
+        "mi amor;"
+      ],
+      "text": "Oíd, oíd lo que nos manda el\nSalvador:\n\"Marchad, marchad, y proclamad\nmi amor;",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 19000,
+      "durationMs": 11000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "pues he aquí yo con vosotros estaré;",
+        "los días todos hasta el fin os",
+        "guardaré\"."
+      ],
+      "text": "pues he aquí yo con vosotros estaré;\nlos días todos hasta el fin os\nguardaré\".",
+      "rawTimestamp": "00:19:00",
+      "startMs": 19000,
+      "endMs": 29000,
+      "durationMs": 10000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Id, id por el mundo;",
+        "id, id y predicad el evangelio.",
+        "Id, id, va adelante"
+      ],
+      "text": "Id, id por el mundo;\nid, id y predicad el evangelio.\nId, id, va adelante",
+      "rawTimestamp": "00:29:00",
+      "startMs": 29000,
+      "endMs": 43000,
+      "durationMs": 14000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "el todopoderoso Salvador.",
+        "Gloria, gloria, aleluya a Jesús.",
+        "Gloria, gloria, aleluya a Jesús."
+      ],
+      "text": "el todopoderoso Salvador.\nGloria, gloria, aleluya a Jesús.\nGloria, gloria, aleluya a Jesús.",
+      "rawTimestamp": "00:43:00",
+      "startMs": 43000,
+      "endMs": 58000,
+      "durationMs": 15000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Nuestras almas él salvó,",
+        "nuestras manchas él lavó;",
+        "proclamemos, pues, a todos su",
+        "amor."
+      ],
+      "text": "Nuestras almas él salvó,\nnuestras manchas él lavó;\nproclamemos, pues, a todos su\namor.",
+      "rawTimestamp": "00:58:00",
+      "startMs": 58000,
+      "endMs": 68000,
+      "durationMs": 10000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Mirad, mirad la condición del",
+        "pecador;",
+        "iqué triste es! iqué llena de dolor!"
+      ],
+      "text": "Mirad, mirad la condición del\npecador;\niqué triste es! iqué llena de dolor!",
+      "rawTimestamp": "01:08:00",
+      "startMs": 68000,
+      "endMs": 78000,
+      "durationMs": 10000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Sin luz, sin paz, camina a la",
+        "destrucción,",
+        "y no conoce el gran peligro en que",
+        "está."
+      ],
+      "text": "Sin luz, sin paz, camina a la\ndestrucción,\ny no conoce el gran peligro en que\nestá.",
+      "rawTimestamp": "01:18:00",
+      "startMs": 78000,
+      "endMs": 88000,
+      "durationMs": 10000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Id, id por el mundo;",
+        "id, id y predicad el evangelio.",
+        "Id, id, va adelante"
+      ],
+      "text": "Id, id por el mundo;\nid, id y predicad el evangelio.\nId, id, va adelante",
+      "rawTimestamp": "01:28:00",
+      "startMs": 88000,
+      "endMs": 102000,
+      "durationMs": 14000
+    },
+    {
+      "index": 10,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "el todopoderoso Salvador.",
+        "Gloria, gloria, aleluya a Jesús.",
+        "Gloria, gloria, aleluya a Jesús."
+      ],
+      "text": "el todopoderoso Salvador.\nGloria, gloria, aleluya a Jesús.\nGloria, gloria, aleluya a Jesús.",
+      "rawTimestamp": "01:42:00",
+      "startMs": 102000,
+      "endMs": 117000,
+      "durationMs": 15000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Nuestras almas él salvó,",
+        "nuestras manchas él lavó;",
+        "proclamemos, pues, a todos su",
+        "amor."
+      ],
+      "text": "Nuestras almas él salvó,\nnuestras manchas él lavó;\nproclamemos, pues, a todos su\namor.",
+      "rawTimestamp": "01:57:00",
+      "startMs": 117000,
+      "endMs": 127000,
+      "durationMs": 10000
+    },
+    {
+      "index": 12,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Salid, salid, embajadores del Señor;",
+        "buscad, buscad al pobre pecador."
+      ],
+      "text": "Salid, salid, embajadores del Señor;\nbuscad, buscad al pobre pecador.",
+      "rawTimestamp": "02:07:00",
+      "startMs": 127000,
+      "endMs": 137000,
+      "durationMs": 10000
+    },
+    {
+      "index": 13,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Aprovechad el tiempo que el Señor",
+        "os da,",
+        "pues pronto el día de salud acabará."
+      ],
+      "text": "Aprovechad el tiempo que el Señor\nos da,\npues pronto el día de salud acabará.",
+      "rawTimestamp": "02:17:00",
+      "startMs": 137000,
+      "endMs": 147000,
+      "durationMs": 10000
+    },
+    {
+      "index": 14,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Id, id por el mundo;",
+        "id, id y predicad el evangelio.",
+        "Id, id, va adelante"
+      ],
+      "text": "Id, id por el mundo;\nid, id y predicad el evangelio.\nId, id, va adelante",
+      "rawTimestamp": "02:27:00",
+      "startMs": 147000,
+      "endMs": 161000,
+      "durationMs": 14000
+    },
+    {
+      "index": 15,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "el todopoderoso Salvador.",
+        "Gloria, gloria, aleluya a Jesús.",
+        "Gloria, gloria, aleluya a Jesús."
+      ],
+      "text": "el todopoderoso Salvador.\nGloria, gloria, aleluya a Jesús.\nGloria, gloria, aleluya a Jesús.",
+      "rawTimestamp": "02:41:00",
+      "startMs": 161000,
+      "endMs": 176000,
+      "durationMs": 15000
+    },
+    {
+      "index": 16,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Nuestras almas él salvó,",
+        "nuestras manchas él lavó;",
+        "proclamemos, pues, a todos su",
+        "amor."
+      ],
+      "text": "Nuestras almas él salvó,\nnuestras manchas él lavó;\nproclamemos, pues, a todos su\namor.",
+      "rawTimestamp": "02:56:00",
+      "startMs": 176000,
+      "endMs": 190929,
+      "durationMs": 14929
+    }
+  ]
+}

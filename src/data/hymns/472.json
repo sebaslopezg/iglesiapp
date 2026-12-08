@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 472,
+  "paddedNumber": "472",
+  "title": "Jesús, mi guía es",
+  "bibleReference": "Salmo 32:6, 7",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "472 - Jesus, mi guia es.mp3",
+      "durationMs": 118047
+    },
+    "instrumental": {
+      "file": "472 - Jesus, mi guia es.mp3",
+      "durationMs": 117891
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Jesús, mi guía es"
+      ],
+      "text": "Jesús, mi guía es",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 20000,
+      "durationMs": 20000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Jesús, mi guía es,",
+        "mi amigo y protector,",
+        "refugio de todo mal;",
+        "y cuando temor me da,"
+      ],
+      "text": "Jesús, mi guía es,\nmi amigo y protector,\nrefugio de todo mal;\ny cuando temor me da,",
+      "rawTimestamp": "00:20:00",
+      "startMs": 20000,
+      "endMs": 41000,
+      "durationMs": 21000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "yo confío en él.",
+        "Yo confío en él;",
+        "aunque débil soy",
+        "me da su poder y su amor."
+      ],
+      "text": "yo confío en él.\nYo confío en él;\naunque débil soy\nme da su poder y su amor.",
+      "rawTimestamp": "00:41:00",
+      "startMs": 41000,
+      "endMs": 64000,
+      "durationMs": 23000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Jesús, mi Redentor,",
+        "me guardas del temor,",
+        "y llenas mi corazón",
+        "con cantos de salvación;"
+      ],
+      "text": "Jesús, mi Redentor,\nme guardas del temor,\ny llenas mi corazón\ncon cantos de salvación;",
+      "rawTimestamp": "01:04:00",
+      "startMs": 64000,
+      "endMs": 84000,
+      "durationMs": 20000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "confiaré en ti.",
+        "Yo confío en ti;",
+        "aunque débil soy",
+        "me das tu poder y tu amor.",
+        "Yo confío en ti."
+      ],
+      "text": "confiaré en ti.\nYo confío en ti;\naunque débil soy\nme das tu poder y tu amor.\nYo confío en ti.",
+      "rawTimestamp": "01:24:00",
+      "startMs": 84000,
+      "endMs": 118047,
+      "durationMs": 34047
+    }
+  ]
+}

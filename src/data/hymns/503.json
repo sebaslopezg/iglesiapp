@@ -1,0 +1,123 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 503,
+  "paddedNumber": "503",
+  "title": "Oh Dios, que deseas la vida",
+  "bibleReference": "Lucas 10:9",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "503 - Oh Dios, que deseas la vida.mp3",
+      "durationMs": 141818
+    },
+    "instrumental": {
+      "file": "503 - Oh Dios, que deseas la vida.mp3",
+      "durationMs": 141349
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Oh Dios, que deseas la vida"
+      ],
+      "text": "Oh Dios, que deseas la vida",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 5000,
+      "durationMs": 5000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Oh Dios, que deseas la vida",
+        "y el bien",
+        "de todos tus hijos mortales;"
+      ],
+      "text": "Oh Dios, que deseas la vida\ny el bien\nde todos tus hijos mortales;",
+      "rawTimestamp": "00:05:00",
+      "startMs": 5000,
+      "endMs": 22000,
+      "durationMs": 17000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Señor, fortalece a los que están",
+        "luchando con la muerte cruel."
+      ],
+      "text": "Señor, fortalece a los que están\nluchando con la muerte cruel.",
+      "rawTimestamp": "00:22:00",
+      "startMs": 22000,
+      "endMs": 38000,
+      "durationMs": 16000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Haz fuertes sus manos y su corazón",
+        "en contra de la enfermedad;",
+        "que puedan bregar por el bienestar",
+        "de toda la humanidad."
+      ],
+      "text": "Haz fuertes sus manos y su corazón\nen contra de la enfermedad;\nque puedan bregar por el bienestar\nde toda la humanidad.",
+      "rawTimestamp": "00:38:00",
+      "startMs": 38000,
+      "endMs": 70000,
+      "durationMs": 32000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Al sanar al enfermo y calmar el",
+        "dolor,",
+        "impartan, Señor, tu amor;"
+      ],
+      "text": "Al sanar al enfermo y calmar el\ndolor,\nimpartan, Señor, tu amor;",
+      "rawTimestamp": "01:10:00",
+      "startMs": 70000,
+      "endMs": 86000,
+      "durationMs": 16000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "prediquen tu gracia y tu poder,",
+        "que brinda salud eternal."
+      ],
+      "text": "prediquen tu gracia y tu poder,\nque brinda salud eternal.",
+      "rawTimestamp": "01:26:00",
+      "startMs": 86000,
+      "endMs": 102000,
+      "durationMs": 16000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Concédeles sabiduría y valor,",
+        "revélales tu voluntad.",
+        "Que al consagrar sus vidas a ti,",
+        "compartan tu gozo al servir."
+      ],
+      "text": "Concédeles sabiduría y valor,\nrevélales tu voluntad.\nQue al consagrar sus vidas a ti,\ncompartan tu gozo al servir.",
+      "rawTimestamp": "01:42:00",
+      "startMs": 102000,
+      "endMs": 141818,
+      "durationMs": 39818
+    }
+  ]
+}

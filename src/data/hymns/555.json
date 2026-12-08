@@ -1,0 +1,187 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 555,
+  "paddedNumber": "555",
+  "title": "Hoy gozoso medito",
+  "bibleReference": "Daniel 12:3",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "555 - Hoy gozoso medito.mp3",
+      "durationMs": 159242
+    },
+    "instrumental": {
+      "file": "555 - Hoy gozoso medito.mp3",
+      "durationMs": 159660
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Hoy gozoso medito"
+      ],
+      "text": "Hoy gozoso medito",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Hoy gozoso medito en la tierra mejor",
+        "do al ponerse mi sol llegaré.",
+        "Cuando me halle por gracia con",
+        "Cristo el Señor,",
+        "¿la corona de estrellas tendré?"
+      ],
+      "text": "Hoy gozoso medito en la tierra mejor\ndo al ponerse mi sol llegaré.\nCuando me halle por gracia con\nCristo el Señor,\n¿la corona de estrellas tendré?",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 32000,
+      "durationMs": 23000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "¿Una bella corona de estrellas",
+        "tendré",
+        "por las almas que a Cristo llevé?"
+      ],
+      "text": "¿Una bella corona de estrellas\ntendré\npor las almas que a Cristo llevé?",
+      "rawTimestamp": "00:32:00",
+      "startMs": 32000,
+      "endMs": 44000,
+      "durationMs": 12000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Cuando llegue al hogar",
+        "de la dicha sin par,",
+        "¿la corona de estrellas tendré?"
+      ],
+      "text": "Cuando llegue al hogar\nde la dicha sin par,\n¿la corona de estrellas tendré?",
+      "rawTimestamp": "00:44:00",
+      "startMs": 44000,
+      "endMs": 57000,
+      "durationMs": 13000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "De la fuerza de Dios esperando el",
+        "poder,",
+        "trabajar quiero siempre y orar"
+      ],
+      "text": "De la fuerza de Dios esperando el\npoder,\ntrabajar quiero siempre y orar",
+      "rawTimestamp": "00:57:00",
+      "startMs": 57000,
+      "endMs": 69000,
+      "durationMs": 12000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "por las almas, y al fin, cual estrellas,",
+        "saber",
+        "que en mis sienes irán a brillar."
+      ],
+      "text": "por las almas, y al fin, cual estrellas,\nsaber\nque en mis sienes irán a brillar.",
+      "rawTimestamp": "01:09:00",
+      "startMs": 69000,
+      "endMs": 81000,
+      "durationMs": 12000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "¿Una bella corona de estrellas",
+        "tendré",
+        "por las almas que a Cristo llevé?"
+      ],
+      "text": "¿Una bella corona de estrellas\ntendré\npor las almas que a Cristo llevé?",
+      "rawTimestamp": "01:21:00",
+      "startMs": 81000,
+      "endMs": 92000,
+      "durationMs": 11000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Cuando llegue al hogar",
+        "de la dicha sin par,",
+        "¿la corona de estrellas tendré?"
+      ],
+      "text": "Cuando llegue al hogar\nde la dicha sin par,\n¿la corona de estrellas tendré?",
+      "rawTimestamp": "01:32:00",
+      "startMs": 92000,
+      "endMs": 106000,
+      "durationMs": 14000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "iOh!, qué gozo en los cielos será",
+        "para mí",
+        "vivas gemas poner a sus pies;",
+        "y tener en mi frente corona allí,",
+        "con sus joyas de gran bri llante"
+      ],
+      "text": "iOh!, qué gozo en los cielos será\npara mí\nvivas gemas poner a sus pies;\ny tener en mi frente corona allí,\ncon sus joyas de gran bri llante",
+      "rawTimestamp": "01:46:00",
+      "startMs": 106000,
+      "endMs": 129000,
+      "durationMs": 23000
+    },
+    {
+      "index": 10,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "¿Una bella corona de estrellas",
+        "tendré",
+        "por las almas que a Cristo llevé?"
+      ],
+      "text": "¿Una bella corona de estrellas\ntendré\npor las almas que a Cristo llevé?",
+      "rawTimestamp": "02:09:00",
+      "startMs": 129000,
+      "endMs": 140000,
+      "durationMs": 11000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Cuando llegue al hogar",
+        "de la dicha sin par,",
+        "¿la corona de estrellas tendré?"
+      ],
+      "text": "Cuando llegue al hogar\nde la dicha sin par,\n¿la corona de estrellas tendré?",
+      "rawTimestamp": "02:20:00",
+      "startMs": 140000,
+      "endMs": 159242,
+      "durationMs": 19242
+    }
+  ]
+}

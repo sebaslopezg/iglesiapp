@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 31,
+  "paddedNumber": "031",
+  "title": "¡Oh, Senor! al orar",
+  "bibleReference": "Hebreos 40:1",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "031 - Oh, Senor al orar.mp3",
+      "durationMs": 77871
+    },
+    "instrumental": {
+      "file": "031 - Oh, Senor al orar.mp3",
+      "durationMs": 77192
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¡Oh, Senor! al orar"
+      ],
+      "text": "¡Oh, Senor! al orar",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 12000,
+      "durationMs": 12000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "iOh, Señor! al orar,",
+        "mis problemas quiero entregar,",
+        "a tu Trono de gracia llegar",
+        "y tu bendición alcanzar."
+      ],
+      "text": "iOh, Señor! al orar,\nmis problemas quiero entregar,\na tu Trono de gracia llegar\ny tu bendición alcanzar.",
+      "rawTimestamp": "00:12:00",
+      "startMs": 12000,
+      "endMs": 40000,
+      "durationMs": 28000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Hoy mi vida transforma, Señor;",
+        "que mi mente entienda tu amor,",
+        "y al postrarme humilde ante ti,",
+        "iOh, Señor, escucha mi oración!"
+      ],
+      "text": "Hoy mi vida transforma, Señor;\nque mi mente entienda tu amor,\ny al postrarme humilde ante ti,\niOh, Señor, escucha mi oración!",
+      "rawTimestamp": "00:40:00",
+      "startMs": 40000,
+      "endMs": 77871,
+      "durationMs": 37871
+    }
+  ]
+}

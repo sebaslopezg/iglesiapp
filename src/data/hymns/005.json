@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 5,
+  "paddedNumber": "005",
+  "title": "A ti, glorioso Dios",
+  "bibleReference": "Salmo 96:1-3",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "005 - A ti, glorioso Dios.mp3",
+      "durationMs": 158720
+    },
+    "instrumental": {
+      "file": "005 - A ti, glorioso Dios.mp3",
+      "durationMs": 159190
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "A ti, glorioso Dios"
+      ],
+      "text": "A ti, glorioso Dios",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "A ti, glorioso Dios,",
+        "cantamos alabanzas;",
+        "rendímoste honor",
+        "por todas tus grandezas."
+      ],
+      "text": "A ti, glorioso Dios,\ncantamos alabanzas;\nrendímoste honor\npor todas tus grandezas.",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 33000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Nos das tu bendición",
+        "en nuestra senda aquí;",
+        "nos guiarás, Señor,",
+        "a tu mansión allí."
+      ],
+      "text": "Nos das tu bendición\nen nuestra senda aquí;\nnos guiarás, Señor,\na tu mansión allí.",
+      "rawTimestamp": "00:33:00",
+      "startMs": 33000,
+      "endMs": 59000,
+      "durationMs": 26000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Ven siempre, oh gran Dios,",
+        "muy cerca de nosotros;",
+        "con celo y con fervor",
+        "queremos ir a otros."
+      ],
+      "text": "Ven siempre, oh gran Dios,\nmuy cerca de nosotros;\ncon celo y con fervor\nqueremos ir a otros.",
+      "rawTimestamp": "00:59:00",
+      "startMs": 59000,
+      "endMs": 84000,
+      "durationMs": 25000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Tu brazo protector",
+        "del mal nos guardará;",
+        "en lucha y aflicción",
+        "consuelo nos será."
+      ],
+      "text": "Tu brazo protector\ndel mal nos guardará;\nen lucha y aflicción\nconsuelo nos será.",
+      "rawTimestamp": "01:24:00",
+      "startMs": 84000,
+      "endMs": 105000,
+      "durationMs": 21000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Oh Padre, eterno Dios,",
+        "cantámoste loores,",
+        "y al Hijo Redentor,",
+        "Señor de los señores,"
+      ],
+      "text": "Oh Padre, eterno Dios,\ncantámoste loores,\ny al Hijo Redentor,\nSeñor de los señores,",
+      "rawTimestamp": "01:45:00",
+      "startMs": 105000,
+      "endMs": 130000,
+      "durationMs": 25000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "y al Santo Espíritu,",
+        "el gran Consolador:",
+        "al grande, trino Dios",
+        "cantamos con fervor."
+      ],
+      "text": "y al Santo Espíritu,\nel gran Consolador:\nal grande, trino Dios\ncantamos con fervor.",
+      "rawTimestamp": "02:10:00",
+      "startMs": 130000,
+      "endMs": 158720,
+      "durationMs": 28720
+    }
+  ]
+}

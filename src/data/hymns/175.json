@@ -1,0 +1,123 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 175,
+  "paddedNumber": "175",
+  "title": "Ved a Cristo, que se acerca",
+  "bibleReference": "Isaías 25:9",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "175 - Ved a Cristo, que se acerca.mp3",
+      "durationMs": 134896
+    },
+    "instrumental": {
+      "file": "175 - Ved a Cristo, que se acerca.mp3",
+      "durationMs": 135262
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Ved a Cristo, que se acerca"
+      ],
+      "text": "Ved a Cristo, que se acerca",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 12000,
+      "durationMs": 12000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Ved a Cristo, que se acerca",
+        "con gloriosa majestad.",
+        "Los que aguardan su regreso"
+      ],
+      "text": "Ved a Cristo, que se acerca\ncon gloriosa majestad.\nLos que aguardan su regreso",
+      "rawTimestamp": "00:12:00",
+      "startMs": 12000,
+      "endMs": 30000,
+      "durationMs": 18000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "dicen: \"Este es nuestro Dios,",
+        "lo hemos esperado siempre,",
+        "él es quien nos salvará\"."
+      ],
+      "text": "dicen: \"Este es nuestro Dios,\nlo hemos esperado siempre,\nél es quien nos salvará\".",
+      "rawTimestamp": "00:30:00",
+      "startMs": 30000,
+      "endMs": 48000,
+      "durationMs": 18000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Los que duermen en el polvo",
+        "se levantan por doquier.",
+        "Los poderes del maligno"
+      ],
+      "text": "Los que duermen en el polvo\nse levantan por doquier.\nLos poderes del maligno",
+      "rawTimestamp": "00:48:00",
+      "startMs": 48000,
+      "endMs": 66000,
+      "durationMs": 18000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "no los pueden retener-",
+        "Pecadores descuidados,",
+        "¿qué destino encontrarán?"
+      ],
+      "text": "no los pueden retener-\nPecadores descuidados,\n¿qué destino encontrarán?",
+      "rawTimestamp": "01:06:00",
+      "startMs": 66000,
+      "endMs": 88000,
+      "durationMs": 22000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Y entonces los salvados",
+        "entrarán en la mansión.",
+        "Jesucristo los recibe"
+      ],
+      "text": "Y entonces los salvados\nentrarán en la mansión.\nJesucristo los recibe",
+      "rawTimestamp": "01:28:00",
+      "startMs": 88000,
+      "endMs": 106000,
+      "durationMs": 18000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "y les da coronación:",
+        "\"Bien, buen siervo; fiel serviste;",
+        "entra al gozo del Señor\"."
+      ],
+      "text": "y les da coronación:\n\"Bien, buen siervo; fiel serviste;\nentra al gozo del Señor\".",
+      "rawTimestamp": "01:46:00",
+      "startMs": 106000,
+      "endMs": 134896,
+      "durationMs": 28896
+    }
+  ]
+}

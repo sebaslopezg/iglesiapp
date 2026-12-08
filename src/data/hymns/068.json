@@ -1,0 +1,157 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 68,
+  "paddedNumber": "068",
+  "title": "Todo lo que ha creado Dios",
+  "bibleReference": "Salmo 148:1-3",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "068 - Todo lo que ha creado Dios.mp3",
+      "durationMs": 201717
+    },
+    "instrumental": {
+      "file": "068 - Todo lo que ha creado Dios.mp3",
+      "durationMs": 202136
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Todo lo que ha creado Dios"
+      ],
+      "text": "Todo lo que ha creado Dios",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 24000,
+      "durationMs": 24000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Todo lo que ha creado Dios",
+        "alce su voz para cantar:",
+        "Aleluya, aleluya.",
+        "Dorado y brillante sol,",
+        "y luna de plateada luz."
+      ],
+      "text": "Todo lo que ha creado Dios\nalce su voz para cantar:\nAleluya, aleluya.\nDorado y brillante sol,\ny luna de plateada luz.",
+      "rawTimestamp": "00:24:00",
+      "startMs": 24000,
+      "endMs": 48000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Alabadle, alabadle;",
+        "aleluya, aleluya, aleluya."
+      ],
+      "text": "Alabadle, alabadle;\naleluya, aleluya, aleluya.",
+      "rawTimestamp": "00:48:00",
+      "startMs": 48000,
+      "endMs": 64000,
+      "durationMs": 16000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Ligera brisa o vendaval,",
+        "nube que cruza el cielo azul:",
+        "Alabadle, aleluya.",
+        "Rosado y bello amanecer,",
+        "tranquilo y calmo anochecer."
+      ],
+      "text": "Ligera brisa o vendaval,\nnube que cruza el cielo azul:\nAlabadle, aleluya.\nRosado y bello amanecer,\ntranquilo y calmo anochecer.",
+      "rawTimestamp": "01:04:00",
+      "startMs": 64000,
+      "endMs": 88000,
+      "durationMs": 24000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Alabadle, alabadle;",
+        "aleluya, aleluya, aleluya."
+      ],
+      "text": "Alabadle, alabadle;\naleluya, aleluya, aleluya.",
+      "rawTimestamp": "01:28:00",
+      "startMs": 88000,
+      "endMs": 105000,
+      "durationMs": 17000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Rugiente y tempestuoso mar,",
+        "arroyo alegre al correr:",
+        "Alabadle, aleluya.",
+        "Oh, fuego ardiente, abrazador,",
+        "que da calor a nuestro hogar."
+      ],
+      "text": "Rugiente y tempestuoso mar,\narroyo alegre al correr:\nAlabadle, aleluya.\nOh, fuego ardiente, abrazador,\nque da calor a nuestro hogar.",
+      "rawTimestamp": "01:45:00",
+      "startMs": 105000,
+      "endMs": 129000,
+      "durationMs": 24000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Alabadle, alabadle;",
+        "aleluya, aleluya, aleluya."
+      ],
+      "text": "Alabadle, alabadle;\naleluya, aleluya, aleluya.",
+      "rawTimestamp": "02:09:00",
+      "startMs": 129000,
+      "endMs": 146000,
+      "durationMs": 17000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Todas las cosas, adorad",
+        "con humildad al Creador,",
+        "alabadle, aleluya.",
+        "Todo lo que ha creado Dios",
+        "alabe al soberano Rey."
+      ],
+      "text": "Todas las cosas, adorad\ncon humildad al Creador,\nalabadle, aleluya.\nTodo lo que ha creado Dios\nalabe al soberano Rey.",
+      "rawTimestamp": "02:26:00",
+      "startMs": 146000,
+      "endMs": 170000,
+      "durationMs": 24000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Alabadle, alabadle;",
+        "aleluya, aleluya, aleluya."
+      ],
+      "text": "Alabadle, alabadle;\naleluya, aleluya, aleluya.",
+      "rawTimestamp": "02:50:00",
+      "startMs": 170000,
+      "endMs": 201717,
+      "durationMs": 31717
+    }
+  ]
+}

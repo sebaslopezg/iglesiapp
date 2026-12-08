@@ -1,0 +1,165 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 347,
+  "paddedNumber": "347",
+  "title": "Con gozo canto al Señor",
+  "bibleReference": "1 Corintios 1:31",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "347 - Con gozo canto al Senor.mp3",
+      "durationMs": 201613
+    },
+    "instrumental": {
+      "file": "347 - Con gozo canto al Senor.mp3",
+      "durationMs": 202292
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Con gozo canto al Señor"
+      ],
+      "text": "Con gozo canto al Señor",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Con gozo canto al Señor",
+        "desde que salvo soy,",
+        "pues es mi Rey, mi Salvador,",
+        "desde que salvo soy."
+      ],
+      "text": "Con gozo canto al Señor\ndesde que salvo soy,\npues es mi Rey, mi Salvador,\ndesde que salvo soy.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 39000,
+      "durationMs": 29000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Desde que salvo soy,",
+        "desde que salvo soy",
+        "solo en él me gloriaré;",
+        "desde que salvo soy",
+        "-enlmi Redentor me"
+      ],
+      "text": "Desde que salvo soy,\ndesde que salvo soy\nsolo en él me gloriaré;\ndesde que salvo soy\n-enlmi Redentor me",
+      "rawTimestamp": "00:39:00",
+      "startMs": 39000,
+      "endMs": 57000,
+      "durationMs": 18000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Yo amo a Dios por su bondad,",
+        "desde que salvo soy,",
+        "y quiero hacer su voluntad,",
+        "desde que salvo soy."
+      ],
+      "text": "Yo amo a Dios por su bondad,\ndesde que salvo soy,\ny quiero hacer su voluntad,\ndesde que salvo soy.",
+      "rawTimestamp": "00:57:00",
+      "startMs": 57000,
+      "endMs": 80000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Desde que salvo soy,",
+        "desde que salvo soy",
+        "solo en él me gloriaré;",
+        "desde que salvo soy",
+        "-enlmi Redentor me"
+      ],
+      "text": "Desde que salvo soy,\ndesde que salvo soy\nsolo en él me gloriaré;\ndesde que salvo soy\n-enlmi Redentor me",
+      "rawTimestamp": "01:20:00",
+      "startMs": 80000,
+      "endMs": 102000,
+      "durationMs": 22000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Un gozo tengo que es sin par",
+        "desde que salvo soy;",
+        "a Cristo alabo sin cesar",
+        "desde que salvo soy."
+      ],
+      "text": "Un gozo tengo que es sin par\ndesde que salvo soy;\na Cristo alabo sin cesar\ndesde que salvo soy.",
+      "rawTimestamp": "01:42:00",
+      "startMs": 102000,
+      "endMs": 126000,
+      "durationMs": 24000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Desde que salvo soy,",
+        "desde que salvo soy",
+        "solo en él me gloriaré;",
+        "desde que salvo soy",
+        "-enlmi Redentor me"
+      ],
+      "text": "Desde que salvo soy,\ndesde que salvo soy\nsolo en él me gloriaré;\ndesde que salvo soy\n-enlmi Redentor me",
+      "rawTimestamp": "02:06:00",
+      "startMs": 126000,
+      "endMs": 149000,
+      "durationMs": 23000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Yo tengo hogar, al cual iré,",
+        "desde que salvo soy;",
+        "y allí seguro viviré,",
+        "desde que salvo soy."
+      ],
+      "text": "Yo tengo hogar, al cual iré,\ndesde que salvo soy;\ny allí seguro viviré,\ndesde que salvo soy.",
+      "rawTimestamp": "02:29:00",
+      "startMs": 149000,
+      "endMs": 172000,
+      "durationMs": 23000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Desde que salvo soy,",
+        "desde que salvo soy",
+        "solo en él me gloriaré;",
+        "desde que salvo soy",
+        "-enlmi Redentor me"
+      ],
+      "text": "Desde que salvo soy,\ndesde que salvo soy\nsolo en él me gloriaré;\ndesde que salvo soy\n-enlmi Redentor me",
+      "rawTimestamp": "02:52:00",
+      "startMs": 172000,
+      "endMs": 201613,
+      "durationMs": 29613
+    }
+  ]
+}

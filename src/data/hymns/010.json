@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 10,
+  "paddedNumber": "010",
+  "title": "Alaba al Dios de Abraham",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "010 - Alaba al Dios de Abraham.mp3",
+      "durationMs": 144796
+    },
+    "instrumental": {
+      "file": "010 - Alaba al Dios de Abraham.mp3",
+      "durationMs": 144692
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Alaba al Dios de Abraham"
+      ],
+      "text": "Alaba al Dios de Abraham",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Alaba al Dios de Abraham,",
+        "quien reina con honor;",
+        "quien es anciano eterno",
+        "y gran Dios de amor."
+      ],
+      "text": "Alaba al Dios de Abraham,\nquien reina con honor;\nquien es anciano eterno\ny gran Dios de amor.",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 31000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Yo soy el gran Jehová",
+        "proclama a gran voz.",
+        "Me inclino y bendigo",
+        "el nombre del santo Dios."
+      ],
+      "text": "Yo soy el gran Jehová\nproclama a gran voz.\nMe inclino y bendigo\nel nombre del santo Dios.",
+      "rawTimestamp": "00:31:00",
+      "startMs": 31000,
+      "endMs": 53000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Alaba al Dios de Abraham,",
+        "quien reina en majestad.",
+        "Me elevo y busco el gozo",
+        "que a su diestra va."
+      ],
+      "text": "Alaba al Dios de Abraham,\nquien reina en majestad.\nMe elevo y busco el gozo\nque a su diestra va.",
+      "rawTimestamp": "00:53:00",
+      "startMs": 53000,
+      "endMs": 74000,
+      "durationMs": 21000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "La fama y el poder",
+        "todo esto lo dejé.",
+        "Él es mi parte, torre",
+        "y escudo que yo busqué."
+      ],
+      "text": "La fama y el poder\ntodo esto lo dejé.\nÉl es mi parte, torre\ny escudo que yo busqué.",
+      "rawTimestamp": "01:14:00",
+      "startMs": 74000,
+      "endMs": 96000,
+      "durationMs": 22000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Triunfante multitud",
+        "las gracias todos dan.",
+        "Al Padre, Hijo, Espíritu,",
+        "cantando están."
+      ],
+      "text": "Triunfante multitud\nlas gracias todos dan.\nAl Padre, Hijo, Espíritu,\ncantando están.",
+      "rawTimestamp": "01:36:00",
+      "startMs": 96000,
+      "endMs": 117000,
+      "durationMs": 21000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Alaba al Dios de Abraham,",
+        "Señor del gran confín.",
+        "Pues suyo es el poder,",
+        "majestad y loor sin fin."
+      ],
+      "text": "Alaba al Dios de Abraham,\nSeñor del gran confín.\nPues suyo es el poder,\nmajestad y loor sin fin.",
+      "rawTimestamp": "01:57:00",
+      "startMs": 117000,
+      "endMs": 144796,
+      "durationMs": 27796
+    }
+  ]
+}

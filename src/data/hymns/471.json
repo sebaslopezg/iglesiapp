@@ -1,0 +1,125 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 471,
+  "paddedNumber": "471",
+  "title": "Condúceme, Maestro",
+  "bibleReference": "Mateo 8:26",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "471 - Conduceme, Maestro.mp3",
+      "durationMs": 143177
+    },
+    "instrumental": {
+      "file": "471 - Conduceme, Maestro.mp3",
+      "durationMs": 142446
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Condúceme, Maestro"
+      ],
+      "text": "Condúceme, Maestro",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 12000,
+      "durationMs": 12000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Condúceme, Maestro, por tu",
+        "bondad,",
+        "y así jamás me falte seguridad;"
+      ],
+      "text": "Condúceme, Maestro, por tu\nbondad,\ny así jamás me falte seguridad;",
+      "rawTimestamp": "00:12:00",
+      "startMs": 12000,
+      "endMs": 33000,
+      "durationMs": 21000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "no puedo un solo paso sin ti",
+        "andar;",
+        "oh, mi Jesús, sé siempre mi",
+        "Luminar."
+      ],
+      "text": "no puedo un solo paso sin ti\nandar;\noh, mi Jesús, sé siempre mi\nLuminar.",
+      "rawTimestamp": "00:33:00",
+      "startMs": 33000,
+      "endMs": 54000,
+      "durationMs": 21000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "En tu amor envuelve mi corazón,",
+        "y dale paz y calma en la aflicción;"
+      ],
+      "text": "En tu amor envuelve mi corazón,\ny dale paz y calma en la aflicción;",
+      "rawTimestamp": "00:54:00",
+      "startMs": 54000,
+      "endMs": 74000,
+      "durationMs": 20000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "que halle en ti reposo allá en la",
+        "cruz,",
+        "que siempre me halle cerca de ti,",
+        "Jesús."
+      ],
+      "text": "que halle en ti reposo allá en la\ncruz,\nque siempre me halle cerca de ti,\nJesús.",
+      "rawTimestamp": "01:14:00",
+      "startMs": 74000,
+      "endMs": 96000,
+      "durationMs": 22000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Y cuando fuerte azote la",
+        "tempestad,",
+        "y al alma desanime la",
+        "adversidad,"
+      ],
+      "text": "Y cuando fuerte azote la\ntempestad,\ny al alma desanime la\nadversidad,",
+      "rawTimestamp": "01:36:00",
+      "startMs": 96000,
+      "endMs": 116000,
+      "durationMs": 20000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "condúceme, Maestro, portu",
+        "bondad,",
+        "y así jamás me falte seguridad."
+      ],
+      "text": "condúceme, Maestro, portu\nbondad,\ny así jamás me falte seguridad.",
+      "rawTimestamp": "01:56:00",
+      "startMs": 116000,
+      "endMs": 143177,
+      "durationMs": 27177
+    }
+  ]
+}

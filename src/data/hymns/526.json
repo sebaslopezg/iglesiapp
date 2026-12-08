@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 526,
+  "paddedNumber": "526",
+  "title": "Oh, mi patria, te prometo hoy",
+  "bibleReference": "Jeremías 29:7",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "526 - Oh, mi patria, te prometo hoy.mp3",
+      "durationMs": 155507
+    },
+    "instrumental": {
+      "file": "526 - Oh, mi patria, te prometo hoy.mp3",
+      "durationMs": 155402
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Oh, mi patria, te prometo hoy"
+      ],
+      "text": "Oh, mi patria, te prometo hoy",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 21000,
+      "durationMs": 21000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 11",
+      "lines": [
+        "Oh, mi patria, te prometo hoy",
+        "humilde lealtad;",
+        "un servicio pleno y total",
+        "brindado pov amor;"
+      ],
+      "text": "Oh, mi patria, te prometo hoy\nhumilde lealtad;\nun servicio pleno y total\nbrindado pov amor;",
+      "rawTimestamp": "00:21:00",
+      "startMs": 21000,
+      "endMs": 43000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 11",
+      "lines": [
+        "un amor que se interesa,",
+        "que soporta la aflicción,",
+        "que coloca sobre el altar",
+        "lo amado y lo mejor;"
+      ],
+      "text": "un amor que se interesa,\nque soporta la aflicción,\nque coloca sobre el altar\nlo amado y lo mejor;",
+      "rawTimestamp": "00:43:00",
+      "startMs": 43000,
+      "endMs": 64000,
+      "durationMs": 21000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 11",
+      "lines": [
+        "un amor que nunca dudará",
+        "en entregarse fiel;",
+        "un amor que no claudicará",
+        "hasta vencer el mal."
+      ],
+      "text": "un amor que nunca dudará\nen entregarse fiel;\nun amor que no claudicará\nhasta vencer el mal.",
+      "rawTimestamp": "01:04:00",
+      "startMs": 64000,
+      "endMs": 86000,
+      "durationMs": 22000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 12",
+      "lines": [
+        "Sé que hay otra patria, celestial,",
+        "de eterno gozo y paz.",
+        "Incontables son sus ángeles,",
+        "sublime es su Rey."
+      ],
+      "text": "Sé que hay otra patria, celestial,\nde eterno gozo y paz.\nIncontables son sus ángeles,\nsublime es su Rey.",
+      "rawTimestamp": "01:26:00",
+      "startMs": 86000,
+      "endMs": 108000,
+      "durationMs": 22000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "Solo entrarán en ella",
+        "los de puro corazón,",
+        "los que pacificadores son",
+        "y sirven por amor."
+      ],
+      "text": "Solo entrarán en ella\nlos de puro corazón,\nlos que pacificadores son\ny sirven por amor.",
+      "rawTimestamp": "01:48:00",
+      "startMs": 108000,
+      "endMs": 129000,
+      "durationMs": 21000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "Oh, Señor, que al vivir aquí",
+        "te honre sin cesar;",
+        "y que pronto pueda ingresar",
+        "en tu hogar feliz."
+      ],
+      "text": "Oh, Señor, que al vivir aquí\nte honre sin cesar;\ny que pronto pueda ingresar\nen tu hogar feliz.",
+      "rawTimestamp": "02:09:00",
+      "startMs": 129000,
+      "endMs": 155507,
+      "durationMs": 26507
+    }
+  ]
+}

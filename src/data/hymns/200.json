@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 200,
+  "paddedNumber": "200",
+  "title": "Bautízanos hoy",
+  "bibleReference": "Marcos 1:5-11",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "200 - Bautizanos hoy.mp3",
+      "durationMs": 111516
+    },
+    "instrumental": {
+      "file": "200 - Bautizanos hoy.mp3",
+      "durationMs": 111517
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Bautízanos hoy"
+      ],
+      "text": "Bautízanos hoy",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 13000,
+      "durationMs": 13000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Bautízanos hoy",
+        "con tu gran poder;",
+        "u amor nos renueve,",
+        "acércate hoy."
+      ],
+      "text": "Bautízanos hoy\ncon tu gran poder;\nu amor nos renueve,\nacércate hoy.",
+      "rawTimestamp": "00:13:00",
+      "startMs": 13000,
+      "endMs": 29000,
+      "durationMs": 16000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Humildes pedimos",
+        "ati, Salvador,",
+        "que el Espíritu Santo",
+        "escienda aquí hoy"
+      ],
+      "text": "Humildes pedimos\nati, Salvador,\nque el Espíritu Santo\nescienda aquí hoy",
+      "rawTimestamp": "00:29:00",
+      "startMs": 29000,
+      "endMs": 44000,
+      "durationMs": 15000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Indignos del don,",
+        "confiamos en ti.",
+        "-Oh, lava y limpia",
+        "hoy nuestra maldad!"
+      ],
+      "text": "Indignos del don,\nconfiamos en ti.\n-Oh, lava y limpia\nhoy nuestra maldad!",
+      "rawTimestamp": "00:44:00",
+      "startMs": 44000,
+      "endMs": 59000,
+      "durationMs": 15000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Humildes pedimos",
+        "ati, Salvador,",
+        "que el Espíritu Santo",
+        "escienda aquí hoy"
+      ],
+      "text": "Humildes pedimos\nati, Salvador,\nque el Espíritu Santo\nescienda aquí hoy",
+      "rawTimestamp": "00:59:00",
+      "startMs": 59000,
+      "endMs": 75000,
+      "durationMs": 16000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Paloma de amor,",
+        "desciende aquí,",
+        "otorga a tu pueblo",
+        "tu gran bendición."
+      ],
+      "text": "Paloma de amor,\ndesciende aquí,\notorga a tu pueblo\ntu gran bendición.",
+      "rawTimestamp": "01:15:00",
+      "startMs": 75000,
+      "endMs": 89000,
+      "durationMs": 14000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Humildes pedimos",
+        "ati, Salvador,",
+        "que el Espíritu Santo",
+        "escienda aquí hoy"
+      ],
+      "text": "Humildes pedimos\nati, Salvador,\nque el Espíritu Santo\nescienda aquí hoy",
+      "rawTimestamp": "01:29:00",
+      "startMs": 89000,
+      "endMs": 111516,
+      "durationMs": 22516
+    }
+  ]
+}

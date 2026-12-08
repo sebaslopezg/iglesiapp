@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 582,
+  "paddedNumber": "582",
+  "title": "Hoy venimos cual hermanos",
+  "bibleReference": "1 Corintios 11:23-2",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "582 - Hoy venimos cual hermanos.mp3",
+      "durationMs": 113972
+    },
+    "instrumental": {
+      "file": "582 - Hoy venimos cual hermanos.mp3",
+      "durationMs": 113894
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Hoy venimos cual hermanos"
+      ],
+      "text": "Hoy venimos cual hermanos",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 11000,
+      "durationMs": 11000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Hoy venimos cual hermanos",
+        "a la Cena del Señor;",
+        "acerquémonos, cristianos;",
+        "que nos llene santo amor."
+      ],
+      "text": "Hoy venimos cual hermanos\na la Cena del Señor;\nacerquémonos, cristianos;\nque nos llene santo amor.",
+      "rawTimestamp": "00:11:00",
+      "startMs": 11000,
+      "endMs": 34000,
+      "durationMs": 23000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "En memoria de su muerte",
+        "y la sangre que vertió,",
+        "celebremos el banquete",
+        "que en su amor nos ordenó."
+      ],
+      "text": "En memoria de su muerte\ny la sangre que vertió,\ncelebremos el banquete\nque en su amor nos ordenó.",
+      "rawTimestamp": "00:34:00",
+      "startMs": 34000,
+      "endMs": 56000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Recordando las angustias",
+        "que sufriera el Salvador,",
+        "dividida se halla el alma",
+        "entre el gozo y el dolor."
+      ],
+      "text": "Recordando las angustias\nque sufriera el Salvador,\ndividida se halla el alma\nentre el gozo y el dolor.",
+      "rawTimestamp": "00:56:00",
+      "startMs": 56000,
+      "endMs": 78000,
+      "durationMs": 22000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Invoquemos la presencia",
+        "del divino Redentor;",
+        "que nos mire con clemencia",
+        "y nos llene de su amor."
+      ],
+      "text": "Invoquemos la presencia\ndel divino Redentor;\nque nos mire con clemencia\ny nos llene de su amor.",
+      "rawTimestamp": "01:18:00",
+      "startMs": 78000,
+      "endMs": 113972,
+      "durationMs": 35972
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 383,
+  "paddedNumber": "383",
+  "title": "Habla a tu Dios de mañana",
+  "bibleReference": "Salmo 55:17",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "383 - Habla a tu Dios de manana.mp3",
+      "durationMs": 76930
+    },
+    "instrumental": {
+      "file": "383 - Habla a tu Dios de manana.mp3",
+      "durationMs": 76826
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Habla a tu Dios de mañana"
+      ],
+      "text": "Habla a tu Dios de mañana",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Habla a tu Dios de mañana,",
+        "háblale al mediodía;",
+        "habla atu Dios en la noche,",
+        "y dale tu corazón."
+      ],
+      "text": "Habla a tu Dios de mañana,\nháblale al mediodía;\nhabla atu Dios en la noche,\ny dale tu corazón.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 30000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Oye a tu Dios de mañana,",
+        "óyele al mediodía;",
+        "oye a tu Dios en la noche,",
+        "y dale tu corazón."
+      ],
+      "text": "Oye a tu Dios de mañana,\nóyele al mediodía;\noye a tu Dios en la noche,\ny dale tu corazón.",
+      "rawTimestamp": "00:30:00",
+      "startMs": 30000,
+      "endMs": 51000,
+      "durationMs": 21000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Venga el Señor de mañana,",
+        "venga en el mediodía;",
+        "venga el Señor en la noche,",
+        "prepara tu corazón."
+      ],
+      "text": "Venga el Señor de mañana,\nvenga en el mediodía;\nvenga el Señor en la noche,\nprepara tu corazón.",
+      "rawTimestamp": "00:51:00",
+      "startMs": 51000,
+      "endMs": 76930,
+      "durationMs": 25930
+    }
+  ]
+}

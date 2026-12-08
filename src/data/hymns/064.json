@@ -1,0 +1,131 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 64,
+  "paddedNumber": "064",
+  "title": "Yo canto el poder de Dios",
+  "bibleReference": "Salmo 33:6",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "064 - Yo canto el poder de Dios.mp3",
+      "durationMs": 138919
+    },
+    "instrumental": {
+      "file": "064 - Yo canto el poder de Dios.mp3",
+      "durationMs": 138867
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Yo canto el poder de Dios"
+      ],
+      "text": "Yo canto el poder de Dios",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 12000,
+      "durationMs": 12000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Yo canto el poder de Dios,",
+        "del Creador, Jesús;",
+        "habló con su potente voz",
+        "y apareció la luz."
+      ],
+      "text": "Yo canto el poder de Dios,\ndel Creador, Jesús;\nhabló con su potente voz\ny apareció la luz.",
+      "rawTimestamp": "00:12:00",
+      "startMs": 12000,
+      "endMs": 30000,
+      "durationMs": 18000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Yo canto el poder de Aquel",
+        "que en alto puso el sol,",
+        "en la pradera el clavel,",
+        "en playa el caracol."
+      ],
+      "text": "Yo canto el poder de Aquel\nque en alto puso el sol,\nen la pradera el clavel,\nen playa el caracol.",
+      "rawTimestamp": "00:30:00",
+      "startMs": 30000,
+      "endMs": 52000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Yo canto la bondad",
+        "de quien los árboles plantó,",
+        "el mar mantiene en su nivel,",
+        "los pájaros creó."
+      ],
+      "text": "Yo canto la bondad\nde quien los árboles plantó,\nel mar mantiene en su nivel,\nlos pájaros creó.",
+      "rawTimestamp": "00:52:00",
+      "startMs": 52000,
+      "endMs": 70000,
+      "durationMs": 18000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "La maravilla de su amor",
+        "la observo por doquier,",
+        "ya mire al cielo en su",
+        "esplendor",
+        "o al oscurecer."
+      ],
+      "text": "La maravilla de su amor\nla observo por doquier,\nya mire al cielo en su\nesplendor\no al oscurecer.",
+      "rawTimestamp": "01:10:00",
+      "startMs": 70000,
+      "endMs": 92000,
+      "durationMs": 22000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Tus glorias proclamadas son",
+        "por cuanto aquí se ve:",
+        "la flor, el viento y el gorrión,",
+        "la risa del bebé."
+      ],
+      "text": "Tus glorias proclamadas son\npor cuanto aquí se ve:\nla flor, el viento y el gorrión,\nla risa del bebé.",
+      "rawTimestamp": "01:32:00",
+      "startMs": 92000,
+      "endMs": 110000,
+      "durationMs": 18000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Bien sé que en tu presencia",
+        "estoy,",
+        "que tú conmigo vas,",
+        "y si al confín del mundo voy,",
+        "tú, Dios, allí estás."
+      ],
+      "text": "Bien sé que en tu presencia\nestoy,\nque tú conmigo vas,\ny si al confín del mundo voy,\ntú, Dios, allí estás.",
+      "rawTimestamp": "01:50:00",
+      "startMs": 110000,
+      "endMs": 138919,
+      "durationMs": 28919
+    }
+  ]
+}

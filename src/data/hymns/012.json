@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 12,
+  "paddedNumber": "012",
+  "title": "Todos juntos reunidos",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "012 - Todos juntos reunidos.mp3",
+      "durationMs": 63253
+    },
+    "instrumental": {
+      "file": "012 - Todos juntos reunidos.mp3",
+      "durationMs": 81528
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Todos juntos reunidos"
+      ],
+      "text": "Todos juntos reunidos",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Todos juntos reunidos",
+        "te alabamos, oh Señor;",
+        "a tus hijos muy queridos",
+        "les concedes este honor."
+      ],
+      "text": "Todos juntos reunidos\nte alabamos, oh Señor;\na tus hijos muy queridos\nles concedes este honor.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 24000,
+      "durationMs": 16000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Adorarte y alabarte",
+        "sea nuestra ocupación;",
+        "que podamos proclamarte",
+        "Dios de nuestra salvación."
+      ],
+      "text": "Adorarte y alabarte\nsea nuestra ocupación;\nque podamos proclamarte\nDios de nuestra salvación.",
+      "rawTimestamp": "00:24:00",
+      "startMs": 24000,
+      "endMs": 42000,
+      "durationMs": 18000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Siempre seas alabado",
+        "por tu inmensa caridad,",
+        "oh gran Dios, y celebrado",
+        "seas en la eternidad."
+      ],
+      "text": "Siempre seas alabado\npor tu inmensa caridad,\noh gran Dios, y celebrado\nseas en la eternidad.",
+      "rawTimestamp": "00:42:00",
+      "startMs": 42000,
+      "endMs": 58000,
+      "durationMs": 16000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Eres el Señor benigno",
+        "que perdona con amor;",
+        "de tus hijos eres digno",
+        "que te ofrezcan el loor."
+      ],
+      "text": "Eres el Señor benigno\nque perdona con amor;\nde tus hijos eres digno\nque te ofrezcan el loor.",
+      "rawTimestamp": "00:58:00",
+      "startMs": 58000,
+      "endMs": 63253,
+      "durationMs": 5253
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 382,
+  "paddedNumber": "382",
+  "title": "A solas al huerto yo voy",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "382 - A solas al huerto yo voy.mp3",
+      "durationMs": 194978
+    },
+    "instrumental": {
+      "file": "382 - A solas al huerto yo voy.mp3",
+      "durationMs": 194456
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "A solas al huerto yo voy"
+      ],
+      "text": "A solas al huerto yo voy",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 12000,
+      "durationMs": 12000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "A solas al huerto yo voy",
+        "cuando duerme aún la",
+        "floresta;"
+      ],
+      "text": "A solas al huerto yo voy\ncuando duerme aún la\nfloresta;",
+      "rawTimestamp": "00:12:00",
+      "startMs": 12000,
+      "endMs": 24000,
+      "durationMs": 12000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "y en quietud y paz con",
+        "Jesús estoy,",
+        "oyendo absorto allí su voz."
+      ],
+      "text": "y en quietud y paz con\nJesús estoy,\noyendo absorto allí su voz.",
+      "rawTimestamp": "00:24:00",
+      "startMs": 24000,
+      "endMs": 37000,
+      "durationMs": 13000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Él conmigo está, puedo",
+        "oír su voz;",
+        "y me dice que suyo soy;"
+      ],
+      "text": "Él conmigo está, puedo\noír su voz;\ny me dice que suyo soy;",
+      "rawTimestamp": "00:37:00",
+      "startMs": 37000,
+      "endMs": 49000,
+      "durationMs": 12000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "y el encanto que hallo en",
+        "él allí,",
+        "con nadie podré tener."
+      ],
+      "text": "y el encanto que hallo en\nél allí,\ncon nadie podré tener.",
+      "rawTimestamp": "00:49:00",
+      "startMs": 49000,
+      "endMs": 61000,
+      "durationMs": 12000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Tan dulce es la voz del",
+        "Señor,",
+        "que las aves guardan",
+        "silencio;"
+      ],
+      "text": "Tan dulce es la voz del\nSeñor,\nque las aves guardan\nsilencio;",
+      "rawTimestamp": "01:01:00",
+      "startMs": 61000,
+      "endMs": 72000,
+      "durationMs": 11000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "y tan solo se oye esa voz",
+        "de amor,",
+        "que inmensa paz al alma da."
+      ],
+      "text": "y tan solo se oye esa voz\nde amor,\nque inmensa paz al alma da.",
+      "rawTimestamp": "01:12:00",
+      "startMs": 72000,
+      "endMs": 84000,
+      "durationMs": 12000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Él conmigo está, puedo",
+        "oír su voz;",
+        "y me dice que suyo soy;"
+      ],
+      "text": "Él conmigo está, puedo\noír su voz;\ny me dice que suyo soy;",
+      "rawTimestamp": "01:24:00",
+      "startMs": 84000,
+      "endMs": 96000,
+      "durationMs": 12000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "y el encanto que hallo en",
+        "él allí,",
+        "con nadie podré tener."
+      ],
+      "text": "y el encanto que hallo en\nél allí,\ncon nadie podré tener.",
+      "rawTimestamp": "01:36:00",
+      "startMs": 96000,
+      "endMs": 110000,
+      "durationMs": 14000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Con él encantado yo estoy,",
+        "aunque en torno lleguen la",
+        "sombras;"
+      ],
+      "text": "Con él encantado yo estoy,\naunque en torno lleguen la\nsombras;",
+      "rawTimestamp": "01:50:00",
+      "startMs": 110000,
+      "endMs": 123000,
+      "durationMs": 13000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "mas me ordena ir, y a",
+        "escuchar yo voy,",
+        "su voz doquier la pena esté."
+      ],
+      "text": "mas me ordena ir, y a\nescuchar yo voy,\nsu voz doquier la pena esté.",
+      "rawTimestamp": "02:03:00",
+      "startMs": 123000,
+      "endMs": 137000,
+      "durationMs": 14000
+    },
+    {
+      "index": 12,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Él conmigo está, puedo",
+        "oír su voz;",
+        "y me dice que suyo soy;"
+      ],
+      "text": "Él conmigo está, puedo\noír su voz;\ny me dice que suyo soy;",
+      "rawTimestamp": "02:17:00",
+      "startMs": 137000,
+      "endMs": 149000,
+      "durationMs": 12000
+    },
+    {
+      "index": 13,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "y el encanto que hallo en",
+        "él allí,",
+        "con nadie podré tener."
+      ],
+      "text": "y el encanto que hallo en\nél allí,\ncon nadie podré tener.",
+      "rawTimestamp": "02:29:00",
+      "startMs": 149000,
+      "endMs": 194978,
+      "durationMs": 45978
+    }
+  ]
+}

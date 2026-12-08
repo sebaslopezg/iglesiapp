@@ -1,0 +1,132 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 55,
+  "paddedNumber": "055",
+  "title": "Grande, Señor, es tu misericordia",
+  "bibleReference": "Lamentaciones 3:22, 23",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "055 - Grande, Senor, es tu misericordia.mp3",
+      "durationMs": 218462
+    },
+    "instrumental": {
+      "file": "055 - Grande, Senor, es tu misericordia.mp3",
+      "durationMs": 218671
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Grande, Señor, es tu misericordia"
+      ],
+      "text": "Grande, Señor, es tu misericordia",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 14000,
+      "durationMs": 14000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Grande, Señor, es tu misericordia;",
+        "nunca termina, ni cambia jamás.",
+        "Tu compasión y bondad no se",
+        "agotan;",
+        "tal como has sido, por siempre",
+        "serás."
+      ],
+      "text": "Grande, Señor, es tu misericordia;\nnunca termina, ni cambia jamás.\nTu compasión y bondad no se\nagotan;\ntal como has sido, por siempre\nserás.",
+      "rawTimestamp": "00:14:00",
+      "startMs": 14000,
+      "endMs": 44000,
+      "durationMs": 30000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Tú eres fiel, Señor, eternamente fiel;",
+        "cada mañana renuevas tu amor.",
+        "Nada me falta, pues todo provees,",
+        "igrande, Señor, es tu fidelidad!"
+      ],
+      "text": "Tú eres fiel, Señor, eternamente fiel;\ncada mañana renuevas tu amor.\nNada me falta, pues todo provees,\nigrande, Señor, es tu fidelidad!",
+      "rawTimestamp": "00:44:00",
+      "startMs": 44000,
+      "endMs": 75000,
+      "durationMs": 31000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "El firmamento, el sol y la luna,",
+        "las estaciones con su esplendor;",
+        "todos demuestran tu misericordia,",
+        "y testifican de tu gran amor."
+      ],
+      "text": "El firmamento, el sol y la luna,\nlas estaciones con su esplendor;\ntodos demuestran tu misericordia,\ny testifican de tu gran amor.",
+      "rawTimestamp": "01:15:00",
+      "startMs": 75000,
+      "endMs": 105000,
+      "durationMs": 30000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Tú eres fiel, Señor, eternamente fiel;",
+        "cada mañana renuevas tu amor.",
+        "Nada me falta, pues todo provees,",
+        "igrande, Señor, es tu fidelidad!"
+      ],
+      "text": "Tú eres fiel, Señor, eternamente fiel;\ncada mañana renuevas tu amor.\nNada me falta, pues todo provees,\nigrande, Señor, es tu fidelidad!",
+      "rawTimestamp": "01:45:00",
+      "startMs": 105000,
+      "endMs": 137000,
+      "durationMs": 32000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Tú me perdonas, me das paz y gozo;",
+        "con tu presencia me guías aquí.",
+        "Fuerza, esperanza y más",
+        "bendiciones",
+        "siempre derramas, Señor, sobre mí."
+      ],
+      "text": "Tú me perdonas, me das paz y gozo;\ncon tu presencia me guías aquí.\nFuerza, esperanza y más\nbendiciones\nsiempre derramas, Señor, sobre mí.",
+      "rawTimestamp": "02:17:00",
+      "startMs": 137000,
+      "endMs": 167000,
+      "durationMs": 30000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Tú eres fiel, Señor, eternamente fiel;",
+        "cada mañana renuevas tu amor.",
+        "Nada me falta, pues todo provees,",
+        "igrande, Señor, es tu fidelidad!"
+      ],
+      "text": "Tú eres fiel, Señor, eternamente fiel;\ncada mañana renuevas tu amor.\nNada me falta, pues todo provees,\nigrande, Señor, es tu fidelidad!",
+      "rawTimestamp": "02:47:00",
+      "startMs": 167000,
+      "endMs": 218462,
+      "durationMs": 51462
+    }
+  ]
+}

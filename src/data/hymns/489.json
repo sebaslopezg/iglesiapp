@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 489,
+  "paddedNumber": "489",
+  "title": "Solo anhelo, Cristo amado",
+  "bibleReference": "Filipenses 2:13",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "489 - Solo anhelo, Cristo amado.mp3",
+      "durationMs": 132650
+    },
+    "instrumental": {
+      "file": "489 - Solo anhelo, Cristo amado.mp3",
+      "durationMs": 132127
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Solo anhelo, Cristo amado"
+      ],
+      "text": "Solo anhelo, Cristo amado",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Solo anhelo, Cristo amado,",
+        "en tus leyes caminar;",
+        "siempre hacer lo que es tu agrado,",
+        "tus acciones imitar."
+      ],
+      "text": "Solo anhelo, Cristo amado,\nen tus leyes caminar;\nsiempre hacer lo que es tu agrado,\ntus acciones imitar.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 28000,
+      "durationMs": 20000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Mas soy débil y cargado",
+        "con mi mucha iniquidad,",
+        "pues, oh Dios, yo he faltado",
+        "a tu santa voluntad."
+      ],
+      "text": "Mas soy débil y cargado\ncon mi mucha iniquidad,\npues, oh Dios, yo he faltado\na tu santa voluntad.",
+      "rawTimestamp": "00:28:00",
+      "startMs": 28000,
+      "endMs": 48000,
+      "durationMs": 20000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Ten piedad, oh Cristo amado,",
+        "de este pobre pecador.",
+        "Límpiame de mi pecado,",
+        "oh, bendito Salvador."
+      ],
+      "text": "Ten piedad, oh Cristo amado,\nde este pobre pecador.\nLímpiame de mi pecado,\noh, bendito Salvador.",
+      "rawTimestamp": "00:48:00",
+      "startMs": 48000,
+      "endMs": 67000,
+      "durationMs": 19000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "No permitas que me venza",
+        "otra vez el tentador.",
+        "iOh mi Dios!, con gran vergüenza",
+        "te lo pido por tu amor."
+      ],
+      "text": "No permitas que me venza\notra vez el tentador.\niOh mi Dios!, con gran vergüenza\nte lo pido por tu amor.",
+      "rawTimestamp": "01:07:00",
+      "startMs": 67000,
+      "endMs": 87000,
+      "durationMs": 20000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Al que pide, es tu promesa",
+        "darle lo que ha menester.",
+        "Yo anhelo tu pureza,",
+        "tu limpieza, tuyo ser."
+      ],
+      "text": "Al que pide, es tu promesa\ndarle lo que ha menester.\nYo anhelo tu pureza,\ntu limpieza, tuyo ser.",
+      "rawTimestamp": "01:27:00",
+      "startMs": 87000,
+      "endMs": 106000,
+      "durationMs": 19000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Y en tu reino, cuando vengas,",
+        "ten memoria aún de mí,",
+        "que por hijo tú me tengas",
+        "y me lleves junto a ti."
+      ],
+      "text": "Y en tu reino, cuando vengas,\nten memoria aún de mí,\nque por hijo tú me tengas\ny me lleves junto a ti.",
+      "rawTimestamp": "01:46:00",
+      "startMs": 106000,
+      "endMs": 132650,
+      "durationMs": 26650
+    }
+  ]
+}

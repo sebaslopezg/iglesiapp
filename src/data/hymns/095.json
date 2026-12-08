@@ -1,0 +1,184 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 95,
+  "paddedNumber": "095",
+  "title": "Un día",
+  "bibleReference": "1 Corintios 153",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "095 - Un dia.mp3",
+      "durationMs": 238289
+    },
+    "instrumental": {
+      "file": "095 - Un dia.mp3",
+      "durationMs": 238916
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Un día"
+      ],
+      "text": "Un día",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 14000,
+      "durationMs": 14000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Un día que el cielo sus glorias",
+        "cantaba,",
+        "un día que el mal imperaba más",
+        "cruel,",
+        "Jesús descendió y al nacer de",
+        "una virgen",
+        "nos dio con su vida un ejemplo",
+        "tan fiel."
+      ],
+      "text": "Un día que el cielo sus glorias\ncantaba,\nun día que el mal imperaba más\ncruel,\nJesús descendió y al nacer de\nuna virgen\nnos dio con su vida un ejemplo\ntan fiel.",
+      "rawTimestamp": "00:14:00",
+      "startMs": 14000,
+      "endMs": 42000,
+      "durationMs": 28000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Vivo, me amaba; muerto,",
+        "salvome;",
+        "y en el sepulcro mi mal enterró;",
+        "resucitado, él es mi justicia;",
+        "un día él viene, pues lo",
+        "prometió."
+      ],
+      "text": "Vivo, me amaba; muerto,\nsalvome;\ny en el sepulcro mi mal enterró;\nresucitado, él es mi justicia;\nun día él viene, pues lo\nprometió.",
+      "rawTimestamp": "00:42:00",
+      "startMs": 42000,
+      "endMs": 69000,
+      "durationMs": 27000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Un día lleváronle al monte",
+        "Calvario,",
+        "un día enclaváronle sobre",
+        "una cruz;",
+        "sufriendo dolores y pena de",
+        "muerte,",
+        "expiando el pecado, salvome",
+        "Jesús."
+      ],
+      "text": "Un día lleváronle al monte\nCalvario,\nun día enclaváronle sobre\nuna cruz;\nsufriendo dolores y pena de\nmuerte,\nexpiando el pecado, salvome\nJesús.",
+      "rawTimestamp": "01:09:00",
+      "startMs": 69000,
+      "endMs": 96000,
+      "durationMs": 27000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Vivo, me amaba; muerto,",
+        "salvome;",
+        "y en el sepulcro mi mal enterró;",
+        "resucitado, él es mi justicia;",
+        "un día él viene, pues lo",
+        "prometió."
+      ],
+      "text": "Vivo, me amaba; muerto,\nsalvome;\ny en el sepulcro mi mal enterró;\nresucitado, él es mi justicia;\nun día él viene, pues lo\nprometió.",
+      "rawTimestamp": "01:36:00",
+      "startMs": 96000,
+      "endMs": 123000,
+      "durationMs": 27000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Un día la tumba ocultarle no",
+        "pudo,",
+        "un día el ángel la piedra quitó;",
+        "habiendo Jesús ya a la muerte",
+        "vencido,",
+        "a estar con su Padre en su trono,",
+        "ascendió."
+      ],
+      "text": "Un día la tumba ocultarle no\npudo,\nun día el ángel la piedra quitó;\nhabiendo Jesús ya a la muerte\nvencido,\na estar con su Padre en su trono,\nascendió.",
+      "rawTimestamp": "02:03:00",
+      "startMs": 123000,
+      "endMs": 149000,
+      "durationMs": 26000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Vivo, me amaba; muerto,",
+        "salvome;",
+        "y en el sepulcro mi mal enterró;",
+        "resucitado, él es mi justicia;",
+        "un día él viene, pues lo",
+        "prometió."
+      ],
+      "text": "Vivo, me amaba; muerto,\nsalvome;\ny en el sepulcro mi mal enterró;\nresucitado, él es mi justicia;\nun día él viene, pues lo\nprometió.",
+      "rawTimestamp": "02:29:00",
+      "startMs": 149000,
+      "endMs": 177000,
+      "durationMs": 28000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Un día vendrá y con voz de",
+        "arcángel",
+        "un día en su gloria el Señor",
+        "brillará.",
+        "iOh día admirable en que unido",
+        "su pueblo",
+        "loores a Cristo por siempre",
+        "dará!"
+      ],
+      "text": "Un día vendrá y con voz de\narcángel\nun día en su gloria el Señor\nbrillará.\niOh día admirable en que unido\nsu pueblo\nloores a Cristo por siempre\ndará!",
+      "rawTimestamp": "02:57:00",
+      "startMs": 177000,
+      "endMs": 204000,
+      "durationMs": 27000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Vivo, me amaba; muerto,",
+        "salvome;",
+        "y en el sepulcro mi mal enterró;",
+        "resucitado, él es mi justicia;",
+        "un día él viene, pues lo",
+        "prometió."
+      ],
+      "text": "Vivo, me amaba; muerto,\nsalvome;\ny en el sepulcro mi mal enterró;\nresucitado, él es mi justicia;\nun día él viene, pues lo\nprometió.",
+      "rawTimestamp": "03:24:00",
+      "startMs": 204000,
+      "endMs": 238289,
+      "durationMs": 34289
+    }
+  ]
+}

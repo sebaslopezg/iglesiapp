@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 496,
+  "paddedNumber": "496",
+  "title": "Sus manos somos",
+  "bibleReference": "Mateo 5:14",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "496 - Sus manos somos.mp3",
+      "durationMs": 118831
+    },
+    "instrumental": {
+      "file": "496 - Sus manos somos.mp3",
+      "durationMs": 118727
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Sus manos somos"
+      ],
+      "text": "Sus manos somos",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 22000,
+      "durationMs": 22000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Sus manos somos,",
+        "que ayudan en el mundo.",
+        "Somos sus pies,",
+        "que van donde él los guía."
+      ],
+      "text": "Sus manos somos,\nque ayudan en el mundo.\nSomos sus pies,\nque van donde él los guía.",
+      "rawTimestamp": "00:22:00",
+      "startMs": 22000,
+      "endMs": 45000,
+      "durationMs": 23000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Somos su amor,",
+        "lumbre en las tinieblas.",
+        "Somos su luz",
+        "en la oscuridad."
+      ],
+      "text": "Somos su amor,\nlumbre en las tinieblas.\nSomos su luz\nen la oscuridad.",
+      "rawTimestamp": "00:45:00",
+      "startMs": 45000,
+      "endMs": 68000,
+      "durationMs": 23000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Sus ojos somos,",
+        "que ven a los sufrientes.",
+        "Somos su voz,",
+        "que anuncia su regreso."
+      ],
+      "text": "Sus ojos somos,\nque ven a los sufrientes.\nSomos su voz,\nque anuncia su regreso.",
+      "rawTimestamp": "01:08:00",
+      "startMs": 68000,
+      "endMs": 90000,
+      "durationMs": 22000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Somos su amor,",
+        "lumbre en las tinieblas.",
+        "Somos su luz",
+        "en la oscuridad."
+      ],
+      "text": "Somos su amor,\nlumbre en las tinieblas.\nSomos su luz\nen la oscuridad.",
+      "rawTimestamp": "01:30:00",
+      "startMs": 90000,
+      "endMs": 118831,
+      "durationMs": 28831
+    }
+  ]
+}

@@ -24,3 +24,5 @@ dist-ssr
 *.sw?
 
 ~/.tauri
+docs/hymnal-migration/.ocr-cache/
+scripts/.ocr_tmp/

@@ -1,0 +1,218 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 147,
+  "paddedNumber": "147",
+  "title": "A Dios sea gloria",
+  "bibleReference": "Apocalipsis 5:13",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "147 - A Dios sea gloria.mp3",
+      "durationMs": 219768
+    },
+    "instrumental": {
+      "file": "147 - A Dios sea gloria.mp3",
+      "durationMs": 219611
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "A Dios sea gloria"
+      ],
+      "text": "A Dios sea gloria",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 16000,
+      "durationMs": 16000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "A Dios sea gloria, es el Creador,",
+        "y amó tanto al mundo que a su",
+        "Hijo dio,"
+      ],
+      "text": "A Dios sea gloria, es el Creador,\ny amó tanto al mundo que a su\nHijo dio,",
+      "rawTimestamp": "00:16:00",
+      "startMs": 16000,
+      "endMs": 32000,
+      "durationMs": 16000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "quien puso su vida muriendo en",
+        "la cruz",
+        "y abrió los portales de gloria y luz."
+      ],
+      "text": "quien puso su vida muriendo en\nla cruz\ny abrió los portales de gloria y luz.",
+      "rawTimestamp": "00:32:00",
+      "startMs": 32000,
+      "endMs": 47000,
+      "durationMs": 15000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iExaltad a Jesús! Es el Rey y Señor.",
+        "iAlabad a Jesús! Es el buen",
+        "Salvador."
+      ],
+      "text": "iExaltad a Jesús! Es el Rey y Señor.\niAlabad a Jesús! Es el buen\nSalvador.",
+      "rawTimestamp": "00:47:00",
+      "startMs": 47000,
+      "endMs": 63000,
+      "durationMs": 16000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Load sobre todos su nombre",
+        "inmortal.",
+        "Él salva a sus hijos del yugo del",
+        "mal."
+      ],
+      "text": "Load sobre todos su nombre\ninmortal.\nÉl salva a sus hijos del yugo del\nmal.",
+      "rawTimestamp": "01:03:00",
+      "startMs": 63000,
+      "endMs": 78000,
+      "durationMs": 15000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Cantad a su gloria, pues Hijo es de",
+        "Dios.",
+        "Su amor inefable a todos nos dio."
+      ],
+      "text": "Cantad a su gloria, pues Hijo es de\nDios.\nSu amor inefable a todos nos dio.",
+      "rawTimestamp": "01:18:00",
+      "startMs": 78000,
+      "endMs": 94000,
+      "durationMs": 16000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Contad hoy la historia de la",
+        "redención;",
+        "que todos los pueblos entonen",
+        "canción."
+      ],
+      "text": "Contad hoy la historia de la\nredención;\nque todos los pueblos entonen\ncanción.",
+      "rawTimestamp": "01:34:00",
+      "startMs": 94000,
+      "endMs": 109000,
+      "durationMs": 15000
+    },
+    {
+      "index": 8,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iExaltad a Jesús! Es el Rey y Señor.",
+        "iAlabad a Jesús! Es el buen",
+        "Salvador."
+      ],
+      "text": "iExaltad a Jesús! Es el Rey y Señor.\niAlabad a Jesús! Es el buen\nSalvador.",
+      "rawTimestamp": "01:49:00",
+      "startMs": 109000,
+      "endMs": 125000,
+      "durationMs": 16000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Load sobre todos su nombre",
+        "inmortal.",
+        "Él salva a sus hijos del yugo del",
+        "mal."
+      ],
+      "text": "Load sobre todos su nombre\ninmortal.\nÉl salva a sus hijos del yugo del\nmal.",
+      "rawTimestamp": "02:05:00",
+      "startMs": 125000,
+      "endMs": 148000,
+      "durationMs": 23000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Ya sea en el canto o en dulce",
+        "oración,",
+        "load al sublime y fiel Redentor."
+      ],
+      "text": "Ya sea en el canto o en dulce\noración,\nload al sublime y fiel Redentor.",
+      "rawTimestamp": "02:28:00",
+      "startMs": 148000,
+      "endMs": 165000,
+      "durationMs": 17000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Que joven y anciano proclamen",
+        "su amor;",
+        "que sordos y mudos le rindan",
+        "loor."
+      ],
+      "text": "Que joven y anciano proclamen\nsu amor;\nque sordos y mudos le rindan\nloor.",
+      "rawTimestamp": "02:45:00",
+      "startMs": 165000,
+      "endMs": 181000,
+      "durationMs": 16000
+    },
+    {
+      "index": 12,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iExaltad a Jesús! Es el Rey y Señor.",
+        "iAlabad a Jesús! Es el buen",
+        "Salvador."
+      ],
+      "text": "iExaltad a Jesús! Es el Rey y Señor.\niAlabad a Jesús! Es el buen\nSalvador.",
+      "rawTimestamp": "03:01:00",
+      "startMs": 181000,
+      "endMs": 196000,
+      "durationMs": 15000
+    },
+    {
+      "index": 13,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Load sobre todos su nombre",
+        "inmortal.",
+        "Él salva a sus hijos del yugo del",
+        "mal."
+      ],
+      "text": "Load sobre todos su nombre\ninmortal.\nÉl salva a sus hijos del yugo del\nmal.",
+      "rawTimestamp": "03:16:00",
+      "startMs": 196000,
+      "endMs": 219768,
+      "durationMs": 23768
+    }
+  ]
+}

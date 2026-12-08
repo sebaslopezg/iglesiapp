@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 32,
+  "paddedNumber": "032",
+  "title": "Nos reunimos en tu santuario",
+  "bibleReference": "Éxodo 35",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "032 - Nos reunimos en tu santuario.mp3",
+      "durationMs": 59716
+    },
+    "instrumental": {
+      "file": "032 - Nos reunimos en tu santuario.mp3",
+      "durationMs": 58671
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Nos reunimos en tu santuario"
+      ],
+      "text": "Nos reunimos en tu santuario",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Nos reunimos en tu santuario,",
+        "donde santos ángeles te rinden",
+        "su loor."
+      ],
+      "text": "Nos reunimos en tu santuario,\ndonde santos ángeles te rinden\nsu loor.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 30000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Vamos a adorar tu gran nombre;",
+        "en la santidad de tu presencia te",
+        "alabo, Señor."
+      ],
+      "text": "Vamos a adorar tu gran nombre;\nen la santidad de tu presencia te\nalabo, Señor.",
+      "rawTimestamp": "00:30:00",
+      "startMs": 30000,
+      "endMs": 59716,
+      "durationMs": 29716
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 423,
+  "paddedNumber": "423",
+  "title": "Pertenezco a mi Rey",
+  "bibleReference": "1 Corintios 6:19, 20",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "423 - Pertenezco a mi Rey.mp3",
+      "durationMs": 219716
+    },
+    "instrumental": {
+      "file": "423 - Pertenezco a mi Rey.mp3",
+      "durationMs": 219768
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Pertenezco a mi Rey"
+      ],
+      "text": "Pertenezco a mi Rey",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 14000,
+      "durationMs": 14000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Pertenezco a mi Rey, hijo soy",
+        "de su amor,",
+        "y a sus regias moradas iré."
+      ],
+      "text": "Pertenezco a mi Rey, hijo soy\nde su amor,\ny a sus regias moradas iré.",
+      "rawTimestamp": "00:14:00",
+      "startMs": 14000,
+      "endMs": 31000,
+      "durationMs": 17000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Sus delicias sin fin revelome",
+        "el Señor,",
+        "y un lugar con sus hijos tendré."
+      ],
+      "text": "Sus delicias sin fin revelome\nel Señor,\ny un lugar con sus hijos tendré.",
+      "rawTimestamp": "00:31:00",
+      "startMs": 31000,
+      "endMs": 47000,
+      "durationMs": 16000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Pertenezco a mi Rey, hijo soy",
+        "de su amor,",
+        "a los suyos jamás olvidó."
+      ],
+      "text": "Pertenezco a mi Rey, hijo soy\nde su amor,\na los suyos jamás olvidó.",
+      "rawTimestamp": "00:47:00",
+      "startMs": 47000,
+      "endMs": 64000,
+      "durationMs": 17000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "En su regia mansión he de ver",
+        "al Señor,",
+        "y a su lado, feliz, viviré."
+      ],
+      "text": "En su regia mansión he de ver\nal Señor,\ny a su lado, feliz, viviré.",
+      "rawTimestamp": "01:04:00",
+      "startMs": 64000,
+      "endMs": 80000,
+      "durationMs": 16000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Pertenezco a mi Rey, y que me",
+        "ama lo sé;",
+        "y a sus dones de amor celestial"
+      ],
+      "text": "Pertenezco a mi Rey, y que me\nama lo sé;\ny a sus dones de amor celestial",
+      "rawTimestamp": "01:20:00",
+      "startMs": 80000,
+      "endMs": 97000,
+      "durationMs": 17000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "por doquiera que voy sin cesar",
+        "hallaré",
+        "como prueba de amor sin igual."
+      ],
+      "text": "por doquiera que voy sin cesar\nhallaré\ncomo prueba de amor sin igual.",
+      "rawTimestamp": "01:37:00",
+      "startMs": 97000,
+      "endMs": 114000,
+      "durationMs": 17000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Pertenezco a mi Rey, hijo soy",
+        "de su amor,",
+        "a los suyos jamás olvidó."
+      ],
+      "text": "Pertenezco a mi Rey, hijo soy\nde su amor,\na los suyos jamás olvidó.",
+      "rawTimestamp": "01:54:00",
+      "startMs": 114000,
+      "endMs": 130000,
+      "durationMs": 16000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "En su regia mansión he de ver",
+        "al Señor,",
+        "y a su lado, feliz, viviré."
+      ],
+      "text": "En su regia mansión he de ver\nal Señor,\ny a su lado, feliz, viviré.",
+      "rawTimestamp": "02:10:00",
+      "startMs": 130000,
+      "endMs": 147000,
+      "durationMs": 17000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Pertenezco a mi Rey, y no",
+        "dudo jamás",
+        "que reunidos los suyos serán"
+      ],
+      "text": "Pertenezco a mi Rey, y no\ndudo jamás\nque reunidos los suyos serán",
+      "rawTimestamp": "02:27:00",
+      "startMs": 147000,
+      "endMs": 164000,
+      "durationMs": 17000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "en la Sion celestial, que es",
+        "morada de paz,",
+        "do pesares jamás se hallarán."
+      ],
+      "text": "en la Sion celestial, que es\nmorada de paz,\ndo pesares jamás se hallarán.",
+      "rawTimestamp": "02:44:00",
+      "startMs": 164000,
+      "endMs": 180000,
+      "durationMs": 16000
+    },
+    {
+      "index": 12,
+      "kind": "stanza",
+      "label": "Estrofa 9",
+      "lines": [
+        "Pertenezco a mi Rey, hijo soy",
+        "de su amor,",
+        "a los suyos jamás olvidó."
+      ],
+      "text": "Pertenezco a mi Rey, hijo soy\nde su amor,\na los suyos jamás olvidó.",
+      "rawTimestamp": "03:00:00",
+      "startMs": 180000,
+      "endMs": 196000,
+      "durationMs": 16000
+    },
+    {
+      "index": 13,
+      "kind": "stanza",
+      "label": "Estrofa 10",
+      "lines": [
+        "En su regia mansión he de ver",
+        "al Señor,",
+        "y a su lado, feliz, viviré."
+      ],
+      "text": "En su regia mansión he de ver\nal Señor,\ny a su lado, feliz, viviré.",
+      "rawTimestamp": "03:16:00",
+      "startMs": 196000,
+      "endMs": 219716,
+      "durationMs": 23716
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 165,
+  "paddedNumber": "165",
+  "title": "¡Vendrá el Senor!",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "165 - Vendra el Senor.mp3",
+      "durationMs": 217051
+    },
+    "instrumental": {
+      "file": "165 - Vendra el Senor.mp3",
+      "durationMs": 217260
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¡Vendrá el Senor!"
+      ],
+      "text": "¡Vendrá el Senor!",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 23000,
+      "durationMs": 23000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "iVendrá el Señor! Nadie sabe la",
+        "hora;",
+        "del día anhelado se ve la aurora."
+      ],
+      "text": "iVendrá el Señor! Nadie sabe la\nhora;\ndel día anhelado se ve la aurora.",
+      "rawTimestamp": "00:23:00",
+      "startMs": 23000,
+      "endMs": 40000,
+      "durationMs": 17000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "iOh, siervos de Dios!, anunciad",
+        "sin demora",
+        "que muy pronto vendrá."
+      ],
+      "text": "iOh, siervos de Dios!, anunciad\nsin demora\nque muy pronto vendrá.",
+      "rawTimestamp": "00:40:00",
+      "startMs": 40000,
+      "endMs": 55000,
+      "durationMs": 15000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iÉl vendrá! iEsperad y velad, pues",
+        "él vendrá!",
+        "iAleluya! iAleluya!;"
+      ],
+      "text": "iÉl vendrá! iEsperad y velad, pues\nél vendrá!\niAleluya! iAleluya!;",
+      "rawTimestamp": "00:55:00",
+      "startMs": 55000,
+      "endMs": 71000,
+      "durationMs": 16000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "En las nubes vendrá",
+        "con sus huestes gloriosas;",
+        "sí, muy pronto vendrá."
+      ],
+      "text": "En las nubes vendrá\ncon sus huestes gloriosas;\nsí, muy pronto vendrá.",
+      "rawTimestamp": "01:11:00",
+      "startMs": 71000,
+      "endMs": 86000,
+      "durationMs": 15000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "En cielo y tierra se anuncia el",
+        "portento",
+        "de Cristo en su glorioso",
+        "advenimiento."
+      ],
+      "text": "En cielo y tierra se anuncia el\nportento\nde Cristo en su glorioso\nadvenimiento.",
+      "rawTimestamp": "01:26:00",
+      "startMs": 86000,
+      "endMs": 102000,
+      "durationMs": 16000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "iOh, pueblo de Dios!, es solemne",
+        "el momento,",
+        "pues muy pronto vendrá."
+      ],
+      "text": "iOh, pueblo de Dios!, es solemne\nel momento,\npues muy pronto vendrá.",
+      "rawTimestamp": "01:42:00",
+      "startMs": 102000,
+      "endMs": 117000,
+      "durationMs": 15000
+    },
+    {
+      "index": 8,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iÉl vendrá! iEsperad y velad, pues",
+        "él vendrá!",
+        "iAleluya! iAleluya!;"
+      ],
+      "text": "iÉl vendrá! iEsperad y velad, pues\nél vendrá!\niAleluya! iAleluya!;",
+      "rawTimestamp": "01:57:00",
+      "startMs": 117000,
+      "endMs": 133000,
+      "durationMs": 16000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "En las nubes vendrá",
+        "con sus huestes gloriosas;",
+        "sí, muy pronto vendrá."
+      ],
+      "text": "En las nubes vendrá\ncon sus huestes gloriosas;\nsí, muy pronto vendrá.",
+      "rawTimestamp": "02:13:00",
+      "startMs": 133000,
+      "endMs": 148000,
+      "durationMs": 15000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Velad y orad con la vista alzada;",
+        "salid y luchad con la santa",
+        "espada;"
+      ],
+      "text": "Velad y orad con la vista alzada;\nsalid y luchad con la santa\nespada;",
+      "rawTimestamp": "02:28:00",
+      "startMs": 148000,
+      "endMs": 165000,
+      "durationMs": 17000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "id a trabajar con la fe reanimada,",
+        "pues muy pronto vendrá."
+      ],
+      "text": "id a trabajar con la fe reanimada,\npues muy pronto vendrá.",
+      "rawTimestamp": "02:45:00",
+      "startMs": 165000,
+      "endMs": 180000,
+      "durationMs": 15000
+    },
+    {
+      "index": 12,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iÉl vendrá! iEsperad y velad, pues",
+        "él vendrá!",
+        "iAleluya! iAleluya!;"
+      ],
+      "text": "iÉl vendrá! iEsperad y velad, pues\nél vendrá!\niAleluya! iAleluya!;",
+      "rawTimestamp": "03:00:00",
+      "startMs": 180000,
+      "endMs": 196000,
+      "durationMs": 16000
+    },
+    {
+      "index": 13,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "En las nubes vendrá",
+        "con sus huestes gloriosas;",
+        "sí, muy pronto vendrá."
+      ],
+      "text": "En las nubes vendrá\ncon sus huestes gloriosas;\nsí, muy pronto vendrá.",
+      "rawTimestamp": "03:16:00",
+      "startMs": 196000,
+      "endMs": 217051,
+      "durationMs": 21051
+    }
+  ]
+}

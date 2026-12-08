@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 564,
+  "paddedNumber": "564",
+  "title": "Pronto la noche viene",
+  "bibleReference": "Juan 9:4",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "564 - Pronto la noche viene.mp3",
+      "durationMs": 188996
+    },
+    "instrumental": {
+      "file": "564 - Pronto la noche viene.mp3",
+      "durationMs": 188839
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Pronto la noche viene"
+      ],
+      "text": "Pronto la noche viene",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Pronto la noche viene,",
+        "tiempo es de trabajar;",
+        "los que lucháis por Cristo,",
+        "no hay que descansar,"
+      ],
+      "text": "Pronto la noche viene,\ntiempo es de trabajar;\nlos que lucháis por Cristo,\nno hay que descansar,",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 32000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "cuando la vida es sueño,",
+        "gozo, vigor, salud,",
+        "y es la mañana hermosa",
+        "de la juventud."
+      ],
+      "text": "cuando la vida es sueño,\ngozo, vigor, salud,\ny es la mañana hermosa\nde la juventud.",
+      "rawTimestamp": "00:32:00",
+      "startMs": 32000,
+      "endMs": 54000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Pronto la noche viene,",
+        "tiempo es de trabajar;",
+        "para salvar al mundo",
+        "hay que batallar,"
+      ],
+      "text": "Pronto la noche viene,\ntiempo es de trabajar;\npara salvar al mundo\nhay que batallar,",
+      "rawTimestamp": "00:54:00",
+      "startMs": 54000,
+      "endMs": 75000,
+      "durationMs": 21000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "cuando la vida alcanza",
+        "toda su esplendidez,",
+        "cuando es el mediodía",
+        "de la madurez."
+      ],
+      "text": "cuando la vida alcanza\ntoda su esplendidez,\ncuando es el mediodía\nde la madurez.",
+      "rawTimestamp": "01:15:00",
+      "startMs": 75000,
+      "endMs": 96000,
+      "durationMs": 21000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Pronto la noche viene,",
+        "tiempo es de trabajar;",
+        "si el pecador perece,",
+        "idlo a rescatar,"
+      ],
+      "text": "Pronto la noche viene,\ntiempo es de trabajar;\nsi el pecador perece,\nidlo a rescatar,",
+      "rawTimestamp": "01:36:00",
+      "startMs": 96000,
+      "endMs": 117000,
+      "durationMs": 21000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "aun a la edad provecta,",
+        "débil y sin salud,",
+        "aun a la misma tarde",
+        "de la senectud."
+      ],
+      "text": "aun a la edad provecta,\ndébil y sin salud,\naun a la misma tarde\nde la senectud.",
+      "rawTimestamp": "01:57:00",
+      "startMs": 117000,
+      "endMs": 139000,
+      "durationMs": 22000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Pronto la noche viene,",
+        "ilistos a trabajar!;",
+        "ilistos!, que muchas almas",
+        "hay que rescatar."
+      ],
+      "text": "Pronto la noche viene,\nilistos a trabajar!;\nilistos!, que muchas almas\nhay que rescatar.",
+      "rawTimestamp": "02:19:00",
+      "startMs": 139000,
+      "endMs": 160000,
+      "durationMs": 21000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "¿Quién de la vida el día",
+        "puede desperdiciar?",
+        "\"Viene la noche cuando",
+        "nadie puede obrar\"."
+      ],
+      "text": "¿Quién de la vida el día\npuede desperdiciar?\n\"Viene la noche cuando\nnadie puede obrar\".",
+      "rawTimestamp": "02:40:00",
+      "startMs": 160000,
+      "endMs": 188996,
+      "durationMs": 28996
+    }
+  ]
+}

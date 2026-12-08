@@ -1,0 +1,143 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 112,
+  "paddedNumber": "112",
+  "title": "Ningún otro me amo cual Cristo",
+  "bibleReference": "Juan 15:13",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "112 - Ningun otro me amo cual Cristo.mp3",
+      "durationMs": 181107
+    },
+    "instrumental": {
+      "file": "112 - Ningun otro me amo cual Cristo.mp3",
+      "durationMs": 181838
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Ningún otro me amo cual Cristo"
+      ],
+      "text": "Ningún otro me amo cual Cristo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 12000,
+      "durationMs": 12000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Cristo hallome en la miseria y",
+        "el pecado,",
+        "lleno estaba el corazón de",
+        "iniquidad;",
+        "mas Jesús abrió sus brazos y",
+        "amoroso",
+        "guió mis pasos porta",
+        "senda de verdad."
+      ],
+      "text": "Cristo hallome en la miseria y\nel pecado,\nlleno estaba el corazón de\niniquidad;\nmas Jesús abrió sus brazos y\namoroso\nguió mis pasos porta\nsenda de verdad.",
+      "rawTimestamp": "00:12:00",
+      "startMs": 12000,
+      "endMs": 39000,
+      "durationMs": 27000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Ningún otro me amó cual Cristo,",
+        "no hay amigo tan leal y fiel;",
+        "nadie más limpiar pudiera mis",
+        "pecados,",
+        "solo Cristo, mi buen Rey."
+      ],
+      "text": "Ningún otro me amó cual Cristo,\nno hay amigo tan leal y fiel;\nnadie más limpiar pudiera mis\npecados,\nsolo Cristo, mi buen Rey.",
+      "rawTimestamp": "00:39:00",
+      "startMs": 39000,
+      "endMs": 68000,
+      "durationMs": 29000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Cada día mi Jesús me da más fuerza,",
+        "hoy entiendo su lenguaje",
+        "arrobador.",
+        "¿Por qué vino él del cielo a",
+        "salvarme?",
+        "Lo sabré tan solo allá,",
+        "en su mansión."
+      ],
+      "text": "Cada día mi Jesús me da más fuerza,\nhoy entiendo su lenguaje\narrobador.\n¿Por qué vino él del cielo a\nsalvarme?\nLo sabré tan solo allá,\nen su mansión.",
+      "rawTimestamp": "01:08:00",
+      "startMs": 68000,
+      "endMs": 93000,
+      "durationMs": 25000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Ningún otro me amó cual Cristo,",
+        "no hay amigo tan leal y fiel;",
+        "nadie más limpiar pudiera mis",
+        "pecados,",
+        "solo Cristo, mi buen Rey."
+      ],
+      "text": "Ningún otro me amó cual Cristo,\nno hay amigo tan leal y fiel;\nnadie más limpiar pudiera mis\npecados,\nsolo Cristo, mi buen Rey.",
+      "rawTimestamp": "01:33:00",
+      "startMs": 93000,
+      "endMs": 120000,
+      "durationMs": 27000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Yo quisiera hablarte del amor de",
+        "Cristo,",
+        "pues en él hallé un amigo fuerte",
+        "Y fiel,",
+        "por su gracia transformó mi vida",
+        "entera;",
+        "todo lo que soy aquí",
+        "lo debo a él."
+      ],
+      "text": "Yo quisiera hablarte del amor de\nCristo,\npues en él hallé un amigo fuerte\nY fiel,\npor su gracia transformó mi vida\nentera;\ntodo lo que soy aquí\nlo debo a él.",
+      "rawTimestamp": "02:00:00",
+      "startMs": 120000,
+      "endMs": 146000,
+      "durationMs": 26000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Ningún otro me amó cual Cristo,",
+        "no hay amigo tan leal y fiel;",
+        "nadie más limpiar pudiera mis",
+        "pecados,",
+        "solo Cristo, mi buen Rey."
+      ],
+      "text": "Ningún otro me amó cual Cristo,\nno hay amigo tan leal y fiel;\nnadie más limpiar pudiera mis\npecados,\nsolo Cristo, mi buen Rey.",
+      "rawTimestamp": "02:26:00",
+      "startMs": 146000,
+      "endMs": 181107,
+      "durationMs": 35107
+    }
+  ]
+}

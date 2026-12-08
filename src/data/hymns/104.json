@@ -1,0 +1,172 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 104,
+  "paddedNumber": "104",
+  "title": "La tumba le encerró",
+  "bibleReference": "Mateo 28:2-4",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "104 - La tumba le encerro.mp3",
+      "durationMs": 166295
+    },
+    "instrumental": {
+      "file": "104 - La tumba le encerro.mp3",
+      "durationMs": 166452
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "La tumba le encerró"
+      ],
+      "text": "La tumba le encerró",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 15000,
+      "durationMs": 15000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "La tumba le encerró.",
+        "iCristo bendito!",
+        "El alba allí esperó",
+        "Cristo el Señor."
+      ],
+      "text": "La tumba le encerró.\niCristo bendito!\nEl alba allí esperó\nCristo el Señor.",
+      "rawTimestamp": "00:15:00",
+      "startMs": 15000,
+      "endMs": 33000,
+      "durationMs": 18000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cristo la tumba venció;",
+        "y con gran poder resucitó;",
+        "ha vencido a la muerte y el dolor;"
+      ],
+      "text": "Cristo la tumba venció;\ny con gran poder resucitó;\nha vencido a la muerte y el dolor;",
+      "rawTimestamp": "00:33:00",
+      "startMs": 33000,
+      "endMs": 47000,
+      "durationMs": 14000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "vive para siempre nuestro",
+        "Salvador.",
+        "iGloria a Dios! iGloriaa Dios!",
+        "El Señor resucitó."
+      ],
+      "text": "vive para siempre nuestro\nSalvador.\niGloria a Dios! iGloriaa Dios!\nEl Señor resucitó.",
+      "rawTimestamp": "00:47:00",
+      "startMs": 47000,
+      "endMs": 64000,
+      "durationMs": 17000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 12",
+      "lines": [
+        "De guardas escapó. iCristo",
+        "bendito!",
+        "El sello destruyó Cristo el Señor."
+      ],
+      "text": "De guardas escapó. iCristo\nbendito!\nEl sello destruyó Cristo el Señor.",
+      "rawTimestamp": "01:04:00",
+      "startMs": 64000,
+      "endMs": 82000,
+      "durationMs": 18000
+    },
+    {
+      "index": 6,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cristo la tumba venció;",
+        "y con gran poder resucitó;",
+        "ha vencido a la muerte y el dolor;"
+      ],
+      "text": "Cristo la tumba venció;\ny con gran poder resucitó;\nha vencido a la muerte y el dolor;",
+      "rawTimestamp": "01:22:00",
+      "startMs": 82000,
+      "endMs": 96000,
+      "durationMs": 14000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "vive para siempre nuestro",
+        "Salvador.",
+        "iGloria a Dios! iGloriaa Dios!",
+        "El Señor resucitó."
+      ],
+      "text": "vive para siempre nuestro\nSalvador.\niGloria a Dios! iGloriaa Dios!\nEl Señor resucitó.",
+      "rawTimestamp": "01:36:00",
+      "startMs": 96000,
+      "endMs": 113000,
+      "durationMs": 17000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "La muerte dominó. iCristo",
+        "bendito!",
+        "Y su poder venció Cristo el Señor."
+      ],
+      "text": "La muerte dominó. iCristo\nbendito!\nY su poder venció Cristo el Señor.",
+      "rawTimestamp": "01:53:00",
+      "startMs": 113000,
+      "endMs": 131000,
+      "durationMs": 18000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cristo la tumba venció;",
+        "y con gran poder resucitó;",
+        "ha vencido a la muerte y el dolor;"
+      ],
+      "text": "Cristo la tumba venció;\ny con gran poder resucitó;\nha vencido a la muerte y el dolor;",
+      "rawTimestamp": "02:11:00",
+      "startMs": 131000,
+      "endMs": 145000,
+      "durationMs": 14000
+    },
+    {
+      "index": 10,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "vive para siempre nuestro",
+        "Salvador.",
+        "iGloria a Dios! iGloriaa Dios!",
+        "El Señor resucitó."
+      ],
+      "text": "vive para siempre nuestro\nSalvador.\niGloria a Dios! iGloriaa Dios!\nEl Señor resucitó.",
+      "rawTimestamp": "02:25:00",
+      "startMs": 145000,
+      "endMs": 166295,
+      "durationMs": 21295
+    }
+  ]
+}

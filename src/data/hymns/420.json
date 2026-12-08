@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 420,
+  "paddedNumber": "420",
+  "title": "Nunca desmayes",
+  "bibleReference": "1 Pedro 5:7",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "420 - Nunca desmayes.mp3",
+      "durationMs": 181838
+    },
+    "instrumental": {
+      "file": "420 - Nunca desmayes.mp3",
+      "durationMs": 181838
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Nunca desmayes"
+      ],
+      "text": "Nunca desmayes",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 11000,
+      "durationMs": 11000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Nunca desmayes, que en el afán",
+        "Dios cuidará de ti;",
+        "sus fuertes alas te cubrirán;",
+        "Dios cuidará de ti."
+      ],
+      "text": "Nunca desmayes, que en el afán\nDios cuidará de ti;\nsus fuertes alas te cubrirán;\nDios cuidará de ti.",
+      "rawTimestamp": "00:11:00",
+      "startMs": 11000,
+      "endMs": 31000,
+      "durationMs": 20000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Dios cuidará de ti;",
+        "velando está su tierno amor;",
+        "sí, cuidará de ti,",
+        "Dios cuidará de ti."
+      ],
+      "text": "Dios cuidará de ti;\nvelando está su tierno amor;\nsí, cuidará de ti,\nDios cuidará de ti.",
+      "rawTimestamp": "00:31:00",
+      "startMs": 31000,
+      "endMs": 52000,
+      "durationMs": 21000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "En duras pruebas y en aflicción,",
+        "Dios cuidará de ti;",
+        "en tus conflictos y en tentación,",
+        "Dios cuidará de ti."
+      ],
+      "text": "En duras pruebas y en aflicción,\nDios cuidará de ti;\nen tus conflictos y en tentación,\nDios cuidará de ti.",
+      "rawTimestamp": "00:52:00",
+      "startMs": 52000,
+      "endMs": 71000,
+      "durationMs": 19000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Dios cuidará de ti;",
+        "velando está su tierno amor;",
+        "sí, cuidará de ti,",
+        "Dios cuidará de ti."
+      ],
+      "text": "Dios cuidará de ti;\nvelando está su tierno amor;\nsí, cuidará de ti,\nDios cuidará de ti.",
+      "rawTimestamp": "01:11:00",
+      "startMs": 71000,
+      "endMs": 93000,
+      "durationMs": 22000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "De sus riquezas te suplirá;",
+        "Dios cuidará de ti;",
+        "jamás sus bienes te negará;",
+        "Dios cuidará de ti."
+      ],
+      "text": "De sus riquezas te suplirá;\nDios cuidará de ti;\njamás sus bienes te negará;\nDios cuidará de ti.",
+      "rawTimestamp": "01:33:00",
+      "startMs": 93000,
+      "endMs": 111000,
+      "durationMs": 18000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Dios cuidará de ti;",
+        "velando está su tierno amor;",
+        "sí, cuidará de ti,",
+        "Dios cuidará de ti."
+      ],
+      "text": "Dios cuidará de ti;\nvelando está su tierno amor;\nsí, cuidará de ti,\nDios cuidará de ti.",
+      "rawTimestamp": "01:51:00",
+      "startMs": 111000,
+      "endMs": 133000,
+      "durationMs": 22000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Si vienen pruebas o cruel dolor,",
+        "Dios cuidará de ti;",
+        "tus cargas pon sobre el Salvador;",
+        "Dios cuidará de ti."
+      ],
+      "text": "Si vienen pruebas o cruel dolor,\nDios cuidará de ti;\ntus cargas pon sobre el Salvador;\nDios cuidará de ti.",
+      "rawTimestamp": "02:13:00",
+      "startMs": 133000,
+      "endMs": 152000,
+      "durationMs": 19000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Dios cuidará de ti;",
+        "velando está su tierno amor;",
+        "sí, cuidará de ti,",
+        "Dios cuidará de ti."
+      ],
+      "text": "Dios cuidará de ti;\nvelando está su tierno amor;\nsí, cuidará de ti,\nDios cuidará de ti.",
+      "rawTimestamp": "02:32:00",
+      "startMs": 152000,
+      "endMs": 181838,
+      "durationMs": 29838
+    }
+  ]
+}

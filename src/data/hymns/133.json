@@ -1,0 +1,153 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 133,
+  "paddedNumber": "133",
+  "title": "Venid, con cánticos venid",
+  "bibleReference": "Apocalipsis 5:9",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "133 - Venid, con canticos venid.mp3",
+      "durationMs": 116532
+    },
+    "instrumental": {
+      "file": "133 - Venid, con canticos venid.mp3",
+      "durationMs": 116532
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Venid, con cánticos venid"
+      ],
+      "text": "Venid, con cánticos venid",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Venid, con cánticos venid,",
+        "del trono en redor;",
+        "con ángeles loor rendid",
+        "a Cristo, Salvador."
+      ],
+      "text": "Venid, con cánticos venid,\ndel trono en redor;\ncon ángeles loor rendid\na Cristo, Salvador.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 24000,
+      "durationMs": 16000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Con ángeles loor rendid",
+        "a Cristo, Salvador."
+      ],
+      "text": "Con ángeles loor rendid\na Cristo, Salvador.",
+      "rawTimestamp": "00:24:00",
+      "startMs": 24000,
+      "endMs": 33000,
+      "durationMs": 9000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "De alabanzas digno es él,",
+        "quien en la cruz bebió",
+        "la copa de amarga hiel,",
+        "que vida al hombre dio,"
+      ],
+      "text": "De alabanzas digno es él,\nquien en la cruz bebió\nla copa de amarga hiel,\nque vida al hombre dio,",
+      "rawTimestamp": "00:33:00",
+      "startMs": 33000,
+      "endMs": 50000,
+      "durationMs": 17000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "la copa de amarga hiel,",
+        "que vida al hombre dio."
+      ],
+      "text": "la copa de amarga hiel,\nque vida al hombre dio.",
+      "rawTimestamp": "00:50:00",
+      "startMs": 50000,
+      "endMs": 59000,
+      "durationMs": 9000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Cantad, mortales, por doquier,",
+        "cantadle con fervor.",
+        "Él siempre es digno de poder,",
+        "dominio y honor."
+      ],
+      "text": "Cantad, mortales, por doquier,\ncantadle con fervor.\nÉl siempre es digno de poder,\ndominio y honor.",
+      "rawTimestamp": "00:59:00",
+      "startMs": 59000,
+      "endMs": 76000,
+      "durationMs": 17000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Él siempre es digno de poder,",
+        "dominio y honor."
+      ],
+      "text": "Él siempre es digno de poder,\ndominio y honor.",
+      "rawTimestamp": "01:16:00",
+      "startMs": 76000,
+      "endMs": 85000,
+      "durationMs": 9000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Con gozo, pues, alzad la voz;",
+        "a él alegres id,",
+        "y con los ángeles de Dios,",
+        "a Cristo bendecid."
+      ],
+      "text": "Con gozo, pues, alzad la voz;\na él alegres id,\ny con los ángeles de Dios,\na Cristo bendecid.",
+      "rawTimestamp": "01:25:00",
+      "startMs": 85000,
+      "endMs": 102000,
+      "durationMs": 17000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Con gozo, pues, alzad la voz;",
+        "a él alegres id."
+      ],
+      "text": "Con gozo, pues, alzad la voz;\na él alegres id.",
+      "rawTimestamp": "01:42:00",
+      "startMs": 102000,
+      "endMs": 116532,
+      "durationMs": 14532
+    }
+  ]
+}

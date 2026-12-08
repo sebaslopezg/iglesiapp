@@ -1,4 +1,7 @@
 import { invoke } from "@tauri-apps/api/core";
+import type { LyricSlideKind } from "./hymnalService";
+
+export type { LyricSlideKind };
 
 export interface MonitorInfo {
   index: number;
@@ -29,8 +32,22 @@ export interface ProjectedVerse {
   text: string;
 }
 
+export interface ProjectedHymnSlide {
+  hymn_number: number;
+  padded_number: string;
+  title: string;
+  bible_reference?: string | null;
+  slide_index: number;
+  slide_count: number;
+  kind: LyricSlideKind;
+  label: string;
+  lines: string[];
+  text: string;
+}
+
 export interface ProjectorState {
   verse: ProjectedVerse | null;
+  hymn_slide?: ProjectedHymnSlide | null;
   style: ProjectorStyle;
   is_blanked: boolean;
 }

@@ -1,0 +1,162 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 235,
+  "paddedNumber": "235",
+  "title": "La razón de vivir",
+  "bibleReference": "Filipenses 1:21",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "235 - La razon de vivir.mp3",
+      "durationMs": 168751
+    },
+    "instrumental": {
+      "file": "235 - La razon de vivir.mp3",
+      "durationMs": 169273
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "La razón de vivir"
+      ],
+      "text": "La razón de vivir",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 13000,
+      "durationMs": 13000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Si no puedes luchar, si no sientes",
+        "hoy paz,",
+        "si en tu vida no encuentras",
+        "sentido,"
+      ],
+      "text": "Si no puedes luchar, si no sientes\nhoy paz,\nsi en tu vida no encuentras\nsentido,",
+      "rawTimestamp": "00:13:00",
+      "startMs": 13000,
+      "endMs": 27000,
+      "durationMs": 14000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "si todo lo que haces te parece",
+        "sin motivo,",
+        "si no ves una razón para",
+        "existir."
+      ],
+      "text": "si todo lo que haces te parece\nsin motivo,\nsi no ves una razón para\nexistir.",
+      "rawTimestamp": "00:27:00",
+      "startMs": 27000,
+      "endMs": 40000,
+      "durationMs": 13000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Alguien hay que te ve, te conoce",
+        "muy bien,",
+        "alguien puede llenar",
+        "tu vacío:"
+      ],
+      "text": "Alguien hay que te ve, te conoce\nmuy bien,\nalguien puede llenar\ntu vacío:",
+      "rawTimestamp": "00:40:00",
+      "startMs": 40000,
+      "endMs": 55000,
+      "durationMs": 15000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "es Jesús, quiere caminar contigo;",
+        "solo tú se lo puedes permitir.",
+        "En Jesús encontré la razón de creer,",
+        "la razón de vivir y ser feliz;"
+      ],
+      "text": "es Jesús, quiere caminar contigo;\nsolo tú se lo puedes permitir.\nEn Jesús encontré la razón de creer,\nla razón de vivir y ser feliz;",
+      "rawTimestamp": "00:55:00",
+      "startMs": 55000,
+      "endMs": 81000,
+      "durationMs": 26000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "nada hay, nada existe,",
+        "nada llenará tu ser,",
+        "como Jesús, tu Amigo y",
+        "Salvador."
+      ],
+      "text": "nada hay, nada existe,\nnada llenará tu ser,\ncomo Jesús, tu Amigo y\nSalvador.",
+      "rawTimestamp": "01:21:00",
+      "startMs": 81000,
+      "endMs": 95000,
+      "durationMs": 14000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Hoy yo puedo confiar, y mi vida",
+        "entregar,",
+        "hoy yo puedo hallar el camino;",
+        "es Jesús, quien a salvarme vino;"
+      ],
+      "text": "Hoy yo puedo confiar, y mi vida\nentregar,\nhoy yo puedo hallar el camino;\nes Jesús, quien a salvarme vino;",
+      "rawTimestamp": "01:35:00",
+      "startMs": 95000,
+      "endMs": 116000,
+      "durationMs": 21000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "es Jesús a quien hoy podré",
+        "sentir.",
+        "En Jesús encontré la razón",
+        "de creer,"
+      ],
+      "text": "es Jesús a quien hoy podré\nsentir.\nEn Jesús encontré la razón\nde creer,",
+      "rawTimestamp": "01:56:00",
+      "startMs": 116000,
+      "endMs": 130000,
+      "durationMs": 14000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "la razón de vivir y ser feliz;",
+        "nada hay, nada existe, nada",
+        "llenará tu ser,",
+        "como Jesús, tu Amigo y Salvador.",
+        "Mi buen Jesús, te doy mi corazón."
+      ],
+      "text": "la razón de vivir y ser feliz;\nnada hay, nada existe, nada\nllenará tu ser,\ncomo Jesús, tu Amigo y Salvador.\nMi buen Jesús, te doy mi corazón.",
+      "rawTimestamp": "02:10:00",
+      "startMs": 130000,
+      "endMs": 168751,
+      "durationMs": 38751
+    }
+  ]
+}

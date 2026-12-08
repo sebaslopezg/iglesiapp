@@ -1,0 +1,171 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 480,
+  "paddedNumber": "480",
+  "title": "Digno eres, oh Señor",
+  "bibleReference": "Gálatas 1:4",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "480 - Digno eres, oh Senor.mp3",
+      "durationMs": 180271
+    },
+    "instrumental": {
+      "file": "480 - Digno eres, oh Senor.mp3",
+      "durationMs": 180010
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Digno eres, oh Señor"
+      ],
+      "text": "Digno eres, oh Señor",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 12000,
+      "durationMs": 12000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Digno eres, oh Señor;",
+        "que te honre nuestro ser,",
+        "que te honre siempre nuestro ser."
+      ],
+      "text": "Digno eres, oh Señor;\nque te honre nuestro ser,\nque te honre siempre nuestro ser.",
+      "rawTimestamp": "00:12:00",
+      "startMs": 12000,
+      "endMs": 25000,
+      "durationMs": 13000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Lleno eres de bondad,",
+        "mi alma se alegra en ti,",
+        "mi alma canta y se alegra en ti."
+      ],
+      "text": "Lleno eres de bondad,\nmi alma se alegra en ti,\nmi alma canta y se alegra en ti.",
+      "rawTimestamp": "00:25:00",
+      "startMs": 25000,
+      "endMs": 39000,
+      "durationMs": 14000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "De este mundo líbrame;",
+        "lléname defey amor.",
+        "Haz que pueda serte fiel,",
+        "tómame, Señor mi Dios."
+      ],
+      "text": "De este mundo líbrame;\nlléname defey amor.\nHaz que pueda serte fiel,\ntómame, Señor mi Dios.",
+      "rawTimestamp": "00:39:00",
+      "startMs": 39000,
+      "endMs": 66000,
+      "durationMs": 27000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Poderoso Creador,",
+        "vida plena y luz me das,",
+        "vida plena y clara luz me das."
+      ],
+      "text": "Poderoso Creador,\nvida plena y luz me das,\nvida plena y clara luz me das.",
+      "rawTimestamp": "01:06:00",
+      "startMs": 66000,
+      "endMs": 80000,
+      "durationMs": 14000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Y tu sangre me salvó,",
+        "me redimes con amor,",
+        "me redimes con tu inmenso amor."
+      ],
+      "text": "Y tu sangre me salvó,\nme redimes con amor,\nme redimes con tu inmenso amor.",
+      "rawTimestamp": "01:20:00",
+      "startMs": 80000,
+      "endMs": 93000,
+      "durationMs": 13000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "De este mundo líbrame;",
+        "lléname defey amor.",
+        "Haz que pueda serte fiel,",
+        "tómame, Señor mi Dios."
+      ],
+      "text": "De este mundo líbrame;\nlléname defey amor.\nHaz que pueda serte fiel,\ntómame, Señor mi Dios.",
+      "rawTimestamp": "01:33:00",
+      "startMs": 93000,
+      "endMs": 121000,
+      "durationMs": 28000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "Me contemplas con piedad,",
+        "hoy me dices: \"Ven a mí\",",
+        "hoy me dices: \"Hijo ven a mí\"."
+      ],
+      "text": "Me contemplas con piedad,\nhoy me dices: \"Ven a mí\",\nhoy me dices: \"Hijo ven a mí\".",
+      "rawTimestamp": "02:01:00",
+      "startMs": 121000,
+      "endMs": 134000,
+      "durationMs": 13000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "La maldad del pecador",
+        "por tu amor olvidarás,",
+        "por tu amor y bondad olvidarás."
+      ],
+      "text": "La maldad del pecador\npor tu amor olvidarás,\npor tu amor y bondad olvidarás.",
+      "rawTimestamp": "02:14:00",
+      "startMs": 134000,
+      "endMs": 148000,
+      "durationMs": 14000
+    },
+    {
+      "index": 10,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "De este mundo líbrame;",
+        "lléname defey amor.",
+        "Haz que pueda serte fiel,",
+        "tómame, Señor mi Dios."
+      ],
+      "text": "De este mundo líbrame;\nlléname defey amor.\nHaz que pueda serte fiel,\ntómame, Señor mi Dios.",
+      "rawTimestamp": "02:28:00",
+      "startMs": 148000,
+      "endMs": 180271,
+      "durationMs": 32271
+    }
+  ]
+}

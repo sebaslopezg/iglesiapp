@@ -1,0 +1,157 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 450,
+  "paddedNumber": "450",
+  "title": "Oh Jesús, Pastor divino",
+  "bibleReference": "Juan 10:11",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "450 - Oh Jesus, Pastor divino.mp3",
+      "durationMs": 193306
+    },
+    "instrumental": {
+      "file": "450 - Oh Jesus, Pastor divino.mp3",
+      "durationMs": 193724
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Oh Jesús, Pastor divino"
+      ],
+      "text": "Oh Jesús, Pastor divino",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 37000,
+      "durationMs": 37000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "iOh Jesús, Pastor divino!",
+        "Acudimos a rogar",
+        "que desciendas amoroso",
+        "tus corderos a buscar."
+      ],
+      "text": "iOh Jesús, Pastor divino!\nAcudimos a rogar\nque desciendas amoroso\ntus corderos a buscar.",
+      "rawTimestamp": "00:37:00",
+      "startMs": 37000,
+      "endMs": 58000,
+      "durationMs": 21000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "iOh Pastor!, ven, tu rebaño",
+        "te reclama sin cesar,",
+        "te reclama sin cesar."
+      ],
+      "text": "iOh Pastor!, ven, tu rebaño\nte reclama sin cesar,\nte reclama sin cesar.",
+      "rawTimestamp": "00:58:00",
+      "startMs": 58000,
+      "endMs": 74000,
+      "durationMs": 16000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Al herido del pecado",
+        "no lo dejes sucumbir;",
+        "al que va por otra senda",
+        "déjale tu voz oír."
+      ],
+      "text": "Al herido del pecado\nno lo dejes sucumbir;\nal que va por otra senda\ndéjale tu voz oír.",
+      "rawTimestamp": "01:14:00",
+      "startMs": 74000,
+      "endMs": 94000,
+      "durationMs": 20000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "iVen, Pastor!, el lobo llega",
+        "y nos quiere destruir,",
+        "y nos quiere destruir."
+      ],
+      "text": "iVen, Pastor!, el lobo llega\ny nos quiere destruir,\ny nos quiere destruir.",
+      "rawTimestamp": "01:34:00",
+      "startMs": 94000,
+      "endMs": 110000,
+      "durationMs": 16000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Guíanos por tus senderos",
+        "al aprisco del amor;",
+        "llévanos cual corderitos",
+        "en tu seno bienhechor."
+      ],
+      "text": "Guíanos por tus senderos\nal aprisco del amor;\nllévanos cual corderitos\nen tu seno bienhechor.",
+      "rawTimestamp": "01:50:00",
+      "startMs": 110000,
+      "endMs": 131000,
+      "durationMs": 21000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Guía, sí, a tus corderos,",
+        "amantísimo Pastor,",
+        "amantísimo Pastor."
+      ],
+      "text": "Guía, sí, a tus corderos,\namantísimo Pastor,\namantísimo Pastor.",
+      "rawTimestamp": "02:11:00",
+      "startMs": 131000,
+      "endMs": 150000,
+      "durationMs": 19000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Oye, Cristo, nuestro ruego,",
+        "oye nuestra petición;",
+        "ven, ampara tu rebaño",
+        "con tu santa protección."
+      ],
+      "text": "Oye, Cristo, nuestro ruego,\noye nuestra petición;\nven, ampara tu rebaño\ncon tu santa protección.",
+      "rawTimestamp": "02:30:00",
+      "startMs": 150000,
+      "endMs": 172000,
+      "durationMs": 22000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Te lo piden tus corderos",
+        "con humilde corazón,",
+        "con humilde corazón."
+      ],
+      "text": "Te lo piden tus corderos\ncon humilde corazón,\ncon humilde corazón.",
+      "rawTimestamp": "02:52:00",
+      "startMs": 172000,
+      "endMs": 193306,
+      "durationMs": 21306
+    }
+  ]
+}

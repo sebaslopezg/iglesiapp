@@ -1,0 +1,221 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 522,
+  "paddedNumber": "522",
+  "title": "Suenen las palabras",
+  "bibleReference": "Malaquías 3:10",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "522 - Suenen las palabras.mp3",
+      "durationMs": 150700
+    },
+    "instrumental": {
+      "file": "522 - Suenen las palabras.mp3",
+      "durationMs": 150544
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Suenen las palabras"
+      ],
+      "text": "Suenen las palabras",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Suenen las palabras",
+        "del buen Salvador:",
+        "“¡Oh!, traedme el diezmo",
+        "al granero”."
+      ],
+      "text": "Suenen las palabras\ndel buen Salvador:\n“¡Oh!, traedme el diezmo\nal granero”.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 22000,
+      "durationMs": 12000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Aclamad a Cristo Dueño",
+        "y Creador,",
+        "dadle lo mejor primero."
+      ],
+      "text": "Aclamad a Cristo Dueño\ny Creador,\ndadle lo mejor primero.",
+      "rawTimestamp": "00:22:00",
+      "startMs": 22000,
+      "endMs": 32000,
+      "durationMs": 10000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "“Oh, traedme el diezmo",
+        "al granero,",
+        "probadme hoy”, dice",
+        "Jehová;"
+      ],
+      "text": "“Oh, traedme el diezmo\nal granero,\nprobadme hoy”, dice\nJehová;",
+      "rawTimestamp": "00:32:00",
+      "startMs": 32000,
+      "endMs": 44000,
+      "durationMs": 12000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "quienso",
+        "yzdinefoV",
+        "bendiciones abundantes",
+        "pondrá."
+      ],
+      "text": "quienso\nyzdinefoV\nbendiciones abundantes\npondrá.",
+      "rawTimestamp": "00:44:00",
+      "startMs": 44000,
+      "endMs": 55000,
+      "durationMs": 11000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Cristo nuevamente vuelve a decir:",
+        "“Con el diezmo y liberal ofrenda,"
+      ],
+      "text": "Cristo nuevamente vuelve a decir:\n“Con el diezmo y liberal ofrenda,",
+      "rawTimestamp": "00:55:00",
+      "startMs": 55000,
+      "endMs": 67000,
+      "durationMs": 12000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "muchos el mensaje hoy",
+        "podrán oír",
+        "y hallarán la santa senda”."
+      ],
+      "text": "muchos el mensaje hoy\npodrán oír\ny hallarán la santa senda”.",
+      "rawTimestamp": "01:07:00",
+      "startMs": 67000,
+      "endMs": 78000,
+      "durationMs": 11000
+    },
+    {
+      "index": 8,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "“Oh, traedme el diezmo",
+        "al granero,",
+        "probadme hoy”, dice",
+        "Jehová;"
+      ],
+      "text": "“Oh, traedme el diezmo\nal granero,\nprobadme hoy”, dice\nJehová;",
+      "rawTimestamp": "01:18:00",
+      "startMs": 78000,
+      "endMs": 89000,
+      "durationMs": 11000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "quienso",
+        "yzdinefoV",
+        "bendiciones abundantes",
+        "pondrá."
+      ],
+      "text": "quienso\nyzdinefoV\nbendiciones abundantes\npondrá.",
+      "rawTimestamp": "01:29:00",
+      "startMs": 89000,
+      "endMs": 100000,
+      "durationMs": 11000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Dad a Dios mejor y más",
+        "completo don:",
+        "vuestra vida entera y vuestra",
+        "hacienda."
+      ],
+      "text": "Dad a Dios mejor y más\ncompleto don:\nvuestra vida entera y vuestra\nhacienda.",
+      "rawTimestamp": "01:40:00",
+      "startMs": 100000,
+      "endMs": 112000,
+      "durationMs": 12000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Entregad a Cristo hoy el",
+        "corazón,",
+        "que es la más preciosa",
+        "ofrenda."
+      ],
+      "text": "Entregad a Cristo hoy el\ncorazón,\nque es la más preciosa\nofrenda.",
+      "rawTimestamp": "01:52:00",
+      "startMs": 112000,
+      "endMs": 123000,
+      "durationMs": 11000
+    },
+    {
+      "index": 12,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "“Oh, traedme el diezmo",
+        "al granero,",
+        "probadme hoy”, dice",
+        "Jehová;"
+      ],
+      "text": "“Oh, traedme el diezmo\nal granero,\nprobadme hoy”, dice\nJehová;",
+      "rawTimestamp": "02:03:00",
+      "startMs": 123000,
+      "endMs": 134000,
+      "durationMs": 11000
+    },
+    {
+      "index": 13,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "quienso",
+        "yzdinefoV",
+        "bendiciones abundantes",
+        "pondrá."
+      ],
+      "text": "quienso\nyzdinefoV\nbendiciones abundantes\npondrá.",
+      "rawTimestamp": "02:14:00",
+      "startMs": 134000,
+      "endMs": 150700,
+      "durationMs": 16700
+    }
+  ]
+}

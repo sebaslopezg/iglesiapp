@@ -1,0 +1,142 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 63,
+  "paddedNumber": "063",
+  "title": "Al Rey adorad",
+  "bibleReference": "Salmo 146:1, 3",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "063 - Al Rey adorad.mp3",
+      "durationMs": 133381
+    },
+    "instrumental": {
+      "file": "063 - Al Rey adorad.mp3",
+      "durationMs": 133433
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Al Rey adorad"
+      ],
+      "text": "Al Rey adorad",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 5000,
+      "durationMs": 5000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Al Rey adorad, grandioso Señor,",
+        "y con gratitud cantad de su amor.",
+        "Anciano de días, y gran Defensor,",
+        "de gloria vestido, te damos loor."
+      ],
+      "text": "Al Rey adorad, grandioso Señor,\ny con gratitud cantad de su amor.\nAnciano de días, y gran Defensor,\nde gloria vestido, te damos loor.",
+      "rawTimestamp": "00:05:00",
+      "startMs": 5000,
+      "endMs": 35000,
+      "durationMs": 30000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Load su amor, su gracia cantad;",
+        "vestido de luz y de majestad."
+      ],
+      "text": "Load su amor, su gracia cantad;\nvestido de luz y de majestad.",
+      "rawTimestamp": "00:35:00",
+      "startMs": 35000,
+      "endMs": 49000,
+      "durationMs": 14000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Su carro de fuego en las nubes",
+        "mirad,",
+        "refulgen sus huellas en la",
+        "tempestad."
+      ],
+      "text": "Su carro de fuego en las nubes\nmirad,\nrefulgen sus huellas en la\ntempestad.",
+      "rawTimestamp": "00:49:00",
+      "startMs": 49000,
+      "endMs": 65000,
+      "durationMs": 16000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Tu inmensa bondad, ¿quién",
+        "puede contar?",
+        "El cielo azul la muestra sin par."
+      ],
+      "text": "Tu inmensa bondad, ¿quién\npuede contar?\nEl cielo azul la muestra sin par.",
+      "rawTimestamp": "01:05:00",
+      "startMs": 65000,
+      "endMs": 80000,
+      "durationMs": 15000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "En valles y en montes alumbra",
+        "tu luz,",
+        "y con gran dulzura me cuidas,",
+        "Jesús."
+      ],
+      "text": "En valles y en montes alumbra\ntu luz,\ny con gran dulzura me cuidas,\nJesús.",
+      "rawTimestamp": "01:20:00",
+      "startMs": 80000,
+      "endMs": 95000,
+      "durationMs": 15000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Muy frágiles son los hombres",
+        "aquí,",
+        "mas portu bondad confiamos",
+        "en ti."
+      ],
+      "text": "Muy frágiles son los hombres\naquí,\nmas portu bondad confiamos\nen ti.",
+      "rawTimestamp": "01:35:00",
+      "startMs": 95000,
+      "endMs": 111000,
+      "durationMs": 16000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Tu misericordia aceptamos,",
+        "Señor,",
+        "Creador nuestro, Amigo fiel y",
+        "Redentor."
+      ],
+      "text": "Tu misericordia aceptamos,\nSeñor,\nCreador nuestro, Amigo fiel y\nRedentor.",
+      "rawTimestamp": "01:51:00",
+      "startMs": 111000,
+      "endMs": 133381,
+      "durationMs": 22381
+    }
+  ]
+}

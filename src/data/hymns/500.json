@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 500,
+  "paddedNumber": "500",
+  "title": "Hazme tu siervo",
+  "bibleReference": "Mateo 20:26, 27",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "500 - Hazme tu siervo.mp3",
+      "durationMs": 53864
+    },
+    "instrumental": {
+      "file": "500 - Hazme tu siervo.mp3",
+      "durationMs": 53917
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Hazme tu siervo"
+      ],
+      "text": "Hazme tu siervo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 6000,
+      "durationMs": 6000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Hazme tu siervo, humilde y fiel,",
+        "que ayude a todos con tu amor.",
+        "Sea el ruego de mi corazón:"
+      ],
+      "text": "Hazme tu siervo, humilde y fiel,\nque ayude a todos con tu amor.\nSea el ruego de mi corazón:",
+      "rawTimestamp": "00:06:00",
+      "startMs": 6000,
+      "endMs": 30000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "hazme tu siervo, quiero escucharte",
+        "y obedecerte, Señor."
+      ],
+      "text": "hazme tu siervo, quiero escucharte\ny obedecerte, Señor.",
+      "rawTimestamp": "00:30:00",
+      "startMs": 30000,
+      "endMs": 53864,
+      "durationMs": 23864
+    }
+  ]
+}

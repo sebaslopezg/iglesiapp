@@ -1,0 +1,123 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 180,
+  "paddedNumber": "180",
+  "title": "Sí, lo veremos",
+  "bibleReference": "Isaías 25:9",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "180 - Si, lo veremos.mp3",
+      "durationMs": 109897
+    },
+    "instrumental": {
+      "file": "180 - Si, lo veremos.mp3",
+      "durationMs": 109375
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Sí, lo veremos"
+      ],
+      "text": "Sí, lo veremos",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Sí, lo veremos cuando venga en",
+        "gloria.",
+        "Sí, lo veremos al Rey y Señor."
+      ],
+      "text": "Sí, lo veremos cuando venga en\ngloria.\nSí, lo veremos al Rey y Señor.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 25000,
+      "durationMs": 15000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Ángeles y hombres le darán la",
+        "gloria;",
+        "alzando voces, hosannas cantarán."
+      ],
+      "text": "Ángeles y hombres le darán la\ngloria;\nalzando voces, hosannas cantarán.",
+      "rawTimestamp": "00:25:00",
+      "startMs": 25000,
+      "endMs": 40000,
+      "durationMs": 15000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Sí, lo veremos la mañana",
+        "hermosa.",
+        "Sí, lo veremos en todo esplendor."
+      ],
+      "text": "Sí, lo veremos la mañana\nhermosa.\nSí, lo veremos en todo esplendor.",
+      "rawTimestamp": "00:40:00",
+      "startMs": 40000,
+      "endMs": 54000,
+      "durationMs": 14000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Huestes triunfantes de los",
+        "redimidos",
+        "entonaremos hosannas a Jesús."
+      ],
+      "text": "Huestes triunfantes de los\nredimidos\nentonaremos hosannas a Jesús.",
+      "rawTimestamp": "00:54:00",
+      "startMs": 54000,
+      "endMs": 69000,
+      "durationMs": 15000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Sí, lo veremos en aquel gran día.",
+        "Sí, lo veremos en su majestad.",
+        "Todos unidos le tributaremos"
+      ],
+      "text": "Sí, lo veremos en aquel gran día.\nSí, lo veremos en su majestad.\nTodos unidos le tributaremos",
+      "rawTimestamp": "01:09:00",
+      "startMs": 69000,
+      "endMs": 91000,
+      "durationMs": 22000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "nuestra alabanza: iHosanna al",
+        "Señor!",
+        "iHosanna al Señor!"
+      ],
+      "text": "nuestra alabanza: iHosanna al\nSeñor!\niHosanna al Señor!",
+      "rawTimestamp": "01:31:00",
+      "startMs": 91000,
+      "endMs": 109897,
+      "durationMs": 18897
+    }
+  ]
+}

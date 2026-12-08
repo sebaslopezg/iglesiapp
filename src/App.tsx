@@ -7,6 +7,7 @@ import { HymnalView } from "./components/HymnalView";
 import {
   ProjectorConfig,
   SettingsPage,
+  SettingsSection,
 } from "./components/SettingsPage";
 import { UpdateModal } from "./components/UpdateModal";
 import { VersionManagerModal } from "./components/VersionManagerModal";
@@ -17,11 +18,17 @@ import {
   PrimaryColorId,
 } from "./constants/themes";
 import {
+  DEFAULT_HYMNAL_CONFIG,
+  HymnalConfig,
+} from "./services/hymnalService";
+import {
   clearProjectorBackgroundImage,
   closeProjectorWindow,
   loadProjectorBackgroundImage,
   openProjectorWindow,
+  ProjectedHymnSlide,
   ProjectedVerse,
+  ProjectorState,
   ProjectorStyle,
   readTextFile,
   saveProjectorBackgroundDataUrl,
@@ -38,6 +45,10 @@ import {
 
 type MainTab = "bible" | "hymnal";
 type ActiveView = MainTab | "settings";
+type ProjectedContent =
+  | { kind: "verse"; verse: ProjectedVerse }
+  | { kind: "hymn"; slide: ProjectedHymnSlide }
+  | null;
 
 interface ExportedConfigPayload {
   schemaVersion: number;
@@ -45,11 +56,13 @@ interface ExportedConfigPayload {
   primaryColor: PrimaryColorId;
   defaultBibleVersionId?: string;
   projectorConfig: Omit<ProjectorConfig, "enabled">;
+  hymnalConfig?: HymnalConfig;
   shortcutsConfig: ShortcutsConfig;
   projectorBackgroundImage: string | null;
 }
 
 const PROJECTOR_CONFIG_KEY = "projector_config";
+const HYMNAL_CONFIG_KEY = "hymnal_config";
 const SHORTCUTS_CONFIG_KEY = "shortcuts_config";
 const DEFAULT_BIBLE_VERSION_KEY = "default_bible_version";
 
@@ -117,17 +130,36 @@ export function App() {
     }
   );
 
+  const [hymnalConfig, setHymnalConfig] = useState<HymnalConfig>(() => {
+    try {
+      const saved = localStorage.getItem(HYMNAL_CONFIG_KEY);
+      if (saved) {
+        return { ...DEFAULT_HYMNAL_CONFIG, ...JSON.parse(saved) };
+      }
+    } catch {
+      // Fallback to defaults
+    }
+    return DEFAULT_HYMNAL_CONFIG;
+  });
+
   const [selectedVerse, setSelectedVerse] = useState<ProjectedVerse | null>(
     null
   );
-  const [projectedVerse, setProjectedVerse] = useState<ProjectedVerse | null>(
-    null
-  );
+  const [projectedContent, setProjectedContent] =
+    useState<ProjectedContent>(null);
   const [isProjectorHidden, setIsProjectorHidden] = useState(false);
+  const [isProjectorBlanked, setIsProjectorBlanked] = useState(false);
+  const [hasVisitedHymnal, setHasVisitedHymnal] = useState(false);
+  const [isHymnPlaying, setIsHymnPlaying] = useState(false);
+  const [isHymnalModalOpen, setIsHymnalModalOpen] = useState(false);
+  const [hymnalStopSignal, setHymnalStopSignal] = useState(0);
 
   const [isVersionModalOpen, setIsVersionModalOpen] = useState(false);
   const [isUpdateModalOpen, setIsUpdateModalOpen] = useState(false);
   const [versionsRefreshKey, setVersionsRefreshKey] = useState(0);
+  const [hymnalAudioRefreshKey, setHymnalAudioRefreshKey] = useState(0);
+  const [settingsSection, setSettingsSection] =
+    useState<SettingsSection>("appearance");
 
   const anyModalOpen = isVersionModalOpen || isUpdateModalOpen;
   const shortcutsDisabled = anyModalOpen || activeView === "settings";
@@ -207,10 +239,21 @@ export function App() {
   }, [shortcutsConfig]);
 
   useEffect(() => {
-    const payload = {
-      verse: projectedVerse,
+    try {
+      localStorage.setItem(HYMNAL_CONFIG_KEY, JSON.stringify(hymnalConfig));
+    } catch {
+      // Ignore storage errors
+    }
+  }, [hymnalConfig]);
+
+  useEffect(() => {
+    const payload: ProjectorState = {
+      verse:
+        projectedContent?.kind === "verse" ? projectedContent.verse : null,
+      hymn_slide:
+        projectedContent?.kind === "hymn" ? projectedContent.slide : null,
       style: buildProjectorStyle(),
-      is_blanked: false,
+      is_blanked: isProjectorBlanked,
     };
 
     if (projectorConfig.enabled) {
@@ -226,13 +269,24 @@ export function App() {
 
   useEffect(() => {
     updateProjectorState({
-      verse: projectedVerse,
+      verse:
+        projectedContent?.kind === "verse" ? projectedContent.verse : null,
+      hymn_slide:
+        projectedContent?.kind === "hymn" ? projectedContent.slide : null,
       style: buildProjectorStyle(),
-      is_blanked: false,
+      is_blanked: isProjectorBlanked,
     }).catch(() => {});
-  }, [projectedVerse, buildProjectorStyle, projectorConfig.enabled]);
+  }, [
+    projectedContent,
+    isProjectorBlanked,
+    buildProjectorStyle,
+    projectorConfig.enabled,
+  ]);
 
   function handleSelectMainTab(tab: MainTab) {
+    if (tab === "hymnal") {
+      setHasVisitedHymnal(true);
+    }
     setLastMainTab(tab);
     setActiveView(tab);
   }
@@ -241,9 +295,15 @@ export function App() {
     if (activeView === "settings") {
       setActiveView(lastMainTab);
     } else {
+      setSettingsSection("appearance");
       setActiveView("settings");
     }
   }
+
+  const handleOpenHymnalSettings = useCallback(() => {
+    setSettingsSection("hymnal");
+    setActiveView("settings");
+  }, []);
 
   async function handleToggleProjectorVisibility() {
     if (!projectorConfig.enabled) return;
@@ -296,6 +356,7 @@ export function App() {
       primaryColor,
       defaultBibleVersionId,
       projectorConfig: portableProjector,
+      hymnalConfig,
       shortcutsConfig,
       projectorBackgroundImage,
     };
@@ -339,6 +400,12 @@ export function App() {
         ...parsed.shortcutsConfig,
       });
     }
+    if (parsed.hymnalConfig && typeof parsed.hymnalConfig === "object") {
+      setHymnalConfig({
+        ...DEFAULT_HYMNAL_CONFIG,
+        ...parsed.hymnalConfig,
+      });
+    }
     if (parsed.projectorBackgroundImage) {
       await saveProjectorBackgroundDataUrl(parsed.projectorBackgroundImage);
       setProjectorBackgroundImage(parsed.projectorBackgroundImage);
@@ -352,7 +419,8 @@ export function App() {
 
   const handleShowSelectedVerse = useCallback(() => {
     if (!selectedVerse) return;
-    setProjectedVerse(selectedVerse);
+    setProjectedContent({ kind: "verse", verse: selectedVerse });
+    setIsProjectorBlanked(false);
     if (isProjectorHidden && projectorConfig.enabled) {
       setIsProjectorHidden(false);
       setProjectorVisibility(true, projectorConfig.monitorIndex).catch(
@@ -376,7 +444,8 @@ export function App() {
           source === "navigate");
 
       if (shouldAutoProject) {
-        setProjectedVerse(verse);
+        setProjectedContent({ kind: "verse", verse });
+        setIsProjectorBlanked(false);
         if (isProjectorHidden && projectorConfig.enabled) {
           setIsProjectorHidden(false);
           setProjectorVisibility(true, projectorConfig.monitorIndex).catch(
@@ -394,20 +463,103 @@ export function App() {
     ]
   );
 
-  useEffect(() => {
-    if (!projectorConfig.enabled) return;
-
-    function handleMainWindowKeyDown(event: KeyboardEvent) {
-      if (event.key === "Escape" && !anyModalOpen && !isProjectorHidden) {
-        event.preventDefault();
-        setIsProjectorHidden(true);
-        setProjectorVisibility(false, projectorConfig.monitorIndex).catch(
+  const handleProjectHymnSlide = useCallback(
+    (
+      slide: ProjectedHymnSlide,
+      options?: { openIfClosed?: boolean; preserveBlank?: boolean }
+    ) => {
+      setProjectedContent({ kind: "hymn", slide });
+      if (!options?.preserveBlank) {
+        setIsProjectorBlanked(false);
+      }
+      if (options?.openIfClosed && !projectorConfig.enabled) {
+        setProjectorConfig((prev) => ({ ...prev, enabled: true }));
+      }
+      if (
+        !options?.preserveBlank &&
+        isProjectorHidden &&
+        (projectorConfig.enabled || options?.openIfClosed)
+      ) {
+        setIsProjectorHidden(false);
+        setProjectorVisibility(true, projectorConfig.monitorIndex).catch(
           () => {}
         );
-        return;
+      }
+    },
+    [isProjectorHidden, projectorConfig.enabled, projectorConfig.monitorIndex]
+  );
+
+  const handleToggleProjectorEnabled = useCallback(() => {
+    setProjectorConfig((prev) => ({ ...prev, enabled: !prev.enabled }));
+  }, []);
+
+  const handleCloseProjector = useCallback(() => {
+    setIsProjectorHidden(false);
+    setIsProjectorBlanked(false);
+    setProjectorConfig((prev) =>
+      prev.enabled ? { ...prev, enabled: false } : prev
+    );
+    closeProjectorWindow().catch(() => {});
+  }, []);
+
+  const handleStopHymnAndCloseProjector = useCallback(() => {
+    setHymnalStopSignal((prev) => prev + 1);
+    handleCloseProjector();
+  }, [handleCloseProjector]);
+
+  useEffect(() => {
+    let unlisten: (() => void) | undefined;
+    listen("hymnal:escape-stop", () => {
+      handleStopHymnAndCloseProjector();
+    }).then((fn) => {
+      unlisten = fn;
+    });
+    return () => {
+      unlisten?.();
+    };
+  }, [handleStopHymnAndCloseProjector]);
+
+  const handleToggleProjectorBlanked = useCallback(() => {
+    setIsProjectorBlanked((prev) => !prev);
+    if (isProjectorHidden && projectorConfig.enabled) {
+      setIsProjectorHidden(false);
+      setProjectorVisibility(true, projectorConfig.monitorIndex).catch(
+        () => {}
+      );
+    }
+  }, [isProjectorHidden, projectorConfig.enabled, projectorConfig.monitorIndex]);
+
+  useEffect(() => {
+    function handleMainWindowKeyDown(event: KeyboardEvent) {
+      if (
+        event.key === "Escape" &&
+        !anyModalOpen &&
+        !isHymnalModalOpen &&
+        activeView !== "settings"
+      ) {
+        if (
+          activeView === "hymnal" ||
+          isHymnPlaying ||
+          projectedContent?.kind === "hymn"
+        ) {
+          if (projectorConfig.enabled || isHymnPlaying) {
+            event.preventDefault();
+            handleStopHymnAndCloseProjector();
+            return;
+          }
+        } else if (projectorConfig.enabled && !isProjectorHidden) {
+          event.preventDefault();
+          setIsProjectorHidden(true);
+          setProjectorVisibility(false, projectorConfig.monitorIndex).catch(
+            () => {}
+          );
+          return;
+        }
       }
 
       if (
+        projectorConfig.enabled &&
+        activeView === "bible" &&
         !shortcutsDisabled &&
         matchesShortcut(event, shortcutsConfig.showVerseShortcut)
       ) {
@@ -419,13 +571,18 @@ export function App() {
     window.addEventListener("keydown", handleMainWindowKeyDown);
     return () => window.removeEventListener("keydown", handleMainWindowKeyDown);
   }, [
+    activeView,
     anyModalOpen,
+    isHymnalModalOpen,
+    isHymnPlaying,
+    projectedContent?.kind,
     shortcutsDisabled,
     projectorConfig.enabled,
     projectorConfig.monitorIndex,
     isProjectorHidden,
     shortcutsConfig.showVerseShortcut,
     handleShowSelectedVerse,
+    handleStopHymnAndCloseProjector,
   ]);
 
   return (
@@ -460,7 +617,8 @@ export function App() {
 
         <div className="flex items-center gap-2">
           {projectorConfig.enabled &&
-            projectorConfig.projectionMode === "manual" && (
+            projectorConfig.projectionMode === "manual" &&
+            activeView === "bible" && (
               <button
                 type="button"
                 disabled={!selectedVerse}
@@ -475,9 +633,13 @@ export function App() {
           {projectorConfig.enabled && (
             <button
               type="button"
-              onClick={handleToggleProjectorVisibility}
+              onClick={
+                !isProjectorHidden && isProjectorBlanked
+                  ? handleToggleProjectorBlanked
+                  : handleToggleProjectorVisibility
+              }
               className={`inline-flex items-center gap-1.5 rounded-xl border px-3 py-1.5 text-xs font-semibold transition-colors ${
-                isProjectorHidden
+                isProjectorHidden || isProjectorBlanked
                   ? "border-amber-300 bg-amber-50 text-amber-800 hover:bg-amber-100 dark:border-amber-800 dark:bg-amber-950/60 dark:text-amber-300"
                   : "border-emerald-300 bg-emerald-50 text-emerald-800 hover:bg-emerald-100 dark:border-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300"
               }`}
@@ -486,6 +648,11 @@ export function App() {
                 <>
                   <EyeOff className="h-3.5 w-3.5" />
                   Pantalla oculta
+                </>
+              ) : isProjectorBlanked ? (
+                <>
+                  <EyeOff className="h-3.5 w-3.5" />
+                  Pantalla en negro
                 </>
               ) : (
                 <>
@@ -522,10 +689,39 @@ export function App() {
             shortcutsDisabled={shortcutsDisabled}
           />
         )}
-        {activeView === "hymnal" && <HymnalView />}
+        {(activeView === "hymnal" || hasVisitedHymnal) && (
+          <div className={activeView === "hymnal" ? "h-full" : "hidden"}>
+            <HymnalView
+              isActive={activeView === "hymnal"}
+              projectorEnabled={projectorConfig.enabled}
+              isProjectorBlanked={isProjectorBlanked}
+              projectedHymnSlide={
+                projectedContent?.kind === "hymn"
+                  ? projectedContent.slide
+                  : null
+              }
+              isHymnLive={projectedContent?.kind === "hymn"}
+              shortcutsDisabled={shortcutsDisabled}
+              hymnalConfig={hymnalConfig}
+              stopSignal={hymnalStopSignal}
+              audioFoldersRefreshKey={hymnalAudioRefreshKey}
+              onOpenHymnalSettings={handleOpenHymnalSettings}
+              onProjectHymnSlide={handleProjectHymnSlide}
+              onToggleProjectorEnabled={handleToggleProjectorEnabled}
+              onCloseProjector={handleCloseProjector}
+              onToggleProjectorBlanked={handleToggleProjectorBlanked}
+              onPlaybackStateChange={setIsHymnPlaying}
+              onModalOpenChange={setIsHymnalModalOpen}
+            />
+          </div>
+        )}
         {activeView === "settings" && (
           <SettingsPage
             onBack={() => setActiveView(lastMainTab)}
+            initialSection={settingsSection}
+            onHymnalAudioFoldersChanged={() =>
+              setHymnalAudioRefreshKey((prev) => prev + 1)
+            }
             isDarkMode={isDarkMode}
             onToggleDarkMode={() => setIsDarkMode((prev) => !prev)}
             primaryColor={primaryColor}
@@ -535,6 +731,8 @@ export function App() {
             projectorBackgroundImage={projectorBackgroundImage}
             onPickBackgroundImage={handlePickBackgroundImage}
             onClearBackgroundImage={handleClearBackgroundImage}
+            hymnalConfig={hymnalConfig}
+            onChangeHymnalConfig={setHymnalConfig}
             shortcutsConfig={shortcutsConfig}
             onChangeShortcutsConfig={setShortcutsConfig}
             defaultBibleVersionId={defaultBibleVersionId}

@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 559,
+  "paddedNumber": "559",
+  "title": "No te dé temor",
+  "bibleReference": "Hechos 18:9, 10",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "559 - No te de temor.mp3",
+      "durationMs": 205374
+    },
+    "instrumental": {
+      "file": "559 - No te de temor.mp3",
+      "durationMs": 204957
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "No te dé temor"
+      ],
+      "text": "No te dé temor",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 21000,
+      "durationMs": 21000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "No te dé temor hablar por Cristo,",
+        "haz que brille en ti su luz;",
+        "al que te salvó confiesa siempre,",
+        "todo debes a Jesús."
+      ],
+      "text": "No te dé temor hablar por Cristo,\nhaz que brille en ti su luz;\nal que te salvó confiesa siempre,\ntodo debes a Jesús.",
+      "rawTimestamp": "00:21:00",
+      "startMs": 21000,
+      "endMs": 44000,
+      "durationMs": 23000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "No te dé temor, no te dé temor,",
+        "nunca, nunca, nunca.",
+        "Es tu Salvador amante;",
+        "nunca, pues, te dé temor."
+      ],
+      "text": "No te dé temor, no te dé temor,\nnunca, nunca, nunca.\nEs tu Salvador amante;\nnunca, pues, te dé temor.",
+      "rawTimestamp": "00:44:00",
+      "startMs": 44000,
+      "endMs": 66000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "No te dé temor vivir por Cristo",
+        "cuanto de tu parte esté;",
+        "obra con amor, con fe y constancia:",
+        "tus trabajos premiará."
+      ],
+      "text": "No te dé temor vivir por Cristo\ncuanto de tu parte esté;\nobra con amor, con fe y constancia:\ntus trabajos premiará.",
+      "rawTimestamp": "01:06:00",
+      "startMs": 66000,
+      "endMs": 88000,
+      "durationMs": 22000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "No te dé temor, no te dé temor,",
+        "nunca, nunca, nunca.",
+        "Es tu Salvador amante;",
+        "nunca, pues, te dé temor."
+      ],
+      "text": "No te dé temor, no te dé temor,\nnunca, nunca, nunca.\nEs tu Salvador amante;\nnunca, pues, te dé temor.",
+      "rawTimestamp": "01:28:00",
+      "startMs": 88000,
+      "endMs": 110000,
+      "durationMs": 22000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "No te dé temor sufrir por Cristo",
+        "los reproches, o el dolor;",
+        "sufre con amor tus pruebas todas,",
+        "cual sufrió tu Salvador."
+      ],
+      "text": "No te dé temor sufrir por Cristo\nlos reproches, o el dolor;\nsufre con amor tus pruebas todas,\ncual sufrió tu Salvador.",
+      "rawTimestamp": "01:50:00",
+      "startMs": 110000,
+      "endMs": 132000,
+      "durationMs": 22000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "No te dé temor, no te dé temor,",
+        "nunca, nunca, nunca.",
+        "Es tu Salvador amante;",
+        "nunca, pues, te dé temor."
+      ],
+      "text": "No te dé temor, no te dé temor,\nnunca, nunca, nunca.\nEs tu Salvador amante;\nnunca, pues, te dé temor.",
+      "rawTimestamp": "02:12:00",
+      "startMs": 132000,
+      "endMs": 155000,
+      "durationMs": 23000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "No te dé temor morir por Cristo:",
+        "vida y verdad es él;",
+        "él te llevará con gran ternura",
+        "a su célico vergel."
+      ],
+      "text": "No te dé temor morir por Cristo:\nvida y verdad es él;\nél te llevará con gran ternura\na su célico vergel.",
+      "rawTimestamp": "02:35:00",
+      "startMs": 155000,
+      "endMs": 177000,
+      "durationMs": 22000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "No te dé temor, no te dé temor,",
+        "nunca, nunca, nunca.",
+        "Es tu Salvador amante;",
+        "nunca, pues, te dé temor."
+      ],
+      "text": "No te dé temor, no te dé temor,\nnunca, nunca, nunca.\nEs tu Salvador amante;\nnunca, pues, te dé temor.",
+      "rawTimestamp": "02:57:00",
+      "startMs": 177000,
+      "endMs": 205374,
+      "durationMs": 28374
+    }
+  ]
+}

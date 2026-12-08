@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 604,
+  "paddedNumber": "604",
+  "title": "Bellas las manitas son",
+  "bibleReference": "Mateo 20:27, 28",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "604 - Bellas las manitas son.mp3",
+      "durationMs": 178076
+    },
+    "instrumental": {
+      "file": "604 - Bellas las manitas son.mp3",
+      "durationMs": 178599
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Bellas las manitas son"
+      ],
+      "text": "Bellas las manitas son",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Bellas las manitas son",
+        "que obedecen a Jesús;",
+        "bellos ojos los que están",
+        "llenos de célica luz."
+      ],
+      "text": "Bellas las manitas son\nque obedecen a Jesús;\nbellos ojos los que están\nllenos de célica luz.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 29000,
+      "durationMs": 19000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Bellas, sí, bellas las manos son,",
+        "que obedecen a Jesús;",
+        "bellos, los ojos que siempre están",
+        "llenos de célica luz."
+      ],
+      "text": "Bellas, sí, bellas las manos son,\nque obedecen a Jesús;\nbellos, los ojos que siempre están\nllenos de célica luz.",
+      "rawTimestamp": "00:29:00",
+      "startMs": 29000,
+      "endMs": 49000,
+      "durationMs": 20000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Hizo las manitas Dios,",
+        "porque a él podrán servir;",
+        "hizo al tierno corazón",
+        "en su servicio latir."
+      ],
+      "text": "Hizo las manitas Dios,\nporque a él podrán servir;\nhizo al tierno corazón\nen su servicio latir.",
+      "rawTimestamp": "00:49:00",
+      "startMs": 49000,
+      "endMs": 67000,
+      "durationMs": 18000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Bellas, sí, bellas las manos son,",
+        "que obedecen a Jesús;",
+        "bellos, los ojos que siempre están",
+        "llenos de célica luz."
+      ],
+      "text": "Bellas, sí, bellas las manos son,\nque obedecen a Jesús;\nbellos, los ojos que siempre están\nllenos de célica luz.",
+      "rawTimestamp": "01:07:00",
+      "startMs": 67000,
+      "endMs": 86000,
+      "durationMs": 19000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Toda boca debe orar",
+        "cada día al Salvador,",
+        "y los pies habrán de andar",
+        "siempre siguiendo al Señor."
+      ],
+      "text": "Toda boca debe orar\ncada día al Salvador,\ny los pies habrán de andar\nsiempre siguiendo al Señor.",
+      "rawTimestamp": "01:26:00",
+      "startMs": 86000,
+      "endMs": 105000,
+      "durationMs": 19000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Bellas, sí, bellas las manos son,",
+        "que obedecen a Jesús;",
+        "bellos, los ojos que siempre están",
+        "llenos de célica luz."
+      ],
+      "text": "Bellas, sí, bellas las manos son,\nque obedecen a Jesús;\nbellos, los ojos que siempre están\nllenos de célica luz.",
+      "rawTimestamp": "01:45:00",
+      "startMs": 105000,
+      "endMs": 124000,
+      "durationMs": 19000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Cuanto puedas tú hacer,",
+        "Cristo te lo exigirá;",
+        "haz de ello tu placer",
+        "con el poder que él te da."
+      ],
+      "text": "Cuanto puedas tú hacer,\nCristo te lo exigirá;\nhaz de ello tu placer\ncon el poder que él te da.",
+      "rawTimestamp": "02:04:00",
+      "startMs": 124000,
+      "endMs": 143000,
+      "durationMs": 19000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Bellas, sí, bellas las manos son,",
+        "que obedecen a Jesús;",
+        "bellos, los ojos que siempre están",
+        "llenos de célica luz."
+      ],
+      "text": "Bellas, sí, bellas las manos son,\nque obedecen a Jesús;\nbellos, los ojos que siempre están\nllenos de célica luz.",
+      "rawTimestamp": "02:23:00",
+      "startMs": 143000,
+      "endMs": 178076,
+      "durationMs": 35076
+    }
+  ]
+}

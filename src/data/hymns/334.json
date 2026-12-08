@@ -1,0 +1,149 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 334,
+  "paddedNumber": "334",
+  "title": "Cuánto anhelo llegar",
+  "bibleReference": "Apocalipsis 22:4",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "334 - Cuanto anhelo llegar.mp3",
+      "durationMs": 180166
+    },
+    "instrumental": {
+      "file": "334 - Cuanto anhelo llegar.mp3",
+      "durationMs": 179958
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Cuánto anhelo llegar"
+      ],
+      "text": "Cuánto anhelo llegar",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 23000,
+      "durationMs": 23000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Cuánto anhelo llegar al",
+        "celeste hogar,",
+        "a la margen del río de vida;"
+      ],
+      "text": "Cuánto anhelo llegar al\nceleste hogar,\na la margen del río de vida;",
+      "rawTimestamp": "00:23:00",
+      "startMs": 23000,
+      "endMs": 35000,
+      "durationMs": 12000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "sorpresas sin fin me",
+        "aguardan allá;",
+        "mas iOh, qué será ver a Cristo!"
+      ],
+      "text": "sorpresas sin fin me\naguardan allá;\nmas iOh, qué será ver a Cristo!",
+      "rawTimestamp": "00:35:00",
+      "startMs": 35000,
+      "endMs": 47000,
+      "durationMs": 12000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "iOh, qué será ver a Cristo!",
+        "iQué será ver al Señor!",
+        "Pronto nos llevará",
+        "al eterno hogar,",
+        "mas joh, qué será ver a Cristo!"
+      ],
+      "text": "iOh, qué será ver a Cristo!\niQué será ver al Señor!\nPronto nos llevará\nal eterno hogar,\nmas joh, qué será ver a Cristo!",
+      "rawTimestamp": "00:47:00",
+      "startMs": 47000,
+      "endMs": 73000,
+      "durationMs": 26000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Unos han de morir para no más",
+        "vivir,",
+        "mas los justos a vida retornan.",
+        "iQué gozo será volverlos a ver!,",
+        "mas joh, qué será ver a Cristo!"
+      ],
+      "text": "Unos han de morir para no más\nvivir,\nmas los justos a vida retornan.\niQué gozo será volverlos a ver!,\nmas joh, qué será ver a Cristo!",
+      "rawTimestamp": "01:13:00",
+      "startMs": 73000,
+      "endMs": 97000,
+      "durationMs": 24000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "iOh, qué será ver a Cristo!",
+        "iQué será ver al Señor!",
+        "Pronto nos llevará",
+        "al eterno hogar,",
+        "mas joh, qué será ver a Cristo!"
+      ],
+      "text": "iOh, qué será ver a Cristo!\niQué será ver al Señor!\nPronto nos llevará\nal eterno hogar,\nmas joh, qué será ver a Cristo!",
+      "rawTimestamp": "01:37:00",
+      "startMs": 97000,
+      "endMs": 123000,
+      "durationMs": 26000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Cuando vaya a vivir en aquella",
+        "ciudad,",
+        "cuando vea el rostro divino,",
+        "no habrá más dolor, ni muerte",
+        "jamás.",
+        "iOh, sí, qué será ver a Cristo!"
+      ],
+      "text": "Cuando vaya a vivir en aquella\nciudad,\ncuando vea el rostro divino,\nno habrá más dolor, ni muerte\njamás.\niOh, sí, qué será ver a Cristo!",
+      "rawTimestamp": "02:03:00",
+      "startMs": 123000,
+      "endMs": 147000,
+      "durationMs": 24000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "iOh, qué será ver a Cristo!",
+        "iQué será ver al Señor!",
+        "Pronto nos llevará",
+        "al eterno hogar,",
+        "mas joh, qué será ver a Cristo!"
+      ],
+      "text": "iOh, qué será ver a Cristo!\niQué será ver al Señor!\nPronto nos llevará\nal eterno hogar,\nmas joh, qué será ver a Cristo!",
+      "rawTimestamp": "02:27:00",
+      "startMs": 147000,
+      "endMs": 180166,
+      "durationMs": 33166
+    }
+  ]
+}

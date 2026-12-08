@@ -1,0 +1,109 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 354,
+  "paddedNumber": "354",
+  "title": "Voy caminando",
+  "bibleReference": "Mateo 28:20",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "354 - Voy caminando.mp3",
+      "durationMs": 70138
+    },
+    "instrumental": {
+      "file": "354 - Voy caminando.mp3",
+      "durationMs": 90044
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Voy caminando"
+      ],
+      "text": "Voy caminando",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Voy caminando siempre",
+        "contento,",
+        "rumbo al cielo con Jesús."
+      ],
+      "text": "Voy caminando siempre\ncontento,\nrumbo al cielo con Jesús.",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 18000,
+      "durationMs": 9000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "No tengo miedo, no tengo",
+        "dudas,",
+        "pues Jesús conmigo está."
+      ],
+      "text": "No tengo miedo, no tengo\ndudas,\npues Jesús conmigo está.",
+      "rawTimestamp": "00:18:00",
+      "startMs": 18000,
+      "endMs": 27000,
+      "durationMs": 9000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Cuando débil estoy,",
+        "él su mano me da.",
+        "Juntos vamos así,",
+        "su amor cantando."
+      ],
+      "text": "Cuando débil estoy,\nél su mano me da.\nJuntos vamos así,\nsu amor cantando.",
+      "rawTimestamp": "00:27:00",
+      "startMs": 27000,
+      "endMs": 46000,
+      "durationMs": 19000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Voy caminando siempre",
+        "contento,",
+        "rumbo al cielo con Jesús."
+      ],
+      "text": "Voy caminando siempre\ncontento,\nrumbo al cielo con Jesús.",
+      "rawTimestamp": "00:46:00",
+      "startMs": 46000,
+      "endMs": 54000,
+      "durationMs": 8000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "No tengo miedo, no tengo",
+        "dudas,",
+        "pues Jesús conmigo está."
+      ],
+      "text": "No tengo miedo, no tengo\ndudas,\npues Jesús conmigo está.",
+      "rawTimestamp": "00:54:00",
+      "startMs": 54000,
+      "endMs": 70138,
+      "durationMs": 16138
+    }
+  ]
+}

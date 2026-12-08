@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 123,
+  "paddedNumber": "123",
+  "title": "¡Cuánto nos ama Jesús!",
+  "bibleReference": "2 Corintios 8:9",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "123 - Cuanto nos ama Jesus.mp3",
+      "durationMs": 104124
+    },
+    "instrumental": {
+      "file": "123 - Cuanto nos ama Jesus.mp3",
+      "durationMs": 103758
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¡Cuánto nos ama Jesús!"
+      ],
+      "text": "¡Cuánto nos ama Jesús!",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 15000,
+      "durationMs": 15000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "iCuánto Jesús te ama a ti!",
+        "iCuánto me ama él a mí!",
+        "Su vida dio, no podía dar más.",
+        "iOh, cuánto te ama!",
+        "iOh, cuánto me ama!",
+        "iCuánto nos ama Jesús!"
+      ],
+      "text": "iCuánto Jesús te ama a ti!\niCuánto me ama él a mí!\nSu vida dio, no podía dar más.\niOh, cuánto te ama!\niOh, cuánto me ama!\niCuánto nos ama Jesús!",
+      "rawTimestamp": "00:15:00",
+      "startMs": 15000,
+      "endMs": 57000,
+      "durationMs": 42000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "En el Calvario murió,",
+        "su sangre allí derramó,",
+        "el buen Jesús, nos compró en la cruz.",
+        "iOh, cuánto te ama!",
+        "iOh, cuánto me ama!",
+        "iCuánto nos ama Jesús!"
+      ],
+      "text": "En el Calvario murió,\nsu sangre allí derramó,\nel buen Jesús, nos compró en la cruz.\niOh, cuánto te ama!\niOh, cuánto me ama!\niCuánto nos ama Jesús!",
+      "rawTimestamp": "00:57:00",
+      "startMs": 57000,
+      "endMs": 104124,
+      "durationMs": 47124
+    }
+  ]
+}

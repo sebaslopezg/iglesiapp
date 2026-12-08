@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 597,
+  "paddedNumber": "597",
+  "title": "Oración por un niño",
+  "bibleReference": "Lucas 2:22",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "597 - Oracion por un nino.mp3",
+      "durationMs": 118570
+    },
+    "instrumental": {
+      "file": "597 - Oracion por un nino.mp3",
+      "durationMs": 118047
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Oración por un niño"
+      ],
+      "text": "Oración por un niño",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 20000,
+      "durationMs": 20000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Presentamos este niño;",
+        "es tan frágil cual la flor;",
+        "necesita de cariño,",
+        "necesita de amor."
+      ],
+      "text": "Presentamos este niño;\nes tan frágil cual la flor;\nnecesita de cariño,\nnecesita de amor.",
+      "rawTimestamp": "00:20:00",
+      "startMs": 20000,
+      "endMs": 43000,
+      "durationMs": 23000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Sus ojitos son muy puros;",
+        "su sonrisa es cual la luz,",
+        "y refleja la belleza",
+        "que emana de Jesús."
+      ],
+      "text": "Sus ojitos son muy puros;\nsu sonrisa es cual la luz,\ny refleja la belleza\nque emana de Jesús.",
+      "rawTimestamp": "00:43:00",
+      "startMs": 43000,
+      "endMs": 65000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Guía sus pequeños pasos,",
+        "y enséñale a andar.",
+        "En seguro y buen camino",
+        "pueda siempre continuar."
+      ],
+      "text": "Guía sus pequeños pasos,\ny enséñale a andar.\nEn seguro y buen camino\npueda siempre continuar.",
+      "rawTimestamp": "01:05:00",
+      "startMs": 65000,
+      "endMs": 88000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Que tu ángel lo proteja",
+        "de este mundo y su maldad;",
+        "Padre amante, ya es tuyo,",
+        "En tus brazos guárdalo."
+      ],
+      "text": "Que tu ángel lo proteja\nde este mundo y su maldad;\nPadre amante, ya es tuyo,\nEn tus brazos guárdalo.",
+      "rawTimestamp": "01:28:00",
+      "startMs": 88000,
+      "endMs": 118570,
+      "durationMs": 30570
+    }
+  ]
+}

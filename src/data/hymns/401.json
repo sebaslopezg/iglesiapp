@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 401,
+  "paddedNumber": "401",
+  "title": "Eterna Roca es mi Jesús",
+  "bibleReference": "Salmo 62:5-7",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "401 - Eterna Roca es mi Jesus.mp3",
+      "durationMs": 156029
+    },
+    "instrumental": {
+      "file": "401 - Eterna Roca es mi Jesus.mp3",
+      "durationMs": 156604
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Eterna Roca es mi Jesús"
+      ],
+      "text": "Eterna Roca es mi Jesús",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Eterna Roca es mi Jesús,",
+        "refugio en la tempestad;",
+        "confianza he puesto yo en él,",
+        "refugio en la tempestad."
+      ],
+      "text": "Eterna Roca es mi Jesús,\nrefugio en la tempestad;\nconfianza he puesto yo en él,\nrefugio en la tempestad.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 34000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Roca eterna, nuestra protección,",
+        "nuestra fuerza, nuestro Salvador,",
+        "nuestro auxilio en la tribulación,",
+        "consolación en el dolor."
+      ],
+      "text": "Roca eterna, nuestra protección,\nnuestra fuerza, nuestro Salvador,\nnuestro auxilio en la tribulación,\nconsolación en el dolor.",
+      "rawTimestamp": "00:34:00",
+      "startMs": 34000,
+      "endMs": 57000,
+      "durationMs": 23000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Es sombra en día de calor,",
+        "refugio en la tempestad;",
+        "defensa eterna es mi Señor,",
+        "refugio en la tempestad."
+      ],
+      "text": "Es sombra en día de calor,\nrefugio en la tempestad;\ndefensa eterna es mi Señor,\nrefugio en la tempestad.",
+      "rawTimestamp": "00:57:00",
+      "startMs": 57000,
+      "endMs": 80000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Roca eterna, nuestra protección,",
+        "nuestra fuerza, nuestro Salvador,",
+        "nuestro auxilio en la tribulación,",
+        "consolación en el dolor."
+      ],
+      "text": "Roca eterna, nuestra protección,\nnuestra fuerza, nuestro Salvador,\nnuestro auxilio en la tribulación,\nconsolación en el dolor.",
+      "rawTimestamp": "01:20:00",
+      "startMs": 80000,
+      "endMs": 104000,
+      "durationMs": 24000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "iOh!, Roca eterna, mi Jesús,",
+        "refugio en la tempestad,",
+        "sé tú mi guía, fuerza y luz,",
+        "refugio en la tempestad."
+      ],
+      "text": "iOh!, Roca eterna, mi Jesús,\nrefugio en la tempestad,\nsé tú mi guía, fuerza y luz,\nrefugio en la tempestad.",
+      "rawTimestamp": "01:44:00",
+      "startMs": 104000,
+      "endMs": 127000,
+      "durationMs": 23000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Roca eterna, nuestra protección,",
+        "nuestra fuerza, nuestro Salvador,",
+        "nuestro auxilio en la tribulación,",
+        "consolación en el dolor."
+      ],
+      "text": "Roca eterna, nuestra protección,\nnuestra fuerza, nuestro Salvador,\nnuestro auxilio en la tribulación,\nconsolación en el dolor.",
+      "rawTimestamp": "02:07:00",
+      "startMs": 127000,
+      "endMs": 156029,
+      "durationMs": 29029
+    }
+  ]
+}

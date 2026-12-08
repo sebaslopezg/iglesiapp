@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 428,
+  "paddedNumber": "428",
+  "title": "Su oveja soy",
+  "bibleReference": "Salmo 23:1-4",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "428 - Su oveja soy.mp3",
+      "durationMs": 67918
+    },
+    "instrumental": {
+      "file": "428 - Su oveja soy.mp3",
+      "durationMs": 88555
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Su oveja soy"
+      ],
+      "text": "Su oveja soy",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 11000,
+      "durationMs": 11000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Junto a aguas tranquilas",
+        "me apacienta Jesús;",
+        "juntos andamos al atardecer."
+      ],
+      "text": "Junto a aguas tranquilas\nme apacienta Jesús;\njuntos andamos al atardecer.",
+      "rawTimestamp": "00:11:00",
+      "startMs": 11000,
+      "endMs": 24000,
+      "durationMs": 13000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Todos somos ovejas",
+        "de su tierno redil;",
+        "su oveja soy."
+      ],
+      "text": "Todos somos ovejas\nde su tierno redil;\nsu oveja soy.",
+      "rawTimestamp": "00:24:00",
+      "startMs": 24000,
+      "endMs": 36000,
+      "durationMs": 12000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Aguas hay, protección,",
+        "cuando estoy con el Señor Jesús.",
+        "Soledad, aflicción,",
+        "ya no temo con Jesús."
+      ],
+      "text": "Aguas hay, protección,\ncuando estoy con el Señor Jesús.\nSoledad, aflicción,\nya no temo con Jesús.",
+      "rawTimestamp": "00:36:00",
+      "startMs": 36000,
+      "endMs": 67918,
+      "durationMs": 31918
+    }
+  ]
+}

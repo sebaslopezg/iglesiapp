@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 283,
+  "paddedNumber": "283",
+  "title": "Ven, Señor Jesús",
+  "bibleReference": "Salmo 19:14",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "283 - Ven, Senor Jesus.mp3",
+      "durationMs": 83790
+    },
+    "instrumental": {
+      "file": "283 - Ven, Senor Jesus.mp3",
+      "durationMs": 65254
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Ven, Señor Jesús"
+      ],
+      "text": "Ven, Señor Jesús",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Ven, Señor Jesús, dirige mi pensar;",
+        "ven, Señor Jesús, protege mi mirar;",
+        "ven, Señor Jesús, modela mi hablar;",
+        "oh, ven, Señor Jesús, mi corazón te",
+        "entrego."
+      ],
+      "text": "Ven, Señor Jesús, dirige mi pensar;\nven, Señor Jesús, protege mi mirar;\nven, Señor Jesús, modela mi hablar;\noh, ven, Señor Jesús, mi corazón te\nentrego.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 83790,
+      "durationMs": 73790
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 536,
+  "paddedNumber": "536",
+  "title": "En sombras de la tarde",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "536 - En sombras de la tarde.mp3",
+      "durationMs": 149342
+    },
+    "instrumental": {
+      "file": "536 - En sombras de la tarde.mp3",
+      "durationMs": 149081
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "En sombras de la tarde"
+      ],
+      "text": "En sombras de la tarde",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "En sombras de (atarde el día ya",
+        "declina,",
+        "y el sábado se anuncia con gloria",
+        "vespertina."
+      ],
+      "text": "En sombras de (atarde el día ya\ndeclina,\ny el sábado se anuncia con gloria\nvespertina.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 31000,
+      "durationMs": 23000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Cual brisa refrescante en cálido",
+        "camino,",
+        "cual palma en el desierto, alivia al",
+        "peregrino."
+      ],
+      "text": "Cual brisa refrescante en cálido\ncamino,\ncual palma en el desierto, alivia al\nperegrino.",
+      "rawTimestamp": "00:31:00",
+      "startMs": 31000,
+      "endMs": 54000,
+      "durationMs": 23000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Durante la jornada que ahora ha",
+        "terminado",
+        "trabajo honesto y arduo las horas",
+        "han llenado."
+      ],
+      "text": "Durante la jornada que ahora ha\nterminado\ntrabajo honesto y arduo las horas\nhan llenado.",
+      "rawTimestamp": "00:54:00",
+      "startMs": 54000,
+      "endMs": 76000,
+      "durationMs": 22000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Ahora a tu reposo mi alma",
+        "agradecida",
+        "se entrega, yte suplica la colmes",
+        "de tu vida."
+      ],
+      "text": "Ahora a tu reposo mi alma\nagradecida\nse entrega, yte suplica la colmes\nde tu vida.",
+      "rawTimestamp": "01:16:00",
+      "startMs": 76000,
+      "endMs": 98000,
+      "durationMs": 22000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "En este santo día anhelo tu",
+        "presencia,",
+        "pues quiero sin medida gozar de",
+        "tu influencia."
+      ],
+      "text": "En este santo día anhelo tu\npresencia,\npues quiero sin medida gozar de\ntu influencia.",
+      "rawTimestamp": "01:38:00",
+      "startMs": 98000,
+      "endMs": 121000,
+      "durationMs": 23000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Mi alma fatigada en ti hallará",
+        "reposo,",
+        "y el sábado bendito darame santo",
+        "gozo."
+      ],
+      "text": "Mi alma fatigada en ti hallará\nreposo,\ny el sábado bendito darame santo\ngozo.",
+      "rawTimestamp": "02:01:00",
+      "startMs": 121000,
+      "endMs": 149342,
+      "durationMs": 28342
+    }
+  ]
+}

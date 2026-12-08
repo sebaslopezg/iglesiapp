@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 246,
+  "paddedNumber": "246",
+  "title": "Te quiero, mi Señor",
+  "bibleReference": "Salmo 42:1, 2",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "246 - Te quiero, mi Senor.mp3",
+      "durationMs": 162063
+    },
+    "instrumental": {
+      "file": "246 - Te quiero, mi Senor.mp3",
+      "durationMs": 162743
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Te quiero, mi Señor"
+      ],
+      "text": "Te quiero, mi Señor",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 16000,
+      "durationMs": 16000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Te quiero, mi Señor;",
+        "habita en mí,",
+        "y vencedor seré",
+        "porfeen ti."
+      ],
+      "text": "Te quiero, mi Señor;\nhabita en mí,\ny vencedor seré\nporfeen ti.",
+      "rawTimestamp": "00:16:00",
+      "startMs": 16000,
+      "endMs": 33000,
+      "durationMs": 17000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Te quiero, sí, te quiero;",
+        "siempre te anhelo;",
+        "bendíceme, te ruego;",
+        "acudo a ti."
+      ],
+      "text": "Te quiero, sí, te quiero;\nsiempre te anhelo;\nbendíceme, te ruego;\nacudo a ti.",
+      "rawTimestamp": "00:33:00",
+      "startMs": 33000,
+      "endMs": 51000,
+      "durationMs": 18000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Te quiero, joh Jesús!,",
+        "mi Salvador.",
+        "iOh!, hazme en verdad",
+        "tu servidor."
+      ],
+      "text": "Te quiero, joh Jesús!,\nmi Salvador.\niOh!, hazme en verdad\ntu servidor.",
+      "rawTimestamp": "00:51:00",
+      "startMs": 51000,
+      "endMs": 68000,
+      "durationMs": 17000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Te quiero, sí, te quiero;",
+        "siempre te anhelo;",
+        "bendíceme, te ruego;",
+        "acudo a ti."
+      ],
+      "text": "Te quiero, sí, te quiero;\nsiempre te anhelo;\nbendíceme, te ruego;\nacudo a ti.",
+      "rawTimestamp": "01:08:00",
+      "startMs": 68000,
+      "endMs": 86000,
+      "durationMs": 18000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Tu voluntad, Señor,",
+        "enséñame;",
+        "y de tu gran amor,",
+        "iOh!, cólmame."
+      ],
+      "text": "Tu voluntad, Señor,\nenséñame;\ny de tu gran amor,\niOh!, cólmame.",
+      "rawTimestamp": "01:26:00",
+      "startMs": 86000,
+      "endMs": 103000,
+      "durationMs": 17000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Te quiero, sí, te quiero;",
+        "siempre te anhelo;",
+        "bendíceme, te ruego;",
+        "acudo a ti."
+      ],
+      "text": "Te quiero, sí, te quiero;\nsiempre te anhelo;\nbendíceme, te ruego;\nacudo a ti.",
+      "rawTimestamp": "01:43:00",
+      "startMs": 103000,
+      "endMs": 121000,
+      "durationMs": 18000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "iOh! mi gran Bienhechor,",
+        "en tentación",
+        "concédeme valor",
+        "yprotección."
+      ],
+      "text": "iOh! mi gran Bienhechor,\nen tentación\nconcédeme valor\nyprotección.",
+      "rawTimestamp": "02:01:00",
+      "startMs": 121000,
+      "endMs": 138000,
+      "durationMs": 17000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Te quiero, sí, te quiero;",
+        "siempre te anhelo;",
+        "bendíceme, te ruego;",
+        "acudo a ti."
+      ],
+      "text": "Te quiero, sí, te quiero;\nsiempre te anhelo;\nbendíceme, te ruego;\nacudo a ti.",
+      "rawTimestamp": "02:18:00",
+      "startMs": 138000,
+      "endMs": 162063,
+      "durationMs": 24063
+    }
+  ]
+}

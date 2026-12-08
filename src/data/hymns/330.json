@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 330,
+  "paddedNumber": "330",
+  "title": "Hay un feliz Edén",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "330 - Hay un feliz Eden.mp3",
+      "durationMs": 104815
+    },
+    "instrumental": {
+      "file": "330 - Hay un feliz Eden.mp3",
+      "durationMs": 105094
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Hay un feliz Edén"
+      ],
+      "text": "Hay un feliz Edén",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 18000,
+      "durationMs": 18000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Hay un feliz Edén",
+        "lejos de aquí,",
+        "y gozará del bien",
+        "el justo allí."
+      ],
+      "text": "Hay un feliz Edén\nlejos de aquí,\ny gozará del bien\nel justo allí.",
+      "rawTimestamp": "00:18:00",
+      "startMs": 18000,
+      "endMs": 32000,
+      "durationMs": 14000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Cantemos con fervor:",
+        "\"Digno eres, oh Señor,",
+        "de gloria y de honor;",
+        "iloor a ti!\""
+      ],
+      "text": "Cantemos con fervor:\n\"Digno eres, oh Señor,\nde gloria y de honor;\niloor a ti!\"",
+      "rawTimestamp": "00:32:00",
+      "startMs": 32000,
+      "endMs": 45000,
+      "durationMs": 13000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Marchad a aquel lugar,",
+        "partid de aquí;",
+        "un bello y dulce hogar",
+        "tendréis allí."
+      ],
+      "text": "Marchad a aquel lugar,\npartid de aquí;\nun bello y dulce hogar\ntendréis allí.",
+      "rawTimestamp": "00:45:00",
+      "startMs": 45000,
+      "endMs": 59000,
+      "durationMs": 14000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "iOh, cuán feliz seré",
+        "cuando a tu lado esté!",
+        "Bendito viviré",
+        "morando en ti."
+      ],
+      "text": "iOh, cuán feliz seré\ncuando a tu lado esté!\nBendito viviré\nmorando en ti.",
+      "rawTimestamp": "00:59:00",
+      "startMs": 59000,
+      "endMs": 72000,
+      "durationMs": 13000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Eterno resplandor",
+        "fu (gura allí.",
+        "Eterno es el amor",
+        "de Dios por mí."
+      ],
+      "text": "Eterno resplandor\nfu (gura allí.\nEterno es el amor\nde Dios por mí.",
+      "rawTimestamp": "01:12:00",
+      "startMs": 72000,
+      "endMs": 86000,
+      "durationMs": 14000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Corramos, pues, allá:",
+        "bello aquel hogar será,",
+        "por siempre habitará",
+        "el santo allí."
+      ],
+      "text": "Corramos, pues, allá:\nbello aquel hogar será,\npor siempre habitará\nel santo allí.",
+      "rawTimestamp": "01:26:00",
+      "startMs": 86000,
+      "endMs": 104815,
+      "durationMs": 18815
+    }
+  ]
+}

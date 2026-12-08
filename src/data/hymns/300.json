@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 300,
+  "paddedNumber": "300",
+  "title": "Lejos de mi Padre Dios",
+  "bibleReference": "Romanos 5:8",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "300 - Lejos de mi Padre Dios.mp3",
+      "durationMs": 202083
+    },
+    "instrumental": {
+      "file": "300 - Lejos de mi Padre Dios.mp3",
+      "durationMs": 201352
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Lejos de mi Padre Dios"
+      ],
+      "text": "Lejos de mi Padre Dios",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Lejos de mi Padre Dios,",
+        "porJesús hallado,",
+        "por su gracia y por su amor",
+        "solo fui salvado."
+      ],
+      "text": "Lejos de mi Padre Dios,\nporJesús hallado,\npor su gracia y por su amor\nsolo fui salvado.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 34000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "En Jesús, mi Señor,",
+        "es mi gloria eterna;",
+        "él me amó y me salvó",
+        "en su gracia tierna."
+      ],
+      "text": "En Jesús, mi Señor,\nes mi gloria eterna;\nél me amó y me salvó\nen su gracia tierna.",
+      "rawTimestamp": "00:34:00",
+      "startMs": 34000,
+      "endMs": 57000,
+      "durationMs": 23000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "En Jesús, mi Salvador,",
+        "pongo mi confianza;",
+        "toda mi necesidad",
+        "suple en abundancia."
+      ],
+      "text": "En Jesús, mi Salvador,\npongo mi confianza;\ntoda mi necesidad\nsuple en abundancia.",
+      "rawTimestamp": "00:57:00",
+      "startMs": 57000,
+      "endMs": 80000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "En Jesús, mi Señor,",
+        "es mi gloria eterna;",
+        "él me amó y me salvó",
+        "en su gracia tierna."
+      ],
+      "text": "En Jesús, mi Señor,\nes mi gloria eterna;\nél me amó y me salvó\nen su gracia tierna.",
+      "rawTimestamp": "01:20:00",
+      "startMs": 80000,
+      "endMs": 104000,
+      "durationMs": 24000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Cerca de mi buen Pastor",
+        "vivo cada día;",
+        "toda gracia en ti, Señor,",
+        "halla el alma mía."
+      ],
+      "text": "Cerca de mi buen Pastor\nvivo cada día;\ntoda gracia en ti, Señor,\nhalla el alma mía.",
+      "rawTimestamp": "01:44:00",
+      "startMs": 104000,
+      "endMs": 127000,
+      "durationMs": 23000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "En Jesús, mi Señor,",
+        "es mi gloria eterna;",
+        "él me amó y me salvó",
+        "en su gracia tierna."
+      ],
+      "text": "En Jesús, mi Señor,\nes mi gloria eterna;\nél me amó y me salvó\nen su gracia tierna.",
+      "rawTimestamp": "02:07:00",
+      "startMs": 127000,
+      "endMs": 150000,
+      "durationMs": 23000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Guárdame, Señor Jesús,",
+        "para que no caiga;",
+        "cual sarmiento de la vid,",
+        "vida de ti traiga."
+      ],
+      "text": "Guárdame, Señor Jesús,\npara que no caiga;\ncual sarmiento de la vid,\nvida de ti traiga.",
+      "rawTimestamp": "02:30:00",
+      "startMs": 150000,
+      "endMs": 173000,
+      "durationMs": 23000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "En Jesús, mi Señor,",
+        "es mi gloria eterna;",
+        "él me amó y me salvó",
+        "en su gracia tierna."
+      ],
+      "text": "En Jesús, mi Señor,\nes mi gloria eterna;\nél me amó y me salvó\nen su gracia tierna.",
+      "rawTimestamp": "02:53:00",
+      "startMs": 173000,
+      "endMs": 202083,
+      "durationMs": 29083
+    }
+  ]
+}

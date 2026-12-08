@@ -1,0 +1,123 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 487,
+  "paddedNumber": "487",
+  "title": "Cristo, eres justo Rey",
+  "bibleReference": "Filipenses 2:13",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "487 - Cristo, eres justo Rey.mp3",
+      "durationMs": 157100
+    },
+    "instrumental": {
+      "file": "487 - Cristo, eres justo Rey.mp3",
+      "durationMs": 157309
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Cristo, eres justo Rey"
+      ],
+      "text": "Cristo, eres justo Rey",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 18000,
+      "durationMs": 18000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Cristo, eres justo Rey",
+        "desde siempre y desde Edén.",
+        "Guardan los cielos tu santa Ley,",
+        "pues reina allá el bien."
+      ],
+      "text": "Cristo, eres justo Rey\ndesde siempre y desde Edén.\nGuardan los cielos tu santa Ley,\npues reina allá el bien.",
+      "rawTimestamp": "00:18:00",
+      "startMs": 18000,
+      "endMs": 49000,
+      "durationMs": 31000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Quiero en tu humilde grey",
+        "cumplir tu Ley de amor también."
+      ],
+      "text": "Quiero en tu humilde grey\ncumplir tu Ley de amor también.",
+      "rawTimestamp": "00:49:00",
+      "startMs": 49000,
+      "endMs": 63000,
+      "durationMs": 14000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Cielos y tierra y mar",
+        "riges desde eternidad.",
+        "Ruégote quieras mi vida guiar;"
+      ],
+      "text": "Cielos y tierra y mar\nriges desde eternidad.\nRuégote quieras mi vida guiar;",
+      "rawTimestamp": "01:03:00",
+      "startMs": 63000,
+      "endMs": 86000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "toma mi voluntad",
+        "y haz que en querer y obrar",
+        "acate yo tu autoridad-"
+      ],
+      "text": "toma mi voluntad\ny haz que en querer y obrar\nacate yo tu autoridad-",
+      "rawTimestamp": "01:26:00",
+      "startMs": 86000,
+      "endMs": 107000,
+      "durationMs": 21000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "óigase nuestra voz",
+        "hasta en celestial confín:",
+        "Gloria a ti, Verbo eterno y Dios;",
+        "gloria, loor sin fin;"
+      ],
+      "text": "óigase nuestra voz\nhasta en celestial confín:\nGloria a ti, Verbo eterno y Dios;\ngloria, loor sin fin;",
+      "rawTimestamp": "01:47:00",
+      "startMs": 107000,
+      "endMs": 137000,
+      "durationMs": 30000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "gloria, aleluya, oh Dios.",
+        "Loor a ti, loor sin fin."
+      ],
+      "text": "gloria, aleluya, oh Dios.\nLoor a ti, loor sin fin.",
+      "rawTimestamp": "02:17:00",
+      "startMs": 137000,
+      "endMs": 157100,
+      "durationMs": 20100
+    }
+  ]
+}

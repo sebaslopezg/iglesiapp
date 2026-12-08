@@ -1,0 +1,165 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 159,
+  "paddedNumber": "159",
+  "title": "Yo espero la mañana",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "159 - Yo espero la manana.mp3",
+      "durationMs": 208718
+    },
+    "instrumental": {
+      "file": "159 - Yo espero la manana.mp3",
+      "durationMs": 208353
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Yo espero la mañana"
+      ],
+      "text": "Yo espero la mañana",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Yo espero la mañana",
+        "del gran día sin igual,",
+        "del cual dicha eterna emana",
+        "y deleite perennal."
+      ],
+      "text": "Yo espero la mañana\ndel gran día sin igual,\ndel cual dicha eterna emana\ny deleite perennal.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 32000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Esperando, esperando",
+        "otra vida sin dolor",
+        "y la grata bienvenida",
+        "de Jesús, mi amante",
+        "Salvador."
+      ],
+      "text": "Esperando, esperando\notra vida sin dolor\ny la grata bienvenida\nde Jesús, mi amante\nSalvador.",
+      "rawTimestamp": "00:32:00",
+      "startMs": 32000,
+      "endMs": 56000,
+      "durationMs": 24000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Yo espero la victoria,",
+        "de la muerte al fin triunfar,",
+        "recibir la eterna gloria",
+        "y mis sienes coronar."
+      ],
+      "text": "Yo espero la victoria,\nde la muerte al fin triunfar,\nrecibir la eterna gloria\ny mis sienes coronar.",
+      "rawTimestamp": "00:56:00",
+      "startMs": 56000,
+      "endMs": 80000,
+      "durationMs": 24000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Esperando, esperando",
+        "otra vida sin dolor",
+        "y la grata bienvenida",
+        "de Jesús, mi amante",
+        "Salvador."
+      ],
+      "text": "Esperando, esperando\notra vida sin dolor\ny la grata bienvenida\nde Jesús, mi amante\nSalvador.",
+      "rawTimestamp": "01:20:00",
+      "startMs": 80000,
+      "endMs": 105000,
+      "durationMs": 25000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Yo espero ir al cielo,",
+        "donde reina eterno amor;",
+        "peregrino soy y anhelo",
+        "las moradas del Señor."
+      ],
+      "text": "Yo espero ir al cielo,\ndonde reina eterno amor;\nperegrino soy y anhelo\nlas moradas del Señor.",
+      "rawTimestamp": "01:45:00",
+      "startMs": 105000,
+      "endMs": 129000,
+      "durationMs": 24000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Esperando, esperando",
+        "otra vida sin dolor",
+        "y la grata bienvenida",
+        "de Jesús, mi amante",
+        "Salvador."
+      ],
+      "text": "Esperando, esperando\notra vida sin dolor\ny la grata bienvenida\nde Jesús, mi amante\nSalvador.",
+      "rawTimestamp": "02:09:00",
+      "startMs": 129000,
+      "endMs": 153000,
+      "durationMs": 24000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Pronto espero unir mi canto",
+        "al triunfante y celestial,",
+        "y cambiar mi amargo llanto",
+        "por el himno angelical."
+      ],
+      "text": "Pronto espero unir mi canto\nal triunfante y celestial,\ny cambiar mi amargo llanto\npor el himno angelical.",
+      "rawTimestamp": "02:33:00",
+      "startMs": 153000,
+      "endMs": 177000,
+      "durationMs": 24000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Esperando, esperando",
+        "otra vida sin dolor",
+        "y la grata bienvenida",
+        "de Jesús, mi amante",
+        "Salvador."
+      ],
+      "text": "Esperando, esperando\notra vida sin dolor\ny la grata bienvenida\nde Jesús, mi amante\nSalvador.",
+      "rawTimestamp": "02:57:00",
+      "startMs": 177000,
+      "endMs": 208718,
+      "durationMs": 31718
+    }
+  ]
+}

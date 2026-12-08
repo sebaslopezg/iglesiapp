@@ -1,0 +1,201 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 467,
+  "paddedNumber": "467",
+  "title": "¡Siempre el Salvador conmigo!",
+  "bibleReference": "Mateo 28:20",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "467 - Siempre el Salvador conmigo.mp3",
+      "durationMs": 169221
+    },
+    "instrumental": {
+      "file": "467 - Siempre el Salvador conmigo.mp3",
+      "durationMs": 169273
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¡Siempre el Salvador conmigo!"
+      ],
+      "text": "¡Siempre el Salvador conmigo!",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 18000,
+      "durationMs": 18000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Siempre el Salvador",
+        "conmigo!",
+        "Nada soy sin su poder."
+      ],
+      "text": "Siempre el Salvador\nconmigo!\nNada soy sin su poder.",
+      "rawTimestamp": "00:18:00",
+      "startMs": 18000,
+      "endMs": 27000,
+      "durationMs": 9000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Su presencia necesito:",
+        "voy, sin él, a perecer."
+      ],
+      "text": "Su presencia necesito:\nvoy, sin él, a perecer.",
+      "rawTimestamp": "00:27:00",
+      "startMs": 27000,
+      "endMs": 34000,
+      "durationMs": 7000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Me guiará mi Salvador;",
+        "hoy en él yo confiaré.",
+        "Con amor donde él me lleve",
+        "sus pisadas seguiré."
+      ],
+      "text": "Me guiará mi Salvador;\nhoy en él yo confiaré.\nCon amor donde él me lleve\nsus pisadas seguiré.",
+      "rawTimestamp": "00:34:00",
+      "startMs": 34000,
+      "endMs": 55000,
+      "durationMs": 21000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Siempre el Salvador",
+        "conmigo!",
+        "Puédeme la fe faltar."
+      ],
+      "text": "Siempre el Salvador\nconmigo!\nPuédeme la fe faltar.",
+      "rawTimestamp": "00:55:00",
+      "startMs": 55000,
+      "endMs": 63000,
+      "durationMs": 8000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Sus palabras me consuelan;",
+        "cual él nadie puede hablar."
+      ],
+      "text": "Sus palabras me consuelan;\ncual él nadie puede hablar.",
+      "rawTimestamp": "01:03:00",
+      "startMs": 63000,
+      "endMs": 71000,
+      "durationMs": 8000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Me guiará mi Salvador;",
+        "hoy en él yo confiaré.",
+        "Con amor donde él me lleve",
+        "sus pisadas seguiré."
+      ],
+      "text": "Me guiará mi Salvador;\nhoy en él yo confiaré.\nCon amor donde él me lleve\nsus pisadas seguiré.",
+      "rawTimestamp": "01:11:00",
+      "startMs": 71000,
+      "endMs": 91000,
+      "durationMs": 20000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Siempre el Salvador",
+        "conmigo!",
+        "Ilumíneme su faz"
+      ],
+      "text": "Siempre el Salvador\nconmigo!\nIlumíneme su faz",
+      "rawTimestamp": "01:31:00",
+      "startMs": 91000,
+      "endMs": 99000,
+      "durationMs": 8000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "en la calma, en la tormenta,",
+        "en la lucha y en la paz."
+      ],
+      "text": "en la calma, en la tormenta,\nen la lucha y en la paz.",
+      "rawTimestamp": "01:39:00",
+      "startMs": 99000,
+      "endMs": 107000,
+      "durationMs": 8000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Me guiará mi Salvador;",
+        "hoy en él yo confiaré.",
+        "Con amor donde él me lleve",
+        "sus pisadas seguiré."
+      ],
+      "text": "Me guiará mi Salvador;\nhoy en él yo confiaré.\nCon amor donde él me lleve\nsus pisadas seguiré.",
+      "rawTimestamp": "01:47:00",
+      "startMs": 107000,
+      "endMs": 127000,
+      "durationMs": 20000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 9",
+      "lines": [
+        "Siempre el Salvador",
+        "conmigo!",
+        "Sus consejos me guiarán",
+        "hasta que esté en la orilla",
+        "anhelada del Jordán."
+      ],
+      "text": "Siempre el Salvador\nconmigo!\nSus consejos me guiarán\nhasta que esté en la orilla\nanhelada del Jordán.",
+      "rawTimestamp": "02:07:00",
+      "startMs": 127000,
+      "endMs": 143000,
+      "durationMs": 16000
+    },
+    {
+      "index": 12,
+      "kind": "stanza",
+      "label": "Estrofa 10",
+      "lines": [
+        "Me guiará mi Salvador;",
+        "hoy en él yo confiaré.",
+        "Con amor donde él me lleve",
+        "sus pisadas seguiré."
+      ],
+      "text": "Me guiará mi Salvador;\nhoy en él yo confiaré.\nCon amor donde él me lleve\nsus pisadas seguiré.",
+      "rawTimestamp": "02:23:00",
+      "startMs": 143000,
+      "endMs": 169221,
+      "durationMs": 26221
+    }
+  ]
+}

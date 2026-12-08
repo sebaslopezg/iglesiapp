@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 390,
+  "paddedNumber": "390",
+  "title": "Soy yo, Señor",
+  "bibleReference": "Lucas 18:1",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "390 - Soy yo, Senor.mp3",
+      "durationMs": 57208
+    },
+    "instrumental": {
+      "file": "390 - Soy yo, Senor.mp3",
+      "durationMs": 56895
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Soy yo, Señor"
+      ],
+      "text": "Soy yo, Señor",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Soy yo, soy yo, soy yo, Seño",
+        "el que necesita orar.",
+        "Soy yo, soy yo, soy yo, Señor,",
+        "el que necesita orar."
+      ],
+      "text": "Soy yo, soy yo, soy yo, Seño\nel que necesita orar.\nSoy yo, soy yo, soy yo, Señor,\nel que necesita orar.",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 30000,
+      "durationMs": 21000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "No es mi madre, ni mi padre",
+        "sino yo, Señor,",
+        "el que necesita orar."
+      ],
+      "text": "No es mi madre, ni mi padre\nsino yo, Señor,\nel que necesita orar.",
+      "rawTimestamp": "00:30:00",
+      "startMs": 30000,
+      "endMs": 40000,
+      "durationMs": 10000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "No es mi hermano, ni mi",
+        "hermana,",
+        "sino yo, Señor",
+        "el que necesita orar."
+      ],
+      "text": "No es mi hermano, ni mi\nhermana,\nsino yo, Señor\nel que necesita orar.",
+      "rawTimestamp": "00:40:00",
+      "startMs": 40000,
+      "endMs": 57208,
+      "durationMs": 17208
+    }
+  ]
+}

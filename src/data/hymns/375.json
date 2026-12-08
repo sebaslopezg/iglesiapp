@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 375,
+  "paddedNumber": "375",
+  "title": "Sed puros y santos",
+  "bibleReference": "1 Pedro 1:14, 15",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "375 - Sed puros y santos.mp3",
+      "durationMs": 133276
+    },
+    "instrumental": {
+      "file": "375 - Sed puros y santos.mp3",
+      "durationMs": 132859
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Sed puros y santos"
+      ],
+      "text": "Sed puros y santos",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Sed puros y santos,",
+        "mirad al Señor,",
+        "permaneced fieles,",
+        "orad sin cesar;"
+      ],
+      "text": "Sed puros y santos,\nmirad al Señor,\npermaneced fieles,\norad sin cesar;",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 28000,
+      "durationMs": 20000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "y que la Palabra del buen",
+        "Salvador",
+        "os lleve en la vida a",
+        "servir y amar."
+      ],
+      "text": "y que la Palabra del buen\nSalvador\nos lleve en la vida a\nservir y amar.",
+      "rawTimestamp": "00:28:00",
+      "startMs": 28000,
+      "endMs": 47000,
+      "durationMs": 19000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Sed puros y santos, Dios",
+        "nos juzgará;",
+        "orad en secreto: respuesta",
+        "vendrá."
+      ],
+      "text": "Sed puros y santos, Dios\nnos juzgará;\norad en secreto: respuesta\nvendrá.",
+      "rawTimestamp": "00:47:00",
+      "startMs": 47000,
+      "endMs": 68000,
+      "durationMs": 21000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Su Espíritu Santo",
+        "revela a Jesús,",
+        "y su semejanza en",
+        "nos él pondrá."
+      ],
+      "text": "Su Espíritu Santo\nrevela a Jesús,\ny su semejanza en\nnos él pondrá.",
+      "rawTimestamp": "01:08:00",
+      "startMs": 68000,
+      "endMs": 87000,
+      "durationMs": 19000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Sed puros y santos, Cristo",
+        "nos guiará;",
+        "seguid su camino, en él",
+        "confiad;"
+      ],
+      "text": "Sed puros y santos, Cristo\nnos guiará;\nseguid su camino, en él\nconfiad;",
+      "rawTimestamp": "01:27:00",
+      "startMs": 87000,
+      "endMs": 107000,
+      "durationMs": 20000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "en paz o en zozobra,",
+        "la calma dará",
+        "quien nos ha salvado",
+        "de nuestra maldad."
+      ],
+      "text": "en paz o en zozobra,\nla calma dará\nquien nos ha salvado\nde nuestra maldad.",
+      "rawTimestamp": "01:47:00",
+      "startMs": 107000,
+      "endMs": 133276,
+      "durationMs": 26276
+    }
+  ]
+}

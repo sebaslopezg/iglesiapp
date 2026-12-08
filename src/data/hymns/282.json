@@ -1,0 +1,152 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 282,
+  "paddedNumber": "282",
+  "title": "¡Brilla, Jesús!",
+  "bibleReference": "Juan 8:12",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "282 - Brilla, Jesus.mp3",
+      "durationMs": 160757
+    },
+    "instrumental": {
+      "file": "282 - Brilla, Jesus.mp3",
+      "durationMs": 161176
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¡Brilla, Jesús!"
+      ],
+      "text": "¡Brilla, Jesús!",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Cristo, tu gran amor me inspira;",
+        "Cristo, tu gran amor me anima;",
+        "pues tu luz ilumina la oscuridad,"
+      ],
+      "text": "Cristo, tu gran amor me inspira;\nCristo, tu gran amor me anima;\npues tu luz ilumina la oscuridad,",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 25000,
+      "durationMs": 16000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "tu verdad me conduce a la",
+        "libertad.",
+        "Brilla en mí, brilla en mí."
+      ],
+      "text": "tu verdad me conduce a la\nlibertad.\nBrilla en mí, brilla en mí.",
+      "rawTimestamp": "00:25:00",
+      "startMs": 25000,
+      "endMs": 39000,
+      "durationMs": 14000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "i Brilla, Jesús!",
+        "Danos hoy la luz que da tu gloria,",
+        "pues tu calor trae paz y amor."
+      ],
+      "text": "i Brilla, Jesús!\nDanos hoy la luz que da tu gloria,\npues tu calor trae paz y amor.",
+      "rawTimestamp": "00:39:00",
+      "startMs": 39000,
+      "endMs": 60000,
+      "durationMs": 21000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Ven como el Sol",
+        "de justicia y misericordia.",
+        "iBrilla, Jesús! Danos hoy tu luz."
+      ],
+      "text": "Ven como el Sol\nde justicia y misericordia.\niBrilla, Jesús! Danos hoy tu luz.",
+      "rawTimestamp": "01:00:00",
+      "startMs": 60000,
+      "endMs": 81000,
+      "durationMs": 21000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Cristo, vengo a tu presencia,",
+        "atraído por tu pureza.",
+        "Examina mi vida y pruébame;"
+      ],
+      "text": "Cristo, vengo a tu presencia,\natraído por tu pureza.\nExamina mi vida y pruébame;",
+      "rawTimestamp": "01:21:00",
+      "startMs": 81000,
+      "endMs": 98000,
+      "durationMs": 17000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "limpia toda maldad con tu sangre.",
+        "Brilla en mí, brilla en mí."
+      ],
+      "text": "limpia toda maldad con tu sangre.\nBrilla en mí, brilla en mí.",
+      "rawTimestamp": "01:38:00",
+      "startMs": 98000,
+      "endMs": 112000,
+      "durationMs": 14000
+    },
+    {
+      "index": 8,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "i Brilla, Jesús!",
+        "Danos hoy la luz que da tu gloria,",
+        "pues tu calor trae paz y amor."
+      ],
+      "text": "i Brilla, Jesús!\nDanos hoy la luz que da tu gloria,\npues tu calor trae paz y amor.",
+      "rawTimestamp": "01:52:00",
+      "startMs": 112000,
+      "endMs": 132000,
+      "durationMs": 20000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Ven como el Sol",
+        "de justicia y misericordia.",
+        "iBrilla, Jesús! Danos hoy tu luz."
+      ],
+      "text": "Ven como el Sol\nde justicia y misericordia.\niBrilla, Jesús! Danos hoy tu luz.",
+      "rawTimestamp": "02:12:00",
+      "startMs": 132000,
+      "endMs": 160757,
+      "durationMs": 28757
+    }
+  ]
+}

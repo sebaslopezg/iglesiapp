@@ -1,0 +1,92 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 531,
+  "paddedNumber": "531",
+  "title": "La familia de Dios",
+  "bibleReference": "Efesios 2:19",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "531 - La familia de Dios.mp3",
+      "durationMs": 88764
+    },
+    "instrumental": {
+      "file": "531 - La familia de Dios.mp3",
+      "durationMs": 68754
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "La familia de Dios"
+      ],
+      "text": "La familia de Dios",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "iQué feliz! iQué feliz! La familia de",
+        "Dios.",
+        "Todos somos hermanos en el Señor."
+      ],
+      "text": "iQué feliz! iQué feliz! La familia de\nDios.\nTodos somos hermanos en el Señor.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 27000,
+      "durationMs": 19000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Grandes y chicos, no importa el color,",
+        "somos una familia, familia de Dios."
+      ],
+      "text": "Grandes y chicos, no importa el color,\nsomos una familia, familia de Dios.",
+      "rawTimestamp": "00:27:00",
+      "startMs": 27000,
+      "endMs": 45000,
+      "durationMs": 18000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "iSoy feliz porque estoy en la iglesia",
+        "de Dios!",
+        "Me limpió con su sangre mi",
+        "Salvador."
+      ],
+      "text": "iSoy feliz porque estoy en la iglesia\nde Dios!\nMe limpió con su sangre mi\nSalvador.",
+      "rawTimestamp": "00:45:00",
+      "startMs": 45000,
+      "endMs": 65000,
+      "durationMs": 20000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Cristo nos guía al hogar celestial;",
+        "somos una familia, familia de Dios."
+      ],
+      "text": "Cristo nos guía al hogar celestial;\nsomos una familia, familia de Dios.",
+      "rawTimestamp": "01:05:00",
+      "startMs": 65000,
+      "endMs": 88764,
+      "durationMs": 23764
+    }
+  ]
+}

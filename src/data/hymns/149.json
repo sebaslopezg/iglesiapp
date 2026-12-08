@@ -1,0 +1,162 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 149,
+  "paddedNumber": "149",
+  "title": "Junto a la cruz do Jesús murió",
+  "bibleReference": "Salmo 29:2",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "149 - Junto a la cruz do Jesus murio.mp3",
+      "durationMs": 188055
+    },
+    "instrumental": {
+      "file": "149 - Junto a la cruz do Jesus murio.mp3",
+      "durationMs": 188108
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Junto a la cruz do Jesús murió"
+      ],
+      "text": "Junto a la cruz do Jesús murió",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 18000,
+      "durationMs": 18000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Junto a la cruz do Jesús murió,",
+        "do por su gracia clamaba yo,",
+        "mis manchas su sangre allí",
+        "quitó:",
+        "ja su nombre gloria!"
+      ],
+      "text": "Junto a la cruz do Jesús murió,\ndo por su gracia clamaba yo,\nmis manchas su sangre allí\nquitó:\nja su nombre gloria!",
+      "rawTimestamp": "00:18:00",
+      "startMs": 18000,
+      "endMs": 39000,
+      "durationMs": 21000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iA su nombre gloria!",
+        "iA su nombre gloria!",
+        "Cristo Jesús es mi Salvador:",
+        "ja su nombre gloria!"
+      ],
+      "text": "iA su nombre gloria!\niA su nombre gloria!\nCristo Jesús es mi Salvador:\nja su nombre gloria!",
+      "rawTimestamp": "00:39:00",
+      "startMs": 39000,
+      "endMs": 60000,
+      "durationMs": 21000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 12",
+      "lines": [
+        "Cuando porfe en la cruz lo vi,",
+        "de mis pecados salvado fui,",
+        "hoy él me guarda y mora en mí;",
+        "ja su nombre gloria!"
+      ],
+      "text": "Cuando porfe en la cruz lo vi,\nde mis pecados salvado fui,\nhoy él me guarda y mora en mí;\nja su nombre gloria!",
+      "rawTimestamp": "01:00:00",
+      "startMs": 60000,
+      "endMs": 81000,
+      "durationMs": 21000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iA su nombre gloria!",
+        "iA su nombre gloria!",
+        "Cristo Jesús es mi Salvador:",
+        "ja su nombre gloria!"
+      ],
+      "text": "iA su nombre gloria!\niA su nombre gloria!\nCristo Jesús es mi Salvador:\nja su nombre gloria!",
+      "rawTimestamp": "01:21:00",
+      "startMs": 81000,
+      "endMs": 101000,
+      "durationMs": 20000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "i Fuente preciosa de salvación!",
+        "Gozo en ti halla mi corazón;",
+        "en ti, Jesús salva y da perdón:",
+        "ja su nombre gloria!"
+      ],
+      "text": "i Fuente preciosa de salvación!\nGozo en ti halla mi corazón;\nen ti, Jesús salva y da perdón:\nja su nombre gloria!",
+      "rawTimestamp": "01:41:00",
+      "startMs": 101000,
+      "endMs": 122000,
+      "durationMs": 21000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iA su nombre gloria!",
+        "iA su nombre gloria!",
+        "Cristo Jesús es mi Salvador:",
+        "ja su nombre gloria!"
+      ],
+      "text": "iA su nombre gloria!\niA su nombre gloria!\nCristo Jesús es mi Salvador:\nja su nombre gloria!",
+      "rawTimestamp": "02:02:00",
+      "startMs": 122000,
+      "endMs": 142000,
+      "durationMs": 20000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "iVen a esta fuente, oh pecador!",
+        "Ponte a los pies de tu Salvador;",
+        "te colmará de su santo amor:",
+        "ja su nombre gloria!"
+      ],
+      "text": "iVen a esta fuente, oh pecador!\nPonte a los pies de tu Salvador;\nte colmará de su santo amor:\nja su nombre gloria!",
+      "rawTimestamp": "02:22:00",
+      "startMs": 142000,
+      "endMs": 163000,
+      "durationMs": 21000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iA su nombre gloria!",
+        "iA su nombre gloria!",
+        "Cristo Jesús es mi Salvador:",
+        "ja su nombre gloria!"
+      ],
+      "text": "iA su nombre gloria!\niA su nombre gloria!\nCristo Jesús es mi Salvador:\nja su nombre gloria!",
+      "rawTimestamp": "02:43:00",
+      "startMs": 163000,
+      "endMs": 188055,
+      "durationMs": 25055
+    }
+  ]
+}

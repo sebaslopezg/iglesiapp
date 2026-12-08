@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 21,
+  "paddedNumber": "021",
+  "title": "Gloria sea al Padre",
+  "bibleReference": "Apocalipsis 4:8",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "021 - Gloria sea al Padre.mp3",
+      "durationMs": 54178
+    },
+    "instrumental": {
+      "file": "021 - Gloria sea al Padre.mp3",
+      "durationMs": 54021
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Gloria sea al Padre"
+      ],
+      "text": "Gloria sea al Padre",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Gloria sea alpadre",
+        "yalsanto Espiritu"
+      ],
+      "text": "Gloria sea alpadre\nyalsanto Espiritu",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 25000,
+      "durationMs": 16000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Como eran al principio,",
+        "son hoy y serán por siempre.",
+        "iGloria sin fin! Amén, amén."
+      ],
+      "text": "Como eran al principio,\nson hoy y serán por siempre.\niGloria sin fin! Amén, amén.",
+      "rawTimestamp": "00:25:00",
+      "startMs": 25000,
+      "endMs": 54178,
+      "durationMs": 29178
+    }
+  ]
+}

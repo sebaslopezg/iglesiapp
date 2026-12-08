@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 592,
+  "paddedNumber": "592",
+  "title": "Si Dios está, ¡feliz hogar!",
+  "bibleReference": "Efesios 5:25",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "592 - Si Dios esta, feliz hogar.mp3",
+      "durationMs": 117054
+    },
+    "instrumental": {
+      "file": "592 - Si Dios esta, feliz hogar.mp3",
+      "durationMs": 116846
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Si Dios está, ¡feliz hogar!"
+      ],
+      "text": "Si Dios está, ¡feliz hogar!",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 14000,
+      "durationMs": 14000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Si Dios está, ifeliz hogar!",
+        "Su gran amor nos da.",
+        "Un solo anhelo allí habrá:",
+        "la dicha celestial."
+      ],
+      "text": "Si Dios está, ifeliz hogar!\nSu gran amor nos da.\nUn solo anhelo allí habrá:\nla dicha celestial.",
+      "rawTimestamp": "00:14:00",
+      "startMs": 14000,
+      "endMs": 46000,
+      "durationMs": 32000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Si Cristo está, ifeliz hogar!",
+        "Los niños cantarán",
+        "y los adultos hablarán",
+        "del Nombre sin igual."
+      ],
+      "text": "Si Cristo está, ifeliz hogar!\nLos niños cantarán\ny los adultos hablarán\ndel Nombre sin igual.",
+      "rawTimestamp": "00:46:00",
+      "startMs": 46000,
+      "endMs": 79000,
+      "durationMs": 33000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Pido, Señor, tu bendición",
+        "sobre mi humilde hogar,",
+        "para que reine tu amor",
+        "hasta la eternidad."
+      ],
+      "text": "Pido, Señor, tu bendición\nsobre mi humilde hogar,\npara que reine tu amor\nhasta la eternidad.",
+      "rawTimestamp": "01:19:00",
+      "startMs": 79000,
+      "endMs": 117054,
+      "durationMs": 38054
+    }
+  ]
+}

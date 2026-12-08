@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 236,
+  "paddedNumber": "236",
+  "title": "A Jesús entrega todo",
+  "bibleReference": "Mateo 22:28",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "236 - A Jesus entrega todo.mp3",
+      "durationMs": 149133
+    },
+    "instrumental": {
+      "file": "236 - A Jesus entrega todo.mp3",
+      "durationMs": 148715
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "A Jesús entrega todo"
+      ],
+      "text": "A Jesús entrega todo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 14000,
+      "durationMs": 14000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Has corrido tras un arco iris,",
+        "y ahora muy cansado estás.",
+        "Toma todos esos sueños rotos,",
+        "y a los pies de Cristo ponlos ya."
+      ],
+      "text": "Has corrido tras un arco iris,\ny ahora muy cansado estás.\nToma todos esos sueños rotos,\ny a los pies de Cristo ponlos ya.",
+      "rawTimestamp": "00:14:00",
+      "startMs": 14000,
+      "endMs": 46000,
+      "durationMs": 32000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "A Jesús, a Jesús, a Jesús entrega todo:",
+        "sueños rotos y heridas del corazón.",
+        "A Jesús, a Jesús, a Jesús entrega todo;",
+        "y la tristeza en gozo cambiará."
+      ],
+      "text": "A Jesús, a Jesús, a Jesús entrega todo:\nsueños rotos y heridas del corazón.\nA Jesús, a Jesús, a Jesús entrega todo;\ny la tristeza en gozo cambiará.",
+      "rawTimestamp": "00:46:00",
+      "startMs": 46000,
+      "endMs": 79000,
+      "durationMs": 33000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Él no prometió sol todos los días;",
+        "sé que a veces viene la tormenta.",
+        "Pero nos ofrece un corazón nuevo,",
+        "que cante aun en medio del dolor."
+      ],
+      "text": "Él no prometió sol todos los días;\nsé que a veces viene la tormenta.\nPero nos ofrece un corazón nuevo,\nque cante aun en medio del dolor.",
+      "rawTimestamp": "01:19:00",
+      "startMs": 79000,
+      "endMs": 110000,
+      "durationMs": 31000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "A Jesús, a Jesús, a Jesús entrega todo:",
+        "sueños rotos y heridas del corazón.",
+        "A Jesús, a Jesús, a Jesús entrega todo;",
+        "y la tristeza en gozo cambiará."
+      ],
+      "text": "A Jesús, a Jesús, a Jesús entrega todo:\nsueños rotos y heridas del corazón.\nA Jesús, a Jesús, a Jesús entrega todo;\ny la tristeza en gozo cambiará.",
+      "rawTimestamp": "01:50:00",
+      "startMs": 110000,
+      "endMs": 149133,
+      "durationMs": 39133
+    }
+  ]
+}

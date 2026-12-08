@@ -1,0 +1,133 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 87,
+  "paddedNumber": "087",
+  "title": "Venid, fieles todos",
+  "bibleReference": "Mateo 2:11",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "087 - Venid, fieles todos.mp3",
+      "durationMs": 172199
+    },
+    "instrumental": {
+      "file": "087 - Venid, fieles todos.mp3",
+      "durationMs": 172356
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Venid, fieles todos"
+      ],
+      "text": "Venid, fieles todos",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 19000,
+      "durationMs": 19000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Venid, fieles todos, a Belén",
+        "marchemos,",
+        "de gozo triunfantes, henchidos",
+        "de amor,",
+        "y al Rey de los cielos contemplar",
+        "podremos."
+      ],
+      "text": "Venid, fieles todos, a Belén\nmarchemos,\nde gozo triunfantes, henchidos\nde amor,\ny al Rey de los cielos contemplar\npodremos.",
+      "rawTimestamp": "00:19:00",
+      "startMs": 19000,
+      "endMs": 49000,
+      "durationMs": 30000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Venid, adoremos; venid,",
+        "adoremos;",
+        "venid, adoremos a Cristo, el",
+        "Señor."
+      ],
+      "text": "Venid, adoremos; venid,\nadoremos;\nvenid, adoremos a Cristo, el\nSeñor.",
+      "rawTimestamp": "00:49:00",
+      "startMs": 49000,
+      "endMs": 69000,
+      "durationMs": 20000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "En pobre pesebre yace reclinado,",
+        "al hombre ofreciendo eternal",
+        "salvación,",
+        "el santo Mesías, Verbo",
+        "humanado."
+      ],
+      "text": "En pobre pesebre yace reclinado,\nal hombre ofreciendo eternal\nsalvación,\nel santo Mesías, Verbo\nhumanado.",
+      "rawTimestamp": "01:09:00",
+      "startMs": 69000,
+      "endMs": 98000,
+      "durationMs": 29000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Venid, adoremos; venid,",
+        "adoremos;",
+        "venid, adoremos a Cristo, el",
+        "Señor."
+      ],
+      "text": "Venid, adoremos; venid,\nadoremos;\nvenid, adoremos a Cristo, el\nSeñor.",
+      "rawTimestamp": "01:38:00",
+      "startMs": 98000,
+      "endMs": 118000,
+      "durationMs": 20000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Cantad jubilosas, célicas criaturas,",
+        "resuenen los cielos con vuestra",
+        "canción:",
+        "iAl Dios bondadoso, gloria en las",
+        "alturas!"
+      ],
+      "text": "Cantad jubilosas, célicas criaturas,\nresuenen los cielos con vuestra\ncanción:\niAl Dios bondadoso, gloria en las\nalturas!",
+      "rawTimestamp": "01:58:00",
+      "startMs": 118000,
+      "endMs": 147000,
+      "durationMs": 29000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Venid, adoremos; venid,",
+        "adoremos;",
+        "venid, adoremos a Cristo, el",
+        "Señor."
+      ],
+      "text": "Venid, adoremos; venid,\nadoremos;\nvenid, adoremos a Cristo, el\nSeñor.",
+      "rawTimestamp": "02:27:00",
+      "startMs": 147000,
+      "endMs": 172199,
+      "durationMs": 25199
+    }
+  ]
+}

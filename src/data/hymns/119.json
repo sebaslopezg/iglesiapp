@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 119,
+  "paddedNumber": "119",
+  "title": "De su trono, mi Jesús",
+  "bibleReference": "Efesios 5:2",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "119 - De su trono, mi Jesus.mp3",
+      "durationMs": 120920
+    },
+    "instrumental": {
+      "file": "119 - De su trono, mi Jesus.mp3",
+      "durationMs": 120242
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "De su trono, mi Jesús"
+      ],
+      "text": "De su trono, mi Jesús",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "De su trono, mi Jesús,",
+        "a morir aquí bajó,",
+        "y clavado en la cruz,",
+        "mis pecados él pagó."
+      ],
+      "text": "De su trono, mi Jesús,\na morir aquí bajó,\ny clavado en la cruz,\nmis pecados él pagó.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 26000,
+      "durationMs": 18000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Sí, Cristo me ama;",
+        "sí, Cristo me ama;",
+        "sí, Cristo me ama,",
+        "la Biblia dice así."
+      ],
+      "text": "Sí, Cristo me ama;\nsí, Cristo me ama;\nsí, Cristo me ama,\nla Biblia dice así.",
+      "rawTimestamp": "00:26:00",
+      "startMs": 26000,
+      "endMs": 44000,
+      "durationMs": 18000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Bien me quiere el Salvador",
+        "que sufrió por mi maldad.",
+        "iTe bendigo, mi Señor,",
+        "reconozco tu bondad!"
+      ],
+      "text": "Bien me quiere el Salvador\nque sufrió por mi maldad.\niTe bendigo, mi Señor,\nreconozco tu bondad!",
+      "rawTimestamp": "00:44:00",
+      "startMs": 44000,
+      "endMs": 62000,
+      "durationMs": 18000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Sí, Cristo me ama;",
+        "sí, Cristo me ama;",
+        "sí, Cristo me ama,",
+        "la Biblia dice así."
+      ],
+      "text": "Sí, Cristo me ama;\nsí, Cristo me ama;\nsí, Cristo me ama,\nla Biblia dice así.",
+      "rawTimestamp": "01:02:00",
+      "startMs": 62000,
+      "endMs": 80000,
+      "durationMs": 18000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Guarda fiel mi corazón",
+        "tú, que velas sobre mí;",
+        "y con toda devoción",
+        "haz que viva yo porti-"
+      ],
+      "text": "Guarda fiel mi corazón\ntú, que velas sobre mí;\ny con toda devoción\nhaz que viva yo porti-",
+      "rawTimestamp": "01:20:00",
+      "startMs": 80000,
+      "endMs": 97000,
+      "durationMs": 17000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Sí, Cristo me ama;",
+        "sí, Cristo me ama;",
+        "sí, Cristo me ama,",
+        "la Biblia dice así."
+      ],
+      "text": "Sí, Cristo me ama;\nsí, Cristo me ama;\nsí, Cristo me ama,\nla Biblia dice así.",
+      "rawTimestamp": "01:37:00",
+      "startMs": 97000,
+      "endMs": 120920,
+      "durationMs": 23920
+    }
+  ]
+}

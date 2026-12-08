@@ -1,0 +1,132 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 520,
+  "paddedNumber": "520",
+  "title": "¡Adelante! manda el Señor",
+  "bibleReference": "Josué 1:9",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "520 - Adelante manda el Senor.mp3",
+      "durationMs": 128731
+    },
+    "instrumental": {
+      "file": "520 - Adelante manda el Senor.mp3",
+      "durationMs": 128784
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¡Adelante! manda el Señor"
+      ],
+      "text": "¡Adelante! manda el Señor",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 16000,
+      "durationMs": 16000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 11",
+      "lines": [
+        "Cristo, nuestro Jefe, nos lleva a la lid;",
+        "nunca perderemos si él nos dice: Id.",
+        "Aun su justa causase suele ignorar;",
+        "mas yo fiel lo he de seguir."
+      ],
+      "text": "Cristo, nuestro Jefe, nos lleva a la lid;\nnunca perderemos si él nos dice: Id.\nAun su justa causase suele ignorar;\nmas yo fiel lo he de seguir.",
+      "rawTimestamp": "00:16:00",
+      "startMs": 16000,
+      "endMs": 33000,
+      "durationMs": 17000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 12",
+      "lines": [
+        "iAdelante! Manda el Señor.",
+        "iAdelante! Vamos sin temor.",
+        "iAdelante! Canta ya la grey;",
+        "la victoria es cierta con el Rey."
+      ],
+      "text": "iAdelante! Manda el Señor.\niAdelante! Vamos sin temor.\niAdelante! Canta ya la grey;\nla victoria es cierta con el Rey.",
+      "rawTimestamp": "00:33:00",
+      "startMs": 33000,
+      "endMs": 52000,
+      "durationMs": 19000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "Nuestro estandarte luce por doquier;",
+        "con poder y gloria siempre se ha de",
+        "ver.",
+        "Cristo nuestro Jefe al mundo ya",
+        "venció",
+        "y yo fiel lo he de seguir."
+      ],
+      "text": "Nuestro estandarte luce por doquier;\ncon poder y gloria siempre se ha de\nver.\nCristo nuestro Jefe al mundo ya\nvenció\ny yo fiel lo he de seguir.",
+      "rawTimestamp": "00:52:00",
+      "startMs": 52000,
+      "endMs": 69000,
+      "durationMs": 17000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "iAdelante! Manda el Señor.",
+        "iAdelante! Vamos sin temor.",
+        "iAdelante! Canta ya la grey;",
+        "la victoria es cierta con el Rey."
+      ],
+      "text": "iAdelante! Manda el Señor.\niAdelante! Vamos sin temor.\niAdelante! Canta ya la grey;\nla victoria es cierta con el Rey.",
+      "rawTimestamp": "01:09:00",
+      "startMs": 69000,
+      "endMs": 87000,
+      "durationMs": 18000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "La furiosa lucha larga no será,",
+        "y a los vencedores nos congregará,",
+        "donde entonaremos cántico",
+        "triunfal;",
+        "fieles lo hemos de seguir."
+      ],
+      "text": "La furiosa lucha larga no será,\ny a los vencedores nos congregará,\ndonde entonaremos cántico\ntriunfal;\nfieles lo hemos de seguir.",
+      "rawTimestamp": "01:27:00",
+      "startMs": 87000,
+      "endMs": 104000,
+      "durationMs": 17000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "iAdelante! Manda el Señor.",
+        "iAdelante! Vamos sin temor.",
+        "iAdelante! Canta ya la grey;",
+        "la victoria es cierta con el Rey."
+      ],
+      "text": "iAdelante! Manda el Señor.\niAdelante! Vamos sin temor.\niAdelante! Canta ya la grey;\nla victoria es cierta con el Rey.",
+      "rawTimestamp": "01:44:00",
+      "startMs": 104000,
+      "endMs": 128731,
+      "durationMs": 24731
+    }
+  ]
+}

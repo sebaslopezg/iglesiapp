@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 328,
+  "paddedNumber": "328",
+  "title": "¿Nos veremos junto al río?",
+  "bibleReference": "Apocalipsis 22:1",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "328 - Nos veremos junto al rio.mp3",
+      "durationMs": 210625
+    },
+    "instrumental": {
+      "file": "328 - Nos veremos junto al rio.mp3",
+      "durationMs": 210260
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¿Nos veremos junto al río?"
+      ],
+      "text": "¿Nos veremos junto al río?",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 24000,
+      "durationMs": 24000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "¿Nos veremos junto al río",
+        "cuyas aguas cristalinas",
+        "fluyen puras, argentinas,",
+        "desde el trono de nuestro Dios?"
+      ],
+      "text": "¿Nos veremos junto al río\ncuyas aguas cristalinas\nfluyen puras, argentinas,\ndesde el trono de nuestro Dios?",
+      "rawTimestamp": "00:24:00",
+      "startMs": 24000,
+      "endMs": 44000,
+      "durationMs": 20000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "iOh! sí, nos congregaremos",
+        "en la ribera hermosa del río",
+        "cuyas aguas vivas dimanan",
+        "del trono de nuestro Dios."
+      ],
+      "text": "iOh! sí, nos congregaremos\nen la ribera hermosa del río\ncuyas aguas vivas dimanan\ndel trono de nuestro Dios.",
+      "rawTimestamp": "00:44:00",
+      "startMs": 44000,
+      "endMs": 67000,
+      "durationMs": 23000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "En las márgenes del río",
+        "do los serafines van,",
+        "donde hay bellos querubines,",
+        "da la dicha eterna Dios."
+      ],
+      "text": "En las márgenes del río\ndo los serafines van,\ndonde hay bellos querubines,\nda la dicha eterna Dios.",
+      "rawTimestamp": "01:07:00",
+      "startMs": 67000,
+      "endMs": 87000,
+      "durationMs": 20000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "iOh! sí, nos congregaremos",
+        "en la ribera hermosa del río",
+        "cuyas aguas vivas dimanan",
+        "del trono de nuestro Dios."
+      ],
+      "text": "iOh! sí, nos congregaremos\nen la ribera hermosa del río\ncuyas aguas vivas dimanan\ndel trono de nuestro Dios.",
+      "rawTimestamp": "01:27:00",
+      "startMs": 87000,
+      "endMs": 109000,
+      "durationMs": 22000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Antes de llegar al río,",
+        "nuestras cargas al dejar,",
+        "libres todos quedaremos",
+        "por la gracia del Señor."
+      ],
+      "text": "Antes de llegar al río,\nnuestras cargas al dejar,\nlibres todos quedaremos\npor la gracia del Señor.",
+      "rawTimestamp": "01:49:00",
+      "startMs": 109000,
+      "endMs": 129000,
+      "durationMs": 20000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "iOh! sí, nos congregaremos",
+        "en la ribera hermosa del río",
+        "cuyas aguas vivas dimanan",
+        "del trono de nuestro Dios."
+      ],
+      "text": "iOh! sí, nos congregaremos\nen la ribera hermosa del río\ncuyas aguas vivas dimanan\ndel trono de nuestro Dios.",
+      "rawTimestamp": "02:09:00",
+      "startMs": 129000,
+      "endMs": 152000,
+      "durationMs": 23000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Pronto al río llegaremos,",
+        "nuestra peregrinación",
+        "terminando en los acentos",
+        "de la célica canción."
+      ],
+      "text": "Pronto al río llegaremos,\nnuestra peregrinación\nterminando en los acentos\nde la célica canción.",
+      "rawTimestamp": "02:32:00",
+      "startMs": 152000,
+      "endMs": 172000,
+      "durationMs": 20000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "iOh! sí, nos congregaremos",
+        "en la ribera hermosa del río",
+        "cuyas aguas vivas dimanan",
+        "del trono de nuestro Dios."
+      ],
+      "text": "iOh! sí, nos congregaremos\nen la ribera hermosa del río\ncuyas aguas vivas dimanan\ndel trono de nuestro Dios.",
+      "rawTimestamp": "02:52:00",
+      "startMs": 172000,
+      "endMs": 210625,
+      "durationMs": 38625
+    }
+  ]
+}

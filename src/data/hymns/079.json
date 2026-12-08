@@ -1,0 +1,135 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 79,
+  "paddedNumber": "079",
+  "title": "Se oye un canto en alta esfera",
+  "bibleReference": "Lucas 2:13, 14",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "079 - Se oye un canto en alta esfera.mp3",
+      "durationMs": 160078
+    },
+    "instrumental": {
+      "file": "079 - Se oye un canto en alta esfera.mp3",
+      "durationMs": 160026
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Se oye un canto en alta esfera"
+      ],
+      "text": "Se oye un canto en alta esfera",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 18000,
+      "durationMs": 18000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Se oye un canto en alta esfera.",
+        "\"En los cielos gloria a Dios;",
+        "al mortal paz en la tierra\",",
+        "canta la celeste voz."
+      ],
+      "text": "Se oye un canto en alta esfera.\n\"En los cielos gloria a Dios;\nal mortal paz en la tierra\",\ncanta la celeste voz.",
+      "rawTimestamp": "00:18:00",
+      "startMs": 18000,
+      "endMs": 36000,
+      "durationMs": 18000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Con los cielos alabemos",
+        "al eterno Rey, cantemos",
+        "a Jesús, a nuestro Bien,",
+        "con el coro de Belén.",
+        "Canta la celeste voz:",
+        "\" iEn los cielos gloria a Dios!\""
+      ],
+      "text": "Con los cielos alabemos\nal eterno Rey, cantemos\na Jesús, a nuestro Bien,\ncon el coro de Belén.\nCanta la celeste voz:\n\" iEn los cielos gloria a Dios!\"",
+      "rawTimestamp": "00:36:00",
+      "startMs": 36000,
+      "endMs": 64000,
+      "durationMs": 28000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "El Señor de los señores,",
+        "el Ungido celestial,",
+        "a salvar los pecadores",
+        "vino al seno virginal."
+      ],
+      "text": "El Señor de los señores,\nel Ungido celestial,\na salvar los pecadores\nvino al seno virginal.",
+      "rawTimestamp": "01:04:00",
+      "startMs": 64000,
+      "endMs": 82000,
+      "durationMs": 18000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "iGloria al Verbo encarnado,",
+        "en humanidad velado!",
+        "iGloria al Santo de Israel,",
+        "cuyo nombre es Emanuel!",
+        "Canta la celeste voz:",
+        "\" iEn los cielos gloria a Dios!\""
+      ],
+      "text": "iGloria al Verbo encarnado,\nen humanidad velado!\niGloria al Santo de Israel,\ncuyo nombre es Emanuel!\nCanta la celeste voz:\n\" iEn los cielos gloria a Dios!\"",
+      "rawTimestamp": "01:22:00",
+      "startMs": 82000,
+      "endMs": 109000,
+      "durationMs": 27000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Príncipe de paz eterna,",
+        "igloria a ti, Señor Jesús!",
+        "Pues al dar tu vida entera",
+        "tú nos traes vida y luz."
+      ],
+      "text": "Príncipe de paz eterna,\nigloria a ti, Señor Jesús!\nPues al dar tu vida entera\ntú nos traes vida y luz.",
+      "rawTimestamp": "01:49:00",
+      "startMs": 109000,
+      "endMs": 127000,
+      "durationMs": 18000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Has tu majestad dejado,",
+        "y buscarnos te has dignado;",
+        "para darnos el vivir",
+        "a la muerte quieres ir.",
+        "Canta la celeste voz:",
+        "\" iEn los cielos gloria a Dios!\""
+      ],
+      "text": "Has tu majestad dejado,\ny buscarnos te has dignado;\npara darnos el vivir\na la muerte quieres ir.\nCanta la celeste voz:\n\" iEn los cielos gloria a Dios!\"",
+      "rawTimestamp": "02:07:00",
+      "startMs": 127000,
+      "endMs": 160078,
+      "durationMs": 33078
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 106,
+  "paddedNumber": "106",
+  "title": "Tuya es la gloria",
+  "bibleReference": "Mateo 28:2",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "106 - Tuya es la gloria.mp3",
+      "durationMs": 213185
+    },
+    "instrumental": {
+      "file": "106 - Tuya es la gloria.mp3",
+      "durationMs": 213290
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Tuya es la gloria"
+      ],
+      "text": "Tuya es la gloria",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 19000,
+      "durationMs": 19000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Tuya es la gloria,",
+        "Cristo vencedor.",
+        "De la muerte invicto",
+        "eres, oh Señor.",
+        "Ángeles brillantes",
+        "vieron tu esplendor,",
+        "cuando derrotaste",
+        "muerte y dolor."
+      ],
+      "text": "Tuya es la gloria,\nCristo vencedor.\nDe la muerte invicto\neres, oh Señor.\nÁngeles brillantes\nvieron tu esplendor,\ncuando derrotaste\nmuerte y dolor.",
+      "rawTimestamp": "00:19:00",
+      "startMs": 19000,
+      "endMs": 61000,
+      "durationMs": 42000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Tuya es la gloria,",
+        "Cristo vencedor.",
+        "De la muerte invicto",
+        "eres, oh Señor."
+      ],
+      "text": "Tuya es la gloria,\nCristo vencedor.\nDe la muerte invicto\neres, oh Señor.",
+      "rawTimestamp": "01:01:00",
+      "startMs": 61000,
+      "endMs": 82000,
+      "durationMs": 21000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Resucitado,",
+        "Cristo el Salvador,",
+        "con amor invita,",
+        "quita el temor.",
+        "Cante hoy la iglesia",
+        "cántico triunfal;",
+        "Cristo ha vencido",
+        "al bastión mortal."
+      ],
+      "text": "Resucitado,\nCristo el Salvador,\ncon amor invita,\nquita el temor.\nCante hoy la iglesia\ncántico triunfal;\nCristo ha vencido\nal bastión mortal.",
+      "rawTimestamp": "01:22:00",
+      "startMs": 82000,
+      "endMs": 124000,
+      "durationMs": 42000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Tuya es la gloria,",
+        "Cristo vencedor.",
+        "De la muerte invicto",
+        "eres, oh Señor."
+      ],
+      "text": "Tuya es la gloria,\nCristo vencedor.\nDe la muerte invicto\neres, oh Señor.",
+      "rawTimestamp": "02:04:00",
+      "startMs": 124000,
+      "endMs": 145000,
+      "durationMs": 21000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "Ya no dudamos,",
+        "Príncipe inmortal:",
+        "solo tú das vida,",
+        "líbranos del mal.",
+        "Danos la victoria",
+        "portu amor sin par;",
+        "llévanos a salvo",
+        "al eterno hogar."
+      ],
+      "text": "Ya no dudamos,\nPríncipe inmortal:\nsolo tú das vida,\nlíbranos del mal.\nDanos la victoria\nportu amor sin par;\nllévanos a salvo\nal eterno hogar.",
+      "rawTimestamp": "02:25:00",
+      "startMs": 145000,
+      "endMs": 187000,
+      "durationMs": 42000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "Tuya es la gloria,",
+        "Cristo vencedor.",
+        "De la muerte invicto",
+        "eres, oh Señor."
+      ],
+      "text": "Tuya es la gloria,\nCristo vencedor.\nDe la muerte invicto\neres, oh Señor.",
+      "rawTimestamp": "03:07:00",
+      "startMs": 187000,
+      "endMs": 213185,
+      "durationMs": 26185
+    }
+  ]
+}

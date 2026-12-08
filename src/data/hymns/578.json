@@ -1,0 +1,127 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 578,
+  "paddedNumber": "578",
+  "title": "El pueblo que conoce a su Dios",
+  "bibleReference": "Daniel 11:32",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "578 - El pueblo que conoce a su Dios.mp3",
+      "durationMs": 134739
+    },
+    "instrumental": {
+      "file": "578 - El pueblo que conoce a su Dios.mp3",
+      "durationMs": 134531
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "El pueblo que conoce a su Dios"
+      ],
+      "text": "El pueblo que conoce a su Dios",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 20000,
+      "durationMs": 20000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Atardece en el mundo:",
+        "hay violencia y maldad.",
+        "Desafiantes las tinieblas",
+        "hoy ocultan la verdad."
+      ],
+      "text": "Atardece en el mundo:\nhay violencia y maldad.\nDesafiantes las tinieblas\nhoy ocultan la verdad.",
+      "rawTimestamp": "00:20:00",
+      "startMs": 20000,
+      "endMs": 42000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "\"Mas el pueblo que a su Dios",
+        "conoce,",
+        "se esforzará y hará\".",
+        "iDe pie, de pie, oh pueblo!"
+      ],
+      "text": "\"Mas el pueblo que a su Dios\nconoce,\nse esforzará y hará\".\niDe pie, de pie, oh pueblo!",
+      "rawTimestamp": "00:42:00",
+      "startMs": 42000,
+      "endMs": 58000,
+      "durationMs": 16000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "iConoces a tu Dios!",
+        "i Levántate y concluye",
+        "la obra que él te dio!"
+      ],
+      "text": "iConoces a tu Dios!\ni Levántate y concluye\nla obra que él te dio!",
+      "rawTimestamp": "00:58:00",
+      "startMs": 58000,
+      "endMs": 75000,
+      "durationMs": 17000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Atardece en el cielo:",
+        "ya la gracia cesará.",
+        "Lanza Dios el desafío:",
+        "¿Quién mi obra acabará?"
+      ],
+      "text": "Atardece en el cielo:\nya la gracia cesará.\nLanza Dios el desafío:\n¿Quién mi obra acabará?",
+      "rawTimestamp": "01:15:00",
+      "startMs": 75000,
+      "endMs": 97000,
+      "durationMs": 22000
+    },
+    {
+      "index": 6,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "\"Mas el pueblo que a su Dios",
+        "conoce,",
+        "se esforzará y hará\".",
+        "iDe pie, de pie, oh pueblo!"
+      ],
+      "text": "\"Mas el pueblo que a su Dios\nconoce,\nse esforzará y hará\".\niDe pie, de pie, oh pueblo!",
+      "rawTimestamp": "01:37:00",
+      "startMs": 97000,
+      "endMs": 113000,
+      "durationMs": 16000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "iConoces a tu Dios!",
+        "i Levántate y concluye",
+        "la obra que él te dio!"
+      ],
+      "text": "iConoces a tu Dios!\ni Levántate y concluye\nla obra que él te dio!",
+      "rawTimestamp": "01:53:00",
+      "startMs": 113000,
+      "endMs": 134739,
+      "durationMs": 21739
+    }
+  ]
+}

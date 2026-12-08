@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 611,
+  "paddedNumber": "611",
+  "title": "Oh, juventud del Rey",
+  "bibleReference": "1 Juan 2:14",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "611 - Oh, juventud del Rey.mp3",
+      "durationMs": 70713
+    },
+    "instrumental": {
+      "file": "611 - Oh, juventud del Rey.mp3",
+      "durationMs": 89992
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Oh, juventud del Rey"
+      ],
+      "text": "Oh, juventud del Rey",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 19000,
+      "durationMs": 19000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Oh, juventud del Rey,",
+        "Jesús nos llama hoy.",
+        "Digámosle de corazón:",
+        "mi vida yo te doy."
+      ],
+      "text": "Oh, juventud del Rey,\nJesús nos llama hoy.\nDigámosle de corazón:\nmi vida yo te doy.",
+      "rawTimestamp": "00:19:00",
+      "startMs": 19000,
+      "endMs": 43000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Cumplamos la misión,",
+        "que Cristo nos dejó,",
+        "de predicar su amor",
+        "a quien Satán aprisionó."
+      ],
+      "text": "Cumplamos la misión,\nque Cristo nos dejó,\nde predicar su amor\na quien Satán aprisionó.",
+      "rawTimestamp": "00:43:00",
+      "startMs": 43000,
+      "endMs": 70713,
+      "durationMs": 27713
+    }
+  ]
+}

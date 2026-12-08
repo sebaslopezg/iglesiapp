@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 34,
+  "paddedNumber": "034",
+  "title": "En momentos así",
+  "bibleReference": "Salmo 25:1",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "034 - En momentos asi.mp3",
+      "durationMs": 79804
+    },
+    "instrumental": {
+      "file": "034 - En momentos asi.mp3",
+      "durationMs": 80379
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "En momentos así"
+      ],
+      "text": "En momentos así",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 13000,
+      "durationMs": 13000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "En momentos así",
+        "yo canto canción,",
+        "canción de amor a mi Cristo."
+      ],
+      "text": "En momentos así\nyo canto canción,\ncanción de amor a mi Cristo.",
+      "rawTimestamp": "00:13:00",
+      "startMs": 13000,
+      "endMs": 29000,
+      "durationMs": 16000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "En momentos así",
+        "yo busco al Señor,",
+        "elevo mi alma a Dios."
+      ],
+      "text": "En momentos así\nyo busco al Señor,\nelevo mi alma a Dios.",
+      "rawTimestamp": "00:29:00",
+      "startMs": 29000,
+      "endMs": 43000,
+      "durationMs": 14000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Hoy te adoro, Señor,",
+        "yte alabo, mi Dios;",
+        "te amo, mi Jesús,",
+        "te amo, mi Señor."
+      ],
+      "text": "Hoy te adoro, Señor,\nyte alabo, mi Dios;\nte amo, mi Jesús,\nte amo, mi Señor.",
+      "rawTimestamp": "00:43:00",
+      "startMs": 43000,
+      "endMs": 79804,
+      "durationMs": 36804
+    }
+  ]
+}

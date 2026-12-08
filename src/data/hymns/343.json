@@ -1,0 +1,127 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 343,
+  "paddedNumber": "343",
+  "title": "Quiero llegar a ser parte del cielo",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "343 - Quiero llegar a ser parte del cielo.mp3",
+      "durationMs": 188734
+    },
+    "instrumental": {
+      "file": "343 - Quiero llegar a ser parte del cielo.mp3",
+      "durationMs": 188369
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Quiero llegar a ser parte del cielo"
+      ],
+      "text": "Quiero llegar a ser parte del cielo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 11000,
+      "durationMs": 11000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Quiero llegar a ser parte del cielo",
+        "y estar preparado aquel día",
+        "glorioso,",
+        "cantando con los salvados"
+      ],
+      "text": "Quiero llegar a ser parte del cielo\ny estar preparado aquel día\nglorioso,\ncantando con los salvados",
+      "rawTimestamp": "00:11:00",
+      "startMs": 11000,
+      "endMs": 40000,
+      "durationMs": 29000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "y extenderle los brazos a mi Señor.",
+        "Yo quiero estar cuando aparezca",
+        "en las nubes",
+        "y extenderle los brazos a mi Señor."
+      ],
+      "text": "y extenderle los brazos a mi Señor.\nYo quiero estar cuando aparezca\nen las nubes\ny extenderle los brazos a mi Señor.",
+      "rawTimestamp": "00:40:00",
+      "startMs": 40000,
+      "endMs": 72000,
+      "durationMs": 32000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "No habrá más muerte ni dolor",
+        "en el hogar celestial;",
+        "Cristo, con su amor, el llanto",
+        "borrará."
+      ],
+      "text": "No habrá más muerte ni dolor\nen el hogar celestial;\nCristo, con su amor, el llanto\nborrará.",
+      "rawTimestamp": "01:12:00",
+      "startMs": 72000,
+      "endMs": 102000,
+      "durationMs": 30000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Cerca está el día del Señor.",
+        "iOh! iQué gozo será estar allí!"
+      ],
+      "text": "Cerca está el día del Señor.\niOh! iQué gozo será estar allí!",
+      "rawTimestamp": "01:42:00",
+      "startMs": 102000,
+      "endMs": 122000,
+      "durationMs": 20000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Quiero llegar a ser parte del cielo",
+        "y estar preparado aquel día",
+        "glorioso,",
+        "cantando con los salvados"
+      ],
+      "text": "Quiero llegar a ser parte del cielo\ny estar preparado aquel día\nglorioso,\ncantando con los salvados",
+      "rawTimestamp": "02:02:00",
+      "startMs": 122000,
+      "endMs": 150000,
+      "durationMs": 28000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "y extenderle los brazos a mi Señor.",
+        "Yo quiero estar cuando aparezca",
+        "en las nubes",
+        "y extenderle los brazos a mi Señor."
+      ],
+      "text": "y extenderle los brazos a mi Señor.\nYo quiero estar cuando aparezca\nen las nubes\ny extenderle los brazos a mi Señor.",
+      "rawTimestamp": "02:30:00",
+      "startMs": 150000,
+      "endMs": 188734,
+      "durationMs": 38734
+    }
+  ]
+}

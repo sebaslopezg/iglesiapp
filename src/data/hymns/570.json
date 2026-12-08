@@ -1,0 +1,177 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 570,
+  "paddedNumber": "570",
+  "title": "Voluntario del Senor",
+  "bibleReference": "Mateo 25:21",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "570 - Voluntario del Senor.mp3",
+      "durationMs": 125596
+    },
+    "instrumental": {
+      "file": "570 - Voluntario del Senor.mp3",
+      "durationMs": 125074
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Voluntario del Senor"
+      ],
+      "text": "Voluntario del Senor",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 4000,
+      "durationMs": 4000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Voluntario del Señor,",
+        "listo a servir,",
+        "a llevar el evangelio",
+        "do me toque ir."
+      ],
+      "text": "Voluntario del Señor,\nlisto a servir,\na llevar el evangelio\ndo me toque ir.",
+      "rawTimestamp": "00:04:00",
+      "startMs": 4000,
+      "endMs": 18000,
+      "durationMs": 14000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Voluntad, voluntad,",
+        "Cristo me pidió.",
+        "Voluntad, voluntad,",
+        "eso ofrezco yo;"
+      ],
+      "text": "Voluntad, voluntad,\nCristo me pidió.\nVoluntad, voluntad,\neso ofrezco yo;",
+      "rawTimestamp": "00:18:00",
+      "startMs": 18000,
+      "endMs": 30000,
+      "durationMs": 12000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "para Cristo quiero ser",
+        "fiel trabajador,",
+        "misionero voluntario",
+        "para el Salvador."
+      ],
+      "text": "para Cristo quiero ser\nfiel trabajador,\nmisionero voluntario\npara el Salvador.",
+      "rawTimestamp": "00:30:00",
+      "startMs": 30000,
+      "endMs": 43000,
+      "durationMs": 13000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "En su viña quiero obrar",
+        "y ocupado estar,",
+        "mientras intercede Cristo",
+        "presto a salvar."
+      ],
+      "text": "En su viña quiero obrar\ny ocupado estar,\nmientras intercede Cristo\npresto a salvar.",
+      "rawTimestamp": "00:43:00",
+      "startMs": 43000,
+      "endMs": 56000,
+      "durationMs": 13000
+    },
+    {
+      "index": 6,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Voluntad, voluntad,",
+        "Cristo me pidió.",
+        "Voluntad, voluntad,",
+        "eso ofrezco yo;"
+      ],
+      "text": "Voluntad, voluntad,\nCristo me pidió.\nVoluntad, voluntad,\neso ofrezco yo;",
+      "rawTimestamp": "00:56:00",
+      "startMs": 56000,
+      "endMs": 69000,
+      "durationMs": 13000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "para Cristo quiero ser",
+        "fiel trabajador,",
+        "misionero voluntario",
+        "para el Salvador."
+      ],
+      "text": "para Cristo quiero ser\nfiel trabajador,\nmisionero voluntario\npara el Salvador.",
+      "rawTimestamp": "01:09:00",
+      "startMs": 69000,
+      "endMs": 82000,
+      "durationMs": 13000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Cuando venga el Señor,",
+        "él me premiará,",
+        "y su tierna voz: \"Bien hecho",
+        "siervo fiel\", dirá."
+      ],
+      "text": "Cuando venga el Señor,\nél me premiará,\ny su tierna voz: \"Bien hecho\nsiervo fiel\", dirá.",
+      "rawTimestamp": "01:22:00",
+      "startMs": 82000,
+      "endMs": 95000,
+      "durationMs": 13000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Voluntad, voluntad,",
+        "Cristo me pidió.",
+        "Voluntad, voluntad,",
+        "eso ofrezco yo;"
+      ],
+      "text": "Voluntad, voluntad,\nCristo me pidió.\nVoluntad, voluntad,\neso ofrezco yo;",
+      "rawTimestamp": "01:35:00",
+      "startMs": 95000,
+      "endMs": 108000,
+      "durationMs": 13000
+    },
+    {
+      "index": 10,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "para Cristo quiero ser",
+        "fiel trabajador,",
+        "misionero voluntario",
+        "para el Salvador."
+      ],
+      "text": "para Cristo quiero ser\nfiel trabajador,\nmisionero voluntario\npara el Salvador.",
+      "rawTimestamp": "01:48:00",
+      "startMs": 108000,
+      "endMs": 125596,
+      "durationMs": 17596
+    }
+  ]
+}

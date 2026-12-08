@@ -1,0 +1,167 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 391,
+  "paddedNumber": "391",
+  "title": "¿Le importará a Jesús?",
+  "bibleReference": "1 Pedro 5:7",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "391 - Le importara a Jesus.mp3",
+      "durationMs": 219350
+    },
+    "instrumental": {
+      "file": "391 - Le importara a Jesus.mp3",
+      "durationMs": 219768
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¿Le importará a Jesús?"
+      ],
+      "text": "¿Le importará a Jesús?",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "¿Le importará a Jesús",
+        "que esté doliente mi corazón?",
+        "Si ando en senda oscura de",
+        "aflicción",
+        "¿puede darme consolación?"
+      ],
+      "text": "¿Le importará a Jesús\nque esté doliente mi corazón?\nSi ando en senda oscura de\naflicción\n¿puede darme consolación?",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 34000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Le importa, sí;",
+        "su corazón comparte ya mi dolor.",
+        "Sí, mis días tristes, mis noches",
+        "negras",
+        "le importan al Señor."
+      ],
+      "text": "Le importa, sí;\nsu corazón comparte ya mi dolor.\nSí, mis días tristes, mis noches\nnegras\nle importan al Señor.",
+      "rawTimestamp": "00:34:00",
+      "startMs": 34000,
+      "endMs": 59000,
+      "durationMs": 25000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "¿Le importará que en oscuridad",
+        "camine con gran temor?",
+        "Al anochecer, en la lobreguez,",
+        "¿me acompañará el Salvador?"
+      ],
+      "text": "¿Le importará que en oscuridad\ncamine con gran temor?\nAl anochecer, en la lobreguez,\n¿me acompañará el Salvador?",
+      "rawTimestamp": "00:59:00",
+      "startMs": 59000,
+      "endMs": 84000,
+      "durationMs": 25000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Le importa, sí;",
+        "su corazón comparte ya mi dolor.",
+        "Sí, mis días tristes, mis noches",
+        "negras",
+        "le importan al Señor."
+      ],
+      "text": "Le importa, sí;\nsu corazón comparte ya mi dolor.\nSí, mis días tristes, mis noches\nnegras\nle importan al Señor.",
+      "rawTimestamp": "01:24:00",
+      "startMs": 84000,
+      "endMs": 108000,
+      "durationMs": 24000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "¿Le importará si mi voluntad",
+        "faltare en la prueba atroz;",
+        "si he cedido al mal, a la",
+        "tentación,",
+        "y el llanto ahoga mi voz?"
+      ],
+      "text": "¿Le importará si mi voluntad\nfaltare en la prueba atroz;\nsi he cedido al mal, a la\ntentación,\ny el llanto ahoga mi voz?",
+      "rawTimestamp": "01:48:00",
+      "startMs": 108000,
+      "endMs": 133000,
+      "durationMs": 25000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Le importa, sí;",
+        "su corazón comparte ya mi dolor.",
+        "Sí, mis días tristes, mis noches",
+        "negras",
+        "le importan al Señor."
+      ],
+      "text": "Le importa, sí;\nsu corazón comparte ya mi dolor.\nSí, mis días tristes, mis noches\nnegras\nle importan al Señor.",
+      "rawTimestamp": "02:13:00",
+      "startMs": 133000,
+      "endMs": 158000,
+      "durationMs": 25000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "¿Le importará cuando diga \"adiós\"",
+        "al amigo más caro y fiel,",
+        "y mi corazón lleno de aflicción",
+        "haya de apurar la hiel?"
+      ],
+      "text": "¿Le importará cuando diga \"adiós\"\nal amigo más caro y fiel,\ny mi corazón lleno de aflicción\nhaya de apurar la hiel?",
+      "rawTimestamp": "02:38:00",
+      "startMs": 158000,
+      "endMs": 183000,
+      "durationMs": 25000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Le importa, sí;",
+        "su corazón comparte ya mi dolor.",
+        "Sí, mis días tristes, mis noches",
+        "negras",
+        "le importan al Señor."
+      ],
+      "text": "Le importa, sí;\nsu corazón comparte ya mi dolor.\nSí, mis días tristes, mis noches\nnegras\nle importan al Señor.",
+      "rawTimestamp": "03:03:00",
+      "startMs": 183000,
+      "endMs": 219350,
+      "durationMs": 36350
+    }
+  ]
+}

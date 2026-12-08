@@ -1,0 +1,172 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 399,
+  "paddedNumber": "399",
+  "title": "En estos tiempos",
+  "bibleReference": "1 Corintios 10:4",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "399 - En estos tiempos.mp3",
+      "durationMs": 171415
+    },
+    "instrumental": {
+      "file": "399 - En estos tiempos.mp3",
+      "durationMs": 171311
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "En estos tiempos"
+      ],
+      "text": "En estos tiempos",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 20000,
+      "durationMs": 20000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "En estos tiempos necesitas",
+        "un Salvador, un ancla firme.",
+        "Debes tener seguridad",
+        "de que tu ancla en la Roca esté."
+      ],
+      "text": "En estos tiempos necesitas\nun Salvador, un ancla firme.\nDebes tener seguridad\nde que tu ancla en la Roca esté.",
+      "rawTimestamp": "00:20:00",
+      "startMs": 20000,
+      "endMs": 44000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "La Roca es Cristo,",
+        "no hay otra igual;",
+        "la Roca es Cristo,",
+        "no hay otra igual."
+      ],
+      "text": "La Roca es Cristo,\nno hay otra igual;\nla Roca es Cristo,\nno hay otra igual.",
+      "rawTimestamp": "00:44:00",
+      "startMs": 44000,
+      "endMs": 56000,
+      "durationMs": 12000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Debes tener seguridad",
+        "de que tu ancla en la Roca esté."
+      ],
+      "text": "Debes tener seguridad\nde que tu ancla en la Roca esté.",
+      "rawTimestamp": "00:56:00",
+      "startMs": 56000,
+      "endMs": 68000,
+      "durationMs": 12000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "En estos tiempos necesitas",
+        "la Santa Biblia, la Palabra.",
+        "Debes tener seguridad",
+        "de que tu ancla en la Roca esté."
+      ],
+      "text": "En estos tiempos necesitas\nla Santa Biblia, la Palabra.\nDebes tener seguridad\nde que tu ancla en la Roca esté.",
+      "rawTimestamp": "01:08:00",
+      "startMs": 68000,
+      "endMs": 93000,
+      "durationMs": 25000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "La Roca es Cristo,",
+        "no hay otra igual;",
+        "la Roca es Cristo,",
+        "no hay otra igual."
+      ],
+      "text": "La Roca es Cristo,\nno hay otra igual;\nla Roca es Cristo,\nno hay otra igual.",
+      "rawTimestamp": "01:33:00",
+      "startMs": 93000,
+      "endMs": 104000,
+      "durationMs": 11000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Debes tener seguridad",
+        "de que tu ancla en la",
+        "Roca esté."
+      ],
+      "text": "Debes tener seguridad\nde que tu ancla en la\nRoca esté.",
+      "rawTimestamp": "01:44:00",
+      "startMs": 104000,
+      "endMs": 117000,
+      "durationMs": 13000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "En estos tiempos sé que tengo",
+        "un Salvador, un ancla firme.",
+        "Seguro estoy, seguro estoy,",
+        "sé que mi ancla en la Roca está."
+      ],
+      "text": "En estos tiempos sé que tengo\nun Salvador, un ancla firme.\nSeguro estoy, seguro estoy,\nsé que mi ancla en la Roca está.",
+      "rawTimestamp": "01:57:00",
+      "startMs": 117000,
+      "endMs": 141000,
+      "durationMs": 24000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "La Roca es Cristo,",
+        "no hay otra igual;",
+        "la Roca es Cristo,",
+        "no hay otra igual."
+      ],
+      "text": "La Roca es Cristo,\nno hay otra igual;\nla Roca es Cristo,\nno hay otra igual.",
+      "rawTimestamp": "02:21:00",
+      "startMs": 141000,
+      "endMs": 152000,
+      "durationMs": 11000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 9",
+      "lines": [
+        "Seguro estoy, seguro estoy,",
+        "sé que mi ancla en la Roca está."
+      ],
+      "text": "Seguro estoy, seguro estoy,\nsé que mi ancla en la Roca está.",
+      "rawTimestamp": "02:32:00",
+      "startMs": 152000,
+      "endMs": 171415,
+      "durationMs": 19415
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 575,
+  "paddedNumber": "575",
+  "title": "Tocad trompeta ya",
+  "bibleReference": "Joel 2:1",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "575 - Tocad trompeta ya.mp3",
+      "durationMs": 176143
+    },
+    "instrumental": {
+      "file": "575 - Tocad trompeta ya.mp3",
+      "durationMs": 176091
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Tocad trompeta ya"
+      ],
+      "text": "Tocad trompeta ya",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 18000,
+      "durationMs": 18000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Tocad trompeta ya,",
+        "alegres en Sion;",
+        "al mundo proclamad",
+        "la eterna redención."
+      ],
+      "text": "Tocad trompeta ya,\nalegres en Sion;\nal mundo proclamad\nla eterna redención.",
+      "rawTimestamp": "00:18:00",
+      "startMs": 18000,
+      "endMs": 38000,
+      "durationMs": 20000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Este es el año de bondad,",
+        "volved a vuestra libertad,",
+        "volved a vuestra libertad."
+      ],
+      "text": "Este es el año de bondad,\nvolved a vuestra libertad,\nvolved a vuestra libertad.",
+      "rawTimestamp": "00:38:00",
+      "startMs": 38000,
+      "endMs": 57000,
+      "durationMs": 19000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "A Cristo predicad;",
+        "decid que ya murió",
+        "y con su potestad",
+        "la muerte destruyó."
+      ],
+      "text": "A Cristo predicad;\ndecid que ya murió\ny con su potestad\nla muerte destruyó.",
+      "rawTimestamp": "00:57:00",
+      "startMs": 57000,
+      "endMs": 76000,
+      "durationMs": 19000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Este es el año de bondad,",
+        "volved a vuestra libertad,",
+        "volved a vuestra libertad."
+      ],
+      "text": "Este es el año de bondad,\nvolved a vuestra libertad,\nvolved a vuestra libertad.",
+      "rawTimestamp": "01:16:00",
+      "startMs": 76000,
+      "endMs": 95000,
+      "durationMs": 19000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Vosotros que el favor",
+        "del Cielo despreciáis,",
+        "su gracia gozaréis",
+        "si a Cristo pronto vais."
+      ],
+      "text": "Vosotros que el favor\ndel Cielo despreciáis,\nsu gracia gozaréis\nsi a Cristo pronto vais.",
+      "rawTimestamp": "01:35:00",
+      "startMs": 95000,
+      "endMs": 115000,
+      "durationMs": 20000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Este es el año de bondad,",
+        "volved a vuestra libertad,",
+        "volved a vuestra libertad."
+      ],
+      "text": "Este es el año de bondad,\nvolved a vuestra libertad,\nvolved a vuestra libertad.",
+      "rawTimestamp": "01:55:00",
+      "startMs": 115000,
+      "endMs": 133000,
+      "durationMs": 18000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Llamadles con amor;",
+        "id, ofrecedles paz.",
+        "Es tarde, apresurad;",
+        "que vuelvan a su faz."
+      ],
+      "text": "Llamadles con amor;\nid, ofrecedles paz.\nEs tarde, apresurad;\nque vuelvan a su faz.",
+      "rawTimestamp": "02:13:00",
+      "startMs": 133000,
+      "endMs": 153000,
+      "durationMs": 20000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Este es el año de bondad,",
+        "volved a vuestra libertad,",
+        "volved a vuestra libertad."
+      ],
+      "text": "Este es el año de bondad,\nvolved a vuestra libertad,\nvolved a vuestra libertad.",
+      "rawTimestamp": "02:33:00",
+      "startMs": 153000,
+      "endMs": 176143,
+      "durationMs": 23143
+    }
+  ]
+}

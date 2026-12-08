@@ -1,0 +1,131 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 132,
+  "paddedNumber": "132",
+  "title": "Dulce, hermoso nombre es Jesús",
+  "bibleReference": "Filipenses 2:9",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "132 - Dulce, hermoso nombre es Jesus.mp3",
+      "durationMs": 193201
+    },
+    "instrumental": {
+      "file": "132 - Dulce, hermoso nombre es Jesus.mp3",
+      "durationMs": 193254
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Dulce, hermoso nombre es Jesús"
+      ],
+      "text": "Dulce, hermoso nombre es Jesús",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 13000,
+      "durationMs": 13000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Hay nombres que me encanta",
+        "escuchar,",
+        "mas no hay otro como el de Jesús;",
+        "nombre sin igual, nombre celestial;",
+        "Jesús, el más precioso nombre."
+      ],
+      "text": "Hay nombres que me encanta\nescuchar,\nmas no hay otro como el de Jesús;\nnombre sin igual, nombre celestial;\nJesús, el más precioso nombre.",
+      "rawTimestamp": "00:13:00",
+      "startMs": 13000,
+      "endMs": 43000,
+      "durationMs": 30000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Dulce, hermoso nombre es Jesús,",
+        "así como es su infinito amor;",
+        "por eso para siempre amaré",
+        "el dulce nombre de mi buen Jesús."
+      ],
+      "text": "Dulce, hermoso nombre es Jesús,\nasí como es su infinito amor;\npor eso para siempre amaré\nel dulce nombre de mi buen Jesús.",
+      "rawTimestamp": "00:43:00",
+      "startMs": 43000,
+      "endMs": 72000,
+      "durationMs": 29000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 12",
+      "lines": [
+        "No hay en tierra o cielo nombre igual",
+        "al que ofrezcamos todo nuestro",
+        "honor,",
+        "como el nombre fiel de mi Salvador;",
+        "Jesús, el más precioso nombre."
+      ],
+      "text": "No hay en tierra o cielo nombre igual\nal que ofrezcamos todo nuestro\nhonor,\ncomo el nombre fiel de mi Salvador;\nJesús, el más precioso nombre.",
+      "rawTimestamp": "01:12:00",
+      "startMs": 72000,
+      "endMs": 102000,
+      "durationMs": 30000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Dulce, hermoso nombre es Jesús,",
+        "así como es su infinito amor;",
+        "por eso para siempre amaré",
+        "el dulce nombre de mi buen Jesús."
+      ],
+      "text": "Dulce, hermoso nombre es Jesús,\nasí como es su infinito amor;\npor eso para siempre amaré\nel dulce nombre de mi buen Jesús.",
+      "rawTimestamp": "01:42:00",
+      "startMs": 102000,
+      "endMs": 130000,
+      "durationMs": 28000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "Un día cara a cara lo veré,",
+        "tributos por su gracia le daré.",
+        "Él me redimió, me dio libertad;",
+        "Jesús, el más precioso nombre."
+      ],
+      "text": "Un día cara a cara lo veré,\ntributos por su gracia le daré.\nÉl me redimió, me dio libertad;\nJesús, el más precioso nombre.",
+      "rawTimestamp": "02:10:00",
+      "startMs": 130000,
+      "endMs": 160000,
+      "durationMs": 30000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Dulce, hermoso nombre es Jesús,",
+        "así como es su infinito amor;",
+        "por eso para siempre amaré",
+        "el dulce nombre de mi buen Jesús."
+      ],
+      "text": "Dulce, hermoso nombre es Jesús,\nasí como es su infinito amor;\npor eso para siempre amaré\nel dulce nombre de mi buen Jesús.",
+      "rawTimestamp": "02:40:00",
+      "startMs": 160000,
+      "endMs": 193201,
+      "durationMs": 33201
+    }
+  ]
+}

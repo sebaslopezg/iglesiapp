@@ -1,0 +1,122 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 18,
+  "paddedNumber": "018",
+  "title": "Load al Padre",
+  "bibleReference": "Salmo 138:1, 2",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "018 - Load al Padre.mp3",
+      "durationMs": 91480
+    },
+    "instrumental": {
+      "file": "018 - Load al Padre.mp3",
+      "durationMs": 72098
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Load al Padre"
+      ],
+      "text": "Load al Padre",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 5000,
+      "durationMs": 5000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Load al Padre por su gracia",
+        "eterna;",
+        "quien tiernamente cuida de sus",
+        "hijos."
+      ],
+      "text": "Load al Padre por su gracia\neterna;\nquien tiernamente cuida de sus\nhijos.",
+      "rawTimestamp": "00:05:00",
+      "startMs": 5000,
+      "endMs": 18000,
+      "durationMs": 13000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Ángeles, alabad. Alabadle, cielos.",
+        "Load a Jehová."
+      ],
+      "text": "Ángeles, alabad. Alabadle, cielos.\nLoad a Jehová.",
+      "rawTimestamp": "00:18:00",
+      "startMs": 18000,
+      "endMs": 32000,
+      "durationMs": 14000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Load al Hijo, Salvador amante,",
+        "que compasivo vela por sus hijos."
+      ],
+      "text": "Load al Hijo, Salvador amante,\nque compasivo vela por sus hijos.",
+      "rawTimestamp": "00:32:00",
+      "startMs": 32000,
+      "endMs": 45000,
+      "durationMs": 13000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Ancianos, jóvenes, padres, niños",
+        "alabad",
+        "a Cristo el Redentor."
+      ],
+      "text": "Ancianos, jóvenes, padres, niños\nalabad\na Cristo el Redentor.",
+      "rawTimestamp": "00:45:00",
+      "startMs": 45000,
+      "endMs": 58000,
+      "durationMs": 13000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Load al Santo Espíritu divino,",
+        "que fue enviado para",
+        "bendecirnos."
+      ],
+      "text": "Load al Santo Espíritu divino,\nque fue enviado para\nbendecirnos.",
+      "rawTimestamp": "00:58:00",
+      "startMs": 58000,
+      "endMs": 71000,
+      "durationMs": 13000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Que tu presencia llene nuestras",
+        "vidas,",
+        "Santo Consolador."
+      ],
+      "text": "Que tu presencia llene nuestras\nvidas,\nSanto Consolador.",
+      "rawTimestamp": "01:11:00",
+      "startMs": 71000,
+      "endMs": 91480,
+      "durationMs": 20480
+    }
+  ]
+}

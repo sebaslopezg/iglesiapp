@@ -1,0 +1,177 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 73,
+  "paddedNumber": "073",
+  "title": "La creación",
+  "bibleReference": "Salmo 19:1-6",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "073 - La creacion.mp3",
+      "durationMs": 220343
+    },
+    "instrumental": {
+      "file": "073 - La creacion.mp3",
+      "durationMs": 220186
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "La creación"
+      ],
+      "text": "La creación",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "iCuán bella es, Señor, tu obra toda",
+        "y de cuánta majestad llenaste el",
+        "universo!",
+        "Estrellas mil, que el cielo azul",
+        "tachonan,"
+      ],
+      "text": "iCuán bella es, Señor, tu obra toda\ny de cuánta majestad llenaste el\nuniverso!\nEstrellas mil, que el cielo azul\ntachonan,",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 34000,
+      "durationMs": 26000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "y el sol, al fulgurar, me cuentan tu",
+        "bondad.",
+        "El vasto mar en su esplendor",
+        "relata en cada ola tu grandeza sin",
+        "igual,"
+      ],
+      "text": "y el sol, al fulgurar, me cuentan tu\nbondad.\nEl vasto mar en su esplendor\nrelata en cada ola tu grandeza sin\nigual,",
+      "rawTimestamp": "00:34:00",
+      "startMs": 34000,
+      "endMs": 59000,
+      "durationMs": 25000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "y el ti bio arroyo al susurrar",
+        "en rápidas corrientes canta de",
+        "tu amor."
+      ],
+      "text": "y el ti bio arroyo al susurrar\nen rápidas corrientes canta de\ntu amor.",
+      "rawTimestamp": "00:59:00",
+      "startMs": 59000,
+      "endMs": 78000,
+      "durationMs": 19000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Potente veo el rayo refulgente",
+        "y la lluvia alrededor, que riega",
+        "mansamente.",
+        "La suave brisa que las ramas mece"
+      ],
+      "text": "Potente veo el rayo refulgente\ny la lluvia alrededor, que riega\nmansamente.\nLa suave brisa que las ramas mece",
+      "rawTimestamp": "01:18:00",
+      "startMs": 78000,
+      "endMs": 103000,
+      "durationMs": 25000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "y las aves al trinar regalan bello",
+        "son.",
+        "Y a tu imagen, Padre y Dios,",
+        "formaste tú mi cuerpo, y cada",
+        "parte de mi ser."
+      ],
+      "text": "y las aves al trinar regalan bello\nson.\nY a tu imagen, Padre y Dios,\nformaste tú mi cuerpo, y cada\nparte de mi ser.",
+      "rawTimestamp": "01:43:00",
+      "startMs": 103000,
+      "endMs": 128000,
+      "durationMs": 25000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "iExcelso don, tu hijo soy!",
+        "Permite que te adore hoy con",
+        "devoción."
+      ],
+      "text": "iExcelso don, tu hijo soy!\nPermite que te adore hoy con\ndevoción.",
+      "rawTimestamp": "02:08:00",
+      "startMs": 128000,
+      "endMs": 147000,
+      "durationMs": 19000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Al contemplar, Señor, tus maravillas,",
+        "mi corazón te canta, lleno de alegría,",
+        "pues todo lo que veo testifica"
+      ],
+      "text": "Al contemplar, Señor, tus maravillas,\nmi corazón te canta, lleno de alegría,\npues todo lo que veo testifica",
+      "rawTimestamp": "02:27:00",
+      "startMs": 147000,
+      "endMs": 172000,
+      "durationMs": 25000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "de tu magno y gran poder, en muda",
+        "adoración.",
+        "Pues, ¿cómo yo podré callar?",
+        "Con cánticos te alabe, y para",
+        "siempre dé loor."
+      ],
+      "text": "de tu magno y gran poder, en muda\nadoración.\nPues, ¿cómo yo podré callar?\nCon cánticos te alabe, y para\nsiempre dé loor.",
+      "rawTimestamp": "02:52:00",
+      "startMs": 172000,
+      "endMs": 197000,
+      "durationMs": 25000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "El orbe entero entonará:",
+        "\" iHonory gloria al Rey y eterno",
+        "Creador!\""
+      ],
+      "text": "El orbe entero entonará:\n\" iHonory gloria al Rey y eterno\nCreador!\"",
+      "rawTimestamp": "03:17:00",
+      "startMs": 197000,
+      "endMs": 220343,
+      "durationMs": 23343
+    }
+  ]
+}

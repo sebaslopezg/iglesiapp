@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 599,
+  "paddedNumber": "599",
+  "title": "En este bello día",
+  "bibleReference": "Mateo 21:15, 16",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "599 - En este bello dia.mp3",
+      "durationMs": 169116
+    },
+    "instrumental": {
+      "file": "599 - En este bello dia.mp3",
+      "durationMs": 168803
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "En este bello día"
+      ],
+      "text": "En este bello día",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 16000,
+      "durationMs": 16000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "En este bello día",
+        "de gozo, amor y luz,",
+        "cantamos alabanzas",
+        "a nuestro Rey, Jesús."
+      ],
+      "text": "En este bello día\nde gozo, amor y luz,\ncantamos alabanzas\na nuestro Rey, Jesús.",
+      "rawTimestamp": "00:16:00",
+      "startMs": 16000,
+      "endMs": 34000,
+      "durationMs": 18000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cantad, cantad,",
+        "a Cristo dad loor;",
+        "cantad, cantad",
+        "la gloria del Señor."
+      ],
+      "text": "Cantad, cantad,\na Cristo dad loor;\ncantad, cantad\nla gloria del Señor.",
+      "rawTimestamp": "00:34:00",
+      "startMs": 34000,
+      "endMs": 53000,
+      "durationMs": 19000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Jesús amó a los niños",
+        "estando aún aquí,",
+        "y ahora en los cielos",
+        "los ama siempre así."
+      ],
+      "text": "Jesús amó a los niños\nestando aún aquí,\ny ahora en los cielos\nlos ama siempre así.",
+      "rawTimestamp": "00:53:00",
+      "startMs": 53000,
+      "endMs": 70000,
+      "durationMs": 17000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cantad, cantad,",
+        "a Cristo dad loor;",
+        "cantad, cantad",
+        "la gloria del Señor."
+      ],
+      "text": "Cantad, cantad,\na Cristo dad loor;\ncantad, cantad\nla gloria del Señor.",
+      "rawTimestamp": "01:10:00",
+      "startMs": 70000,
+      "endMs": 89000,
+      "durationMs": 19000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "La historia de su vida",
+        "nos gusta escuchar;",
+        "su amor y mansedumbre",
+        "queremos imitar."
+      ],
+      "text": "La historia de su vida\nnos gusta escuchar;\nsu amor y mansedumbre\nqueremos imitar.",
+      "rawTimestamp": "01:29:00",
+      "startMs": 89000,
+      "endMs": 106000,
+      "durationMs": 17000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cantad, cantad,",
+        "a Cristo dad loor;",
+        "cantad, cantad",
+        "la gloria del Señor."
+      ],
+      "text": "Cantad, cantad,\na Cristo dad loor;\ncantad, cantad\nla gloria del Señor.",
+      "rawTimestamp": "01:46:00",
+      "startMs": 106000,
+      "endMs": 125000,
+      "durationMs": 19000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "iOh! Salvador bendito,",
+        "rogamos hoy a ti",
+        "nos guardes del maligno",
+        "en nuestra senda aquí."
+      ],
+      "text": "iOh! Salvador bendito,\nrogamos hoy a ti\nnos guardes del maligno\nen nuestra senda aquí.",
+      "rawTimestamp": "02:05:00",
+      "startMs": 125000,
+      "endMs": 142000,
+      "durationMs": 17000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cantad, cantad,",
+        "a Cristo dad loor;",
+        "cantad, cantad",
+        "la gloria del Señor."
+      ],
+      "text": "Cantad, cantad,\na Cristo dad loor;\ncantad, cantad\nla gloria del Señor.",
+      "rawTimestamp": "02:22:00",
+      "startMs": 142000,
+      "endMs": 169116,
+      "durationMs": 27116
+    }
+  ]
+}

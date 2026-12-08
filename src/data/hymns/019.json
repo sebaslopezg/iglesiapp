@@ -1,0 +1,123 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 19,
+  "paddedNumber": "019",
+  "title": "Padre nuestro",
+  "bibleReference": "Salmo 95:6",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "019 - Padre nuestro.mp3",
+      "durationMs": 104385
+    },
+    "instrumental": {
+      "file": "019 - Padre nuestro.mp3",
+      "durationMs": 104333
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Padre nuestro"
+      ],
+      "text": "Padre nuestro",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 14000,
+      "durationMs": 14000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Padre nuestro, Padre nuestro,",
+        "te alabamos porque eres",
+        "nuestro Padre."
+      ],
+      "text": "Padre nuestro, Padre nuestro,\nte alabamos porque eres\nnuestro Padre.",
+      "rawTimestamp": "00:14:00",
+      "startMs": 14000,
+      "endMs": 28000,
+      "durationMs": 14000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Elevamos nuestras mentes",
+        "como signo de amor.",
+        "Padre nuestro, Padre nuestro."
+      ],
+      "text": "Elevamos nuestras mentes\ncomo signo de amor.\nPadre nuestro, Padre nuestro.",
+      "rawTimestamp": "00:28:00",
+      "startMs": 28000,
+      "endMs": 42000,
+      "durationMs": 14000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Jesucristo, Jesucristo,",
+        "gracias por tu muerte",
+        "cruenta en el Calvario."
+      ],
+      "text": "Jesucristo, Jesucristo,\ngracias por tu muerte\ncruenta en el Calvario.",
+      "rawTimestamp": "00:42:00",
+      "startMs": 42000,
+      "endMs": 55000,
+      "durationMs": 13000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Elevamos nuestras voces",
+        "como signo de amor.",
+        "Jesucristo, Jesucristo."
+      ],
+      "text": "Elevamos nuestras voces\ncomo signo de amor.\nJesucristo, Jesucristo.",
+      "rawTimestamp": "00:55:00",
+      "startMs": 55000,
+      "endMs": 70000,
+      "durationMs": 15000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Santo Espíritu, Santo Espíritu;",
+        "llena nuestros corazones",
+        "plenamente."
+      ],
+      "text": "Santo Espíritu, Santo Espíritu;\nllena nuestros corazones\nplenamente.",
+      "rawTimestamp": "01:10:00",
+      "startMs": 70000,
+      "endMs": 83000,
+      "durationMs": 13000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Consagramos nuestras vidas",
+        "como signo de amor.",
+        "Santo Espíritu, Santo Espíritu."
+      ],
+      "text": "Consagramos nuestras vidas\ncomo signo de amor.\nSanto Espíritu, Santo Espíritu.",
+      "rawTimestamp": "01:23:00",
+      "startMs": 83000,
+      "endMs": 104385,
+      "durationMs": 21385
+    }
+  ]
+}

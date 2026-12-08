@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 249,
+  "paddedNumber": "249",
+  "title": "Tal como soy",
+  "bibleReference": "Lucas 18:13",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "249 - Tal como soy.mp3",
+      "durationMs": 164310
+    },
+    "instrumental": {
+      "file": "249 - Tal como soy.mp3",
+      "durationMs": 164415
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Tal como soy"
+      ],
+      "text": "Tal como soy",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 13000,
+      "durationMs": 13000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Tal como soy de pecador,",
+        "sin otra fianza que tu amor,",
+        "a tu llamado vengo a ti,",
+        "Cordero de Dios, heme aquí."
+      ],
+      "text": "Tal como soy de pecador,\nsin otra fianza que tu amor,\na tu llamado vengo a ti,\nCordero de Dios, heme aquí.",
+      "rawTimestamp": "00:13:00",
+      "startMs": 13000,
+      "endMs": 47000,
+      "durationMs": 34000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Tal como soy, buscando paz,",
+        "en mi desgracia y mal tenaz,",
+        "combate rudo siento en mí",
+        "Cordero de Dios, heme aquí."
+      ],
+      "text": "Tal como soy, buscando paz,\nen mi desgracia y mal tenaz,\ncombate rudo siento en mí\nCordero de Dios, heme aquí.",
+      "rawTimestamp": "00:47:00",
+      "startMs": 47000,
+      "endMs": 81000,
+      "durationMs": 34000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Tal como soy, con mi maldad,",
+        "miseria, pena y ceguedad,",
+        "pues hay remedio pleno en ti,",
+        "Cordero de Dios, heme aquí."
+      ],
+      "text": "Tal como soy, con mi maldad,\nmiseria, pena y ceguedad,\npues hay remedio pleno en ti,\nCordero de Dios, heme aquí.",
+      "rawTimestamp": "01:21:00",
+      "startMs": 81000,
+      "endMs": 115000,
+      "durationMs": 34000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Tal como soy, me aceptarás;",
+        "perdón y alivio me darás,",
+        "pues tu promesa ya creí,",
+        "Cordero de Dios, heme aquí."
+      ],
+      "text": "Tal como soy, me aceptarás;\nperdón y alivio me darás,\npues tu promesa ya creí,\nCordero de Dios, heme aquí.",
+      "rawTimestamp": "01:55:00",
+      "startMs": 115000,
+      "endMs": 164310,
+      "durationMs": 49310
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 316,
+  "paddedNumber": "316",
+  "title": "Hay un mundo feliz más allá",
+  "bibleReference": "Apocalipsis 22:5",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "316 - Hay un mundo feliz mas alla.mp3",
+      "durationMs": 153208
+    },
+    "instrumental": {
+      "file": "316 - Hay un mundo feliz mas alla.mp3",
+      "durationMs": 153208
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Hay un mundo feliz más allá"
+      ],
+      "text": "Hay un mundo feliz más allá",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 12000,
+      "durationMs": 12000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Hay un mundo feliz más allá,",
+        "donde ángeles cantan en luz",
+        "tributando eterno loor",
+        "al invicto, glorioso Jesús."
+      ],
+      "text": "Hay un mundo feliz más allá,\ndonde ángeles cantan en luz\ntributando eterno loor\nal invicto, glorioso Jesús.",
+      "rawTimestamp": "00:12:00",
+      "startMs": 12000,
+      "endMs": 35000,
+      "durationMs": 23000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "En el mundo feliz",
+        "reinaremos con nuestro Señor,",
+        "en el mundo feliz",
+        "reinaremos con nuestro Señor."
+      ],
+      "text": "En el mundo feliz\nreinaremos con nuestro Señor,\nen el mundo feliz\nreinaremos con nuestro Señor.",
+      "rawTimestamp": "00:35:00",
+      "startMs": 35000,
+      "endMs": 57000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Cantaremos con gozo a Jesús,",
+        "al Cordero que nos rescató,",
+        "que con sangre vertida en la cruz",
+        "los pecados del mundo quitó."
+      ],
+      "text": "Cantaremos con gozo a Jesús,\nal Cordero que nos rescató,\nque con sangre vertida en la cruz\nlos pecados del mundo quitó.",
+      "rawTimestamp": "00:57:00",
+      "startMs": 57000,
+      "endMs": 80000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "En el mundo feliz",
+        "reinaremos con nuestro Señor,",
+        "en el mundo feliz",
+        "reinaremos con nuestro Señor."
+      ],
+      "text": "En el mundo feliz\nreinaremos con nuestro Señor,\nen el mundo feliz\nreinaremos con nuestro Señor.",
+      "rawTimestamp": "01:20:00",
+      "startMs": 80000,
+      "endMs": 102000,
+      "durationMs": 22000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Para siempre en el mundo feliz",
+        "con los santos daremos honor",
+        "al invicto, glorioso Jesús,",
+        "a Jesús, nuestro Rey y Señor."
+      ],
+      "text": "Para siempre en el mundo feliz\ncon los santos daremos honor\nal invicto, glorioso Jesús,\na Jesús, nuestro Rey y Señor.",
+      "rawTimestamp": "01:42:00",
+      "startMs": 102000,
+      "endMs": 125000,
+      "durationMs": 23000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "En el mundo feliz",
+        "reinaremos con nuestro Señor,",
+        "en el mundo feliz",
+        "reinaremos con nuestro Señor."
+      ],
+      "text": "En el mundo feliz\nreinaremos con nuestro Señor,\nen el mundo feliz\nreinaremos con nuestro Señor.",
+      "rawTimestamp": "02:05:00",
+      "startMs": 125000,
+      "endMs": 153208,
+      "durationMs": 28208
+    }
+  ]
+}

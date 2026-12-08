@@ -1,0 +1,125 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 16,
+  "paddedNumber": "016",
+  "title": "A nuestro Padre Dios",
+  "bibleReference": "Salmo 66:1-4",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "016 - A nuestro Padre Dios.mp3",
+      "durationMs": 121756
+    },
+    "instrumental": {
+      "file": "016 - A nuestro Padre Dios.mp3",
+      "durationMs": 122044
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "A nuestro Padre Dios"
+      ],
+      "text": "A nuestro Padre Dios",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "A nuestro Padre Dios",
+        "alcemos nuestra voz.",
+        "iGloria a él!"
+      ],
+      "text": "A nuestro Padre Dios\nalcemos nuestra voz.\niGloria a él!",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 24000,
+      "durationMs": 15000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Tal fue su amor que dio",
+        "al Hijo que murió,",
+        "en quien confío yo.",
+        "iGloria a él!"
+      ],
+      "text": "Tal fue su amor que dio\nal Hijo que murió,\nen quien confío yo.\niGloria a él!",
+      "rawTimestamp": "00:24:00",
+      "startMs": 24000,
+      "endMs": 45000,
+      "durationMs": 21000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "demos loor A nuestro salvador",
+        "i Gloria a él!"
+      ],
+      "text": "demos loor A nuestro salvador\ni Gloria a él!",
+      "rawTimestamp": "00:45:00",
+      "startMs": 45000,
+      "endMs": 60000,
+      "durationMs": 15000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Su sangre derramó;",
+        "con ella me lavó;",
+        "y el cielo me abrió.",
+        "iGloria a él!"
+      ],
+      "text": "Su sangre derramó;\ncon ella me lavó;\ny el cielo me abrió.\niGloria a él!",
+      "rawTimestamp": "01:00:00",
+      "startMs": 60000,
+      "endMs": 80000,
+      "durationMs": 20000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Espíritu de Dios,",
+        "elevo a ti mi voz.",
+        "iGloria a ti!"
+      ],
+      "text": "Espíritu de Dios,\nelevo a ti mi voz.\niGloria a ti!",
+      "rawTimestamp": "01:20:00",
+      "startMs": 80000,
+      "endMs": 96000,
+      "durationMs": 16000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Con celestial fulgor",
+        "me muestras el amor",
+        "de Cristo, mi Señor.",
+        "iGloriaati!"
+      ],
+      "text": "Con celestial fulgor\nme muestras el amor\nde Cristo, mi Señor.\niGloriaati!",
+      "rawTimestamp": "01:36:00",
+      "startMs": 96000,
+      "endMs": 121756,
+      "durationMs": 25756
+    }
+  ]
+}

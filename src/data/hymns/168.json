@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 168,
+  "paddedNumber": "168",
+  "title": "El Rey que viene",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "168 - El Rey que viene.mp3",
+      "durationMs": 198530
+    },
+    "instrumental": {
+      "file": "168 - El Rey que viene.mp3",
+      "durationMs": 198269
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "El Rey que viene"
+      ],
+      "text": "El Rey que viene",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "El Rey que viene cerca está,",
+        "el mismo que en la cruz murió;",
+        "mas solo viene esta vez",
+        "por los que rescató."
+      ],
+      "text": "El Rey que viene cerca está,\nel mismo que en la cruz murió;\nmas solo viene esta vez\npor los que rescató.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 33000,
+      "durationMs": 23000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cerca está, cerca está,",
+        "a las puertas mismas llega ya;",
+        "viene presto, viene presto;",
+        "a las puertas llega ya."
+      ],
+      "text": "Cerca está, cerca está,\na las puertas mismas llega ya;\nviene presto, viene presto;\na las puertas llega ya.",
+      "rawTimestamp": "00:33:00",
+      "startMs": 33000,
+      "endMs": 55000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "De su venida vemos ya",
+        "señales muchas por doquier,",
+        "y pronto el alba eternal",
+        "podrán los pueblos ver."
+      ],
+      "text": "De su venida vemos ya\nseñales muchas por doquier,\ny pronto el alba eternal\npodrán los pueblos ver.",
+      "rawTimestamp": "00:55:00",
+      "startMs": 55000,
+      "endMs": 78000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cerca está, cerca está,",
+        "a las puertas mismas llega ya;",
+        "viene presto, viene presto;",
+        "a las puertas llega ya."
+      ],
+      "text": "Cerca está, cerca está,\na las puertas mismas llega ya;\nviene presto, viene presto;\na las puertas llega ya.",
+      "rawTimestamp": "01:18:00",
+      "startMs": 78000,
+      "endMs": 100000,
+      "durationMs": 22000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Pues no contéis con gozo y paz:",
+        "aquí las luchas seguirán;",
+        "mas cuando vuelva el Salvador,",
+        "eterno fin tendrán."
+      ],
+      "text": "Pues no contéis con gozo y paz:\naquí las luchas seguirán;\nmas cuando vuelva el Salvador,\neterno fin tendrán.",
+      "rawTimestamp": "01:40:00",
+      "startMs": 100000,
+      "endMs": 123000,
+      "durationMs": 23000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cerca está, cerca está,",
+        "a las puertas mismas llega ya;",
+        "viene presto, viene presto;",
+        "a las puertas llega ya."
+      ],
+      "text": "Cerca está, cerca está,\na las puertas mismas llega ya;\nviene presto, viene presto;\na las puertas llega ya.",
+      "rawTimestamp": "02:03:00",
+      "startMs": 123000,
+      "endMs": 145000,
+      "durationMs": 22000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Entonces nuestro hogar será",
+        "la Tierra Nueva, eternal;",
+        "la muerte nunca entrará,",
+        "pues todo es inmortal."
+      ],
+      "text": "Entonces nuestro hogar será\nla Tierra Nueva, eternal;\nla muerte nunca entrará,\npues todo es inmortal.",
+      "rawTimestamp": "02:25:00",
+      "startMs": 145000,
+      "endMs": 169000,
+      "durationMs": 24000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cerca está, cerca está,",
+        "a las puertas mismas llega ya;",
+        "viene presto, viene presto;",
+        "a las puertas llega ya."
+      ],
+      "text": "Cerca está, cerca está,\na las puertas mismas llega ya;\nviene presto, viene presto;\na las puertas llega ya.",
+      "rawTimestamp": "02:49:00",
+      "startMs": 169000,
+      "endMs": 198530,
+      "durationMs": 29530
+    }
+  ]
+}

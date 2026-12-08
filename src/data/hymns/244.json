@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 244,
+  "paddedNumber": "244",
+  "title": "Padre, Dios",
+  "bibleReference": "Lucas 15",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "244 - Padre, Dios.mp3",
+      "durationMs": 160862
+    },
+    "instrumental": {
+      "file": "244 - Padre, Dios.mp3",
+      "durationMs": 160131
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Padre, Dios"
+      ],
+      "text": "Padre, Dios",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Padre, Dios, estoy pensando en ti.",
+        "Ya no soy el mismo de ayer.",
+        "Pero sé, me reconocerás.",
+        "Padre, Dios, hoy me acordé de ti."
+      ],
+      "text": "Padre, Dios, estoy pensando en ti.\nYa no soy el mismo de ayer.\nPero sé, me reconocerás.\nPadre, Dios, hoy me acordé de ti.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 34000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Buen Señor, decido regresar,",
+        "porque sé que tú estarás allí.",
+        "Veo hoy lo que antes no entendí;",
+        "no estaré más lejos del hogar."
+      ],
+      "text": "Buen Señor, decido regresar,\nporque sé que tú estarás allí.\nVeo hoy lo que antes no entendí;\nno estaré más lejos del hogar.",
+      "rawTimestamp": "00:34:00",
+      "startMs": 34000,
+      "endMs": 58000,
+      "durationMs": 24000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Padre, Dios, estoy volviendo a ti;",
+        "siento que tú me reci birás.",
+        "Creo que aún me perdonarás.",
+        "Padre, Dios, mi senda va hacia ti."
+      ],
+      "text": "Padre, Dios, estoy volviendo a ti;\nsiento que tú me reci birás.\nCreo que aún me perdonarás.\nPadre, Dios, mi senda va hacia ti.",
+      "rawTimestamp": "00:58:00",
+      "startMs": 58000,
+      "endMs": 82000,
+      "durationMs": 24000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Buen Señor, decido regresar,",
+        "porque sé que tú estarás allí.",
+        "Veo hoy lo que antes no entendí;",
+        "no estaré más lejos del hogar."
+      ],
+      "text": "Buen Señor, decido regresar,\nporque sé que tú estarás allí.\nVeo hoy lo que antes no entendí;\nno estaré más lejos del hogar.",
+      "rawTimestamp": "01:22:00",
+      "startMs": 82000,
+      "endMs": 106000,
+      "durationMs": 24000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Padre, Dios, mis bienes los perdí;",
+        "mírame como un siervo más.",
+        "Lleno estoy de indignidad y mal.",
+        "Padre, Dios, estás viniendo a mí."
+      ],
+      "text": "Padre, Dios, mis bienes los perdí;\nmírame como un siervo más.\nLleno estoy de indignidad y mal.\nPadre, Dios, estás viniendo a mí.",
+      "rawTimestamp": "01:46:00",
+      "startMs": 106000,
+      "endMs": 130000,
+      "durationMs": 24000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Buen Señor, decido regresar,",
+        "porque sé que tú estarás allí.",
+        "Veo hoy lo que antes no entendí;",
+        "no estaré más lejos del hogar."
+      ],
+      "text": "Buen Señor, decido regresar,\nporque sé que tú estarás allí.\nVeo hoy lo que antes no entendí;\nno estaré más lejos del hogar.",
+      "rawTimestamp": "02:10:00",
+      "startMs": 130000,
+      "endMs": 160862,
+      "durationMs": 30862
+    }
+  ]
+}

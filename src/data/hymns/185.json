@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 185,
+  "paddedNumber": "185",
+  "title": "Al cielo voy",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "185 - Al cielo voy.mp3",
+      "durationMs": 157623
+    },
+    "instrumental": {
+      "file": "185 - Al cielo voy.mp3",
+      "durationMs": 157414
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Al cielo voy"
+      ],
+      "text": "Al cielo voy",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 15000,
+      "durationMs": 15000
+    },
+    {
+      "index": 2,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Al cielo voy, al cielo voy;",
+        "yo confío en Jesús;",
+        "él me salvó, él me salvó,",
+        "por mí ha muerto en la cruz."
+      ],
+      "text": "Al cielo voy, al cielo voy;\nyo confío en Jesús;\nél me salvó, él me salvó,\npor mí ha muerto en la cruz.",
+      "rawTimestamp": "00:15:00",
+      "startMs": 15000,
+      "endMs": 37000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Yo te veré a ti, Señor,",
+        "yo te veré, mi Salvador;",
+        "en dulce luz y esplendor",
+        "yo te veré, mi Salvador."
+      ],
+      "text": "Yo te veré a ti, Señor,\nyo te veré, mi Salvador;\nen dulce luz y esplendor\nyo te veré, mi Salvador.",
+      "rawTimestamp": "00:37:00",
+      "startMs": 37000,
+      "endMs": 60000,
+      "durationMs": 23000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Al cielo voy, al cielo voy;",
+        "yo confío en Jesús;",
+        "él me salvó, él me salvó,",
+        "por mí ha muerto en la cruz."
+      ],
+      "text": "Al cielo voy, al cielo voy;\nyo confío en Jesús;\nél me salvó, él me salvó,\npor mí ha muerto en la cruz.",
+      "rawTimestamp": "01:00:00",
+      "startMs": 60000,
+      "endMs": 83000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Tu pura sangre carmesí",
+        "la mancha vil borró de mí;",
+        "ventura gozaré allí;",
+        "yo te veré, mi Salvador."
+      ],
+      "text": "Tu pura sangre carmesí\nla mancha vil borró de mí;\nventura gozaré allí;\nyo te veré, mi Salvador.",
+      "rawTimestamp": "01:23:00",
+      "startMs": 83000,
+      "endMs": 105000,
+      "durationMs": 22000
+    },
+    {
+      "index": 6,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Al cielo voy, al cielo voy;",
+        "yo confío en Jesús;",
+        "él me salvó, él me salvó,",
+        "por mí ha muerto en la cruz."
+      ],
+      "text": "Al cielo voy, al cielo voy;\nyo confío en Jesús;\nél me salvó, él me salvó,\npor mí ha muerto en la cruz.",
+      "rawTimestamp": "01:45:00",
+      "startMs": 105000,
+      "endMs": 128000,
+      "durationMs": 23000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Feliz aquel que en ti confió,",
+        "por Salvador te aceptó;",
+        "en ti, también espero yo;",
+        "yo te veré, mi Salvador."
+      ],
+      "text": "Feliz aquel que en ti confió,\npor Salvador te aceptó;\nen ti, también espero yo;\nyo te veré, mi Salvador.",
+      "rawTimestamp": "02:08:00",
+      "startMs": 128000,
+      "endMs": 157623,
+      "durationMs": 29623
+    }
+  ]
+}

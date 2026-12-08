@@ -1,0 +1,94 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 431,
+  "paddedNumber": "431",
+  "title": "A el mis problemas le doy",
+  "bibleReference": "1 Pedro 5:7",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "431 - A el mis problemas le doy.mp3",
+      "durationMs": 121234
+    },
+    "instrumental": {
+      "file": "431 - A el mis problemas le doy.mp3",
+      "durationMs": 121234
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "A el mis problemas le doy"
+      ],
+      "text": "A el mis problemas le doy",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 20000,
+      "durationMs": 20000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "A él mis problemas le doy;",
+        "le traigo mis tristezas,",
+        "las pongo a sus pies;"
+      ],
+      "text": "A él mis problemas le doy;\nle traigo mis tristezas,\nlas pongo a sus pies;",
+      "rawTimestamp": "00:20:00",
+      "startMs": 20000,
+      "endMs": 41000,
+      "durationMs": 21000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "y cada vez que yo no sé qué debo",
+        "hacer,",
+        "yo le doy mis problemas a él.",
+        "A él mis problemas le doy;"
+      ],
+      "text": "y cada vez que yo no sé qué debo\nhacer,\nyo le doy mis problemas a él.\nA él mis problemas le doy;",
+      "rawTimestamp": "00:41:00",
+      "startMs": 41000,
+      "endMs": 69000,
+      "durationMs": 28000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "le traigo mis tristezas,",
+        "las pongo a sus pies;",
+        "y cada vez que yo no sé qué debo",
+        "hacer,"
+      ],
+      "text": "le traigo mis tristezas,\nlas pongo a sus pies;\ny cada vez que yo no sé qué debo\nhacer,",
+      "rawTimestamp": "01:09:00",
+      "startMs": 69000,
+      "endMs": 90000,
+      "durationMs": 21000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "yo le doy mis tristezas al Señor,",
+        "yo le doy mis problemas a él."
+      ],
+      "text": "yo le doy mis tristezas al Señor,\nyo le doy mis problemas a él.",
+      "rawTimestamp": "01:30:00",
+      "startMs": 90000,
+      "endMs": 121234,
+      "durationMs": 31234
+    }
+  ]
+}

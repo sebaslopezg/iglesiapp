@@ -1,0 +1,123 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 351,
+  "paddedNumber": "351",
+  "title": "Yo tengo gozo",
+  "bibleReference": "Romanos 15:13",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "351 - Yo tengo gozo.mp3",
+      "durationMs": 85671
+    },
+    "instrumental": {
+      "file": "351 - Yo tengo gozo.mp3",
+      "durationMs": 66351
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Yo tengo gozo"
+      ],
+      "text": "Yo tengo gozo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 6000,
+      "durationMs": 6000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Yo tengo gozo, gozo, en mi",
+        "corazón;",
+        "en mi corazón, en mi corazórr"
+      ],
+      "text": "Yo tengo gozo, gozo, en mi\ncorazón;\nen mi corazón, en mi corazórr",
+      "rawTimestamp": "00:06:00",
+      "startMs": 6000,
+      "endMs": 16000,
+      "durationMs": 10000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "yo tengo gozo, gozo, en mi",
+        "corazón.",
+        "iGloria sea a nuestro Dios!"
+      ],
+      "text": "yo tengo gozo, gozo, en mi\ncorazón.\niGloria sea a nuestro Dios!",
+      "rawTimestamp": "00:16:00",
+      "startMs": 16000,
+      "endMs": 25000,
+      "durationMs": 9000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Yo tengo gozo, paz y alegría",
+        "en mi corazón;",
+        "en mi corazón, en mi corazón;"
+      ],
+      "text": "Yo tengo gozo, paz y alegría\nen mi corazón;\nen mi corazón, en mi corazón;",
+      "rawTimestamp": "00:25:00",
+      "startMs": 25000,
+      "endMs": 34000,
+      "durationMs": 9000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "yo tengo gozo, paz y alegría",
+        "en mi corazón.",
+        "iGloria sea a nuestro Dios!"
+      ],
+      "text": "yo tengo gozo, paz y alegría\nen mi corazón.\niGloria sea a nuestro Dios!",
+      "rawTimestamp": "00:34:00",
+      "startMs": 34000,
+      "endMs": 43000,
+      "durationMs": 9000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Yo tengo a Cristo, a Cristo",
+        "en mi corazón;",
+        "en mi corazón; en mi corazón;"
+      ],
+      "text": "Yo tengo a Cristo, a Cristo\nen mi corazón;\nen mi corazón; en mi corazón;",
+      "rawTimestamp": "00:43:00",
+      "startMs": 43000,
+      "endMs": 52000,
+      "durationMs": 9000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "yo tengo a Cristo, a Cristo",
+        "en mi corazón.",
+        "iGloria sea a nuestro Dios!"
+      ],
+      "text": "yo tengo a Cristo, a Cristo\nen mi corazón.\niGloria sea a nuestro Dios!",
+      "rawTimestamp": "00:52:00",
+      "startMs": 52000,
+      "endMs": 85671,
+      "durationMs": 33671
+    }
+  ]
+}

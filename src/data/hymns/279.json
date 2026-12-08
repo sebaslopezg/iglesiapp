@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 279,
+  "paddedNumber": "279",
+  "title": "Transfórmame a tu imagen",
+  "bibleReference": "Romanos 12:1, 2",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "279 - Transformame a tu imagen.mp3",
+      "durationMs": 111046
+    },
+    "instrumental": {
+      "file": "279 - Transformame a tu imagen.mp3",
+      "durationMs": 110890
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Transfórmame a tu imagen"
+      ],
+      "text": "Transfórmame a tu imagen",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 11000,
+      "durationMs": 11000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Hoy pido en oración",
+        "que perdones mi tibieza;",
+        "pues quiero, de corazón,",
+        "consagrarme a ti, Señor."
+      ],
+      "text": "Hoy pido en oración\nque perdones mi tibieza;\npues quiero, de corazón,\nconsagrarme a ti, Señor.",
+      "rawTimestamp": "00:11:00",
+      "startMs": 11000,
+      "endMs": 35000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Renuévame, Señor;",
+        "inspírame valor;",
+        "transfórmame a tu imagen;",
+        "renuévame, Señor."
+      ],
+      "text": "Renuévame, Señor;\ninspírame valor;\ntransfórmame a tu imagen;\nrenuévame, Señor.",
+      "rawTimestamp": "00:35:00",
+      "startMs": 35000,
+      "endMs": 58000,
+      "durationMs": 23000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "A otros quiero llevar",
+        "tu mensaje de esperanza;",
+        "viviendo para servir,",
+        "compartiendo tu amor."
+      ],
+      "text": "A otros quiero llevar\ntu mensaje de esperanza;\nviviendo para servir,\ncompartiendo tu amor.",
+      "rawTimestamp": "00:58:00",
+      "startMs": 58000,
+      "endMs": 82000,
+      "durationMs": 24000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Renuévame, Señor;",
+        "inspírame valor;",
+        "transfórmame a tu imagen;",
+        "renuévame, Señor."
+      ],
+      "text": "Renuévame, Señor;\ninspírame valor;\ntransfórmame a tu imagen;\nrenuévame, Señor.",
+      "rawTimestamp": "01:22:00",
+      "startMs": 82000,
+      "endMs": 111046,
+      "durationMs": 29046
+    }
+  ]
+}

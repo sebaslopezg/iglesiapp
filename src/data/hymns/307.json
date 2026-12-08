@@ -1,0 +1,123 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 307,
+  "paddedNumber": "307",
+  "title": "Roca de la eternidad",
+  "bibleReference": "Salmo 18:2",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "307 - Roca de la eternidad.mp3",
+      "durationMs": 97332
+    },
+    "instrumental": {
+      "file": "307 - Roca de la eternidad.mp3",
+      "durationMs": 97071
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Roca de la eternidad"
+      ],
+      "text": "Roca de la eternidad",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 7000,
+      "durationMs": 7000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Roca de la eternidad,",
+        "fuiste abierta para mí;",
+        "sé mi escondedero fiel;"
+      ],
+      "text": "Roca de la eternidad,\nfuiste abierta para mí;\nsé mi escondedero fiel;",
+      "rawTimestamp": "00:07:00",
+      "startMs": 7000,
+      "endMs": 21000,
+      "durationMs": 14000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "solo encuentro paz en ti,",
+        "rico, limpio manantial",
+        "en el cual lavado fui."
+      ],
+      "text": "solo encuentro paz en ti,\nrico, limpio manantial\nen el cual lavado fui.",
+      "rawTimestamp": "00:21:00",
+      "startMs": 21000,
+      "endMs": 35000,
+      "durationMs": 14000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Aunque fuese siempre fiel,",
+        "aunque llore sin cesar,",
+        "del pecado no podré"
+      ],
+      "text": "Aunque fuese siempre fiel,\naunque llore sin cesar,\ndel pecado no podré",
+      "rawTimestamp": "00:35:00",
+      "startMs": 35000,
+      "endMs": 49000,
+      "durationMs": 14000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "justificación lograr;",
+        "solo en ti teniendo fe,",
+        "salvación podré gozar."
+      ],
+      "text": "justificación lograr;\nsolo en ti teniendo fe,\nsalvación podré gozar.",
+      "rawTimestamp": "00:49:00",
+      "startMs": 49000,
+      "endMs": 63000,
+      "durationMs": 14000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Mientras tenga que vivir",
+        "en el mundo de maldad;",
+        "cuando vaya a responder"
+      ],
+      "text": "Mientras tenga que vivir\nen el mundo de maldad;\ncuando vaya a responder",
+      "rawTimestamp": "01:03:00",
+      "startMs": 63000,
+      "endMs": 77000,
+      "durationMs": 14000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "en tu augusto tribunal,",
+        "sé mi escondedero fiel,",
+        "Roca de la eternidad."
+      ],
+      "text": "en tu augusto tribunal,\nsé mi escondedero fiel,\nRoca de la eternidad.",
+      "rawTimestamp": "01:17:00",
+      "startMs": 77000,
+      "endMs": 97332,
+      "durationMs": 20332
+    }
+  ]
+}

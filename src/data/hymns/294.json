@@ -1,0 +1,171 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 294,
+  "paddedNumber": "294",
+  "title": "En Jesús por fe confío",
+  "bibleReference": "Efesios 2:8",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "294 - En Jesus por fe confio.mp3",
+      "durationMs": 146573
+    },
+    "instrumental": {
+      "file": "294 - En Jesus por fe confio.mp3",
+      "durationMs": 146521
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "En Jesús por fe confío"
+      ],
+      "text": "En Jesús por fe confío",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "En Jesús porfe confío,",
+        "del pecado me salvó;",
+        "y su sangre generosa",
+        "en la cruz por mí vertió."
+      ],
+      "text": "En Jesús porfe confío,\ndel pecado me salvó;\ny su sangre generosa\nen la cruz por mí vertió.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 26000,
+      "durationMs": 18000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "De los hombres los pecados",
+        "él cargó con sumisión,",
+        "consumando por los siglos",
+        "nuestra eterna redención."
+      ],
+      "text": "De los hombres los pecados\nél cargó con sumisión,\nconsumando por los siglos\nnuestra eterna redención.",
+      "rawTimestamp": "00:26:00",
+      "startMs": 26000,
+      "endMs": 43000,
+      "durationMs": 17000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Consumando por los siglos",
+        "nuestra eterna redención."
+      ],
+      "text": "Consumando por los siglos\nnuestra eterna redención.",
+      "rawTimestamp": "00:43:00",
+      "startMs": 43000,
+      "endMs": 52000,
+      "durationMs": 9000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Salvación ofrece al hombre",
+        "que abandone todo error,",
+        "y en la fe de Jesucristo",
+        "se encamine con fervor."
+      ],
+      "text": "Salvación ofrece al hombre\nque abandone todo error,\ny en la fe de Jesucristo\nse encamine con fervor.",
+      "rawTimestamp": "00:52:00",
+      "startMs": 52000,
+      "endMs": 70000,
+      "durationMs": 18000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Él es padre cariñoso,",
+        "es amigo siempre fiel,",
+        "y conforta nuestras penas"
+      ],
+      "text": "Él es padre cariñoso,\nes amigo siempre fiel,\ny conforta nuestras penas",
+      "rawTimestamp": "01:10:00",
+      "startMs": 70000,
+      "endMs": 83000,
+      "durationMs": 13000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "si llegámonos a él,",
+        "y conforta nuestras penas",
+        "si llegámonos a él."
+      ],
+      "text": "si llegámonos a él,\ny conforta nuestras penas\nsi llegámonos a él.",
+      "rawTimestamp": "01:23:00",
+      "startMs": 83000,
+      "endMs": 96000,
+      "durationMs": 13000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Vida eterna nos ofrece",
+        "y gratuita salvación,",
+        "si dejamos el pecado",
+        "implorando su perdón."
+      ],
+      "text": "Vida eterna nos ofrece\ny gratuita salvación,\nsi dejamos el pecado\nimplorando su perdón.",
+      "rawTimestamp": "01:36:00",
+      "startMs": 96000,
+      "endMs": 115000,
+      "durationMs": 19000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Nos absuelve y nos sostiene",
+        "cuando asedia tentaci ón;",
+        "da consuelo al afligido"
+      ],
+      "text": "Nos absuelve y nos sostiene\ncuando asedia tentaci ón;\nda consuelo al afligido",
+      "rawTimestamp": "01:55:00",
+      "startMs": 115000,
+      "endMs": 128000,
+      "durationMs": 13000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "y abrumado corazón,",
+        "da consuelo al afligido",
+        "y abrumado corazón."
+      ],
+      "text": "y abrumado corazón,\nda consuelo al afligido\ny abrumado corazón.",
+      "rawTimestamp": "02:08:00",
+      "startMs": 128000,
+      "endMs": 146573,
+      "durationMs": 18573
+    }
+  ]
+}

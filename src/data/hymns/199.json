@@ -1,0 +1,127 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 199,
+  "paddedNumber": "199",
+  "title": "Movidos por tu Espíritu",
+  "bibleReference": "Hechos 1:8",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "199 - Movidos por tu Espiritu.mp3",
+      "durationMs": 121495
+    },
+    "instrumental": {
+      "file": "199 - Movidos por tu Espiritu.mp3",
+      "durationMs": 121234
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Movidos por tu Espíritu"
+      ],
+      "text": "Movidos por tu Espíritu",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 13000,
+      "durationMs": 13000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Movidos portu Espíritu, Señor,",
+        "—podemos alcanzar consagración,",
+        "lanzarnos a los campos con fervor",
+        "sirviéndote con gozo y devoción."
+      ],
+      "text": "Movidos portu Espíritu, Señor,\n—podemos alcanzar consagración,\nlanzarnos a los campos con fervor\nsirviéndote con gozo y devoción.",
+      "rawTimestamp": "00:13:00",
+      "startMs": 13000,
+      "endMs": 36000,
+      "durationMs": 23000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Muévenos, Señor; muévenos,",
+        "eñor.",
+        "Muévanos tu Espíritu, Señor. —"
+      ],
+      "text": "Muévenos, Señor; muévenos,\neñor.\nMuévanos tu Espíritu, Señor. —",
+      "rawTimestamp": "00:36:00",
+      "startMs": 36000,
+      "endMs": 48000,
+      "durationMs": 12000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "El mundo necesita tu poder,",
+        "vencer al enemigo, conquistar",
+        "el Reino de justicia y conocer—",
+        "a que tiene virtud para salvar:"
+      ],
+      "text": "El mundo necesita tu poder,\nvencer al enemigo, conquistar\nel Reino de justicia y conocer—\na que tiene virtud para salvar:",
+      "rawTimestamp": "00:48:00",
+      "startMs": 48000,
+      "endMs": 71000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Muévenos, Señor; muévenos,",
+        "eñor.",
+        "Muévanos tu Espíritu, Señor. —"
+      ],
+      "text": "Muévenos, Señor; muévenos,\neñor.\nMuévanos tu Espíritu, Señor. —",
+      "rawTimestamp": "01:11:00",
+      "startMs": 71000,
+      "endMs": 83000,
+      "durationMs": 12000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Tu iglesia está despierta y en pie,",
+        "ungida con tu Espíritu de amor.",
+        "Unidos marcharemos por la fe",
+        "en Cristo nuestro amante",
+        "Redentor."
+      ],
+      "text": "Tu iglesia está despierta y en pie,\nungida con tu Espíritu de amor.\nUnidos marcharemos por la fe\nen Cristo nuestro amante\nRedentor.",
+      "rawTimestamp": "01:23:00",
+      "startMs": 83000,
+      "endMs": 105000,
+      "durationMs": 22000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Muévenos, Señor; muévenos,",
+        "eñor.",
+        "Muévanos tu Espíritu, Señor. —"
+      ],
+      "text": "Muévenos, Señor; muévenos,\neñor.\nMuévanos tu Espíritu, Señor. —",
+      "rawTimestamp": "01:45:00",
+      "startMs": 105000,
+      "endMs": 121495,
+      "durationMs": 16495
+    }
+  ]
+}

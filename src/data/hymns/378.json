@@ -1,0 +1,142 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 378,
+  "paddedNumber": "378",
+  "title": "¡Oh, qué amigo nos es Cristo!",
+  "bibleReference": "Filipenses 4:6",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "378 - Oh, que amigo nos es Cristo.mp3",
+      "durationMs": 172199
+    },
+    "instrumental": {
+      "file": "378 - Oh, que amigo nos es Cristo.mp3",
+      "durationMs": 171833
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¡Oh, qué amigo nos es Cristo!"
+      ],
+      "text": "¡Oh, qué amigo nos es Cristo!",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "iOh, qué amigo nos es",
+        "Cristo!",
+        "Él sintió nuestra aflicción",
+        "y nos manda que llevemos"
+      ],
+      "text": "iOh, qué amigo nos es\nCristo!\nÉl sintió nuestra aflicción\ny nos manda que llevemos",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 30000,
+      "durationMs": 20000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "todo a Dios en oración.",
+        "¿Vive el hombre desprovist",
+        "de consuelo y protección?"
+      ],
+      "text": "todo a Dios en oración.\n¿Vive el hombre desprovist\nde consuelo y protección?",
+      "rawTimestamp": "00:30:00",
+      "startMs": 30000,
+      "endMs": 49000,
+      "durationMs": 19000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Es porque no tiene dicho",
+        "todo a Dios en oración."
+      ],
+      "text": "Es porque no tiene dicho\ntodo a Dios en oración.",
+      "rawTimestamp": "00:49:00",
+      "startMs": 49000,
+      "endMs": 62000,
+      "durationMs": 13000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "¿Vives débil y cargado",
+        "de temor y tentación?",
+        "A Jesús, tu amigo eterno,",
+        "cuenta todo en oración."
+      ],
+      "text": "¿Vives débil y cargado\nde temor y tentación?\nA Jesús, tu amigo eterno,\ncuenta todo en oración.",
+      "rawTimestamp": "01:02:00",
+      "startMs": 62000,
+      "endMs": 87000,
+      "durationMs": 25000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "¿Te desprecian tus amigos?",
+        "Dilo a él en oración:",
+        "en sus brazos cariñosos",
+        "paz tendrá tu corazón."
+      ],
+      "text": "¿Te desprecian tus amigos?\nDilo a él en oración:\nen sus brazos cariñosos\npaz tendrá tu corazón.",
+      "rawTimestamp": "01:27:00",
+      "startMs": 87000,
+      "endMs": 113000,
+      "durationMs": 26000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Jesucristo es nuestro amigo;",
+        "de esto pruebas mil mostró",
+        "al sufrir el cruel castigo",
+        "que el culpable mereció."
+      ],
+      "text": "Jesucristo es nuestro amigo;\nde esto pruebas mil mostró\nal sufrir el cruel castigo\nque el culpable mereció.",
+      "rawTimestamp": "01:53:00",
+      "startMs": 113000,
+      "endMs": 138000,
+      "durationMs": 25000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Y su pueblo redimido",
+        "hallará seguridad",
+        "fiando en este amigo eterno",
+        "y esperando en su bondad."
+      ],
+      "text": "Y su pueblo redimido\nhallará seguridad\nfiando en este amigo eterno\ny esperando en su bondad.",
+      "rawTimestamp": "02:18:00",
+      "startMs": 138000,
+      "endMs": 172199,
+      "durationMs": 34199
+    }
+  ]
+}

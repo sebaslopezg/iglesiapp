@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 99,
+  "paddedNumber": "099",
+  "title": "Jamás podrá alguien separarnos",
+  "bibleReference": "Romanos 8:38, 39",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "099 - Jamas podra alguien separarnos.mp3",
+      "durationMs": 187010
+    },
+    "instrumental": {
+      "file": "099 - Jamas podra alguien separarnos.mp3",
+      "durationMs": 188056
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Jamás podrá alguien separarnos"
+      ],
+      "text": "Jamás podrá alguien separarnos",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 13000,
+      "durationMs": 13000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Jamás podrá alguien separarnos",
+        "de Cristo nuestro Redentor",
+        "ni cosa alguna arrebatarnos",
+        "el gozo de su tierno amor:"
+      ],
+      "text": "Jamás podrá alguien separarnos\nde Cristo nuestro Redentor\nni cosa alguna arrebatarnos\nel gozo de su tierno amor:",
+      "rawTimestamp": "00:13:00",
+      "startMs": 13000,
+      "endMs": 40000,
+      "durationMs": 27000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "ni luchas, pruebas o dolores,",
+        "ni amenazas o aflicción;",
+        "ni aun este mundo y sus",
+        "honores,",
+        "su pompa, gloria y tentación."
+      ],
+      "text": "ni luchas, pruebas o dolores,\nni amenazas o aflicción;\nni aun este mundo y sus\nhonores,\nsu pompa, gloria y tentación.",
+      "rawTimestamp": "00:40:00",
+      "startMs": 40000,
+      "endMs": 66000,
+      "durationMs": 26000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Con furia loca lo azotaron,",
+        "y así humillaron al Señor,",
+        "y sin piedad atravesaron",
+        "las manos de mi Salvador."
+      ],
+      "text": "Con furia loca lo azotaron,\ny así humillaron al Señor,\ny sin piedad atravesaron\nlas manos de mi Salvador.",
+      "rawTimestamp": "01:06:00",
+      "startMs": 66000,
+      "endMs": 90000,
+      "durationMs": 24000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "A esos pies que lo llevaron",
+        "a dar salud y a bendecir,",
+        "horribles clavos traspasaron,",
+        "la suerte humana al compartir."
+      ],
+      "text": "A esos pies que lo llevaron\na dar salud y a bendecir,\nhorribles clavos traspasaron,\nla suerte humana al compartir.",
+      "rawTimestamp": "01:30:00",
+      "startMs": 90000,
+      "endMs": 115000,
+      "durationMs": 25000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Qué horror que por mi vil pecado",
+        "el Salvador así sufrió,",
+        "que por mis culpas fue azotado",
+        "y burlas crueles recibió."
+      ],
+      "text": "Qué horror que por mi vil pecado\nel Salvador así sufrió,\nque por mis culpas fue azotado\ny burlas crueles recibió.",
+      "rawTimestamp": "01:55:00",
+      "startMs": 115000,
+      "endMs": 138000,
+      "durationMs": 23000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "¿Ingratos hemos de alejarnos",
+        "de Aquel que tanto nos amó,",
+        "y con anhelo de salvarnos",
+        "su propia vida entregó?"
+      ],
+      "text": "¿Ingratos hemos de alejarnos\nde Aquel que tanto nos amó,\ny con anhelo de salvarnos\nsu propia vida entregó?",
+      "rawTimestamp": "02:18:00",
+      "startMs": 138000,
+      "endMs": 187010,
+      "durationMs": 49010
+    }
+  ]
+}

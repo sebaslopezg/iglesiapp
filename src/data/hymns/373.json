@@ -1,0 +1,163 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 373,
+  "paddedNumber": "373",
+  "title": "Mi Redentor es Cristo",
+  "bibleReference": "Isaías 43:1",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "373 - Mi Redentor es Cristo.mp3",
+      "durationMs": 185495
+    },
+    "instrumental": {
+      "file": "373 - Mi Redentor es Cristo.mp3",
+      "durationMs": 185652
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Mi Redentor es Cristo"
+      ],
+      "text": "Mi Redentor es Cristo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 15000,
+      "durationMs": 15000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Mi Redentor es Cristo,",
+        "mi gozo y mi canción;",
+        "me salva, y me consuela",
+        "en horas de aflicción."
+      ],
+      "text": "Mi Redentor es Cristo,\nmi gozo y mi canción;\nme salva, y me consuela\nen horas de aflicción.",
+      "rawTimestamp": "00:15:00",
+      "startMs": 15000,
+      "endMs": 36000,
+      "durationMs": 21000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "iOh, Salvador bendito,",
+        "mi canto elevo a ti;",
+        "cual tú no tengo amigo",
+        "que me ame tanto aquí!"
+      ],
+      "text": "iOh, Salvador bendito,\nmi canto elevo a ti;\ncual tú no tengo amigo\nque me ame tanto aquí!",
+      "rawTimestamp": "00:36:00",
+      "startMs": 36000,
+      "endMs": 56000,
+      "durationMs": 20000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "En todos mis afanes",
+        "alivio y luz me das;",
+        "aunque ande en negras",
+        "sombras",
+        "no dudaré jamás."
+      ],
+      "text": "En todos mis afanes\nalivio y luz me das;\naunque ande en negras\nsombras\nno dudaré jamás.",
+      "rawTimestamp": "00:56:00",
+      "startMs": 56000,
+      "endMs": 76000,
+      "durationMs": 20000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "iOh, Salvador bendito,",
+        "mi canto elevo a ti;",
+        "cual tú no tengo amigo",
+        "que me ame tanto aquí!"
+      ],
+      "text": "iOh, Salvador bendito,\nmi canto elevo a ti;\ncual tú no tengo amigo\nque me ame tanto aquí!",
+      "rawTimestamp": "01:16:00",
+      "startMs": 76000,
+      "endMs": 97000,
+      "durationMs": 21000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Jesús, en ti confío,",
+        "amigo y guía fiel;",
+        "te quiero más que al",
+        "mundo",
+        "y cuanto se halla en él."
+      ],
+      "text": "Jesús, en ti confío,\namigo y guía fiel;\nte quiero más que al\nmundo\ny cuanto se halla en él.",
+      "rawTimestamp": "01:37:00",
+      "startMs": 97000,
+      "endMs": 117000,
+      "durationMs": 20000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "iOh, Salvador bendito,",
+        "mi canto elevo a ti;",
+        "cual tú no tengo amigo",
+        "que me ame tanto aquí!"
+      ],
+      "text": "iOh, Salvador bendito,\nmi canto elevo a ti;\ncual tú no tengo amigo\nque me ame tanto aquí!",
+      "rawTimestamp": "01:57:00",
+      "startMs": 117000,
+      "endMs": 138000,
+      "durationMs": 21000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Serás de mi alma el gozo",
+        "aquí donde hay maldad;",
+        "también serás mi dicha",
+        "allá en la eternidad."
+      ],
+      "text": "Serás de mi alma el gozo\naquí donde hay maldad;\ntambién serás mi dicha\nallá en la eternidad.",
+      "rawTimestamp": "02:18:00",
+      "startMs": 138000,
+      "endMs": 158000,
+      "durationMs": 20000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "iOh, Salvador bendito,",
+        "mi canto elevo a ti;",
+        "cual tú no tengo amigo",
+        "que me ame tanto aquí!"
+      ],
+      "text": "iOh, Salvador bendito,\nmi canto elevo a ti;\ncual tú no tengo amigo\nque me ame tanto aquí!",
+      "rawTimestamp": "02:38:00",
+      "startMs": 158000,
+      "endMs": 185495,
+      "durationMs": 27495
+    }
+  ]
+}

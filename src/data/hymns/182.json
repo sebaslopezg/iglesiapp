@@ -1,0 +1,113 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 182,
+  "paddedNumber": "182",
+  "title": "Veremos a Cristo",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "182 - Veremos a Cristo.mp3",
+      "durationMs": 211774
+    },
+    "instrumental": {
+      "file": "182 - Veremos a Cristo.mp3",
+      "durationMs": 211096
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Veremos a Cristo"
+      ],
+      "text": "Veremos a Cristo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "El cielo se abrirá y le dará paso;",
+        "millones de estrellas lo alabarán.",
+        "Su mirada radiante nos dará santo",
+        "gozo",
+        "y contemplaremos al Salvador."
+      ],
+      "text": "El cielo se abrirá y le dará paso;\nmillones de estrellas lo alabarán.\nSu mirada radiante nos dará santo\ngozo\ny contemplaremos al Salvador.",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 57000,
+      "durationMs": 48000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Veremos a Cristo, al Rey veremos",
+        "cara a cara en toda su gloria.",
+        "Veremos a Cristo, al Rey veremos",
+        "cara a cara, al Rey y Señor."
+      ],
+      "text": "Veremos a Cristo, al Rey veremos\ncara a cara en toda su gloria.\nVeremos a Cristo, al Rey veremos\ncara a cara, al Rey y Señor.",
+      "rawTimestamp": "00:57:00",
+      "startMs": 57000,
+      "endMs": 106000,
+      "durationMs": 49000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Trompeta se oirá llamando a los",
+        "muertos;",
+        "del sueño despertarán, a vida",
+        "eternal."
+      ],
+      "text": "Trompeta se oirá llamando a los\nmuertos;\ndel sueño despertarán, a vida\neternal.",
+      "rawTimestamp": "01:46:00",
+      "startMs": 106000,
+      "endMs": 130000,
+      "durationMs": 24000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Y los que estemos vivos,",
+        "transformados seremos",
+        "y contemplaremos al Salvador."
+      ],
+      "text": "Y los que estemos vivos,\ntransformados seremos\ny contemplaremos al Salvador.",
+      "rawTimestamp": "02:10:00",
+      "startMs": 130000,
+      "endMs": 154000,
+      "durationMs": 24000
+    },
+    {
+      "index": 6,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Veremos a Cristo, al Rey veremos",
+        "cara a cara en toda su gloria.",
+        "Veremos a Cristo, al Rey veremos",
+        "cara a cara, al Rey y Señor."
+      ],
+      "text": "Veremos a Cristo, al Rey veremos\ncara a cara en toda su gloria.\nVeremos a Cristo, al Rey veremos\ncara a cara, al Rey y Señor.",
+      "rawTimestamp": "02:34:00",
+      "startMs": 154000,
+      "endMs": 211774,
+      "durationMs": 57774
+    }
+  ]
+}

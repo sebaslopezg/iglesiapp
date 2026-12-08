@@ -1,0 +1,221 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 593,
+  "paddedNumber": "593",
+  "title": "Hogar de mis recuerdos",
+  "bibleReference": "2 Timoteo 1:5",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "593 - Hogar de mis recuerdos.mp3",
+      "durationMs": 284134
+    },
+    "instrumental": {
+      "file": "593 - Hogar de mis recuerdos.mp3",
+      "durationMs": 284082
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Hogar de mis recuerdos"
+      ],
+      "text": "Hogar de mis recuerdos",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 25000,
+      "durationMs": 25000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Hogar de mis recuerdos,",
+        "a ti volver anhelo;",
+        "no hay sitio bajo el cielo",
+        "más dulce que el hogar."
+      ],
+      "text": "Hogar de mis recuerdos,\na ti volver anhelo;\nno hay sitio bajo el cielo\nmás dulce que el hogar.",
+      "rawTimestamp": "00:25:00",
+      "startMs": 25000,
+      "endMs": 46000,
+      "durationMs": 21000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Posara yo en palacios,",
+        "corriendo el mundo entero,",
+        "a todos yo prefiero",
+        "mi hogar, mi dulce hogar."
+      ],
+      "text": "Posara yo en palacios,\ncorriendo el mundo entero,\na todos yo prefiero\nmi hogar, mi dulce hogar.",
+      "rawTimestamp": "00:46:00",
+      "startMs": 46000,
+      "endMs": 67000,
+      "durationMs": 21000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iMi hogar, mi hogar!",
+        "No hay sitio bajo el cielo",
+        "más dulce que mi hogar."
+      ],
+      "text": "iMi hogar, mi hogar!\nNo hay sitio bajo el cielo\nmás dulce que mi hogar.",
+      "rawTimestamp": "01:07:00",
+      "startMs": 67000,
+      "endMs": 87000,
+      "durationMs": 20000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Allí la luz del cielo",
+        "desciende más serena;",
+        "de mil delicias llena",
+        "la dicha del hogar."
+      ],
+      "text": "Allí la luz del cielo\ndesciende más serena;\nde mil delicias llena\nla dicha del hogar.",
+      "rawTimestamp": "01:27:00",
+      "startMs": 87000,
+      "endMs": 109000,
+      "durationMs": 22000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Allí las horas corren",
+        "más breves y gozosas;",
+        "memorias muy dichosas",
+        "nos hablan sin cesar."
+      ],
+      "text": "Allí las horas corren\nmás breves y gozosas;\nmemorias muy dichosas\nnos hablan sin cesar.",
+      "rawTimestamp": "01:49:00",
+      "startMs": 109000,
+      "endMs": 129000,
+      "durationMs": 20000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iMi hogar, mi hogar!",
+        "No hay sitio bajo el cielo",
+        "más dulce que mi hogar."
+      ],
+      "text": "iMi hogar, mi hogar!\nNo hay sitio bajo el cielo\nmás dulce que mi hogar.",
+      "rawTimestamp": "02:09:00",
+      "startMs": 129000,
+      "endMs": 153000,
+      "durationMs": 24000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Más quiero que placeres",
+        "que brinda tierra extraña,",
+        "volver a la cabaña",
+        "de mi tranquilo hogar."
+      ],
+      "text": "Más quiero que placeres\nque brinda tierra extraña,\nvolver a la cabaña\nde mi tranquilo hogar.",
+      "rawTimestamp": "02:33:00",
+      "startMs": 153000,
+      "endMs": 176000,
+      "durationMs": 23000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Allí mis pajarillos",
+        "me alegran con sus cantos;",
+        "allí con mil encantos",
+        "está la dulce paz."
+      ],
+      "text": "Allí mis pajarillos\nme alegran con sus cantos;\nallí con mil encantos\nestá la dulce paz.",
+      "rawTimestamp": "02:56:00",
+      "startMs": 176000,
+      "endMs": 197000,
+      "durationMs": 21000
+    },
+    {
+      "index": 10,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iMi hogar, mi hogar!",
+        "No hay sitio bajo el cielo",
+        "más dulce que mi hogar."
+      ],
+      "text": "iMi hogar, mi hogar!\nNo hay sitio bajo el cielo\nmás dulce que mi hogar.",
+      "rawTimestamp": "03:17:00",
+      "startMs": 197000,
+      "endMs": 214000,
+      "durationMs": 17000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Un día muy cercano",
+        "iré al hogar celeste,",
+        "de dicha inefable,",
+        "reposo y solaz."
+      ],
+      "text": "Un día muy cercano\niré al hogar celeste,\nde dicha inefable,\nreposo y solaz.",
+      "rawTimestamp": "03:34:00",
+      "startMs": 214000,
+      "endMs": 235000,
+      "durationMs": 21000
+    },
+    {
+      "index": 12,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Allí no habrá más llanto,",
+        "enfermedad, ni muerte;",
+        "rebosará mi mente",
+        "de gozo, amor y paz."
+      ],
+      "text": "Allí no habrá más llanto,\nenfermedad, ni muerte;\nrebosará mi mente\nde gozo, amor y paz.",
+      "rawTimestamp": "03:55:00",
+      "startMs": 235000,
+      "endMs": 256000,
+      "durationMs": 21000
+    },
+    {
+      "index": 13,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iMi hogar, mi hogar!",
+        "Anhelo ir al cielo,",
+        "mi eterno y dulce hogar."
+      ],
+      "text": "iMi hogar, mi hogar!\nAnhelo ir al cielo,\nmi eterno y dulce hogar.",
+      "rawTimestamp": "04:16:00",
+      "startMs": 256000,
+      "endMs": 284134,
+      "durationMs": 28134
+    }
+  ]
+}

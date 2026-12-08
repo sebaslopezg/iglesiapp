@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 341,
+  "paddedNumber": "341",
+  "title": "Más cerca del hogar",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "341 - Mas cerca del hogar.mp3",
+      "durationMs": 123872
+    },
+    "instrumental": {
+      "file": "341 - Mas cerca del hogar.mp3",
+      "durationMs": 123873
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Más cerca del hogar"
+      ],
+      "text": "Más cerca del hogar",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 14000,
+      "durationMs": 14000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "La Biblia asegura que Jesús",
+        "muy pronto en las nubes volverá.",
+        "iPrepárate, mi hermano,",
+        "porque hoy",
+        "más cerca estamos del hogar!"
+      ],
+      "text": "La Biblia asegura que Jesús\nmuy pronto en las nubes volverá.\niPrepárate, mi hermano,\nporque hoy\nmás cerca estamos del hogar!",
+      "rawTimestamp": "00:14:00",
+      "startMs": 14000,
+      "endMs": 38000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Más cerca del hogar,",
+        "más cerca del hogar,",
+        "más cerca estamos hoy que ayer,",
+        "más cerca del hogar."
+      ],
+      "text": "Más cerca del hogar,\nmás cerca del hogar,\nmás cerca estamos hoy que ayer,\nmás cerca del hogar.",
+      "rawTimestamp": "00:38:00",
+      "startMs": 38000,
+      "endMs": 65000,
+      "durationMs": 27000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "La obra ya debemos terminar,",
+        "pues muchos necesitan conocer.",
+        "Las buenas nuevas hay que",
+        "proclamar:",
+        "iMás cerca estamos del hogar!"
+      ],
+      "text": "La obra ya debemos terminar,\npues muchos necesitan conocer.\nLas buenas nuevas hay que\nproclamar:\niMás cerca estamos del hogar!",
+      "rawTimestamp": "01:05:00",
+      "startMs": 65000,
+      "endMs": 88000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Más cerca del hogar,",
+        "más cerca del hogar,",
+        "más cerca estamos hoy que ayer,",
+        "más cerca del hogar."
+      ],
+      "text": "Más cerca del hogar,\nmás cerca del hogar,\nmás cerca estamos hoy que ayer,\nmás cerca del hogar.",
+      "rawTimestamp": "01:28:00",
+      "startMs": 88000,
+      "endMs": 123872,
+      "durationMs": 35872
+    }
+  ]
+}

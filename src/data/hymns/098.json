@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 98,
+  "paddedNumber": "098",
+  "title": "Rostro divino",
+  "bibleReference": "Isaías 53:5",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "098 - Rostro divino.mp3",
+      "durationMs": 134165
+    },
+    "instrumental": {
+      "file": "098 - Rostro divino.mp3",
+      "durationMs": 134165
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Rostro divino"
+      ],
+      "text": "Rostro divino",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 6000,
+      "durationMs": 6000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Rostro divino, ensangrentado;",
+        "cuerpo llagado por nuestro bien,",
+        "calma, benigno, justos enojos,",
+        "lloren los ojos que asíte ven."
+      ],
+      "text": "Rostro divino, ensangrentado;\ncuerpo llagado por nuestro bien,\ncalma, benigno, justos enojos,\nlloren los ojos que asíte ven.",
+      "rawTimestamp": "00:06:00",
+      "startMs": 6000,
+      "endMs": 36000,
+      "durationMs": 30000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Manos preciosas, tan laceradas,",
+        "por mí clavadas en una cruz.",
+        "En este valle sean mi guía,",
+        "mi alegría, fiel norte y luz."
+      ],
+      "text": "Manos preciosas, tan laceradas,\npor mí clavadas en una cruz.\nEn este valle sean mi guía,\nmi alegría, fiel norte y luz.",
+      "rawTimestamp": "00:36:00",
+      "startMs": 36000,
+      "endMs": 67000,
+      "durationMs": 31000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Tus pies heridos, Cristo paciente,",
+        "yo indiferente los taladré.",
+        "Mas penitente, hoy que te adoro,",
+        "tu gracia imploro: Señor, pequé."
+      ],
+      "text": "Tus pies heridos, Cristo paciente,\nyo indiferente los taladré.\nMas penitente, hoy que te adoro,\ntu gracia imploro: Señor, pequé.",
+      "rawTimestamp": "01:07:00",
+      "startMs": 67000,
+      "endMs": 98000,
+      "durationMs": 31000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Crucificado en un madero,",
+        "manso Cordero, mueres por mí.",
+        "Por eso el alma triste y llorosa",
+        "suspira ansiosa, Señor, por ti."
+      ],
+      "text": "Crucificado en un madero,\nmanso Cordero, mueres por mí.\nPor eso el alma triste y llorosa\nsuspira ansiosa, Señor, por ti.",
+      "rawTimestamp": "01:38:00",
+      "startMs": 98000,
+      "endMs": 134165,
+      "durationMs": 36165
+    }
+  ]
+}

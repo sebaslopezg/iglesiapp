@@ -1,0 +1,181 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 461,
+  "paddedNumber": "461",
+  "title": "A tu lado anhelo estar",
+  "bibleReference": "Salmo 40:17",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "461 - A tu lado anhelo estar.mp3",
+      "durationMs": 180845
+    },
+    "instrumental": {
+      "file": "461 - A tu lado anhelo estar.mp3",
+      "durationMs": 180767
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "A tu lado anhelo estar"
+      ],
+      "text": "A tu lado anhelo estar",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 24000,
+      "durationMs": 24000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Oh, Señor, muy débil soy;",
+        "guárdame de todo mal.",
+        "Solo en ti seguro estoy;"
+      ],
+      "text": "Oh, Señor, muy débil soy;\nguárdame de todo mal.\nSolo en ti seguro estoy;",
+      "rawTimestamp": "00:24:00",
+      "startMs": 24000,
+      "endMs": 43000,
+      "durationMs": 19000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "junto a ti, mi Jesús, quiero",
+        "andar."
+      ],
+      "text": "junto a ti, mi Jesús, quiero\nandar.",
+      "rawTimestamp": "00:43:00",
+      "startMs": 43000,
+      "endMs": 50000,
+      "durationMs": 7000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "A tu lado anhelo estar;",
+        "es mi ruego, mi Señor.",
+        "Diariamente junto a ti,"
+      ],
+      "text": "A tu lado anhelo estar;\nes mi ruego, mi Señor.\nDiariamente junto a ti,",
+      "rawTimestamp": "00:50:00",
+      "startMs": 50000,
+      "endMs": 68000,
+      "durationMs": 18000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "guíame para andar en tu",
+        "amor."
+      ],
+      "text": "guíame para andar en tu\namor.",
+      "rawTimestamp": "01:08:00",
+      "startMs": 68000,
+      "endMs": 74000,
+      "durationMs": 6000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "En las pruebas y el dolor,",
+        "cuando acosa el tentador,",
+        "solo tú, Señor Jesús,",
+        "eres mi fortaleza y luz."
+      ],
+      "text": "En las pruebas y el dolor,\ncuando acosa el tentador,\nsolo tú, Señor Jesús,\neres mi fortaleza y luz.",
+      "rawTimestamp": "01:14:00",
+      "startMs": 74000,
+      "endMs": 99000,
+      "durationMs": 25000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "A tu lado anhelo estar;",
+        "es mi ruego, mi Señor.",
+        "Diariamente junto a ti,"
+      ],
+      "text": "A tu lado anhelo estar;\nes mi ruego, mi Señor.\nDiariamente junto a ti,",
+      "rawTimestamp": "01:39:00",
+      "startMs": 99000,
+      "endMs": 117000,
+      "durationMs": 18000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "guíame para andar en tu",
+        "amor."
+      ],
+      "text": "guíame para andar en tu\namor.",
+      "rawTimestamp": "01:57:00",
+      "startMs": 117000,
+      "endMs": 124000,
+      "durationMs": 7000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Junto a ti, mi Salvador,",
+        "para siempre quiero estar.",
+        "Oh, condúceme al final,",
+        "atu dulce hogar celestial."
+      ],
+      "text": "Junto a ti, mi Salvador,\npara siempre quiero estar.\nOh, condúceme al final,\natu dulce hogar celestial.",
+      "rawTimestamp": "02:04:00",
+      "startMs": 124000,
+      "endMs": 148000,
+      "durationMs": 24000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "A tu lado anhelo estar;",
+        "es mi ruego, mi Señor.",
+        "Diariamente junto a ti,"
+      ],
+      "text": "A tu lado anhelo estar;\nes mi ruego, mi Señor.\nDiariamente junto a ti,",
+      "rawTimestamp": "02:28:00",
+      "startMs": 148000,
+      "endMs": 166000,
+      "durationMs": 18000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "guíame para andar en tu",
+        "amor."
+      ],
+      "text": "guíame para andar en tu\namor.",
+      "rawTimestamp": "02:46:00",
+      "startMs": 166000,
+      "endMs": 180845,
+      "durationMs": 14845
+    }
+  ]
+}

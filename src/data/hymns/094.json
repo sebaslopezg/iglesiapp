@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 94,
+  "paddedNumber": "094",
+  "title": "Sangró mi soberano Dios",
+  "bibleReference": "Lucas 23:42",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "094 - Sangro mi soberano Dios.mp3",
+      "durationMs": 99317
+    },
+    "instrumental": {
+      "file": "094 - Sangro mi soberano Dios.mp3",
+      "durationMs": 99788
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Sangró mi soberano Dios"
+      ],
+      "text": "Sangró mi soberano Dios",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 17000,
+      "durationMs": 17000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Sangró mi soberano Dios,",
+        "murió mi Salvador.",
+        "Su vida quiso entregar",
+        "por mí, tan pecador."
+      ],
+      "text": "Sangró mi soberano Dios,\nmurió mi Salvador.\nSu vida quiso entregar\npor mí, tan pecador.",
+      "rawTimestamp": "00:17:00",
+      "startMs": 17000,
+      "endMs": 35000,
+      "durationMs": 18000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Y yo, contrito, al ver su cruz,",
+        "el rostro encubriré;",
+        "con lágrimas de gratitud",
+        "mi alma inundaré."
+      ],
+      "text": "Y yo, contrito, al ver su cruz,\nel rostro encubriré;\ncon lágrimas de gratitud\nmi alma inundaré.",
+      "rawTimestamp": "00:35:00",
+      "startMs": 35000,
+      "endMs": 55000,
+      "durationMs": 20000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Mas no con llanto pagaré",
+        "la deuda de su amor.",
+        "Mi ser entero yo te doy,",
+        "ino puedo más, Señor!"
+      ],
+      "text": "Mas no con llanto pagaré\nla deuda de su amor.\nMi ser entero yo te doy,\nino puedo más, Señor!",
+      "rawTimestamp": "00:55:00",
+      "startMs": 55000,
+      "endMs": 74000,
+      "durationMs": 19000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "iOh, Salvador, ayúdame;",
+        "que sea fiel a ti;",
+        "y cuando en gloria reines tú,",
+        "acuérdate de mí!"
+      ],
+      "text": "iOh, Salvador, ayúdame;\nque sea fiel a ti;\ny cuando en gloria reines tú,\nacuérdate de mí!",
+      "rawTimestamp": "01:14:00",
+      "startMs": 74000,
+      "endMs": 99317,
+      "durationMs": 25317
+    }
+  ]
+}

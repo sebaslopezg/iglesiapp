@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 587,
+  "paddedNumber": "587",
+  "title": "Te dedicamos, oh Señor",
+  "bibleReference": "Isaías 5",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "587 - Te dedicamos, oh Senor.mp3",
+      "durationMs": 91742
+    },
+    "instrumental": {
+      "file": "587 - Te dedicamos, oh Senor.mp3",
+      "durationMs": 71053
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Te dedicamos, oh Señor"
+      ],
+      "text": "Te dedicamos, oh Señor",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 11000,
+      "durationMs": 11000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Te dedicamos, oh Señor,",
+        "hoy esta casa de oración.",
+        "Con gratitud y devoción",
+        "la consagramos a tu honor."
+      ],
+      "text": "Te dedicamos, oh Señor,\nhoy esta casa de oración.\nCon gratitud y devoción\nla consagramos a tu honor.",
+      "rawTimestamp": "00:11:00",
+      "startMs": 11000,
+      "endMs": 36000,
+      "durationMs": 25000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Que tu presencia siempre aquí",
+        "sea un refugio al mortal.",
+        "Escucha toda oración",
+        "y acepta nuestra adoración."
+      ],
+      "text": "Que tu presencia siempre aquí\nsea un refugio al mortal.\nEscucha toda oración\ny acepta nuestra adoración.",
+      "rawTimestamp": "00:36:00",
+      "startMs": 36000,
+      "endMs": 59000,
+      "durationMs": 23000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Oh, Padre, ven a bendecir",
+        "este lugar y a tu grey.",
+        "Que en este templo siempre esté",
+        "tu Santo Espíritu hasta el fin."
+      ],
+      "text": "Oh, Padre, ven a bendecir\neste lugar y a tu grey.\nQue en este templo siempre esté\ntu Santo Espíritu hasta el fin.",
+      "rawTimestamp": "00:59:00",
+      "startMs": 59000,
+      "endMs": 91742,
+      "durationMs": 32742
+    }
+  ]
+}

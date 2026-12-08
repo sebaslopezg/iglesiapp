@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 57,
+  "paddedNumber": "057",
+  "title": "Mi Dios me ama",
+  "bibleReference": "Juan 3:16",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "057 - Mi Dios me ama.mp3",
+      "durationMs": 106814
+    },
+    "instrumental": {
+      "file": "057 - Mi Dios me ama.mp3",
+      "durationMs": 106762
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Mi Dios me ama"
+      ],
+      "text": "Mi Dios me ama",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Mi Dios me ama,",
+        "él me ha salvado;",
+        "mi Dios me ama,",
+        "él me ama a mí."
+      ],
+      "text": "Mi Dios me ama,\nél me ha salvado;\nmi Dios me ama,\nél me ama a mí.",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 21000,
+      "durationMs": 12000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Y lo repito:",
+        "Mi Dios me ama,",
+        "mi Dios me ama,",
+        "él me ama a mí."
+      ],
+      "text": "Y lo repito:\nMi Dios me ama,\nmi Dios me ama,\nél me ama a mí.",
+      "rawTimestamp": "00:21:00",
+      "startMs": 21000,
+      "endMs": 32000,
+      "durationMs": 11000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Cautivo estuve",
+        "en el pecado;",
+        "cautivo estuve,",
+        "sin Salvador."
+      ],
+      "text": "Cautivo estuve\nen el pecado;\ncautivo estuve,\nsin Salvador.",
+      "rawTimestamp": "00:32:00",
+      "startMs": 32000,
+      "endMs": 44000,
+      "durationMs": 12000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Y lo repito:",
+        "Mi Dios me ama,",
+        "mi Dios me ama,",
+        "él me ama a mí."
+      ],
+      "text": "Y lo repito:\nMi Dios me ama,\nmi Dios me ama,\nél me ama a mí.",
+      "rawTimestamp": "00:44:00",
+      "startMs": 44000,
+      "endMs": 55000,
+      "durationMs": 11000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Envió a Cristo",
+        "para librarme;",
+        "envió a Cristo",
+        "y me libró."
+      ],
+      "text": "Envió a Cristo\npara librarme;\nenvió a Cristo\ny me libró.",
+      "rawTimestamp": "00:55:00",
+      "startMs": 55000,
+      "endMs": 66000,
+      "durationMs": 11000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Y lo repito:",
+        "Mi Dios me ama,",
+        "mi Dios me ama,",
+        "él me ama a mí."
+      ],
+      "text": "Y lo repito:\nMi Dios me ama,\nmi Dios me ama,\nél me ama a mí.",
+      "rawTimestamp": "01:06:00",
+      "startMs": 66000,
+      "endMs": 78000,
+      "durationMs": 12000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Me ha invitado",
+        "por su Palabra;",
+        "me ha invitado",
+        "con tierno amor."
+      ],
+      "text": "Me ha invitado\npor su Palabra;\nme ha invitado\ncon tierno amor.",
+      "rawTimestamp": "01:18:00",
+      "startMs": 78000,
+      "endMs": 89000,
+      "durationMs": 11000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Y lo repito:",
+        "Mi Dios me ama,",
+        "mi Dios me ama,",
+        "él me ama a mí."
+      ],
+      "text": "Y lo repito:\nMi Dios me ama,\nmi Dios me ama,\nél me ama a mí.",
+      "rawTimestamp": "01:29:00",
+      "startMs": 89000,
+      "endMs": 106814,
+      "durationMs": 17814
+    }
+  ]
+}

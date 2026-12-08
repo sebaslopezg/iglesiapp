@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 470,
+  "paddedNumber": "470",
+  "title": "Guíame, Dios",
+  "bibleReference": "Salmo 5:8",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "470 - Guiame, Dios.mp3",
+      "durationMs": 83111
+    },
+    "instrumental": {
+      "file": "470 - Guiame, Dios.mp3",
+      "durationMs": 64679
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Guíame, Dios"
+      ],
+      "text": "Guíame, Dios",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 11000,
+      "durationMs": 11000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Guíame, Dios,",
+        "guía en tu justicia;",
+        "tu senda allana frente a mí.",
+        "Pues solo tú, Dios,"
+      ],
+      "text": "Guíame, Dios,\nguía en tu justicia;\ntu senda allana frente a mí.\nPues solo tú, Dios,",
+      "rawTimestamp": "00:11:00",
+      "startMs": 11000,
+      "endMs": 42000,
+      "durationMs": 31000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "solo tú, Dios,",
+        "me haces vivir confiado."
+      ],
+      "text": "solo tú, Dios,\nme haces vivir confiado.",
+      "rawTimestamp": "00:42:00",
+      "startMs": 42000,
+      "endMs": 83111,
+      "durationMs": 41111
+    }
+  ]
+}

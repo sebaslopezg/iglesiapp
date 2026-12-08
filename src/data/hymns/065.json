@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 65,
+  "paddedNumber": "065",
+  "title": "El mundo es de mi Dios",
+  "bibleReference": "Salmo 24:1",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "065 - El mundo es de mi Dios.mp3",
+      "durationMs": 155820
+    },
+    "instrumental": {
+      "file": "065 - El mundo es de mi Dios.mp3",
+      "durationMs": 155873
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "El mundo es de mi Dios"
+      ],
+      "text": "El mundo es de mi Dios",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 14000,
+      "durationMs": 14000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "El mundo es de mi Dios;",
+        "su eterna posesión.",
+        "Eleva a Dios su dulce voz",
+        "la entera creación."
+      ],
+      "text": "El mundo es de mi Dios;\nsu eterna posesión.\nEleva a Dios su dulce voz\nla entera creación.",
+      "rawTimestamp": "00:14:00",
+      "startMs": 14000,
+      "endMs": 36000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "El mundo es de mi Dios;",
+        "conforta así pensar.",
+        "Él hizo el sol y el arrebol,",
+        "la tierra, cielo y mar."
+      ],
+      "text": "El mundo es de mi Dios;\nconforta así pensar.\nÉl hizo el sol y el arrebol,\nla tierra, cielo y mar.",
+      "rawTimestamp": "00:36:00",
+      "startMs": 36000,
+      "endMs": 59000,
+      "durationMs": 23000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "El mundo es de mi Dios;",
+        "escucho alegre son",
+        "del ruiseñor, que al Creador",
+        "eleva su canción."
+      ],
+      "text": "El mundo es de mi Dios;\nescucho alegre son\ndel ruiseñor, que al Creador\neleva su canción.",
+      "rawTimestamp": "00:59:00",
+      "startMs": 59000,
+      "endMs": 82000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "El mundo es de mi Dios;",
+        "y en todo mi redor",
+        "las flores mil con voz sutil",
+        "declaran fiel su amor."
+      ],
+      "text": "El mundo es de mi Dios;\ny en todo mi redor\nlas flores mil con voz sutil\ndeclaran fiel su amor.",
+      "rawTimestamp": "01:22:00",
+      "startMs": 82000,
+      "endMs": 105000,
+      "durationMs": 23000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "El mundo es de mi Dios;",
+        "jamás lo olvidaré.",
+        "Aunque infernal parezca el",
+        "mal,",
+        "mi Padre Dios es Rey."
+      ],
+      "text": "El mundo es de mi Dios;\njamás lo olvidaré.\nAunque infernal parezca el\nmal,\nmi Padre Dios es Rey.",
+      "rawTimestamp": "01:45:00",
+      "startMs": 105000,
+      "endMs": 128000,
+      "durationMs": 23000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "El mundo es de mi Dios;",
+        "y al Salvador Jesús",
+        "hará vencer, por su poder,",
+        "con la obra de la cruz."
+      ],
+      "text": "El mundo es de mi Dios;\ny al Salvador Jesús\nhará vencer, por su poder,\ncon la obra de la cruz.",
+      "rawTimestamp": "02:08:00",
+      "startMs": 128000,
+      "endMs": 155820,
+      "durationMs": 27820
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 475,
+  "paddedNumber": "475",
+  "title": "El camino es escabroso",
+  "bibleReference": "Deuteronomio 31:6-8",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "475 - El camino es escabroso.mp3",
+      "durationMs": 194455
+    },
+    "instrumental": {
+      "file": "475 - El camino es escabroso.mp3",
+      "durationMs": 194508
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "El camino es escabroso"
+      ],
+      "text": "El camino es escabroso",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 18000,
+      "durationMs": 18000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "El camino es escabroso,",
+        "y los pies sangrantes van.",
+        "¿Cuánto dista Canaán?",
+        "¿Cuánto dista Canaán?"
+      ],
+      "text": "El camino es escabroso,\ny los pies sangrantes van.\n¿Cuánto dista Canaán?\n¿Cuánto dista Canaán?",
+      "rawTimestamp": "00:18:00",
+      "startMs": 18000,
+      "endMs": 33000,
+      "durationMs": 15000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Por su amparo suspiramos",
+        "cada día más y más.",
+        "¿Cuánto aún, cuánto dista",
+        "Canaán?"
+      ],
+      "text": "Por su amparo suspiramos\ncada día más y más.\n¿Cuánto aún, cuánto dista\nCanaán?",
+      "rawTimestamp": "00:33:00",
+      "startMs": 33000,
+      "endMs": 45000,
+      "durationMs": 12000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Muy cansados, tan cansados,",
+        "muy cansados de vagar",
+        "por el desierto estamos ya."
+      ],
+      "text": "Muy cansados, tan cansados,\nmuy cansados de vagar\npor el desierto estamos ya.",
+      "rawTimestamp": "00:45:00",
+      "startMs": 45000,
+      "endMs": 60000,
+      "durationMs": 15000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Muy cansados, tan cansados.",
+        "¿Cuánto aún, cuánto dista",
+        "Canaán?"
+      ],
+      "text": "Muy cansados, tan cansados.\n¿Cuánto aún, cuánto dista\nCanaán?",
+      "rawTimestamp": "01:00:00",
+      "startMs": 60000,
+      "endMs": 74000,
+      "durationMs": 14000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Por el árido desierto",
+        "es penoso el caminar.",
+        "¿Dista mucho Canaán?",
+        "¿Dista mucho Canaán?"
+      ],
+      "text": "Por el árido desierto\nes penoso el caminar.\n¿Dista mucho Canaán?\n¿Dista mucho Canaán?",
+      "rawTimestamp": "01:14:00",
+      "startMs": 74000,
+      "endMs": 88000,
+      "durationMs": 14000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "En la arena están las huellas",
+        "de los que pasaron ya.",
+        "¿Cuánto aún, cuánto dista",
+        "Canaán?"
+      ],
+      "text": "En la arena están las huellas\nde los que pasaron ya.\n¿Cuánto aún, cuánto dista\nCanaán?",
+      "rawTimestamp": "01:28:00",
+      "startMs": 88000,
+      "endMs": 100000,
+      "durationMs": 12000
+    },
+    {
+      "index": 8,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Muy cansados, tan cansados,",
+        "muy cansados de vagar",
+        "por el desierto estamos ya."
+      ],
+      "text": "Muy cansados, tan cansados,\nmuy cansados de vagar\npor el desierto estamos ya.",
+      "rawTimestamp": "01:40:00",
+      "startMs": 100000,
+      "endMs": 114000,
+      "durationMs": 14000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Muy cansados, tan cansados.",
+        "¿Cuánto aún, cuánto dista",
+        "Canaán?"
+      ],
+      "text": "Muy cansados, tan cansados.\n¿Cuánto aún, cuánto dista\nCanaán?",
+      "rawTimestamp": "01:54:00",
+      "startMs": 114000,
+      "endMs": 128000,
+      "durationMs": 14000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "¡Oh, cuán dulce el descanso",
+        "ha de ser en nuestro hogar!",
+        "¡Ya se acerca Canaán!",
+        "¡Ya se acerca Canaán,"
+      ],
+      "text": "¡Oh, cuán dulce el descanso\nha de ser en nuestro hogar!\n¡Ya se acerca Canaán!\n¡Ya se acerca Canaán,",
+      "rawTimestamp": "02:08:00",
+      "startMs": 128000,
+      "endMs": 142000,
+      "durationMs": 14000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "donde todas nuestras penas",
+        "ya no volverán jamás!",
+        "¡Cerca ya, ya se acerca Canaán!"
+      ],
+      "text": "donde todas nuestras penas\nya no volverán jamás!\n¡Cerca ya, ya se acerca Canaán!",
+      "rawTimestamp": "02:22:00",
+      "startMs": 142000,
+      "endMs": 154000,
+      "durationMs": 12000
+    },
+    {
+      "index": 12,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Muy cansados, tan cansados,",
+        "muy cansados de vagar",
+        "por el desierto estamos ya."
+      ],
+      "text": "Muy cansados, tan cansados,\nmuy cansados de vagar\npor el desierto estamos ya.",
+      "rawTimestamp": "02:34:00",
+      "startMs": 154000,
+      "endMs": 168000,
+      "durationMs": 14000
+    },
+    {
+      "index": 13,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Muy cansados, tan cansados.",
+        "¿Cuánto aún, cuánto dista",
+        "Canaán?"
+      ],
+      "text": "Muy cansados, tan cansados.\n¿Cuánto aún, cuánto dista\nCanaán?",
+      "rawTimestamp": "02:48:00",
+      "startMs": 168000,
+      "endMs": 194455,
+      "durationMs": 26455
+    }
+  ]
+}

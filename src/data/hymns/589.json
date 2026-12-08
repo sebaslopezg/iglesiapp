@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 589,
+  "paddedNumber": "589",
+  "title": "Perfecto amor",
+  "bibleReference": "Colosenses 3:14",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "589 - Perfecto amor.mp3",
+      "durationMs": 152947
+    },
+    "instrumental": {
+      "file": "589 - Perfecto amor.mp3",
+      "durationMs": 153678
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Perfecto amor"
+      ],
+      "text": "Perfecto amor",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 11000,
+      "durationMs": 11000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Perfecto amor del Cielo",
+        "descendiendo,",
+        "porti, Señor, enviado",
+        "a este hogar;"
+      ],
+      "text": "Perfecto amor del Cielo\ndescendiendo,\nporti, Señor, enviado\na este hogar;",
+      "rawTimestamp": "00:11:00",
+      "startMs": 11000,
+      "endMs": 33000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "por este don tan noble",
+        "y venturoso",
+        "las gracias hoy",
+        "venímoste a dar."
+      ],
+      "text": "por este don tan noble\ny venturoso\nlas gracias hoy\nvenímoste a dar.",
+      "rawTimestamp": "00:33:00",
+      "startMs": 33000,
+      "endMs": 55000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Perfecto amor, joh Dios!,",
+        "tu don gratuito",
+        "sea abundante, y de este",
+        "hogar solaz;"
+      ],
+      "text": "Perfecto amor, joh Dios!,\ntu don gratuito\nsea abundante, y de este\nhogar solaz;",
+      "rawTimestamp": "00:55:00",
+      "startMs": 55000,
+      "endMs": 78000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "sagrado amor que sea",
+        "para siempre",
+        "fuente de gozo,",
+        "esperanza y paz."
+      ],
+      "text": "sagrado amor que sea\npara siempre\nfuente de gozo,\nesperanza y paz.",
+      "rawTimestamp": "01:18:00",
+      "startMs": 78000,
+      "endMs": 101000,
+      "durationMs": 23000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Perfecto amor, ¿qué más",
+        "desea el alma,",
+        "de bendiciones",
+        "rebosando ya?"
+      ],
+      "text": "Perfecto amor, ¿qué más\ndesea el alma,\nde bendiciones\nrebosando ya?",
+      "rawTimestamp": "01:41:00",
+      "startMs": 101000,
+      "endMs": 123000,
+      "durationMs": 22000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Amor que ensalce, de",
+        "tu amor la gloria,",
+        "y que perdure por",
+        "la eternidad."
+      ],
+      "text": "Amor que ensalce, de\ntu amor la gloria,\ny que perdure por\nla eternidad.",
+      "rawTimestamp": "02:03:00",
+      "startMs": 123000,
+      "endMs": 152947,
+      "durationMs": 29947
+    }
+  ]
+}

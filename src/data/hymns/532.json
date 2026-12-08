@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 532,
+  "paddedNumber": "532",
+  "title": "Sagrado es el amor",
+  "bibleReference": "Juan 13:34",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "532 - Sagrado es el amor.mp3",
+      "durationMs": 121861
+    },
+    "instrumental": {
+      "file": "532 - Sagrado es el amor.mp3",
+      "durationMs": 120921
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Sagrado es el amor"
+      ],
+      "text": "Sagrado es el amor",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 12000,
+      "durationMs": 12000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Sagrado es el amor",
+        "que nos ha unido aquí,",
+        "a los que oímos del Señor",
+        "la voz que llama a sí."
+      ],
+      "text": "Sagrado es el amor\nque nos ha unido aquí,\na los que oímos del Señor\nla voz que llama a sí.",
+      "rawTimestamp": "00:12:00",
+      "startMs": 12000,
+      "endMs": 37000,
+      "durationMs": 25000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "A nuestro buen Jesús",
+        "rogamos con fervor:",
+        "que alúmbrenos la misma luz,",
+        "nos una el mismo amor."
+      ],
+      "text": "A nuestro buen Jesús\nrogamos con fervor:\nque alúmbrenos la misma luz,\nnos una el mismo amor.",
+      "rawTimestamp": "00:37:00",
+      "startMs": 37000,
+      "endMs": 62000,
+      "durationMs": 25000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Nos vamos a separar,",
+        "mas nuestra firme unión",
+        "jamás podrase quebrantar",
+        "por la separación."
+      ],
+      "text": "Nos vamos a separar,\nmas nuestra firme unión\njamás podrase quebrantar\npor la separación.",
+      "rawTimestamp": "01:02:00",
+      "startMs": 62000,
+      "endMs": 88000,
+      "durationMs": 26000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Nos hemos de encontrar",
+        "en celestial reunión;",
+        "que nadie haya de faltar",
+        "en la eterna Sion."
+      ],
+      "text": "Nos hemos de encontrar\nen celestial reunión;\nque nadie haya de faltar\nen la eterna Sion.",
+      "rawTimestamp": "01:28:00",
+      "startMs": 88000,
+      "endMs": 121861,
+      "durationMs": 33861
+    }
+  ]
+}

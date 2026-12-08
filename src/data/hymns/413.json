@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 413,
+  "paddedNumber": "413",
+  "title": "Si la carga es pesada",
+  "bibleReference": "Isaías 45:22",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "413 - Si la carga es pesada.mp3",
+      "durationMs": 180950
+    },
+    "instrumental": {
+      "file": "413 - Si la carga es pesada.mp3",
+      "durationMs": 181995
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Si la carga es pesada"
+      ],
+      "text": "Si la carga es pesada",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 18000,
+      "durationMs": 18000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Si la carga es pesada,",
+        "mirad a Dios;",
+        "si vuestra alma está cansada,",
+        "mirad a Dios."
+      ],
+      "text": "Si la carga es pesada,\nmirad a Dios;\nsi vuestra alma está cansada,\nmirad a Dios.",
+      "rawTimestamp": "00:18:00",
+      "startMs": 18000,
+      "endMs": 41000,
+      "durationMs": 23000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Levantad la vista al cielo,",
+        "mirad a Dios;",
+        "si vuestra alma está cansada,",
+        "mirad a Dios."
+      ],
+      "text": "Levantad la vista al cielo,\nmirad a Dios;\nsi vuestra alma está cansada,\nmirad a Dios.",
+      "rawTimestamp": "00:41:00",
+      "startMs": 41000,
+      "endMs": 64000,
+      "durationMs": 23000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "El deber os llama, hermanos,",
+        "mirad a Dios;",
+        "pues dejad placeres vanos,",
+        "mirad a Dios."
+      ],
+      "text": "El deber os llama, hermanos,\nmirad a Dios;\npues dejad placeres vanos,\nmirad a Dios.",
+      "rawTimestamp": "01:04:00",
+      "startMs": 64000,
+      "endMs": 87000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Levantad la vista al cielo,",
+        "mirad a Dios;",
+        "si vuestra alma está cansada,",
+        "mirad a Dios."
+      ],
+      "text": "Levantad la vista al cielo,\nmirad a Dios;\nsi vuestra alma está cansada,\nmirad a Dios.",
+      "rawTimestamp": "01:27:00",
+      "startMs": 87000,
+      "endMs": 113000,
+      "durationMs": 26000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Cuando el mal parece fuerte,",
+        "mirad a Dios;",
+        "si os espanta aún la muerte,",
+        "mirad a Dios."
+      ],
+      "text": "Cuando el mal parece fuerte,\nmirad a Dios;\nsi os espanta aún la muerte,\nmirad a Dios.",
+      "rawTimestamp": "01:53:00",
+      "startMs": 113000,
+      "endMs": 137000,
+      "durationMs": 24000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Levantad la vista al cielo,",
+        "mirad a Dios;",
+        "si vuestra alma está cansada,",
+        "mirad a Dios."
+      ],
+      "text": "Levantad la vista al cielo,\nmirad a Dios;\nsi vuestra alma está cansada,\nmirad a Dios.",
+      "rawTimestamp": "02:17:00",
+      "startMs": 137000,
+      "endMs": 180950,
+      "durationMs": 43950
+    }
+  ]
+}

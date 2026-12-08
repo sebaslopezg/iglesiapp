@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 263,
+  "paddedNumber": "263",
+  "title": "Entra en este corazón",
+  "bibleReference": "Juan 14:18, 23",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "263 - Entra en este corazon.mp3",
+      "durationMs": 131448
+    },
+    "instrumental": {
+      "file": "263 - Entra en este corazon.mp3",
+      "durationMs": 131396
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Entra en este corazón"
+      ],
+      "text": "Entra en este corazón",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Entra en este corazón,",
+        "haz en mítu habitación,",
+        "sea yo tu posesión,",
+        "mora en mí, oh Cristo."
+      ],
+      "text": "Entra en este corazón,\nhaz en mítu habitación,\nsea yo tu posesión,\nmora en mí, oh Cristo.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 32000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Mora en mí, oh Cristo,",
+        "mora en mí, oh Cristo.",
+        "Entra en este corazón,",
+        "mora en mí, oh Cristo."
+      ],
+      "text": "Mora en mí, oh Cristo,\nmora en mí, oh Cristo.\nEntra en este corazón,\nmora en mí, oh Cristo.",
+      "rawTimestamp": "00:32:00",
+      "startMs": 32000,
+      "endMs": 47000,
+      "durationMs": 15000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Pon tu Espíritu en mí,",
+        "hazme muy leal a ti.",
+        "Quiero serte fiel aquí,",
+        "mora en mí, oh Cristo."
+      ],
+      "text": "Pon tu Espíritu en mí,\nhazme muy leal a ti.\nQuiero serte fiel aquí,\nmora en mí, oh Cristo.",
+      "rawTimestamp": "00:47:00",
+      "startMs": 47000,
+      "endMs": 66000,
+      "durationMs": 19000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Mora en mí, oh Cristo,",
+        "mora en mí, oh Cristo.",
+        "Entra en este corazón,",
+        "mora en mí, oh Cristo."
+      ],
+      "text": "Mora en mí, oh Cristo,\nmora en mí, oh Cristo.\nEntra en este corazón,\nmora en mí, oh Cristo.",
+      "rawTimestamp": "01:06:00",
+      "startMs": 66000,
+      "endMs": 86000,
+      "durationMs": 20000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Hoy me entrego a ti, Señor,",
+        "para ser tu ayudador.",
+        "Quiero proclamar tu amor,",
+        "mora en mí, oh Cristo."
+      ],
+      "text": "Hoy me entrego a ti, Señor,\npara ser tu ayudador.\nQuiero proclamar tu amor,\nmora en mí, oh Cristo.",
+      "rawTimestamp": "01:26:00",
+      "startMs": 86000,
+      "endMs": 105000,
+      "durationMs": 19000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Mora en mí, oh Cristo,",
+        "mora en mí, oh Cristo.",
+        "Entra en este corazón,",
+        "mora en mí, oh Cristo."
+      ],
+      "text": "Mora en mí, oh Cristo,\nmora en mí, oh Cristo.\nEntra en este corazón,\nmora en mí, oh Cristo.",
+      "rawTimestamp": "01:45:00",
+      "startMs": 105000,
+      "endMs": 131448,
+      "durationMs": 26448
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 438,
+  "paddedNumber": "438",
+  "title": "Mira hacia Dios",
+  "bibleReference": "Isaías 45:22",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "438 - Mira hacia Dios.mp3",
+      "durationMs": 171050
+    },
+    "instrumental": {
+      "file": "438 - Mira hacia Dios.mp3",
+      "durationMs": 170423
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Mira hacia Dios"
+      ],
+      "text": "Mira hacia Dios",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 12000,
+      "durationMs": 12000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Alegre y dulce es el vivir,",
+        "o también puede triste ser;",
+        "si quieres ánimo sentir,",
+        "solo esto habrás de hacer:"
+      ],
+      "text": "Alegre y dulce es el vivir,\no también puede triste ser;\nsi quieres ánimo sentir,\nsolo esto habrás de hacer:",
+      "rawTimestamp": "00:12:00",
+      "startMs": 12000,
+      "endMs": 38000,
+      "durationMs": 26000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Mira hacia Dios;",
+        "Roca inmutable te será.",
+        "Mira hacia Dios;",
+        "él no te faltará jamás."
+      ],
+      "text": "Mira hacia Dios;\nRoca inmutable te será.\nMira hacia Dios;\nél no te faltará jamás.",
+      "rawTimestamp": "00:38:00",
+      "startMs": 38000,
+      "endMs": 51000,
+      "durationMs": 13000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Mira hacia Dios,",
+        "y oscuridad no temerás.",
+        "Confianza y fe tendrás,",
+        "mirando a Dios."
+      ],
+      "text": "Mira hacia Dios,\ny oscuridad no temerás.\nConfianza y fe tendrás,\nmirando a Dios.",
+      "rawTimestamp": "00:51:00",
+      "startMs": 51000,
+      "endMs": 63000,
+      "durationMs": 12000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Si oscuras nubes ves llegar,",
+        "si algún amigo te es infiel;",
+        "cuando comienzas a dudar,",
+        "solo esto habrás de hacer:"
+      ],
+      "text": "Si oscuras nubes ves llegar,\nsi algún amigo te es infiel;\ncuando comienzas a dudar,\nsolo esto habrás de hacer:",
+      "rawTimestamp": "01:03:00",
+      "startMs": 63000,
+      "endMs": 89000,
+      "durationMs": 26000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Mira hacia Dios;",
+        "Roca inmutable te será.",
+        "Mira hacia Dios;",
+        "él no te faltará jamás."
+      ],
+      "text": "Mira hacia Dios;\nRoca inmutable te será.\nMira hacia Dios;\nél no te faltará jamás.",
+      "rawTimestamp": "01:29:00",
+      "startMs": 89000,
+      "endMs": 102000,
+      "durationMs": 13000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Mira hacia Dios,",
+        "y oscuridad no temerás.",
+        "Confianza y fe tendrás,",
+        "mirando a Dios."
+      ],
+      "text": "Mira hacia Dios,\ny oscuridad no temerás.\nConfianza y fe tendrás,\nmirando a Dios.",
+      "rawTimestamp": "01:42:00",
+      "startMs": 102000,
+      "endMs": 115000,
+      "durationMs": 13000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Cuando no anhelas la oración,",
+        "y ves tu fe desfallecer;",
+        "si vagas lejos del Señor,",
+        "solo esto habrás de hacer:"
+      ],
+      "text": "Cuando no anhelas la oración,\ny ves tu fe desfallecer;\nsi vagas lejos del Señor,\nsolo esto habrás de hacer:",
+      "rawTimestamp": "01:55:00",
+      "startMs": 115000,
+      "endMs": 140000,
+      "durationMs": 25000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Mira hacia Dios;",
+        "Roca inmutable te será.",
+        "Mira hacia Dios;",
+        "él no te faltará jamás."
+      ],
+      "text": "Mira hacia Dios;\nRoca inmutable te será.\nMira hacia Dios;\nél no te faltará jamás.",
+      "rawTimestamp": "02:20:00",
+      "startMs": 140000,
+      "endMs": 153000,
+      "durationMs": 13000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 9",
+      "lines": [
+        "Mira hacia Dios,",
+        "y oscuridad no temerás.",
+        "Confianza y fe tendrás,",
+        "mirando a Dios."
+      ],
+      "text": "Mira hacia Dios,\ny oscuridad no temerás.\nConfianza y fe tendrás,\nmirando a Dios.",
+      "rawTimestamp": "02:33:00",
+      "startMs": 153000,
+      "endMs": 171050,
+      "durationMs": 18050
+    }
+  ]
+}

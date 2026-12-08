@@ -1,0 +1,164 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 205,
+  "paddedNumber": "205",
+  "title": "Dadme la Biblia",
+  "bibleReference": "Salmo 119:105",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "205 - Dadme la Biblia.mp3",
+      "durationMs": 185547
+    },
+    "instrumental": {
+      "file": "205 - Dadme la Biblia.mp3",
+      "durationMs": 185548
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Dadme la Biblia"
+      ],
+      "text": "Dadme la Biblia",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Dadme (a Biblia, reluciente estrella,",
+        "norte del nauta en tormentoso mar;",
+        "nunca el nublado esconderá su brillo,",
+        "pues las tinieblas puede disipar."
+      ],
+      "text": "Dadme (a Biblia, reluciente estrella,\nnorte del nauta en tormentoso mar;\nnunca el nublado esconderá su brillo,\npues las tinieblas puede disipar.",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 31000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Dadme la Biblia, santa y clara nueva,",
+        "luz del camino angosto y celestial;",
+        "regla y promesa, ley y amor unidos",
+        "hasta que rompa el alba eternal."
+      ],
+      "text": "Dadme la Biblia, santa y clara nueva,\nluz del camino angosto y celestial;\nregla y promesa, ley y amor unidos\nhasta que rompa el alba eternal.",
+      "rawTimestamp": "00:31:00",
+      "startMs": 31000,
+      "endMs": 52000,
+      "durationMs": 21000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Dadme (a Biblia, en mi desaliento,",
+        "cuando el pecado cáuseme temor;",
+        "dadme los fieles dichos del Maestro;",
+        "siempre me encuentre junto al",
+        "Salvador."
+      ],
+      "text": "Dadme (a Biblia, en mi desaliento,\ncuando el pecado cáuseme temor;\ndadme los fieles dichos del Maestro;\nsiempre me encuentre junto al\nSalvador.",
+      "rawTimestamp": "00:52:00",
+      "startMs": 52000,
+      "endMs": 74000,
+      "durationMs": 22000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Dadme la Biblia, santa y clara nueva,",
+        "luz del camino angosto y celestial;",
+        "regla y promesa, ley y amor unidos",
+        "hasta que rompa el alba eternal."
+      ],
+      "text": "Dadme la Biblia, santa y clara nueva,\nluz del camino angosto y celestial;\nregla y promesa, ley y amor unidos\nhasta que rompa el alba eternal.",
+      "rawTimestamp": "01:14:00",
+      "startMs": 74000,
+      "endMs": 95000,
+      "durationMs": 21000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Dadme la Biblia, antorcha a mis",
+        "pisadas",
+        "en la insegura senda terrenal;",
+        "única luz constante en las tinieblas;",
+        "prenda de paz y amparo celesti"
+      ],
+      "text": "Dadme la Biblia, antorcha a mis\npisadas\nen la insegura senda terrenal;\núnica luz constante en las tinieblas;\nprenda de paz y amparo celesti",
+      "rawTimestamp": "01:35:00",
+      "startMs": 95000,
+      "endMs": 116000,
+      "durationMs": 21000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Dadme la Biblia, santa y clara nueva,",
+        "luz del camino angosto y celestial;",
+        "regla y promesa, ley y amor unidos",
+        "hasta que rompa el alba eternal."
+      ],
+      "text": "Dadme la Biblia, santa y clara nueva,\nluz del camino angosto y celestial;\nregla y promesa, ley y amor unidos\nhasta que rompa el alba eternal.",
+      "rawTimestamp": "01:56:00",
+      "startMs": 116000,
+      "endMs": 138000,
+      "durationMs": 22000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Dadme la Biblia, luz de vida eterna;",
+        "junto al sepulcro su esplendor alzad;",
+        "sobre el Jordán destáquense las",
+        "puertas",
+        "fúlgidas de la célica ciudad."
+      ],
+      "text": "Dadme la Biblia, luz de vida eterna;\njunto al sepulcro su esplendor alzad;\nsobre el Jordán destáquense las\npuertas\nfúlgidas de la célica ciudad.",
+      "rawTimestamp": "02:18:00",
+      "startMs": 138000,
+      "endMs": 159000,
+      "durationMs": 21000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Dadme la Biblia, santa y clara nueva,",
+        "luz del camino angosto y celestial;",
+        "regla y promesa, ley y amor unidos",
+        "hasta que rompa el alba eternal."
+      ],
+      "text": "Dadme la Biblia, santa y clara nueva,\nluz del camino angosto y celestial;\nregla y promesa, ley y amor unidos\nhasta que rompa el alba eternal.",
+      "rawTimestamp": "02:39:00",
+      "startMs": 159000,
+      "endMs": 185547,
+      "durationMs": 26547
+    }
+  ]
+}

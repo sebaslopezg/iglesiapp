@@ -1,0 +1,151 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 237,
+  "paddedNumber": "237",
+  "title": "Jesús hoy espera entrar en tu ser",
+  "bibleReference": "Apocalipsis 3:20",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "237 - Jesus hoy espera entrar en tu ser.mp3",
+      "durationMs": 149864
+    },
+    "instrumental": {
+      "file": "237 - Jesus hoy espera entrar en tu ser.mp3",
+      "durationMs": 150073
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Jesús hoy espera entrar en tu ser"
+      ],
+      "text": "Jesús hoy espera entrar en tu ser",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 14000,
+      "durationMs": 14000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Jesús hoy espera entrar en tu ser,",
+        "ábrele tu corazón."
+      ],
+      "text": "Jesús hoy espera entrar en tu ser,\nábrele tu corazón.",
+      "rawTimestamp": "00:14:00",
+      "startMs": 14000,
+      "endMs": 30000,
+      "durationMs": 16000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "No dejes que el mundo te aparte",
+        "de él,",
+        "¿cuál será tu decisión?"
+      ],
+      "text": "No dejes que el mundo te aparte\nde él,\n¿cuál será tu decisión?",
+      "rawTimestamp": "00:30:00",
+      "startMs": 30000,
+      "endMs": 46000,
+      "durationMs": 16000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cada momento esperando",
+        "está,",
+        "y ahora te llama otra vez."
+      ],
+      "text": "Cada momento esperando\nestá,\ny ahora te llama otra vez.",
+      "rawTimestamp": "00:46:00",
+      "startMs": 46000,
+      "endMs": 61000,
+      "durationMs": 15000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Si le abres la puerta de tu",
+        "corazón,",
+        "él será tu Salvador."
+      ],
+      "text": "Si le abres la puerta de tu\ncorazón,\nél será tu Salvador.",
+      "rawTimestamp": "01:01:00",
+      "startMs": 61000,
+      "endMs": 78000,
+      "durationMs": 17000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Si das este paso hacia Cristo",
+        "el Señor,",
+        "tierno te recibirá."
+      ],
+      "text": "Si das este paso hacia Cristo\nel Señor,\ntierno te recibirá.",
+      "rawTimestamp": "01:18:00",
+      "startMs": 78000,
+      "endMs": 94000,
+      "durationMs": 16000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Acéptalo y deja la oscuridad;",
+        "él morará en tu ser."
+      ],
+      "text": "Acéptalo y deja la oscuridad;\nél morará en tu ser.",
+      "rawTimestamp": "01:34:00",
+      "startMs": 94000,
+      "endMs": 111000,
+      "durationMs": 17000
+    },
+    {
+      "index": 8,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cada momento esperando",
+        "está,",
+        "y ahora te llama otra vez."
+      ],
+      "text": "Cada momento esperando\nestá,\ny ahora te llama otra vez.",
+      "rawTimestamp": "01:51:00",
+      "startMs": 111000,
+      "endMs": 126000,
+      "durationMs": 15000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Si le abres la puerta de tu",
+        "corazón,",
+        "él será tu Salvador."
+      ],
+      "text": "Si le abres la puerta de tu\ncorazón,\nél será tu Salvador.",
+      "rawTimestamp": "02:06:00",
+      "startMs": 126000,
+      "endMs": 149864,
+      "durationMs": 23864
+    }
+  ]
+}

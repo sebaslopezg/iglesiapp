@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 29,
+  "paddedNumber": "029",
+  "title": "Del culto el tiempo llega",
+  "bibleReference": "Salmo 37:7",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "029 - Del culto el tiempo llega.mp3",
+      "durationMs": 159660
+    },
+    "instrumental": {
+      "file": "029 - Del culto el tiempo llega.mp3",
+      "durationMs": 160287
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Del culto el tiempo llega"
+      ],
+      "text": "Del culto el tiempo llega",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 13000,
+      "durationMs": 13000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Del culto el tiempo llega,",
+        "comienza la oración,",
+        "el alma a Dios se entrega,",
+        "i silencio y atención!"
+      ],
+      "text": "Del culto el tiempo llega,\ncomienza la oración,\nel alma a Dios se entrega,\ni silencio y atención!",
+      "rawTimestamp": "00:13:00",
+      "startMs": 13000,
+      "endMs": 36000,
+      "durationMs": 23000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Si al santo Dios la mente",
+        "queremos elevar,",
+        "silencio reverente",
+        "habremos de guardar."
+      ],
+      "text": "Si al santo Dios la mente\nqueremos elevar,\nsilencio reverente\nhabremos de guardar.",
+      "rawTimestamp": "00:36:00",
+      "startMs": 36000,
+      "endMs": 59000,
+      "durationMs": 23000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Mil coros celestiales",
+        "a Dios cantando están.",
+        "Con ellos los mortales",
+        "sus voces unirán."
+      ],
+      "text": "Mil coros celestiales\na Dios cantando están.\nCon ellos los mortales\nsus voces unirán.",
+      "rawTimestamp": "00:59:00",
+      "startMs": 59000,
+      "endMs": 82000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Alcemos pues el alma",
+        "en santa devoción,",
+        "gozando en dulce calma",
+        "de Dios la comunión."
+      ],
+      "text": "Alcemos pues el alma\nen santa devoción,\ngozando en dulce calma\nde Dios la comunión.",
+      "rawTimestamp": "01:22:00",
+      "startMs": 82000,
+      "endMs": 106000,
+      "durationMs": 24000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "La Biblia bendecida,",
+        "de Dios revelación,",
+        "a meditar convida",
+        "en nuestra condición."
+      ],
+      "text": "La Biblia bendecida,\nde Dios revelación,\na meditar convida\nen nuestra condición.",
+      "rawTimestamp": "01:46:00",
+      "startMs": 106000,
+      "endMs": 129000,
+      "durationMs": 23000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Silencio!, que ha llegado",
+        "del culto la ocasión;",
+        "Dios se halla a nuestro lado,",
+        "i silencio y devoción!"
+      ],
+      "text": "Silencio!, que ha llegado\ndel culto la ocasión;\nDios se halla a nuestro lado,\ni silencio y devoción!",
+      "rawTimestamp": "02:09:00",
+      "startMs": 129000,
+      "endMs": 159660,
+      "durationMs": 30660
+    }
+  ]
+}

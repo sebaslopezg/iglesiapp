@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 30,
+  "paddedNumber": "030",
+  "title": "Abre mis ojos",
+  "bibleReference": "Salmo 119:1",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "030 - Abre mis ojos.mp3",
+      "durationMs": 66596
+    },
+    "instrumental": {
+      "file": "030 - Abre mis ojos.mp3",
+      "durationMs": 84976
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Abre mis ojos"
+      ],
+      "text": "Abre mis ojos",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 13000,
+      "durationMs": 13000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Abre mis ojos,",
+        "Jesús, quiero verte,",
+        "conmigo tenerte,",
+        "decir que te amo."
+      ],
+      "text": "Abre mis ojos,\nJesús, quiero verte,\nconmigo tenerte,\ndecir que te amo.",
+      "rawTimestamp": "00:13:00",
+      "startMs": 13000,
+      "endMs": 44000,
+      "durationMs": 31000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Abre mi oído,",
+        "hoy quiero escucharte.",
+        "iAbre mis ojos",
+        "para contemplarte!"
+      ],
+      "text": "Abre mi oído,\nhoy quiero escucharte.\niAbre mis ojos\npara contemplarte!",
+      "rawTimestamp": "00:44:00",
+      "startMs": 44000,
+      "endMs": 66596,
+      "durationMs": 22596
+    }
+  ]
+}

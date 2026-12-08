@@ -1,0 +1,136 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 481,
+  "paddedNumber": "481",
+  "title": "Voy al cielo",
+  "bibleReference": "Hebreos 11:13",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "481 - Voy al cielo.mp3",
+      "durationMs": 130978
+    },
+    "instrumental": {
+      "file": "481 - Voy al cielo.mp3",
+      "durationMs": 130821
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Voy al cielo"
+      ],
+      "text": "Voy al cielo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 16000,
+      "durationMs": 16000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Voy al cielo, soy peregrino,",
+        "a vivir eternamente con Jesús;",
+        "pues él abrió ya amplio camino,",
+        "al expirar sobre amarga cruz."
+      ],
+      "text": "Voy al cielo, soy peregrino,\na vivir eternamente con Jesús;\npues él abrió ya amplio camino,\nal expirar sobre amarga cruz.",
+      "rawTimestamp": "00:16:00",
+      "startMs": 16000,
+      "endMs": 41000,
+      "durationMs": 25000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Voy al cielo, soy peregrino,",
+        "a vivir eternamente con Jesús."
+      ],
+      "text": "Voy al cielo, soy peregrino,\na vivir eternamente con Jesús.",
+      "rawTimestamp": "00:41:00",
+      "startMs": 41000,
+      "endMs": 53000,
+      "durationMs": 12000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Duelo, muerte, amarga pena,",
+        "nunca, nunca más se encontrarán",
+        "allá;"
+      ],
+      "text": "Duelo, muerte, amarga pena,\nnunca, nunca más se encontrarán\nallá;",
+      "rawTimestamp": "00:53:00",
+      "startMs": 53000,
+      "endMs": 65000,
+      "durationMs": 12000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "preciosa vida, de gozo llena,",
+        "el alma mía disfrutará."
+      ],
+      "text": "preciosa vida, de gozo llena,\nel alma mía disfrutará.",
+      "rawTimestamp": "01:05:00",
+      "startMs": 65000,
+      "endMs": 78000,
+      "durationMs": 13000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Voy al cielo, soy peregrino,",
+        "a vivir eternamente con Jesús."
+      ],
+      "text": "Voy al cielo, soy peregrino,\na vivir eternamente con Jesús.",
+      "rawTimestamp": "01:18:00",
+      "startMs": 78000,
+      "endMs": 90000,
+      "durationMs": 12000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "iTierra santa, hermosa y pura!",
+        "entraré en ti, salvado por)esús;",
+        "y gozaré siempre la ventura,",
+        "iluminado con santa luz."
+      ],
+      "text": "iTierra santa, hermosa y pura!\nentraré en ti, salvado por)esús;\ny gozaré siempre la ventura,\niluminado con santa luz.",
+      "rawTimestamp": "01:30:00",
+      "startMs": 90000,
+      "endMs": 115000,
+      "durationMs": 25000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "Voy al cielo, soy peregrino,",
+        "a vivir eternamente con Jesús."
+      ],
+      "text": "Voy al cielo, soy peregrino,\na vivir eternamente con Jesús.",
+      "rawTimestamp": "01:55:00",
+      "startMs": 115000,
+      "endMs": 130978,
+      "durationMs": 15978
+    }
+  ]
+}

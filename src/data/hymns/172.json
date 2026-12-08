@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 172,
+  "paddedNumber": "172",
+  "title": "Promesa dulce",
+  "bibleReference": "Juan 14:1-3",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "172 - Promesa dulce.mp3",
+      "durationMs": 195343
+    },
+    "instrumental": {
+      "file": "172 - Promesa dulce.mp3",
+      "durationMs": 195135
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Promesa dulce"
+      ],
+      "text": "Promesa dulce",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 19000,
+      "durationMs": 19000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Promesa dulce: \"Yo vendré,",
+        "y a los que sufren salvaré\".",
+        "Responde mi alma: \"Presto ven;",
+        "ansioso esperaré\"."
+      ],
+      "text": "Promesa dulce: \"Yo vendré,\ny a los que sufren salvaré\".\nResponde mi alma: \"Presto ven;\nansioso esperaré\".",
+      "rawTimestamp": "00:19:00",
+      "startMs": 19000,
+      "endMs": 41000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iVen, Señor, mi Redentor!",
+        "iVen, Señor, mi Redentor!",
+        "Responde mi alma: \" i Presto ven,",
+        "Señor, mi Redentor!\""
+      ],
+      "text": "iVen, Señor, mi Redentor!\niVen, Señor, mi Redentor!\nResponde mi alma: \" i Presto ven,\nSeñor, mi Redentor!\"",
+      "rawTimestamp": "00:41:00",
+      "startMs": 41000,
+      "endMs": 62000,
+      "durationMs": 21000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Los santos vuelven a vivir,",
+        "al cielo todos subirán;",
+        "y en tierra atado años mil",
+        "ha de quedar Satán."
+      ],
+      "text": "Los santos vuelven a vivir,\nal cielo todos subirán;\ny en tierra atado años mil\nha de quedar Satán.",
+      "rawTimestamp": "01:02:00",
+      "startMs": 62000,
+      "endMs": 83000,
+      "durationMs": 21000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iVen, Señor, mi Redentor!",
+        "iVen, Señor, mi Redentor!",
+        "Responde mi alma: \" i Presto ven,",
+        "Señor, mi Redentor!\""
+      ],
+      "text": "iVen, Señor, mi Redentor!\niVen, Señor, mi Redentor!\nResponde mi alma: \" i Presto ven,\nSeñor, mi Redentor!\"",
+      "rawTimestamp": "01:23:00",
+      "startMs": 83000,
+      "endMs": 104000,
+      "durationMs": 21000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Desciende entonces la ciudad,",
+        "los malos levantados son",
+        "a oír el fallo de su Juez:",
+        "\"Eterna perdición\"."
+      ],
+      "text": "Desciende entonces la ciudad,\nlos malos levantados son\na oír el fallo de su Juez:\n\"Eterna perdición\".",
+      "rawTimestamp": "01:44:00",
+      "startMs": 104000,
+      "endMs": 125000,
+      "durationMs": 21000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iVen, Señor, mi Redentor!",
+        "iVen, Señor, mi Redentor!",
+        "Responde mi alma: \" i Presto ven,",
+        "Señor, mi Redentor!\""
+      ],
+      "text": "iVen, Señor, mi Redentor!\niVen, Señor, mi Redentor!\nResponde mi alma: \" i Presto ven,\nSeñor, mi Redentor!\"",
+      "rawTimestamp": "02:05:00",
+      "startMs": 125000,
+      "endMs": 146000,
+      "durationMs": 21000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "El nuevo Edén florecerá",
+        "en hermosura celestial;",
+        "jamás la muerte turbará",
+        "la playa inmortal."
+      ],
+      "text": "El nuevo Edén florecerá\nen hermosura celestial;\njamás la muerte turbará\nla playa inmortal.",
+      "rawTimestamp": "02:26:00",
+      "startMs": 146000,
+      "endMs": 167000,
+      "durationMs": 21000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iVen, Señor, mi Redentor!",
+        "iVen, Señor, mi Redentor!",
+        "Responde mi alma: \" i Presto ven,",
+        "Señor, mi Redentor!\""
+      ],
+      "text": "iVen, Señor, mi Redentor!\niVen, Señor, mi Redentor!\nResponde mi alma: \" i Presto ven,\nSeñor, mi Redentor!\"",
+      "rawTimestamp": "02:47:00",
+      "startMs": 167000,
+      "endMs": 195343,
+      "durationMs": 28343
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 482,
+  "paddedNumber": "482",
+  "title": "Quiero cantar",
+  "bibleReference": "Salmo 9:2",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "482 - Quiero cantar.mp3",
+      "durationMs": 149551
+    },
+    "instrumental": {
+      "file": "482 - Quiero cantar.mp3",
+      "durationMs": 149551
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Quiero cantar"
+      ],
+      "text": "Quiero cantar",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 14000,
+      "durationMs": 14000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Al transitar por este mundo",
+        "oscuro,",
+        "puedo cantar, no importa la",
+        "aflicción."
+      ],
+      "text": "Al transitar por este mundo\noscuro,\npuedo cantar, no importa la\naflicción.",
+      "rawTimestamp": "00:14:00",
+      "startMs": 14000,
+      "endMs": 29000,
+      "durationMs": 15000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Al caminar, asciendo en el",
+        "sendero,",
+        "porque mi hogar está en el más",
+        "allá."
+      ],
+      "text": "Al caminar, asciendo en el\nsendero,\nporque mi hogar está en el más\nallá.",
+      "rawTimestamp": "00:29:00",
+      "startMs": 29000,
+      "endMs": 46000,
+      "durationMs": 17000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Quiero cantar, seguir cantando",
+        "alegre,",
+        "con fervor, confiando en su",
+        "bondad;"
+      ],
+      "text": "Quiero cantar, seguir cantando\nalegre,\ncon fervor, confiando en su\nbondad;",
+      "rawTimestamp": "00:46:00",
+      "startMs": 46000,
+      "endMs": 62000,
+      "durationMs": 16000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "hasta llegar a la Ciudad",
+        "hermosa",
+        "que mi Señor fue a preparar."
+      ],
+      "text": "hasta llegar a la Ciudad\nhermosa\nque mi Señor fue a preparar.",
+      "rawTimestamp": "01:02:00",
+      "startMs": 62000,
+      "endMs": 79000,
+      "durationMs": 17000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Lo terrenal es de valor escaso",
+        "al comprender que todo pasará;",
+        "y el dolor que nos preocupa tanto",
+        "sólo será recuerdo que pasó."
+      ],
+      "text": "Lo terrenal es de valor escaso\nal comprender que todo pasará;\ny el dolor que nos preocupa tanto\nsólo será recuerdo que pasó.",
+      "rawTimestamp": "01:19:00",
+      "startMs": 79000,
+      "endMs": 112000,
+      "durationMs": 33000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Quiero cantar, seguir cantando",
+        "alegre,",
+        "con fervor, confiando en su",
+        "bondad;"
+      ],
+      "text": "Quiero cantar, seguir cantando\nalegre,\ncon fervor, confiando en su\nbondad;",
+      "rawTimestamp": "01:52:00",
+      "startMs": 112000,
+      "endMs": 128000,
+      "durationMs": 16000
+    },
+    {
+      "index": 8,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "hasta llegar a la Ciudad",
+        "hermosa",
+        "que mi Señor fue a preparar."
+      ],
+      "text": "hasta llegar a la Ciudad\nhermosa\nque mi Señor fue a preparar.",
+      "rawTimestamp": "02:08:00",
+      "startMs": 128000,
+      "endMs": 149551,
+      "durationMs": 21551
+    }
+  ]
+}

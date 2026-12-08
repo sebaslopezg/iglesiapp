@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 131,
+  "paddedNumber": "131",
+  "title": "Bendito es el nombre de Jesús",
+  "bibleReference": "Apocalipsis 19:1",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "131 - Bendito es el nombre de Jesus.mp3",
+      "durationMs": 163526
+    },
+    "instrumental": {
+      "file": "131 - Bendito es el nombre de Jesus.mp3",
+      "durationMs": 163370
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Bendito es el nombre de Jesús"
+      ],
+      "text": "Bendito es el nombre de Jesús",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Bendito es el nombre de Jesús,",
+        "a cuantos le confiesan con amor.",
+        "Jesús es Rey por la eternidad,",
+        "iAleluya! iAleluya!"
+      ],
+      "text": "Bendito es el nombre de Jesús,\na cuantos le confiesan con amor.\nJesús es Rey por la eternidad,\niAleluya! iAleluya!",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 46000,
+      "durationMs": 38000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Tú eres Señor, Castillo y Roca fiel;",
+        "el Capitán que lucha contra el mal;",
+        "bendita Luz en la oscuridad,",
+        "iAleluya! iAleluya!"
+      ],
+      "text": "Tú eres Señor, Castillo y Roca fiel;\nel Capitán que lucha contra el mal;\nbendita Luz en la oscuridad,\niAleluya! iAleluya!",
+      "rawTimestamp": "00:46:00",
+      "startMs": 46000,
+      "endMs": 83000,
+      "durationMs": 37000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Que con valor peleen porJesús",
+        "los santos que aman a su Salvador.",
+        "Dios les dará, por gracia, galardón,",
+        "iAleluya! iAleluya!"
+      ],
+      "text": "Que con valor peleen porJesús\nlos santos que aman a su Salvador.\nDios les dará, por gracia, galardón,\niAleluya! iAleluya!",
+      "rawTimestamp": "01:23:00",
+      "startMs": 83000,
+      "endMs": 121000,
+      "durationMs": 38000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "De mar a mar y en la Santa Ciudad,",
+        "el canto pronto habrá de resonar",
+        "al Creador, bendito Redentor:",
+        "iAleluya! iAleluya!"
+      ],
+      "text": "De mar a mar y en la Santa Ciudad,\nel canto pronto habrá de resonar\nal Creador, bendito Redentor:\niAleluya! iAleluya!",
+      "rawTimestamp": "02:01:00",
+      "startMs": 121000,
+      "endMs": 163526,
+      "durationMs": 42526
+    }
+  ]
+}

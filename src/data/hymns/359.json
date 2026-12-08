@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 359,
+  "paddedNumber": "359",
+  "title": "Regocijaos siempre",
+  "bibleReference": "Filipenses 4:4",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "359 - Regocijaos siempre.mp3",
+      "durationMs": 35918
+    },
+    "instrumental": {
+      "file": "359 - Regocijaos siempre.mp3",
+      "durationMs": 35918
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Regocijaos siempre"
+      ],
+      "text": "Regocijaos siempre",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Regocijaos siempre",
+        "en Jesús, nuestro Señor.",
+        "Regocijaos siempre",
+        "en Jesús, nuestro Señor."
+      ],
+      "text": "Regocijaos siempre\nen Jesús, nuestro Señor.\nRegocijaos siempre\nen Jesús, nuestro Señor.",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 20000,
+      "durationMs": 11000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Gozaos, gozaos,",
+        "lo vuelvo a repetir.",
+        "Gozaos, gozaos,",
+        "en Jesús, nuestro Señor."
+      ],
+      "text": "Gozaos, gozaos,\nlo vuelvo a repetir.\nGozaos, gozaos,\nen Jesús, nuestro Señor.",
+      "rawTimestamp": "00:20:00",
+      "startMs": 20000,
+      "endMs": 35918,
+      "durationMs": 15918
+    }
+  ]
+}

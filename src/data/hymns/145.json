@@ -1,0 +1,177 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 145,
+  "paddedNumber": "145",
+  "title": "Con acentos de alegría",
+  "bibleReference": "Apocalipsis 19:1",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "145 - Con acentos de alegria.mp3",
+      "durationMs": 191608
+    },
+    "instrumental": {
+      "file": "145 - Con acentos de alegria.mp3",
+      "durationMs": 191190
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Con acentos de alegría"
+      ],
+      "text": "Con acentos de alegría",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Con acentos de alegría",
+        "hoy loamos al Señor,",
+        "que en este grato día",
+        "nos constriñe con su amor."
+      ],
+      "text": "Con acentos de alegría\nhoy loamos al Señor,\nque en este grato día\nnos constriñe con su amor.",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 29000,
+      "durationMs": 20000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Adoremos al que quiso",
+        "congregarnos otra vez",
+        "como miembros de su iglesia,",
+        "todos de una misma fe."
+      ],
+      "text": "Adoremos al que quiso\ncongregarnos otra vez\ncomo miembros de su iglesia,\ntodos de una misma fe.",
+      "rawTimestamp": "00:29:00",
+      "startMs": 29000,
+      "endMs": 48000,
+      "durationMs": 19000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Con fervor, con fervor,",
+        "a nuestro Rey cantemos,",
+        "y su amor, y su amor,",
+        "nos guarde en santa unión."
+      ],
+      "text": "Con fervor, con fervor,\na nuestro Rey cantemos,\ny su amor, y su amor,\nnos guarde en santa unión.",
+      "rawTimestamp": "00:48:00",
+      "startMs": 48000,
+      "endMs": 69000,
+      "durationMs": 21000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Gloria a nuestro Rey amante",
+        "que nos da su santa paz,",
+        "que en su gracia desbordante,",
+        "para todos da solaz."
+      ],
+      "text": "Gloria a nuestro Rey amante\nque nos da su santa paz,\nque en su gracia desbordante,\npara todos da solaz.",
+      "rawTimestamp": "01:09:00",
+      "startMs": 69000,
+      "endMs": 88000,
+      "durationMs": 19000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Levantemos nuestras voces",
+        "y digamos con fervor:",
+        "iGloria al Hijo bondadoso!",
+        "iGloria a nuestro Redentor!"
+      ],
+      "text": "Levantemos nuestras voces\ny digamos con fervor:\niGloria al Hijo bondadoso!\niGloria a nuestro Redentor!",
+      "rawTimestamp": "01:28:00",
+      "startMs": 88000,
+      "endMs": 107000,
+      "durationMs": 19000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Con fervor, con fervor,",
+        "a nuestro Rey cantemos,",
+        "y su amor, y su amor,",
+        "nos guarde en santa unión."
+      ],
+      "text": "Con fervor, con fervor,\na nuestro Rey cantemos,\ny su amor, y su amor,\nnos guarde en santa unión.",
+      "rawTimestamp": "01:47:00",
+      "startMs": 107000,
+      "endMs": 127000,
+      "durationMs": 20000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "iOh, Señor!, hoy te adoramos",
+        "con fervor y gratitud,",
+        "y anhelosos te pedimos",
+        "que nos brindes tu salud."
+      ],
+      "text": "iOh, Señor!, hoy te adoramos\ncon fervor y gratitud,\ny anhelosos te pedimos\nque nos brindes tu salud.",
+      "rawTimestamp": "02:07:00",
+      "startMs": 127000,
+      "endMs": 147000,
+      "durationMs": 20000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Que unidos como hermanos",
+        "te adoremos sin cesar,",
+        "y en tu gracia bienhechora",
+        "procuremos siempre estar."
+      ],
+      "text": "Que unidos como hermanos\nte adoremos sin cesar,\ny en tu gracia bienhechora\nprocuremos siempre estar.",
+      "rawTimestamp": "02:27:00",
+      "startMs": 147000,
+      "endMs": 165000,
+      "durationMs": 18000
+    },
+    {
+      "index": 10,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Con fervor, con fervor,",
+        "a nuestro Rey cantemos,",
+        "y su amor, y su amor,",
+        "nos guarde en santa unión."
+      ],
+      "text": "Con fervor, con fervor,\na nuestro Rey cantemos,\ny su amor, y su amor,\nnos guarde en santa unión.",
+      "rawTimestamp": "02:45:00",
+      "startMs": 165000,
+      "endMs": 191608,
+      "durationMs": 26608
+    }
+  ]
+}

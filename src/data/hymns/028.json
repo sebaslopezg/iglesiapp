@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 28,
+  "paddedNumber": "028",
+  "title": "Tu pueblo jubiloso",
+  "bibleReference": "Salmo 95:1-7",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "028 - Tu pueblo jubiloso.mp3",
+      "durationMs": 170684
+    },
+    "instrumental": {
+      "file": "028 - Tu pueblo jubiloso.mp3",
+      "durationMs": 171102
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Tu pueblo jubiloso"
+      ],
+      "text": "Tu pueblo jubiloso",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 22000,
+      "durationMs": 22000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Tu pueblo jubiloso",
+        "se acerca a ti, Señor,",
+        "y con triunfantes voces",
+        "hoy canta tu loor;"
+      ],
+      "text": "Tu pueblo jubiloso\nse acerca a ti, Señor,\ny con triunfantes voces\nhoy canta tu loor;",
+      "rawTimestamp": "00:22:00",
+      "startMs": 22000,
+      "endMs": 46000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "por todas tus bondades",
+        "que das en plenitud,",
+        "tu pueblo humildemente",
+        "te expresa gratitud."
+      ],
+      "text": "por todas tus bondades\nque das en plenitud,\ntu pueblo humildemente\nte expresa gratitud.",
+      "rawTimestamp": "00:46:00",
+      "startMs": 46000,
+      "endMs": 69000,
+      "durationMs": 23000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Aunque el humano nunca",
+        "te pueda aquí palpar,",
+        "tú siempre con los tuyos",
+        "has prometido estar;"
+      ],
+      "text": "Aunque el humano nunca\nte pueda aquí palpar,\ntú siempre con los tuyos\nhas prometido estar;",
+      "rawTimestamp": "01:09:00",
+      "startMs": 69000,
+      "endMs": 92000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "los cielos te revelan,",
+        "Rey nuestro y Creador,",
+        "sentimos tu presencia",
+        "en nuestro ser, Señor."
+      ],
+      "text": "los cielos te revelan,\nRey nuestro y Creador,\nsentimos tu presencia\nen nuestro ser, Señor.",
+      "rawTimestamp": "01:32:00",
+      "startMs": 92000,
+      "endMs": 116000,
+      "durationMs": 24000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "iOh, Cristo!, te adoramos,",
+        "te damos nuestro amor;",
+        "iOh!, llena nuestras vidas",
+        "de fuerza, fe y valor;"
+      ],
+      "text": "iOh, Cristo!, te adoramos,\nte damos nuestro amor;\niOh!, llena nuestras vidas\nde fuerza, fe y valor;",
+      "rawTimestamp": "01:56:00",
+      "startMs": 116000,
+      "endMs": 139000,
+      "durationMs": 23000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "impártanos tu gracia",
+        "la vida celestial;",
+        "que siempre te rindamos",
+        "adoración leal."
+      ],
+      "text": "impártanos tu gracia\nla vida celestial;\nque siempre te rindamos\nadoración leal.",
+      "rawTimestamp": "02:19:00",
+      "startMs": 139000,
+      "endMs": 170684,
+      "durationMs": 31684
+    }
+  ]
+}

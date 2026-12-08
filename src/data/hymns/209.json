@@ -1,0 +1,228 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 209,
+  "paddedNumber": "209",
+  "title": "La Biblia nos habla de Cristo",
+  "bibleReference": "Juan 5:39",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "209 - La Biblia nos habla de Cristo.mp3",
+      "durationMs": 306468
+    },
+    "instrumental": {
+      "file": "209 - La Biblia nos habla de Cristo.mp3",
+      "durationMs": 307357
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "La Biblia nos habla de Cristo"
+      ],
+      "text": "La Biblia nos habla de Cristo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 26000,
+      "durationMs": 26000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "La Biblia nos habla de Cristo",
+        "y de su muerte en la cruz.",
+        "Su santa Palabra ha dicho",
+        "que él pronto vuelve en luz."
+      ],
+      "text": "La Biblia nos habla de Cristo\ny de su muerte en la cruz.\nSu santa Palabra ha dicho\nque él pronto vuelve en luz.",
+      "rawTimestamp": "00:26:00",
+      "startMs": 26000,
+      "endMs": 53000,
+      "durationMs": 27000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "¿Te hallas listo a encontrar al",
+        "Señor?",
+        "¿Lo haces todo con fe, con amor?",
+        "¿Has peleado porfe la batalla",
+        "del bien?"
+      ],
+      "text": "¿Te hallas listo a encontrar al\nSeñor?\n¿Lo haces todo con fe, con amor?\n¿Has peleado porfe la batalla\ndel bien?",
+      "rawTimestamp": "00:53:00",
+      "startMs": 53000,
+      "endMs": 75000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "¿Pueden otros a Cristo en ti ver?",
+        "¿Eres fiel por doquiera que vas?",
+        "¿Puedes tú contemplarlo en",
+        "su faz"
+      ],
+      "text": "¿Pueden otros a Cristo en ti ver?\n¿Eres fiel por doquiera que vas?\n¿Puedes tú contemplarlo en\nsu faz",
+      "rawTimestamp": "01:15:00",
+      "startMs": 75000,
+      "endMs": 97000,
+      "durationMs": 22000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "y triunfante decir:",
+        "\"Este es mi Dios\"?",
+        "¿Puedes tú encontrar",
+        "al Señor?"
+      ],
+      "text": "y triunfante decir:\n\"Este es mi Dios\"?\n¿Puedes tú encontrar\nal Señor?",
+      "rawTimestamp": "01:37:00",
+      "startMs": 97000,
+      "endMs": 117000,
+      "durationMs": 20000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "No anheles el bien de esta vida,",
+        "pues ella se pasará.",
+        "Entrégate a él sin medida,",
+        "que hoy llamando está."
+      ],
+      "text": "No anheles el bien de esta vida,\npues ella se pasará.\nEntrégate a él sin medida,\nque hoy llamando está.",
+      "rawTimestamp": "01:57:00",
+      "startMs": 117000,
+      "endMs": 144000,
+      "durationMs": 27000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "¿Te hallas listo a encontrar al",
+        "Señor?",
+        "¿Lo haces todo con fe, con amor?",
+        "¿Has peleado porfe la batalla",
+        "del bien?"
+      ],
+      "text": "¿Te hallas listo a encontrar al\nSeñor?\n¿Lo haces todo con fe, con amor?\n¿Has peleado porfe la batalla\ndel bien?",
+      "rawTimestamp": "02:24:00",
+      "startMs": 144000,
+      "endMs": 167000,
+      "durationMs": 23000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "¿Pueden otros a Cristo en ti ver?",
+        "¿Eres fiel por doquiera que vas?",
+        "¿Puedes tú contemplarlo en",
+        "su faz"
+      ],
+      "text": "¿Pueden otros a Cristo en ti ver?\n¿Eres fiel por doquiera que vas?\n¿Puedes tú contemplarlo en\nsu faz",
+      "rawTimestamp": "02:47:00",
+      "startMs": 167000,
+      "endMs": 189000,
+      "durationMs": 22000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "y triunfante decir:",
+        "\"Este es mi Dios\"?",
+        "¿Puedes tú encontrar",
+        "al Señor?"
+      ],
+      "text": "y triunfante decir:\n\"Este es mi Dios\"?\n¿Puedes tú encontrar\nal Señor?",
+      "rawTimestamp": "03:09:00",
+      "startMs": 189000,
+      "endMs": 209000,
+      "durationMs": 20000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "No dejes que pase más tiempo",
+        "sin entregarte a Jesús.",
+        "Alístate, pues el Maestro",
+        "muy pronto vuelve en luz."
+      ],
+      "text": "No dejes que pase más tiempo\nsin entregarte a Jesús.\nAlístate, pues el Maestro\nmuy pronto vuelve en luz.",
+      "rawTimestamp": "03:29:00",
+      "startMs": 209000,
+      "endMs": 236000,
+      "durationMs": 27000
+    },
+    {
+      "index": 11,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "¿Te hallas listo a encontrar al",
+        "Señor?",
+        "¿Lo haces todo con fe, con amor?",
+        "¿Has peleado porfe la batalla",
+        "del bien?"
+      ],
+      "text": "¿Te hallas listo a encontrar al\nSeñor?\n¿Lo haces todo con fe, con amor?\n¿Has peleado porfe la batalla\ndel bien?",
+      "rawTimestamp": "03:56:00",
+      "startMs": 236000,
+      "endMs": 259000,
+      "durationMs": 23000
+    },
+    {
+      "index": 12,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "¿Pueden otros a Cristo en ti ver?",
+        "¿Eres fiel por doquiera que vas?",
+        "¿Puedes tú contemplarlo en",
+        "su faz"
+      ],
+      "text": "¿Pueden otros a Cristo en ti ver?\n¿Eres fiel por doquiera que vas?\n¿Puedes tú contemplarlo en\nsu faz",
+      "rawTimestamp": "04:19:00",
+      "startMs": 259000,
+      "endMs": 281000,
+      "durationMs": 22000
+    },
+    {
+      "index": 13,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "y triunfante decir:",
+        "\"Este es mi Dios\"?",
+        "¿Puedes tú encontrar",
+        "al Señor?"
+      ],
+      "text": "y triunfante decir:\n\"Este es mi Dios\"?\n¿Puedes tú encontrar\nal Señor?",
+      "rawTimestamp": "04:41:00",
+      "startMs": 281000,
+      "endMs": 306468,
+      "durationMs": 25468
+    }
+  ]
+}

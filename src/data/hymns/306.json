@@ -1,0 +1,280 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 306,
+  "paddedNumber": "306",
+  "title": "Llegó Jesús",
+  "bibleReference": "Marcos 10:46-52",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "306 - Llego Jesus.mp3",
+      "durationMs": 218148
+    },
+    "instrumental": {
+      "file": "306 - Llego Jesus.mp3",
+      "durationMs": 218096
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Llegó Jesús"
+      ],
+      "text": "Llegó Jesús",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 11000,
+      "durationMs": 11000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Muy solitario, junto al sendero,",
+        "un pobre ciego mendigaba",
+        "pan;"
+      ],
+      "text": "Muy solitario, junto al sendero,\nun pobre ciego mendigaba\npan;",
+      "rawTimestamp": "00:11:00",
+      "startMs": 11000,
+      "endMs": 24000,
+      "durationMs": 13000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "iba sin rumbo a tientas,",
+        "en tinieblas.",
+        "Llegó Jesús, y al ciego vista dio."
+      ],
+      "text": "iba sin rumbo a tientas,\nen tinieblas.\nLlegó Jesús, y al ciego vista dio.",
+      "rawTimestamp": "00:24:00",
+      "startMs": 24000,
+      "endMs": 37000,
+      "durationMs": 13000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Llegó Jesús, y huyó el",
+        "enemigo;",
+        "llegó Jesús, el llanto a",
+        "enjugar;"
+      ],
+      "text": "Llegó Jesús, y huyó el\nenemigo;\nllegó Jesús, el llanto a\nenjugar;",
+      "rawTimestamp": "00:37:00",
+      "startMs": 37000,
+      "endMs": 49000,
+      "durationMs": 12000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "se irán las sombras y entrará",
+        "su gloria",
+        "si a Jesús entrada quieres dar."
+      ],
+      "text": "se irán las sombras y entrará\nsu gloria\nsi a Jesús entrada quieres dar.",
+      "rawTimestamp": "00:49:00",
+      "startMs": 49000,
+      "endMs": 62000,
+      "durationMs": 13000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Atormentado por el enemigo",
+        "entre las tumbas iba un",
+        "hombre vil;"
+      ],
+      "text": "Atormentado por el enemigo\nentre las tumbas iba un\nhombre vil;",
+      "rawTimestamp": "01:02:00",
+      "startMs": 62000,
+      "endMs": 75000,
+      "durationMs": 13000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "su cuerpo el templo era del",
+        "demonio.",
+        "Llegó Jesús, y al diablo derrotó."
+      ],
+      "text": "su cuerpo el templo era del\ndemonio.\nLlegó Jesús, y al diablo derrotó.",
+      "rawTimestamp": "01:15:00",
+      "startMs": 75000,
+      "endMs": 87000,
+      "durationMs": 12000
+    },
+    {
+      "index": 8,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Llegó Jesús, y huyó el",
+        "enemigo;",
+        "llegó Jesús, el llanto a",
+        "enjugar;"
+      ],
+      "text": "Llegó Jesús, y huyó el\nenemigo;\nllegó Jesús, el llanto a\nenjugar;",
+      "rawTimestamp": "01:27:00",
+      "startMs": 87000,
+      "endMs": 100000,
+      "durationMs": 13000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "se irán las sombras y entrará",
+        "su gloria",
+        "si a Jesús entrada quieres dar."
+      ],
+      "text": "se irán las sombras y entrará\nsu gloria\nsi a Jesús entrada quieres dar.",
+      "rawTimestamp": "01:40:00",
+      "startMs": 100000,
+      "endMs": 112000,
+      "durationMs": 12000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "\"Inmundo soy\", clamaba el",
+        "leproso;",
+        "el sordomudo no podía",
+        "hablar;"
+      ],
+      "text": "\"Inmundo soy\", clamaba el\nleproso;\nel sordomudo no podía\nhablar;",
+      "rawTimestamp": "01:52:00",
+      "startMs": 112000,
+      "endMs": 125000,
+      "durationMs": 13000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "la fiebre alzó la víctima",
+        "en sus garras.",
+        "Llegó Jesús, la raza a libertar."
+      ],
+      "text": "la fiebre alzó la víctima\nen sus garras.\nLlegó Jesús, la raza a libertar.",
+      "rawTimestamp": "02:05:00",
+      "startMs": 125000,
+      "endMs": 137000,
+      "durationMs": 12000
+    },
+    {
+      "index": 12,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Llegó Jesús, y huyó el",
+        "enemigo;",
+        "llegó Jesús, el llanto a",
+        "enjugar;"
+      ],
+      "text": "Llegó Jesús, y huyó el\nenemigo;\nllegó Jesús, el llanto a\nenjugar;",
+      "rawTimestamp": "02:17:00",
+      "startMs": 137000,
+      "endMs": 150000,
+      "durationMs": 13000
+    },
+    {
+      "index": 13,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "se irán las sombras y entrará",
+        "su gloria",
+        "si a Jesús entrada quieres dar."
+      ],
+      "text": "se irán las sombras y entrará\nsu gloria\nsi a Jesús entrada quieres dar.",
+      "rawTimestamp": "02:30:00",
+      "startMs": 150000,
+      "endMs": 163000,
+      "durationMs": 13000
+    },
+    {
+      "index": 14,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Así los hombres de hoy son",
+        "incapaces",
+        "de dominar sus vicios,",
+        "su temor;"
+      ],
+      "text": "Así los hombres de hoy son\nincapaces\nde dominar sus vicios,\nsu temor;",
+      "rawTimestamp": "02:43:00",
+      "startMs": 163000,
+      "endMs": 176000,
+      "durationMs": 13000
+    },
+    {
+      "index": 15,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "el corazón lo tienen",
+        "quebrantado.",
+        "Jesús les brinda el bálsamo",
+        "de amor."
+      ],
+      "text": "el corazón lo tienen\nquebrantado.\nJesús les brinda el bálsamo\nde amor.",
+      "rawTimestamp": "02:56:00",
+      "startMs": 176000,
+      "endMs": 188000,
+      "durationMs": 12000
+    },
+    {
+      "index": 16,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Llegó Jesús, y huyó el",
+        "enemigo;",
+        "llegó Jesús, el llanto a",
+        "enjugar;"
+      ],
+      "text": "Llegó Jesús, y huyó el\nenemigo;\nllegó Jesús, el llanto a\nenjugar;",
+      "rawTimestamp": "03:08:00",
+      "startMs": 188000,
+      "endMs": 200000,
+      "durationMs": 12000
+    },
+    {
+      "index": 17,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "se irán las sombras y entrará",
+        "su gloria",
+        "si a Jesús entrada quieres dar."
+      ],
+      "text": "se irán las sombras y entrará\nsu gloria\nsi a Jesús entrada quieres dar.",
+      "rawTimestamp": "03:20:00",
+      "startMs": 200000,
+      "endMs": 218148,
+      "durationMs": 18148
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 585,
+  "paddedNumber": "585",
+  "title": "De rodillas partimos hoy el pan",
+  "bibleReference": "1 Corintios 11:23-2",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "585 - De rodillas partimos hoy el pan.mp3",
+      "durationMs": 186592
+    },
+    "instrumental": {
+      "file": "585 - De rodillas partimos hoy el pan.mp3",
+      "durationMs": 186540
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "De rodillas partimos hoy el pan"
+      ],
+      "text": "De rodillas partimos hoy el pan",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 27000,
+      "durationMs": 27000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "De rodillas partimos hoy el pan;",
+        "de rodillas partimos hoy el pan."
+      ],
+      "text": "De rodillas partimos hoy el pan;\nde rodillas partimos hoy el pan.",
+      "rawTimestamp": "00:27:00",
+      "startMs": 27000,
+      "endMs": 53000,
+      "durationMs": 26000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Y contritos aquí,",
+        "nos postramos ante ti;",
+        "Señor, escucha nuestra voz."
+      ],
+      "text": "Y contritos aquí,\nnos postramos ante ti;\nSeñor, escucha nuestra voz.",
+      "rawTimestamp": "00:53:00",
+      "startMs": 53000,
+      "endMs": 78000,
+      "durationMs": 25000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "De la copa bebemos hoy, Señor;",
+        "de la copa bebemos hoy, Señor."
+      ],
+      "text": "De la copa bebemos hoy, Señor;\nde la copa bebemos hoy, Señor.",
+      "rawTimestamp": "01:18:00",
+      "startMs": 78000,
+      "endMs": 103000,
+      "durationMs": 25000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Y contritos aquí,",
+        "nos postramos ante ti;",
+        "Señor, escucha nuestra voz."
+      ],
+      "text": "Y contritos aquí,\nnos postramos ante ti;\nSeñor, escucha nuestra voz.",
+      "rawTimestamp": "01:43:00",
+      "startMs": 103000,
+      "endMs": 128000,
+      "durationMs": 25000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Te alabamos con gozo, oh Señor;",
+        "te alabamos con gozo, oh Señor."
+      ],
+      "text": "Te alabamos con gozo, oh Señor;\nte alabamos con gozo, oh Señor.",
+      "rawTimestamp": "02:08:00",
+      "startMs": 128000,
+      "endMs": 153000,
+      "durationMs": 25000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Y contritos aquí,",
+        "nos postramos ante ti;",
+        "Señor, escucha nuestra voz."
+      ],
+      "text": "Y contritos aquí,\nnos postramos ante ti;\nSeñor, escucha nuestra voz.",
+      "rawTimestamp": "02:33:00",
+      "startMs": 153000,
+      "endMs": 186592,
+      "durationMs": 33592
+    }
+  ]
+}

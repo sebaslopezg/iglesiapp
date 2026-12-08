@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 435,
+  "paddedNumber": "435",
+  "title": "Dios sabe, Dios oye, Dios ve",
+  "bibleReference": "Génesis 16:13, 14",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "435 - Dios sabe, Dios oye, Dios ve.mp3",
+      "durationMs": 202710
+    },
+    "instrumental": {
+      "file": "435 - Dios sabe, Dios oye, Dios ve.mp3",
+      "durationMs": 202815
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Dios sabe, Dios oye, Dios ve"
+      ],
+      "text": "Dios sabe, Dios oye, Dios ve",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 14000,
+      "durationMs": 14000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Si hoy tú te sientes pequeño",
+        "dirige tu vista a Dios.",
+        "No dejes que sombras te",
+        "envuelvan;",
+        "entrega tu vida a Dios."
+      ],
+      "text": "Si hoy tú te sientes pequeño\ndirige tu vista a Dios.\nNo dejes que sombras te\nenvuelvan;\nentrega tu vida a Dios.",
+      "rawTimestamp": "00:14:00",
+      "startMs": 14000,
+      "endMs": 46000,
+      "durationMs": 32000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Dios sabe lo que hay en tu alma;",
+        "Dios oye tu plegaria ferviente;",
+        "Dios ve tu angustia y te calma;",
+        "Dios hace de ti un gigante."
+      ],
+      "text": "Dios sabe lo que hay en tu alma;\nDios oye tu plegaria ferviente;\nDios ve tu angustia y te calma;\nDios hace de ti un gigante.",
+      "rawTimestamp": "00:46:00",
+      "startMs": 46000,
+      "endMs": 76000,
+      "durationMs": 30000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Dios sabe lo que hay en tu alma;",
+        "Dios oye tu plegaria ferviente;",
+        "Dios ve tu angustia y te calma;",
+        "Dios sabe, Dios oye, Dios ve."
+      ],
+      "text": "Dios sabe lo que hay en tu alma;\nDios oye tu plegaria ferviente;\nDios ve tu angustia y te calma;\nDios sabe, Dios oye, Dios ve.",
+      "rawTimestamp": "01:16:00",
+      "startMs": 76000,
+      "endMs": 107000,
+      "durationMs": 31000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Si todos tus sueños se pierden;",
+        "la vida se torna hostil;",
+        "oh, nunca te des por vencido;",
+        "entrega tus planes a Dios."
+      ],
+      "text": "Si todos tus sueños se pierden;\nla vida se torna hostil;\noh, nunca te des por vencido;\nentrega tus planes a Dios.",
+      "rawTimestamp": "01:47:00",
+      "startMs": 107000,
+      "endMs": 137000,
+      "durationMs": 30000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Dios sabe lo que hay en tu alma;",
+        "Dios oye tu plegaria ferviente;",
+        "Dios ve tu angustia y te calma;",
+        "Dios hace de ti un gigante."
+      ],
+      "text": "Dios sabe lo que hay en tu alma;\nDios oye tu plegaria ferviente;\nDios ve tu angustia y te calma;\nDios hace de ti un gigante.",
+      "rawTimestamp": "02:17:00",
+      "startMs": 137000,
+      "endMs": 166000,
+      "durationMs": 29000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Dios sabe lo que hay en tu alma;",
+        "Dios oye tu plegaria ferviente;",
+        "Dios ve tu angustia y te calma;",
+        "Dios sabe, Dios oye, Dios ve."
+      ],
+      "text": "Dios sabe lo que hay en tu alma;\nDios oye tu plegaria ferviente;\nDios ve tu angustia y te calma;\nDios sabe, Dios oye, Dios ve.",
+      "rawTimestamp": "02:46:00",
+      "startMs": 166000,
+      "endMs": 202710,
+      "durationMs": 36710
+    }
+  ]
+}

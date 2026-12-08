@@ -1,0 +1,158 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 553,
+  "paddedNumber": "553",
+  "title": "¿Os pusisteis a arar?",
+  "bibleReference": "Lucas 9:62",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "553 - Os pusisteis a arar.mp3",
+      "durationMs": 146991
+    },
+    "instrumental": {
+      "file": "553 - Os pusisteis a arar.mp3",
+      "durationMs": 146678
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¿Os pusisteis a arar?"
+      ],
+      "text": "¿Os pusisteis a arar?",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 11000,
+      "durationMs": 11000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "¿Os pusisteis a arar? Pues seguid,",
+        "seguid,",
+        "aunque duro el terreno",
+        "encontréis."
+      ],
+      "text": "¿Os pusisteis a arar? Pues seguid,\nseguid,\naunque duro el terreno\nencontréis.",
+      "rawTimestamp": "00:11:00",
+      "startMs": 11000,
+      "endMs": 23000,
+      "durationMs": 12000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Luchad con tesón, firme el corazón,",
+        "y al fin rico pago tendréis.",
+        "Los campos fecundos",
+        "reverdecerán"
+      ],
+      "text": "Luchad con tesón, firme el corazón,\ny al fin rico pago tendréis.\nLos campos fecundos\nreverdecerán",
+      "rawTimestamp": "00:23:00",
+      "startMs": 23000,
+      "endMs": 39000,
+      "durationMs": 16000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "y áurea gloria revestirán;",
+        "con gozo veréis cosechar la mies;",
+        "entonad, pues, con brío el refrán:"
+      ],
+      "text": "y áurea gloria revestirán;\ncon gozo veréis cosechar la mies;\nentonad, pues, con brío el refrán:",
+      "rawTimestamp": "00:39:00",
+      "startMs": 39000,
+      "endMs": 54000,
+      "durationMs": 15000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Seguid, seguid, hermanos, seguid;",
+        "cansados, no vaciléis.",
+        "Venciendo, al fin alegre festín",
+        "con Cristo gozaréis."
+      ],
+      "text": "Seguid, seguid, hermanos, seguid;\ncansados, no vaciléis.\nVenciendo, al fin alegre festín\ncon Cristo gozaréis.",
+      "rawTimestamp": "00:54:00",
+      "startMs": 54000,
+      "endMs": 78000,
+      "durationMs": 24000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "¿Os llamó Dios a su obra? Seguid,",
+        "seguid,",
+        "aunque densa la oscuridad.",
+        "De Cristo Jesús vendrá clara luz,"
+      ],
+      "text": "¿Os llamó Dios a su obra? Seguid,\nseguid,\naunque densa la oscuridad.\nDe Cristo Jesús vendrá clara luz,",
+      "rawTimestamp": "01:18:00",
+      "startMs": 78000,
+      "endMs": 94000,
+      "durationMs": 16000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "en su lumbre gloriosa andad.",
+        "En aquel fausto día de gozo y",
+        "solaz,"
+      ],
+      "text": "en su lumbre gloriosa andad.\nEn aquel fausto día de gozo y\nsolaz,",
+      "rawTimestamp": "01:34:00",
+      "startMs": 94000,
+      "endMs": 104000,
+      "durationMs": 10000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "en la patria de luz y amor,",
+        "celeste mansión, feliz galardón",
+        "os dará bondadoso el Señor."
+      ],
+      "text": "en la patria de luz y amor,\nceleste mansión, feliz galardón\nos dará bondadoso el Señor.",
+      "rawTimestamp": "01:44:00",
+      "startMs": 104000,
+      "endMs": 119000,
+      "durationMs": 15000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Seguid, seguid, hermanos, seguid;",
+        "cansados, no vaciléis.",
+        "Venciendo, al fin alegre festín",
+        "con Cristo gozaréis."
+      ],
+      "text": "Seguid, seguid, hermanos, seguid;\ncansados, no vaciléis.\nVenciendo, al fin alegre festín\ncon Cristo gozaréis.",
+      "rawTimestamp": "01:59:00",
+      "startMs": 119000,
+      "endMs": 146991,
+      "durationMs": 27991
+    }
+  ]
+}

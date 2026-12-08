@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 594,
+  "paddedNumber": "594",
+  "title": "Señor, gracias por mi hogar",
+  "bibleReference": "Efesios 6:1-4",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "594 - Senor, gracias por mi hogar.mp3",
+      "durationMs": 91219
+    },
+    "instrumental": {
+      "file": "594 - Senor, gracias por mi hogar.mp3",
+      "durationMs": 71210
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Señor, gracias por mi hogar"
+      ],
+      "text": "Señor, gracias por mi hogar",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 14000,
+      "durationMs": 14000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Horas alegres hay",
+        "en la niñez feliz,",
+        "mientras mamá vigila fiel.",
+        "Señor gracias, por mi hogar."
+      ],
+      "text": "Horas alegres hay\nen la niñez feliz,\nmientras mamá vigila fiel.\nSeñor gracias, por mi hogar.",
+      "rawTimestamp": "00:14:00",
+      "startMs": 14000,
+      "endMs": 36000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Horas inquietas hay",
+        "cuando hay que decidir:",
+        "sabios consejos recibir,",
+        "Señor, gracias por mi hogar."
+      ],
+      "text": "Horas inquietas hay\ncuando hay que decidir:\nsabios consejos recibir,\nSeñor, gracias por mi hogar.",
+      "rawTimestamp": "00:36:00",
+      "startMs": 36000,
+      "endMs": 58000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Horas serenas hay",
+        "para reflexionar,",
+        "y agradecidos hoy decir:",
+        "Señor, gracias por mi hogar."
+      ],
+      "text": "Horas serenas hay\npara reflexionar,\ny agradecidos hoy decir:\nSeñor, gracias por mi hogar.",
+      "rawTimestamp": "00:58:00",
+      "startMs": 58000,
+      "endMs": 91219,
+      "durationMs": 33219
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 313,
+  "paddedNumber": "313",
+  "title": "La hora del Juicio",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "313 - La hora del Juicio.mp3",
+      "durationMs": 212663
+    },
+    "instrumental": {
+      "file": "313 - La hora del Juicio.mp3",
+      "durationMs": 213081
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "La hora del Juicio"
+      ],
+      "text": "La hora del Juicio",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 11000,
+      "durationMs": 11000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Solemne anuncio Dios nos da:",
+        "del Juicio el tiempo ya llegó.",
+        "Nuestro destino sellará",
+        "y cada caso el Juez verá."
+      ],
+      "text": "Solemne anuncio Dios nos da:\ndel Juicio el tiempo ya llegó.\nNuestro destino sellará\ny cada caso el Juez verá.",
+      "rawTimestamp": "00:11:00",
+      "startMs": 11000,
+      "endMs": 35000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Su obra hará, concluirá",
+        "el Juicio Investigador.",
+        "El Juez vendrá con gran poder",
+        "y el pago a todos les dará."
+      ],
+      "text": "Su obra hará, concluirá\nel Juicio Investigador.\nEl Juez vendrá con gran poder\ny el pago a todos les dará.",
+      "rawTimestamp": "00:35:00",
+      "startMs": 35000,
+      "endMs": 60000,
+      "durationMs": 25000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Aquel que vino a morir",
+        "y darse por el pecador,",
+        "Al cielo luego ascendió",
+        "y pronto al mundo volverá."
+      ],
+      "text": "Aquel que vino a morir\ny darse por el pecador,\nAl cielo luego ascendió\ny pronto al mundo volverá.",
+      "rawTimestamp": "01:00:00",
+      "startMs": 60000,
+      "endMs": 84000,
+      "durationMs": 24000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Es nuestro fiel Intercesor",
+        "en el Santuario celestial;",
+        "su sangre allí abogará,",
+        "dando a sus hijos el perdón."
+      ],
+      "text": "Es nuestro fiel Intercesor\nen el Santuario celestial;\nsu sangre allí abogará,\ndando a sus hijos el perdón.",
+      "rawTimestamp": "01:24:00",
+      "startMs": 84000,
+      "endMs": 109000,
+      "durationMs": 25000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Solemne hora llegará",
+        "y los que aman al Señor,",
+        "ante su Juez habrán de estar;",
+        "y el fallo entonces él dará."
+      ],
+      "text": "Solemne hora llegará\ny los que aman al Señor,\nante su Juez habrán de estar;\ny el fallo entonces él dará.",
+      "rawTimestamp": "01:49:00",
+      "startMs": 109000,
+      "endMs": 133000,
+      "durationMs": 24000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Oh, mi Jesús, confío en ti,",
+        "a tu amor me aferro yo.",
+        "Mi nombre, tú, confiesa hoy,",
+        "y mis pecados borra así."
+      ],
+      "text": "Oh, mi Jesús, confío en ti,\na tu amor me aferro yo.\nMi nombre, tú, confiesa hoy,\ny mis pecados borra así.",
+      "rawTimestamp": "02:13:00",
+      "startMs": 133000,
+      "endMs": 158000,
+      "durationMs": 25000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Oh, mi Señor, que pueda hoy",
+        "sentir cuán seria hora es;",
+        "Oh, lléname detu amor,",
+        "transfórmame con tu poder."
+      ],
+      "text": "Oh, mi Señor, que pueda hoy\nsentir cuán seria hora es;\nOh, lléname detu amor,\ntransfórmame con tu poder.",
+      "rawTimestamp": "02:38:00",
+      "startMs": 158000,
+      "endMs": 182000,
+      "durationMs": 24000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Confiando en ti, con gran valor,",
+        "yo quiero en la lid vencer;",
+        "y un día estar contigo en Sion",
+        "cantando a ti, mi Salvador."
+      ],
+      "text": "Confiando en ti, con gran valor,\nyo quiero en la lid vencer;\ny un día estar contigo en Sion\ncantando a ti, mi Salvador.",
+      "rawTimestamp": "03:02:00",
+      "startMs": 182000,
+      "endMs": 212663,
+      "durationMs": 30663
+    }
+  ]
+}

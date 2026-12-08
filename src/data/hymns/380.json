@@ -1,0 +1,222 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 380,
+  "paddedNumber": "380",
+  "title": "Ando con Cristo",
+  "bibleReference": "Juan 15:14, 15",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "380 - Ando con Cristo.mp3",
+      "durationMs": 170736
+    },
+    "instrumental": {
+      "file": "380 - Ando con Cristo.mp3",
+      "durationMs": 170998
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Ando con Cristo"
+      ],
+      "text": "Ando con Cristo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 23000,
+      "durationMs": 23000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Ando con Cristo, somos",
+        "amigos,",
+        "y mantenemos fiel",
+        "comunión;"
+      ],
+      "text": "Ando con Cristo, somos\namigos,\ny mantenemos fiel\ncomunión;",
+      "rawTimestamp": "00:23:00",
+      "startMs": 23000,
+      "endMs": 35000,
+      "durationMs": 12000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "ya de su lado nunca me",
+        "aparto;",
+        "icuánto me alienta su",
+        "comprensión!"
+      ],
+      "text": "ya de su lado nunca me\naparto;\nicuánto me alienta su\ncomprensión!",
+      "rawTimestamp": "00:35:00",
+      "startMs": 35000,
+      "endMs": 46000,
+      "durationMs": 11000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Ando con Cristo, somos",
+        "amigos,",
+        "todas mis cuitas las",
+        "llevo a él."
+      ],
+      "text": "Ando con Cristo, somos\namigos,\ntodas mis cuitas las\nllevo a él.",
+      "rawTimestamp": "00:46:00",
+      "startMs": 46000,
+      "endMs": 59000,
+      "durationMs": 13000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Ando con Cristo, marcho",
+        "a su lado,",
+        "oigo la suave voz de",
+        "Emanuel."
+      ],
+      "text": "Ando con Cristo, marcho\na su lado,\noigo la suave voz de\nEmanuel.",
+      "rawTimestamp": "00:59:00",
+      "startMs": 59000,
+      "endMs": 70000,
+      "durationMs": 11000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Los oropeles vanos del",
+        "mundo",
+        "abandonelos sin vaci lar."
+      ],
+      "text": "Los oropeles vanos del\nmundo\nabandonelos sin vaci lar.",
+      "rawTimestamp": "01:10:00",
+      "startMs": 70000,
+      "endMs": 83000,
+      "durationMs": 13000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Siendo su amor tan caro y",
+        "profundo,",
+        "llena de encanto nuestra",
+        "amistad."
+      ],
+      "text": "Siendo su amor tan caro y\nprofundo,\nllena de encanto nuestra\namistad.",
+      "rawTimestamp": "01:23:00",
+      "startMs": 83000,
+      "endMs": 94000,
+      "durationMs": 11000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Ando con Cristo, somos",
+        "amigos,",
+        "todas mis cuitas las",
+        "llevo a él."
+      ],
+      "text": "Ando con Cristo, somos\namigos,\ntodas mis cuitas las\nllevo a él.",
+      "rawTimestamp": "01:34:00",
+      "startMs": 94000,
+      "endMs": 105000,
+      "durationMs": 11000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Ando con Cristo, marcho",
+        "a su lado,",
+        "oigo la suave voz de",
+        "Emanuel."
+      ],
+      "text": "Ando con Cristo, marcho\na su lado,\noigo la suave voz de\nEmanuel.",
+      "rawTimestamp": "01:45:00",
+      "startMs": 105000,
+      "endMs": 117000,
+      "durationMs": 12000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "Hasta las pruebas que",
+        "en mi camino",
+        "quieren quitarme todo valor,"
+      ],
+      "text": "Hasta las pruebas que\nen mi camino\nquieren quitarme todo valor,",
+      "rawTimestamp": "01:57:00",
+      "startMs": 117000,
+      "endMs": 131000,
+      "durationMs": 14000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "solo son ayos que me",
+        "conducen",
+        "a la presencia del Salvador."
+      ],
+      "text": "solo son ayos que me\nconducen\na la presencia del Salvador.",
+      "rawTimestamp": "02:11:00",
+      "startMs": 131000,
+      "endMs": 142000,
+      "durationMs": 11000
+    },
+    {
+      "index": 12,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "Ando con Cristo, somos",
+        "amigos,",
+        "todas mis cuitas las",
+        "llevo a él."
+      ],
+      "text": "Ando con Cristo, somos\namigos,\ntodas mis cuitas las\nllevo a él.",
+      "rawTimestamp": "02:22:00",
+      "startMs": 142000,
+      "endMs": 152000,
+      "durationMs": 10000
+    },
+    {
+      "index": 13,
+      "kind": "stanza",
+      "label": "Estrofa 15",
+      "lines": [
+        "Ando con Cristo, marcho",
+        "a su lado,",
+        "oigo la suave voz de",
+        "Emanuel."
+      ],
+      "text": "Ando con Cristo, marcho\na su lado,\noigo la suave voz de\nEmanuel.",
+      "rawTimestamp": "02:32:00",
+      "startMs": 152000,
+      "endMs": 170736,
+      "durationMs": 18736
+    }
+  ]
+}

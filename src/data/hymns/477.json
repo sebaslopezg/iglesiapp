@@ -1,0 +1,171 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 477,
+  "paddedNumber": "477",
+  "title": "Los que aman al Señor",
+  "bibleReference": "Isaías 35:10",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "477 - Los que aman al Senor.mp3",
+      "durationMs": 150282
+    },
+    "instrumental": {
+      "file": "477 - Los que aman al Senor.mp3",
+      "durationMs": 149551
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Los que aman al Señor"
+      ],
+      "text": "Los que aman al Señor",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Los que aman al Señor",
+        "eleven su canción,",
+        "que en dulces notas de loor,",
+        "que en dulces notas de loor,"
+      ],
+      "text": "Los que aman al Señor\neleven su canción,\nque en dulces notas de loor,\nque en dulces notas de loor,",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 28000,
+      "durationMs": 19000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "ascienda a su mansión,",
+        "ascienda a su mansión."
+      ],
+      "text": "ascienda a su mansión,\nascienda a su mansión.",
+      "rawTimestamp": "00:28:00",
+      "startMs": 28000,
+      "endMs": 36000,
+      "durationMs": 8000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "A Sion caminamos,",
+        "nuestra ciudad tan gloriosa;",
+        "marchando todos cantamos",
+        "de Dios y la bella mansión."
+      ],
+      "text": "A Sion caminamos,\nnuestra ciudad tan gloriosa;\nmarchando todos cantamos\nde Dios y la bella mansión.",
+      "rawTimestamp": "00:36:00",
+      "startMs": 36000,
+      "endMs": 55000,
+      "durationMs": 19000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Unida está, oh Dios,",
+        "tu fiel y amada grey;",
+        "y cantan todos a una voz,",
+        "y cantan todos a una voz,"
+      ],
+      "text": "Unida está, oh Dios,\ntu fiel y amada grey;\ny cantan todos a una voz,\ny cantan todos a una voz,",
+      "rawTimestamp": "00:55:00",
+      "startMs": 55000,
+      "endMs": 73000,
+      "durationMs": 18000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "los hijos del gran Reyv",
+        "los hijos del gran Rey."
+      ],
+      "text": "los hijos del gran Reyv\nlos hijos del gran Rey.",
+      "rawTimestamp": "01:13:00",
+      "startMs": 73000,
+      "endMs": 81000,
+      "durationMs": 8000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "A Sion caminamos,",
+        "nuestra ciudad tan gloriosa;",
+        "marchando todos cantamos",
+        "de Dios y la bella mansión."
+      ],
+      "text": "A Sion caminamos,\nnuestra ciudad tan gloriosa;\nmarchando todos cantamos\nde Dios y la bella mansión.",
+      "rawTimestamp": "01:21:00",
+      "startMs": 81000,
+      "endMs": 100000,
+      "durationMs": 19000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "Cantemos con fervor,",
+        "dejemos el pesar,",
+        "marchemos libres de temor,",
+        "marchemos libres de temor,"
+      ],
+      "text": "Cantemos con fervor,\ndejemos el pesar,\nmarchemos libres de temor,\nmarchemos libres de temor,",
+      "rawTimestamp": "01:40:00",
+      "startMs": 100000,
+      "endMs": 118000,
+      "durationMs": 18000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "al más feliz hogar,",
+        "al más feliz hogar."
+      ],
+      "text": "al más feliz hogar,\nal más feliz hogar.",
+      "rawTimestamp": "01:58:00",
+      "startMs": 118000,
+      "endMs": 126000,
+      "durationMs": 8000
+    },
+    {
+      "index": 10,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "A Sion caminamos,",
+        "nuestra ciudad tan gloriosa;",
+        "marchando todos cantamos",
+        "de Dios y la bella mansión."
+      ],
+      "text": "A Sion caminamos,\nnuestra ciudad tan gloriosa;\nmarchando todos cantamos\nde Dios y la bella mansión.",
+      "rawTimestamp": "02:06:00",
+      "startMs": 126000,
+      "endMs": 150282,
+      "durationMs": 24282
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 494,
+  "paddedNumber": "494",
+  "title": "Cerca un alma agobiada está",
+  "bibleReference": "Mateo 25:34-36",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "494 - Cerca un alma agobiada esta.mp3",
+      "durationMs": 170893
+    },
+    "instrumental": {
+      "file": "494 - Cerca un alma agobiada esta.mp3",
+      "durationMs": 171050
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Cerca un alma agobiada está"
+      ],
+      "text": "Cerca un alma agobiada está",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 14000,
+      "durationMs": 14000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Cerca un alma agobiada está,",
+        "ve y ayúdala hoy;",
+        "hazle algún acto de pura amistad,",
+        "ve y ayúdala hoy."
+      ],
+      "text": "Cerca un alma agobiada está,\nve y ayúdala hoy;\nhazle algún acto de pura amistad,\nve y ayúdala hoy.",
+      "rawTimestamp": "00:14:00",
+      "startMs": 14000,
+      "endMs": 33000,
+      "durationMs": 19000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Ve y ayúdala hoy.",
+        "No tardes, mas di: \"Ya voy\"."
+      ],
+      "text": "Ve y ayúdala hoy.\nNo tardes, mas di: \"Ya voy\".",
+      "rawTimestamp": "00:33:00",
+      "startMs": 33000,
+      "endMs": 41000,
+      "durationMs": 8000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Al débil sé escudo y viste al",
+        "desnudo.",
+        "iOh, ve y ayúdala hoy!"
+      ],
+      "text": "Al débil sé escudo y viste al\ndesnudo.\niOh, ve y ayúdala hoy!",
+      "rawTimestamp": "00:41:00",
+      "startMs": 41000,
+      "endMs": 52000,
+      "durationMs": 11000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "¿Ves a un vecino sin fuerza y valor?",
+        "Ve y ayúdale hoy;",
+        "habla a su oído palabras de amor,",
+        "ve y ayúdale hoy."
+      ],
+      "text": "¿Ves a un vecino sin fuerza y valor?\nVe y ayúdale hoy;\nhabla a su oído palabras de amor,\nve y ayúdale hoy.",
+      "rawTimestamp": "00:52:00",
+      "startMs": 52000,
+      "endMs": 70000,
+      "durationMs": 18000
+    },
+    {
+      "index": 6,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Ve y ayúdale hoy.",
+        "No tardes, mas di: \"Ya voy\"."
+      ],
+      "text": "Ve y ayúdale hoy.\nNo tardes, mas di: \"Ya voy\".",
+      "rawTimestamp": "01:10:00",
+      "startMs": 70000,
+      "endMs": 79000,
+      "durationMs": 9000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Al débil sé escudo y viste al",
+        "desnudo.",
+        "iOh, ve y ayúdale hoy!"
+      ],
+      "text": "Al débil sé escudo y viste al\ndesnudo.\niOh, ve y ayúdale hoy!",
+      "rawTimestamp": "01:19:00",
+      "startMs": 79000,
+      "endMs": 89000,
+      "durationMs": 10000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "¿Otro confronta una cruel",
+        "tentación?",
+        "Ve y ayúdale hoy;"
+      ],
+      "text": "¿Otro confronta una cruel\ntentación?\nVe y ayúdale hoy;",
+      "rawTimestamp": "01:29:00",
+      "startMs": 89000,
+      "endMs": 98000,
+      "durationMs": 9000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "clama al Señor en ferviente",
+        "oración,",
+        "ve y ayúdale hoy."
+      ],
+      "text": "clama al Señor en ferviente\noración,\nve y ayúdale hoy.",
+      "rawTimestamp": "01:38:00",
+      "startMs": 98000,
+      "endMs": 107000,
+      "durationMs": 9000
+    },
+    {
+      "index": 10,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Ve y ayúdale hoy.",
+        "No tardes, mas di: \"Ya voy\"."
+      ],
+      "text": "Ve y ayúdale hoy.\nNo tardes, mas di: \"Ya voy\".",
+      "rawTimestamp": "01:47:00",
+      "startMs": 107000,
+      "endMs": 116000,
+      "durationMs": 9000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "Al débil sé escudo y viste al",
+        "desnudo.",
+        "iOh, ve y ayúdale hoy!"
+      ],
+      "text": "Al débil sé escudo y viste al\ndesnudo.\niOh, ve y ayúdale hoy!",
+      "rawTimestamp": "01:56:00",
+      "startMs": 116000,
+      "endMs": 126000,
+      "durationMs": 10000
+    },
+    {
+      "index": 12,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "Hay quien ya busca el camino del",
+        "bien.",
+        "Ve y ayúdale hoy."
+      ],
+      "text": "Hay quien ya busca el camino del\nbien.\nVe y ayúdale hoy.",
+      "rawTimestamp": "02:06:00",
+      "startMs": 126000,
+      "endMs": 135000,
+      "durationMs": 9000
+    },
+    {
+      "index": 13,
+      "kind": "stanza",
+      "label": "Estrofa 15",
+      "lines": [
+        "Di con la Esposa y Espíritu: \"Ven\".",
+        "Ve y ayúdale hoy."
+      ],
+      "text": "Di con la Esposa y Espíritu: \"Ven\".\nVe y ayúdale hoy.",
+      "rawTimestamp": "02:15:00",
+      "startMs": 135000,
+      "endMs": 144000,
+      "durationMs": 9000
+    },
+    {
+      "index": 14,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Ve y ayúdale hoy.",
+        "No tardes, mas di: \"Ya voy\"."
+      ],
+      "text": "Ve y ayúdale hoy.\nNo tardes, mas di: \"Ya voy\".",
+      "rawTimestamp": "02:24:00",
+      "startMs": 144000,
+      "endMs": 153000,
+      "durationMs": 9000
+    },
+    {
+      "index": 15,
+      "kind": "stanza",
+      "label": "Estrofa 16",
+      "lines": [
+        "Al débil sé escudo y viste al",
+        "desnudo.",
+        "iOh, ve y ayúdale hoy!"
+      ],
+      "text": "Al débil sé escudo y viste al\ndesnudo.\niOh, ve y ayúdale hoy!",
+      "rawTimestamp": "02:33:00",
+      "startMs": 153000,
+      "endMs": 170893,
+      "durationMs": 17893
+    }
+  ]
+}

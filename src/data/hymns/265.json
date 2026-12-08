@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 265,
+  "paddedNumber": "265",
+  "title": "La senda ancha dejaré",
+  "bibleReference": "Mateo 7:13, 14",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "265 - La senda ancha dejare.mp3",
+      "durationMs": 150909
+    },
+    "instrumental": {
+      "file": "265 - La senda ancha dejare.mp3",
+      "durationMs": 150857
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "La senda ancha dejaré"
+      ],
+      "text": "La senda ancha dejaré",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "La senda ancha dejaré,",
+        "yo quiero por la angosta andar,",
+        "y muchos no sabrán por qué,",
+        "mas voy a mi celeste hogar."
+      ],
+      "text": "La senda ancha dejaré,\nyo quiero por la angosta andar,\ny muchos no sabrán por qué,\nmas voy a mi celeste hogar.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 32000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "No puede el mundo ser mi hogar,",
+        "no puede el mundo ser mi hogar;",
+        "en gloria tengo mi mansión,",
+        "no puede el mundo ser mi hogar."
+      ],
+      "text": "No puede el mundo ser mi hogar,\nno puede el mundo ser mi hogar;\nen gloria tengo mi mansión,\nno puede el mundo ser mi hogar.",
+      "rawTimestamp": "00:32:00",
+      "startMs": 32000,
+      "endMs": 55000,
+      "durationMs": 23000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Algunos quieren verme ir",
+        "por el sendero del pecar;",
+        "oír no puedo su llamar,",
+        "pues voy a mi celeste hogar."
+      ],
+      "text": "Algunos quieren verme ir\npor el sendero del pecar;\noír no puedo su llamar,\npues voy a mi celeste hogar.",
+      "rawTimestamp": "00:55:00",
+      "startMs": 55000,
+      "endMs": 77000,
+      "durationMs": 22000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "No puede el mundo ser mi hogar,",
+        "no puede el mundo ser mi hogar;",
+        "en gloria tengo mi mansión,",
+        "no puede el mundo ser mi hogar."
+      ],
+      "text": "No puede el mundo ser mi hogar,\nno puede el mundo ser mi hogar;\nen gloria tengo mi mansión,\nno puede el mundo ser mi hogar.",
+      "rawTimestamp": "01:17:00",
+      "startMs": 77000,
+      "endMs": 100000,
+      "durationMs": 23000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "¿Por qué no quieres tú buscar,",
+        "siguiendo en pos del Salvador,",
+        "la hermosa tierra más allá?",
+        "iOh! ven conmigo, pecador."
+      ],
+      "text": "¿Por qué no quieres tú buscar,\nsiguiendo en pos del Salvador,\nla hermosa tierra más allá?\niOh! ven conmigo, pecador.",
+      "rawTimestamp": "01:40:00",
+      "startMs": 100000,
+      "endMs": 122000,
+      "durationMs": 22000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "No puede el mundo ser mi hogar,",
+        "no puede el mundo ser mi hogar;",
+        "en gloria tengo mi mansión,",
+        "no puede el mundo ser mi hogar."
+      ],
+      "text": "No puede el mundo ser mi hogar,\nno puede el mundo ser mi hogar;\nen gloria tengo mi mansión,\nno puede el mundo ser mi hogar.",
+      "rawTimestamp": "02:02:00",
+      "startMs": 122000,
+      "endMs": 150909,
+      "durationMs": 28909
+    }
+  ]
+}

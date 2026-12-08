@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 61,
+  "paddedNumber": "061",
+  "title": "Santo, Santo, Santo, Dios Omnipotente",
+  "bibleReference": "Isaías 6:3",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "061 - Santo, Santo, Santo, Dios Omnipotente.mp3",
+      "durationMs": 145058
+    },
+    "instrumental": {
+      "file": "061 - Santo, Santo, Santo, Dios Omnipotente.mp3",
+      "durationMs": 145319
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Santo, Santo, Santo, Dios Omnipotente"
+      ],
+      "text": "Santo, Santo, Santo, Dios Omnipotente",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Santo, Santo, Santo;",
+        "Dios Omnipotente;",
+        "canto de mañana",
+        "tu excelsa majestad;"
+      ],
+      "text": "Santo, Santo, Santo;\nDios Omnipotente;\ncanto de mañana\ntu excelsa majestad;",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 31000,
+      "durationMs": 21000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Santo, Santo, Santo,",
+        "fuerte y clemente,",
+        "Dios sobre todo,",
+        "Rey de eternidad."
+      ],
+      "text": "Santo, Santo, Santo,\nfuerte y clemente,\nDios sobre todo,\nRey de eternidad.",
+      "rawTimestamp": "00:31:00",
+      "startMs": 31000,
+      "endMs": 53000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Santo, Santo, Santo;",
+        "ángeles te adoran;",
+        "echan sus coronas",
+        "del trono en derredor;"
+      ],
+      "text": "Santo, Santo, Santo;\nángeles te adoran;\nechan sus coronas\ndel trono en derredor;",
+      "rawTimestamp": "00:53:00",
+      "startMs": 53000,
+      "endMs": 74000,
+      "durationMs": 21000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "miles y millones",
+        "ante ti se postran;",
+        "tú que eras, y eres,",
+        "y has de ser, Señor."
+      ],
+      "text": "miles y millones\nante ti se postran;\ntú que eras, y eres,\ny has de ser, Señor.",
+      "rawTimestamp": "01:14:00",
+      "startMs": 74000,
+      "endMs": 96000,
+      "durationMs": 22000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Santo, Santo, Santo;",
+        "aunque estés velado,",
+        "aunque el ojo humano",
+        "tu faz no pueda ver;"
+      ],
+      "text": "Santo, Santo, Santo;\naunque estés velado,\naunque el ojo humano\ntu faz no pueda ver;",
+      "rawTimestamp": "01:36:00",
+      "startMs": 96000,
+      "endMs": 117000,
+      "durationMs": 21000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "solo tú eres santo,",
+        "como tú no hay otro;",
+        "puro es tu amor,",
+        "perfecto es tu poder."
+      ],
+      "text": "solo tú eres santo,\ncomo tú no hay otro;\npuro es tu amor,\nperfecto es tu poder.",
+      "rawTimestamp": "01:57:00",
+      "startMs": 117000,
+      "endMs": 145058,
+      "durationMs": 28058
+    }
+  ]
+}

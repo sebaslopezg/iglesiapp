@@ -1,0 +1,174 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 394,
+  "paddedNumber": "394",
+  "title": "¡Cuán firme cimiento!",
+  "bibleReference": "Isaías 43",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "394 - Cuan firme cimiento.mp3",
+      "durationMs": 195657
+    },
+    "instrumental": {
+      "file": "394 - Cuan firme cimiento.mp3",
+      "durationMs": 196023
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¡Cuán firme cimiento!"
+      ],
+      "text": "¡Cuán firme cimiento!",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "iCuán firme cimiento ha",
+        "puesto a la fe",
+        "el Padre en su eterna Palabra",
+        "de amor!"
+      ],
+      "text": "iCuán firme cimiento ha\npuesto a la fe\nel Padre en su eterna Palabra\nde amor!",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 27000,
+      "durationMs": 18000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "¿Qué más a su pueblo pudiera añadir",
+        "de lo que en su Libro ha dicho",
+        "el Señor,",
+        "de lo que en su Libro ha dicho",
+        "el Señor?"
+      ],
+      "text": "¿Qué más a su pueblo pudiera añadir\nde lo que en su Libro ha dicho\nel Señor,\nde lo que en su Libro ha dicho\nel Señor?",
+      "rawTimestamp": "00:27:00",
+      "startMs": 27000,
+      "endMs": 55000,
+      "durationMs": 28000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "\"No tengas temor, pues contigo",
+        "yo estoy.",
+        "Sí, yo soy tu Dios, yte socorreré."
+      ],
+      "text": "\"No tengas temor, pues contigo\nyo estoy.\nSí, yo soy tu Dios, yte socorreré.",
+      "rawTimestamp": "00:55:00",
+      "startMs": 55000,
+      "endMs": 72000,
+      "durationMs": 17000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Apoyo, sostén, fortaleza y poder.",
+        "Con mi diestra justa yo te salvaré,",
+        "con mi diestra justa yo te salvaré."
+      ],
+      "text": "Apoyo, sostén, fortaleza y poder.\nCon mi diestra justa yo te salvaré,\ncon mi diestra justa yo te salvaré.",
+      "rawTimestamp": "01:12:00",
+      "startMs": 72000,
+      "endMs": 100000,
+      "durationMs": 28000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "\"Las aguas profundas no te",
+        "anegarán,",
+        "ni aun cuando cruzares el mar",
+        "de aflicción;"
+      ],
+      "text": "\"Las aguas profundas no te\nanegarán,\nni aun cuando cruzares el mar\nde aflicción;",
+      "rawTimestamp": "01:40:00",
+      "startMs": 100000,
+      "endMs": 117000,
+      "durationMs": 17000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "pues siempre contigo en tu",
+        "angustia andaré,",
+        "trocando tus penas en gran",
+        "bendición,"
+      ],
+      "text": "pues siempre contigo en tu\nangustia andaré,\ntrocando tus penas en gran\nbendición,",
+      "rawTimestamp": "01:57:00",
+      "startMs": 117000,
+      "endMs": 135000,
+      "durationMs": 18000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "trocando tus penas en gran",
+        "bendición."
+      ],
+      "text": "trocando tus penas en gran\nbendición.",
+      "rawTimestamp": "02:15:00",
+      "startMs": 135000,
+      "endMs": 145000,
+      "durationMs": 10000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "\"Si te hallas probado en ardiente",
+        "crisol",
+        "mi gracia potente tu fe sostendrá\"",
+        "tan solo la escoria deseo quemar,"
+      ],
+      "text": "\"Si te hallas probado en ardiente\ncrisol\nmi gracia potente tu fe sostendrá\"\ntan solo la escoria deseo quemar,",
+      "rawTimestamp": "02:25:00",
+      "startMs": 145000,
+      "endMs": 171000,
+      "durationMs": 26000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "y el oro de tu alma más puro",
+        "saldrá,",
+        "y el oro de tu alma más puro",
+        "saldrá\"."
+      ],
+      "text": "y el oro de tu alma más puro\nsaldrá,\ny el oro de tu alma más puro\nsaldrá\".",
+      "rawTimestamp": "02:51:00",
+      "startMs": 171000,
+      "endMs": 195657,
+      "durationMs": 24657
+    }
+  ]
+}

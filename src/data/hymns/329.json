@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 329,
+  "paddedNumber": "329",
+  "title": "En la célica morada",
+  "bibleReference": "Apocalipsis 21:5",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "329 - En la celica morada.mp3",
+      "durationMs": 139885
+    },
+    "instrumental": {
+      "file": "329 - En la celica morada.mp3",
+      "durationMs": 139886
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "En la célica morada"
+      ],
+      "text": "En la célica morada",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "En la célica morada",
+        "de las cumbres del Edén,",
+        "donde toda voz ensalza",
+        "al Autor de todo bien,"
+      ],
+      "text": "En la célica morada\nde las cumbres del Edén,\ndonde toda voz ensalza\nal Autor de todo bien,",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 28000,
+      "durationMs": 20000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "¿el pesar recordaremos,",
+        "y la triste nublazón,",
+        "tantas luchas del Espíritu",
+        "con el débil corazón?"
+      ],
+      "text": "¿el pesar recordaremos,\ny la triste nublazón,\ntantas luchas del Espíritu\ncon el débil corazón?",
+      "rawTimestamp": "00:28:00",
+      "startMs": 28000,
+      "endMs": 47000,
+      "durationMs": 19000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Sí, allí será gratísimo",
+        "conocer y alabar",
+        "al Pastor fiel y benéfico",
+        "que nos ayudó a llegar."
+      ],
+      "text": "Sí, allí será gratísimo\nconocer y alabar\nal Pastor fiel y benéfico\nque nos ayudó a llegar.",
+      "rawTimestamp": "00:47:00",
+      "startMs": 47000,
+      "endMs": 70000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Oración, deberes, penas,",
+        "vías que anduvimos ya,",
+        "poseyendo las riquezas",
+        "que Jesús nos guarda allá,"
+      ],
+      "text": "Oración, deberes, penas,\nvías que anduvimos ya,\nposeyendo las riquezas\nque Jesús nos guarda allá,",
+      "rawTimestamp": "01:10:00",
+      "startMs": 70000,
+      "endMs": 91000,
+      "durationMs": 21000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "¿la memoria retendremos",
+        "del pretérito dolor,",
+        "del camino largo, aspérrimo,",
+        "con sus luchas, su temor?"
+      ],
+      "text": "¿la memoria retendremos\ndel pretérito dolor,\ndel camino largo, aspérrimo,\ncon sus luchas, su temor?",
+      "rawTimestamp": "01:31:00",
+      "startMs": 91000,
+      "endMs": 110000,
+      "durationMs": 19000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Sí, allí será gratísimo",
+        "conocer y alabar",
+        "al Pastor fiel y benéfico",
+        "que nos ayudó a llegar."
+      ],
+      "text": "Sí, allí será gratísimo\nconocer y alabar\nal Pastor fiel y benéfico\nque nos ayudó a llegar.",
+      "rawTimestamp": "01:50:00",
+      "startMs": 110000,
+      "endMs": 139885,
+      "durationMs": 29885
+    }
+  ]
+}

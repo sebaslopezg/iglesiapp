@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 62,
+  "paddedNumber": "062",
+  "title": "Santo, Santo, Santo, santo es el Señor",
+  "bibleReference": "Apocalipsis 4:8, 11",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "062 - Santo, Santo, Santo, santo es el Senor.mp3",
+      "durationMs": 134269
+    },
+    "instrumental": {
+      "file": "062 - Santo, Santo, Santo, santo es el Senor.mp3",
+      "durationMs": 133904
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Santo, Santo, Santo, santo es el Señor"
+      ],
+      "text": "Santo, Santo, Santo, santo es el Señor",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 13000,
+      "durationMs": 13000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Santo, santo, santo,",
+        "santo es el Señor.",
+        "Santo, santo, santo,",
+        "santo es nuestro Dios."
+      ],
+      "text": "Santo, santo, santo,\nsanto es el Señor.\nSanto, santo, santo,\nsanto es nuestro Dios.",
+      "rawTimestamp": "00:13:00",
+      "startMs": 13000,
+      "endMs": 42000,
+      "durationMs": 29000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Todopoderoso",
+        "siempre reinará.",
+        "Su dominio eterno",
+        "nunca pasará."
+      ],
+      "text": "Todopoderoso\nsiempre reinará.\nSu dominio eterno\nnunca pasará.",
+      "rawTimestamp": "00:42:00",
+      "startMs": 42000,
+      "endMs": 70000,
+      "durationMs": 28000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Santo, santo, santo,",
+        "santo es el Señor.",
+        "Santo, santo, santo,",
+        "santo es nuestro Dios."
+      ],
+      "text": "Santo, santo, santo,\nsanto es el Señor.\nSanto, santo, santo,\nsanto es nuestro Dios.",
+      "rawTimestamp": "01:10:00",
+      "startMs": 70000,
+      "endMs": 99000,
+      "durationMs": 29000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Digno es de gloria,",
+        "honra y poder.",
+        "Su grandiosa obra",
+        "brilla por doquier."
+      ],
+      "text": "Digno es de gloria,\nhonra y poder.\nSu grandiosa obra\nbrilla por doquier.",
+      "rawTimestamp": "01:39:00",
+      "startMs": 99000,
+      "endMs": 134269,
+      "durationMs": 35269
+    }
+  ]
+}

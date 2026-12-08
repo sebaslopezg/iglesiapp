@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 453,
+  "paddedNumber": "453",
+  "title": "Cómo ser cual Cristo",
+  "bibleReference": "Filipenses 2:5",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "453 - Como ser cual Cristo.mp3",
+      "durationMs": 169482
+    },
+    "instrumental": {
+      "file": "453 - Como ser cual Cristo.mp3",
+      "durationMs": 169430
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Cómo ser cual Cristo"
+      ],
+      "text": "Cómo ser cual Cristo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 13000,
+      "durationMs": 13000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Dime cómo debo amar,",
+        "dime cómo trabajar;",
+        "cómo en mi trato ser",
+        "para ser cual Cristo."
+      ],
+      "text": "Dime cómo debo amar,\ndime cómo trabajar;\ncómo en mi trato ser\npara ser cual Cristo.",
+      "rawTimestamp": "00:13:00",
+      "startMs": 13000,
+      "endMs": 37000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Cómo ser cual Cristo,",
+        "cómo ser cual Cristo;",
+        "dime siempre al andar",
+        "cómo ser cual Cristo."
+      ],
+      "text": "Cómo ser cual Cristo,\ncómo ser cual Cristo;\ndime siempre al andar\ncómo ser cual Cristo.",
+      "rawTimestamp": "00:37:00",
+      "startMs": 37000,
+      "endMs": 62000,
+      "durationMs": 25000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Dime qué preparación",
+        "puedo emprender aquí,",
+        "esperando al Señor,",
+        "para ser cual Cristo."
+      ],
+      "text": "Dime qué preparación\npuedo emprender aquí,\nesperando al Señor,\npara ser cual Cristo.",
+      "rawTimestamp": "01:02:00",
+      "startMs": 62000,
+      "endMs": 87000,
+      "durationMs": 25000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Cómo ser cual Cristo,",
+        "cómo ser cual Cristo;",
+        "dime siempre al andar",
+        "cómo ser cual Cristo."
+      ],
+      "text": "Cómo ser cual Cristo,\ncómo ser cual Cristo;\ndime siempre al andar\ncómo ser cual Cristo.",
+      "rawTimestamp": "01:27:00",
+      "startMs": 87000,
+      "endMs": 112000,
+      "durationMs": 25000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Dime, Padre, cómo hablar;",
+        "dime, Padre, cómo orar;",
+        "dime siempre al andar",
+        "cómo ser cual Cristo."
+      ],
+      "text": "Dime, Padre, cómo hablar;\ndime, Padre, cómo orar;\ndime siempre al andar\ncómo ser cual Cristo.",
+      "rawTimestamp": "01:52:00",
+      "startMs": 112000,
+      "endMs": 137000,
+      "durationMs": 25000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Cómo ser cual Cristo,",
+        "cómo ser cual Cristo;",
+        "dime siempre al andar",
+        "cómo ser cual Cristo."
+      ],
+      "text": "Cómo ser cual Cristo,\ncómo ser cual Cristo;\ndime siempre al andar\ncómo ser cual Cristo.",
+      "rawTimestamp": "02:17:00",
+      "startMs": 137000,
+      "endMs": 169482,
+      "durationMs": 32482
+    }
+  ]
+}

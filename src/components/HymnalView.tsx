@@ -1,18 +1,2611 @@
-import { Music } from "lucide-react";
+import {
+  useCallback,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+} from "react";
+import {
+  AlertTriangle,
+  ArrowDown,
+  ArrowLeft,
+  ArrowUp,
+  Check,
+  ChevronLeft,
+  ChevronRight,
+  FolderCheck,
+  FolderOpen,
+  GripVertical,
+  ListMusic,
+  ListPlus,
+  Loader2,
+  MonitorOff,
+  MonitorUp,
+  Music,
+  Pause,
+  Pencil,
+  Play,
+  Plus,
+  Repeat,
+  Search,
+  Square,
+  Star,
+  Trash2,
+  Volume2,
+  VolumeX,
+  X,
+} from "lucide-react";
+import {
+  AudioTrackMeta,
+  AudioTrackMode,
+  buildHymnSearchIndex,
+  createClientId,
+  FavoriteHymnItem,
+  fetchHymnalAudioFolders,
+  filterHymns,
+  findActiveSlideIndex,
+  formatTimeMs,
+  hasReliableSlideTimings,
+  HymnalAudioFoldersStatus,
+  HymnalConfig,
+  HymnalManifest,
+  HymnEntry,
+  HymnPlaylist,
+  loadHymnalFavorites,
+  loadHymnalManifest,
+  loadHymnalPlaylists,
+  PlaylistHymnItem,
+  resolveHymnalAudioUrl,
+  saveHymnalFavorites,
+  saveHymnalPlaylists,
+} from "../services/hymnalService";
+import { ProjectedHymnSlide } from "../services/projectorService";
+import { isEditableTarget } from "../utils/shortcuts";
+import { AddToPlaylistModal, FavoriteModal } from "./HymnalActionModal";
 
-export function HymnalView() {
-  return (
-    <div className="flex h-full flex-col items-center justify-center p-8 text-center">
-      <div className="mb-4 flex h-16 w-16 items-center justify-center rounded-2xl bg-primary-100 text-primary-600 dark:bg-primary-950 dark:text-primary-400">
-        <Music className="h-8 w-8" />
+type SidebarTab = "all" | "favorites" | "playlists";
+
+interface ActivePlaylistContext {
+  playlistId: string;
+  itemIndex: number;
+}
+
+interface HymnalViewProps {
+  isActive: boolean;
+  projectorEnabled: boolean;
+  isProjectorBlanked: boolean;
+  projectedHymnSlide: ProjectedHymnSlide | null;
+  isHymnLive: boolean;
+  shortcutsDisabled: boolean;
+  hymnalConfig: HymnalConfig;
+  stopSignal: number;
+  audioFoldersRefreshKey?: number;
+  onOpenHymnalSettings?: () => void;
+  onProjectHymnSlide: (
+    slide: ProjectedHymnSlide,
+    options?: { openIfClosed?: boolean; preserveBlank?: boolean }
+  ) => void;
+  onToggleProjectorEnabled: () => void;
+  onCloseProjector: () => void;
+  onToggleProjectorBlanked: () => void;
+  onPlaybackStateChange?: (playing: boolean) => void;
+  onModalOpenChange?: (open: boolean) => void;
+}
+
+const VOLUME_STORAGE_KEY = "hymnal_audio_volume";
+const MUTED_STORAGE_KEY = "hymnal_audio_muted";
+const TRACK_MODE_STORAGE_KEY = "hymnal_audio_track_mode";
+
+function buildProjectedSlidePayload(
+  hymn: HymnEntry,
+  slideIndex: number
+): ProjectedHymnSlide | null {
+  const slide = hymn.slides[slideIndex];
+  if (!slide) return null;
+  return {
+    hymn_number: hymn.number,
+    padded_number: hymn.paddedNumber,
+    title: hymn.title,
+    bible_reference: hymn.bibleReference,
+    slide_index: slide.index,
+    slide_count: hymn.slideCount,
+    kind: slide.kind,
+    label: slide.label,
+    lines: slide.lines,
+    text: slide.text,
+  };
+}
+
+function trackModeLabel(mode: AudioTrackMode): string {
+  return mode === "sung" ? "Cantado" : "Instrumental";
+}
+
+export function HymnalView({
+  isActive,
+  projectorEnabled,
+  isProjectorBlanked,
+  projectedHymnSlide,
+  isHymnLive,
+  shortcutsDisabled,
+  hymnalConfig,
+  stopSignal,
+  audioFoldersRefreshKey,
+  onOpenHymnalSettings,
+  onProjectHymnSlide,
+  onToggleProjectorEnabled,
+  onCloseProjector,
+  onToggleProjectorBlanked,
+  onPlaybackStateChange,
+  onModalOpenChange,
+}: HymnalViewProps) {
+  const [manifest, setManifest] = useState<HymnalManifest | null>(null);
+  const [loadingManifest, setLoadingManifest] = useState(true);
+  const [manifestError, setManifestError] = useState<string | null>(null);
+
+  const [audioFolders, setAudioFolders] =
+    useState<HymnalAudioFoldersStatus | null>(null);
+  const [audioRevision, setAudioRevision] = useState(1);
+
+  const [sidebarTab, setSidebarTab] = useState<SidebarTab>("all");
+  const [searchQuery, setSearchQuery] = useState("");
+  const [favoritesQuery, setFavoritesQuery] = useState("");
+  const [selectedHymnNumber, setSelectedHymnNumber] = useState<number>(1);
+  const [activeSlideIndex, setActiveSlideIndex] = useState(0);
+
+  const [favorites, setFavorites] = useState<FavoriteHymnItem[]>(() =>
+    loadHymnalFavorites()
+  );
+  const [playlists, setPlaylists] = useState<HymnPlaylist[]>(() =>
+    loadHymnalPlaylists()
+  );
+  const [openedPlaylistId, setOpenedPlaylistId] = useState<string | null>(null);
+  const [activePlaylistContext, setActivePlaylistContext] =
+    useState<ActivePlaylistContext | null>(null);
+
+  const [newPlaylistName, setNewPlaylistName] = useState("");
+  const [renamingPlaylistId, setRenamingPlaylistId] = useState<string | null>(
+    null
+  );
+  const [renameDraft, setRenameDraft] = useState("");
+  const [draggedItemIndex, setDraggedItemIndex] = useState<number | null>(null);
+
+  const [favoriteModalHymn, setFavoriteModalHymn] =
+    useState<HymnEntry | null>(null);
+  const [playlistModalHymn, setPlaylistModalHymn] =
+    useState<HymnEntry | null>(null);
+
+  const [trackMode, setTrackMode] = useState<AudioTrackMode>(() => {
+    return localStorage.getItem(TRACK_MODE_STORAGE_KEY) === "instrumental"
+      ? "instrumental"
+      : "sung";
+  });
+  const [selectedVariantIndex, setSelectedVariantIndex] = useState(-1);
+
+  const [isPlaying, setIsPlaying] = useState(false);
+  const [currentMs, setCurrentMs] = useState(0);
+  const [audioDurationMs, setAudioDurationMs] = useState<number | null>(null);
+  const [audioError, setAudioError] = useState<string | null>(null);
+
+  const [volume, setVolume] = useState<number>(() => {
+    const raw = Number(localStorage.getItem(VOLUME_STORAGE_KEY));
+    return Number.isFinite(raw) && raw >= 0 && raw <= 1 ? raw : 0.9;
+  });
+  const [isMuted, setIsMuted] = useState<boolean>(() => {
+    return localStorage.getItem(MUTED_STORAGE_KEY) === "true";
+  });
+
+  const audioRef = useRef<HTMLAudioElement | null>(null);
+  const activeSlideIndexRef = useRef(0);
+  const pendingSeekMsRef = useRef<number | null>(null);
+  const resumePlaybackOnLoadRef = useRef(false);
+  const lastStopSignalRef = useRef(stopSignal);
+  const thumbRefs = useRef<Record<number, HTMLButtonElement | null>>({});
+
+  useEffect(() => {
+    onPlaybackStateChange?.(isPlaying);
+  }, [isPlaying, onPlaybackStateChange]);
+
+  useEffect(() => {
+    onModalOpenChange?.(Boolean(favoriteModalHymn || playlistModalHymn));
+  }, [favoriteModalHymn, playlistModalHymn, onModalOpenChange]);
+
+  useEffect(() => {
+    saveHymnalFavorites(favorites);
+  }, [favorites]);
+
+  useEffect(() => {
+    saveHymnalPlaylists(playlists);
+  }, [playlists]);
+
+  useEffect(() => {
+    let active = true;
+    Promise.all([
+      loadHymnalManifest().catch((err: unknown) => {
+        if (active) setManifestError(String(err));
+        return null;
+      }),
+      fetchHymnalAudioFolders().catch(() => null),
+    ]).then(([loadedManifest, loadedFolders]) => {
+      if (!active) return;
+      if (loadedManifest) {
+        setManifest(loadedManifest);
+        if (loadedManifest.hymns.length > 0) {
+          setSelectedHymnNumber((prev) =>
+            loadedManifest.hymns.some((h) => h.number === prev)
+              ? prev
+              : loadedManifest.hymns[0].number
+          );
+        }
+      }
+      if (loadedFolders) {
+        setAudioFolders(loadedFolders);
+      }
+      setLoadingManifest(false);
+    });
+
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  useEffect(() => {
+    if (!audioFoldersRefreshKey) return;
+    let active = true;
+    fetchHymnalAudioFolders()
+      .then((loadedFolders) => {
+        if (!active) return;
+        setAudioFolders(loadedFolders);
+        setAudioRevision((rev) => rev + 1);
+        setAudioError(null);
+      })
+      .catch(() => {});
+    return () => {
+      active = false;
+    };
+  }, [audioFoldersRefreshKey]);
+
+  useEffect(() => {
+    localStorage.setItem(TRACK_MODE_STORAGE_KEY, trackMode);
+  }, [trackMode]);
+
+  useEffect(() => {
+    localStorage.setItem(VOLUME_STORAGE_KEY, String(volume));
+  }, [volume]);
+
+  useEffect(() => {
+    localStorage.setItem(MUTED_STORAGE_KEY, String(isMuted));
+  }, [isMuted]);
+
+  useEffect(() => {
+    const audio = audioRef.current;
+    if (!audio) return;
+    audio.volume = volume;
+    audio.muted = isMuted;
+  }, [volume, isMuted]);
+
+  const hymns = manifest?.hymns ?? [];
+  const hymnsByNumber = useMemo(() => {
+    const map = new Map<number, HymnEntry>();
+    for (const hymn of hymns) {
+      map.set(hymn.number, hymn);
+    }
+    return map;
+  }, [hymns]);
+
+  const favoritesByNumber = useMemo(() => {
+    const map = new Map<number, FavoriteHymnItem>();
+    for (const fav of favorites) {
+      map.set(fav.hymnNumber, fav);
+    }
+    return map;
+  }, [favorites]);
+
+  const searchIndex = useMemo(() => buildHymnSearchIndex(hymns), [hymns]);
+
+  const filteredHymns = useMemo(
+    () => filterHymns(hymns, searchQuery, searchIndex),
+    [hymns, searchQuery, searchIndex]
+  );
+
+  const filteredFavorites = useMemo(() => {
+    const resolved = favorites
+      .map((fav) => ({
+        favorite: fav,
+        hymn: hymnsByNumber.get(fav.hymnNumber),
+      }))
+      .filter(
+        (entry): entry is { favorite: FavoriteHymnItem; hymn: HymnEntry } =>
+          Boolean(entry.hymn)
+      );
+
+    if (!favoritesQuery.trim()) return resolved;
+    const matchingNumbers = new Set(
+      filterHymns(
+        resolved.map((entry) => entry.hymn),
+        favoritesQuery,
+        searchIndex
+      ).map((h) => h.number)
+    );
+    return resolved.filter((entry) => matchingNumbers.has(entry.hymn.number));
+  }, [favorites, hymnsByNumber, favoritesQuery, searchIndex]);
+
+  const openedPlaylist = useMemo(
+    () => playlists.find((pl) => pl.id === openedPlaylistId) ?? null,
+    [playlists, openedPlaylistId]
+  );
+
+  const activePlaylist = useMemo(
+    () =>
+      activePlaylistContext
+        ? playlists.find((pl) => pl.id === activePlaylistContext.playlistId) ??
+          null
+        : null,
+    [playlists, activePlaylistContext]
+  );
+
+  const selectedHymn = useMemo(
+    () =>
+      hymnsByNumber.get(selectedHymnNumber) ?? hymns[0] ?? null,
+    [hymns, hymnsByNumber, selectedHymnNumber]
+  );
+
+  const selectedHymnFavorite = selectedHymn
+    ? favoritesByNumber.get(selectedHymn.number) ?? null
+    : null;
+
+  const activeSlide = selectedHymn?.slides[activeSlideIndex] ?? null;
+
+  const activeAudioSelection = useMemo<{
+    mode: AudioTrackMode;
+    meta: AudioTrackMeta;
+  } | null>(() => {
+    if (!selectedHymn) return null;
+    const variants = selectedHymn.audio.variants ?? [];
+    const source =
+      selectedVariantIndex >= 0 && selectedVariantIndex < variants.length
+        ? variants[selectedVariantIndex]
+        : selectedHymn.audio;
+
+    if (trackMode === "sung") {
+      if (source.sung) return { mode: "sung", meta: source.sung };
+      if (source.instrumental) {
+        return { mode: "instrumental", meta: source.instrumental };
+      }
+      return null;
+    }
+
+    if (source.instrumental) {
+      return { mode: "instrumental", meta: source.instrumental };
+    }
+    if (source.sung) return { mode: "sung", meta: source.sung };
+    return null;
+  }, [selectedHymn, selectedVariantIndex, trackMode]);
+
+  const activeAudioMeta = activeAudioSelection?.meta ?? null;
+  const effectiveTrackMode = activeAudioSelection?.mode ?? trackMode;
+
+  const isFolderConfiguredForTrack = useCallback(
+    (mode: AudioTrackMode) =>
+      Boolean(
+        mode === "sung"
+          ? audioFolders?.sung_dir
+          : audioFolders?.instrumental_dir
+      ),
+    [audioFolders]
+  );
+
+  const isFolderValidForTrack = useCallback(
+    (mode: AudioTrackMode) =>
+      Boolean(
+        mode === "sung"
+          ? audioFolders?.sung_valid
+          : audioFolders?.instrumental_valid
+      ),
+    [audioFolders]
+  );
+
+  const isActiveFolderConfigured =
+    isFolderConfiguredForTrack(effectiveTrackMode);
+  const isActiveFolderValid = isFolderValidForTrack(effectiveTrackMode);
+
+  const audioUrl = useMemo(() => {
+    if (!isActiveFolderValid || !activeAudioSelection) return null;
+    return resolveHymnalAudioUrl(
+      activeAudioSelection.mode,
+      activeAudioSelection.meta.file,
+      audioRevision
+    );
+  }, [isActiveFolderValid, activeAudioSelection, audioRevision]);
+
+  const totalDurationMs =
+    audioDurationMs ?? activeAudioMeta?.durationMs ?? null;
+
+  const isSyncedTiming = selectedHymn
+    ? hasReliableSlideTimings(selectedHymn)
+    : false;
+
+  const isCurrentHymnProjected = Boolean(
+    isHymnLive &&
+      selectedHymn &&
+      projectedHymnSlide?.hymn_number === selectedHymn.number
+  );
+
+  useEffect(() => {
+    if (!audioUrl) {
+      setIsPlaying(false);
+    }
+  }, [audioUrl]);
+
+  useEffect(() => {
+    const thumb = thumbRefs.current[activeSlideIndex];
+    thumb?.scrollIntoView({
+      behavior: "smooth",
+      inline: "nearest",
+      block: "nearest",
+    });
+  }, [activeSlideIndex, selectedHymnNumber]);
+
+  const syncProjectorIfCurrentLive = useCallback(
+    (hymn: HymnEntry, slideIdx: number, preserveBlank = true) => {
+      if (!isHymnLive || projectedHymnSlide?.hymn_number !== hymn.number) {
+        return;
+      }
+      const payload = buildProjectedSlidePayload(hymn, slideIdx);
+      if (payload) {
+        onProjectHymnSlide(payload, { preserveBlank });
+      }
+    },
+    [isHymnLive, projectedHymnSlide?.hymn_number, onProjectHymnSlide]
+  );
+
+  useEffect(() => {
+    activeSlideIndexRef.current = activeSlideIndex;
+  }, [activeSlideIndex]);
+
+  useEffect(() => {
+    if (!selectedHymn || !isPlaying) return;
+
+    let rafId = 0;
+    let lastClockUpdate = 0;
+
+    const tick = (now: number) => {
+      const audio = audioRef.current;
+      if (audio && !audio.paused) {
+        const ms = Math.round(audio.currentTime * 1000);
+        if (isSyncedTiming) {
+          const nextIdx = findActiveSlideIndex(selectedHymn.slides, ms);
+          if (activeSlideIndexRef.current !== nextIdx) {
+            activeSlideIndexRef.current = nextIdx;
+            setActiveSlideIndex(nextIdx);
+            syncProjectorIfCurrentLive(selectedHymn, nextIdx, true);
+          }
+        }
+        if (now - lastClockUpdate >= 50) {
+          lastClockUpdate = now;
+          setCurrentMs(ms);
+        }
+      }
+      rafId = window.requestAnimationFrame(tick);
+    };
+
+    rafId = window.requestAnimationFrame(tick);
+    return () => window.cancelAnimationFrame(rafId);
+  }, [isPlaying, selectedHymn, isSyncedTiming, syncProjectorIfCurrentLive]);
+
+  const loadHymnSelection = useCallback(
+    (
+      hymn: HymnEntry,
+      options?: {
+        trackMode?: AudioTrackMode;
+        variantIndex?: number;
+        autoPlay?: boolean;
+        playlistContext?: ActivePlaylistContext | null;
+        projectOnLoad?: boolean;
+      }
+    ) => {
+      const nextTrackMode = options?.trackMode ?? trackMode;
+      const nextVariant = options?.variantIndex ?? -1;
+      const shouldAutoPlay = Boolean(options?.autoPlay);
+      const isSameSource =
+        selectedHymn?.number === hymn.number &&
+        trackMode === nextTrackMode &&
+        selectedVariantIndex === nextVariant;
+
+      const targetVariants = hymn.audio.variants ?? [];
+      const targetSource =
+        nextVariant >= 0 && nextVariant < targetVariants.length
+          ? targetVariants[nextVariant]
+          : hymn.audio;
+      const targetEffectiveMode: AudioTrackMode =
+        nextTrackMode === "sung"
+          ? targetSource.sung
+            ? "sung"
+            : "instrumental"
+          : targetSource.instrumental
+            ? "instrumental"
+            : "sung";
+      const targetHasTrack = Boolean(
+        targetEffectiveMode === "sung"
+          ? targetSource.sung
+          : targetSource.instrumental
+      );
+      const targetFolderValid = isFolderValidForTrack(targetEffectiveMode);
+      const targetFolderConfigured =
+        isFolderConfiguredForTrack(targetEffectiveMode);
+
+      const audio = audioRef.current;
+      if (audio) {
+        audio.pause();
+        audio.currentTime = 0;
+      }
+
+      pendingSeekMsRef.current = null;
+      setCurrentMs(0);
+      setAudioError(null);
+      setActiveSlideIndex(0);
+      activeSlideIndexRef.current = 0;
+      setActivePlaylistContext(options?.playlistContext ?? null);
+
+      if (options?.projectOnLoad) {
+        const payload = buildProjectedSlidePayload(hymn, 0);
+        if (payload) {
+          onProjectHymnSlide(payload, {
+            openIfClosed: hymnalConfig.autoOpenProjectorOnPlay,
+            preserveBlank: false,
+          });
+        }
+      }
+
+      if (shouldAutoPlay && targetHasTrack && !targetFolderValid) {
+        resumePlaybackOnLoadRef.current = false;
+        setIsPlaying(false);
+        setAudioError(
+          targetFolderConfigured
+            ? `La carpeta de audios ${targetEffectiveMode === "sung" ? "cantados" : "instrumentales"} no existe o fue movida.`
+            : `Configura la carpeta de audios ${targetEffectiveMode === "sung" ? "cantados" : "instrumentales"} para reproducir la pista.`
+        );
+        if (!isSameSource) {
+          setAudioDurationMs(null);
+          setTrackMode(nextTrackMode);
+          setSelectedVariantIndex(nextVariant);
+          setSelectedHymnNumber(hymn.number);
+        }
+        return;
+      }
+
+      if (isSameSource) {
+        resumePlaybackOnLoadRef.current = false;
+        if (shouldAutoPlay && audio && audioUrl) {
+          audio
+            .play()
+            .then(() => setIsPlaying(true))
+            .catch((err) => {
+              setIsPlaying(false);
+              setAudioError(
+                `No se pudo reproducir la pista de audio: ${String(err)}`
+              );
+            });
+        } else {
+          setIsPlaying(false);
+        }
+        return;
+      }
+
+      resumePlaybackOnLoadRef.current = shouldAutoPlay;
+      setIsPlaying(false);
+      setAudioDurationMs(null);
+      setTrackMode(nextTrackMode);
+      setSelectedVariantIndex(nextVariant);
+      setSelectedHymnNumber(hymn.number);
+    },
+    [
+      trackMode,
+      selectedHymn?.number,
+      selectedVariantIndex,
+      onProjectHymnSlide,
+      hymnalConfig.autoOpenProjectorOnPlay,
+      audioUrl,
+      isFolderValidForTrack,
+      isFolderConfiguredForTrack,
+    ]
+  );
+
+  const handleSelectHymn = useCallback(
+    (hymn: HymnEntry) => {
+      loadHymnSelection(hymn, {
+        playlistContext: null,
+        variantIndex: -1,
+        autoPlay: false,
+      });
+    },
+    [loadHymnSelection]
+  );
+
+  const handleSelectFavorite = useCallback(
+    (favorite: FavoriteHymnItem, hymn: HymnEntry) => {
+      loadHymnSelection(hymn, {
+        trackMode: favorite.trackMode,
+        variantIndex: favorite.variantIndex ?? -1,
+        playlistContext: null,
+        autoPlay: false,
+      });
+    },
+    [loadHymnSelection]
+  );
+
+  const handleSelectPlaylistItem = useCallback(
+    (playlist: HymnPlaylist, itemIndex: number, autoPlay: boolean) => {
+      const item = playlist.items[itemIndex];
+      if (!item) return;
+      const hymn = hymnsByNumber.get(item.hymnNumber);
+      if (!hymn) return;
+      const shouldProject =
+        autoPlay && (projectorEnabled || hymnalConfig.autoOpenProjectorOnPlay);
+      loadHymnSelection(hymn, {
+        trackMode: item.trackMode,
+        variantIndex: item.variantIndex ?? -1,
+        autoPlay,
+        playlistContext: { playlistId: playlist.id, itemIndex },
+        projectOnLoad: shouldProject,
+      });
+    },
+    [
+      hymnsByNumber,
+      projectorEnabled,
+      hymnalConfig.autoOpenProjectorOnPlay,
+      loadHymnSelection,
+    ]
+  );
+
+  const seekAudioToMs = useCallback((targetMs: number) => {
+    const clampedMs = Math.max(0, Math.round(targetMs));
+    setCurrentMs(clampedMs);
+    const audio = audioRef.current;
+    if (!audio) return;
+
+    if (audio.readyState >= 1) {
+      const maxSec = Number.isFinite(audio.duration) ? audio.duration : Infinity;
+      audio.currentTime = Math.min(clampedMs / 1000, maxSec);
+      pendingSeekMsRef.current = null;
+    } else {
+      pendingSeekMsRef.current = clampedMs;
+    }
+  }, []);
+
+  const handleSelectSlide = useCallback(
+    (index: number, options?: { fromProjectClick?: boolean }) => {
+      if (!selectedHymn) return;
+      const clampedIndex = Math.max(
+        0,
+        Math.min(index, selectedHymn.slides.length - 1)
+      );
+      setActiveSlideIndex(clampedIndex);
+      activeSlideIndexRef.current = clampedIndex;
+
+      const slide = selectedHymn.slides[clampedIndex];
+      if (slide && slide.startMs !== null && isSyncedTiming) {
+        seekAudioToMs(slide.startMs);
+      }
+
+      if (
+        projectorEnabled &&
+        (options?.fromProjectClick || isCurrentHymnProjected)
+      ) {
+        const payload = buildProjectedSlidePayload(selectedHymn, clampedIndex);
+        if (payload) {
+          onProjectHymnSlide(payload, { preserveBlank: false });
+        }
+      }
+    },
+    [
+      selectedHymn,
+      isSyncedTiming,
+      seekAudioToMs,
+      projectorEnabled,
+      isCurrentHymnProjected,
+      onProjectHymnSlide,
+    ]
+  );
+
+  const handleNavigateSlide = useCallback(
+    (delta: number) => {
+      if (!selectedHymn) return;
+      const nextIndex = Math.max(
+        0,
+        Math.min(activeSlideIndex + delta, selectedHymn.slides.length - 1)
+      );
+      if (nextIndex === activeSlideIndex) return;
+      handleSelectSlide(nextIndex);
+    },
+    [selectedHymn, activeSlideIndex, handleSelectSlide]
+  );
+
+  const handleProjectCurrentSlide = useCallback(() => {
+    if (!selectedHymn) return;
+    const payload = buildProjectedSlidePayload(selectedHymn, activeSlideIndex);
+    if (payload) {
+      onProjectHymnSlide(payload, { openIfClosed: true, preserveBlank: false });
+    }
+  }, [selectedHymn, activeSlideIndex, onProjectHymnSlide]);
+
+  const handleTogglePlayPause = useCallback(async () => {
+    const audio = audioRef.current;
+    if (!audio || !audioUrl) return;
+    setAudioError(null);
+
+    if (!audio.paused) {
+      audio.pause();
+      setIsPlaying(false);
+      return;
+    }
+
+    if (hymnalConfig.autoOpenProjectorOnPlay && selectedHymn) {
+      const payload = buildProjectedSlidePayload(
+        selectedHymn,
+        activeSlideIndex
+      );
+      if (payload) {
+        onProjectHymnSlide(payload, {
+          openIfClosed: true,
+          preserveBlank: false,
+        });
+      }
+    }
+
+    try {
+      await audio.play();
+      setIsPlaying(true);
+    } catch (err) {
+      setIsPlaying(false);
+      setAudioError(`No se pudo reproducir la pista de audio: ${String(err)}`);
+    }
+  }, [
+    audioUrl,
+    hymnalConfig.autoOpenProjectorOnPlay,
+    selectedHymn,
+    activeSlideIndex,
+    onProjectHymnSlide,
+  ]);
+
+  const handleStopAudio = useCallback(() => {
+    const audio = audioRef.current;
+    if (audio) {
+      audio.pause();
+      audio.currentTime = 0;
+    }
+    pendingSeekMsRef.current = null;
+    resumePlaybackOnLoadRef.current = false;
+    setIsPlaying(false);
+    setCurrentMs(0);
+
+    if (selectedHymn && isSyncedTiming) {
+      setActiveSlideIndex(0);
+      activeSlideIndexRef.current = 0;
+      syncProjectorIfCurrentLive(selectedHymn, 0, true);
+    }
+  }, [selectedHymn, isSyncedTiming, syncProjectorIfCurrentLive]);
+
+  useEffect(() => {
+    if (stopSignal === lastStopSignalRef.current) return;
+    lastStopSignalRef.current = stopSignal;
+    setActivePlaylistContext(null);
+    handleStopAudio();
+  }, [stopSignal, handleStopAudio]);
+
+  const handleAudioEnded = useCallback(() => {
+    if (activePlaylistContext) {
+      const playlist = playlists.find(
+        (pl) => pl.id === activePlaylistContext.playlistId
+      );
+      if (playlist && playlist.autoPlayNext && playlist.items.length > 0) {
+        const nextIndex = activePlaylistContext.itemIndex + 1;
+        if (nextIndex < playlist.items.length) {
+          handleSelectPlaylistItem(playlist, nextIndex, true);
+          return;
+        }
+        if (playlist.loop) {
+          handleSelectPlaylistItem(playlist, 0, true);
+          return;
+        }
+      }
+    }
+
+    setIsPlaying(false);
+    if (totalDurationMs !== null) {
+      setCurrentMs(totalDurationMs);
+    }
+    if (hymnalConfig.closeProjectorOnHymnEnd) {
+      onCloseProjector();
+    }
+  }, [
+    activePlaylistContext,
+    playlists,
+    handleSelectPlaylistItem,
+    totalDurationMs,
+    hymnalConfig.closeProjectorOnHymnEnd,
+    onCloseProjector,
+  ]);
+
+  const handleSwitchTrackMode = useCallback(
+    (nextMode: AudioTrackMode) => {
+      if (nextMode === trackMode) return;
+      const audio = audioRef.current;
+      const wasPlaying = Boolean(audio && !audio.paused);
+      const currentSecMs = audio
+        ? Math.round(audio.currentTime * 1000)
+        : currentMs;
+      if (audio) {
+        audio.pause();
+      }
+
+      let nextEffectiveMode = nextMode;
+      if (selectedHymn) {
+        const variants = selectedHymn.audio.variants ?? [];
+        const source =
+          selectedVariantIndex >= 0 && selectedVariantIndex < variants.length
+            ? variants[selectedVariantIndex]
+            : selectedHymn.audio;
+        nextEffectiveMode =
+          nextMode === "sung"
+            ? source.sung
+              ? "sung"
+              : "instrumental"
+            : source.instrumental
+              ? "instrumental"
+              : "sung";
+      }
+
+      const nextFolderValid = isFolderValidForTrack(nextEffectiveMode);
+      const nextFolderConfigured =
+        isFolderConfiguredForTrack(nextEffectiveMode);
+
+      if (nextFolderValid) {
+        pendingSeekMsRef.current = currentSecMs;
+        resumePlaybackOnLoadRef.current = wasPlaying;
+        setAudioError(null);
+      } else {
+        pendingSeekMsRef.current = null;
+        resumePlaybackOnLoadRef.current = false;
+        setIsPlaying(false);
+        setAudioError(
+          wasPlaying
+            ? nextFolderConfigured
+              ? `La carpeta de audios ${nextEffectiveMode === "sung" ? "cantados" : "instrumentales"} no existe o fue movida.`
+              : `Configura la carpeta de audios ${nextEffectiveMode === "sung" ? "cantados" : "instrumentales"} para reproducir la pista.`
+            : null
+        );
+      }
+
+      setAudioDurationMs(null);
+      setTrackMode(nextMode);
+    },
+    [
+      trackMode,
+      currentMs,
+      selectedHymn,
+      selectedVariantIndex,
+      isFolderValidForTrack,
+      isFolderConfiguredForTrack,
+    ]
+  );
+
+  const handleChangeVariant = useCallback((nextIndex: number) => {
+    const audio = audioRef.current;
+    if (audio) {
+      audio.pause();
+      audio.currentTime = 0;
+    }
+    pendingSeekMsRef.current = null;
+    resumePlaybackOnLoadRef.current = false;
+    setIsPlaying(false);
+    setCurrentMs(0);
+    setAudioDurationMs(null);
+    setAudioError(null);
+    setSelectedVariantIndex(nextIndex);
+  }, []);
+
+  const handleScrub = useCallback(
+    (nextMs: number) => {
+      if (!selectedHymn) return;
+      seekAudioToMs(nextMs);
+      if (isSyncedTiming) {
+        const nextIdx = findActiveSlideIndex(selectedHymn.slides, nextMs);
+        if (nextIdx !== activeSlideIndex) {
+          setActiveSlideIndex(nextIdx);
+          activeSlideIndexRef.current = nextIdx;
+          syncProjectorIfCurrentLive(selectedHymn, nextIdx, true);
+        }
+      }
+    },
+    [
+      selectedHymn,
+      seekAudioToMs,
+      isSyncedTiming,
+      activeSlideIndex,
+      syncProjectorIfCurrentLive,
+    ]
+  );
+
+  const handleSaveFavorite = useCallback(
+    (hymn: HymnEntry, mode: AudioTrackMode, variantIndex: number) => {
+      setFavorites((prev) => {
+        const existingIdx = prev.findIndex(
+          (item) => item.hymnNumber === hymn.number
+        );
+        const nextItem: FavoriteHymnItem = {
+          hymnNumber: hymn.number,
+          trackMode: mode,
+          variantIndex,
+          addedAt:
+            existingIdx >= 0
+              ? prev[existingIdx].addedAt
+              : new Date().toISOString(),
+        };
+        if (existingIdx >= 0) {
+          const copy = [...prev];
+          copy[existingIdx] = nextItem;
+          return copy;
+        }
+        return [nextItem, ...prev];
+      });
+      setFavoriteModalHymn(null);
+    },
+    []
+  );
+
+  const handleRemoveFavorite = useCallback((hymnNumber: number) => {
+    setFavorites((prev) =>
+      prev.filter((item) => item.hymnNumber !== hymnNumber)
+    );
+    setFavoriteModalHymn(null);
+  }, []);
+
+  const handleCreatePlaylist = useCallback((name: string) => {
+    const trimmed = name.trim();
+    if (!trimmed) return null;
+    const created: HymnPlaylist = {
+      id: createClientId("pl"),
+      name: trimmed,
+      autoPlayNext: true,
+      loop: false,
+      items: [],
+      createdAt: new Date().toISOString(),
+    };
+    setPlaylists((prev) => [created, ...prev]);
+    setNewPlaylistName("");
+    setOpenedPlaylistId(created.id);
+    return created.id;
+  }, []);
+
+  const handleAddHymnToPlaylist = useCallback(
+    (
+      playlistId: string,
+      hymn: HymnEntry,
+      mode: AudioTrackMode,
+      variantIndex: number
+    ) => {
+      const newItem: PlaylistHymnItem = {
+        id: createClientId("plitem"),
+        hymnNumber: hymn.number,
+        trackMode: mode,
+        variantIndex,
+      };
+      setPlaylists((prev) =>
+        prev.map((pl) =>
+          pl.id === playlistId ? { ...pl, items: [...pl.items, newItem] } : pl
+        )
+      );
+      setPlaylistModalHymn(null);
+    },
+    []
+  );
+
+  const handleCreatePlaylistAndAddHymn = useCallback(
+    (
+      playlistName: string,
+      hymn: HymnEntry,
+      mode: AudioTrackMode,
+      variantIndex: number
+    ) => {
+      const trimmed = playlistName.trim();
+      if (!trimmed) return;
+      const newItem: PlaylistHymnItem = {
+        id: createClientId("plitem"),
+        hymnNumber: hymn.number,
+        trackMode: mode,
+        variantIndex,
+      };
+      const created: HymnPlaylist = {
+        id: createClientId("pl"),
+        name: trimmed,
+        autoPlayNext: true,
+        loop: false,
+        items: [newItem],
+        createdAt: new Date().toISOString(),
+      };
+      setPlaylists((prev) => [created, ...prev]);
+      setOpenedPlaylistId(created.id);
+      setPlaylistModalHymn(null);
+    },
+    []
+  );
+
+  const handleUpdatePlaylistSettings = useCallback(
+    (
+      playlistId: string,
+      patch: Partial<Pick<HymnPlaylist, "name" | "autoPlayNext" | "loop">>
+    ) => {
+      setPlaylists((prev) =>
+        prev.map((pl) => (pl.id === playlistId ? { ...pl, ...patch } : pl))
+      );
+    },
+    []
+  );
+
+  const handleDeletePlaylist = useCallback(
+    (playlistId: string) => {
+      setPlaylists((prev) => prev.filter((pl) => pl.id !== playlistId));
+      if (openedPlaylistId === playlistId) {
+        setOpenedPlaylistId(null);
+      }
+      if (activePlaylistContext?.playlistId === playlistId) {
+        setActivePlaylistContext(null);
+      }
+    },
+    [openedPlaylistId, activePlaylistContext]
+  );
+
+  const handleMovePlaylistItem = useCallback(
+    (playlistId: string, fromIndex: number, toIndex: number) => {
+      if (fromIndex === toIndex) return;
+      setPlaylists((prev) =>
+        prev.map((pl) => {
+          if (pl.id !== playlistId) return pl;
+          if (
+            fromIndex < 0 ||
+            toIndex < 0 ||
+            fromIndex >= pl.items.length ||
+            toIndex >= pl.items.length
+          ) {
+            return pl;
+          }
+          const nextItems = [...pl.items];
+          const [moved] = nextItems.splice(fromIndex, 1);
+          nextItems.splice(toIndex, 0, moved);
+          return { ...pl, items: nextItems };
+        })
+      );
+
+      setActivePlaylistContext((prev) => {
+        if (!prev || prev.playlistId !== playlistId) return prev;
+        if (prev.itemIndex === fromIndex) {
+          return { ...prev, itemIndex: toIndex };
+        }
+        if (fromIndex < prev.itemIndex && toIndex >= prev.itemIndex) {
+          return { ...prev, itemIndex: prev.itemIndex - 1 };
+        }
+        if (fromIndex > prev.itemIndex && toIndex <= prev.itemIndex) {
+          return { ...prev, itemIndex: prev.itemIndex + 1 };
+        }
+        return prev;
+      });
+    },
+    []
+  );
+
+  const handleRemovePlaylistItem = useCallback(
+    (playlistId: string, itemIndex: number) => {
+      setPlaylists((prev) =>
+        prev.map((pl) =>
+          pl.id === playlistId
+            ? { ...pl, items: pl.items.filter((_, idx) => idx !== itemIndex) }
+            : pl
+        )
+      );
+      setActivePlaylistContext((prev) => {
+        if (!prev || prev.playlistId !== playlistId) return prev;
+        if (prev.itemIndex === itemIndex) return null;
+        if (prev.itemIndex > itemIndex) {
+          return { ...prev, itemIndex: prev.itemIndex - 1 };
+        }
+        return prev;
+      });
+    },
+    []
+  );
+
+  const handleTogglePlaylistItemMode = useCallback(
+    (playlistId: string, itemIndex: number) => {
+      setPlaylists((prev) =>
+        prev.map((pl) => {
+          if (pl.id !== playlistId) return pl;
+          const nextItems = pl.items.map((item, idx) => {
+            if (idx !== itemIndex) return item;
+            const hymn = hymnsByNumber.get(item.hymnNumber);
+            const nextMode: AudioTrackMode =
+              item.trackMode === "sung" ? "instrumental" : "sung";
+            if (
+              (nextMode === "sung" && !hymn?.audio.sung) ||
+              (nextMode === "instrumental" && !hymn?.audio.instrumental)
+            ) {
+              return item;
+            }
+            return { ...item, trackMode: nextMode };
+          });
+          return { ...pl, items: nextItems };
+        })
+      );
+    },
+    [hymnsByNumber]
+  );
+
+  useEffect(() => {
+    if (
+      !isActive ||
+      shortcutsDisabled ||
+      favoriteModalHymn ||
+      playlistModalHymn
+    ) {
+      return;
+    }
+
+    function handleKeyDown(event: KeyboardEvent) {
+      if (isEditableTarget(event.target)) return;
+
+      if (event.key === "ArrowLeft" || event.key === "ArrowUp") {
+        event.preventDefault();
+        handleNavigateSlide(-1);
+        return;
+      }
+
+      if (event.key === "ArrowRight" || event.key === "ArrowDown") {
+        event.preventDefault();
+        handleNavigateSlide(1);
+        return;
+      }
+
+      if (
+        event.key === " " &&
+        !(event.target instanceof HTMLButtonElement) &&
+        audioUrl
+      ) {
+        event.preventDefault();
+        void handleTogglePlayPause();
+      }
+    }
+
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [
+    isActive,
+    shortcutsDisabled,
+    favoriteModalHymn,
+    playlistModalHymn,
+    handleNavigateSlide,
+    handleTogglePlayPause,
+    audioUrl,
+  ]);
+
+  if (loadingManifest) {
+    return (
+      <div className="flex h-full items-center justify-center text-sm text-slate-500 dark:text-slate-400">
+        <Loader2 className="mr-2 h-4 w-4 animate-spin" />
+        Cargando catálogo del himnario...
       </div>
-      <h1 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-slate-100">
-        Himnario
-      </h1>
-      <p className="mt-2 max-w-md text-sm text-slate-500 dark:text-slate-400">
-        Sección preparada para cargar las pistas de audio y las imágenes de las
-        letras de los himnos en la siguiente etapa.
-      </p>
+    );
+  }
+
+  if (manifestError || !manifest || hymns.length === 0) {
+    return (
+      <div className="flex h-full flex-col items-center justify-center p-8 text-center">
+        <div className="mb-4 flex h-16 w-16 items-center justify-center rounded-2xl bg-rose-100 text-rose-600 dark:bg-rose-950/70 dark:text-rose-400">
+          <AlertTriangle className="h-8 w-8" />
+        </div>
+        <h1 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-slate-100">
+          No se pudo cargar el himnario
+        </h1>
+        <p className="mt-2 max-w-md text-sm text-slate-500 dark:text-slate-400">
+          {manifestError ||
+            "No hay datos disponibles en el manifiesto del himnario."}
+        </p>
+      </div>
+    );
+  }
+
+  const sliderMaxMs = totalDurationMs ?? 0;
+  const clampedSliderMs = Math.min(currentMs, sliderMaxMs);
+
+  return (
+    <div className="flex h-full flex-col overflow-hidden bg-slate-50 dark:bg-slate-950">
+      <audio
+        ref={audioRef}
+        src={audioUrl ?? undefined}
+        preload="metadata"
+        onLoadedMetadata={(e) => {
+          const el = e.currentTarget;
+          if (Number.isFinite(el.duration) && el.duration > 0) {
+            setAudioDurationMs(Math.round(el.duration * 1000));
+          }
+          if (pendingSeekMsRef.current !== null) {
+            const targetSec = pendingSeekMsRef.current / 1000;
+            const maxSec = Number.isFinite(el.duration) ? el.duration : Infinity;
+            el.currentTime = Math.min(targetSec, maxSec);
+            setCurrentMs(Math.round(el.currentTime * 1000));
+            pendingSeekMsRef.current = null;
+          }
+          if (resumePlaybackOnLoadRef.current) {
+            resumePlaybackOnLoadRef.current = false;
+            el.play()
+              .then(() => setIsPlaying(true))
+              .catch(() => setIsPlaying(false));
+          }
+        }}
+        onEnded={handleAudioEnded}
+        onError={() => {
+          if (!audioUrl) return;
+          setIsPlaying(false);
+          setAudioError(
+            "No se pudo cargar el archivo de audio desde la carpeta configurada."
+          );
+        }}
+      />
+
+      <section className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 bg-white px-6 py-3 dark:border-slate-800 dark:bg-slate-900">
+        <div className="flex min-w-0 flex-wrap items-center gap-2">
+          <span
+            className={`inline-flex items-center gap-1.5 rounded-xl border px-2.5 py-1 text-xs font-medium ${
+              audioFolders?.sung_valid
+                ? "border-emerald-200 bg-emerald-50 text-emerald-800 dark:border-emerald-900/70 dark:bg-emerald-950/50 dark:text-emerald-300"
+                : audioFolders?.sung_dir
+                  ? "border-rose-200 bg-rose-50 text-rose-700 dark:border-rose-900/70 dark:bg-rose-950/50 dark:text-rose-300"
+                  : "border-amber-200 bg-amber-50 text-amber-800 dark:border-amber-900/70 dark:bg-amber-950/50 dark:text-amber-300"
+            }`}
+            title={audioFolders?.sung_dir ?? "Sin configurar"}
+          >
+            {audioFolders?.sung_valid ? (
+              <FolderCheck className="h-3.5 w-3.5 shrink-0" />
+            ) : (
+              <AlertTriangle className="h-3.5 w-3.5 shrink-0" />
+            )}
+            <span>
+              Cantado:{" "}
+              {audioFolders?.sung_valid
+                ? `${audioFolders.sung_mp3_count} MP3`
+                : audioFolders?.sung_dir
+                  ? "No encontrada"
+                  : "Pendiente"}
+            </span>
+          </span>
+
+          <span
+            className={`inline-flex items-center gap-1.5 rounded-xl border px-2.5 py-1 text-xs font-medium ${
+              audioFolders?.instrumental_valid
+                ? "border-emerald-200 bg-emerald-50 text-emerald-800 dark:border-emerald-900/70 dark:bg-emerald-950/50 dark:text-emerald-300"
+                : audioFolders?.instrumental_dir
+                  ? "border-rose-200 bg-rose-50 text-rose-700 dark:border-rose-900/70 dark:bg-rose-950/50 dark:text-rose-300"
+                  : "border-amber-200 bg-amber-50 text-amber-800 dark:border-amber-900/70 dark:bg-amber-950/50 dark:text-amber-300"
+            }`}
+            title={audioFolders?.instrumental_dir ?? "Sin configurar"}
+          >
+            {audioFolders?.instrumental_valid ? (
+              <FolderCheck className="h-3.5 w-3.5 shrink-0" />
+            ) : (
+              <AlertTriangle className="h-3.5 w-3.5 shrink-0" />
+            )}
+            <span>
+              Instrumental:{" "}
+              {audioFolders?.instrumental_valid
+                ? `${audioFolders.instrumental_mp3_count} MP3`
+                : audioFolders?.instrumental_dir
+                  ? "No encontrada"
+                  : "Pendiente"}
+            </span>
+          </span>
+
+          {onOpenHymnalSettings && (
+            <button
+              type="button"
+              onClick={onOpenHymnalSettings}
+              className="inline-flex items-center gap-1.5 rounded-xl border border-slate-300 bg-slate-50 px-3 py-1.5 text-xs font-semibold text-slate-700 transition-colors hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200 dark:hover:bg-slate-800"
+            >
+              <FolderOpen className="h-3.5 w-3.5" />
+              Configurar audios
+            </button>
+          )}
+        </div>
+
+        <div className="flex flex-wrap items-center gap-2">
+          <button
+            type="button"
+            onClick={onToggleProjectorEnabled}
+            className={`inline-flex items-center gap-1.5 rounded-xl border px-3 py-1.5 text-xs font-semibold transition-colors ${
+              projectorEnabled
+                ? "border-slate-300 bg-slate-50 text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200 dark:hover:bg-slate-800"
+                : "border-primary-600 bg-primary-50 text-primary-700 hover:bg-primary-100 dark:border-primary-500 dark:bg-primary-950/50 dark:text-primary-300"
+            }`}
+          >
+            {projectorEnabled ? (
+              <>
+                <MonitorOff className="h-3.5 w-3.5" />
+                Cerrar proyector
+              </>
+            ) : (
+              <>
+                <MonitorUp className="h-3.5 w-3.5" />
+                Abrir proyector
+              </>
+            )}
+          </button>
+
+          {projectorEnabled && (
+            <button
+              type="button"
+              onClick={onToggleProjectorBlanked}
+              className={`inline-flex items-center gap-1.5 rounded-xl border px-3 py-1.5 text-xs font-semibold transition-colors ${
+                isProjectorBlanked
+                  ? "border-amber-400 bg-amber-100 text-amber-900 hover:bg-amber-200 dark:border-amber-700 dark:bg-amber-950 dark:text-amber-200"
+                  : "border-slate-300 bg-slate-50 text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200 dark:hover:bg-slate-800"
+              }`}
+            >
+              {isProjectorBlanked
+                ? "Quitar pantalla en negro"
+                : "Pantalla en negro"}
+            </button>
+          )}
+
+          <button
+            type="button"
+            disabled={!selectedHymn || !activeSlide}
+            onClick={handleProjectCurrentSlide}
+            className={`inline-flex items-center gap-1.5 rounded-xl px-3.5 py-1.5 text-xs font-semibold shadow-xs transition-colors disabled:opacity-40 ${
+              isCurrentHymnProjected && !isProjectorBlanked
+                ? "bg-emerald-600 text-white hover:bg-emerald-700 dark:bg-emerald-600 dark:hover:bg-emerald-500"
+                : "bg-primary-600 text-white hover:bg-primary-700 dark:bg-primary-500 dark:hover:bg-primary-400"
+            }`}
+          >
+            <MonitorUp className="h-3.5 w-3.5" />
+            {isCurrentHymnProjected && !isProjectorBlanked
+              ? "Proyectando en vivo"
+              : "Proyectar diapositiva"}
+          </button>
+        </div>
+      </section>
+
+      <div className="flex min-h-0 flex-1 overflow-hidden">
+        <aside className="flex w-84 shrink-0 flex-col border-r border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900 lg:w-96">
+          <div className="border-b border-slate-200 p-3 dark:border-slate-800">
+            <div className="grid grid-cols-3 gap-1 rounded-xl border border-slate-200 bg-slate-100 p-1 dark:border-slate-800 dark:bg-slate-950">
+              <button
+                type="button"
+                onClick={() => setSidebarTab("all")}
+                className={`inline-flex items-center justify-center gap-1 rounded-lg px-2 py-1.5 text-[11px] font-semibold transition-colors ${
+                  sidebarTab === "all"
+                    ? "bg-primary-600 text-white shadow-xs dark:bg-primary-500"
+                    : "text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-slate-100"
+                }`}
+              >
+                <Music className="h-3.5 w-3.5 shrink-0" />
+                <span className="truncate">Himnos</span>
+              </button>
+              <button
+                type="button"
+                onClick={() => setSidebarTab("favorites")}
+                className={`inline-flex items-center justify-center gap-1 rounded-lg px-2 py-1.5 text-[11px] font-semibold transition-colors ${
+                  sidebarTab === "favorites"
+                    ? "bg-primary-600 text-white shadow-xs dark:bg-primary-500"
+                    : "text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-slate-100"
+                }`}
+              >
+                <Star className="h-3.5 w-3.5 shrink-0" />
+                <span className="truncate">Favoritos</span>
+                {favorites.length > 0 && (
+                  <span
+                    className={`rounded-md px-1 text-[10px] tabular-nums ${
+                      sidebarTab === "favorites"
+                        ? "bg-white/20 text-white"
+                        : "bg-slate-200 text-slate-700 dark:bg-slate-800 dark:text-slate-300"
+                    }`}
+                  >
+                    {favorites.length}
+                  </span>
+                )}
+              </button>
+              <button
+                type="button"
+                onClick={() => setSidebarTab("playlists")}
+                title="Listas de reproducción"
+                className={`inline-flex items-center justify-center gap-1 rounded-lg px-2 py-1.5 text-[11px] font-semibold transition-colors ${
+                  sidebarTab === "playlists"
+                    ? "bg-primary-600 text-white shadow-xs dark:bg-primary-500"
+                    : "text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-slate-100"
+                }`}
+              >
+                <ListMusic className="h-3.5 w-3.5 shrink-0" />
+                <span className="truncate">Listas de reproducción</span>
+              </button>
+            </div>
+          </div>
+
+          {sidebarTab === "all" && (
+            <>
+              <div className="border-b border-slate-200 p-4 dark:border-slate-800">
+                <label
+                  htmlFor="hymn-search-input"
+                  className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400"
+                >
+                  Buscar himno por número o título
+                </label>
+                <div className="relative flex items-center">
+                  <Search className="pointer-events-none absolute left-3.5 h-4 w-4 text-slate-400" />
+                  <input
+                    id="hymn-search-input"
+                    type="text"
+                    value={searchQuery}
+                    onChange={(e) => setSearchQuery(e.target.value)}
+                    autoComplete="off"
+                    autoCorrect="off"
+                    autoCapitalize="off"
+                    spellCheck={false}
+                    placeholder=""
+                    className="w-full rounded-xl border border-slate-300 bg-slate-50 py-2.5 pl-10 pr-9 text-sm text-slate-900 shadow-xs transition-colors focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary-500/30 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100 dark:focus:border-primary-400 dark:focus:bg-slate-900"
+                  />
+                  {searchQuery && (
+                    <button
+                      type="button"
+                      onClick={() => setSearchQuery("")}
+                      aria-label="Limpiar búsqueda"
+                      className="absolute right-2.5 rounded-md p-1 text-slate-400 hover:bg-slate-200 hover:text-slate-700 dark:hover:bg-slate-800 dark:hover:text-slate-200"
+                    >
+                      <X className="h-3.5 w-3.5" />
+                    </button>
+                  )}
+                </div>
+                <p className="mt-2 text-xs font-medium text-slate-500 dark:text-slate-400">
+                  {searchQuery.trim()
+                    ? `${filteredHymns.length} de ${hymns.length} himnos`
+                    : `${hymns.length} himnos disponibles`}
+                </p>
+              </div>
+
+              <div className="flex-1 overflow-y-auto p-2.5">
+                {filteredHymns.length === 0 ? (
+                  <p className="px-3 py-8 text-center text-xs text-slate-400 dark:text-slate-500">
+                    No se encontraron himnos con esa búsqueda.
+                  </p>
+                ) : (
+                  <div className="space-y-1">
+                    {filteredHymns.map((hymn) => {
+                      const isSelected = selectedHymn?.number === hymn.number;
+                      const isProjected =
+                        isHymnLive &&
+                        projectedHymnSlide?.hymn_number === hymn.number;
+                      const hasVariants =
+                        (hymn.audio.variants?.length ?? 0) > 0;
+                      const favEntry = favoritesByNumber.get(hymn.number);
+
+                      return (
+                        <button
+                          key={hymn.number}
+                          type="button"
+                          onClick={() => handleSelectHymn(hymn)}
+                          style={{
+                            contentVisibility: "auto",
+                            containIntrinsicSize: "56px",
+                          }}
+                          className={`flex w-full items-center gap-3 rounded-xl px-3 py-2.5 text-left transition-colors ${
+                            isSelected
+                              ? "border-l-4 border-primary-600 bg-primary-50 text-slate-900 dark:border-primary-400 dark:bg-primary-950/60 dark:text-white"
+                              : "border-l-4 border-transparent text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800/70"
+                          }`}
+                        >
+                          <span
+                            className={`inline-flex w-11 shrink-0 items-center justify-center rounded-lg px-1.5 py-1 text-xs font-bold tabular-nums ${
+                              isSelected
+                                ? "bg-primary-600 text-white dark:bg-primary-500"
+                                : "bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300"
+                            }`}
+                          >
+                            {hymn.paddedNumber}
+                          </span>
+                          <div className="min-w-0 flex-1">
+                            <p className="truncate text-sm font-semibold">
+                              {hymn.title}
+                            </p>
+                            <div className="mt-0.5 flex flex-wrap items-center gap-1.5 text-[11px] text-slate-500 dark:text-slate-400">
+                              <span>{hymn.slideCount} diap.</span>
+                              {hymn.hasLyrics && (
+                                <span className="rounded bg-primary-100 px-1.5 py-0.2 font-semibold text-primary-700 dark:bg-primary-950 dark:text-primary-300">
+                                  Letra
+                                </span>
+                              )}
+                              {favEntry && (
+                                <span className="inline-flex items-center gap-0.5 rounded bg-amber-100 px-1.5 py-0.2 font-medium text-amber-800 dark:bg-amber-950/80 dark:text-amber-300">
+                                  <Star className="h-2.5 w-2.5 fill-current" />
+                                  {trackModeLabel(favEntry.trackMode)}
+                                </span>
+                              )}
+                              {hasVariants && (
+                                <span className="rounded bg-slate-200/80 px-1.5 py-0.2 font-medium text-slate-700 dark:bg-slate-800 dark:text-slate-300">
+                                  {hymn.audio.variants?.length} variantes
+                                </span>
+                              )}
+                              {hymn.syncStatus === "incomplete_timestamps" && (
+                                <span className="rounded bg-amber-100 px-1.5 py-0.2 font-medium text-amber-800 dark:bg-amber-950/80 dark:text-amber-300">
+                                  Manual
+                                </span>
+                              )}
+                              {isProjected && (
+                                <span className="rounded bg-emerald-100 px-1.5 py-0.2 font-semibold text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300">
+                                  En vivo
+                                </span>
+                              )}
+                            </div>
+                          </div>
+                        </button>
+                      );
+                    })}
+                  </div>
+                )}
+              </div>
+            </>
+          )}
+
+          {sidebarTab === "favorites" && (
+            <>
+              <div className="border-b border-slate-200 p-4 dark:border-slate-800">
+                <label
+                  htmlFor="favorites-search-input"
+                  className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400"
+                >
+                  Buscar en favoritos
+                </label>
+                <div className="relative flex items-center">
+                  <Search className="pointer-events-none absolute left-3.5 h-4 w-4 text-slate-400" />
+                  <input
+                    id="favorites-search-input"
+                    type="text"
+                    value={favoritesQuery}
+                    onChange={(e) => setFavoritesQuery(e.target.value)}
+                    autoComplete="off"
+                    spellCheck={false}
+                    placeholder=""
+                    className="w-full rounded-xl border border-slate-300 bg-slate-50 py-2.5 pl-10 pr-9 text-sm text-slate-900 shadow-xs transition-colors focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary-500/30 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100 dark:focus:border-primary-400 dark:focus:bg-slate-900"
+                  />
+                  {favoritesQuery && (
+                    <button
+                      type="button"
+                      onClick={() => setFavoritesQuery("")}
+                      aria-label="Limpiar búsqueda"
+                      className="absolute right-2.5 rounded-md p-1 text-slate-400 hover:bg-slate-200 hover:text-slate-700 dark:hover:bg-slate-800 dark:hover:text-slate-200"
+                    >
+                      <X className="h-3.5 w-3.5" />
+                    </button>
+                  )}
+                </div>
+                <p className="mt-2 text-xs font-medium text-slate-500 dark:text-slate-400">
+                  {favorites.length}{" "}
+                  {favorites.length === 1
+                    ? "himno favorito"
+                    : "himnos favoritos"}
+                </p>
+              </div>
+
+              <div className="flex-1 overflow-y-auto p-2.5">
+                {filteredFavorites.length === 0 ? (
+                  <div className="flex flex-col items-center px-4 py-10 text-center">
+                    <Star className="mb-2 h-8 w-8 text-slate-300 dark:text-slate-700" />
+                    <p className="text-xs font-semibold text-slate-600 dark:text-slate-300">
+                      {favorites.length === 0
+                        ? "Aún no tienes himnos favoritos"
+                        : "Sin resultados en favoritos"}
+                    </p>
+                    <p className="mt-1 text-[11px] text-slate-400 dark:text-slate-500">
+                      Usa el botón Favorito en cualquier himno para guardarlo en
+                      versión cantada o instrumental.
+                    </p>
+                  </div>
+                ) : (
+                  <div className="space-y-1.5">
+                    {filteredFavorites.map(({ favorite, hymn }) => {
+                      const isSelected = selectedHymn?.number === hymn.number;
+                      const variantLabel =
+                        favorite.variantIndex !== undefined &&
+                        favorite.variantIndex >= 0
+                          ? hymn.audio.variants?.[favorite.variantIndex]?.label
+                          : null;
+
+                      return (
+                        <div
+                          key={favorite.hymnNumber}
+                          className={`group flex items-center gap-2 rounded-xl border px-2.5 py-2 transition-colors ${
+                            isSelected
+                              ? "border-primary-500 bg-primary-50 dark:border-primary-400 dark:bg-primary-950/60"
+                              : "border-slate-200 bg-slate-50/70 hover:bg-slate-100 dark:border-slate-800 dark:bg-slate-950/50 dark:hover:bg-slate-800/70"
+                          }`}
+                        >
+                          <button
+                            type="button"
+                            onClick={() => handleSelectFavorite(favorite, hymn)}
+                            className="flex min-w-0 flex-1 items-center gap-2.5 text-left"
+                          >
+                            <span
+                              className={`inline-flex w-10 shrink-0 items-center justify-center rounded-lg px-1.5 py-1 text-xs font-bold tabular-nums ${
+                                isSelected
+                                  ? "bg-primary-600 text-white dark:bg-primary-500"
+                                  : "bg-slate-200/80 text-slate-700 dark:bg-slate-800 dark:text-slate-300"
+                              }`}
+                            >
+                              {hymn.paddedNumber}
+                            </span>
+                            <div className="min-w-0 flex-1">
+                              <p className="truncate text-xs font-semibold text-slate-900 dark:text-slate-100">
+                                {hymn.title}
+                              </p>
+                              <div className="mt-0.5 flex flex-wrap items-center gap-1.5 text-[10px]">
+                                <span
+                                  className={`rounded px-1.5 py-0.5 font-semibold ${
+                                    favorite.trackMode === "sung"
+                                      ? "bg-primary-100 text-primary-700 dark:bg-primary-950 dark:text-primary-300"
+                                      : "bg-slate-200 text-slate-700 dark:bg-slate-800 dark:text-slate-300"
+                                  }`}
+                                >
+                                  {trackModeLabel(favorite.trackMode)}
+                                </span>
+                                {variantLabel && (
+                                  <span className="rounded bg-slate-200/80 px-1.5 py-0.5 font-medium text-slate-600 dark:bg-slate-800 dark:text-slate-300">
+                                    {variantLabel}
+                                  </span>
+                                )}
+                              </div>
+                            </div>
+                          </button>
+
+                          <div className="flex shrink-0 items-center gap-0.5">
+                            <button
+                              type="button"
+                              onClick={() => setFavoriteModalHymn(hymn)}
+                              aria-label="Editar favorito"
+                              title="Cambiar pista"
+                              className="rounded-lg p-1.5 text-slate-400 transition-colors hover:bg-slate-200 hover:text-slate-700 dark:hover:bg-slate-800 dark:hover:text-slate-200"
+                            >
+                              <Pencil className="h-3.5 w-3.5" />
+                            </button>
+                            <button
+                              type="button"
+                              onClick={() => handleRemoveFavorite(hymn.number)}
+                              aria-label="Quitar de favoritos"
+                              title="Quitar de favoritos"
+                              className="rounded-lg p-1.5 text-slate-400 transition-colors hover:bg-rose-100 hover:text-rose-600 dark:hover:bg-rose-950 dark:hover:text-rose-400"
+                            >
+                              <Trash2 className="h-3.5 w-3.5" />
+                            </button>
+                          </div>
+                        </div>
+                      );
+                    })}
+                  </div>
+                )}
+              </div>
+            </>
+          )}
+
+          {sidebarTab === "playlists" && !openedPlaylist && (
+            <>
+              <div className="border-b border-slate-200 p-4 dark:border-slate-800">
+                <label
+                  htmlFor="create-playlist-input"
+                  className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400"
+                >
+                  Nueva lista de reproducción
+                </label>
+                <div className="flex gap-2">
+                  <input
+                    id="create-playlist-input"
+                    type="text"
+                    value={newPlaylistName}
+                    onChange={(e) => setNewPlaylistName(e.target.value)}
+                    onKeyDown={(e) => {
+                      if (e.key === "Enter") {
+                        e.preventDefault();
+                        handleCreatePlaylist(newPlaylistName);
+                      }
+                    }}
+                    placeholder=""
+                    className="min-w-0 flex-1 rounded-xl border border-slate-300 bg-slate-50 px-3 py-2 text-sm text-slate-900 shadow-xs transition-colors focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary-500/30 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100 dark:focus:border-primary-400 dark:focus:bg-slate-900"
+                  />
+                  <button
+                    type="button"
+                    disabled={!newPlaylistName.trim()}
+                    onClick={() => handleCreatePlaylist(newPlaylistName)}
+                    className="inline-flex shrink-0 items-center gap-1 rounded-xl bg-primary-600 px-3 py-2 text-xs font-semibold text-white shadow-xs transition-colors hover:bg-primary-700 disabled:opacity-40 dark:bg-primary-500 dark:hover:bg-primary-400"
+                  >
+                    <Plus className="h-3.5 w-3.5" />
+                    Crear
+                  </button>
+                </div>
+              </div>
+
+              <div className="flex-1 overflow-y-auto p-2.5">
+                {playlists.length === 0 ? (
+                  <div className="flex flex-col items-center px-4 py-10 text-center">
+                    <ListMusic className="mb-2 h-8 w-8 text-slate-300 dark:text-slate-700" />
+                    <p className="text-xs font-semibold text-slate-600 dark:text-slate-300">
+                      No hay listas de reproducción
+                    </p>
+                    <p className="mt-1 text-[11px] text-slate-400 dark:text-slate-500">
+                      Crea una lista para organizar los himnos del culto con su
+                      pista cantada o instrumental.
+                    </p>
+                  </div>
+                ) : (
+                  <div className="space-y-1.5">
+                    {playlists.map((pl) => {
+                      const isActivePl = activePlaylist?.id === pl.id;
+                      return (
+                        <div
+                          key={pl.id}
+                          className={`flex items-center gap-2 rounded-xl border px-3 py-2.5 transition-colors ${
+                            isActivePl
+                              ? "border-primary-500 bg-primary-50 dark:border-primary-400 dark:bg-primary-950/60"
+                              : "border-slate-200 bg-slate-50/70 hover:bg-slate-100 dark:border-slate-800 dark:bg-slate-950/50 dark:hover:bg-slate-800/70"
+                          }`}
+                        >
+                          <button
+                            type="button"
+                            onClick={() => setOpenedPlaylistId(pl.id)}
+                            className="min-w-0 flex-1 text-left"
+                          >
+                            <p className="truncate text-sm font-semibold text-slate-900 dark:text-slate-100">
+                              {pl.name}
+                            </p>
+                            <div className="mt-1 flex flex-wrap items-center gap-1.5 text-[10px] text-slate-500 dark:text-slate-400">
+                              <span>
+                                {pl.items.length}{" "}
+                                {pl.items.length === 1 ? "himno" : "himnos"}
+                              </span>
+                              {pl.autoPlayNext && (
+                                <span className="rounded bg-primary-100 px-1.5 py-0.5 font-semibold text-primary-700 dark:bg-primary-950 dark:text-primary-300">
+                                  Automática
+                                </span>
+                              )}
+                              {pl.loop && (
+                                <span className="inline-flex items-center gap-0.5 rounded bg-slate-200 px-1.5 py-0.5 font-semibold text-slate-700 dark:bg-slate-800 dark:text-slate-300">
+                                  <Repeat className="h-2.5 w-2.5" />
+                                  Bucle
+                                </span>
+                              )}
+                            </div>
+                          </button>
+
+                          <div className="flex shrink-0 items-center gap-1">
+                            <button
+                              type="button"
+                              disabled={pl.items.length === 0}
+                              onClick={() => {
+                                setOpenedPlaylistId(pl.id);
+                                handleSelectPlaylistItem(pl, 0, true);
+                              }}
+                              aria-label="Reproducir lista"
+                              title="Reproducir lista"
+                              className="rounded-lg bg-primary-600 p-1.5 text-white transition-colors hover:bg-primary-700 disabled:opacity-35 dark:bg-primary-500 dark:hover:bg-primary-400"
+                            >
+                              <Play className="h-3.5 w-3.5" />
+                            </button>
+                            <button
+                              type="button"
+                              onClick={() => handleDeletePlaylist(pl.id)}
+                              aria-label="Eliminar lista"
+                              title="Eliminar lista"
+                              className="rounded-lg p-1.5 text-slate-400 transition-colors hover:bg-rose-100 hover:text-rose-600 dark:hover:bg-rose-950 dark:hover:text-rose-400"
+                            >
+                              <Trash2 className="h-3.5 w-3.5" />
+                            </button>
+                          </div>
+                        </div>
+                      );
+                    })}
+                  </div>
+                )}
+              </div>
+            </>
+          )}
+
+          {sidebarTab === "playlists" && openedPlaylist && (
+            <>
+              <div className="space-y-3 border-b border-slate-200 p-3.5 dark:border-slate-800">
+                <div className="flex items-center justify-between gap-2">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setOpenedPlaylistId(null);
+                      setRenamingPlaylistId(null);
+                    }}
+                    className="inline-flex items-center gap-1 text-xs font-semibold text-primary-600 hover:underline dark:text-primary-400"
+                  >
+                    <ArrowLeft className="h-3.5 w-3.5" />
+                    Todas las listas
+                  </button>
+                  <div className="flex items-center gap-1">
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setRenamingPlaylistId(openedPlaylist.id);
+                        setRenameDraft(openedPlaylist.name);
+                      }}
+                      aria-label="Renombrar lista"
+                      title="Renombrar lista"
+                      className="rounded-lg p-1 text-slate-400 transition-colors hover:bg-slate-100 hover:text-slate-700 dark:hover:bg-slate-800 dark:hover:text-slate-200"
+                    >
+                      <Pencil className="h-3.5 w-3.5" />
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => handleDeletePlaylist(openedPlaylist.id)}
+                      aria-label="Eliminar lista"
+                      title="Eliminar lista"
+                      className="rounded-lg p-1 text-slate-400 transition-colors hover:bg-rose-100 hover:text-rose-600 dark:hover:bg-rose-950 dark:hover:text-rose-400"
+                    >
+                      <Trash2 className="h-3.5 w-3.5" />
+                    </button>
+                  </div>
+                </div>
+
+                {renamingPlaylistId === openedPlaylist.id ? (
+                  <div className="flex gap-1.5">
+                    <label htmlFor="rename-playlist-input" className="sr-only">
+                      Nuevo nombre de la lista
+                    </label>
+                    <input
+                      id="rename-playlist-input"
+                      type="text"
+                      value={renameDraft}
+                      onChange={(e) => setRenameDraft(e.target.value)}
+                      onKeyDown={(e) => {
+                        if (e.key === "Enter" && renameDraft.trim()) {
+                          handleUpdatePlaylistSettings(openedPlaylist.id, {
+                            name: renameDraft.trim(),
+                          });
+                          setRenamingPlaylistId(null);
+                        }
+                      }}
+                      autoFocus
+                      placeholder=""
+                      className="min-w-0 flex-1 rounded-xl border border-slate-300 bg-slate-50 px-2.5 py-1.5 text-xs font-semibold text-slate-900 focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary-500/30 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100"
+                    />
+                    <button
+                      type="button"
+                      disabled={!renameDraft.trim()}
+                      onClick={() => {
+                        handleUpdatePlaylistSettings(openedPlaylist.id, {
+                          name: renameDraft.trim(),
+                        });
+                        setRenamingPlaylistId(null);
+                      }}
+                      aria-label="Guardar nombre"
+                      className="rounded-xl bg-primary-600 p-1.5 text-white hover:bg-primary-700 disabled:opacity-40"
+                    >
+                      <Check className="h-3.5 w-3.5" />
+                    </button>
+                  </div>
+                ) : (
+                  <h2 className="truncate text-sm font-bold text-slate-900 dark:text-slate-100">
+                    {openedPlaylist.name}
+                  </h2>
+                )}
+
+                <div className="grid grid-cols-2 gap-2">
+                  <button
+                    type="button"
+                    disabled={openedPlaylist.items.length === 0}
+                    onClick={() =>
+                      handleSelectPlaylistItem(openedPlaylist, 0, true)
+                    }
+                    className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-primary-600 px-3 py-2 text-xs font-semibold text-white shadow-xs transition-colors hover:bg-primary-700 disabled:opacity-40 dark:bg-primary-500 dark:hover:bg-primary-400"
+                  >
+                    <Play className="h-3.5 w-3.5" />
+                    Reproducir lista
+                  </button>
+                  <button
+                    type="button"
+                    disabled={!selectedHymn}
+                    onClick={() => {
+                      if (selectedHymn) setPlaylistModalHymn(selectedHymn);
+                    }}
+                    className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-slate-300 bg-slate-50 px-3 py-2 text-xs font-semibold text-slate-700 transition-colors hover:bg-slate-100 disabled:opacity-40 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200 dark:hover:bg-slate-800"
+                  >
+                    <ListPlus className="h-3.5 w-3.5" />
+                    Añadir actual
+                  </button>
+                </div>
+
+                <div className="space-y-2 rounded-xl border border-slate-200 bg-slate-50 p-2.5 dark:border-slate-800 dark:bg-slate-950">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-[11px] font-semibold text-slate-700 dark:text-slate-200">
+                      Reproducción automática
+                    </span>
+                    <button
+                      type="button"
+                      role="switch"
+                      aria-checked={openedPlaylist.autoPlayNext}
+                      onClick={() =>
+                        handleUpdatePlaylistSettings(openedPlaylist.id, {
+                          autoPlayNext: !openedPlaylist.autoPlayNext,
+                        })
+                      }
+                      className={`relative inline-flex h-5 w-9 shrink-0 items-center rounded-full transition-colors ${
+                        openedPlaylist.autoPlayNext
+                          ? "bg-primary-600 dark:bg-primary-500"
+                          : "bg-slate-300 dark:bg-slate-700"
+                      }`}
+                    >
+                      <span
+                        className={`inline-block h-3.5 w-3.5 transform rounded-full bg-white transition-transform ${
+                          openedPlaylist.autoPlayNext
+                            ? "translate-x-4.5"
+                            : "translate-x-1"
+                        }`}
+                      />
+                    </button>
+                  </div>
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-[11px] font-semibold text-slate-700 dark:text-slate-200">
+                      Reproducir en bucle
+                    </span>
+                    <button
+                      type="button"
+                      role="switch"
+                      aria-checked={openedPlaylist.loop}
+                      onClick={() =>
+                        handleUpdatePlaylistSettings(openedPlaylist.id, {
+                          loop: !openedPlaylist.loop,
+                        })
+                      }
+                      className={`relative inline-flex h-5 w-9 shrink-0 items-center rounded-full transition-colors ${
+                        openedPlaylist.loop
+                          ? "bg-primary-600 dark:bg-primary-500"
+                          : "bg-slate-300 dark:bg-slate-700"
+                      }`}
+                    >
+                      <span
+                        className={`inline-block h-3.5 w-3.5 transform rounded-full bg-white transition-transform ${
+                          openedPlaylist.loop
+                            ? "translate-x-4.5"
+                            : "translate-x-1"
+                        }`}
+                      />
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div className="flex-1 overflow-y-auto p-2.5">
+                {openedPlaylist.items.length === 0 ? (
+                  <p className="px-4 py-8 text-center text-xs text-slate-400 dark:text-slate-500">
+                    Esta lista está vacía. Selecciona un himno y pulsa «Añadir a
+                    lista» o «Añadir actual».
+                  </p>
+                ) : (
+                  <div className="space-y-1.5">
+                    {openedPlaylist.items.map((item, idx) => {
+                      const hymn = hymnsByNumber.get(item.hymnNumber);
+                      if (!hymn) return null;
+                      const isCurrentItem =
+                        activePlaylistContext?.playlistId ===
+                          openedPlaylist.id &&
+                        activePlaylistContext.itemIndex === idx;
+                      const variantLabel =
+                        item.variantIndex !== undefined &&
+                        item.variantIndex >= 0
+                          ? hymn.audio.variants?.[item.variantIndex]?.label
+                          : null;
+
+                      return (
+                        <div
+                          key={item.id}
+                          draggable
+                          onDragStart={() => setDraggedItemIndex(idx)}
+                          onDragOver={(e) => e.preventDefault()}
+                          onDrop={() => {
+                            if (draggedItemIndex !== null) {
+                              handleMovePlaylistItem(
+                                openedPlaylist.id,
+                                draggedItemIndex,
+                                idx
+                              );
+                            }
+                            setDraggedItemIndex(null);
+                          }}
+                          onDragEnd={() => setDraggedItemIndex(null)}
+                          className={`flex items-center gap-1.5 rounded-xl border px-2 py-2 transition-colors ${
+                            isCurrentItem
+                              ? "border-primary-500 bg-primary-50 dark:border-primary-400 dark:bg-primary-950/60"
+                              : "border-slate-200 bg-slate-50/70 hover:bg-slate-100 dark:border-slate-800 dark:bg-slate-950/50 dark:hover:bg-slate-800/70"
+                          }`}
+                        >
+                          <span
+                            className="cursor-grab text-slate-300 dark:text-slate-600"
+                            title="Arrastra para reordenar"
+                          >
+                            <GripVertical className="h-3.5 w-3.5" />
+                          </span>
+
+                          <button
+                            type="button"
+                            onClick={() =>
+                              handleSelectPlaylistItem(
+                                openedPlaylist,
+                                idx,
+                                true
+                              )
+                            }
+                            className="flex min-w-0 flex-1 items-center gap-2 text-left"
+                          >
+                            <span className="w-5 shrink-0 text-center text-[11px] font-bold tabular-nums text-slate-400 dark:text-slate-500">
+                              {idx + 1}
+                            </span>
+                            <div className="min-w-0 flex-1">
+                              <p className="truncate text-xs font-semibold text-slate-900 dark:text-slate-100">
+                                {hymn.paddedNumber} · {hymn.title}
+                              </p>
+                              <div className="mt-0.5 flex flex-wrap items-center gap-1 text-[10px]">
+                                <span
+                                  className={`rounded px-1.5 py-0.2 font-semibold ${
+                                    item.trackMode === "sung"
+                                      ? "bg-primary-100 text-primary-700 dark:bg-primary-950 dark:text-primary-300"
+                                      : "bg-slate-200 text-slate-700 dark:bg-slate-800 dark:text-slate-300"
+                                  }`}
+                                >
+                                  {trackModeLabel(item.trackMode)}
+                                </span>
+                                {variantLabel && (
+                                  <span className="rounded bg-slate-200/80 px-1.5 py-0.2 font-medium text-slate-600 dark:bg-slate-800 dark:text-slate-300">
+                                    {variantLabel}
+                                  </span>
+                                )}
+                              </div>
+                            </div>
+                          </button>
+
+                          <div className="flex shrink-0 items-center gap-0.5">
+                            <button
+                              type="button"
+                              onClick={() =>
+                                handleTogglePlaylistItemMode(
+                                  openedPlaylist.id,
+                                  idx
+                                )
+                              }
+                              title="Alternar Cantado / Instrumental"
+                              aria-label="Alternar Cantado o Instrumental"
+                              className="rounded-md px-1.5 py-1 text-[10px] font-semibold text-slate-500 transition-colors hover:bg-slate-200 hover:text-slate-800 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-slate-200"
+                            >
+                              {item.trackMode === "sung" ? "C" : "I"}
+                            </button>
+                            <button
+                              type="button"
+                              disabled={idx === 0}
+                              onClick={() =>
+                                handleMovePlaylistItem(
+                                  openedPlaylist.id,
+                                  idx,
+                                  idx - 1
+                                )
+                              }
+                              aria-label="Subir himno"
+                              title="Subir"
+                              className="rounded-md p-1 text-slate-400 transition-colors hover:bg-slate-200 hover:text-slate-700 disabled:opacity-30 dark:hover:bg-slate-800 dark:hover:text-slate-200"
+                            >
+                              <ArrowUp className="h-3 w-3" />
+                            </button>
+                            <button
+                              type="button"
+                              disabled={idx === openedPlaylist.items.length - 1}
+                              onClick={() =>
+                                handleMovePlaylistItem(
+                                  openedPlaylist.id,
+                                  idx,
+                                  idx + 1
+                                )
+                              }
+                              aria-label="Bajar himno"
+                              title="Bajar"
+                              className="rounded-md p-1 text-slate-400 transition-colors hover:bg-slate-200 hover:text-slate-700 disabled:opacity-30 dark:hover:bg-slate-800 dark:hover:text-slate-200"
+                            >
+                              <ArrowDown className="h-3 w-3" />
+                            </button>
+                            <button
+                              type="button"
+                              onClick={() =>
+                                handleRemovePlaylistItem(openedPlaylist.id, idx)
+                              }
+                              aria-label="Quitar de la lista"
+                              title="Quitar"
+                              className="rounded-md p-1 text-slate-400 transition-colors hover:bg-rose-100 hover:text-rose-600 dark:hover:bg-rose-950 dark:hover:text-rose-400"
+                            >
+                              <Trash2 className="h-3 w-3" />
+                            </button>
+                          </div>
+                        </div>
+                      );
+                    })}
+                  </div>
+                )}
+              </div>
+            </>
+          )}
+        </aside>
+
+        {selectedHymn && (
+          <main className="flex min-w-0 flex-1 flex-col overflow-hidden">
+            <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 bg-white px-6 py-3.5 dark:border-slate-800 dark:bg-slate-900">
+              <div className="flex min-w-0 items-center gap-3">
+                <span className="inline-flex h-10 min-w-[3rem] shrink-0 items-center justify-center rounded-xl bg-primary-100 px-2.5 text-sm font-bold tabular-nums text-primary-700 dark:bg-primary-950 dark:text-primary-300">
+                  #{selectedHymn.paddedNumber}
+                </span>
+                <div className="min-w-0">
+                  <h1 className="truncate text-lg font-bold tracking-tight text-slate-900 dark:text-slate-100">
+                    {selectedHymn.title}
+                  </h1>
+                  <p className="text-xs font-medium text-slate-500 dark:text-slate-400">
+                    {activeSlide?.label ?? `Diapositiva ${activeSlideIndex + 1}`}{" "}
+                    ({activeSlideIndex + 1} de {selectedHymn.slideCount})
+                    {activeSlide?.startMs !== null &&
+                    activeSlide?.startMs !== undefined
+                      ? ` · Inicio ${formatTimeMs(activeSlide.startMs)}`
+                      : ""}
+                    {selectedHymn.bibleReference
+                      ? ` · ${selectedHymn.bibleReference}`
+                      : ""}
+                    {activePlaylist && activePlaylistContext
+                      ? ` · Lista: ${activePlaylist.name} (${activePlaylistContext.itemIndex + 1}/${activePlaylist.items.length})`
+                      : ""}
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex flex-wrap items-center gap-2">
+                <button
+                  type="button"
+                  onClick={() => setFavoriteModalHymn(selectedHymn)}
+                  className={`inline-flex items-center gap-1.5 rounded-xl border px-3 py-1.5 text-xs font-semibold transition-colors ${
+                    selectedHymnFavorite
+                      ? "border-amber-300 bg-amber-50 text-amber-800 hover:bg-amber-100 dark:border-amber-800 dark:bg-amber-950/60 dark:text-amber-300"
+                      : "border-slate-300 bg-slate-50 text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200 dark:hover:bg-slate-800"
+                  }`}
+                >
+                  <Star
+                    className={`h-3.5 w-3.5 ${selectedHymnFavorite ? "fill-current" : ""}`}
+                  />
+                  {selectedHymnFavorite
+                    ? `Favorito (${trackModeLabel(selectedHymnFavorite.trackMode)})`
+                    : "Favorito"}
+                </button>
+
+                <button
+                  type="button"
+                  onClick={() => setPlaylistModalHymn(selectedHymn)}
+                  className="inline-flex items-center gap-1.5 rounded-xl border border-slate-300 bg-slate-50 px-3 py-1.5 text-xs font-semibold text-slate-700 transition-colors hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200 dark:hover:bg-slate-800"
+                >
+                  <ListPlus className="h-3.5 w-3.5" />
+                  Añadir a lista
+                </button>
+
+                {selectedHymn.syncStatus === "incomplete_timestamps" ? (
+                  <span className="rounded-lg border border-amber-200 bg-amber-50 px-2.5 py-1 text-xs font-semibold text-amber-800 dark:border-amber-900/70 dark:bg-amber-950/60 dark:text-amber-300">
+                    Control manual
+                  </span>
+                ) : selectedHymn.syncStatus === "repaired_from_mp3_tag" ? (
+                  <span className="rounded-lg border border-primary-200 bg-primary-50 px-2.5 py-1 text-xs font-semibold text-primary-700 dark:border-primary-800 dark:bg-primary-950/60 dark:text-primary-300">
+                    Sincronización recuperada
+                  </span>
+                ) : null}
+              </div>
+            </div>
+
+            <div className="flex min-h-0 flex-1 items-center justify-center p-4 lg:p-6">
+              {activeSlide ? (
+                <div className="relative flex h-full w-full flex-col justify-between overflow-hidden rounded-2xl border border-slate-200 bg-white p-6 text-slate-900 shadow-sm dark:border-slate-800 dark:bg-slate-900 dark:text-slate-100 lg:p-10">
+                  <div className="flex items-center justify-between gap-3">
+                    <span
+                      className={`inline-flex items-center rounded-xl px-3 py-1 text-xs font-bold tracking-wide ${
+                        activeSlide.kind === "cover"
+                          ? "border border-primary-200 bg-primary-50 text-primary-700 dark:border-primary-800 dark:bg-primary-950/60 dark:text-primary-300"
+                          : activeSlide.kind === "chorus"
+                            ? "bg-primary-600 text-white dark:bg-primary-500"
+                            : "border border-slate-200 bg-slate-100 text-slate-700 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200"
+                      }`}
+                    >
+                      {activeSlide.label}
+                    </span>
+
+                    <div className="flex items-center gap-2 text-xs font-semibold tabular-nums text-slate-500 dark:text-slate-400">
+                      <span>
+                        {activeSlide.startMs !== null
+                          ? formatTimeMs(activeSlide.startMs)
+                          : "Manual"}
+                      </span>
+                      <span>·</span>
+                      <span>
+                        {activeSlideIndex + 1} / {selectedHymn.slideCount}
+                      </span>
+                    </div>
+                  </div>
+
+                  <div className="flex min-h-0 flex-1 flex-col items-center justify-center overflow-y-auto px-2 py-4 text-center">
+                    {activeSlide.kind === "cover" ? (
+                      <div className="flex max-w-3xl flex-col items-center">
+                        <span className="inline-flex items-center rounded-xl bg-primary-100 px-3.5 py-1 text-sm font-bold tabular-nums text-primary-700 dark:bg-primary-950 dark:text-primary-300">
+                          #{selectedHymn.paddedNumber}
+                        </span>
+                        <h2 className="mt-4 text-3xl font-bold tracking-tight text-slate-900 dark:text-slate-100 lg:text-4xl">
+                          {selectedHymn.title}
+                        </h2>
+                        {selectedHymn.bibleReference && (
+                          <p className="mt-3 text-base font-semibold text-primary-700 dark:text-primary-300 lg:text-lg">
+                            {selectedHymn.bibleReference}
+                          </p>
+                        )}
+                        {!selectedHymn.hasLyrics && (
+                          <p className="mt-5 max-w-lg rounded-xl border border-slate-200 bg-slate-50 px-4 py-2.5 text-xs leading-relaxed text-slate-500 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-400">
+                            Este himno aún no tiene letra sincronizada extraída;
+                            puedes reproducir el audio y proyectar la portada.
+                          </p>
+                        )}
+                      </div>
+                    ) : selectedHymn.hasLyrics &&
+                      (activeSlide.lines.length > 0 ||
+                        activeSlide.text.trim().length > 0) ? (
+                      <div className="max-w-3xl space-y-2 text-2xl font-semibold leading-relaxed tracking-tight text-slate-900 dark:text-slate-100 lg:text-3xl">
+                        {(activeSlide.lines.length > 0
+                          ? activeSlide.lines
+                          : activeSlide.text.split("\n")
+                        ).map((line, idx) => (
+                          <p key={idx}>{line}</p>
+                        ))}
+                      </div>
+                    ) : (
+                      <div className="flex max-w-md flex-col items-center text-center">
+                        <div className="mb-3 flex h-12 w-12 items-center justify-center rounded-2xl bg-primary-50 text-primary-600 dark:bg-primary-950/60 dark:text-primary-300">
+                          <Music className="h-6 w-6" />
+                        </div>
+                        <p className="text-lg font-bold text-slate-900 dark:text-slate-100">
+                          #{selectedHymn.paddedNumber} · {selectedHymn.title}
+                        </p>
+                        <p className="mt-1 text-xs font-semibold text-primary-600 dark:text-primary-400">
+                          {activeSlide.label}
+                        </p>
+                        <p className="mt-3 rounded-xl border border-slate-200 bg-slate-50 px-4 py-2.5 text-xs leading-relaxed text-slate-500 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-400">
+                          La letra de este himno aún no ha sido extraída al
+                          catálogo digital. Puedes usar los tiempos
+                          sincronizados y el reproductor de audio.
+                        </p>
+                      </div>
+                    )}
+                  </div>
+
+                  <div className="flex items-center justify-between border-t border-slate-100 pt-3 text-xs font-medium text-slate-500 dark:border-slate-800 dark:text-slate-400">
+                    <span className="truncate">
+                      #{selectedHymn.paddedNumber} · {selectedHymn.title}
+                    </span>
+                    <span className="shrink-0">{activeSlide.label}</span>
+                  </div>
+                </div>
+              ) : null}
+            </div>
+
+            <div className="shrink-0 border-t border-slate-200 bg-white px-5 py-3 dark:border-slate-800 dark:bg-slate-900">
+              <div className="flex gap-2.5 overflow-x-auto pb-1">
+                {selectedHymn.slides.map((slide, idx) => {
+                  const isCurrent = idx === activeSlideIndex;
+                  const excerpt =
+                    slide.lines.length > 0
+                      ? slide.lines.slice(0, 2).join("\n")
+                      : slide.text;
+
+                  return (
+                    <button
+                      key={slide.index}
+                      ref={(el) => {
+                        thumbRefs.current[idx] = el;
+                      }}
+                      type="button"
+                      onClick={() =>
+                        handleSelectSlide(idx, { fromProjectClick: true })
+                      }
+                      className={`group flex w-44 shrink-0 flex-col overflow-hidden rounded-xl border text-left transition-all ${
+                        isCurrent
+                          ? "border-primary-600 bg-primary-50/70 ring-2 ring-primary-500/35 dark:border-primary-400 dark:bg-primary-950/50"
+                          : "border-slate-200 bg-white hover:border-slate-300 hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-950/70 dark:hover:border-slate-700 dark:hover:bg-slate-900"
+                      }`}
+                    >
+                      <div
+                        className={`flex items-center justify-between gap-2 px-2.5 py-1.5 text-[11px] font-bold ${
+                          isCurrent
+                            ? "bg-primary-600 text-white dark:bg-primary-500"
+                            : "bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300"
+                        }`}
+                      >
+                        <span className="truncate">{slide.label}</span>
+                        <span className="shrink-0 tabular-nums">
+                          {slide.startMs !== null
+                            ? formatTimeMs(slide.startMs)
+                            : "Manual"}
+                        </span>
+                      </div>
+                      <div className="flex min-h-[3.25rem] items-center px-2.5 py-2">
+                        {excerpt ? (
+                          <p className="line-clamp-2 whitespace-pre-line text-xs leading-snug text-slate-700 dark:text-slate-300">
+                            {excerpt}
+                          </p>
+                        ) : (
+                          <p className="text-xs text-slate-400 dark:text-slate-500">
+                            Sin letra extraída
+                          </p>
+                        )}
+                      </div>
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+
+            <div className="shrink-0 space-y-3 border-t border-slate-200 bg-white px-6 py-4 dark:border-slate-800 dark:bg-slate-900">
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <div className="flex flex-wrap items-center gap-3">
+                  <div className="inline-flex rounded-xl border border-slate-200 bg-slate-100 p-1 dark:border-slate-800 dark:bg-slate-950">
+                    <button
+                      type="button"
+                      disabled={!selectedHymn.audio.sung}
+                      onClick={() => handleSwitchTrackMode("sung")}
+                      className={`rounded-lg px-3 py-1.5 text-xs font-semibold transition-colors disabled:opacity-40 ${
+                        trackMode === "sung"
+                          ? "bg-primary-600 text-white shadow-xs dark:bg-primary-500"
+                          : "text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-slate-100"
+                      }`}
+                    >
+                      Cantado
+                    </button>
+                    <button
+                      type="button"
+                      disabled={!selectedHymn.audio.instrumental}
+                      onClick={() => handleSwitchTrackMode("instrumental")}
+                      className={`rounded-lg px-3 py-1.5 text-xs font-semibold transition-colors disabled:opacity-40 ${
+                        trackMode === "instrumental"
+                          ? "bg-primary-600 text-white shadow-xs dark:bg-primary-500"
+                          : "text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-slate-100"
+                      }`}
+                    >
+                      Instrumental
+                    </button>
+                  </div>
+
+                  {selectedHymn.audio.variants &&
+                    selectedHymn.audio.variants.length > 0 && (
+                      <div className="flex items-center gap-2">
+                        <label
+                          htmlFor="hymn-variant-select"
+                          className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400"
+                        >
+                          Variante
+                        </label>
+                        <select
+                          id="hymn-variant-select"
+                          value={selectedVariantIndex}
+                          onChange={(e) =>
+                            handleChangeVariant(Number(e.target.value))
+                          }
+                          className="rounded-xl border border-slate-300 bg-slate-50 px-3 py-1.5 text-xs font-semibold text-slate-900 shadow-xs transition-colors focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary-500/30 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100 dark:focus:border-primary-400 dark:focus:bg-slate-900"
+                        >
+                          <option value={-1}>Amenes (Principal)</option>
+                          {selectedHymn.audio.variants.map((variant, idx) => (
+                            <option key={variant.label} value={idx}>
+                              {variant.label}
+                            </option>
+                          ))}
+                        </select>
+                      </div>
+                    )}
+                </div>
+
+                <div className="flex items-center gap-3 text-xs font-semibold tabular-nums text-slate-600 dark:text-slate-300">
+                  <span>
+                    {formatTimeMs(currentMs)} / {formatTimeMs(totalDurationMs)}
+                  </span>
+                </div>
+              </div>
+
+              <div className="relative flex h-6 items-center">
+                {sliderMaxMs > 0 && (
+                  <div className="pointer-events-none absolute inset-x-2 top-1/2 -translate-y-1/2">
+                    {selectedHymn.slides.map((slide) => {
+                      if (slide.startMs === null || slide.startMs <= 0) {
+                        return null;
+                      }
+                      const pct = Math.min(
+                        100,
+                        Math.max(0, (slide.startMs / sliderMaxMs) * 100)
+                      );
+                      return (
+                        <span
+                          key={slide.index}
+                          style={{ left: `${pct}%` }}
+                          className="absolute top-1/2 h-3 w-0.5 -translate-x-1/2 -translate-y-1/2 rounded-full bg-primary-400/70 dark:bg-primary-300/60"
+                        />
+                      );
+                    })}
+                  </div>
+                )}
+                <input
+                  type="range"
+                  aria-label="Progreso del himno"
+                  min={0}
+                  max={sliderMaxMs > 0 ? sliderMaxMs : 100}
+                  step={50}
+                  disabled={!audioUrl || sliderMaxMs <= 0}
+                  value={sliderMaxMs > 0 ? clampedSliderMs : 0}
+                  onChange={(e) => handleScrub(Number(e.target.value))}
+                  className="relative z-10 w-full cursor-pointer accent-primary-600 disabled:cursor-not-allowed disabled:opacity-40"
+                />
+              </div>
+
+              {audioFolders && activeAudioSelection && !isActiveFolderValid && (
+                <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-amber-200 bg-amber-50 px-3.5 py-2 text-xs text-amber-800 dark:border-amber-900/70 dark:bg-amber-950/50 dark:text-amber-300">
+                  <span>
+                    {isActiveFolderConfigured
+                      ? `La carpeta de audios ${effectiveTrackMode === "sung" ? "cantados" : "instrumentales"} no existe o fue movida.`
+                      : `Configura la carpeta de audios ${effectiveTrackMode === "sung" ? "cantados" : "instrumentales"} para reproducir la pista. Puedes seguir navegando y proyectando las letras.`}
+                  </span>
+                  {onOpenHymnalSettings && (
+                    <button
+                      type="button"
+                      onClick={onOpenHymnalSettings}
+                      className="font-semibold underline hover:no-underline"
+                    >
+                      Configurar audios
+                    </button>
+                  )}
+                </div>
+              )}
+
+              {audioError && (
+                <p className="text-xs font-medium text-rose-600 dark:text-rose-400">
+                  {audioError}
+                </p>
+              )}
+
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <div className="flex items-center gap-2">
+                  <button
+                    type="button"
+                    disabled={activeSlideIndex <= 0}
+                    onClick={() => handleNavigateSlide(-1)}
+                    aria-label="Diapositiva anterior"
+                    className="inline-flex items-center gap-1 rounded-xl border border-slate-300 bg-slate-50 px-3 py-2 text-xs font-semibold text-slate-700 transition-colors hover:bg-slate-100 disabled:opacity-40 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200 dark:hover:bg-slate-800"
+                  >
+                    <ChevronLeft className="h-4 w-4" />
+                    Anterior
+                  </button>
+
+                  <button
+                    type="button"
+                    disabled={!audioUrl}
+                    onClick={handleTogglePlayPause}
+                    className="inline-flex min-w-[7.5rem] items-center justify-center gap-2 rounded-xl bg-primary-600 px-4 py-2 text-xs font-semibold text-white shadow-xs transition-colors hover:bg-primary-700 disabled:opacity-40 dark:bg-primary-500 dark:hover:bg-primary-400"
+                  >
+                    {isPlaying ? (
+                      <>
+                        <Pause className="h-4 w-4" />
+                        Pausar
+                      </>
+                    ) : (
+                      <>
+                        <Play className="h-4 w-4" />
+                        Reproducir
+                      </>
+                    )}
+                  </button>
+
+                  <button
+                    type="button"
+                    disabled={!audioUrl}
+                    onClick={handleStopAudio}
+                    aria-label="Detener reproducción"
+                    className="inline-flex items-center gap-1.5 rounded-xl border border-slate-300 bg-slate-50 px-3 py-2 text-xs font-semibold text-slate-700 transition-colors hover:bg-slate-100 disabled:opacity-40 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200 dark:hover:bg-slate-800"
+                  >
+                    <Square className="h-3.5 w-3.5" />
+                    Detener
+                  </button>
+
+                  <button
+                    type="button"
+                    disabled={activeSlideIndex >= selectedHymn.slides.length - 1}
+                    onClick={() => handleNavigateSlide(1)}
+                    aria-label="Diapositiva siguiente"
+                    className="inline-flex items-center gap-1 rounded-xl border border-slate-300 bg-slate-50 px-3 py-2 text-xs font-semibold text-slate-700 transition-colors hover:bg-slate-100 disabled:opacity-40 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200 dark:hover:bg-slate-800"
+                  >
+                    Siguiente
+                    <ChevronRight className="h-4 w-4" />
+                  </button>
+                </div>
+
+                <div className="flex items-center gap-2">
+                  <button
+                    type="button"
+                    onClick={() => setIsMuted((prev) => !prev)}
+                    aria-label={isMuted ? "Activar sonido" : "Silenciar"}
+                    className="rounded-xl border border-slate-200 bg-slate-50 p-2 text-slate-600 transition-colors hover:bg-slate-100 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-300 dark:hover:bg-slate-800"
+                  >
+                    {isMuted || volume === 0 ? (
+                      <VolumeX className="h-4 w-4" />
+                    ) : (
+                      <Volume2 className="h-4 w-4" />
+                    )}
+                  </button>
+                  <input
+                    type="range"
+                    aria-label="Volumen"
+                    min={0}
+                    max={1}
+                    step={0.05}
+                    value={isMuted ? 0 : volume}
+                    onChange={(e) => {
+                      const nextVol = Number(e.target.value);
+                      setVolume(nextVol);
+                      if (nextVol > 0 && isMuted) {
+                        setIsMuted(false);
+                      }
+                    }}
+                    className="w-24 cursor-pointer accent-primary-600"
+                  />
+                </div>
+              </div>
+            </div>
+          </main>
+        )}
+      </div>
+
+      {favoriteModalHymn && (
+        <FavoriteModal
+          hymn={favoriteModalHymn}
+          existingFavorite={
+            favoritesByNumber.get(favoriteModalHymn.number) ?? null
+          }
+          defaultTrackMode={trackMode}
+          defaultVariantIndex={selectedVariantIndex}
+          onSave={(mode, variantIdx) =>
+            handleSaveFavorite(favoriteModalHymn, mode, variantIdx)
+          }
+          onRemove={() => handleRemoveFavorite(favoriteModalHymn.number)}
+          onClose={() => setFavoriteModalHymn(null)}
+        />
+      )}
+
+      {playlistModalHymn && (
+        <AddToPlaylistModal
+          hymn={playlistModalHymn}
+          playlists={playlists}
+          defaultPlaylistId={openedPlaylistId}
+          defaultTrackMode={trackMode}
+          defaultVariantIndex={selectedVariantIndex}
+          onAdd={(playlistId, mode, variantIdx) =>
+            handleAddHymnToPlaylist(
+              playlistId,
+              playlistModalHymn,
+              mode,
+              variantIdx
+            )
+          }
+          onCreatePlaylistAndAdd={(name, mode, variantIdx) =>
+            handleCreatePlaylistAndAddHymn(
+              name,
+              playlistModalHymn,
+              mode,
+              variantIdx
+            )
+          }
+          onClose={() => setPlaylistModalHymn(null)}
+        />
+      )}
     </div>
   );
 }

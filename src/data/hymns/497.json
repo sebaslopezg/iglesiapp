@@ -1,0 +1,159 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 497,
+  "paddedNumber": "497",
+  "title": "Manos",
+  "bibleReference": "Mateo 20:27, 28",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "497 - Manos.mp3",
+      "durationMs": 147774
+    },
+    "instrumental": {
+      "file": "497 - Manos.mp3",
+      "durationMs": 148611
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Manos"
+      ],
+      "text": "Manos",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 21000,
+      "durationMs": 21000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Estas manos Dios me dio",
+        "para que puedan servir",
+        "al que a mi lado está",
+        "y no puede sonreír."
+      ],
+      "text": "Estas manos Dios me dio\npara que puedan servir\nal que a mi lado está\ny no puede sonreír.",
+      "rawTimestamp": "00:21:00",
+      "startMs": 21000,
+      "endMs": 37000,
+      "durationMs": 16000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Con mis manos quiero dar",
+        "paz, amor, felicidad;",
+        "imitando a Jesús."
+      ],
+      "text": "Con mis manos quiero dar\npaz, amor, felicidad;\nimitando a Jesús.",
+      "rawTimestamp": "00:37:00",
+      "startMs": 37000,
+      "endMs": 50000,
+      "durationMs": 13000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Manos ocupadas",
+        "en la causa del amor.",
+        "Manos consagradas",
+        "al servicio del Señor."
+      ],
+      "text": "Manos ocupadas\nen la causa del amor.\nManos consagradas\nal servicio del Señor.",
+      "rawTimestamp": "00:50:00",
+      "startMs": 50000,
+      "endMs": 64000,
+      "durationMs": 14000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Manos preocupadas",
+        "por asirse de Jesús.",
+        "Manos que no temen",
+        "el encuentro con la luz."
+      ],
+      "text": "Manos preocupadas\npor asirse de Jesús.\nManos que no temen\nel encuentro con la luz.",
+      "rawTimestamp": "01:04:00",
+      "startMs": 64000,
+      "endMs": 80000,
+      "durationMs": 16000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Estas manos se unirán",
+        "a las de mi Salvador,",
+        "demostrando así el poder",
+        "que mi vida transformó."
+      ],
+      "text": "Estas manos se unirán\na las de mi Salvador,\ndemostrando así el poder\nque mi vida transformó.",
+      "rawTimestamp": "01:20:00",
+      "startMs": 80000,
+      "endMs": 96000,
+      "durationMs": 16000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Tú también puedes andar",
+        "de la mano de aquel",
+        "que porti su vida dio."
+      ],
+      "text": "Tú también puedes andar\nde la mano de aquel\nque porti su vida dio.",
+      "rawTimestamp": "01:36:00",
+      "startMs": 96000,
+      "endMs": 109000,
+      "durationMs": 13000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Manos ocupadas",
+        "en la causa del amor.",
+        "Manos consagradas",
+        "al servicio del Señor."
+      ],
+      "text": "Manos ocupadas\nen la causa del amor.\nManos consagradas\nal servicio del Señor.",
+      "rawTimestamp": "01:49:00",
+      "startMs": 109000,
+      "endMs": 124000,
+      "durationMs": 15000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Manos preocupadas",
+        "por asirse de Jesús.",
+        "Manos que no temen",
+        "el encuentro con la luz."
+      ],
+      "text": "Manos preocupadas\npor asirse de Jesús.\nManos que no temen\nel encuentro con la luz.",
+      "rawTimestamp": "02:04:00",
+      "startMs": 124000,
+      "endMs": 147774,
+      "durationMs": 23774
+    }
+  ]
+}

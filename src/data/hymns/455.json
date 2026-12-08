@@ -1,0 +1,125 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 455,
+  "paddedNumber": "455",
+  "title": "Mi mano ten",
+  "bibleReference": "Isaías 41:13",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "455 - Mi mano ten.mp3",
+      "durationMs": 130664
+    },
+    "instrumental": {
+      "file": "455 - Mi mano ten.mp3",
+      "durationMs": 130351
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Mi mano ten"
+      ],
+      "text": "Mi mano ten",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 17000,
+      "durationMs": 17000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Mi mano ten, Señor; me siento",
+        "débil:",
+        "sin ti no puedo riesgos",
+        "afrontar;"
+      ],
+      "text": "Mi mano ten, Señor; me siento\ndébil:\nsin ti no puedo riesgos\nafrontar;",
+      "rawTimestamp": "00:17:00",
+      "startMs": 17000,
+      "endMs": 35000,
+      "durationMs": 18000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "tenla Señor; mi vida el gozo llene",
+        "de verme libre así de todo azar."
+      ],
+      "text": "tenla Señor; mi vida el gozo llene\nde verme libre así de todo azar.",
+      "rawTimestamp": "00:35:00",
+      "startMs": 35000,
+      "endMs": 53000,
+      "durationMs": 18000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Mi mano ten; permite que me",
+        "animen",
+        "mi regocijo, mi esperanza",
+        "en ti;"
+      ],
+      "text": "Mi mano ten; permite que me\nanimen\nmi regocijo, mi esperanza\nen ti;",
+      "rawTimestamp": "00:53:00",
+      "startMs": 53000,
+      "endMs": 70000,
+      "durationMs": 17000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "tenla Señor, y compasivo impide",
+        "que caiga en mal cual una vez caí."
+      ],
+      "text": "tenla Señor, y compasivo impide\nque caiga en mal cual una vez caí.",
+      "rawTimestamp": "01:10:00",
+      "startMs": 70000,
+      "endMs": 88000,
+      "durationMs": 18000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Mi mano ten; mi senda es",
+        "tenebrosa",
+        "si no la alumbra tu",
+        "radiante faz;"
+      ],
+      "text": "Mi mano ten; mi senda es\ntenebrosa\nsi no la alumbra tu\nradiante faz;",
+      "rawTimestamp": "01:28:00",
+      "startMs": 88000,
+      "endMs": 106000,
+      "durationMs": 18000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "por fe si alcanzo a percibir tu",
+        "gloria,",
+        "i cuán grande gozo!, icuán",
+        "profunda paz!"
+      ],
+      "text": "por fe si alcanzo a percibir tu\ngloria,\ni cuán grande gozo!, icuán\nprofunda paz!",
+      "rawTimestamp": "01:46:00",
+      "startMs": 106000,
+      "endMs": 130664,
+      "durationMs": 24664
+    }
+  ]
+}

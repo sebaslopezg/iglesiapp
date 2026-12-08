@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 422,
+  "paddedNumber": "422",
+  "title": "Nada puede ya faltarme",
+  "bibleReference": "Salmo 23:1-6",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "422 - Nada puede ya faltarme.mp3",
+      "durationMs": 175255
+    },
+    "instrumental": {
+      "file": "422 - Nada puede ya faltarme.mp3",
+      "durationMs": 175464
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Nada puede ya faltarme"
+      ],
+      "text": "Nada puede ya faltarme",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Nada puede ya faltarme,",
+        "porque Dios mis pasos guía",
+        "a la tierra saludable,",
+        "en divinos frutos rica."
+      ],
+      "text": "Nada puede ya faltarme,\nporque Dios mis pasos guía\na la tierra saludable,\nen divinos frutos rica.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 30000,
+      "durationMs": 20000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Dulce néctar de reposo",
+        "son sus aguas cristalinas;",
+        "ellas dan salud al alma",
+        "y la llenan de delicias."
+      ],
+      "text": "Dulce néctar de reposo\nson sus aguas cristalinas;\nellas dan salud al alma\ny la llenan de delicias.",
+      "rawTimestamp": "00:30:00",
+      "startMs": 30000,
+      "endMs": 51000,
+      "durationMs": 21000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Por la senda me conduce",
+        "confortando el alma mía,",
+        "por amor a su gran nombre,",
+        "fuente viva de justicia."
+      ],
+      "text": "Por la senda me conduce\nconfortando el alma mía,\npor amor a su gran nombre,\nfuente viva de justicia.",
+      "rawTimestamp": "00:51:00",
+      "startMs": 51000,
+      "endMs": 70000,
+      "durationMs": 19000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Cuando el tenebroso valle",
+        "cruce de la muerte fría,",
+        "no tendré temor alguno",
+        "siendo Dios el que me guía."
+      ],
+      "text": "Cuando el tenebroso valle\ncruce de la muerte fría,\nno tendré temor alguno\nsiendo Dios el que me guía.",
+      "rawTimestamp": "01:10:00",
+      "startMs": 70000,
+      "endMs": 90000,
+      "durationMs": 20000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Con su vara y su cayado",
+        "me dará consuelo y vida,",
+        "y ante los que me persiguen",
+        "mesa me pondrá, surtida."
+      ],
+      "text": "Con su vara y su cayado\nme dará consuelo y vida,\ny ante los que me persiguen\nmesa me pondrá, surtida.",
+      "rawTimestamp": "01:30:00",
+      "startMs": 90000,
+      "endMs": 110000,
+      "durationMs": 20000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Con el bálsamo divino",
+        "da alivio a toda herida,",
+        "y rebosa ya la copa",
+        "que me colma de alegría."
+      ],
+      "text": "Con el bálsamo divino\nda alivio a toda herida,\ny rebosa ya la copa\nque me colma de alegría.",
+      "rawTimestamp": "01:50:00",
+      "startMs": 110000,
+      "endMs": 130000,
+      "durationMs": 20000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "La misericordia santa",
+        "seguirá la senda mía,",
+        "y de Dios en las mansiones",
+        "moraré por largos días."
+      ],
+      "text": "La misericordia santa\nseguirá la senda mía,\ny de Dios en las mansiones\nmoraré por largos días.",
+      "rawTimestamp": "02:10:00",
+      "startMs": 130000,
+      "endMs": 150000,
+      "durationMs": 20000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Nada puede ya faltarme",
+        "porque Dios mis pasos guía;",
+        "él es mi Pastor amante,",
+        "con ternura, fiel me cuida."
+      ],
+      "text": "Nada puede ya faltarme\nporque Dios mis pasos guía;\nél es mi Pastor amante,\ncon ternura, fiel me cuida.",
+      "rawTimestamp": "02:30:00",
+      "startMs": 150000,
+      "endMs": 175255,
+      "durationMs": 25255
+    }
+  ]
+}

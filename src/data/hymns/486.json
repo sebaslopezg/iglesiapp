@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 486,
+  "paddedNumber": "486",
+  "title": "En los pasos de Jesús",
+  "bibleReference": "1 Pedro 2:21",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "486 - En los pasos de Jesus.mp3",
+      "durationMs": 97123
+    },
+    "instrumental": {
+      "file": "486 - En los pasos de Jesus.mp3",
+      "durationMs": 97384
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "En los pasos de Jesús"
+      ],
+      "text": "En los pasos de Jesús",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Sigo por el camino angosto al vivir",
+        "aquí,",
+        "donde cada paso en falso puede",
+        "ser mi fin."
+      ],
+      "text": "Sigo por el camino angosto al vivir\naquí,\ndonde cada paso en falso puede\nser mi fin.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 28000,
+      "durationMs": 20000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Pero sigo al frente, siempre pongo",
+        "yo mis pies",
+        "sobre las pisadas que Jesús dejó",
+        "pormí."
+      ],
+      "text": "Pero sigo al frente, siempre pongo\nyo mis pies\nsobre las pisadas que Jesús dejó\npormí.",
+      "rawTimestamp": "00:28:00",
+      "startMs": 28000,
+      "endMs": 48000,
+      "durationMs": 20000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Sigo hacia donde esta senda me",
+        "guiará;",
+        "sé que me llevará hasta el hogar de",
+        "mi Jesús."
+      ],
+      "text": "Sigo hacia donde esta senda me\nguiará;\nsé que me llevará hasta el hogar de\nmi Jesús.",
+      "rawTimestamp": "00:48:00",
+      "startMs": 48000,
+      "endMs": 68000,
+      "durationMs": 20000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Y si detrás de mí viniera alguien",
+        "como yo,",
+        "vería solo una huella, pues sigo a",
+        "mi Jesús."
+      ],
+      "text": "Y si detrás de mí viniera alguien\ncomo yo,\nvería solo una huella, pues sigo a\nmi Jesús.",
+      "rawTimestamp": "01:08:00",
+      "startMs": 68000,
+      "endMs": 97123,
+      "durationMs": 29123
+    }
+  ]
+}

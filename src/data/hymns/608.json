@@ -1,0 +1,165 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 608,
+  "paddedNumber": "608",
+  "title": "Corazones siempre alegres",
+  "bibleReference": "Salmo 32:11",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "608 - Corazones siempre alegres.mp3",
+      "durationMs": 169848
+    },
+    "instrumental": {
+      "file": "608 - Corazones siempre alegres.mp3",
+      "durationMs": 169587
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Corazones siempre alegres"
+      ],
+      "text": "Corazones siempre alegres",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 17000,
+      "durationMs": 17000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Corazones siempre alegres,",
+        "rebosando gratitud,",
+        "somos los que a Dios amamos,",
+        "redimida juventud."
+      ],
+      "text": "Corazones siempre alegres,\nrebosando gratitud,\nsomos los que a Dios amamos,\nredimida juventud.",
+      "rawTimestamp": "00:17:00",
+      "startMs": 17000,
+      "endMs": 35000,
+      "durationMs": 18000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Siempre alegres vamos",
+        "todos,",
+        "llenos de felici dad;",
+        "hermosísimo es el camino,",
+        "hacia la eternidad."
+      ],
+      "text": "Siempre alegres vamos\ntodos,\nllenos de felici dad;\nhermosísimo es el camino,\nhacia la eternidad.",
+      "rawTimestamp": "00:35:00",
+      "startMs": 35000,
+      "endMs": 55000,
+      "durationMs": 20000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Dios nos guía de la mano;",
+        "nos ampara su poder;",
+        "es su brazo poderoso",
+        "y nos quiere defender."
+      ],
+      "text": "Dios nos guía de la mano;\nnos ampara su poder;\nes su brazo poderoso\ny nos quiere defender.",
+      "rawTimestamp": "00:55:00",
+      "startMs": 55000,
+      "endMs": 73000,
+      "durationMs": 18000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Siempre alegres vamos",
+        "todos,",
+        "llenos de felici dad;",
+        "hermosísimo es el camino,",
+        "hacia la eternidad."
+      ],
+      "text": "Siempre alegres vamos\ntodos,\nllenos de felici dad;\nhermosísimo es el camino,\nhacia la eternidad.",
+      "rawTimestamp": "01:13:00",
+      "startMs": 73000,
+      "endMs": 91000,
+      "durationMs": 18000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Si en la lucha desmayamos",
+        "o nos sitia la maldad,",
+        "con su gracia nos anima,",
+        "nos levanta su bondad."
+      ],
+      "text": "Si en la lucha desmayamos\no nos sitia la maldad,\ncon su gracia nos anima,\nnos levanta su bondad.",
+      "rawTimestamp": "01:31:00",
+      "startMs": 91000,
+      "endMs": 108000,
+      "durationMs": 17000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Siempre alegres vamos",
+        "todos,",
+        "llenos de felici dad;",
+        "hermosísimo es el camino,",
+        "hacia la eternidad."
+      ],
+      "text": "Siempre alegres vamos\ntodos,\nllenos de felici dad;\nhermosísimo es el camino,\nhacia la eternidad.",
+      "rawTimestamp": "01:48:00",
+      "startMs": 108000,
+      "endMs": 128000,
+      "durationMs": 20000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Con sus fuerzas llevaremos",
+        "muy gozosos nuestra cruz;",
+        "victoriosos cantaremos",
+        "en la gloria de su luz."
+      ],
+      "text": "Con sus fuerzas llevaremos\nmuy gozosos nuestra cruz;\nvictoriosos cantaremos\nen la gloria de su luz.",
+      "rawTimestamp": "02:08:00",
+      "startMs": 128000,
+      "endMs": 145000,
+      "durationMs": 17000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Siempre alegres vamos",
+        "todos,",
+        "llenos de felici dad;",
+        "hermosísimo es el camino,",
+        "hacia la eternidad."
+      ],
+      "text": "Siempre alegres vamos\ntodos,\nllenos de felici dad;\nhermosísimo es el camino,\nhacia la eternidad.",
+      "rawTimestamp": "02:25:00",
+      "startMs": 145000,
+      "endMs": 169848,
+      "durationMs": 24848
+    }
+  ]
+}

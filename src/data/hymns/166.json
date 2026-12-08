@@ -1,0 +1,152 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 166,
+  "paddedNumber": "166",
+  "title": "Siervos de Dios, la trompeta tocad",
+  "bibleReference": "Joel 2:1",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "166 - Siervos de Dios, la trompeta tocad.mp3",
+      "durationMs": 121495
+    },
+    "instrumental": {
+      "file": "166 - Siervos de Dios, la trompeta tocad.mp3",
+      "durationMs": 121443
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Siervos de Dios, la trompeta tocad"
+      ],
+      "text": "Siervos de Dios, la trompeta tocad",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Siervos de Dios, la trompeta",
+        "tocad:",
+        "iCristo muy pronto vendrá!"
+      ],
+      "text": "Siervos de Dios, la trompeta\ntocad:\niCristo muy pronto vendrá!",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 20000,
+      "durationMs": 11000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "A todo el mundo las nuevas",
+        "llevad:",
+        "iCristo muy pronto vendrá!"
+      ],
+      "text": "A todo el mundo las nuevas\nllevad:\niCristo muy pronto vendrá!",
+      "rawTimestamp": "00:20:00",
+      "startMs": 20000,
+      "endMs": 33000,
+      "durationMs": 13000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iPronto vendrá! iPronto vendrá!",
+        "iCristo muy pronto vendrá!"
+      ],
+      "text": "iPronto vendrá! iPronto vendrá!\niCristo muy pronto vendrá!",
+      "rawTimestamp": "00:33:00",
+      "startMs": 33000,
+      "endMs": 45000,
+      "durationMs": 12000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 12",
+      "lines": [
+        "Fieles de Cristo, doquier",
+        "anunciad:",
+        "iCristo muy pronto vendrá!"
+      ],
+      "text": "Fieles de Cristo, doquier\nanunciad:\niCristo muy pronto vendrá!",
+      "rawTimestamp": "00:45:00",
+      "startMs": 45000,
+      "endMs": 56000,
+      "durationMs": 11000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "Siempre alegres, contentos,",
+        "cantad:",
+        "iCristo muy pronto vendrá!"
+      ],
+      "text": "Siempre alegres, contentos,\ncantad:\niCristo muy pronto vendrá!",
+      "rawTimestamp": "00:56:00",
+      "startMs": 56000,
+      "endMs": 69000,
+      "durationMs": 13000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iPronto vendrá! iPronto vendrá!",
+        "iCristo muy pronto vendrá!"
+      ],
+      "text": "iPronto vendrá! iPronto vendrá!\niCristo muy pronto vendrá!",
+      "rawTimestamp": "01:09:00",
+      "startMs": 69000,
+      "endMs": 81000,
+      "durationMs": 12000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "Montes y valles, canción entonad:",
+        "iCristo muy pronto vendrá!",
+        "Ondas del mar vuestras voces",
+        "alzad:",
+        "iCristo muy pronto vendrá!"
+      ],
+      "text": "Montes y valles, canción entonad:\niCristo muy pronto vendrá!\nOndas del mar vuestras voces\nalzad:\niCristo muy pronto vendrá!",
+      "rawTimestamp": "01:21:00",
+      "startMs": 81000,
+      "endMs": 105000,
+      "durationMs": 24000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iPronto vendrá! iPronto vendrá!",
+        "iCristo muy pronto vendrá!"
+      ],
+      "text": "iPronto vendrá! iPronto vendrá!\niCristo muy pronto vendrá!",
+      "rawTimestamp": "01:45:00",
+      "startMs": 105000,
+      "endMs": 121495,
+      "durationMs": 16495
+    }
+  ]
+}

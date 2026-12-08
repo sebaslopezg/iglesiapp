@@ -1,0 +1,162 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 363,
+  "paddedNumber": "363",
+  "title": "Hay un canto nuevo en mi ser",
+  "bibleReference": "Filipenses 2:9",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "363 - Hay un canto nuevo en mi ser.mp3",
+      "durationMs": 175516
+    },
+    "instrumental": {
+      "file": "363 - Hay un canto nuevo en mi ser.mp3",
+      "durationMs": 175151
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Hay un canto nuevo en mi ser"
+      ],
+      "text": "Hay un canto nuevo en mi ser",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Hay un canto nuevo en mi ser,",
+        "es la voz de mi Jesús;",
+        "que me infunde dulce paz y",
+        "amor,",
+        ": alandaryo en su luz."
+      ],
+      "text": "Hay un canto nuevo en mi ser,\nes la voz de mi Jesús;\nque me infunde dulce paz y\namor,\n: alandaryo en su luz.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 29000,
+      "durationMs": 21000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Cristo, Cristo, Cristo,",
+        "nombre sin igual;",
+        "llene siempre mi alma",
+        "esa nota celestial."
+      ],
+      "text": "Cristo, Cristo, Cristo,\nnombre sin igual;\nllene siempre mi alma\nesa nota celestial.",
+      "rawTimestamp": "00:29:00",
+      "startMs": 29000,
+      "endMs": 49000,
+      "durationMs": 20000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Él me da su gracia celestial,",
+        "al cumplir su voluntad;",
+        "de su trono fluyen cual raudal,",
+        "las riquezas de bondad."
+      ],
+      "text": "Él me da su gracia celestial,\nal cumplir su voluntad;\nde su trono fluyen cual raudal,\nlas riquezas de bondad.",
+      "rawTimestamp": "00:49:00",
+      "startMs": 49000,
+      "endMs": 70000,
+      "durationMs": 21000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Cristo, Cristo, Cristo,",
+        "nombre sin igual;",
+        "llene siempre mi alma",
+        "esa nota celestial."
+      ],
+      "text": "Cristo, Cristo, Cristo,\nnombre sin igual;\nllene siempre mi alma\nesa nota celestial.",
+      "rawTimestamp": "01:10:00",
+      "startMs": 70000,
+      "endMs": 90000,
+      "durationMs": 20000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Muchas pruebas debo soportar",
+        "pero Cristo me guiará;",
+        "y a mí por fe me toca andar,",
+        "su amor me sostendrá."
+      ],
+      "text": "Muchas pruebas debo soportar\npero Cristo me guiará;\ny a mí por fe me toca andar,\nsu amor me sostendrá.",
+      "rawTimestamp": "01:30:00",
+      "startMs": 90000,
+      "endMs": 110000,
+      "durationMs": 20000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Cristo, Cristo, Cristo,",
+        "nombre sin igual;",
+        "llene siempre mi alma",
+        "esa nota celestial."
+      ],
+      "text": "Cristo, Cristo, Cristo,\nnombre sin igual;\nllene siempre mi alma\nesa nota celestial.",
+      "rawTimestamp": "01:50:00",
+      "startMs": 110000,
+      "endMs": 130000,
+      "durationMs": 20000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Cristo en las nubes volverá,",
+        "a llevarme al hogar;",
+        "para siempre mi alma gozará,",
+        "porque en Cristo supe fiar."
+      ],
+      "text": "Cristo en las nubes volverá,\na llevarme al hogar;\npara siempre mi alma gozará,\nporque en Cristo supe fiar.",
+      "rawTimestamp": "02:10:00",
+      "startMs": 130000,
+      "endMs": 151000,
+      "durationMs": 21000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Cristo, Cristo, Cristo,",
+        "nombre sin igual;",
+        "llene siempre mi alma",
+        "esa nota celestial."
+      ],
+      "text": "Cristo, Cristo, Cristo,\nnombre sin igual;\nllene siempre mi alma\nesa nota celestial.",
+      "rawTimestamp": "02:31:00",
+      "startMs": 151000,
+      "endMs": 175516,
+      "durationMs": 24516
+    }
+  ]
+}

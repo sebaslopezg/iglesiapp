@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 46,
+  "paddedNumber": "046",
+  "title": "Hoy amanece",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "046 - Hoy amanece.mp3",
+      "durationMs": 125022
+    },
+    "instrumental": {
+      "file": "046 - Hoy amanece.mp3",
+      "durationMs": 124970
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Hoy amanece"
+      ],
+      "text": "Hoy amanece",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 15000,
+      "durationMs": 15000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Hoy amanece como al",
+        "principio",
+        "del primigenio, glorioso, Edén."
+      ],
+      "text": "Hoy amanece como al\nprincipio\ndel primigenio, glorioso, Edén.",
+      "rawTimestamp": "00:15:00",
+      "startMs": 15000,
+      "endMs": 33000,
+      "durationMs": 18000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Aves canoras alzan sus trinos",
+        "al que es la Fuente de todo",
+        "bien."
+      ],
+      "text": "Aves canoras alzan sus trinos\nal que es la Fuente de todo\nbien.",
+      "rawTimestamp": "00:33:00",
+      "startMs": 33000,
+      "endMs": 49000,
+      "durationMs": 16000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Tiembla el rocío sobre la fronda,",
+        "como antaño en la creación.",
+        "Canto alabanzas al que otorga",
+        "con su Palabra la bendición."
+      ],
+      "text": "Tiembla el rocío sobre la fronda,\ncomo antaño en la creación.\nCanto alabanzas al que otorga\ncon su Palabra la bendición.",
+      "rawTimestamp": "00:49:00",
+      "startMs": 49000,
+      "endMs": 85000,
+      "durationMs": 36000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Esta mañana es mi delicia,",
+        "es luz de gloria de mi Hacedor;",
+        "a quien alabo porque me brinda",
+        "un nuevo día y su tierno amor."
+      ],
+      "text": "Esta mañana es mi delicia,\nes luz de gloria de mi Hacedor;\na quien alabo porque me brinda\nun nuevo día y su tierno amor.",
+      "rawTimestamp": "01:25:00",
+      "startMs": 85000,
+      "endMs": 125022,
+      "durationMs": 40022
+    }
+  ]
+}

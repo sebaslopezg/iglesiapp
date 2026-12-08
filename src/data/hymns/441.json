@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 441,
+  "paddedNumber": "441",
+  "title": "Jesús, te necesito",
+  "bibleReference": "Juan 6:68",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "441 - Jesus, te necesito.mp3",
+      "durationMs": 208823
+    },
+    "instrumental": {
+      "file": "441 - Jesus, te necesito.mp3",
+      "durationMs": 208300
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Jesús, te necesito"
+      ],
+      "text": "Jesús, te necesito",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 47000,
+      "durationMs": 47000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Jesús, te necesito,",
+        "pues soy tan pobre yvil;",
+        "recorro, peregrino,",
+        "un mundo muy hosti l."
+      ],
+      "text": "Jesús, te necesito,\npues soy tan pobre yvil;\nrecorro, peregrino,\nun mundo muy hosti l.",
+      "rawTimestamp": "00:47:00",
+      "startMs": 47000,
+      "endMs": 71000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Tu amor será mi apoyo;",
+        "me anima ver tu faz;",
+        "en medio del peligro",
+        "descanso en tu paz."
+      ],
+      "text": "Tu amor será mi apoyo;\nme anima ver tu faz;\nen medio del peligro\ndescanso en tu paz.",
+      "rawTimestamp": "01:11:00",
+      "startMs": 71000,
+      "endMs": 95000,
+      "durationMs": 24000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Jesús, te necesito,",
+        "anhelo ati servir;",
+        "amargas aflicciones",
+        "tú puedes compartir."
+      ],
+      "text": "Jesús, te necesito,\nanhelo ati servir;\namargas aflicciones\ntú puedes compartir.",
+      "rawTimestamp": "01:35:00",
+      "startMs": 95000,
+      "endMs": 118000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Tu Espíritu me ayuda",
+        "en cada tentación,",
+        "me da en cada prueba",
+        "consuelo y salvación."
+      ],
+      "text": "Tu Espíritu me ayuda\nen cada tentación,\nme da en cada prueba\nconsuelo y salvación.",
+      "rawTimestamp": "01:58:00",
+      "startMs": 118000,
+      "endMs": 141000,
+      "durationMs": 23000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Jesús, te necesito;",
+        "muy pronto te veré,",
+        "y en calles celestiales",
+        "contigo andaré."
+      ],
+      "text": "Jesús, te necesito;\nmuy pronto te veré,\ny en calles celestiales\ncontigo andaré.",
+      "rawTimestamp": "02:21:00",
+      "startMs": 141000,
+      "endMs": 164000,
+      "durationMs": 23000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Y con los redimidos",
+        "elevaré mi voz",
+        "cantándote loores,",
+        "mi Salvador, mi Dios."
+      ],
+      "text": "Y con los redimidos\nelevaré mi voz\ncantándote loores,\nmi Salvador, mi Dios.",
+      "rawTimestamp": "02:44:00",
+      "startMs": 164000,
+      "endMs": 208823,
+      "durationMs": 44823
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 219,
+  "paddedNumber": "219",
+  "title": "Tan triste y tan lejos de Dios",
+  "bibleReference": "1 Juan 8:12",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "219 - Tan triste y tan lejos de Dios.mp3",
+      "durationMs": 279745
+    },
+    "instrumental": {
+      "file": "219 - Tan triste y tan lejos de Dios.mp3",
+      "durationMs": 279693
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Tan triste y tan lejos de Dios"
+      ],
+      "text": "Tan triste y tan lejos de Dios",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 15000,
+      "durationMs": 15000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Tan triste y tan lejos de Dios",
+        "me sentí",
+        "y sin el perdón de Jesús.",
+        "Mas cuando su voz amorosa oí",
+        "que dijo: \"Oh, ven a la luz\","
+      ],
+      "text": "Tan triste y tan lejos de Dios\nme sentí\ny sin el perdón de Jesús.\nMas cuando su voz amorosa oí\nque dijo: \"Oh, ven a la luz\",",
+      "rawTimestamp": "00:15:00",
+      "startMs": 15000,
+      "endMs": 47000,
+      "durationMs": 32000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Yo todo dejé para andar",
+        "en la luz,",
+        "no moro en tinieblas ya más;"
+      ],
+      "text": "Yo todo dejé para andar\nen la luz,\nno moro en tinieblas ya más;",
+      "rawTimestamp": "00:47:00",
+      "startMs": 47000,
+      "endMs": 63000,
+      "durationMs": 16000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "encuentro la paz en seguir",
+        "a Jesús",
+        "y vivo en la luz de su faz."
+      ],
+      "text": "encuentro la paz en seguir\na Jesús\ny vivo en la luz de su faz.",
+      "rawTimestamp": "01:03:00",
+      "startMs": 63000,
+      "endMs": 79000,
+      "durationMs": 16000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "iQué amigo tan dulce es el tierno",
+        "Jesús!",
+        "iTan lleno de paz y de amor!"
+      ],
+      "text": "iQué amigo tan dulce es el tierno\nJesús!\niTan lleno de paz y de amor!",
+      "rawTimestamp": "01:19:00",
+      "startMs": 79000,
+      "endMs": 96000,
+      "durationMs": 17000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "De todo este mundo es la",
+        "fúlgida luz",
+        "el nombre del buen Salvador."
+      ],
+      "text": "De todo este mundo es la\nfúlgida luz\nel nombre del buen Salvador.",
+      "rawTimestamp": "01:36:00",
+      "startMs": 96000,
+      "endMs": 111000,
+      "durationMs": 15000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Yo todo dejé para andar",
+        "en la luz,",
+        "no moro en tinieblas ya más;"
+      ],
+      "text": "Yo todo dejé para andar\nen la luz,\nno moro en tinieblas ya más;",
+      "rawTimestamp": "01:51:00",
+      "startMs": 111000,
+      "endMs": 128000,
+      "durationMs": 17000
+    },
+    {
+      "index": 8,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "encuentro la paz en seguir",
+        "a Jesús",
+        "y vivo en la luz de su faz."
+      ],
+      "text": "encuentro la paz en seguir\na Jesús\ny vivo en la luz de su faz.",
+      "rawTimestamp": "02:08:00",
+      "startMs": 128000,
+      "endMs": 144000,
+      "durationMs": 16000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "De mi alma el anhelo por",
+        "siempre será",
+        "más cerca vivir de la cruz,"
+      ],
+      "text": "De mi alma el anhelo por\nsiempre será\nmás cerca vivir de la cruz,",
+      "rawTimestamp": "02:24:00",
+      "startMs": 144000,
+      "endMs": 161000,
+      "durationMs": 17000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "do santo poder y pureza",
+        "me da",
+        "la sangre de Cristo Jesús."
+      ],
+      "text": "do santo poder y pureza\nme da\nla sangre de Cristo Jesús.",
+      "rawTimestamp": "02:41:00",
+      "startMs": 161000,
+      "endMs": 177000,
+      "durationMs": 16000
+    },
+    {
+      "index": 11,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Yo todo dejé para andar",
+        "en la luz,",
+        "no moro en tinieblas ya más;"
+      ],
+      "text": "Yo todo dejé para andar\nen la luz,\nno moro en tinieblas ya más;",
+      "rawTimestamp": "02:57:00",
+      "startMs": 177000,
+      "endMs": 193000,
+      "durationMs": 16000
+    },
+    {
+      "index": 12,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "encuentro la paz en seguir",
+        "a Jesús",
+        "y vivo en la luz de su faz."
+      ],
+      "text": "encuentro la paz en seguir\na Jesús\ny vivo en la luz de su faz.",
+      "rawTimestamp": "03:13:00",
+      "startMs": 193000,
+      "endMs": 209000,
+      "durationMs": 16000
+    },
+    {
+      "index": 13,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "iOh! ven a Jesús, infeliz pecador;",
+        "no vagues a ciegas ya más.",
+        "Sí, ven a Jesús, tu benigno Señor,",
+        "que en él salvación hallarás."
+      ],
+      "text": "iOh! ven a Jesús, infeliz pecador;\nno vagues a ciegas ya más.\nSí, ven a Jesús, tu benigno Señor,\nque en él salvación hallarás.",
+      "rawTimestamp": "03:29:00",
+      "startMs": 209000,
+      "endMs": 242000,
+      "durationMs": 33000
+    },
+    {
+      "index": 14,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Yo todo dejé para andar",
+        "en la luz,",
+        "no moro en tinieblas ya más;"
+      ],
+      "text": "Yo todo dejé para andar\nen la luz,\nno moro en tinieblas ya más;",
+      "rawTimestamp": "04:02:00",
+      "startMs": 242000,
+      "endMs": 258000,
+      "durationMs": 16000
+    },
+    {
+      "index": 15,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "encuentro la paz en seguir",
+        "a Jesús",
+        "y vivo en la luz de su faz."
+      ],
+      "text": "encuentro la paz en seguir\na Jesús\ny vivo en la luz de su faz.",
+      "rawTimestamp": "04:18:00",
+      "startMs": 258000,
+      "endMs": 279745,
+      "durationMs": 21745
+    }
+  ]
+}

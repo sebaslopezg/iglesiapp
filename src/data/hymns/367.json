@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 367,
+  "paddedNumber": "367",
+  "title": "Gracias, Dios",
+  "bibleReference": "2 Corintios 9:15",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "367 - Gracias, Dios.mp3",
+      "durationMs": 38948
+    },
+    "instrumental": {
+      "file": "367 - Gracias, Dios.mp3",
+      "durationMs": 39523
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Gracias, Dios"
+      ],
+      "text": "Gracias, Dios",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 5000,
+      "durationMs": 5000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Gracias, Dios, por la salvación;",
+        "gracias, Dios, portu gran perdón.",
+        "Gracias, Dios, por",
+        "la vida eterna, oh igloria a ti!"
+      ],
+      "text": "Gracias, Dios, por la salvación;\ngracias, Dios, portu gran perdón.\nGracias, Dios, por\nla vida eterna, oh igloria a ti!",
+      "rawTimestamp": "00:05:00",
+      "startMs": 5000,
+      "endMs": 38948,
+      "durationMs": 33948
+    }
+  ]
+}

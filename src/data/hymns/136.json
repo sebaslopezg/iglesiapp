@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 136,
+  "paddedNumber": "136",
+  "title": "¡Oh, cuánto amo a Cristo!",
+  "bibleReference": "1 Juan 419",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "136 - Oh, cuanto amo a Cristo.mp3",
+      "durationMs": 115017
+    },
+    "instrumental": {
+      "file": "136 - Oh, cuanto amo a Cristo.mp3",
+      "durationMs": 114965
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¡Oh, cuánto amo a Cristo!"
+      ],
+      "text": "¡Oh, cuánto amo a Cristo!",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 7000,
+      "durationMs": 7000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Su nombre hermoso yo anhelo oír",
+        "y siempre quiero alabar.",
+        "Es dulce son en mi corazón,",
+        "me llena de gozo y paz."
+      ],
+      "text": "Su nombre hermoso yo anhelo oír\ny siempre quiero alabar.\nEs dulce son en mi corazón,\nme llena de gozo y paz.",
+      "rawTimestamp": "00:07:00",
+      "startMs": 7000,
+      "endMs": 24000,
+      "durationMs": 17000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh, cuánto amo a Cristo!",
+        "iOh, cuánto amo a Cristo!",
+        "iOh, cuánto amo a Cristo!",
+        "i Primero Jesús me amó!"
+      ],
+      "text": "iOh, cuánto amo a Cristo!\niOh, cuánto amo a Cristo!\niOh, cuánto amo a Cristo!\ni Primero Jesús me amó!",
+      "rawTimestamp": "00:24:00",
+      "startMs": 24000,
+      "endMs": 42000,
+      "durationMs": 18000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 12",
+      "lines": [
+        "Me habla de su inmenso amor",
+        "y de su muerte en la cruz.",
+        "Su sangre Cristo vertió por mí,",
+        "por darme la salvación."
+      ],
+      "text": "Me habla de su inmenso amor\ny de su muerte en la cruz.\nSu sangre Cristo vertió por mí,\npor darme la salvación.",
+      "rawTimestamp": "00:42:00",
+      "startMs": 42000,
+      "endMs": 59000,
+      "durationMs": 17000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh, cuánto amo a Cristo!",
+        "iOh, cuánto amo a Cristo!",
+        "iOh, cuánto amo a Cristo!",
+        "i Primero Jesús me amó!"
+      ],
+      "text": "iOh, cuánto amo a Cristo!\niOh, cuánto amo a Cristo!\niOh, cuánto amo a Cristo!\ni Primero Jesús me amó!",
+      "rawTimestamp": "00:59:00",
+      "startMs": 59000,
+      "endMs": 76000,
+      "durationMs": 17000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "Su nombre me habla de gran",
+        "bondad.",
+        "Él siente mi aflicción.",
+        "Comprende penas, dolor, temor,",
+        "cual nadie jamás podrá."
+      ],
+      "text": "Su nombre me habla de gran\nbondad.\nÉl siente mi aflicción.\nComprende penas, dolor, temor,\ncual nadie jamás podrá.",
+      "rawTimestamp": "01:16:00",
+      "startMs": 76000,
+      "endMs": 93000,
+      "durationMs": 17000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh, cuánto amo a Cristo!",
+        "iOh, cuánto amo a Cristo!",
+        "iOh, cuánto amo a Cristo!",
+        "i Primero Jesús me amó!"
+      ],
+      "text": "iOh, cuánto amo a Cristo!\niOh, cuánto amo a Cristo!\niOh, cuánto amo a Cristo!\ni Primero Jesús me amó!",
+      "rawTimestamp": "01:33:00",
+      "startMs": 93000,
+      "endMs": 115017,
+      "durationMs": 22017
+    }
+  ]
+}

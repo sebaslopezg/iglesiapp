@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 443,
+  "paddedNumber": "443",
+  "title": "Hay un lugar do quiero estar, cerca de ti",
+  "bibleReference": "Salmo 73:28",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "443 - Hay un lugar do quiero estar, cerca de ti.mp3",
+      "durationMs": 173871
+    },
+    "instrumental": {
+      "file": "443 - Hay un lugar do quiero estar, cerca de ti.mp3",
+      "durationMs": 173767
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Hay un lugar do quiero estar, cerca de ti"
+      ],
+      "text": "Hay un lugar do quiero estar, cerca de ti",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 24000,
+      "durationMs": 24000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Hay un lugar do quiero estar,",
+        "cerca de ti, Señor;",
+        "allí podré yo descansar",
+        "en tu divino amor."
+      ],
+      "text": "Hay un lugar do quiero estar,\ncerca de ti, Señor;\nallí podré yo descansar\nen tu divino amor.",
+      "rawTimestamp": "00:24:00",
+      "startMs": 24000,
+      "endMs": 48000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Oh, ven, Jesús bendito,",
+        "lléname de tu amor;",
+        "mantenme siempre firme",
+        "cerca de ti, Señor."
+      ],
+      "text": "Oh, ven, Jesús bendito,\nlléname de tu amor;\nmantenme siempre firme\ncerca de ti, Señor.",
+      "rawTimestamp": "00:48:00",
+      "startMs": 48000,
+      "endMs": 72000,
+      "durationMs": 24000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Hay un lugar de dulce paz,",
+        "cerca de ti, Señor.",
+        "Vivir yo quiero donde estás,",
+        "querido Salvador."
+      ],
+      "text": "Hay un lugar de dulce paz,\ncerca de ti, Señor.\nVivir yo quiero donde estás,\nquerido Salvador.",
+      "rawTimestamp": "01:12:00",
+      "startMs": 72000,
+      "endMs": 96000,
+      "durationMs": 24000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Oh, ven, Jesús bendito,",
+        "lléname de tu amor;",
+        "mantenme siempre firme",
+        "cerca de ti, Señor."
+      ],
+      "text": "Oh, ven, Jesús bendito,\nlléname de tu amor;\nmantenme siempre firme\ncerca de ti, Señor.",
+      "rawTimestamp": "01:36:00",
+      "startMs": 96000,
+      "endMs": 120000,
+      "durationMs": 24000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Solo hay segura salvación",
+        "cerca de ti, Señor;",
+        "hay gozo y luz y bendición",
+        "cerca de ti, Señor."
+      ],
+      "text": "Solo hay segura salvación\ncerca de ti, Señor;\nhay gozo y luz y bendición\ncerca de ti, Señor.",
+      "rawTimestamp": "02:00:00",
+      "startMs": 120000,
+      "endMs": 144000,
+      "durationMs": 24000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Oh, Salvador bendito,",
+        "recibe a un pecador,",
+        "y tómame en tus brazos",
+        "de patemal amor."
+      ],
+      "text": "Oh, Salvador bendito,\nrecibe a un pecador,\ny tómame en tus brazos\nde patemal amor.",
+      "rawTimestamp": "02:24:00",
+      "startMs": 144000,
+      "endMs": 173871,
+      "durationMs": 29871
+    }
+  ]
+}

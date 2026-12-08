@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 519,
+  "paddedNumber": "519",
+  "title": "Despierta, hermano, sin demorar",
+  "bibleReference": "Hebreos 12:1, 2",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "519 - Despierta, hermano, sin demorar.mp3",
+      "durationMs": 94981
+    },
+    "instrumental": {
+      "file": "519 - Despierta, hermano, sin demorar.mp3",
+      "durationMs": 94929
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Despierta, hermano, sin demorar"
+      ],
+      "text": "Despierta, hermano, sin demorar",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 12000,
+      "durationMs": 12000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 11",
+      "lines": [
+        "Despierta, hermano, sin demorar",
+        "y toma las armas del bien;",
+        "con fuerza y vigor lucharás por tu",
+        "fe;",
+        "yun cielo de gloria obtendrás."
+      ],
+      "text": "Despierta, hermano, sin demorar\ny toma las armas del bien;\ncon fuerza y vigor lucharás por tu\nfe;\nyun cielo de gloria obtendrás.",
+      "rawTimestamp": "00:12:00",
+      "startMs": 12000,
+      "endMs": 38000,
+      "durationMs": 26000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 12",
+      "lines": [
+        "La voz divina llama porti:",
+        "\"Fiel hijo, al Reino entrarás\".",
+        "Con los redimidos, a Dios cantarás-",
+        "dejando el mal vivirás."
+      ],
+      "text": "La voz divina llama porti:\n\"Fiel hijo, al Reino entrarás\".\nCon los redimidos, a Dios cantarás-\ndejando el mal vivirás.",
+      "rawTimestamp": "00:38:00",
+      "startMs": 38000,
+      "endMs": 65000,
+      "durationMs": 27000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "Fija tu vista siempre en Jesús,",
+        "dejando el lastre del mal.",
+        "Con prisa avanza, siguiendo su luz-",
+        "corona de vi da tendrás."
+      ],
+      "text": "Fija tu vista siempre en Jesús,\ndejando el lastre del mal.\nCon prisa avanza, siguiendo su luz-\ncorona de vi da tendrás.",
+      "rawTimestamp": "01:05:00",
+      "startMs": 65000,
+      "endMs": 94981,
+      "durationMs": 29981
+    }
+  ]
+}

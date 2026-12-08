@@ -1,0 +1,158 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 140,
+  "paddedNumber": "140",
+  "title": "Te quiero, te quiero",
+  "bibleReference": "Juan 21:15-17",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "140 - Te quiero, te quiero.mp3",
+      "durationMs": 178599
+    },
+    "instrumental": {
+      "file": "140 - Te quiero, te quiero.mp3",
+      "durationMs": 178495
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Te quiero, te quiero"
+      ],
+      "text": "Te quiero, te quiero",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Te quiero, te quiero, te quiero,",
+        "Señor;",
+        "te quiero, Dios mío, mi fiel",
+        "Salvador:"
+      ],
+      "text": "Te quiero, te quiero, te quiero,\nSeñor;\nte quiero, Dios mío, mi fiel\nSalvador:",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 30000,
+      "durationMs": 20000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "a ti y a tu iglesia, tu casa, tu altar;",
+        "mas cuánto, mis obras te lo han de",
+        "mostrar."
+      ],
+      "text": "a ti y a tu iglesia, tu casa, tu altar;\nmas cuánto, mis obras te lo han de\nmostrar.",
+      "rawTimestamp": "00:30:00",
+      "startMs": 30000,
+      "endMs": 51000,
+      "durationMs": 21000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Placer indecible, profundo,",
+        "eternal;",
+        "me encuentro en la cumbre de",
+        "gozo inmortal;"
+      ],
+      "text": "Placer indecible, profundo,\neternal;\nme encuentro en la cumbre de\ngozo inmortal;",
+      "rawTimestamp": "00:51:00",
+      "startMs": 51000,
+      "endMs": 71000,
+      "durationMs": 20000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "contemplo, arrobado, su gloria sin",
+        "par,",
+        "y anhelo a Cristo y al cielo volar."
+      ],
+      "text": "contemplo, arrobado, su gloria sin\npar,\ny anhelo a Cristo y al cielo volar.",
+      "rawTimestamp": "01:11:00",
+      "startMs": 71000,
+      "endMs": 91000,
+      "durationMs": 20000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Concédeme, oh Cristo, tu fuerza y",
+        "virtud,",
+        "tu gozo, tu vida, reposo y salud."
+      ],
+      "text": "Concédeme, oh Cristo, tu fuerza y\nvirtud,\ntu gozo, tu vida, reposo y salud.",
+      "rawTimestamp": "01:31:00",
+      "startMs": 91000,
+      "endMs": 112000,
+      "durationMs": 21000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Tu gracia, de mi alma es la",
+        "inspiración;",
+        "tu amor y tu nombre, mi santa",
+        "canción."
+      ],
+      "text": "Tu gracia, de mi alma es la\ninspiración;\ntu amor y tu nombre, mi santa\ncanción.",
+      "rawTimestamp": "01:52:00",
+      "startMs": 112000,
+      "endMs": 132000,
+      "durationMs": 20000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Oh Cristo, ¿a quién como tú puedo",
+        "hallar?",
+        "Tu voz me consuela, me ayuda a",
+        "cantar."
+      ],
+      "text": "Oh Cristo, ¿a quién como tú puedo\nhallar?\nTu voz me consuela, me ayuda a\ncantar.",
+      "rawTimestamp": "02:12:00",
+      "startMs": 132000,
+      "endMs": 152000,
+      "durationMs": 20000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Tú ligas a mi alma con cuerdas de",
+        "amor.",
+        "Te cantan mis labios con todo",
+        "fervor."
+      ],
+      "text": "Tú ligas a mi alma con cuerdas de\namor.\nTe cantan mis labios con todo\nfervor.",
+      "rawTimestamp": "02:32:00",
+      "startMs": 152000,
+      "endMs": 178599,
+      "durationMs": 26599
+    }
+  ]
+}

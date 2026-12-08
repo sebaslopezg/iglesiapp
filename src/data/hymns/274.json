@@ -1,0 +1,177 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 274,
+  "paddedNumber": "274",
+  "title": "¿Qué te daré, Maestro?",
+  "bibleReference": "Salmo 116:12",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "274 - Que te dare, Maestro.mp3",
+      "durationMs": 280842
+    },
+    "instrumental": {
+      "file": "274 - Que te dare, Maestro.mp3",
+      "durationMs": 280790
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¿Qué te daré, Maestro?"
+      ],
+      "text": "¿Qué te daré, Maestro?",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 25000,
+      "durationMs": 25000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "¿Qué te daré, Maestro?",
+        "Moriste tú por mí.",
+        "¿Menos daré de lo que me das",
+        "o todo te entregaré?"
+      ],
+      "text": "¿Qué te daré, Maestro?\nMoriste tú por mí.\n¿Menos daré de lo que me das\no todo te entregaré?",
+      "rawTimestamp": "00:25:00",
+      "startMs": 25000,
+      "endMs": 54000,
+      "durationMs": 29000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Mi Salvador Jesús,",
+        "te diste tú por mí.",
+        "Tu hogar dejaste allá",
+        "para morir aquí."
+      ],
+      "text": "Mi Salvador Jesús,\nte diste tú por mí.\nTu hogar dejaste allá\npara morir aquí.",
+      "rawTimestamp": "00:54:00",
+      "startMs": 54000,
+      "endMs": 82000,
+      "durationMs": 28000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "¿Qué te daré, Maestro?",
+        "te diste tú por mí.",
+        "No la mitad, mas todo mi ser,",
+        "entregaré a ti."
+      ],
+      "text": "¿Qué te daré, Maestro?\nte diste tú por mí.\nNo la mitad, mas todo mi ser,\nentregaré a ti.",
+      "rawTimestamp": "01:22:00",
+      "startMs": 82000,
+      "endMs": 109000,
+      "durationMs": 27000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "¿Qué te daré, Maestro?",
+        "Me redimiste tú.",
+        "Poco es mi don, mas lo entregaré,",
+        "Señor, bajo tu control."
+      ],
+      "text": "¿Qué te daré, Maestro?\nMe redimiste tú.\nPoco es mi don, mas lo entregaré,\nSeñor, bajo tu control.",
+      "rawTimestamp": "01:49:00",
+      "startMs": 109000,
+      "endMs": 137000,
+      "durationMs": 28000
+    },
+    {
+      "index": 6,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Mi Salvador Jesús,",
+        "te diste tú por mí.",
+        "Tu hogar dejaste allá",
+        "para morir aquí."
+      ],
+      "text": "Mi Salvador Jesús,\nte diste tú por mí.\nTu hogar dejaste allá\npara morir aquí.",
+      "rawTimestamp": "02:17:00",
+      "startMs": 137000,
+      "endMs": 165000,
+      "durationMs": 28000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "¿Qué te daré, Maestro?",
+        "te diste tú por mí.",
+        "No la mitad, mas todo mi ser,",
+        "entregaré a ti."
+      ],
+      "text": "¿Qué te daré, Maestro?\nte diste tú por mí.\nNo la mitad, mas todo mi ser,\nentregaré a ti.",
+      "rawTimestamp": "02:45:00",
+      "startMs": 165000,
+      "endMs": 193000,
+      "durationMs": 28000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "¿Qué te daré, Maestro?",
+        "Mi gran benefactor.",
+        "Todo mi tiempo y bienes daré,",
+        "a ti pertenecerán."
+      ],
+      "text": "¿Qué te daré, Maestro?\nMi gran benefactor.\nTodo mi tiempo y bienes daré,\na ti pertenecerán.",
+      "rawTimestamp": "03:13:00",
+      "startMs": 193000,
+      "endMs": 221000,
+      "durationMs": 28000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Mi Salvador Jesús,",
+        "te diste tú por mí.",
+        "Tu hogar dejaste allá",
+        "para morir aquí."
+      ],
+      "text": "Mi Salvador Jesús,\nte diste tú por mí.\nTu hogar dejaste allá\npara morir aquí.",
+      "rawTimestamp": "03:41:00",
+      "startMs": 221000,
+      "endMs": 249000,
+      "durationMs": 28000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "¿Qué te daré, Maestro?",
+        "te diste tú por mí.",
+        "No la mitad, mas todo mi ser,",
+        "entregaré a ti."
+      ],
+      "text": "¿Qué te daré, Maestro?\nte diste tú por mí.\nNo la mitad, mas todo mi ser,\nentregaré a ti.",
+      "rawTimestamp": "04:09:00",
+      "startMs": 249000,
+      "endMs": 280842,
+      "durationMs": 31842
+    }
+  ]
+}

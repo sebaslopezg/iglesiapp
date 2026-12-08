@@ -1,0 +1,174 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 327,
+  "paddedNumber": "327",
+  "title": "Jerusalén, mi amado hogar",
+  "bibleReference": "Apocalipsis 21:10, 11",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "327 - Jerusalen, mi amado hogar.mp3",
+      "durationMs": 185756
+    },
+    "instrumental": {
+      "file": "327 - Jerusalen, mi amado hogar.mp3",
+      "durationMs": 185757
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Jerusalén, mi amado hogar"
+      ],
+      "text": "Jerusalén, mi amado hogar",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Jerusalén, mi amado hogar,",
+        "anhelo en ti morar;",
+        "tus calles de oro recorrer,",
+        "lucientes como el sol;"
+      ],
+      "text": "Jerusalén, mi amado hogar,\nanhelo en ti morar;\ntus calles de oro recorrer,\nlucientes como el sol;",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 27000,
+      "durationMs": 19000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "tu río cristalino ver,",
+        "hermoso sin igual;",
+        "y en sus verdes márgenes",
+        "tranquilo reposar."
+      ],
+      "text": "tu río cristalino ver,\nhermoso sin igual;\ny en sus verdes márgenes\ntranquilo reposar.",
+      "rawTimestamp": "00:27:00",
+      "startMs": 27000,
+      "endMs": 46000,
+      "durationMs": 19000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "jerusalén! jerusalén;",
+        "Jerusalén, mi amado hogar!",
+        "iOh, cuándo te veré!"
+      ],
+      "text": "jerusalén! jerusalén;\nJerusalén, mi amado hogar!\niOh, cuándo te veré!",
+      "rawTimestamp": "00:46:00",
+      "startMs": 46000,
+      "endMs": 65000,
+      "durationMs": 19000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Jerusalén, mi amado hogar,",
+        "en ti no habrá dolor;",
+        "el llanto no existirá,",
+        "ni muerte, ni clamor;"
+      ],
+      "text": "Jerusalén, mi amado hogar,\nen ti no habrá dolor;\nel llanto no existirá,\nni muerte, ni clamor;",
+      "rawTimestamp": "01:05:00",
+      "startMs": 65000,
+      "endMs": 84000,
+      "durationMs": 19000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "allí no habrá enemistad,",
+        "pues reinará el amor,",
+        "y solo habrá felicidad",
+        "con nuestro Redentor."
+      ],
+      "text": "allí no habrá enemistad,\npues reinará el amor,\ny solo habrá felicidad\ncon nuestro Redentor.",
+      "rawTimestamp": "01:24:00",
+      "startMs": 84000,
+      "endMs": 103000,
+      "durationMs": 19000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "jerusalén! jerusalén;",
+        "Jerusalén, mi amado hogar!",
+        "iOh, cuándo te veré!"
+      ],
+      "text": "jerusalén! jerusalén;\nJerusalén, mi amado hogar!\niOh, cuándo te veré!",
+      "rawTimestamp": "01:43:00",
+      "startMs": 103000,
+      "endMs": 122000,
+      "durationMs": 19000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Ansío pronto a ti llegar,",
+        "mi celestial hogar;",
+        "con mis amados que perdí,",
+        "hallarme otra vez,"
+      ],
+      "text": "Ansío pronto a ti llegar,\nmi celestial hogar;\ncon mis amados que perdí,\nhallarme otra vez,",
+      "rawTimestamp": "02:02:00",
+      "startMs": 122000,
+      "endMs": 141000,
+      "durationMs": 19000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "y conocer a Abraham,",
+        "a Eva y Adán;",
+        "y contemplar el rostro de",
+        "Jesús, mi Salvador."
+      ],
+      "text": "y conocer a Abraham,\na Eva y Adán;\ny contemplar el rostro de\nJesús, mi Salvador.",
+      "rawTimestamp": "02:21:00",
+      "startMs": 141000,
+      "endMs": 159000,
+      "durationMs": 18000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "jerusalén! jerusalén;",
+        "Jerusalén, mi amado hogar!",
+        "iOh, cuándo te veré!"
+      ],
+      "text": "jerusalén! jerusalén;\nJerusalén, mi amado hogar!\niOh, cuándo te veré!",
+      "rawTimestamp": "02:39:00",
+      "startMs": 159000,
+      "endMs": 185756,
+      "durationMs": 26756
+    }
+  ]
+}

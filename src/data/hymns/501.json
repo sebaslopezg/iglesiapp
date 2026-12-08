@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 501,
+  "paddedNumber": "501",
+  "title": "Mi vida al servicio de Dios",
+  "bibleReference": "1 Corintios 4:1",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "501 - Mi vida al servicio de Dios.mp3",
+      "durationMs": 52663
+    },
+    "instrumental": {
+      "file": "501 - Mi vida al servicio de Dios.mp3",
+      "durationMs": 52611
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Mi vida al servicio de Dios"
+      ],
+      "text": "Mi vida al servicio de Dios",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 15000,
+      "durationMs": 15000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Mi vida al servicio de Dios",
+        "es el lema que vibra en mi ser.",
+        "Al lado de Cristo persisto en vivir,",
+        "y así muy feliz siempre estoy."
+      ],
+      "text": "Mi vida al servicio de Dios\nes el lema que vibra en mi ser.\nAl lado de Cristo persisto en vivir,\ny así muy feliz siempre estoy.",
+      "rawTimestamp": "00:15:00",
+      "startMs": 15000,
+      "endMs": 33000,
+      "durationMs": 18000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Andando, sonriendo, sirviendo,",
+        "cantando al cielo yo voy;",
+        "pues quiero sentir",
+        "el placer de vivir porJesús."
+      ],
+      "text": "Andando, sonriendo, sirviendo,\ncantando al cielo yo voy;\npues quiero sentir\nel placer de vivir porJesús.",
+      "rawTimestamp": "00:33:00",
+      "startMs": 33000,
+      "endMs": 52663,
+      "durationMs": 19663
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 13,
+  "paddedNumber": "013",
+  "title": "Al Dios invisible",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "013 - Al Dios invisible.mp3",
+      "durationMs": 138971
+    },
+    "instrumental": {
+      "file": "013 - Al Dios invisible.mp3",
+      "durationMs": 139180
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Al Dios invisible"
+      ],
+      "text": "Al Dios invisible",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 12000,
+      "durationMs": 12000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Al Dios invisible, al Rey inmortal,",
+        "que habita en la altura y en la",
+        "santidad;"
+      ],
+      "text": "Al Dios invisible, al Rey inmortal,\nque habita en la altura y en la\nsantidad;",
+      "rawTimestamp": "00:12:00",
+      "startMs": 12000,
+      "endMs": 26000,
+      "durationMs": 14000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Anciano de días, Señor sin igual,",
+        "rendimos honores con sinceridad."
+      ],
+      "text": "Anciano de días, Señor sin igual,\nrendimos honores con sinceridad.",
+      "rawTimestamp": "00:26:00",
+      "startMs": 26000,
+      "endMs": 40000,
+      "durationMs": 14000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Sin prisa, ni pausa, constante",
+        "y leal,",
+        "gobiernas el mundo con",
+        "solicitud;"
+      ],
+      "text": "Sin prisa, ni pausa, constante\ny leal,\ngobiernas el mundo con\nsolicitud;",
+      "rawTimestamp": "00:40:00",
+      "startMs": 40000,
+      "endMs": 53000,
+      "durationMs": 13000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "tú muestras a todos justicia",
+        "imparcial;",
+        "abundas en gracia, amor y virtud."
+      ],
+      "text": "tú muestras a todos justicia\nimparcial;\nabundas en gracia, amor y virtud.",
+      "rawTimestamp": "00:53:00",
+      "startMs": 53000,
+      "endMs": 68000,
+      "durationMs": 15000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "De cada ser vivo tú eres autor;",
+        "sustentas la vida de todo mortal.",
+        "Nosotros morimos, cual flor",
+        "al calor;"
+      ],
+      "text": "De cada ser vivo tú eres autor;\nsustentas la vida de todo mortal.\nNosotros morimos, cual flor\nal calor;",
+      "rawTimestamp": "01:08:00",
+      "startMs": 68000,
+      "endMs": 88000,
+      "durationMs": 20000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "mas tú permaneces por siempre",
+        "inmortal."
+      ],
+      "text": "mas tú permaneces por siempre\ninmortal.",
+      "rawTimestamp": "01:28:00",
+      "startMs": 88000,
+      "endMs": 96000,
+      "durationMs": 8000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Señor, te rodea infinito fulgor;",
+        "los ángeles cubren su rostro",
+        "ante ti.",
+        "Nosotros con gran reverencia",
+        "y fervor'"
+      ],
+      "text": "Señor, te rodea infinito fulgor;\nlos ángeles cubren su rostro\nante ti.\nNosotros con gran reverencia\ny fervor'",
+      "rawTimestamp": "01:36:00",
+      "startMs": 96000,
+      "endMs": 116000,
+      "durationMs": 20000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "te damos sincera alabanza",
+        "aquí."
+      ],
+      "text": "te damos sincera alabanza\naquí.",
+      "rawTimestamp": "01:56:00",
+      "startMs": 116000,
+      "endMs": 138971,
+      "durationMs": 22971
+    }
+  ]
+}

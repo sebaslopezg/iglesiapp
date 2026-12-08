@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 86,
+  "paddedNumber": "086",
+  "title": "A medianoche en Belén",
+  "bibleReference": "Lucas 2:13, 14",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "086 - A medianoche en Belen.mp3",
+      "durationMs": 134478
+    },
+    "instrumental": {
+      "file": "086 - A medianoche en Belen.mp3",
+      "durationMs": 134583
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "A medianoche en Belén"
+      ],
+      "text": "A medianoche en Belén",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "A medianoche en Belén",
+        "un canto sin igual",
+        "de dulces notas se oyó",
+        "sublime y celestial:"
+      ],
+      "text": "A medianoche en Belén\nun canto sin igual\nde dulces notas se oyó\nsublime y celestial:",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 28000,
+      "durationMs": 19000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "\"En las alturas gloria a Dios",
+        "y al mundo salvación;",
+        "al hombre buena voluntad",
+        "y paz al corazón\"."
+      ],
+      "text": "\"En las alturas gloria a Dios\ny al mundo salvación;\nal hombre buena voluntad\ny paz al corazón\".",
+      "rawTimestamp": "00:28:00",
+      "startMs": 28000,
+      "endMs": 49000,
+      "durationMs": 21000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "El canto de los ángeles",
+        "aún se oye sonar;",
+        "su eco dulce, arrobador,",
+        "alivia mi pesar."
+      ],
+      "text": "El canto de los ángeles\naún se oye sonar;\nsu eco dulce, arrobador,\nalivia mi pesar.",
+      "rawTimestamp": "00:49:00",
+      "startMs": 49000,
+      "endMs": 69000,
+      "durationMs": 20000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Por sobre el mundo de maldad",
+        "y el ruido terrenal,",
+        "se escucha hoy la tierna voz",
+        "del canto angelical."
+      ],
+      "text": "Por sobre el mundo de maldad\ny el ruido terrenal,\nse escucha hoy la tierna voz\ndel canto angelical.",
+      "rawTimestamp": "01:09:00",
+      "startMs": 69000,
+      "endMs": 89000,
+      "durationMs": 20000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Viajero que por la vida vas",
+        "cansado y con temor,",
+        "que asciendes con dificultad",
+        "la senda del dolor;"
+      ],
+      "text": "Viajero que por la vida vas\ncansado y con temor,\nque asciendes con dificultad\nla senda del dolor;",
+      "rawTimestamp": "01:29:00",
+      "startMs": 89000,
+      "endMs": 109000,
+      "durationMs": 20000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "detente y contempla ya",
+        "la angélica visión;",
+        "si prestas atención, oirás",
+        "la celestial canción."
+      ],
+      "text": "detente y contempla ya\nla angélica visión;\nsi prestas atención, oirás\nla celestial canción.",
+      "rawTimestamp": "01:49:00",
+      "startMs": 109000,
+      "endMs": 134478,
+      "durationMs": 25478
+    }
+  ]
+}

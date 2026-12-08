@@ -1,0 +1,204 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 404,
+  "paddedNumber": "404",
+  "title": "A cualquiera parte",
+  "bibleReference": "Isaías 41:10",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "404 - A cualquiera parte.mp3",
+      "durationMs": 157727
+    },
+    "instrumental": {
+      "file": "404 - A cualquiera parte.mp3",
+      "durationMs": 157100
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "A cualquiera parte"
+      ],
+      "text": "A cualquiera parte",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 4000,
+      "durationMs": 4000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "A cualquiera parte sin temor iré",
+        "si Jesús dirige mi inseguro pie.",
+        "Sin su compañía todo es pavor,",
+        "mas si él me guía no tendré temor."
+      ],
+      "text": "A cualquiera parte sin temor iré\nsi Jesús dirige mi inseguro pie.\nSin su compañía todo es pavor,\nmas si él me guía no tendré temor.",
+      "rawTimestamp": "00:04:00",
+      "startMs": 4000,
+      "endMs": 29000,
+      "durationMs": 25000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Con Jesús por doquier,",
+        "sin temor iré;",
+        "si Jesús me guía,",
+        "nada temeré."
+      ],
+      "text": "Con Jesús por doquier,\nsin temor iré;\nsi Jesús me guía,\nnada temeré.",
+      "rawTimestamp": "00:29:00",
+      "startMs": 29000,
+      "endMs": 42000,
+      "durationMs": 13000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Con Jesús por guía adondequiera",
+        "voy.",
+        "Caminando en pos de él seguro",
+        "estoy."
+      ],
+      "text": "Con Jesús por guía adondequiera\nvoy.\nCaminando en pos de él seguro\nestoy.",
+      "rawTimestamp": "00:42:00",
+      "startMs": 42000,
+      "endMs": 54000,
+      "durationMs": 12000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Y aunque padre y madre",
+        "puédenme faltar,",
+        "Jesucristo nunca me abandonará."
+      ],
+      "text": "Y aunque padre y madre\npuédenme faltar,\nJesucristo nunca me abandonará.",
+      "rawTimestamp": "00:54:00",
+      "startMs": 54000,
+      "endMs": 66000,
+      "durationMs": 12000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Con Jesús por doquier,",
+        "sin temor iré;",
+        "si Jesús me guía,",
+        "nada temeré."
+      ],
+      "text": "Con Jesús por doquier,\nsin temor iré;\nsi Jesús me guía,\nnada temeré.",
+      "rawTimestamp": "01:06:00",
+      "startMs": 66000,
+      "endMs": 78000,
+      "durationMs": 12000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Dondequiera pueda estar,",
+        "en tierra y mar,",
+        "quiero ser su fiel testigo",
+        "sin cesar."
+      ],
+      "text": "Dondequiera pueda estar,\nen tierra y mar,\nquiero ser su fiel testigo\nsin cesar.",
+      "rawTimestamp": "01:18:00",
+      "startMs": 78000,
+      "endMs": 91000,
+      "durationMs": 13000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Y si por desierto mi camino va,",
+        "un seguro albergue mi Jesús será."
+      ],
+      "text": "Y si por desierto mi camino va,\nun seguro albergue mi Jesús será.",
+      "rawTimestamp": "01:31:00",
+      "startMs": 91000,
+      "endMs": 102000,
+      "durationMs": 11000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Con Jesús por doquier,",
+        "sin temor iré;",
+        "si Jesús me guía,",
+        "nada temeré."
+      ],
+      "text": "Con Jesús por doquier,\nsin temor iré;\nsi Jesús me guía,\nnada temeré.",
+      "rawTimestamp": "01:42:00",
+      "startMs": 102000,
+      "endMs": 115000,
+      "durationMs": 13000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 9",
+      "lines": [
+        "Dondequiera afrontaré la noche",
+        "atroz,",
+        "porque siempre oigo su benigna",
+        "voz;"
+      ],
+      "text": "Dondequiera afrontaré la noche\natroz,\nporque siempre oigo su benigna\nvoz;",
+      "rawTimestamp": "01:55:00",
+      "startMs": 115000,
+      "endMs": 128000,
+      "durationMs": 13000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 10",
+      "lines": [
+        "Él de día y noche a mi lado está;",
+        "y en plena gloria me despertará."
+      ],
+      "text": "Él de día y noche a mi lado está;\ny en plena gloria me despertará.",
+      "rawTimestamp": "02:08:00",
+      "startMs": 128000,
+      "endMs": 140000,
+      "durationMs": 12000
+    },
+    {
+      "index": 12,
+      "kind": "stanza",
+      "label": "Estrofa 11",
+      "lines": [
+        "Con Jesús por doquier,",
+        "sin temor iré;",
+        "si Jesús me guía,",
+        "nada temeré."
+      ],
+      "text": "Con Jesús por doquier,\nsin temor iré;\nsi Jesús me guía,\nnada temeré.",
+      "rawTimestamp": "02:20:00",
+      "startMs": 140000,
+      "endMs": 157727,
+      "durationMs": 17727
+    }
+  ]
+}

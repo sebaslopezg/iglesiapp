@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 272,
+  "paddedNumber": "272",
+  "title": "De esclavitud",
+  "bibleReference": "Isaías 61:1",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "272 - De esclavitud.mp3",
+      "durationMs": 189779
+    },
+    "instrumental": {
+      "file": "272 - De esclavitud.mp3",
+      "durationMs": 190041
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "De esclavitud"
+      ],
+      "text": "De esclavitud",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "De esclavitud, de noche y pesar,",
+        "vengo, Jesús, vengo, Jesús;",
+        "tu libertad, tu luz a gozar,",
+        "vengo, Jesús, a ti."
+      ],
+      "text": "De esclavitud, de noche y pesar,\nvengo, Jesús, vengo, Jesús;\ntu libertad, tu luz a gozar,\nvengo, Jesús, a ti.",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 31000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "De mi pobreza a tu plenitud,",
+        "de mis dolores a tu salud,",
+        "de mis pecados a tu virtud,",
+        "vengo, Jesús, a ti."
+      ],
+      "text": "De mi pobreza a tu plenitud,\nde mis dolores a tu salud,\nde mis pecados a tu virtud,\nvengo, Jesús, a ti.",
+      "rawTimestamp": "00:31:00",
+      "startMs": 31000,
+      "endMs": 53000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "De mi vergüenza y falta de luz,",
+        "vengo, Jesús, vengo, Jesús;",
+        "a tu justicia, al pie de la cruz,",
+        "vengo, Jesús, a ti."
+      ],
+      "text": "De mi vergüenza y falta de luz,\nvengo, Jesús, vengo, Jesús;\na tu justicia, al pie de la cruz,\nvengo, Jesús, a ti.",
+      "rawTimestamp": "00:53:00",
+      "startMs": 53000,
+      "endMs": 75000,
+      "durationMs": 22000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "De mi tristeza a consolación,",
+        "de la tormenta a tu bendición,",
+        "de la miseria a grata canción,",
+        "vengo, Jesús, a ti."
+      ],
+      "text": "De mi tristeza a consolación,\nde la tormenta a tu bendición,\nde la miseria a grata canción,\nvengo, Jesús, a ti.",
+      "rawTimestamp": "01:15:00",
+      "startMs": 75000,
+      "endMs": 97000,
+      "durationMs": 22000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "De mi soberbio y vano vivir,",
+        "vengo, Jesús, vengo, Jesús;",
+        "siempre tu santa Ley a cumplir,",
+        "vengo, Jesús, a ti."
+      ],
+      "text": "De mi soberbio y vano vivir,\nvengo, Jesús, vengo, Jesús;\nsiempre tu santa Ley a cumplir,\nvengo, Jesús, a ti.",
+      "rawTimestamp": "01:37:00",
+      "startMs": 97000,
+      "endMs": 118000,
+      "durationMs": 21000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Porque me quitas todo temor,",
+        "porque me das tu gozo, Señor,",
+        "portu perdón, rendido a tu amor,",
+        "vengo, Jesús, a ti."
+      ],
+      "text": "Porque me quitas todo temor,\nporque me das tu gozo, Señor,\nportu perdón, rendido a tu amor,\nvengo, Jesús, a ti.",
+      "rawTimestamp": "01:58:00",
+      "startMs": 118000,
+      "endMs": 141000,
+      "durationMs": 23000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "De la espantosa muerte al huir,",
+        "vengo, Jesús, vengo, Jesús;",
+        "a la alegría y luz del vivir,",
+        "vengo, Jesús, a ti."
+      ],
+      "text": "De la espantosa muerte al huir,\nvengo, Jesús, vengo, Jesús;\na la alegría y luz del vivir,\nvengo, Jesús, a ti.",
+      "rawTimestamp": "02:21:00",
+      "startMs": 141000,
+      "endMs": 162000,
+      "durationMs": 21000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Tú de la ruina me llevarás",
+        "a tu redil, tu abrigo de paz;",
+        "siempre a mirar tu gloria y tu faz,",
+        "vengo, Jesús, a ti."
+      ],
+      "text": "Tú de la ruina me llevarás\na tu redil, tu abrigo de paz;\nsiempre a mirar tu gloria y tu faz,\nvengo, Jesús, a ti.",
+      "rawTimestamp": "02:42:00",
+      "startMs": 162000,
+      "endMs": 189779,
+      "durationMs": 27779
+    }
+  ]
+}

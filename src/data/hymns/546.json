@@ -1,0 +1,123 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 546,
+  "paddedNumber": "546",
+  "title": "Santo sábado, bendito",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "546 - Santo sabado, bendito.mp3",
+      "durationMs": 113293
+    },
+    "instrumental": {
+      "file": "546 - Santo sabado, bendito.mp3",
+      "durationMs": 113136
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Santo sábado, bendito"
+      ],
+      "text": "Santo sábado, bendito",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 11000,
+      "durationMs": 11000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Santo sábado, bendito,",
+        "joya de la creación,",
+        "que trasciende todo cambio,",
+        "es eterna bendición."
+      ],
+      "text": "Santo sábado, bendito,\njoya de la creación,\nque trasciende todo cambio,\nes eterna bendición.",
+      "rawTimestamp": "00:11:00",
+      "startMs": 11000,
+      "endMs": 33000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Santo sábado de Dios,",
+        "para el hombre lo creó."
+      ],
+      "text": "Santo sábado de Dios,\npara el hombre lo creó.",
+      "rawTimestamp": "00:33:00",
+      "startMs": 33000,
+      "endMs": 44000,
+      "durationMs": 11000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "El pecado y la tristeza",
+        "pronto no existirán.",
+        "Pero el sábado es eterno,",
+        "y por siempre durará."
+      ],
+      "text": "El pecado y la tristeza\npronto no existirán.\nPero el sábado es eterno,\ny por siempre durará.",
+      "rawTimestamp": "00:44:00",
+      "startMs": 44000,
+      "endMs": 65000,
+      "durationMs": 21000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Santo sábado de Dios,",
+        "para el hombre lo creó."
+      ],
+      "text": "Santo sábado de Dios,\npara el hombre lo creó.",
+      "rawTimestamp": "01:05:00",
+      "startMs": 65000,
+      "endMs": 76000,
+      "durationMs": 11000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "El reposo verdadero",
+        "hoy buscamos, Dios, en ti.",
+        "Que la paz del día santo,",
+        "sea un remanso aquí."
+      ],
+      "text": "El reposo verdadero\nhoy buscamos, Dios, en ti.\nQue la paz del día santo,\nsea un remanso aquí.",
+      "rawTimestamp": "01:16:00",
+      "startMs": 76000,
+      "endMs": 96000,
+      "durationMs": 20000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Santo sábado de Dios,",
+        "para el hombre lo creó."
+      ],
+      "text": "Santo sábado de Dios,\npara el hombre lo creó.",
+      "rawTimestamp": "01:36:00",
+      "startMs": 96000,
+      "endMs": 113293,
+      "durationMs": 17293
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 273,
+  "paddedNumber": "273",
+  "title": "Tu vida, oh Salvador",
+  "bibleReference": "2 Corintios 5:14",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "273 - Tu vida, oh Salvador.mp3",
+      "durationMs": 212976
+    },
+    "instrumental": {
+      "file": "273 - Tu vida, oh Salvador.mp3",
+      "durationMs": 213290
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Tu vida, oh Salvador"
+      ],
+      "text": "Tu vida, oh Salvador",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 13000,
+      "durationMs": 13000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Tu vida, oh Salvador, diste aquí por",
+        "y nada quiero yo hoy negarte a ti."
+      ],
+      "text": "Tu vida, oh Salvador, diste aquí por\ny nada quiero yo hoy negarte a ti.",
+      "rawTimestamp": "00:13:00",
+      "startMs": 13000,
+      "endMs": 36000,
+      "durationMs": 23000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Rendida mi alma está, servirte",
+        "ansía ya;",
+        "quiero un tributo dar",
+        "de amor a ti."
+      ],
+      "text": "Rendida mi alma está, servirte\nansía ya;\nquiero un tributo dar\nde amor a ti.",
+      "rawTimestamp": "00:36:00",
+      "startMs": 36000,
+      "endMs": 59000,
+      "durationMs": 23000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Al Padre sin cesar ruegas tú por",
+        "en mi debilidad yo confío en ti."
+      ],
+      "text": "Al Padre sin cesar ruegas tú por\nen mi debilidad yo confío en ti.",
+      "rawTimestamp": "00:59:00",
+      "startMs": 59000,
+      "endMs": 82000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Quiero mi cruz llevar, tu nombre",
+        "declarar,",
+        "y un canto entonar de",
+        "amor a ti."
+      ],
+      "text": "Quiero mi cruz llevar, tu nombre\ndeclarar,\ny un canto entonar de\namor a ti.",
+      "rawTimestamp": "01:22:00",
+      "startMs": 82000,
+      "endMs": 107000,
+      "durationMs": 25000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Ven a mi corazón, vive tú en mí;",
+        "y cada día haré algo para ti."
+      ],
+      "text": "Ven a mi corazón, vive tú en mí;\ny cada día haré algo para ti.",
+      "rawTimestamp": "01:47:00",
+      "startMs": 107000,
+      "endMs": 130000,
+      "durationMs": 23000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Al pobre algún favor, curar algún",
+        "dolor,",
+        "salvar a un pecador, por",
+        "amor a ti."
+      ],
+      "text": "Al pobre algún favor, curar algún\ndolor,\nsalvar a un pecador, por\namor a ti.",
+      "rawTimestamp": "02:10:00",
+      "startMs": 130000,
+      "endMs": 155000,
+      "durationMs": 25000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Cuanto yo tengo y soy lo entrego a",
+        "ti.",
+        "En gozo o aflicción quiero serte fiel."
+      ],
+      "text": "Cuanto yo tengo y soy lo entrego a\nti.\nEn gozo o aflicción quiero serte fiel.",
+      "rawTimestamp": "02:35:00",
+      "startMs": 155000,
+      "endMs": 178000,
+      "durationMs": 23000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Y cuando en Sion esté por siempre",
+        "te daré",
+        "loor con gratitud por",
+        "amora ti."
+      ],
+      "text": "Y cuando en Sion esté por siempre\nte daré\nloor con gratitud por\namora ti.",
+      "rawTimestamp": "02:58:00",
+      "startMs": 178000,
+      "endMs": 212976,
+      "durationMs": 34976
+    }
+  ]
+}

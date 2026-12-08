@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 389,
+  "paddedNumber": "389",
+  "title": "Conversar con Jesucristo",
+  "bibleReference": "1 Tesalonicenses 5:17",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "389 - Conversar con Jesucristo.mp3",
+      "durationMs": 69590
+    },
+    "instrumental": {
+      "file": "389 - Conversar con Jesucristo.mp3",
+      "durationMs": 90044
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Conversar con Jesucristo"
+      ],
+      "text": "Conversar con Jesucristo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 11000,
+      "durationMs": 11000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Conversar con Jesucristo",
+        "a través de la oración",
+        "llena el alma de alegría,",
+        "trae paz al corazón;"
+      ],
+      "text": "Conversar con Jesucristo\na través de la oración\nllena el alma de alegría,\ntrae paz al corazón;",
+      "rawTimestamp": "00:11:00",
+      "startMs": 11000,
+      "endMs": 37000,
+      "durationMs": 26000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "y si tú también quisieras",
+        "esta bendición gozar,",
+        "dondequiera te encontrares",
+        "no te olvides de orar."
+      ],
+      "text": "y si tú también quisieras\nesta bendición gozar,\ndondequiera te encontrares\nno te olvides de orar.",
+      "rawTimestamp": "00:37:00",
+      "startMs": 37000,
+      "endMs": 69590,
+      "durationMs": 32590
+    }
+  ]
+}

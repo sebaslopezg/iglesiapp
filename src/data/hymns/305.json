@@ -1,0 +1,169 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 305,
+  "paddedNumber": "305",
+  "title": "Maravillosa su gracia es",
+  "bibleReference": "Efesios 2:8",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "305 - Maravillosa su gracia es.mp3",
+      "durationMs": 175934
+    },
+    "instrumental": {
+      "file": "305 - Maravillosa su gracia es.mp3",
+      "durationMs": 175256
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Maravillosa su gracia es"
+      ],
+      "text": "Maravillosa su gracia es",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 11000,
+      "durationMs": 11000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Maravillosa su gracia es,",
+        "gracia que excede",
+        "nuestro pecar."
+      ],
+      "text": "Maravillosa su gracia es,\ngracia que excede\nnuestro pecar.",
+      "rawTimestamp": "00:11:00",
+      "startMs": 11000,
+      "endMs": 25000,
+      "durationMs": 14000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "En el Calvario se derramó:",
+        "allí su sangre Jesús vertió."
+      ],
+      "text": "En el Calvario se derramó:\nallí su sangre Jesús vertió.",
+      "rawTimestamp": "00:25:00",
+      "startMs": 25000,
+      "endMs": 38000,
+      "durationMs": 13000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Gracia, gracia, gracia que",
+        "limpia y da perdón.",
+        "Gracia, gracia, gracia más",
+        "grande que mi pecar."
+      ],
+      "text": "Gracia, gracia, gracia que\nlimpia y da perdón.\nGracia, gracia, gracia más\ngrande que mi pecar.",
+      "rawTimestamp": "00:38:00",
+      "startMs": 38000,
+      "endMs": 65000,
+      "durationMs": 27000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Grande es mi culpa, es como",
+        "el mar",
+        "que me amenaza con",
+        "perdición."
+      ],
+      "text": "Grande es mi culpa, es como\nel mar\nque me amenaza con\nperdición.",
+      "rawTimestamp": "01:05:00",
+      "startMs": 65000,
+      "endMs": 78000,
+      "durationMs": 13000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Pero mayor gracia Cristo da,",
+        "arrepentido voy a la cruz."
+      ],
+      "text": "Pero mayor gracia Cristo da,\narrepentido voy a la cruz.",
+      "rawTimestamp": "01:18:00",
+      "startMs": 78000,
+      "endMs": 91000,
+      "durationMs": 13000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Gracia, gracia, gracia que",
+        "limpia y da perdón.",
+        "Gracia, gracia, gracia más",
+        "grande que mi pecar."
+      ],
+      "text": "Gracia, gracia, gracia que\nlimpia y da perdón.\nGracia, gracia, gracia más\ngrande que mi pecar.",
+      "rawTimestamp": "01:31:00",
+      "startMs": 91000,
+      "endMs": 118000,
+      "durationMs": 27000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Gracia infinita y eternal,",
+        "siempre gratuita para el",
+        "que cree."
+      ],
+      "text": "Gracia infinita y eternal,\nsiempre gratuita para el\nque cree.",
+      "rawTimestamp": "01:58:00",
+      "startMs": 118000,
+      "endMs": 131000,
+      "durationMs": 13000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Tú, que anhelas ver atu Dios,",
+        "su gracia ahora ¿recibirás?"
+      ],
+      "text": "Tú, que anhelas ver atu Dios,\nsu gracia ahora ¿recibirás?",
+      "rawTimestamp": "02:11:00",
+      "startMs": 131000,
+      "endMs": 145000,
+      "durationMs": 14000
+    },
+    {
+      "index": 10,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Gracia, gracia, gracia que limpia",
+        "y da perdón.",
+        "Gracia, gracia, gracia más grande",
+        "que mi pecar."
+      ],
+      "text": "Gracia, gracia, gracia que limpia\ny da perdón.\nGracia, gracia, gracia más grande\nque mi pecar.",
+      "rawTimestamp": "02:25:00",
+      "startMs": 145000,
+      "endMs": 175934,
+      "durationMs": 30934
+    }
+  ]
+}

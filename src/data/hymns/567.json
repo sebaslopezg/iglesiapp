@@ -1,0 +1,341 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 567,
+  "paddedNumber": "567",
+  "title": "Si en valles de peligros",
+  "bibleReference": "Mateo 28:19, 20",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "567 - Si en valles de peligros.mp3",
+      "durationMs": 344398
+    },
+    "instrumental": {
+      "file": "567 - Si en valles de peligros.mp3",
+      "durationMs": 344451
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Si en valles de peligros"
+      ],
+      "text": "Si en valles de peligros",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 16000,
+      "durationMs": 16000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Si en valles de peligros",
+        "yo tengo que pasar,",
+        "o si por altas cumbres",
+        "en paz me toca andar;"
+      ],
+      "text": "Si en valles de peligros\nyo tengo que pasar,\no si por altas cumbres\nen paz me toca andar;",
+      "rawTimestamp": "00:16:00",
+      "startMs": 16000,
+      "endMs": 38000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "ya que seguro estoy",
+        "si en sol o sombra voy,",
+        "a cualquiera parte,",
+        "iré con Jesús."
+      ],
+      "text": "ya que seguro estoy\nsi en sol o sombra voy,\na cualquiera parte,\niré con Jesús.",
+      "rawTimestamp": "00:38:00",
+      "startMs": 38000,
+      "endMs": 57000,
+      "durationMs": 19000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "A cualquiera parte, iré",
+        "con Jesús;",
+        "doquiera que esté,"
+      ],
+      "text": "A cualquiera parte, iré\ncon Jesús;\ndoquiera que esté,",
+      "rawTimestamp": "00:57:00",
+      "startMs": 57000,
+      "endMs": 70000,
+      "durationMs": 13000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "del Cielo tendré",
+        "la santa luz.",
+        "Es mi privilegio aquí"
+      ],
+      "text": "del Cielo tendré\nla santa luz.\nEs mi privilegio aquí",
+      "rawTimestamp": "01:10:00",
+      "startMs": 70000,
+      "endMs": 82000,
+      "durationMs": 12000
+    },
+    {
+      "index": 6,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "llevar su cruz;",
+        "iré, pues, a cualquiera parte",
+        "con Jesús."
+      ],
+      "text": "llevar su cruz;\niré, pues, a cualquiera parte\ncon Jesús.",
+      "rawTimestamp": "01:22:00",
+      "startMs": 82000,
+      "endMs": 98000,
+      "durationMs": 16000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Si el agua de la vida",
+        "es mi deber llevar,",
+        "al pecador rendido",
+        "por yermo al transitar;"
+      ],
+      "text": "Si el agua de la vida\nes mi deber llevar,\nal pecador rendido\npor yermo al transitar;",
+      "rawTimestamp": "01:38:00",
+      "startMs": 98000,
+      "endMs": 118000,
+      "durationMs": 20000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "si es que me toca a mí",
+        "llevar su amor allí,",
+        "con tal que él me guíe,",
+        "iré con Jesús."
+      ],
+      "text": "si es que me toca a mí\nllevar su amor allí,\ncon tal que él me guíe,\niré con Jesús.",
+      "rawTimestamp": "01:58:00",
+      "startMs": 118000,
+      "endMs": 138000,
+      "durationMs": 20000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "A cualquiera parte, iré",
+        "con Jesús;",
+        "doquiera que esté,"
+      ],
+      "text": "A cualquiera parte, iré\ncon Jesús;\ndoquiera que esté,",
+      "rawTimestamp": "02:18:00",
+      "startMs": 138000,
+      "endMs": 151000,
+      "durationMs": 13000
+    },
+    {
+      "index": 10,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "del Cielo tendré",
+        "la santa luz.",
+        "Es mi privilegio aquí"
+      ],
+      "text": "del Cielo tendré\nla santa luz.\nEs mi privilegio aquí",
+      "rawTimestamp": "02:31:00",
+      "startMs": 151000,
+      "endMs": 162000,
+      "durationMs": 11000
+    },
+    {
+      "index": 11,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "llevar su cruz;",
+        "iré, pues, a cualquiera parte",
+        "con Jesús."
+      ],
+      "text": "llevar su cruz;\niré, pues, a cualquiera parte\ncon Jesús.",
+      "rawTimestamp": "02:42:00",
+      "startMs": 162000,
+      "endMs": 178000,
+      "durationMs": 16000
+    },
+    {
+      "index": 12,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Mas si es mi suerte en casa",
+        "la santa cruz llevar,",
+        "cuando otros la pregonan",
+        "allende el ancho mar;"
+      ],
+      "text": "Mas si es mi suerte en casa\nla santa cruz llevar,\ncuando otros la pregonan\nallende el ancho mar;",
+      "rawTimestamp": "02:58:00",
+      "startMs": 178000,
+      "endMs": 200000,
+      "durationMs": 22000
+    },
+    {
+      "index": 13,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "por prueba de mi fe,",
+        "su fallo aceptaré,",
+        "y adonde él me lleve,",
+        "iré con Jesús."
+      ],
+      "text": "por prueba de mi fe,\nsu fallo aceptaré,\ny adonde él me lleve,\niré con Jesús.",
+      "rawTimestamp": "03:20:00",
+      "startMs": 200000,
+      "endMs": 219000,
+      "durationMs": 19000
+    },
+    {
+      "index": 14,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "A cualquiera parte, iré",
+        "con Jesús;",
+        "doquiera que esté,"
+      ],
+      "text": "A cualquiera parte, iré\ncon Jesús;\ndoquiera que esté,",
+      "rawTimestamp": "03:39:00",
+      "startMs": 219000,
+      "endMs": 232000,
+      "durationMs": 13000
+    },
+    {
+      "index": 15,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "del Cielo tendré",
+        "la santa luz.",
+        "Es mi privilegio aquí"
+      ],
+      "text": "del Cielo tendré\nla santa luz.\nEs mi privilegio aquí",
+      "rawTimestamp": "03:52:00",
+      "startMs": 232000,
+      "endMs": 244000,
+      "durationMs": 12000
+    },
+    {
+      "index": 16,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "llevar su cruz;",
+        "iré, pues, a cualquiera parte",
+        "con Jesús."
+      ],
+      "text": "llevar su cruz;\niré, pues, a cualquiera parte\ncon Jesús.",
+      "rawTimestamp": "04:04:00",
+      "startMs": 244000,
+      "endMs": 260000,
+      "durationMs": 16000
+    },
+    {
+      "index": 17,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "De cuanto manda Cristo",
+        "no debo yo dudar;",
+        "más bien seguir fielmente",
+        "la voz que me ha de guiar."
+      ],
+      "text": "De cuanto manda Cristo\nno debo yo dudar;\nmás bien seguir fielmente\nla voz que me ha de guiar.",
+      "rawTimestamp": "04:20:00",
+      "startMs": 260000,
+      "endMs": 280000,
+      "durationMs": 20000
+    },
+    {
+      "index": 18,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Si quedo, pues, o voy,",
+        "contento siempre estoy,",
+        "pues doquiera tengo",
+        "conmigo a Jesús."
+      ],
+      "text": "Si quedo, pues, o voy,\ncontento siempre estoy,\npues doquiera tengo\nconmigo a Jesús.",
+      "rawTimestamp": "04:40:00",
+      "startMs": 280000,
+      "endMs": 300000,
+      "durationMs": 20000
+    },
+    {
+      "index": 19,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "A cualquiera parte, iré",
+        "con Jesús;",
+        "doquiera que esté,"
+      ],
+      "text": "A cualquiera parte, iré\ncon Jesús;\ndoquiera que esté,",
+      "rawTimestamp": "05:00:00",
+      "startMs": 300000,
+      "endMs": 313000,
+      "durationMs": 13000
+    },
+    {
+      "index": 20,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "del Cielo tendré",
+        "la santa luz.",
+        "Es mi privilegio aquí"
+      ],
+      "text": "del Cielo tendré\nla santa luz.\nEs mi privilegio aquí",
+      "rawTimestamp": "05:13:00",
+      "startMs": 313000,
+      "endMs": 324000,
+      "durationMs": 11000
+    },
+    {
+      "index": 21,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "llevar su cruz;",
+        "iré, pues, a cualquiera parte",
+        "con Jesús."
+      ],
+      "text": "llevar su cruz;\niré, pues, a cualquiera parte\ncon Jesús.",
+      "rawTimestamp": "05:24:00",
+      "startMs": 324000,
+      "endMs": 344398,
+      "durationMs": 20398
+    }
+  ]
+}

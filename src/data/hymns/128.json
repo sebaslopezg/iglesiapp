@@ -1,0 +1,163 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 128,
+  "paddedNumber": "128",
+  "title": "¡Tu nombre es dulce, buen Jesus!",
+  "bibleReference": "Mateo 1:23",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "128 - Tu nombre es dulce, buen Jesus.mp3",
+      "durationMs": 167601
+    },
+    "instrumental": {
+      "file": "128 - Tu nombre es dulce, buen Jesus.mp3",
+      "durationMs": 167131
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¡Tu nombre es dulce, buen Jesus!"
+      ],
+      "text": "¡Tu nombre es dulce, buen Jesus!",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "iTu nombre es dulce, buen",
+        "Jesús!",
+        "iOh cuánta paz, consuelo y luz",
+        "dimana de tu santa cruz!,",
+        "mi luz, mi esperanza."
+      ],
+      "text": "iTu nombre es dulce, buen\nJesús!\niOh cuánta paz, consuelo y luz\ndimana de tu santa cruz!,\nmi luz, mi esperanza.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 28000,
+      "durationMs": 20000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iDulce nombre: Emanuel!",
+        "iDulce nombre, siempre fiel!",
+        "iDulce nombre: gloria a él",
+        "los santos todos canten!"
+      ],
+      "text": "iDulce nombre: Emanuel!\niDulce nombre, siempre fiel!\niDulce nombre: gloria a él\nlos santos todos canten!",
+      "rawTimestamp": "00:28:00",
+      "startMs": 28000,
+      "endMs": 47000,
+      "durationMs": 19000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Jesús; en cuyo corazón",
+        "descargo entera mi aflicción,",
+        "pues calma toda turbación,",
+        "Jesús, tu amado nombre."
+      ],
+      "text": "Jesús; en cuyo corazón\ndescargo entera mi aflicción,\npues calma toda turbación,\nJesús, tu amado nombre.",
+      "rawTimestamp": "00:47:00",
+      "startMs": 47000,
+      "endMs": 67000,
+      "durationMs": 20000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iDulce nombre: Emanuel!",
+        "iDulce nombre, siempre fiel!",
+        "iDulce nombre: gloria a él",
+        "los santos todos canten!"
+      ],
+      "text": "iDulce nombre: Emanuel!\niDulce nombre, siempre fiel!\niDulce nombre: gloria a él\nlos santos todos canten!",
+      "rawTimestamp": "01:07:00",
+      "startMs": 67000,
+      "endMs": 86000,
+      "durationMs": 19000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Tu nombre pláceme escuchar;",
+        "lo siento a mi alma alentar.",
+        "Cual canto calma mi llorar,",
+        "Jesús, tu santo nombre."
+      ],
+      "text": "Tu nombre pláceme escuchar;\nlo siento a mi alma alentar.\nCual canto calma mi llorar,\nJesús, tu santo nombre.",
+      "rawTimestamp": "01:26:00",
+      "startMs": 86000,
+      "endMs": 105000,
+      "durationMs": 19000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iDulce nombre: Emanuel!",
+        "iDulce nombre, siempre fiel!",
+        "iDulce nombre: gloria a él",
+        "los santos todos canten!"
+      ],
+      "text": "iDulce nombre: Emanuel!\niDulce nombre, siempre fiel!\niDulce nombre: gloria a él\nlos santos todos canten!",
+      "rawTimestamp": "01:45:00",
+      "startMs": 105000,
+      "endMs": 125000,
+      "durationMs": 20000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Jamás contó profano autor",
+        "cuán dulce el nombre es del",
+        "Señor;",
+        "ascienda siempre mi loor",
+        "a su glorioso nombre."
+      ],
+      "text": "Jamás contó profano autor\ncuán dulce el nombre es del\nSeñor;\nascienda siempre mi loor\na su glorioso nombre.",
+      "rawTimestamp": "02:05:00",
+      "startMs": 125000,
+      "endMs": 144000,
+      "durationMs": 19000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iDulce nombre: Emanuel!",
+        "iDulce nombre, siempre fiel!",
+        "iDulce nombre: gloria a él",
+        "los santos todos canten!"
+      ],
+      "text": "iDulce nombre: Emanuel!\niDulce nombre, siempre fiel!\niDulce nombre: gloria a él\nlos santos todos canten!",
+      "rawTimestamp": "02:24:00",
+      "startMs": 144000,
+      "endMs": 167601,
+      "durationMs": 23601
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 361,
+  "paddedNumber": "361",
+  "title": "Percibe mi alma un son",
+  "bibleReference": "Juan 14:27",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "361 - Percibe mi alma un son.mp3",
+      "durationMs": 188734
+    },
+    "instrumental": {
+      "file": "361 - Percibe mi alma un son.mp3",
+      "durationMs": 188526
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Percibe mi alma un son"
+      ],
+      "text": "Percibe mi alma un son",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Percibe mi alma un son",
+        "de dulce y alegre canción",
+        "que llevo en mi corazón:",
+        "iOh paz, el don de mi Dios!"
+      ],
+      "text": "Percibe mi alma un son\nde dulce y alegre canción\nque llevo en mi corazón:\niOh paz, el don de mi Dios!",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 31000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "iPaz, paz, dulce paz,",
+        "don admirable de Dios!",
+        "iOh, paz, maravilla de paz,",
+        "el don de amor de mi Dios!"
+      ],
+      "text": "iPaz, paz, dulce paz,\ndon admirable de Dios!\niOh, paz, maravilla de paz,\nel don de amor de mi Dios!",
+      "rawTimestamp": "00:31:00",
+      "startMs": 31000,
+      "endMs": 52000,
+      "durationMs": 21000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "La paz que en la cruz Cristo dio,",
+        "do todas mis deudas pagó,",
+        "en mí fiel cimiento echó.",
+        "iOh paz, el don de mi Dios!"
+      ],
+      "text": "La paz que en la cruz Cristo dio,\ndo todas mis deudas pagó,\nen mí fiel cimiento echó.\niOh paz, el don de mi Dios!",
+      "rawTimestamp": "00:52:00",
+      "startMs": 52000,
+      "endMs": 75000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "iPaz, paz, dulce paz,",
+        "don admirable de Dios!",
+        "iOh, paz, maravilla de paz,",
+        "el don de amor de mi Dios!"
+      ],
+      "text": "iPaz, paz, dulce paz,\ndon admirable de Dios!\niOh, paz, maravilla de paz,\nel don de amor de mi Dios!",
+      "rawTimestamp": "01:15:00",
+      "startMs": 75000,
+      "endMs": 96000,
+      "durationMs": 21000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Por rey al Señor coroné,",
+        "y mi alma de paz se llenó",
+        "y halló el don más rico mi fe:",
+        "ila paz, el don de mi Dios!"
+      ],
+      "text": "Por rey al Señor coroné,\ny mi alma de paz se llenó\ny halló el don más rico mi fe:\nila paz, el don de mi Dios!",
+      "rawTimestamp": "01:36:00",
+      "startMs": 96000,
+      "endMs": 118000,
+      "durationMs": 22000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "iPaz, paz, dulce paz,",
+        "don admirable de Dios!",
+        "iOh, paz, maravilla de paz,",
+        "el don de amor de mi Dios!"
+      ],
+      "text": "iPaz, paz, dulce paz,\ndon admirable de Dios!\niOh, paz, maravilla de paz,\nel don de amor de mi Dios!",
+      "rawTimestamp": "01:58:00",
+      "startMs": 118000,
+      "endMs": 139000,
+      "durationMs": 21000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "En paz con Jesús moraré,",
+        "y cuando a su lado esté",
+        "su paz inefable tendré,",
+        "ila paz, el don de mi Dios!"
+      ],
+      "text": "En paz con Jesús moraré,\ny cuando a su lado esté\nsu paz inefable tendré,\nila paz, el don de mi Dios!",
+      "rawTimestamp": "02:19:00",
+      "startMs": 139000,
+      "endMs": 161000,
+      "durationMs": 22000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "iPaz, paz, dulce paz,",
+        "don admirable de Dios!",
+        "iOh, paz, maravilla de paz,",
+        "el don de amor de mi Dios!"
+      ],
+      "text": "iPaz, paz, dulce paz,\ndon admirable de Dios!\niOh, paz, maravilla de paz,\nel don de amor de mi Dios!",
+      "rawTimestamp": "02:41:00",
+      "startMs": 161000,
+      "endMs": 188734,
+      "durationMs": 27734
+    }
+  ]
+}

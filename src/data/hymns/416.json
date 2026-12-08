@@ -1,0 +1,153 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 416,
+  "paddedNumber": "416",
+  "title": "¡Oh!, tenga yo la ardiente fe",
+  "bibleReference": "Lucas 17:5",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "416 - Oh, tenga yo la ardiente fe.mp3",
+      "durationMs": 136045
+    },
+    "instrumental": {
+      "file": "416 - Oh, tenga yo la ardiente fe.mp3",
+      "durationMs": 135784
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¡Oh!, tenga yo la ardiente fe"
+      ],
+      "text": "¡Oh!, tenga yo la ardiente fe",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 7000,
+      "durationMs": 7000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "iOh!, tenga yo la ardiente fe",
+        "que ante enemigos mil",
+        "no temblará ni aun cuando esté,"
+      ],
+      "text": "iOh!, tenga yo la ardiente fe\nque ante enemigos mil\nno temblará ni aun cuando esté,",
+      "rawTimestamp": "00:07:00",
+      "startMs": 7000,
+      "endMs": 24000,
+      "durationMs": 17000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "ni aun cuando esté",
+        "en la miseria vil,",
+        "en la miseria vil."
+      ],
+      "text": "ni aun cuando esté\nen la miseria vil,\nen la miseria vil.",
+      "rawTimestamp": "00:24:00",
+      "startMs": 24000,
+      "endMs": 38000,
+      "durationMs": 14000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Tal fe, que no se quejará",
+        "ni bajo corrección,",
+        "en hora amarga afirmará,"
+      ],
+      "text": "Tal fe, que no se quejará\nni bajo corrección,\nen hora amarga afirmará,",
+      "rawTimestamp": "00:38:00",
+      "startMs": 38000,
+      "endMs": 55000,
+      "durationMs": 17000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "afirmará",
+        "en Dios el corazón,",
+        "en Dios el corazón."
+      ],
+      "text": "afirmará\nen Dios el corazón,\nen Dios el corazón.",
+      "rawTimestamp": "00:55:00",
+      "startMs": 55000,
+      "endMs": 69000,
+      "durationMs": 14000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Refulge más si hay tempestad",
+        "rugiendo en derredor,",
+        "y cruzará la oscuridad,"
+      ],
+      "text": "Refulge más si hay tempestad\nrugiendo en derredor,\ny cruzará la oscuridad,",
+      "rawTimestamp": "01:09:00",
+      "startMs": 69000,
+      "endMs": 85000,
+      "durationMs": 16000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "la oscuridad",
+        "sin dudas ni temor,",
+        "sin dudas ni temor."
+      ],
+      "text": "la oscuridad\nsin dudas ni temor,\nsin dudas ni temor.",
+      "rawTimestamp": "01:25:00",
+      "startMs": 85000,
+      "endMs": 100000,
+      "durationMs": 15000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Oh, dame a mí, Señor, tal fe,",
+        "y, venga bien o mal,",
+        "estando aquí gustar podré,"
+      ],
+      "text": "Oh, dame a mí, Señor, tal fe,\ny, venga bien o mal,\nestando aquí gustar podré,",
+      "rawTimestamp": "01:40:00",
+      "startMs": 100000,
+      "endMs": 116000,
+      "durationMs": 16000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "gustar podré",
+        "la dicha celestial,",
+        "la dicha celestial."
+      ],
+      "text": "gustar podré\nla dicha celestial,\nla dicha celestial.",
+      "rawTimestamp": "01:56:00",
+      "startMs": 116000,
+      "endMs": 136045,
+      "durationMs": 20045
+    }
+  ]
+}

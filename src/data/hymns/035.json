@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 35,
+  "paddedNumber": "035",
+  "title": "Oye, oh Señor",
+  "bibleReference": "Salmo 88:2",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "035 - Oye, oh Senor.mp3",
+      "durationMs": 57626
+    },
+    "instrumental": {
+      "file": "035 - Oye, oh Senor.mp3",
+      "durationMs": 57835
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Oye, oh Señor"
+      ],
+      "text": "Oye, oh Señor",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 21000,
+      "durationMs": 21000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Oye, oh Señor, nuestra oración;",
+        "tu faz inclina hoy, y danos tu paz.",
+        "Amén."
+      ],
+      "text": "Oye, oh Señor, nuestra oración;\ntu faz inclina hoy, y danos tu paz.\nAmén.",
+      "rawTimestamp": "00:21:00",
+      "startMs": 21000,
+      "endMs": 57626,
+      "durationMs": 36626
+    }
+  ]
+}

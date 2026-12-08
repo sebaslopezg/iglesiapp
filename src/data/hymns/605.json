@@ -1,0 +1,94 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 605,
+  "paddedNumber": "605",
+  "title": "Jesús tiene tiempo",
+  "bibleReference": "Mateo 19:13-15",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "605 - Jesus tiene tiempo.mp3",
+      "durationMs": 82745
+    },
+    "instrumental": {
+      "file": "605 - Jesus tiene tiempo.mp3",
+      "durationMs": 63791
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Jesús tiene tiempo"
+      ],
+      "text": "Jesús tiene tiempo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 5000,
+      "durationMs": 5000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Mientras Jesús enseñaba a la",
+        "gente,",
+        "madres traían sus niños a él."
+      ],
+      "text": "Mientras Jesús enseñaba a la\ngente,\nmadres traían sus niños a él.",
+      "rawTimestamp": "00:05:00",
+      "startMs": 5000,
+      "endMs": 18000,
+      "durationMs": 13000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "\"Salgan, no estorben\", dijeron",
+        "algunos;",
+        "\"no tiene tiempo, salid\"."
+      ],
+      "text": "\"Salgan, no estorben\", dijeron\nalgunos;\n\"no tiene tiempo, salid\".",
+      "rawTimestamp": "00:18:00",
+      "startMs": 18000,
+      "endMs": 30000,
+      "durationMs": 12000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "\"Porfavor, den lugar, que se",
+        "acerquen a mí;",
+        "vengan ya, sin temor, pues los",
+        "quiero recibir."
+      ],
+      "text": "\"Porfavor, den lugar, que se\nacerquen a mí;\nvengan ya, sin temor, pues los\nquiero recibir.",
+      "rawTimestamp": "00:30:00",
+      "startMs": 30000,
+      "endMs": 44000,
+      "durationMs": 14000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Para dar bendición tengo tiempo",
+        "y amor;",
+        "de los niños mi reino será\"."
+      ],
+      "text": "Para dar bendición tengo tiempo\ny amor;\nde los niños mi reino será\".",
+      "rawTimestamp": "00:44:00",
+      "startMs": 44000,
+      "endMs": 82745,
+      "durationMs": 38745
+    }
+  ]
+}

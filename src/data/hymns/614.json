@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 614,
+  "paddedNumber": "614",
+  "title": "Amenes",
+  "bibleReference": null,
+  "syncStatus": "incomplete_timestamps",
+  "audio": {
+    "sung": {
+      "file": "614 - Amenes.mp3",
+      "durationMs": 11467
+    },
+    "instrumental": {
+      "file": "614 - Amenes.mp3",
+      "durationMs": 11468
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Amenes"
+      ],
+      "text": "Amenes",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": null,
+      "durationMs": null
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Amen.",
+        "Amen.",
+        "Amen.",
+        "Amen, Amen, Amen."
+      ],
+      "text": "Amen.\nAmen.\nAmen.\nAmen, Amen, Amen.",
+      "rawTimestamp": null,
+      "startMs": null,
+      "endMs": null,
+      "durationMs": null
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Amen.",
+        "Amen, Amen.",
+        "Amen."
+      ],
+      "text": "Amen.\nAmen, Amen.\nAmen.",
+      "rawTimestamp": null,
+      "startMs": null,
+      "endMs": null,
+      "durationMs": null
+    }
+  ]
+}

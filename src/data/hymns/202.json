@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 202,
+  "paddedNumber": "202",
+  "title": "Danos el fuego",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "202 - Danos el fuego.mp3",
+      "durationMs": 165355
+    },
+    "instrumental": {
+      "file": "202 - Danos el fuego.mp3",
+      "durationMs": 167365
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Danos el fuego"
+      ],
+      "text": "Danos el fuego",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 22000,
+      "durationMs": 22000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Danos el fuego que ardió",
+        "en hombres tales cual Daniel,",
+        "ue en rudas pruebas lo guardó",
+        "y lo mantuvo siempre fiel."
+      ],
+      "text": "Danos el fuego que ardió\nen hombres tales cual Daniel,\nue en rudas pruebas lo guardó\ny lo mantuvo siempre fiel.",
+      "rawTimestamp": "00:22:00",
+      "startMs": 22000,
+      "endMs": 54000,
+      "durationMs": 32000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Danos la llama que animó",
+        "la fe potente de Abraham,",
+        "que a Pablo un gran valor le dio,",
+        "y amor profundo al joven Juan."
+      ],
+      "text": "Danos la llama que animó\nla fe potente de Abraham,\nque a Pablo un gran valor le dio,\ny amor profundo al joven Juan.",
+      "rawTimestamp": "00:54:00",
+      "startMs": 54000,
+      "endMs": 86000,
+      "durationMs": 32000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Danos del cielo la virtud,",
+        "la que a Elías dio poder.",
+        "Danos tu divinal salud,",
+        "tu fe y tu gracia a conocer."
+      ],
+      "text": "Danos del cielo la virtud,\nla que a Elías dio poder.\nDanos tu divinal salud,\ntu fe y tu gracia a conocer.",
+      "rawTimestamp": "01:26:00",
+      "startMs": 86000,
+      "endMs": 119000,
+      "durationMs": 33000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "Pronto en la nubes volverás;",
+        "ecesitamos más fervor;",
+        "te imploramos además:",
+        "Danos tu Espíritu, Señor."
+      ],
+      "text": "Pronto en la nubes volverás;\necesitamos más fervor;\nte imploramos además:\nDanos tu Espíritu, Señor.",
+      "rawTimestamp": "01:59:00",
+      "startMs": 119000,
+      "endMs": 165355,
+      "durationMs": 46355
+    }
+  ]
+}

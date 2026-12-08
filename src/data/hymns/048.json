@@ -1,0 +1,154 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 48,
+  "paddedNumber": "048",
+  "title": "Oh Dios, si he ofendido un corazón",
+  "bibleReference": "Salmo 130:4",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "048 - Oh Dios, si he ofendido un corazon.mp3",
+      "durationMs": 125858
+    },
+    "instrumental": {
+      "file": "048 - Oh Dios, si he ofendido un corazon.mp3",
+      "durationMs": 125858
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Oh Dios, si he ofendido un corazón"
+      ],
+      "text": "Oh Dios, si he ofendido un corazón",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 14000,
+      "durationMs": 14000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Oh Dios, si he ofendido un",
+        "corazón,",
+        "si he sido causa de su perdición,"
+      ],
+      "text": "Oh Dios, si he ofendido un\ncorazón,\nsi he sido causa de su perdición,",
+      "rawTimestamp": "00:14:00",
+      "startMs": 14000,
+      "endMs": 27000,
+      "durationMs": 13000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "si he andado hoy sin",
+        "discreción",
+        "te imploro perdón."
+      ],
+      "text": "si he andado hoy sin\ndiscreción\nte imploro perdón.",
+      "rawTimestamp": "00:27:00",
+      "startMs": 27000,
+      "endMs": 40000,
+      "durationMs": 13000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Si he proferido voces de",
+        "maldad,",
+        "faltando en demostrar la",
+        "caridad,"
+      ],
+      "text": "Si he proferido voces de\nmaldad,\nfaltando en demostrar la\ncaridad,",
+      "rawTimestamp": "00:40:00",
+      "startMs": 40000,
+      "endMs": 53000,
+      "durationMs": 13000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "oh santo Dios, buscándote en",
+        "verdad",
+        "te imploro perdón."
+      ],
+      "text": "oh santo Dios, buscándote en\nverdad\nte imploro perdón.",
+      "rawTimestamp": "00:53:00",
+      "startMs": 53000,
+      "endMs": 66000,
+      "durationMs": 13000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Si he sido perezoso en",
+        "trabajar,",
+        "dejando mi deber sin realizar"
+      ],
+      "text": "Si he sido perezoso en\ntrabajar,\ndejando mi deber sin realizar",
+      "rawTimestamp": "01:06:00",
+      "startMs": 66000,
+      "endMs": 80000,
+      "durationMs": 14000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "en vez de hacer tu celestial",
+        "mandar,",
+        "te imploro perdón."
+      ],
+      "text": "en vez de hacer tu celestial\nmandar,\nte imploro perdón.",
+      "rawTimestamp": "01:20:00",
+      "startMs": 80000,
+      "endMs": 93000,
+      "durationMs": 13000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Tú, del contrito, fiel perdonador,",
+        "que atiendes al clamor del",
+        "pecador,"
+      ],
+      "text": "Tú, del contrito, fiel perdonador,\nque atiendes al clamor del\npecador,",
+      "rawTimestamp": "01:33:00",
+      "startMs": 93000,
+      "endMs": 106000,
+      "durationMs": 13000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "perdóname y guárdame en tu",
+        "amor,",
+        "por Cristo. Amén."
+      ],
+      "text": "perdóname y guárdame en tu\namor,\npor Cristo. Amén.",
+      "rawTimestamp": "01:46:00",
+      "startMs": 106000,
+      "endMs": 125858,
+      "durationMs": 19858
+    }
+  ]
+}

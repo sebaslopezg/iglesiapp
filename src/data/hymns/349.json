@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 349,
+  "paddedNumber": "349",
+  "title": "Gran gozo hay en mi alma hoy",
+  "bibleReference": "1 Pedro 1:8",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "349 - Gran gozo hay en mi alma hoy.mp3",
+      "durationMs": 179592
+    },
+    "instrumental": {
+      "file": "349 - Gran gozo hay en mi alma hoy.mp3",
+      "durationMs": 179853
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Gran gozo hay en mi alma hoy"
+      ],
+      "text": "Gran gozo hay en mi alma hoy",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Gran gozo hay en mi alma hoy:",
+        "Jesús conmigo está;",
+        "contento con su amor estoy,",
+        "su dulce paz me da."
+      ],
+      "text": "Gran gozo hay en mi alma hoy:\nJesús conmigo está;\ncontento con su amor estoy,\nsu dulce paz me da.",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 29000,
+      "durationMs": 20000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Brilla el sol de Cristo en mi alma;",
+        "cada día voy feliz así.",
+        "Su faz sonriente al contemplar,",
+        "icuánto gozo siento en mí!"
+      ],
+      "text": "Brilla el sol de Cristo en mi alma;\ncada día voy feliz así.\nSu faz sonriente al contemplar,\nicuánto gozo siento en mí!",
+      "rawTimestamp": "00:29:00",
+      "startMs": 29000,
+      "endMs": 50000,
+      "durationMs": 21000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "En mi alma hay melodías hoy,",
+        "canciones a mi Rey.",
+        "Feliz y libre en Cristo soy",
+        "y salvo por la fe."
+      ],
+      "text": "En mi alma hay melodías hoy,\ncanciones a mi Rey.\nFeliz y libre en Cristo soy\ny salvo por la fe.",
+      "rawTimestamp": "00:50:00",
+      "startMs": 50000,
+      "endMs": 71000,
+      "durationMs": 21000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Brilla el sol de Cristo en mi alma;",
+        "cada día voy feliz así.",
+        "Su faz sonriente al contemplar,",
+        "icuánto gozo siento en mí!"
+      ],
+      "text": "Brilla el sol de Cristo en mi alma;\ncada día voy feliz así.\nSu faz sonriente al contemplar,\nicuánto gozo siento en mí!",
+      "rawTimestamp": "01:11:00",
+      "startMs": 71000,
+      "endMs": 92000,
+      "durationMs": 21000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Paz plena tengo en mi alma hoy,",
+        "pues Cristo me salvó.",
+        "Mis hierros rotos quedan ya:",
+        "Jesús me libertó."
+      ],
+      "text": "Paz plena tengo en mi alma hoy,\npues Cristo me salvó.\nMis hierros rotos quedan ya:\nJesús me libertó.",
+      "rawTimestamp": "01:32:00",
+      "startMs": 92000,
+      "endMs": 113000,
+      "durationMs": 21000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Brilla el sol de Cristo en mi alma;",
+        "cada día voy feliz así.",
+        "Su faz sonriente al contemplar,",
+        "icuánto gozo siento en mí!"
+      ],
+      "text": "Brilla el sol de Cristo en mi alma;\ncada día voy feliz así.\nSu faz sonriente al contemplar,\nicuánto gozo siento en mí!",
+      "rawTimestamp": "01:53:00",
+      "startMs": 113000,
+      "endMs": 133000,
+      "durationMs": 20000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "En mi alma hoy reina gratitud",
+        "y loores a Jesús.",
+        "En su presencia hay virtud,",
+        "hay gozo en su luz."
+      ],
+      "text": "En mi alma hoy reina gratitud\ny loores a Jesús.\nEn su presencia hay virtud,\nhay gozo en su luz.",
+      "rawTimestamp": "02:13:00",
+      "startMs": 133000,
+      "endMs": 154000,
+      "durationMs": 21000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Brilla el sol de Cristo en mi alma;",
+        "cada día voy feliz así.",
+        "Su faz sonriente al contemplar,",
+        "icuánto gozo siento en mí!"
+      ],
+      "text": "Brilla el sol de Cristo en mi alma;\ncada día voy feliz así.\nSu faz sonriente al contemplar,\nicuánto gozo siento en mí!",
+      "rawTimestamp": "02:34:00",
+      "startMs": 154000,
+      "endMs": 179592,
+      "durationMs": 25592
+    }
+  ]
+}

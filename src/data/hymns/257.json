@@ -1,0 +1,154 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 257,
+  "paddedNumber": "257",
+  "title": "Oh ven, te invito, Cristo",
+  "bibleReference": "Lucas 2:7",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "257 - Oh ven, te invito, Cristo.mp3",
+      "durationMs": 177502
+    },
+    "instrumental": {
+      "file": "257 - Oh ven, te invito, Cristo.mp3",
+      "durationMs": 177450
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Oh ven, te invito, Cristo"
+      ],
+      "text": "Oh ven, te invito, Cristo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 14000,
+      "durationMs": 14000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Al venir al mundo dejaste atrás",
+        "tu corona y majestad.",
+        "Pero solo un pobre pesebre aquí",
+        "te albergó aunque eras Rey."
+      ],
+      "text": "Al venir al mundo dejaste atrás\ntu corona y majestad.\nPero solo un pobre pesebre aquí\nte albergó aunque eras Rey.",
+      "rawTimestamp": "00:14:00",
+      "startMs": 14000,
+      "endMs": 39000,
+      "durationMs": 25000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh! ven, te invito, Cristo,",
+        "a morar en mi corazón."
+      ],
+      "text": "iOh! ven, te invito, Cristo,\na morar en mi corazón.",
+      "rawTimestamp": "00:39:00",
+      "startMs": 39000,
+      "endMs": 52000,
+      "durationMs": 13000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Todo el cielo oyó el cántico sin par",
+        "de los ángeles en Belén.",
+        "Pero casi nadie te recibió,",
+        "aunque eras el Salvador."
+      ],
+      "text": "Todo el cielo oyó el cántico sin par\nde los ángeles en Belén.\nPero casi nadie te recibió,\naunque eras el Salvador.",
+      "rawTimestamp": "00:52:00",
+      "startMs": 52000,
+      "endMs": 76000,
+      "durationMs": 24000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh! ven, te invito, Cristo,",
+        "a morar en mi corazón."
+      ],
+      "text": "iOh! ven, te invito, Cristo,\na morar en mi corazón.",
+      "rawTimestamp": "01:16:00",
+      "startMs": 76000,
+      "endMs": 89000,
+      "durationMs": 13000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "En las cuevas duermen las zorras",
+        "bien",
+        "y las aves al nido van.",
+        "Pero tú no hallaste do reposar,",
+        "aunque eras el Creador."
+      ],
+      "text": "En las cuevas duermen las zorras\nbien\ny las aves al nido van.\nPero tú no hallaste do reposar,\naunque eras el Creador.",
+      "rawTimestamp": "01:29:00",
+      "startMs": 89000,
+      "endMs": 113000,
+      "durationMs": 24000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iOh! ven, te invito, Cristo,",
+        "a morar en mi corazón."
+      ],
+      "text": "iOh! ven, te invito, Cristo,\na morar en mi corazón.",
+      "rawTimestamp": "01:53:00",
+      "startMs": 113000,
+      "endMs": 128000,
+      "durationMs": 15000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Pronto la trompeta resonará,",
+        "victorioso vendrás, Señor.",
+        "Con alegre voz tú me llamarás",
+        "a vivir siempre junto a ti."
+      ],
+      "text": "Pronto la trompeta resonará,\nvictorioso vendrás, Señor.\nCon alegre voz tú me llamarás\na vivir siempre junto a ti.",
+      "rawTimestamp": "02:08:00",
+      "startMs": 128000,
+      "endMs": 153000,
+      "durationMs": 25000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "iQué gozo tendré aquel día",
+        "cuando vuelvas, Jesús, por mí!"
+      ],
+      "text": "iQué gozo tendré aquel día\ncuando vuelvas, Jesús, por mí!",
+      "rawTimestamp": "02:33:00",
+      "startMs": 153000,
+      "endMs": 177502,
+      "durationMs": 24502
+    }
+  ]
+}

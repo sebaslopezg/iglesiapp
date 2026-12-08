@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 574,
+  "paddedNumber": "574",
+  "title": "Testimonio",
+  "bibleReference": "Mateo 24:14",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "574 - Testimonio.mp3",
+      "durationMs": 141557
+    },
+    "instrumental": {
+      "file": "574 - Testimonio.mp3",
+      "durationMs": 142080
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Testimonio"
+      ],
+      "text": "Testimonio",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 17000,
+      "durationMs": 17000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "En mi vivir voy a decir que Cristo",
+        "murió por mí en la cruz y me salvó.",
+        "En mi vivir voy a decir que Cristo",
+        "me prometió que pronto volverá."
+      ],
+      "text": "En mi vivir voy a decir que Cristo\nmurió por mí en la cruz y me salvó.\nEn mi vivir voy a decir que Cristo\nme prometió que pronto volverá.",
+      "rawTimestamp": "00:17:00",
+      "startMs": 17000,
+      "endMs": 38000,
+      "durationMs": 21000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Al cantar lleno de felicidad,",
+        "mi vivir mostrará quién es Jesús.",
+        "Al cantar lleno de felicidad,",
+        "quiero ser la razón de vida y luz."
+      ],
+      "text": "Al cantar lleno de felicidad,\nmi vivir mostrará quién es Jesús.\nAl cantar lleno de felicidad,\nquiero ser la razón de vida y luz.",
+      "rawTimestamp": "00:38:00",
+      "startMs": 38000,
+      "endMs": 57000,
+      "durationMs": 19000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "En mi hablar voy a contar que Cristo",
+        "murió por mí en la cruz y me salvó.",
+        "En mi hablar voy a contar que Cristo",
+        "me prometió que pronto volverá."
+      ],
+      "text": "En mi hablar voy a contar que Cristo\nmurió por mí en la cruz y me salvó.\nEn mi hablar voy a contar que Cristo\nme prometió que pronto volverá.",
+      "rawTimestamp": "00:57:00",
+      "startMs": 57000,
+      "endMs": 77000,
+      "durationMs": 20000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Al cantar lleno de felicidad,",
+        "mi hablar contará quién es Jesús.",
+        "Al cantar lleno de felicidad,",
+        "quiero ser la razón de vida y luz."
+      ],
+      "text": "Al cantar lleno de felicidad,\nmi hablar contará quién es Jesús.\nAl cantar lleno de felicidad,\nquiero ser la razón de vida y luz.",
+      "rawTimestamp": "01:17:00",
+      "startMs": 77000,
+      "endMs": 96000,
+      "durationMs": 19000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "En mi reír voy a mostrar que Cristo",
+        "murió por mí en la cruz y me salvó.",
+        "En mi reír voy a mostrar que Cristo",
+        "me prometió que pronto volverá."
+      ],
+      "text": "En mi reír voy a mostrar que Cristo\nmurió por mí en la cruz y me salvó.\nEn mi reír voy a mostrar que Cristo\nme prometió que pronto volverá.",
+      "rawTimestamp": "01:36:00",
+      "startMs": 96000,
+      "endMs": 116000,
+      "durationMs": 20000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Al cantar lleno de felicidad,",
+        "mi reír mostrará quién es Jesús.",
+        "Al cantar lleno de felicidad,",
+        "quiero ser la razón de vida y luz."
+      ],
+      "text": "Al cantar lleno de felicidad,\nmi reír mostrará quién es Jesús.\nAl cantar lleno de felicidad,\nquiero ser la razón de vida y luz.",
+      "rawTimestamp": "01:56:00",
+      "startMs": 116000,
+      "endMs": 141557,
+      "durationMs": 25557
+    }
+  ]
+}

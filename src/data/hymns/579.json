@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 579,
+  "paddedNumber": "579",
+  "title": "La fuente veo",
+  "bibleReference": "Zacarías 13:1",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "579 - La fuente veo.mp3",
+      "durationMs": 188107
+    },
+    "instrumental": {
+      "file": "579 - La fuente veo.mp3",
+      "durationMs": 188264
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "La fuente veo"
+      ],
+      "text": "La fuente veo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 20000,
+      "durationMs": 20000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "La fuente veo carmesí,",
+        "el ancho manantial,",
+        "que de Jesús, mi Salvador,",
+        "emana perennal."
+      ],
+      "text": "La fuente veo carmesí,\nel ancho manantial,\nque de Jesús, mi Salvador,\nemana perennal.",
+      "rawTimestamp": "00:20:00",
+      "startMs": 20000,
+      "endMs": 40000,
+      "durationMs": 20000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "La fuente veo carmesí;",
+        "con su poder me limpia a mí.",
+        "iOh, gloria a Dios!, me limpia a mí,",
+        "me limpia, joh sí!, me limpia a mí."
+      ],
+      "text": "La fuente veo carmesí;\ncon su poder me limpia a mí.\niOh, gloria a Dios!, me limpia a mí,\nme limpia, joh sí!, me limpia a mí.",
+      "rawTimestamp": "00:40:00",
+      "startMs": 40000,
+      "endMs": 60000,
+      "durationMs": 20000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Soy nueva criatura en él;",
+        "me hizo renacer,",
+        "y el hombre viejo nunca más",
+        "podrá prevalecer."
+      ],
+      "text": "Soy nueva criatura en él;\nme hizo renacer,\ny el hombre viejo nunca más\npodrá prevalecer.",
+      "rawTimestamp": "01:00:00",
+      "startMs": 60000,
+      "endMs": 80000,
+      "durationMs": 20000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "La fuente veo carmesí;",
+        "con su poder me limpia a mí.",
+        "iOh, gloria a Dios!, me limpia a mí,",
+        "me limpia, joh sí!, me limpia a mí."
+      ],
+      "text": "La fuente veo carmesí;\ncon su poder me limpia a mí.\niOh, gloria a Dios!, me limpia a mí,\nme limpia, joh sí!, me limpia a mí.",
+      "rawTimestamp": "01:20:00",
+      "startMs": 80000,
+      "endMs": 100000,
+      "durationMs": 20000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Gozoso espero ir con Jesús",
+        "a mi celeste hogar;",
+        "allí, cual fuente, de la cruz",
+        "su amor ha de manar."
+      ],
+      "text": "Gozoso espero ir con Jesús\na mi celeste hogar;\nallí, cual fuente, de la cruz\nsu amor ha de manar.",
+      "rawTimestamp": "01:40:00",
+      "startMs": 100000,
+      "endMs": 120000,
+      "durationMs": 20000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "La fuente veo carmesí;",
+        "con su poder me limpia a mí.",
+        "iOh, gloria a Dios!, me limpia a mí,",
+        "me limpia, joh sí!, me limpia a mí."
+      ],
+      "text": "La fuente veo carmesí;\ncon su poder me limpia a mí.\niOh, gloria a Dios!, me limpia a mí,\nme limpia, joh sí!, me limpia a mí.",
+      "rawTimestamp": "02:00:00",
+      "startMs": 120000,
+      "endMs": 140000,
+      "durationMs": 20000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Anhelo en la luz a andar",
+        "sin el mundano error;",
+        "deseo un limpio corazón",
+        "que agrade al Salvador."
+      ],
+      "text": "Anhelo en la luz a andar\nsin el mundano error;\ndeseo un limpio corazón\nque agrade al Salvador.",
+      "rawTimestamp": "02:20:00",
+      "startMs": 140000,
+      "endMs": 161000,
+      "durationMs": 21000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "La fuente veo carmesí;",
+        "con su poder me limpia a mí.",
+        "iOh, gloria a Dios!, me limpia a mí,",
+        "me limpia, joh sí!, me limpia a mí."
+      ],
+      "text": "La fuente veo carmesí;\ncon su poder me limpia a mí.\niOh, gloria a Dios!, me limpia a mí,\nme limpia, joh sí!, me limpia a mí.",
+      "rawTimestamp": "02:41:00",
+      "startMs": 161000,
+      "endMs": 188107,
+      "durationMs": 27107
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 590,
+  "paddedNumber": "590",
+  "title": "Guía a ti, Señor",
+  "bibleReference": "Isaías 54:13",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "590 - Guia a ti, Senor.mp3",
+      "durationMs": 200986
+    },
+    "instrumental": {
+      "file": "590 - Guia a ti, Senor.mp3",
+      "durationMs": 201613
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Guía a ti, Señor"
+      ],
+      "text": "Guía a ti, Señor",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 15000,
+      "durationMs": 15000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Guía a ti, Señor, guía a ti",
+        "los hijos tiernos que me has",
+        "dado a mí."
+      ],
+      "text": "Guía a ti, Señor, guía a ti\nlos hijos tiernos que me has\ndado a mí.",
+      "rawTimestamp": "00:15:00",
+      "startMs": 15000,
+      "endMs": 39000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "iOh, portu grande amor, guíalos,",
+        "Dios, a ti!"
+      ],
+      "text": "iOh, portu grande amor, guíalos,\nDios, a ti!",
+      "rawTimestamp": "00:39:00",
+      "startMs": 39000,
+      "endMs": 50000,
+      "durationMs": 11000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Guíalos, Dios, a ti,",
+        "guíalos, sí."
+      ],
+      "text": "Guíalos, Dios, a ti,\nguíalos, sí.",
+      "rawTimestamp": "00:50:00",
+      "startMs": 50000,
+      "endMs": 61000,
+      "durationMs": 11000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Cuando del mundo vean el",
+        "esplendor,",
+        "entonces guárdalos del tentador."
+      ],
+      "text": "Cuando del mundo vean el\nesplendor,\nentonces guárdalos del tentador.",
+      "rawTimestamp": "01:01:00",
+      "startMs": 61000,
+      "endMs": 83000,
+      "durationMs": 22000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "De sus engaños iOh, guíalos, Dios,",
+        "a ti!"
+      ],
+      "text": "De sus engaños iOh, guíalos, Dios,\na ti!",
+      "rawTimestamp": "01:23:00",
+      "startMs": 83000,
+      "endMs": 95000,
+      "durationMs": 12000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Guíalos, Dios, a ti,",
+        "guíalos, sí."
+      ],
+      "text": "Guíalos, Dios, a ti,\nguíalos, sí.",
+      "rawTimestamp": "01:35:00",
+      "startMs": 95000,
+      "endMs": 105000,
+      "durationMs": 10000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Los niños a salvar vino Jesús,",
+        "y anduvo sin pecar hasta la cruz.",
+        "Suplico portu amor: jguíalos, Dios,",
+        "a ti!"
+      ],
+      "text": "Los niños a salvar vino Jesús,\ny anduvo sin pecar hasta la cruz.\nSuplico portu amor: jguíalos, Dios,\na ti!",
+      "rawTimestamp": "01:45:00",
+      "startMs": 105000,
+      "endMs": 139000,
+      "durationMs": 34000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Guíalos, Dios, a ti,",
+        "guíalos, sí."
+      ],
+      "text": "Guíalos, Dios, a ti,\nguíalos, sí.",
+      "rawTimestamp": "02:19:00",
+      "startMs": 139000,
+      "endMs": 149000,
+      "durationMs": 10000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Aunque me falte fe quiero creer",
+        "que este precioso don quieres",
+        "tener:"
+      ],
+      "text": "Aunque me falte fe quiero creer\nque este precioso don quieres\ntener:",
+      "rawTimestamp": "02:29:00",
+      "startMs": 149000,
+      "endMs": 172000,
+      "durationMs": 23000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "tiernos de corazón, hoy los",
+        "devuelvo a ti."
+      ],
+      "text": "tiernos de corazón, hoy los\ndevuelvo a ti.",
+      "rawTimestamp": "02:52:00",
+      "startMs": 172000,
+      "endMs": 184000,
+      "durationMs": 12000
+    },
+    {
+      "index": 12,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Guíalos, Dios, a ti,",
+        "guíalos, sí."
+      ],
+      "text": "Guíalos, Dios, a ti,\nguíalos, sí.",
+      "rawTimestamp": "03:04:00",
+      "startMs": 184000,
+      "endMs": 200986,
+      "durationMs": 16986
+    }
+  ]
+}

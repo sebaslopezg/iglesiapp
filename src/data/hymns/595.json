@@ -1,0 +1,108 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 595,
+  "paddedNumber": "595",
+  "title": "Feliz hogar",
+  "bibleReference": "Efesios 5:25",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "595 - Feliz hogar.mp3",
+      "durationMs": 176927
+    },
+    "instrumental": {
+      "file": "595 - Feliz hogar.mp3",
+      "durationMs": 176927
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Feliz hogar"
+      ],
+      "text": "Feliz hogar",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 24000,
+      "durationMs": 24000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Feliz hogar, el que a ti recibe,",
+        "Señor Jesús, el huésped",
+        "de honor."
+      ],
+      "text": "Feliz hogar, el que a ti recibe,\nSeñor Jesús, el huésped\nde honor.",
+      "rawTimestamp": "00:24:00",
+      "startMs": 24000,
+      "endMs": 48000,
+      "durationMs": 24000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Feliz hogar, el que con alegría",
+        "busca servirte siempre con amor."
+      ],
+      "text": "Feliz hogar, el que con alegría\nbusca servirte siempre con amor.",
+      "rawTimestamp": "00:48:00",
+      "startMs": 48000,
+      "endMs": 73000,
+      "durationMs": 25000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Feliz hogar, dichosos los esposos",
+        "que en unidad te buscan,",
+        "oh Señor."
+      ],
+      "text": "Feliz hogar, dichosos los esposos\nque en unidad te buscan,\noh Señor.",
+      "rawTimestamp": "01:13:00",
+      "startMs": 73000,
+      "endMs": 97000,
+      "durationMs": 24000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Tu mano pueda, en toda",
+        "circunstancia,",
+        "rodearlos de un muro protector."
+      ],
+      "text": "Tu mano pueda, en toda\ncircunstancia,\nrodearlos de un muro protector.",
+      "rawTimestamp": "01:37:00",
+      "startMs": 97000,
+      "endMs": 121000,
+      "durationMs": 24000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Feliz hogar, en el que te entregan",
+        "los hijos, Dios, en oración de fe.",
+        "Tiernos aún, aprenden a amarte,",
+        "oyen tu voz, se sientan a tus pies."
+      ],
+      "text": "Feliz hogar, en el que te entregan\nlos hijos, Dios, en oración de fe.\nTiernos aún, aprenden a amarte,\noyen tu voz, se sientan a tus pies.",
+      "rawTimestamp": "02:01:00",
+      "startMs": 121000,
+      "endMs": 176927,
+      "durationMs": 55927
+    }
+  ]
+}

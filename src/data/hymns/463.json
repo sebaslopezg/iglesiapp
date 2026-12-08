@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 463,
+  "paddedNumber": "463",
+  "title": "Mi oración",
+  "bibleReference": "2 Tesalonicenses 1:3",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "463 - Mi oracion.mp3",
+      "durationMs": 87196
+    },
+    "instrumental": {
+      "file": "463 - Mi oracion.mp3",
+      "durationMs": 86857
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Mi oración"
+      ],
+      "text": "Mi oración",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 15000,
+      "durationMs": 15000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Que mi vida, cada día,",
+        "cada paso que dé",
+        "sea un cuadro de amor,",
+        "cual Cristo fue."
+      ],
+      "text": "Que mi vida, cada día,\ncada paso que dé\nsea un cuadro de amor,\ncual Cristo fue.",
+      "rawTimestamp": "00:15:00",
+      "startMs": 15000,
+      "endMs": 33000,
+      "durationMs": 18000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Y que crezca en Jesús,",
+        "que conozca",
+        "más y más de su amor",
+        "y aumente mi fe."
+      ],
+      "text": "Y que crezca en Jesús,\nque conozca\nmás y más de su amor\ny aumente mi fe.",
+      "rawTimestamp": "00:33:00",
+      "startMs": 33000,
+      "endMs": 51000,
+      "durationMs": 18000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Hasta el día feliz",
+        "cuando junto a él",
+        "pueda siempre vivir",
+        "en su gloria:",
+        "es mi oración."
+      ],
+      "text": "Hasta el día feliz\ncuando junto a él\npueda siempre vivir\nen su gloria:\nes mi oración.",
+      "rawTimestamp": "00:51:00",
+      "startMs": 51000,
+      "endMs": 87196,
+      "durationMs": 36196
+    }
+  ]
+}

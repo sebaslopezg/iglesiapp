@@ -1,0 +1,131 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 541,
+  "paddedNumber": "541",
+  "title": "Señor, reposamos",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "541 - Senor, reposamos.mp3",
+      "durationMs": 173766
+    },
+    "instrumental": {
+      "file": "541 - Senor, reposamos.mp3",
+      "durationMs": 174733
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Señor, reposamos"
+      ],
+      "text": "Señor, reposamos",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 18000,
+      "durationMs": 18000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Señor, reposamos en tu santo día,",
+        "cumpliendo el mandato legado",
+        "por ti."
+      ],
+      "text": "Señor, reposamos en tu santo día,\ncumpliendo el mandato legado\npor ti.",
+      "rawTimestamp": "00:18:00",
+      "startMs": 18000,
+      "endMs": 39000,
+      "durationMs": 21000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Reposo buscamos, Dios nuestro,",
+        "en tu seno;",
+        "que así ordenaste en el Sinaí,",
+        "que así ordenaste en el Sinaí."
+      ],
+      "text": "Reposo buscamos, Dios nuestro,\nen tu seno;\nque así ordenaste en el Sinaí,\nque así ordenaste en el Sinaí.",
+      "rawTimestamp": "00:39:00",
+      "startMs": 39000,
+      "endMs": 68000,
+      "durationMs": 29000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Tus hijos se acercan, oh Dios, atu",
+        "trono",
+        "en santa, ferviente, sincera oración,",
+        "pidiéndote escuches su humilde",
+        "plegaria,"
+      ],
+      "text": "Tus hijos se acercan, oh Dios, atu\ntrono\nen santa, ferviente, sincera oración,\npidiéndote escuches su humilde\nplegaria,",
+      "rawTimestamp": "01:08:00",
+      "startMs": 68000,
+      "endMs": 98000,
+      "durationMs": 30000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "y gocen por siempre de tu",
+        "protección,",
+        "y gocen por siempre de tu",
+        "protección."
+      ],
+      "text": "y gocen por siempre de tu\nprotección,\ny gocen por siempre de tu\nprotección.",
+      "rawTimestamp": "01:38:00",
+      "startMs": 98000,
+      "endMs": 118000,
+      "durationMs": 20000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Alienta a tus hijos, que obtengan",
+        "victoria,",
+        "que puedan fielmente tus leyes",
+        "cumplir;"
+      ],
+      "text": "Alienta a tus hijos, que obtengan\nvictoria,\nque puedan fielmente tus leyes\ncumplir;",
+      "rawTimestamp": "01:58:00",
+      "startMs": 118000,
+      "endMs": 138000,
+      "durationMs": 20000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "y cuando vinieres, Señor, en tu",
+        "gloria,",
+        "que puedan por siempre contigo",
+        "vivir,",
+        "que puedan por siempre contigo",
+        "vivir."
+      ],
+      "text": "y cuando vinieres, Señor, en tu\ngloria,\nque puedan por siempre contigo\nvivir,\nque puedan por siempre contigo\nvivir.",
+      "rawTimestamp": "02:18:00",
+      "startMs": 138000,
+      "endMs": 173766,
+      "durationMs": 35766
+    }
+  ]
+}

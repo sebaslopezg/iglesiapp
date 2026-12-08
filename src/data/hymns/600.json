@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 600,
+  "paddedNumber": "600",
+  "title": "Cuando venga Jesucristo",
+  "bibleReference": "Malaquías 3:17",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "600 - Cuando venga Jesucristo.mp3",
+      "durationMs": 202292
+    },
+    "instrumental": {
+      "file": "600 - Cuando venga Jesucristo.mp3",
+      "durationMs": 202762
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Cuando venga Jesucristo"
+      ],
+      "text": "Cuando venga Jesucristo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 31000,
+      "durationMs": 31000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Cuando venga Jesucristo",
+        "en busca de joyas,",
+        "todo niño redimido",
+        "su gema será."
+      ],
+      "text": "Cuando venga Jesucristo\nen busca de joyas,\ntodo niño redimido\nsu gema será.",
+      "rawTimestamp": "00:31:00",
+      "startMs": 31000,
+      "endMs": 51000,
+      "durationMs": 20000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Como estrellas que brillan",
+        "son los niños que le aman;",
+        "son tesoros que adornan",
+        "al Rey y Señor."
+      ],
+      "text": "Como estrellas que brillan\nson los niños que le aman;\nson tesoros que adornan\nal Rey y Señor.",
+      "rawTimestamp": "00:51:00",
+      "startMs": 51000,
+      "endMs": 71000,
+      "durationMs": 20000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Quiere Cristo en su corona",
+        "bri llantes estrellas;",
+        "cada gema que le adorna",
+        "con sangre compró."
+      ],
+      "text": "Quiere Cristo en su corona\nbri llantes estrellas;\ncada gema que le adorna\ncon sangre compró.",
+      "rawTimestamp": "01:11:00",
+      "startMs": 71000,
+      "endMs": 91000,
+      "durationMs": 20000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Como estrellas que brillan",
+        "son los niños que le aman;",
+        "son tesoros que adornan",
+        "al Rey y Señor."
+      ],
+      "text": "Como estrellas que brillan\nson los niños que le aman;\nson tesoros que adornan\nal Rey y Señor.",
+      "rawTimestamp": "01:31:00",
+      "startMs": 91000,
+      "endMs": 111000,
+      "durationMs": 20000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Él escoge por tesoros",
+        "los niños amados,",
+        "y en su seno a los corderos",
+        "recibe Jesús."
+      ],
+      "text": "Él escoge por tesoros\nlos niños amados,\ny en su seno a los corderos\nrecibe Jesús.",
+      "rawTimestamp": "01:51:00",
+      "startMs": 111000,
+      "endMs": 131000,
+      "durationMs": 20000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Como estrellas que brillan",
+        "son los niños que le aman;",
+        "son tesoros que adornan",
+        "al Rey y Señor."
+      ],
+      "text": "Como estrellas que brillan\nson los niños que le aman;\nson tesoros que adornan\nal Rey y Señor.",
+      "rawTimestamp": "02:11:00",
+      "startMs": 131000,
+      "endMs": 151000,
+      "durationMs": 20000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Si los niños y las niñas",
+        "acuden a Cristo,",
+        "bellas joyas, escogidas,",
+        "serán para él."
+      ],
+      "text": "Si los niños y las niñas\nacuden a Cristo,\nbellas joyas, escogidas,\nserán para él.",
+      "rawTimestamp": "02:31:00",
+      "startMs": 151000,
+      "endMs": 171000,
+      "durationMs": 20000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Como estrellas que brillan",
+        "son los niños que le aman;",
+        "son tesoros que adornan",
+        "al Rey y Señor."
+      ],
+      "text": "Como estrellas que brillan\nson los niños que le aman;\nson tesoros que adornan\nal Rey y Señor.",
+      "rawTimestamp": "02:51:00",
+      "startMs": 171000,
+      "endMs": 202292,
+      "durationMs": 31292
+    }
+  ]
+}

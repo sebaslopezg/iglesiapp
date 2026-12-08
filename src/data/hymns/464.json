@@ -1,0 +1,124 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 464,
+  "paddedNumber": "464",
+  "title": "Ven, inspíranos",
+  "bibleReference": "Salmo 115:17, 18",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "464 - Ven, inspiranos.mp3",
+      "durationMs": 141244
+    },
+    "instrumental": {
+      "file": "464 - Ven, inspiranos.mp3",
+      "durationMs": 141401
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Ven, inspíranos"
+      ],
+      "text": "Ven, inspíranos",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 14000,
+      "durationMs": 14000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Ven, inspíranos; ven, enséñanos;",
+        "Señor, por medio de tu Espíritu."
+      ],
+      "text": "Ven, inspíranos; ven, enséñanos;\nSeñor, por medio de tu Espíritu.",
+      "rawTimestamp": "00:14:00",
+      "startMs": 14000,
+      "endMs": 30000,
+      "durationMs": 16000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Ven, anímanos; ven,",
+        "transfórmanos;",
+        "Señor, con tu poder y gloria."
+      ],
+      "text": "Ven, anímanos; ven,\ntransfórmanos;\nSeñor, con tu poder y gloria.",
+      "rawTimestamp": "00:30:00",
+      "startMs": 30000,
+      "endMs": 45000,
+      "durationMs": 15000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Señor, queremos dar loor",
+        "en gratitud a ti.",
+        "Acepta nuestro corazón;",
+        "Ven y transfórmalo hoy."
+      ],
+      "text": "Señor, queremos dar loor\nen gratitud a ti.\nAcepta nuestro corazón;\nVen y transfórmalo hoy.",
+      "rawTimestamp": "00:45:00",
+      "startMs": 45000,
+      "endMs": 74000,
+      "durationMs": 29000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Ven, ayúdanos; ven,",
+        "consuélanos;",
+        "Señor, concédenos tu",
+        "dulce paz."
+      ],
+      "text": "Ven, ayúdanos; ven,\nconsuélanos;\nSeñor, concédenos tu\ndulce paz.",
+      "rawTimestamp": "01:14:00",
+      "startMs": 74000,
+      "endMs": 90000,
+      "durationMs": 16000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Danos tu poder para obedecer",
+        "y amarte por tu sacrificio."
+      ],
+      "text": "Danos tu poder para obedecer\ny amarte por tu sacrificio.",
+      "rawTimestamp": "01:30:00",
+      "startMs": 90000,
+      "endMs": 104000,
+      "durationMs": 14000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Señor, queremos dar loor",
+        "en gratitud a ti.",
+        "Acepta nuestro corazón;",
+        "Ven y transfórmalo hoy."
+      ],
+      "text": "Señor, queremos dar loor\nen gratitud a ti.\nAcepta nuestro corazón;\nVen y transfórmalo hoy.",
+      "rawTimestamp": "01:44:00",
+      "startMs": 104000,
+      "endMs": 141244,
+      "durationMs": 37244
+    }
+  ]
+}

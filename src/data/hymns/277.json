@@ -1,0 +1,151 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 277,
+  "paddedNumber": "277",
+  "title": "Amarte más",
+  "bibleReference": "1 Juan 4:19",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "277 - Amarte mas.mp3",
+      "durationMs": 203232
+    },
+    "instrumental": {
+      "file": "277 - Amarte mas.mp3",
+      "durationMs": 203233
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Amarte más"
+      ],
+      "text": "Amarte más",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Amarte más, Jesús, anhelo hoy;",
+        "oye mi humilde voz, pues tuyo",
+        "soy."
+      ],
+      "text": "Amarte más, Jesús, anhelo hoy;\noye mi humilde voz, pues tuyo\nsoy.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 33000,
+      "durationMs": 23000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Esta es mi oración: Quiero amarte",
+        "más;",
+        "amarte más, amarte más."
+      ],
+      "text": "Esta es mi oración: Quiero amarte\nmás;\namarte más, amarte más.",
+      "rawTimestamp": "00:33:00",
+      "startMs": 33000,
+      "endMs": 57000,
+      "durationMs": 24000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Del mundo el placer, antes",
+        "busqué;",
+        "mas por amor a ti, todo dejé."
+      ],
+      "text": "Del mundo el placer, antes\nbusqué;\nmas por amor a ti, todo dejé.",
+      "rawTimestamp": "00:57:00",
+      "startMs": 57000,
+      "endMs": 80000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Esta es mi oración: Quiero amarte",
+        "más;",
+        "amarte más, amarte más."
+      ],
+      "text": "Esta es mi oración: Quiero amarte\nmás;\namarte más, amarte más.",
+      "rawTimestamp": "01:20:00",
+      "startMs": 80000,
+      "endMs": 103000,
+      "durationMs": 23000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "En medio del dolor refinador,",
+        "más cerca iré de ti, mi Salvador."
+      ],
+      "text": "En medio del dolor refinador,\nmás cerca iré de ti, mi Salvador.",
+      "rawTimestamp": "01:43:00",
+      "startMs": 103000,
+      "endMs": 127000,
+      "durationMs": 24000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Esta es mi oración: Quiero amarte",
+        "más;",
+        "amarte más, amarte más."
+      ],
+      "text": "Esta es mi oración: Quiero amarte\nmás;\namarte más, amarte más.",
+      "rawTimestamp": "02:07:00",
+      "startMs": 127000,
+      "endMs": 150000,
+      "durationMs": 23000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Y mientras viva aquí te serviré;",
+        "pues, por la eternidad, te amaré."
+      ],
+      "text": "Y mientras viva aquí te serviré;\npues, por la eternidad, te amaré.",
+      "rawTimestamp": "02:30:00",
+      "startMs": 150000,
+      "endMs": 174000,
+      "durationMs": 24000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Esta es mi oración: Quiero amarte",
+        "más;",
+        "amarte más, amarte más."
+      ],
+      "text": "Esta es mi oración: Quiero amarte\nmás;\namarte más, amarte más.",
+      "rawTimestamp": "02:54:00",
+      "startMs": 174000,
+      "endMs": 203232,
+      "durationMs": 29232
+    }
+  ]
+}

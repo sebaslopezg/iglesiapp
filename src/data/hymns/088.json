@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 88,
+  "paddedNumber": "088",
+  "title": "Oh, aldehuela de Belén",
+  "bibleReference": "Lucas 2:13, 14",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "088 - Oh, aldehuela de Belen.mp3",
+      "durationMs": 147827
+    },
+    "instrumental": {
+      "file": "088 - Oh, aldehuela de Belen.mp3",
+      "durationMs": 148402
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Oh, aldehuela de Belén"
+      ],
+      "text": "Oh, aldehuela de Belén",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Oh, aldehuela de Belén,",
+        "afortunada tú,",
+        "pues en tus campos brilla hoy",
+        "la sempiterna luz."
+      ],
+      "text": "Oh, aldehuela de Belén,\nafortunada tú,\npues en tus campos brilla hoy\nla sempiterna luz.",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 30000,
+      "durationMs": 21000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "El Hijo tan deseado con santa",
+        "expectación,",
+        "el anunciado Salvador, en ti,",
+        "Belén, nació."
+      ],
+      "text": "El Hijo tan deseado con santa\nexpectación,\nel anunciado Salvador, en ti,\nBelén, nació.",
+      "rawTimestamp": "00:30:00",
+      "startMs": 30000,
+      "endMs": 51000,
+      "durationMs": 21000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Calladamente Dios nos da su",
+        "incomparable don;",
+        "así también impartirá sus",
+        "bendiciones hoy."
+      ],
+      "text": "Calladamente Dios nos da su\nincomparable don;\nasí también impartirá sus\nbendiciones hoy.",
+      "rawTimestamp": "00:51:00",
+      "startMs": 51000,
+      "endMs": 73000,
+      "durationMs": 22000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Ningún oído, acaso, perciba",
+        "su venir;",
+        "mas el de humilde corazón lo",
+        "habrá de recibir."
+      ],
+      "text": "Ningún oído, acaso, perciba\nsu venir;\nmas el de humilde corazón lo\nhabrá de recibir.",
+      "rawTimestamp": "01:13:00",
+      "startMs": 73000,
+      "endMs": 95000,
+      "durationMs": 22000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Oh, santo Niño de Belén,",
+        "desciende con tu paz;",
+        "en nuestras almas nace hoy,",
+        "limpiando todo mal."
+      ],
+      "text": "Oh, santo Niño de Belén,\ndesciende con tu paz;\nen nuestras almas nace hoy,\nlimpiando todo mal.",
+      "rawTimestamp": "01:35:00",
+      "startMs": 95000,
+      "endMs": 117000,
+      "durationMs": 22000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Los ángeles del cielo te",
+        "anuncian al nacer:",
+        "iVen con nosotros a morar,",
+        "oh Cristo, Emanuel!"
+      ],
+      "text": "Los ángeles del cielo te\nanuncian al nacer:\niVen con nosotros a morar,\noh Cristo, Emanuel!",
+      "rawTimestamp": "01:57:00",
+      "startMs": 117000,
+      "endMs": 147827,
+      "durationMs": 30827
+    }
+  ]
+}

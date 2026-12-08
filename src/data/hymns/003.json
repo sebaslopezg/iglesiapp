@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 3,
+  "paddedNumber": "003",
+  "title": "Unidos en espíritu",
+  "bibleReference": "Apocalipsis 5:11-13",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "003 - Unidos en espiritu.mp3",
+      "durationMs": 114076
+    },
+    "instrumental": {
+      "file": "003 - Unidos en espiritu.mp3",
+      "durationMs": 114077
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Unidos en espíritu"
+      ],
+      "text": "Unidos en espíritu",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Unidos en espíritu",
+        "al coro celestial,",
+        "cantemos con los ángeles",
+        "un cántico triunfal."
+      ],
+      "text": "Unidos en espíritu\nal coro celestial,\ncantemos con los ángeles\nun cántico triunfal.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 25000,
+      "durationMs": 17000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Y si vertimos lágrimas",
+        "al frente de la cruz,",
+        "rebose hoy el júbilo,",
+        "pues vive el buen Jesús."
+      ],
+      "text": "Y si vertimos lágrimas\nal frente de la cruz,\nrebose hoy el júbilo,\npues vive el buen Jesús.",
+      "rawTimestamp": "00:25:00",
+      "startMs": 25000,
+      "endMs": 41000,
+      "durationMs": 16000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Lo que en el triste Gólgota",
+        "derrota pareció,",
+        "desde el sellado túmulo",
+        "en triunfo se cambió."
+      ],
+      "text": "Lo que en el triste Gólgota\nderrota pareció,\ndesde el sellado túmulo\nen triunfo se cambió.",
+      "rawTimestamp": "00:41:00",
+      "startMs": 41000,
+      "endMs": 58000,
+      "durationMs": 17000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Vencido el enemigo está,",
+        "menguado su poder;",
+        "y el mortal su súbdito",
+        "ya no habrá de ser."
+      ],
+      "text": "Vencido el enemigo está,\nmenguado su poder;\ny el mortal su súbdito\nya no habrá de ser.",
+      "rawTimestamp": "00:58:00",
+      "startMs": 58000,
+      "endMs": 74000,
+      "durationMs": 16000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Jesús, de gloria Príncipe,",
+        "autor de nuestra paz,",
+        "ven, muéstranos benévolo",
+        "tu esplendorosa faz."
+      ],
+      "text": "Jesús, de gloria Príncipe,\nautor de nuestra paz,\nven, muéstranos benévolo\ntu esplendorosa faz.",
+      "rawTimestamp": "01:14:00",
+      "startMs": 74000,
+      "endMs": 90000,
+      "durationMs": 16000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Y acepta el dulce cántico",
+        "de nuestra gratitud,",
+        "por tu valiosa dádiva",
+        "de la eternal salud."
+      ],
+      "text": "Y acepta el dulce cántico\nde nuestra gratitud,\npor tu valiosa dádiva\nde la eternal salud.",
+      "rawTimestamp": "01:30:00",
+      "startMs": 90000,
+      "endMs": 114076,
+      "durationMs": 24076
+    }
+  ]
+}

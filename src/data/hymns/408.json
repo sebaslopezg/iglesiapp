@@ -1,0 +1,206 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 408,
+  "paddedNumber": "408",
+  "title": "Cristo me ayuda por el a vivir",
+  "bibleReference": "Isaías 639",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "408 - Cristo me ayuda por el a vivir.mp3",
+      "durationMs": 271412
+    },
+    "instrumental": {
+      "file": "408 - Cristo me ayuda por el a vivir.mp3",
+      "durationMs": 271412
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Cristo me ayuda por el a vivir"
+      ],
+      "text": "Cristo me ayuda por el a vivir",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 19000,
+      "durationMs": 19000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Cristo me ayuda por él a vivir,",
+        "Cristo me ayuda por él a morir.",
+        "Hasta que llegue su gloria a ver,",
+        "cada momento le entrego mi ser."
+      ],
+      "text": "Cristo me ayuda por él a vivir,\nCristo me ayuda por él a morir.\nHasta que llegue su gloria a ver,\ncada momento le entrego mi ser.",
+      "rawTimestamp": "00:19:00",
+      "startMs": 19000,
+      "endMs": 50000,
+      "durationMs": 31000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Cada momento la vida me da;",
+        "cada momento conmigo él está.",
+        "Hasta que llegue su gloria a ver,",
+        "cada momento le entrego mi ser."
+      ],
+      "text": "Cada momento la vida me da;\ncada momento conmigo él está.\nHasta que llegue su gloria a ver,\ncada momento le entrego mi ser.",
+      "rawTimestamp": "00:50:00",
+      "startMs": 50000,
+      "endMs": 80000,
+      "durationMs": 30000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "¿Siento pesares? Muy cerca él",
+        "está.",
+        "¿Siento dolores? Alivio me da."
+      ],
+      "text": "¿Siento pesares? Muy cerca él\nestá.\n¿Siento dolores? Alivio me da.",
+      "rawTimestamp": "01:20:00",
+      "startMs": 80000,
+      "endMs": 95000,
+      "durationMs": 15000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "¿Tengo aflicciones? Me muestra",
+        "su amor;",
+        "cada momento me guarda el",
+        "Señor."
+      ],
+      "text": "¿Tengo aflicciones? Me muestra\nsu amor;\ncada momento me guarda el\nSeñor.",
+      "rawTimestamp": "01:35:00",
+      "startMs": 95000,
+      "endMs": 110000,
+      "durationMs": 15000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Cada momento la vida me da;",
+        "cada momento conmigo él está.",
+        "Hasta que llegue su gloria a ver,",
+        "cada momento le entrego mi ser."
+      ],
+      "text": "Cada momento la vida me da;\ncada momento conmigo él está.\nHasta que llegue su gloria a ver,\ncada momento le entrego mi ser.",
+      "rawTimestamp": "01:50:00",
+      "startMs": 110000,
+      "endMs": 141000,
+      "durationMs": 31000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "¿Tengo amarguras? o ¿tengo",
+        "temor?",
+        "¿Tengo tristezas? Me inspira",
+        "valor."
+      ],
+      "text": "¿Tengo amarguras? o ¿tengo\ntemor?\n¿Tengo tristezas? Me inspira\nvalor.",
+      "rawTimestamp": "02:21:00",
+      "startMs": 141000,
+      "endMs": 156000,
+      "durationMs": 15000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "¿Tengo conflictos o penas aquí?",
+        "Cada momento se acuerda de mí."
+      ],
+      "text": "¿Tengo conflictos o penas aquí?\nCada momento se acuerda de mí.",
+      "rawTimestamp": "02:36:00",
+      "startMs": 156000,
+      "endMs": 171000,
+      "durationMs": 15000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Cada momento la vida me da;",
+        "cada momento conmigo él está.",
+        "Hasta que llegue su gloria a ver,",
+        "cada momento le entrego mi ser."
+      ],
+      "text": "Cada momento la vida me da;\ncada momento conmigo él está.\nHasta que llegue su gloria a ver,\ncada momento le entrego mi ser.",
+      "rawTimestamp": "02:51:00",
+      "startMs": 171000,
+      "endMs": 202000,
+      "durationMs": 31000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 9",
+      "lines": [
+        "¿Tengo flaquezas? o ¿débil",
+        "estoy?",
+        "Cristo me dice: \"Tu amparo yo",
+        "soy\"."
+      ],
+      "text": "¿Tengo flaquezas? o ¿débil\nestoy?\nCristo me dice: \"Tu amparo yo\nsoy\".",
+      "rawTimestamp": "03:22:00",
+      "startMs": 202000,
+      "endMs": 217000,
+      "durationMs": 15000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 10",
+      "lines": [
+        "Cada momento, en sombra o en",
+        "luz,",
+        "siempre anda junto conmigo",
+        "Jesús."
+      ],
+      "text": "Cada momento, en sombra o en\nluz,\nsiempre anda junto conmigo\nJesús.",
+      "rawTimestamp": "03:37:00",
+      "startMs": 217000,
+      "endMs": 232000,
+      "durationMs": 15000
+    },
+    {
+      "index": 12,
+      "kind": "stanza",
+      "label": "Estrofa 11",
+      "lines": [
+        "Cada momento la vida me da;",
+        "cada momento conmigo él está.",
+        "Hasta que llegue su gloria a ver,",
+        "cada momento le entrego mi ser."
+      ],
+      "text": "Cada momento la vida me da;\ncada momento conmigo él está.\nHasta que llegue su gloria a ver,\ncada momento le entrego mi ser.",
+      "rawTimestamp": "03:52:00",
+      "startMs": 232000,
+      "endMs": 271412,
+      "durationMs": 39412
+    }
+  ]
+}

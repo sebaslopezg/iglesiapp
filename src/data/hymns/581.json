@@ -1,0 +1,108 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 581,
+  "paddedNumber": "581",
+  "title": "El pan de vida soy",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "581 - El pan de vida soy.mp3",
+      "durationMs": 166556
+    },
+    "instrumental": {
+      "file": "581 - El pan de vida soy.mp3",
+      "durationMs": 166296
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "El pan de vida soy"
+      ],
+      "text": "El pan de vida soy",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 24000,
+      "durationMs": 24000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "\"El Pan de vida soy\", dice el Señor;",
+        "\"ven, alma hambrienta, ahora al",
+        "Salvador;"
+      ],
+      "text": "\"El Pan de vida soy\", dice el Señor;\n\"ven, alma hambrienta, ahora al\nSalvador;",
+      "rawTimestamp": "00:24:00",
+      "startMs": 24000,
+      "endMs": 46000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "hambre jamás tendrá quien viene",
+        "a mí,",
+        "sed nunca sentirá quien cree en mí\"."
+      ],
+      "text": "hambre jamás tendrá quien viene\na mí,\nsed nunca sentirá quien cree en mí\".",
+      "rawTimestamp": "00:46:00",
+      "startMs": 46000,
+      "endMs": 68000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Vertiste tú por mí, buen Salvador,",
+        "tu sangre, en prueba de tu santo",
+        "amor."
+      ],
+      "text": "Vertiste tú por mí, buen Salvador,\ntu sangre, en prueba de tu santo\namor.",
+      "rawTimestamp": "01:08:00",
+      "startMs": 68000,
+      "endMs": 91000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Cristo, hazme recordar tu gran dolor;",
+        "aprecie yo tu amor y salvación."
+      ],
+      "text": "Cristo, hazme recordar tu gran dolor;\naprecie yo tu amor y salvación.",
+      "rawTimestamp": "01:31:00",
+      "startMs": 91000,
+      "endMs": 115000,
+      "durationMs": 24000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Hazme vivir, Señor, cerca de ti;",
+        "la deuda de tu amor la siento en mí;",
+        "te entrego a ti mi ser, mi corazón.",
+        "i Loor a ti, Señor, y bendición!"
+      ],
+      "text": "Hazme vivir, Señor, cerca de ti;\nla deuda de tu amor la siento en mí;\nte entrego a ti mi ser, mi corazón.\ni Loor a ti, Señor, y bendición!",
+      "rawTimestamp": "01:55:00",
+      "startMs": 115000,
+      "endMs": 166556,
+      "durationMs": 51556
+    }
+  ]
+}

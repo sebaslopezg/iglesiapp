@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 444,
+  "paddedNumber": "444",
+  "title": "No me pases",
+  "bibleReference": "Salmo 61:1",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "444 - No me pases.mp3",
+      "durationMs": 168803
+    },
+    "instrumental": {
+      "file": "444 - No me pases.mp3",
+      "durationMs": 169012
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "No me pases"
+      ],
+      "text": "No me pases",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "No me pases, no me olvides,",
+        "tierno Salvador;",
+        "muchos gozan tus mercedes",
+        "oye mi clamor."
+      ],
+      "text": "No me pases, no me olvides,\ntierno Salvador;\nmuchos gozan tus mercedes\noye mi clamor.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 28000,
+      "durationMs": 20000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cristo, Cristo,",
+        "oye tú mi voz;",
+        "Salvador, tu gracia dame,",
+        "oye mi clamor."
+      ],
+      "text": "Cristo, Cristo,\noye tú mi voz;\nSalvador, tu gracia dame,\noye mi clamor.",
+      "rawTimestamp": "00:28:00",
+      "startMs": 28000,
+      "endMs": 47000,
+      "durationMs": 19000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Ante el trono de tu gracia",
+        "hallo dulce paz;",
+        "nada aquí mi alma sacia,",
+        "tú eres mi solaz."
+      ],
+      "text": "Ante el trono de tu gracia\nhallo dulce paz;\nnada aquí mi alma sacia,\ntú eres mi solaz.",
+      "rawTimestamp": "00:47:00",
+      "startMs": 47000,
+      "endMs": 66000,
+      "durationMs": 19000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cristo, Cristo,",
+        "oye tú mi voz;",
+        "Salvador, tu gracia dame,",
+        "oye mi clamor."
+      ],
+      "text": "Cristo, Cristo,\noye tú mi voz;\nSalvador, tu gracia dame,\noye mi clamor.",
+      "rawTimestamp": "01:06:00",
+      "startMs": 66000,
+      "endMs": 85000,
+      "durationMs": 19000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "Solo fío en tus bondades,",
+        "guíame en tu luz,",
+        "y mi alma no deseches,",
+        "sálvame, Jesús."
+      ],
+      "text": "Solo fío en tus bondades,\nguíame en tu luz,\ny mi alma no deseches,\nsálvame, Jesús.",
+      "rawTimestamp": "01:25:00",
+      "startMs": 85000,
+      "endMs": 104000,
+      "durationMs": 19000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cristo, Cristo,",
+        "oye tú mi voz;",
+        "Salvador, tu gracia dame,",
+        "oye mi clamor."
+      ],
+      "text": "Cristo, Cristo,\noye tú mi voz;\nSalvador, tu gracia dame,\noye mi clamor.",
+      "rawTimestamp": "01:44:00",
+      "startMs": 104000,
+      "endMs": 125000,
+      "durationMs": 21000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "Fuente viva de consuelo",
+        "eres para mí;",
+        "mi alma pone en ti su anhelo,",
+        "solamente en ti."
+      ],
+      "text": "Fuente viva de consuelo\neres para mí;\nmi alma pone en ti su anhelo,\nsolamente en ti.",
+      "rawTimestamp": "02:05:00",
+      "startMs": 125000,
+      "endMs": 144000,
+      "durationMs": 19000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Cristo, Cristo,",
+        "oye tú mi voz;",
+        "Salvador, tu gracia dame,",
+        "oye mi clamor."
+      ],
+      "text": "Cristo, Cristo,\noye tú mi voz;\nSalvador, tu gracia dame,\noye mi clamor.",
+      "rawTimestamp": "02:24:00",
+      "startMs": 144000,
+      "endMs": 168803,
+      "durationMs": 24803
+    }
+  ]
+}

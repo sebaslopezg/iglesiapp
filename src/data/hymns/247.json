@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 247,
+  "paddedNumber": "247",
+  "title": "Yo te seguiré",
+  "bibleReference": "Lucas 9:57",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "247 - Yo te seguire.mp3",
+      "durationMs": 178965
+    },
+    "instrumental": {
+      "file": "247 - Yo te seguire.mp3",
+      "durationMs": 179017
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Yo te seguiré"
+      ],
+      "text": "Yo te seguiré",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Yo te seguiré, joh Cristo!,",
+        "dondequiera que estés;",
+        "donde tú me guíes, sigo;",
+        "sí, Señor, te seguiré."
+      ],
+      "text": "Yo te seguiré, joh Cristo!,\ndondequiera que estés;\ndonde tú me guíes, sigo;\nsí, Señor, te seguiré.",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 29000,
+      "durationMs": 20000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Yo te seguiré, joh Cristo!",
+        "Tú moriste para mí.",
+        "Aunque todos te negaren,",
+        "yo, Señor, te seguiré."
+      ],
+      "text": "Yo te seguiré, joh Cristo!\nTú moriste para mí.\nAunque todos te negaren,\nyo, Señor, te seguiré.",
+      "rawTimestamp": "00:29:00",
+      "startMs": 29000,
+      "endMs": 50000,
+      "durationMs": 21000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Aunque duro el camino,",
+        "sin señales y sin luz,",
+        "seguiré siempre confiado",
+        "en las huellas de Jesús."
+      ],
+      "text": "Aunque duro el camino,\nsin señales y sin luz,\nseguiré siempre confiado\nen las huellas de Jesús.",
+      "rawTimestamp": "00:50:00",
+      "startMs": 50000,
+      "endMs": 70000,
+      "durationMs": 20000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Yo te seguiré, joh Cristo!",
+        "Tú moriste para mí.",
+        "Aunque todos te negaren,",
+        "yo, Señor, te seguiré."
+      ],
+      "text": "Yo te seguiré, joh Cristo!\nTú moriste para mí.\nAunque todos te negaren,\nyo, Señor, te seguiré.",
+      "rawTimestamp": "01:10:00",
+      "startMs": 70000,
+      "endMs": 90000,
+      "durationMs": 20000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Afligido, agotado,",
+        "débil, lleno de dolor,",
+        "regocíjome, pues ando",
+        "en las huellas del Señor."
+      ],
+      "text": "Afligido, agotado,\ndébil, lleno de dolor,\nregocíjome, pues ando\nen las huellas del Señor.",
+      "rawTimestamp": "01:30:00",
+      "startMs": 90000,
+      "endMs": 111000,
+      "durationMs": 21000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Yo te seguiré, joh Cristo!",
+        "Tú moriste para mí.",
+        "Aunque todos te negaren,",
+        "yo, Señor, te seguiré."
+      ],
+      "text": "Yo te seguiré, joh Cristo!\nTú moriste para mí.\nAunque todos te negaren,\nyo, Señor, te seguiré.",
+      "rawTimestamp": "01:51:00",
+      "startMs": 111000,
+      "endMs": 131000,
+      "durationMs": 20000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Si me guías al gran río",
+        "del Jordán, no temeré;",
+        "has pasado tú su frío,",
+        "y gozoso seguiré."
+      ],
+      "text": "Si me guías al gran río\ndel Jordán, no temeré;\nhas pasado tú su frío,\ny gozoso seguiré.",
+      "rawTimestamp": "02:11:00",
+      "startMs": 131000,
+      "endMs": 152000,
+      "durationMs": 21000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Yo te seguiré, joh Cristo!",
+        "Tú moriste para mí.",
+        "Aunque todos te negaren,",
+        "yo, Señor, te seguiré."
+      ],
+      "text": "Yo te seguiré, joh Cristo!\nTú moriste para mí.\nAunque todos te negaren,\nyo, Señor, te seguiré.",
+      "rawTimestamp": "02:32:00",
+      "startMs": 152000,
+      "endMs": 178965,
+      "durationMs": 26965
+    }
+  ]
+}

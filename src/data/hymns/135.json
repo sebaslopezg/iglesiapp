@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 135,
+  "paddedNumber": "135",
+  "title": "Cristo, nombre sublime",
+  "bibleReference": "Mateo 1:23",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "135 - Cristo, nombre sublime.mp3",
+      "durationMs": 55223
+    },
+    "instrumental": {
+      "file": "135 - Cristo, nombre sublime.mp3",
+      "durationMs": 55380
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Cristo, nombre sublime"
+      ],
+      "text": "Cristo, nombre sublime",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 15000,
+      "durationMs": 15000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Cristo, nombre sublime,",
+        "Salvador nuestro, glorioso Dios;",
+        "es Emanuel, Dios con nosotros,",
+        "Palabra viva, gran Redentor."
+      ],
+      "text": "Cristo, nombre sublime,\nSalvador nuestro, glorioso Dios;\nes Emanuel, Dios con nosotros,\nPalabra viva, gran Redentor.",
+      "rawTimestamp": "00:15:00",
+      "startMs": 15000,
+      "endMs": 55223,
+      "durationMs": 40223
+    }
+  ]
+}

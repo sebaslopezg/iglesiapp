@@ -1,0 +1,177 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 114,
+  "paddedNumber": "114",
+  "title": "Dime la antigua historia",
+  "bibleReference": "1 Timoteo 1:15",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "114 - Dime la antigua historia.mp3",
+      "durationMs": 217208
+    },
+    "instrumental": {
+      "file": "114 - Dime la antigua historia.mp3",
+      "durationMs": 217574
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Dime la antigua historia"
+      ],
+      "text": "Dime la antigua historia",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Dime la antigua historia",
+        "del celestial favor;",
+        "de Cristo y de su gloria,",
+        "de Cristo y de su amor."
+      ],
+      "text": "Dime la antigua historia\ndel celestial favor;\nde Cristo y de su gloria,\nde Cristo y de su amor.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 32000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Dímela con llaneza,",
+        "con toda candidez,",
+        "porque es mi mente flaca",
+        "y anhela sencillez."
+      ],
+      "text": "Dímela con llaneza,\ncon toda candidez,\nporque es mi mente flaca\ny anhela sencillez.",
+      "rawTimestamp": "00:32:00",
+      "startMs": 32000,
+      "endMs": 54000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Dime la antigua historia,",
+        "cántame la victoria,",
+        "háblame de la gloria",
+        "de Cristo y de su amor."
+      ],
+      "text": "Dime la antigua historia,\ncántame la victoria,\nháblame de la gloria\nde Cristo y de su amor.",
+      "rawTimestamp": "00:54:00",
+      "startMs": 54000,
+      "endMs": 77000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Dime tan dulce historia",
+        "con tono claro y fiel:",
+        "\"Murió Jesús, y salvo",
+        "tú puedes ser por él\"."
+      ],
+      "text": "Dime tan dulce historia\ncon tono claro y fiel:\n\"Murió Jesús, y salvo\ntú puedes ser por él\".",
+      "rawTimestamp": "01:17:00",
+      "startMs": 77000,
+      "endMs": 99000,
+      "durationMs": 22000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Dime la historia cuando",
+        "me oprima la aflicción",
+        "y quieras tú a mi alma",
+        "brindar consolación."
+      ],
+      "text": "Dime la historia cuando\nme oprima la aflicción\ny quieras tú a mi alma\nbrindar consolación.",
+      "rawTimestamp": "01:39:00",
+      "startMs": 99000,
+      "endMs": 121000,
+      "durationMs": 22000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Dime la antigua historia,",
+        "cántame la victoria,",
+        "háblame de la gloria",
+        "de Cristo y de su amor."
+      ],
+      "text": "Dime la antigua historia,\ncántame la victoria,\nháblame de la gloria\nde Cristo y de su amor.",
+      "rawTimestamp": "02:01:00",
+      "startMs": 121000,
+      "endMs": 144000,
+      "durationMs": 23000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Dime la misma historia",
+        "cuando a tu parecer",
+        "me cieguen de este mundo",
+        "el brillo y el placer."
+      ],
+      "text": "Dime la misma historia\ncuando a tu parecer\nme cieguen de este mundo\nel brillo y el placer.",
+      "rawTimestamp": "02:24:00",
+      "startMs": 144000,
+      "endMs": 166000,
+      "durationMs": 22000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Y cuando ya vislumbre",
+        "del día final la luz",
+        "repíteme la historia:",
+        "\"Tu Salvador es Jesús\"."
+      ],
+      "text": "Y cuando ya vislumbre\ndel día final la luz\nrepíteme la historia:\n\"Tu Salvador es Jesús\".",
+      "rawTimestamp": "02:46:00",
+      "startMs": 166000,
+      "endMs": 188000,
+      "durationMs": 22000
+    },
+    {
+      "index": 10,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Dime la antigua historia,",
+        "cántame la victoria,",
+        "háblame de la gloria",
+        "de Cristo y de su amor."
+      ],
+      "text": "Dime la antigua historia,\ncántame la victoria,\nháblame de la gloria\nde Cristo y de su amor.",
+      "rawTimestamp": "03:08:00",
+      "startMs": 188000,
+      "endMs": 217208,
+      "durationMs": 29208
+    }
+  ]
+}

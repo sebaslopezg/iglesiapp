@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 144,
+  "paddedNumber": "144",
+  "title": "Mi Salvador",
+  "bibleReference": "Filipenses 3:8",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "144 - Mi Salvador.mp3",
+      "durationMs": 63566
+    },
+    "instrumental": {
+      "file": "144 - Mi Salvador.mp3",
+      "durationMs": 81894
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Mi Salvador"
+      ],
+      "text": "Mi Salvador",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 24000,
+      "durationMs": 24000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "i Mi Salvador, Jesucristo!",
+        "¿Quién hay igual a ti?",
+        "i Mi Salvador, Jesucristo!",
+        "Más que todo eres para mí."
+      ],
+      "text": "i Mi Salvador, Jesucristo!\n¿Quién hay igual a ti?\ni Mi Salvador, Jesucristo!\nMás que todo eres para mí.",
+      "rawTimestamp": "00:24:00",
+      "startMs": 24000,
+      "endMs": 51000,
+      "durationMs": 27000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "i Mi Salvador, Jesucristo!",
+        "iCuánto te amo yo!",
+        "Todo a ti consagro,",
+        "Cristo Jesús, Señor."
+      ],
+      "text": "i Mi Salvador, Jesucristo!\niCuánto te amo yo!\nTodo a ti consagro,\nCristo Jesús, Señor.",
+      "rawTimestamp": "00:51:00",
+      "startMs": 51000,
+      "endMs": 63566,
+      "durationMs": 12566
+    }
+  ]
+}

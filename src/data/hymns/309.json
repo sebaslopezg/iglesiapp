@@ -1,0 +1,215 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 309,
+  "paddedNumber": "309",
+  "title": "La voz de Jesús",
+  "bibleReference": "Juan 10:27",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "309 - La voz de Jesus.mp3",
+      "durationMs": 196878
+    },
+    "instrumental": {
+      "file": "309 - La voz de Jesus.mp3",
+      "durationMs": 197016
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "La voz de Jesús"
+      ],
+      "text": "La voz de Jesús",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 12000,
+      "durationMs": 12000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Escuché muy dulce y llena de",
+        "amor",
+        "la divina voz de Jesús:"
+      ],
+      "text": "Escuché muy dulce y llena de\namor\nla divina voz de Jesús:",
+      "rawTimestamp": "00:12:00",
+      "startMs": 12000,
+      "endMs": 27000,
+      "durationMs": 15000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "\"Oh, querido hijo, yo soy tu",
+        "Salvador;",
+        "deja el mundo y ven hacia",
+        "la luz\"."
+      ],
+      "text": "\"Oh, querido hijo, yo soy tu\nSalvador;\ndeja el mundo y ven hacia\nla luz\".",
+      "rawTimestamp": "00:27:00",
+      "startMs": 27000,
+      "endMs": 41000,
+      "durationMs": 14000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Renuncié al mundo, a Cristo",
+        "me entregué,",
+        "lo invité a mi corazón;"
+      ],
+      "text": "Renuncié al mundo, a Cristo\nme entregué,\nlo invité a mi corazón;",
+      "rawTimestamp": "00:41:00",
+      "startMs": 41000,
+      "endMs": 56000,
+      "durationMs": 15000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "y tan solo entonces su",
+        "dulce paz gocé,",
+        "pues en él hallé salvación."
+      ],
+      "text": "y tan solo entonces su\ndulce paz gocé,\npues en él hallé salvación.",
+      "rawTimestamp": "00:56:00",
+      "startMs": 56000,
+      "endMs": 71000,
+      "durationMs": 15000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Siento la ternura en su voz,",
+        "al decir:",
+        "\"Alcanzaste pleno perdón;"
+      ],
+      "text": "Siento la ternura en su voz,\nal decir:\n\"Alcanzaste pleno perdón;",
+      "rawTimestamp": "01:11:00",
+      "startMs": 71000,
+      "endMs": 86000,
+      "durationMs": 15000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "di a todos que muy feliz es tu",
+        "vivir,",
+        "y que al mundo ofrezco",
+        "salvación\"."
+      ],
+      "text": "di a todos que muy feliz es tu\nvivir,\ny que al mundo ofrezco\nsalvación\".",
+      "rawTimestamp": "01:26:00",
+      "startMs": 86000,
+      "endMs": 100000,
+      "durationMs": 14000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Consagrado a él, mi deseo es",
+        "anunciar",
+        "su incomparable amor;"
+      ],
+      "text": "Consagrado a él, mi deseo es\nanunciar\nsu incomparable amor;",
+      "rawTimestamp": "01:40:00",
+      "startMs": 100000,
+      "endMs": 115000,
+      "durationMs": 15000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "y que por su gracia él quiere",
+        "aceptar",
+        "hasta al más vil pecador."
+      ],
+      "text": "y que por su gracia él quiere\naceptar\nhasta al más vil pecador.",
+      "rawTimestamp": "01:55:00",
+      "startMs": 115000,
+      "endMs": 130000,
+      "durationMs": 15000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Tengo la dichosa esperanza",
+        "de oír",
+        "esa bella voz, musical;"
+      ],
+      "text": "Tengo la dichosa esperanza\nde oír\nesa bella voz, musical;",
+      "rawTimestamp": "02:10:00",
+      "startMs": 130000,
+      "endMs": 145000,
+      "durationMs": 15000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "cuando salvo esté en eterno",
+        "porvenir,",
+        "en la hermosa Patria celestial."
+      ],
+      "text": "cuando salvo esté en eterno\nporvenir,\nen la hermosa Patria celestial.",
+      "rawTimestamp": "02:25:00",
+      "startMs": 145000,
+      "endMs": 160000,
+      "durationMs": 15000
+    },
+    {
+      "index": 12,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Al eterno hogar finalmente",
+        "partiré;",
+        "dejaré este mundo atrás."
+      ],
+      "text": "Al eterno hogar finalmente\npartiré;\ndejaré este mundo atrás.",
+      "rawTimestamp": "02:40:00",
+      "startMs": 160000,
+      "endMs": 174000,
+      "durationMs": 14000
+    },
+    {
+      "index": 13,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Con los santos ángeles pronto",
+        "viviré",
+        "y oiré la voz deJesús."
+      ],
+      "text": "Con los santos ángeles pronto\nviviré\ny oiré la voz deJesús.",
+      "rawTimestamp": "02:54:00",
+      "startMs": 174000,
+      "endMs": 196878,
+      "durationMs": 22878
+    }
+  ]
+}

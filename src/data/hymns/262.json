@@ -1,0 +1,177 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 262,
+  "paddedNumber": "262",
+  "title": "Los tesoros del mundo",
+  "bibleReference": "Hebreos 11:26",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "262 - Los tesoros del mundo.mp3",
+      "durationMs": 148819
+    },
+    "instrumental": {
+      "file": "262 - Los tesoros del mundo.mp3",
+      "durationMs": 148349
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Los tesoros del mundo"
+      ],
+      "text": "Los tesoros del mundo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 6000,
+      "durationMs": 6000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Los tesoros del mundo",
+        "no deseo juntar.",
+        "Quiero entrar en tu aprisco,",
+        "en tu célico hogar."
+      ],
+      "text": "Los tesoros del mundo\nno deseo juntar.\nQuiero entrar en tu aprisco,\nen tu célico hogar.",
+      "rawTimestamp": "00:06:00",
+      "startMs": 6000,
+      "endMs": 21000,
+      "durationMs": 15000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "En el libro del reino",
+        "que en los cielos está,",
+        "dime, Cristo benigno,",
+        "¿se halla mi nombre allá?"
+      ],
+      "text": "En el libro del reino\nque en los cielos está,\ndime, Cristo benigno,\n¿se halla mi nombre allá?",
+      "rawTimestamp": "00:21:00",
+      "startMs": 21000,
+      "endMs": 36000,
+      "durationMs": 15000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "¿Se halla mi nombre allá?",
+        "¿Se halla mi nombre allá?",
+        "En el libro del reino",
+        "¿se halla mi nombre allá?"
+      ],
+      "text": "¿Se halla mi nombre allá?\n¿Se halla mi nombre allá?\nEn el libro del reino\n¿se halla mi nombre allá?",
+      "rawTimestamp": "00:36:00",
+      "startMs": 36000,
+      "endMs": 52000,
+      "durationMs": 16000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Mis pecados son muchos",
+        "cual la arena del mar;",
+        "mas, Jesús, en tu sangre,",
+        "me los puedes lavar."
+      ],
+      "text": "Mis pecados son muchos\ncual la arena del mar;\nmas, Jesús, en tu sangre,\nme los puedes lavar.",
+      "rawTimestamp": "00:52:00",
+      "startMs": 52000,
+      "endMs": 66000,
+      "durationMs": 14000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "He aquí tus promesas,",
+        "las que escritas están:",
+        "\"Aunque rojos cual grana",
+        "como nieve serán\"."
+      ],
+      "text": "He aquí tus promesas,\nlas que escritas están:\n\"Aunque rojos cual grana\ncomo nieve serán\".",
+      "rawTimestamp": "01:06:00",
+      "startMs": 66000,
+      "endMs": 81000,
+      "durationMs": 15000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "¿Se halla mi nombre allá?",
+        "¿Se halla mi nombre allá?",
+        "En el libro del reino",
+        "¿se halla mi nombre allá?"
+      ],
+      "text": "¿Se halla mi nombre allá?\n¿Se halla mi nombre allá?\nEn el libro del reino\n¿se halla mi nombre allá?",
+      "rawTimestamp": "01:21:00",
+      "startMs": 81000,
+      "endMs": 97000,
+      "durationMs": 16000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "En la bella ciudad",
+        "con sus mansiones de luz,",
+        "do los santificados",
+        "andarán con Jesús,"
+      ],
+      "text": "En la bella ciudad\ncon sus mansiones de luz,\ndo los santificados\nandarán con Jesús,",
+      "rawTimestamp": "01:37:00",
+      "startMs": 97000,
+      "endMs": 111000,
+      "durationMs": 14000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "donde el mal no entra nunca,",
+        "donde el bien reinará,",
+        "dime, Cristo benigno,",
+        "¿se halla mi nombre allá?"
+      ],
+      "text": "donde el mal no entra nunca,\ndonde el bien reinará,\ndime, Cristo benigno,\n¿se halla mi nombre allá?",
+      "rawTimestamp": "01:51:00",
+      "startMs": 111000,
+      "endMs": 126000,
+      "durationMs": 15000
+    },
+    {
+      "index": 10,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "¿Se halla mi nombre allá?",
+        "¿Se halla mi nombre allá?",
+        "En el libro del reino",
+        "¿se halla mi nombre allá?"
+      ],
+      "text": "¿Se halla mi nombre allá?\n¿Se halla mi nombre allá?\nEn el libro del reino\n¿se halla mi nombre allá?",
+      "rawTimestamp": "02:06:00",
+      "startMs": 126000,
+      "endMs": 148819,
+      "durationMs": 22819
+    }
+  ]
+}

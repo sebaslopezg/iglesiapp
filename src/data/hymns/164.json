@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 164,
+  "paddedNumber": "164",
+  "title": "Jesús pronto volverá",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "164 - Jesus pronto volvera.mp3",
+      "durationMs": 158302
+    },
+    "instrumental": {
+      "file": "164 - Jesus pronto volvera.mp3",
+      "durationMs": 158041
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Jesús pronto volverá"
+      ],
+      "text": "Jesús pronto volverá",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 7000,
+      "durationMs": 7000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Jesús pronto volverá",
+        "al mundo con gran poder.",
+        "Promesa nos dio; y la cumplirá;",
+        "su rostro podremos ver."
+      ],
+      "text": "Jesús pronto volverá\nal mundo con gran poder.\nPromesa nos dio; y la cumplirá;\nsu rostro podremos ver.",
+      "rawTimestamp": "00:07:00",
+      "startMs": 7000,
+      "endMs": 26000,
+      "durationMs": 19000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "En gloria y majestad",
+        "vendrá nuestro Salvador,",
+        "pues señales por doquier",
+        "anuncian al Señor."
+      ],
+      "text": "En gloria y majestad\nvendrá nuestro Salvador,\npues señales por doquier\nanuncian al Señor.",
+      "rawTimestamp": "00:26:00",
+      "startMs": 26000,
+      "endMs": 44000,
+      "durationMs": 18000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Muy pronto el Señor vendrá,",
+        "y el pueblo que le esperó,",
+        "del vil tentador librado será,",
+        "por Cristo, quien lo salvó."
+      ],
+      "text": "Muy pronto el Señor vendrá,\ny el pueblo que le esperó,\ndel vil tentador librado será,\npor Cristo, quien lo salvó.",
+      "rawTimestamp": "00:44:00",
+      "startMs": 44000,
+      "endMs": 62000,
+      "durationMs": 18000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Sus hijos disfrutarán",
+        "de Cristo la comunión,",
+        "y por siempre gozarán",
+        "su eterna salvación."
+      ],
+      "text": "Sus hijos disfrutarán\nde Cristo la comunión,\ny por siempre gozarán\nsu eterna salvación.",
+      "rawTimestamp": "01:02:00",
+      "startMs": 62000,
+      "endMs": 80000,
+      "durationMs": 18000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Del norte y del sur vendrán",
+        "trofeos del Redentor.",
+        "Las islas del mar sus joyas darán",
+        "que adornen al Salvador."
+      ],
+      "text": "Del norte y del sur vendrán\ntrofeos del Redentor.\nLas islas del mar sus joyas darán\nque adornen al Salvador.",
+      "rawTimestamp": "01:20:00",
+      "startMs": 80000,
+      "endMs": 99000,
+      "durationMs": 19000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Los santos con él irán",
+        "las bodas a celebrar,",
+        "y por siempre gozarán",
+        "en su feliz hogar."
+      ],
+      "text": "Los santos con él irán\nlas bodas a celebrar,\ny por siempre gozarán\nen su feliz hogar.",
+      "rawTimestamp": "01:39:00",
+      "startMs": 99000,
+      "endMs": 116000,
+      "durationMs": 17000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Muy pronto Jesús vendrá",
+        "y el mal llegará a su fin:",
+        "con gran majestad su voz sonará",
+        "gloriosa por el confín."
+      ],
+      "text": "Muy pronto Jesús vendrá\ny el mal llegará a su fin:\ncon gran majestad su voz sonará\ngloriosa por el confín.",
+      "rawTimestamp": "01:56:00",
+      "startMs": 116000,
+      "endMs": 135000,
+      "durationMs": 19000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Los ángeles tocarán",
+        "trompeta de salvación",
+        "y los santos vivirán",
+        "su eterna redención."
+      ],
+      "text": "Los ángeles tocarán\ntrompeta de salvación\ny los santos vivirán\nsu eterna redención.",
+      "rawTimestamp": "02:15:00",
+      "startMs": 135000,
+      "endMs": 158302,
+      "durationMs": 23302
+    }
+  ]
+}

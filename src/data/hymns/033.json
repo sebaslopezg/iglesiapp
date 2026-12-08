@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 33,
+  "paddedNumber": "033",
+  "title": "Tu presencia, Padre amante, invocamos",
+  "bibleReference": "2 Crónicas 5:1",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "033 - Tu presencia, Padre amante, invocamos.mp3",
+      "durationMs": 61790
+    },
+    "instrumental": {
+      "file": "033 - Tu presencia, Padre amante, invocamos.mp3",
+      "durationMs": 80327
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Tu presencia, Padre amante, invocamos"
+      ],
+      "text": "Tu presencia, Padre amante, invocamos",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 18000,
+      "durationMs": 18000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Tu presencia, Padre amante,",
+        "invocamos reverentes.",
+        "Nuestro ser y amor"
+      ],
+      "text": "Tu presencia, Padre amante,\ninvocamos reverentes.\nNuestro ser y amor",
+      "rawTimestamp": "00:18:00",
+      "startMs": 18000,
+      "endMs": 47000,
+      "durationMs": 29000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "ofrendamos, Señor,",
+        "y la gloria de tu verdad",
+        "hoy descienda a este lugar."
+      ],
+      "text": "ofrendamos, Señor,\ny la gloria de tu verdad\nhoy descienda a este lugar.",
+      "rawTimestamp": "00:47:00",
+      "startMs": 47000,
+      "endMs": 61790,
+      "durationMs": 14790
+    }
+  ]
+}

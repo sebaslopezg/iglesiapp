@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 115,
+  "paddedNumber": "115",
+  "title": "¡Oh, cuán grande amor!",
+  "bibleReference": "Efesios 3:19",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "115 - Oh, cuan grande amor.mp3",
+      "durationMs": 57574
+    },
+    "instrumental": {
+      "file": "115 - Oh, cuan grande amor.mp3",
+      "durationMs": 57574
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¡Oh, cuán grande amor!"
+      ],
+      "text": "¡Oh, cuán grande amor!",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "iOh, cuán grande amor!",
+        "iOh, cuán grande amor!",
+        "iOh, qué maravilla!",
+        "Es mío, Señor,",
+        "iqué maravilla de amor!"
+      ],
+      "text": "iOh, cuán grande amor!\niOh, cuán grande amor!\niOh, qué maravilla!\nEs mío, Señor,\niqué maravilla de amor!",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 29000,
+      "durationMs": 21000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "iOh, cuán grande amor!",
+        "iTan grande es, Señor,",
+        "que a mi alma cautiva",
+        "para el Salvador!",
+        "iQué maravilla de amor!"
+      ],
+      "text": "iOh, cuán grande amor!\niTan grande es, Señor,\nque a mi alma cautiva\npara el Salvador!\niQué maravilla de amor!",
+      "rawTimestamp": "00:29:00",
+      "startMs": 29000,
+      "endMs": 57574,
+      "durationMs": 28574
+    }
+  ]
+}

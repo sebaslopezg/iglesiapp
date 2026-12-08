@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 20,
+  "paddedNumber": "020",
+  "title": "A Dios, el Padre celestial",
+  "bibleReference": "Salmo 113",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "020 - A Dios, el Padre celestial.mp3",
+      "durationMs": 58044
+    },
+    "instrumental": {
+      "file": "020 - A Dios, el Padre celestial.mp3",
+      "durationMs": 57992
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "A Dios, el Padre celestial"
+      ],
+      "text": "A Dios, el Padre celestial",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "A Dios, el Padre celestial;",
+        "al Hijo, nuestro Redentor;",
+        "al eternal Consolador,",
+        "unidos, todos alabad. Amén."
+      ],
+      "text": "A Dios, el Padre celestial;\nal Hijo, nuestro Redentor;\nal eternal Consolador,\nunidos, todos alabad. Amén.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 58044,
+      "durationMs": 48044
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 54,
+  "paddedNumber": "054",
+  "title": "Tan bueno es Dios",
+  "bibleReference": "Salmo 34:8",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "054 - Tan bueno es Dios.mp3",
+      "durationMs": 70974
+    },
+    "instrumental": {
+      "file": "054 - Tan bueno es Dios.mp3",
+      "durationMs": 90619
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Tan bueno es Dios"
+      ],
+      "text": "Tan bueno es Dios",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Tan bueno es Dios,",
+        "tan bueno es Dios,",
+        "tan bueno es Dios,",
+        "bueno para mí."
+      ],
+      "text": "Tan bueno es Dios,\ntan bueno es Dios,\ntan bueno es Dios,\nbueno para mí.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 27000,
+      "durationMs": 19000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Cristo es real,",
+        "Cristo es real,",
+        "Cristo es real,",
+        "es real en mí."
+      ],
+      "text": "Cristo es real,\nCristo es real,\nCristo es real,\nes real en mí.",
+      "rawTimestamp": "00:27:00",
+      "startMs": 27000,
+      "endMs": 47000,
+      "durationMs": 20000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Pronto él vendrá,",
+        "pronto él vendrá,",
+        "pronto él vendrá,",
+        "él vendrá por mí."
+      ],
+      "text": "Pronto él vendrá,\npronto él vendrá,\npronto él vendrá,\nél vendrá por mí.",
+      "rawTimestamp": "00:47:00",
+      "startMs": 47000,
+      "endMs": 70974,
+      "durationMs": 23974
+    }
+  ]
+}

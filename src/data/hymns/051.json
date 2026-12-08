@@ -1,0 +1,135 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 51,
+  "paddedNumber": "051",
+  "title": "Nuestro sol se pone ya",
+  "bibleReference": "Salmo 4:8",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "051 - Nuestro sol se pone ya.mp3",
+      "durationMs": 189832
+    },
+    "instrumental": {
+      "file": "051 - Nuestro sol se pone ya.mp3",
+      "durationMs": 189832
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Nuestro sol se pone ya"
+      ],
+      "text": "Nuestro sol se pone ya",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 16000,
+      "durationMs": 16000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Nuestro sol se pone ya,",
+        "todo en calma quedará;",
+        "la plegaria levantad",
+        "que bendiga la bondad",
+        "de nuestro Dios."
+      ],
+      "text": "Nuestro sol se pone ya,\ntodo en calma quedará;\nla plegaria levantad\nque bendiga la bondad\nde nuestro Dios.",
+      "rawTimestamp": "00:16:00",
+      "startMs": 16000,
+      "endMs": 44000,
+      "durationMs": 28000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Santo, santo, santo,",
+        "Señor Jehová!",
+        "Cielo y tierra de tu amor",
+        "llenos hoy están, Señor,",
+        "iloorati!"
+      ],
+      "text": "Santo, santo, santo,\nSeñor Jehová!\nCielo y tierra de tu amor\nllenos hoy están, Señor,\niloorati!",
+      "rawTimestamp": "00:44:00",
+      "startMs": 44000,
+      "endMs": 71000,
+      "durationMs": 27000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "iOh Señor!, tu protección",
+        "dale ahora al corazón;",
+        "dale aquella dulce paz",
+        "que a los tuyos siempre das",
+        "con plenitud."
+      ],
+      "text": "iOh Señor!, tu protección\ndale ahora al corazón;\ndale aquella dulce paz\nque a los tuyos siempre das\ncon plenitud.",
+      "rawTimestamp": "01:11:00",
+      "startMs": 71000,
+      "endMs": 99000,
+      "durationMs": 28000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Santo, santo, santo,",
+        "Señor Jehová!",
+        "Cielo y tierra de tu amor",
+        "llenos hoy están, Señor,",
+        "iloorati!"
+      ],
+      "text": "Santo, santo, santo,\nSeñor Jehová!\nCielo y tierra de tu amor\nllenos hoy están, Señor,\niloorati!",
+      "rawTimestamp": "01:39:00",
+      "startMs": 99000,
+      "endMs": 127000,
+      "durationMs": 28000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "iOh Señor!, que al descansar",
+        "pueda en ti seguro estar,",
+        "y mañana, mi deber",
+        "pueda alegre y fiel hacer",
+        "en tu loor."
+      ],
+      "text": "iOh Señor!, que al descansar\npueda en ti seguro estar,\ny mañana, mi deber\npueda alegre y fiel hacer\nen tu loor.",
+      "rawTimestamp": "02:07:00",
+      "startMs": 127000,
+      "endMs": 155000,
+      "durationMs": 28000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Santo, santo, santo,",
+        "Señor Jehová!",
+        "Cielo y tierra de tu amor",
+        "llenos hoy están, Señor,",
+        "iloorati!"
+      ],
+      "text": "Santo, santo, santo,\nSeñor Jehová!\nCielo y tierra de tu amor\nllenos hoy están, Señor,\niloorati!",
+      "rawTimestamp": "02:35:00",
+      "startMs": 155000,
+      "endMs": 189832,
+      "durationMs": 34832
+    }
+  ]
+}

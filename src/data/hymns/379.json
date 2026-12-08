@@ -1,0 +1,225 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 379,
+  "paddedNumber": "379",
+  "title": "Habla, Senor, a mi alma",
+  "bibleReference": "1 Samuel 3:9-10",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "379 - Habla, Senor, a mi alma.mp3",
+      "durationMs": 228728
+    },
+    "instrumental": {
+      "file": "379 - Habla, Senor, a mi alma.mp3",
+      "durationMs": 228728
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Habla, Senor, a mi alma"
+      ],
+      "text": "Habla, Senor, a mi alma",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 15000,
+      "durationMs": 15000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Habla, Señor, a mi alma;",
+        "hable tu dulce voz;",
+        "susurre en tiernas notas:",
+        "\"Tú no estás solo, no\"."
+      ],
+      "text": "Habla, Señor, a mi alma;\nhable tu dulce voz;\nsusurre en tiernas notas:\n\"Tú no estás solo, no\".",
+      "rawTimestamp": "00:15:00",
+      "startMs": 15000,
+      "endMs": 33000,
+      "durationMs": 18000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Mi corazón prepara,",
+        "presto a escuchar tu Ley;",
+        "canciones mi alma llenen",
+        "de gratitud y fe."
+      ],
+      "text": "Mi corazón prepara,\npresto a escuchar tu Ley;\ncanciones mi alma llenen\nde gratitud y fe.",
+      "rawTimestamp": "00:33:00",
+      "startMs": 33000,
+      "endMs": 50000,
+      "durationMs": 17000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Háblame en dulces notas,",
+        "háblame con amor:",
+        "\"Ya la victoria es tuya,",
+        "no tengas más temor\"."
+      ],
+      "text": "Háblame en dulces notas,\nháblame con amor:\n\"Ya la victoria es tuya,\nno tengas más temor\".",
+      "rawTimestamp": "00:50:00",
+      "startMs": 50000,
+      "endMs": 68000,
+      "durationMs": 18000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Háblame cada día,",
+        "hable tu tierna voz;",
+        "susurre en mis oídos:",
+        "\"Tú no estás solo, no\"."
+      ],
+      "text": "Háblame cada día,\nhable tu tierna voz;\nsusurre en mis oídos:\n\"Tú no estás solo, no\".",
+      "rawTimestamp": "01:08:00",
+      "startMs": 68000,
+      "endMs": 85000,
+      "durationMs": 17000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Habla a tus hijos siempre,",
+        "dales tu santidad;",
+        "llénalos de tu gozo;",
+        "enséñales a orar."
+      ],
+      "text": "Habla a tus hijos siempre,\ndales tu santidad;\nllénalos de tu gozo;\nenséñales a orar.",
+      "rawTimestamp": "01:25:00",
+      "startMs": 85000,
+      "endMs": 103000,
+      "durationMs": 18000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "A ti consagren todo,",
+        "vivan tan solo en ti,",
+        "traigan tu reino pronto,",
+        "vean tu rostro aquí."
+      ],
+      "text": "A ti consagren todo,\nvivan tan solo en ti,\ntraigan tu reino pronto,\nvean tu rostro aquí.",
+      "rawTimestamp": "01:43:00",
+      "startMs": 103000,
+      "endMs": 120000,
+      "durationMs": 17000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 7",
+      "lines": [
+        "Háblame en dulces notas,",
+        "háblame con amor:",
+        "\"Ya la victoria es tuya,",
+        "no tengas más temor\"."
+      ],
+      "text": "Háblame en dulces notas,\nháblame con amor:\n\"Ya la victoria es tuya,\nno tengas más temor\".",
+      "rawTimestamp": "02:00:00",
+      "startMs": 120000,
+      "endMs": 137000,
+      "durationMs": 17000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 8",
+      "lines": [
+        "Háblame cada día,",
+        "hable tu tierna voz;",
+        "susurre en mis oídos:",
+        "\"Tú no estás solo, no\"."
+      ],
+      "text": "Háblame cada día,\nhable tu tierna voz;\nsusurre en mis oídos:\n\"Tú no estás solo, no\".",
+      "rawTimestamp": "02:17:00",
+      "startMs": 137000,
+      "endMs": 154000,
+      "durationMs": 17000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 9",
+      "lines": [
+        "Habla cual en lo antiguo",
+        "diste tu santa Ley.",
+        "Tus testimonios siempre",
+        "quiero guardar por fe."
+      ],
+      "text": "Habla cual en lo antiguo\ndiste tu santa Ley.\nTus testimonios siempre\nquiero guardar por fe.",
+      "rawTimestamp": "02:34:00",
+      "startMs": 154000,
+      "endMs": 172000,
+      "durationMs": 18000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 10",
+      "lines": [
+        "Quiero magnificarte,",
+        "quiero a tu gloria dar",
+        "el grato testimonio",
+        "de obedecer y amar."
+      ],
+      "text": "Quiero magnificarte,\nquiero a tu gloria dar\nel grato testimonio\nde obedecer y amar.",
+      "rawTimestamp": "02:52:00",
+      "startMs": 172000,
+      "endMs": 189000,
+      "durationMs": 17000
+    },
+    {
+      "index": 12,
+      "kind": "stanza",
+      "label": "Estrofa 11",
+      "lines": [
+        "Háblame en dulces notas,",
+        "háblame con amor:",
+        "\"Ya la victoria es tuya,",
+        "no tengas más temor\"."
+      ],
+      "text": "Háblame en dulces notas,\nháblame con amor:\n\"Ya la victoria es tuya,\nno tengas más temor\".",
+      "rawTimestamp": "03:09:00",
+      "startMs": 189000,
+      "endMs": 206000,
+      "durationMs": 17000
+    },
+    {
+      "index": 13,
+      "kind": "stanza",
+      "label": "Estrofa 12",
+      "lines": [
+        "Háblame cada día,",
+        "hable tu tierna voz;",
+        "susurre en mis oídos:",
+        "\"Tú no estás solo, no\"."
+      ],
+      "text": "Háblame cada día,\nhable tu tierna voz;\nsusurre en mis oídos:\n\"Tú no estás solo, no\".",
+      "rawTimestamp": "03:26:00",
+      "startMs": 206000,
+      "endMs": 228728,
+      "durationMs": 22728
+    }
+  ]
+}

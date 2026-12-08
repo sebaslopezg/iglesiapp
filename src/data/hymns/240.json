@@ -1,0 +1,164 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 240,
+  "paddedNumber": "240",
+  "title": "Te ruego, oh Dios",
+  "bibleReference": "Lucas 15:4-6",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "240 - Te ruego, oh Dios.mp3",
+      "durationMs": 196545
+    },
+    "instrumental": {
+      "file": "240 - Te ruego, oh Dios.mp3",
+      "durationMs": 197068
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Te ruego, oh Dios"
+      ],
+      "text": "Te ruego, oh Dios",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Te ruego, oh Dios:",
+        "i Escúchame a mí!,",
+        "jven, gran Libertador!,",
+        "pues agobiado, anhelo ir a ti.",
+        "jven, gran Libertador!"
+      ],
+      "text": "Te ruego, oh Dios:\ni Escúchame a mí!,\njven, gran Libertador!,\npues agobiado, anhelo ir a ti.\njven, gran Libertador!",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 31000,
+      "durationMs": 21000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Por áridas montañas yo vagué,",
+        "muy lejos de mi buen Pastor.",
+        "iOh, sálvame y llévame al redil,",
+        "ven, gran Libertador!"
+      ],
+      "text": "Por áridas montañas yo vagué,\nmuy lejos de mi buen Pastor.\niOh, sálvame y llévame al redil,\nven, gran Libertador!",
+      "rawTimestamp": "00:31:00",
+      "startMs": 31000,
+      "endMs": 55000,
+      "durationMs": 24000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "No puedo abrigo en noche",
+        "oscura hallar,",
+        "jven, gran Libertador!,",
+        "mas luz y vida tú me puedes dar,",
+        "jven, gran Libertador!"
+      ],
+      "text": "No puedo abrigo en noche\noscura hallar,\njven, gran Libertador!,\nmas luz y vida tú me puedes dar,\njven, gran Libertador!",
+      "rawTimestamp": "00:55:00",
+      "startMs": 55000,
+      "endMs": 77000,
+      "durationMs": 22000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Por áridas montañas yo vagué,",
+        "muy lejos de mi buen Pastor.",
+        "iOh, sálvame y llévame al redil,",
+        "ven, gran Libertador!"
+      ],
+      "text": "Por áridas montañas yo vagué,\nmuy lejos de mi buen Pastor.\niOh, sálvame y llévame al redil,\nven, gran Libertador!",
+      "rawTimestamp": "01:17:00",
+      "startMs": 77000,
+      "endMs": 101000,
+      "durationMs": 24000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Atormentado, sin descanso y paz,",
+        "jven, gran Libertador!,",
+        "los ojos alzo atu benigna faz,",
+        "iven, gran Libertador!"
+      ],
+      "text": "Atormentado, sin descanso y paz,\njven, gran Libertador!,\nlos ojos alzo atu benigna faz,\niven, gran Libertador!",
+      "rawTimestamp": "01:41:00",
+      "startMs": 101000,
+      "endMs": 122000,
+      "durationMs": 21000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Por áridas montañas yo vagué,",
+        "muy lejos de mi buen Pastor.",
+        "iOh, sálvame y llévame al redil,",
+        "ven, gran Libertador!"
+      ],
+      "text": "Por áridas montañas yo vagué,\nmuy lejos de mi buen Pastor.\niOh, sálvame y llévame al redil,\nven, gran Libertador!",
+      "rawTimestamp": "02:02:00",
+      "startMs": 122000,
+      "endMs": 145000,
+      "durationMs": 23000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Mi voz contrita tú no desoirás,",
+        "jven, gran Libertador!,",
+        "mi humilde ruego pronto",
+        "atenderás,",
+        "jven, gran Libertador!"
+      ],
+      "text": "Mi voz contrita tú no desoirás,\njven, gran Libertador!,\nmi humilde ruego pronto\natenderás,\njven, gran Libertador!",
+      "rawTimestamp": "02:25:00",
+      "startMs": 145000,
+      "endMs": 168000,
+      "durationMs": 23000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Por áridas montañas yo vagué,",
+        "muy lejos de mi buen Pastor.",
+        "iOh, sálvame y llévame al redil,",
+        "ven, gran Libertador!"
+      ],
+      "text": "Por áridas montañas yo vagué,\nmuy lejos de mi buen Pastor.\niOh, sálvame y llévame al redil,\nven, gran Libertador!",
+      "rawTimestamp": "02:48:00",
+      "startMs": 168000,
+      "endMs": 196545,
+      "durationMs": 28545
+    }
+  ]
+}

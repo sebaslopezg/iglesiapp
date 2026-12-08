@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 47,
+  "paddedNumber": "047",
+  "title": "Por la mañana",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "047 - Por la manana.mp3",
+      "durationMs": 107598
+    },
+    "instrumental": {
+      "file": "047 - Por la manana.mp3",
+      "durationMs": 107703
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Por la mañana"
+      ],
+      "text": "Por la mañana",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Por la mañana, joh Señor!,",
+        "elevo a ti mi voz;",
+        "a tu buen nombre doy loor",
+        "con gratitud, mi Dios."
+      ],
+      "text": "Por la mañana, joh Señor!,\nelevo a ti mi voz;\na tu buen nombre doy loor\ncon gratitud, mi Dios.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 33000,
+      "durationMs": 23000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "El sol brillante ya salió,",
+        "camino en su luz;",
+        "del Salvador es símbolo,",
+        "del magno Rey, Jesús."
+      ],
+      "text": "El sol brillante ya salió,\ncamino en su luz;\ndel Salvador es símbolo,\ndel magno Rey, Jesús.",
+      "rawTimestamp": "00:33:00",
+      "startMs": 33000,
+      "endMs": 56000,
+      "durationMs": 23000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Los cielos cuentan al que cree",
+        "la gloria del Señor;",
+        "la llama avivan de la fe",
+        "y alientan el amor."
+      ],
+      "text": "Los cielos cuentan al que cree\nla gloria del Señor;\nla llama avivan de la fe\ny alientan el amor.",
+      "rawTimestamp": "00:56:00",
+      "startMs": 56000,
+      "endMs": 79000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "En la mañana eterna, pues,",
+        "contigo cuando esté,",
+        "yo del Cordero y de Moisés",
+        "el himno entonaré."
+      ],
+      "text": "En la mañana eterna, pues,\ncontigo cuando esté,\nyo del Cordero y de Moisés\nel himno entonaré.",
+      "rawTimestamp": "01:19:00",
+      "startMs": 79000,
+      "endMs": 107598,
+      "durationMs": 28598
+    }
+  ]
+}

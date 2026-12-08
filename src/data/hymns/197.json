@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 197,
+  "paddedNumber": "197",
+  "title": "Dulce Espíritu",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "197 - Dulce Espiritu.mp3",
+      "durationMs": 122671
+    },
+    "instrumental": {
+      "file": "197 - Dulce Espiritu.mp3",
+      "durationMs": 122723
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Dulce Espíritu"
+      ],
+      "text": "Dulce Espíritu",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Hay un dulce Espíritu aquí,",
+        "y yo sé que es el Espíritu de mi",
+        "eñor.",
+        "En los rostros veo gozo y paz;",
+        "y yo sé que está presente el Señor."
+      ],
+      "text": "Hay un dulce Espíritu aquí,\ny yo sé que es el Espíritu de mi\neñor.\nEn los rostros veo gozo y paz;\ny yo sé que está presente el Señor.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 62000,
+      "durationMs": 52000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Dulce presencia del Salvador;",
+        "permanece aquí, Señor,",
+        "llénanos con tu amor."
+      ],
+      "text": "Dulce presencia del Salvador;\npermanece aquí, Señor,\nllénanos con tu amor.",
+      "rawTimestamp": "01:02:00",
+      "startMs": 62000,
+      "endMs": 88000,
+      "durationMs": 26000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Por tus bondades",
+        "e adoramos hoy;",
+        "que al salir de aquí,",
+        "con nueva vida en ti,",
+        "llevemos tu amor."
+      ],
+      "text": "Por tus bondades\ne adoramos hoy;\nque al salir de aquí,\ncon nueva vida en ti,\nllevemos tu amor.",
+      "rawTimestamp": "01:28:00",
+      "startMs": 88000,
+      "endMs": 122671,
+      "durationMs": 34671
+    }
+  ]
+}

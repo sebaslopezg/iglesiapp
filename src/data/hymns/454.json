@@ -1,0 +1,184 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 454,
+  "paddedNumber": "454",
+  "title": "Yo quisiera andar con Cristo",
+  "bibleReference": "Mateo 13:17",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "454 - Yo quisiera andar con Cristo.mp3",
+      "durationMs": 174890
+    },
+    "instrumental": {
+      "file": "454 - Yo quisiera andar con Cristo.mp3",
+      "durationMs": 173610
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Yo quisiera andar con Cristo"
+      ],
+      "text": "Yo quisiera andar con Cristo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 11000,
+      "durationMs": 11000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Yo quisiera andar con Cristo",
+        "sobre el mar de Galilea;",
+        "a su lado irporJudea,",
+        "ayudarlo en su gran misión."
+      ],
+      "text": "Yo quisiera andar con Cristo\nsobre el mar de Galilea;\na su lado irporJudea,\nayudarlo en su gran misión.",
+      "rawTimestamp": "00:11:00",
+      "startMs": 11000,
+      "endMs": 37000,
+      "durationMs": 26000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Con Cristo estar, con Cristo andar,",
+        "poder sentir esa emoción.",
+        "Bien sé, Señor, que un día",
+        "estaré"
+      ],
+      "text": "Con Cristo estar, con Cristo andar,\npoder sentir esa emoción.\nBien sé, Señor, que un día\nestaré",
+      "rawTimestamp": "00:37:00",
+      "startMs": 37000,
+      "endMs": 57000,
+      "durationMs": 20000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "muy junto a ti, Jesús, en",
+        "tu hogar."
+      ],
+      "text": "muy junto a ti, Jesús, en\ntu hogar.",
+      "rawTimestamp": "00:57:00",
+      "startMs": 57000,
+      "endMs": 64000,
+      "durationMs": 7000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Yo quisiera andar con Cristo,",
+        "ver sus manos sanadoras,",
+        "escucharlo siempre hablando",
+        "del divino y celestial amor."
+      ],
+      "text": "Yo quisiera andar con Cristo,\nver sus manos sanadoras,\nescucharlo siempre hablando\ndel divino y celestial amor.",
+      "rawTimestamp": "01:04:00",
+      "startMs": 64000,
+      "endMs": 90000,
+      "durationMs": 26000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Con Cristo estar, con Cristo andar,",
+        "poder sentir esa emoción.",
+        "Bien sé, Señor, que un día",
+        "estaré"
+      ],
+      "text": "Con Cristo estar, con Cristo andar,\npoder sentir esa emoción.\nBien sé, Señor, que un día\nestaré",
+      "rawTimestamp": "01:30:00",
+      "startMs": 90000,
+      "endMs": 109000,
+      "durationMs": 19000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "muy junto a ti, Jesús, en",
+        "tu hogar."
+      ],
+      "text": "muy junto a ti, Jesús, en\ntu hogar.",
+      "rawTimestamp": "01:49:00",
+      "startMs": 109000,
+      "endMs": 117000,
+      "durationMs": 8000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Yo quisiera estar con Cristo",
+        "en el cielo con el Padre.",
+        "Que me lleve cuando regrese,"
+      ],
+      "text": "Yo quisiera estar con Cristo\nen el cielo con el Padre.\nQue me lleve cuando regrese,",
+      "rawTimestamp": "01:57:00",
+      "startMs": 117000,
+      "endMs": 136000,
+      "durationMs": 19000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "para estar muy junto a él,",
+        "allá."
+      ],
+      "text": "para estar muy junto a él,\nallá.",
+      "rawTimestamp": "02:16:00",
+      "startMs": 136000,
+      "endMs": 142000,
+      "durationMs": 6000
+    },
+    {
+      "index": 10,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Con Cristo estar, con Cristo andar,",
+        "poder sentir esa emoción.",
+        "Bien sé, Señor, que un día",
+        "estaré"
+      ],
+      "text": "Con Cristo estar, con Cristo andar,\npoder sentir esa emoción.\nBien sé, Señor, que un día\nestaré",
+      "rawTimestamp": "02:22:00",
+      "startMs": 142000,
+      "endMs": 162000,
+      "durationMs": 20000
+    },
+    {
+      "index": 11,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "muy junto a ti, Jesús, en",
+        "tu hogar."
+      ],
+      "text": "muy junto a ti, Jesús, en\ntu hogar.",
+      "rawTimestamp": "02:42:00",
+      "startMs": 162000,
+      "endMs": 174890,
+      "durationMs": 12890
+    }
+  ]
+}

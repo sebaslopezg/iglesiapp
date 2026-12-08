@@ -1,0 +1,157 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 596,
+  "paddedNumber": "596",
+  "title": "Edificamos familias",
+  "bibleReference": "Salmo 127:1-3",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "596 - Edificamos familias.mp3",
+      "durationMs": 159294
+    },
+    "instrumental": {
+      "file": "596 - Edificamos familias.mp3",
+      "durationMs": 159242
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Edificamos familias"
+      ],
+      "text": "Edificamos familias",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "El hogar es lugar donde",
+        "encontramos",
+        "un refugio de paz y aceptación."
+      ],
+      "text": "El hogar es lugar donde\nencontramos\nun refugio de paz y aceptación.",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 21000,
+      "durationMs": 13000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Aunque no compartamos",
+        "opiniones,",
+        "nos reunimos allí pues hay amor."
+      ],
+      "text": "Aunque no compartamos\nopiniones,\nnos reunimos allí pues hay amor.",
+      "rawTimestamp": "00:21:00",
+      "startMs": 21000,
+      "endMs": 32000,
+      "durationMs": 11000
+    },
+    {
+      "index": 4,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Edificamos familias,",
+        "necesitamos del Señor.",
+        "Él es el único que puede",
+        "llenar nuestras vidas con amor."
+      ],
+      "text": "Edificamos familias,\nnecesitamos del Señor.\nÉl es el único que puede\nllenar nuestras vidas con amor.",
+      "rawTimestamp": "00:32:00",
+      "startMs": 32000,
+      "endMs": 56000,
+      "durationMs": 24000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Compartimos sonrisas y alegría,",
+        "nuestros sueños se vuelven",
+        "realidad."
+      ],
+      "text": "Compartimos sonrisas y alegría,\nnuestros sueños se vuelven\nrealidad.",
+      "rawTimestamp": "00:56:00",
+      "startMs": 56000,
+      "endMs": 69000,
+      "durationMs": 13000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Las palabras de aprecio nunca",
+        "faltan",
+        "si Jesús es el centro del hogar."
+      ],
+      "text": "Las palabras de aprecio nunca\nfaltan\nsi Jesús es el centro del hogar.",
+      "rawTimestamp": "01:09:00",
+      "startMs": 69000,
+      "endMs": 81000,
+      "durationMs": 12000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Edificamos familias,",
+        "necesitamos del Señor.",
+        "Él es el único que puede",
+        "llenar nuestras vidas con amor."
+      ],
+      "text": "Edificamos familias,\nnecesitamos del Señor.\nÉl es el único que puede\nllenar nuestras vidas con amor.",
+      "rawTimestamp": "01:21:00",
+      "startMs": 81000,
+      "endMs": 104000,
+      "durationMs": 23000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Tu iglesia, Señor, es la familia",
+        "que nos une, alienta y da valor.",
+        "De distintas naciones y colores,",
+        "pero todos con una misma fe."
+      ],
+      "text": "Tu iglesia, Señor, es la familia\nque nos une, alienta y da valor.\nDe distintas naciones y colores,\npero todos con una misma fe.",
+      "rawTimestamp": "01:44:00",
+      "startMs": 104000,
+      "endMs": 129000,
+      "durationMs": 25000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Edificamos familias,",
+        "necesitamos del Señor.",
+        "Él es el único que puede",
+        "llenar nuestras vidas con amor."
+      ],
+      "text": "Edificamos familias,\nnecesitamos del Señor.\nÉl es el único que puede\nllenar nuestras vidas con amor.",
+      "rawTimestamp": "02:09:00",
+      "startMs": 129000,
+      "endMs": 159294,
+      "durationMs": 30294
+    }
+  ]
+}

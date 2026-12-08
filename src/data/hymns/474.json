@@ -1,0 +1,156 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 474,
+  "paddedNumber": "474",
+  "title": "¿Qué me importan?",
+  "bibleReference": "2 Corintios 12",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "474 - Que me importan.mp3",
+      "durationMs": 191294
+    },
+    "instrumental": {
+      "file": "474 - Que me importan.mp3",
+      "durationMs": 190511
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¿Qué me importan?"
+      ],
+      "text": "¿Qué me importan?",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 24000,
+      "durationMs": 24000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "¿Qué me importan del mundo",
+        "las penas",
+        "y doblada tener la cerviz?"
+      ],
+      "text": "¿Qué me importan del mundo\nlas penas\ny doblada tener la cerviz?",
+      "rawTimestamp": "00:24:00",
+      "startMs": 24000,
+      "endMs": 38000,
+      "durationMs": 14000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "¿Qué me importa sufrir en",
+        "cadenas",
+        "si me espera una patria feliz?"
+      ],
+      "text": "¿Qué me importa sufrir en\ncadenas\nsi me espera una patria feliz?",
+      "rawTimestamp": "00:38:00",
+      "startMs": 38000,
+      "endMs": 51000,
+      "durationMs": 13000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Resignado, tranqui lo y dichoso,",
+        "de la aurora vislumbro la luz;",
+        "mis prisiones las llevo gozoso",
+        "porJesús, quien venció en la cruz."
+      ],
+      "text": "Resignado, tranqui lo y dichoso,\nde la aurora vislumbro la luz;\nmis prisiones las llevo gozoso\nporJesús, quien venció en la cruz.",
+      "rawTimestamp": "00:51:00",
+      "startMs": 51000,
+      "endMs": 78000,
+      "durationMs": 27000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Aunque preso, las horas se vuelan",
+        "en gratísimo y santo solaz:",
+        "con la Biblia mis males se",
+        "ausentan,"
+      ],
+      "text": "Aunque preso, las horas se vuelan\nen gratísimo y santo solaz:\ncon la Biblia mis males se\nausentan,",
+      "rawTimestamp": "01:18:00",
+      "startMs": 78000,
+      "endMs": 99000,
+      "durationMs": 21000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "pues de darme la dicha es capaz.",
+        "iLibro santol, mi vida ilumina;",
+        "nunca, nunca te apartes de mí;"
+      ],
+      "text": "pues de darme la dicha es capaz.\niLibro santol, mi vida ilumina;\nnunca, nunca te apartes de mí;",
+      "rawTimestamp": "01:39:00",
+      "startMs": 99000,
+      "endMs": 118000,
+      "durationMs": 19000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "contemplando tu bella doctrina,",
+        "no hay males ni penas aquí."
+      ],
+      "text": "contemplando tu bella doctrina,\nno hay males ni penas aquí.",
+      "rawTimestamp": "01:58:00",
+      "startMs": 118000,
+      "endMs": 132000,
+      "durationMs": 14000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "iEvangelio sublime, preciado!",
+        "iBello pacto de amor sin igual!",
+        "Quiero siempre tenerte a mi lado,",
+        "refulgiendo cual puro fanal."
+      ],
+      "text": "iEvangelio sublime, preciado!\niBello pacto de amor sin igual!\nQuiero siempre tenerte a mi lado,\nrefulgiendo cual puro fanal.",
+      "rawTimestamp": "02:12:00",
+      "startMs": 132000,
+      "endMs": 158000,
+      "durationMs": 26000
+    },
+    {
+      "index": 9,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "Aun en valle de muerte, oscuro,",
+        "el que acude a los pies del Señor",
+        "hallará su consuelo seguro",
+        "en el bello evangelio de amor."
+      ],
+      "text": "Aun en valle de muerte, oscuro,\nel que acude a los pies del Señor\nhallará su consuelo seguro\nen el bello evangelio de amor.",
+      "rawTimestamp": "02:38:00",
+      "startMs": 158000,
+      "endMs": 191294,
+      "durationMs": 33294
+    }
+  ]
+}

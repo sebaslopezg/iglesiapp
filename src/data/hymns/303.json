@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 303,
+  "paddedNumber": "303",
+  "title": "Sublime gracia",
+  "bibleReference": "1 Crónicas 17:16, 17",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "303 - Sublime gracia.mp3",
+      "durationMs": 132232
+    },
+    "instrumental": {
+      "file": "303 - Sublime gracia.mp3",
+      "durationMs": 132284
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Sublime gracia"
+      ],
+      "text": "Sublime gracia",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 16000,
+      "durationMs": 16000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Sublime gracia del Señor,",
+        "de muerte me libró.",
+        "Perdido fui, me rescató;",
+        "fui ciego, me hizo ver."
+      ],
+      "text": "Sublime gracia del Señor,\nde muerte me libró.\nPerdido fui, me rescató;\nfui ciego, me hizo ver.",
+      "rawTimestamp": "00:16:00",
+      "startMs": 16000,
+      "endMs": 53000,
+      "durationMs": 37000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Mi corazón enterneció,",
+        "mis dudas disipó.",
+        "Preciosa fue la hora en que",
+        "rendí mi vida a él."
+      ],
+      "text": "Mi corazón enterneció,\nmis dudas disipó.\nPreciosa fue la hora en que\nrendí mi vida a él.",
+      "rawTimestamp": "00:53:00",
+      "startMs": 53000,
+      "endMs": 89000,
+      "durationMs": 36000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Jesús promete darme el bien;",
+        "confío siempre en él.",
+        "Mi protector y guía fiel",
+        "me llevará al hogar."
+      ],
+      "text": "Jesús promete darme el bien;\nconfío siempre en él.\nMi protector y guía fiel\nme llevará al hogar.",
+      "rawTimestamp": "01:29:00",
+      "startMs": 89000,
+      "endMs": 132232,
+      "durationMs": 43232
+    }
+  ]
+}

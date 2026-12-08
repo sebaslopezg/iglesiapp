@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 76,
+  "paddedNumber": "076",
+  "title": "Eterno Dios, mi Creador",
+  "bibleReference": "Salmo 90:1-6",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "076 - Eterno Dios, mi Creador.mp3",
+      "durationMs": 106658
+    },
+    "instrumental": {
+      "file": "076 - Eterno Dios, mi Creador.mp3",
+      "durationMs": 106710
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Eterno Dios, mi Creador"
+      ],
+      "text": "Eterno Dios, mi Creador",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 10000,
+      "durationMs": 10000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Eterno Dios, mi Creador,",
+        "mi amparo en aflicción,",
+        "tú has sido mi Consolador",
+        "en toda ocasión."
+      ],
+      "text": "Eterno Dios, mi Creador,\nmi amparo en aflicción,\ntú has sido mi Consolador\nen toda ocasión.",
+      "rawTimestamp": "00:10:00",
+      "startMs": 10000,
+      "endMs": 31000,
+      "durationMs": 21000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Mil años atu vista son",
+        "cual brisas del ayer;",
+        "cual hierba es mi condición,",
+        "perece al tardecer."
+      ],
+      "text": "Mil años atu vista son\ncual brisas del ayer;\ncual hierba es mi condición,\nperece al tardecer.",
+      "rawTimestamp": "00:31:00",
+      "startMs": 31000,
+      "endMs": 54000,
+      "durationMs": 23000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Mi vida bajo tu ala está,",
+        "seguro habitaré;",
+        "tu Espíritu me ayudará",
+        "y en calma andaré."
+      ],
+      "text": "Mi vida bajo tu ala está,\nseguro habitaré;\ntu Espíritu me ayudará\ny en calma andaré.",
+      "rawTimestamp": "00:54:00",
+      "startMs": 54000,
+      "endMs": 77000,
+      "durationMs": 23000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Eterno Dios, mi Redentor,",
+        "confío solo en ti;",
+        "sé tú mi Guía, oh Señor,",
+        "en mi camino aquí."
+      ],
+      "text": "Eterno Dios, mi Redentor,\nconfío solo en ti;\nsé tú mi Guía, oh Señor,\nen mi camino aquí.",
+      "rawTimestamp": "01:17:00",
+      "startMs": 77000,
+      "endMs": 106658,
+      "durationMs": 29658
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 554,
+  "paddedNumber": "554",
+  "title": "Con Cristo avanza hoy",
+  "bibleReference": "1 Pedro 5:2-4",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "554 - Con Cristo avanza hoy.mp3",
+      "durationMs": 140199
+    },
+    "instrumental": {
+      "file": "554 - Con Cristo avanza hoy.mp3",
+      "durationMs": 139416
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Con Cristo avanza hoy"
+      ],
+      "text": "Con Cristo avanza hoy",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 18000,
+      "durationMs": 18000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Con Cristo avanza hoy,",
+        "él te llamó a ti.",
+        "Te ha guiado",
+        "y te guardará en su amor."
+      ],
+      "text": "Con Cristo avanza hoy,\nél te llamó a ti.\nTe ha guiado\ny te guardará en su amor.",
+      "rawTimestamp": "00:18:00",
+      "startMs": 18000,
+      "endMs": 40000,
+      "durationMs": 22000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Él cumplirá",
+        "fielmente lo que a",
+        "su iglesia prometió."
+      ],
+      "text": "Él cumplirá\nfielmente lo que a\nsu iglesia prometió.",
+      "rawTimestamp": "00:40:00",
+      "startMs": 40000,
+      "endMs": 57000,
+      "durationMs": 17000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Con Cristo avanza hoy,",
+        "resuelto a alcanzar",
+        "victorias en su nombre",
+        "y por su poder."
+      ],
+      "text": "Con Cristo avanza hoy,\nresuelto a alcanzar\nvictorias en su nombre\ny por su poder.",
+      "rawTimestamp": "00:57:00",
+      "startMs": 57000,
+      "endMs": 79000,
+      "durationMs": 22000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Te guardará,",
+        "su Santo Espíritu",
+        "te fortalecerá."
+      ],
+      "text": "Te guardará,\nsu Santo Espíritu\nte fortalecerá.",
+      "rawTimestamp": "01:19:00",
+      "startMs": 79000,
+      "endMs": 96000,
+      "durationMs": 17000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "Con Cristo avanza hoy,",
+        "las buenas nuevas da;",
+        "que por su sangre",
+        "salvación ofrece ya."
+      ],
+      "text": "Con Cristo avanza hoy,\nlas buenas nuevas da;\nque por su sangre\nsalvación ofrece ya.",
+      "rawTimestamp": "01:36:00",
+      "startMs": 96000,
+      "endMs": 118000,
+      "durationMs": 22000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Avanza hoy,",
+        "imita al Salvador,",
+        "con Cristo avanza hoy."
+      ],
+      "text": "Avanza hoy,\nimita al Salvador,\ncon Cristo avanza hoy.",
+      "rawTimestamp": "01:58:00",
+      "startMs": 118000,
+      "endMs": 140199,
+      "durationMs": 22199
+    }
+  ]
+}

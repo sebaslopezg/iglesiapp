@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 547,
+  "paddedNumber": "547",
+  "title": "Sábado es",
+  "bibleReference": null,
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "547 - Sabado es.mp3",
+      "durationMs": 80551
+    },
+    "instrumental": {
+      "file": "547 - Sabado es.mp3",
+      "durationMs": 62119
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Sábado es"
+      ],
+      "text": "Sábado es",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 17000,
+      "durationMs": 17000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Sábado es, sábado es,",
+        "día del Señor,",
+        "lo hizo Dios por mí.",
+        "Me alegraré, me alegraré,"
+      ],
+      "text": "Sábado es, sábado es,\ndía del Señor,\nlo hizo Dios por mí.\nMe alegraré, me alegraré,",
+      "rawTimestamp": "00:17:00",
+      "startMs": 17000,
+      "endMs": 32000,
+      "durationMs": 15000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "en su gran amor,",
+        "en su gran amor.",
+        "Sábado es, día del Señor;",
+        "me alegraré"
+      ],
+      "text": "en su gran amor,\nen su gran amor.\nSábado es, día del Señor;\nme alegraré",
+      "rawTimestamp": "00:32:00",
+      "startMs": 32000,
+      "endMs": 44000,
+      "durationMs": 12000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "en su gran amor.",
+        "Sábado es, sábado es,",
+        "día del Señor."
+      ],
+      "text": "en su gran amor.\nSábado es, sábado es,\ndía del Señor.",
+      "rawTimestamp": "00:44:00",
+      "startMs": 44000,
+      "endMs": 80551,
+      "durationMs": 36551
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 66,
+  "paddedNumber": "066",
+  "title": "¿Sabes cuántos?",
+  "bibleReference": "Isaías 40:26",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "066 - Sabes cuantos.mp3",
+      "durationMs": 130298
+    },
+    "instrumental": {
+      "file": "066 - Sabes cuantos.mp3",
+      "durationMs": 130351
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "¿Sabes cuántos?"
+      ],
+      "text": "¿Sabes cuántos?",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 8000,
+      "durationMs": 8000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "¿Sabes cuántos claros astros",
+        "dan al cielo su fulgor?",
+        "¿Sabes cuántas nubes bellas",
+        "van del mundo alrededor?"
+      ],
+      "text": "¿Sabes cuántos claros astros\ndan al cielo su fulgor?\n¿Sabes cuántas nubes bellas\nvan del mundo alrededor?",
+      "rawTimestamp": "00:08:00",
+      "startMs": 8000,
+      "endMs": 27000,
+      "durationMs": 19000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Solo Dios los ha contado",
+        "y ninguno le ha faltado.",
+        "Entre todos ¿cuántos son?",
+        "Entre todos ¿cuántos son?"
+      ],
+      "text": "Solo Dios los ha contado\ny ninguno le ha faltado.\nEntre todos ¿cuántos son?\nEntre todos ¿cuántos son?",
+      "rawTimestamp": "00:27:00",
+      "startMs": 27000,
+      "endMs": 47000,
+      "durationMs": 20000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "¿Sabes cuántas mariposas",
+        "jugueteando al sol están?",
+        "¿Sabes cuántos pececitos",
+        "en el agua saltos dan?"
+      ],
+      "text": "¿Sabes cuántas mariposas\njugueteando al sol están?\n¿Sabes cuántos pececitos\nen el agua saltos dan?",
+      "rawTimestamp": "00:47:00",
+      "startMs": 47000,
+      "endMs": 65000,
+      "durationMs": 18000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Dios a todos ha creado,",
+        "de la vida el gozo ha dado,",
+        "para disfrutar su don,",
+        "para disfrutar su don."
+      ],
+      "text": "Dios a todos ha creado,\nde la vida el gozo ha dado,\npara disfrutar su don,\npara disfrutar su don.",
+      "rawTimestamp": "01:05:00",
+      "startMs": 65000,
+      "endMs": 85000,
+      "durationMs": 20000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 5",
+      "lines": [
+        "¿Sabes cuántos tiernos niños",
+        "con el sol despertarán?",
+        "¿Sabes cuántas son las madres",
+        "que su sueño velarán?"
+      ],
+      "text": "¿Sabes cuántos tiernos niños\ncon el sol despertarán?\n¿Sabes cuántas son las madres\nque su sueño velarán?",
+      "rawTimestamp": "01:25:00",
+      "startMs": 85000,
+      "endMs": 104000,
+      "durationMs": 19000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 6",
+      "lines": [
+        "Dios, que a todos ha otorgado",
+        "su placer y buen agrado,",
+        "te conoce yte ama a ti,",
+        "te conoce yte ama a ti."
+      ],
+      "text": "Dios, que a todos ha otorgado\nsu placer y buen agrado,\nte conoce yte ama a ti,\nte conoce yte ama a ti.",
+      "rawTimestamp": "01:44:00",
+      "startMs": 104000,
+      "endMs": 130298,
+      "durationMs": 26298
+    }
+  ]
+}

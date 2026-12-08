@@ -1,0 +1,123 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 210,
+  "paddedNumber": "210",
+  "title": "Huye cual ave",
+  "bibleReference": "Salmos 121:1-3",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "210 - Huye cual ave.mp3",
+      "durationMs": 154671
+    },
+    "instrumental": {
+      "file": "210 - Huye cual ave.mp3",
+      "durationMs": 155507
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Huye cual ave"
+      ],
+      "text": "Huye cual ave",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 14000,
+      "durationMs": 14000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Huye cual ave a tu monte,",
+        "alma abrumada del mal;",
+        "allí en Jesús, clara fuente,",
+        "lava tu lepra mortal."
+      ],
+      "text": "Huye cual ave a tu monte,\nalma abrumada del mal;\nallí en Jesús, clara fuente,\nlava tu lepra mortal.",
+      "rawTimestamp": "00:14:00",
+      "startMs": 14000,
+      "endMs": 44000,
+      "durationMs": 30000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Huye del mal vergonzoso,",
+        "clame tu ser, temeroso;",
+        "Cristo te ofrece reposo,"
+      ],
+      "text": "Huye del mal vergonzoso,\nclame tu ser, temeroso;\nCristo te ofrece reposo,",
+      "rawTimestamp": "00:44:00",
+      "startMs": 44000,
+      "endMs": 66000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "iOh! alma abrumada del mal;",
+        "iOh! alma abrumada del mal."
+      ],
+      "text": "iOh! alma abrumada del mal;\niOh! alma abrumada del mal.",
+      "rawTimestamp": "01:06:00",
+      "startMs": 66000,
+      "endMs": 82000,
+      "durationMs": 16000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Quiere el Maestro salvarte,",
+        "tu llanto enjugará;",
+        "promete nunca dejarte,",
+        "defensa fiel te será."
+      ],
+      "text": "Quiere el Maestro salvarte,\ntu llanto enjugará;\npromete nunca dejarte,\ndefensa fiel te será.",
+      "rawTimestamp": "01:22:00",
+      "startMs": 82000,
+      "endMs": 111000,
+      "durationMs": 29000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Ven, pues, va el día volando;",
+        "no andes más suspirando",
+        "ni te detengas llorando:"
+      ],
+      "text": "Ven, pues, va el día volando;\nno andes más suspirando\nni te detengas llorando:",
+      "rawTimestamp": "01:51:00",
+      "startMs": 111000,
+      "endMs": 133000,
+      "durationMs": 22000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "tus males Jesús quitará;",
+        "tus males Jesús quitará."
+      ],
+      "text": "tus males Jesús quitará;\ntus males Jesús quitará.",
+      "rawTimestamp": "02:13:00",
+      "startMs": 133000,
+      "endMs": 154671,
+      "durationMs": 21671
+    }
+  ]
+}

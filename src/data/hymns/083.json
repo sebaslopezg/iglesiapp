@@ -1,0 +1,171 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 83,
+  "paddedNumber": "083",
+  "title": "La primera Navidad",
+  "bibleReference": "Lucas 2:8-11",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "083 - La primera Navidad.mp3",
+      "durationMs": 219768
+    },
+    "instrumental": {
+      "file": "083 - La primera Navidad.mp3",
+      "durationMs": 219664
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "La primera Navidad"
+      ],
+      "text": "La primera Navidad",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 16000,
+      "durationMs": 16000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "La primera Navidad en Belén",
+        "sucedió,",
+        "a pastores el ángel les anunció.",
+        "Velaban el rebaño con solicitud",
+        "en la noche de invierno de",
+        "dulce quietud."
+      ],
+      "text": "La primera Navidad en Belén\nsucedió,\na pastores el ángel les anunció.\nVelaban el rebaño con solicitud\nen la noche de invierno de\ndulce quietud.",
+      "rawTimestamp": "00:16:00",
+      "startMs": 16000,
+      "endMs": 49000,
+      "durationMs": 33000
+    },
+    {
+      "index": 3,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Navidad, Navidad,",
+        "Jesús nació.",
+        "Es el Mesías, el Rey de Israel."
+      ],
+      "text": "Navidad, Navidad,\nJesús nació.\nEs el Mesías, el Rey de Israel.",
+      "rawTimestamp": "00:49:00",
+      "startMs": 49000,
+      "endMs": 66000,
+      "durationMs": 17000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "La estrella contemplaron con",
+        "grande pavor,",
+        "en el este brillando con gran",
+        "resplandor.",
+        "Día y noche alumbró esa luz",
+        "celestial,",
+        "anunciando las nuevas",
+        "de gozo eternal."
+      ],
+      "text": "La estrella contemplaron con\ngrande pavor,\nen el este brillando con gran\nresplandor.\nDía y noche alumbró esa luz\ncelestial,\nanunciando las nuevas\nde gozo eternal.",
+      "rawTimestamp": "01:06:00",
+      "startMs": 66000,
+      "endMs": 98000,
+      "durationMs": 32000
+    },
+    {
+      "index": 5,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Navidad, Navidad,",
+        "Jesús nació.",
+        "Es el Mesías, el Rey de Israel."
+      ],
+      "text": "Navidad, Navidad,\nJesús nació.\nEs el Mesías, el Rey de Israel.",
+      "rawTimestamp": "01:38:00",
+      "startMs": 98000,
+      "endMs": 116000,
+      "durationMs": 18000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Del oriente es guiada por esa",
+        "gran luz,",
+        "una hueste de sabios buscando",
+        "a Jesús.",
+        "Deseaban contemplar y adorar al",
+        "Señor;",
+        "a la estrella siguieron",
+        "por su resplandor."
+      ],
+      "text": "Del oriente es guiada por esa\ngran luz,\nuna hueste de sabios buscando\na Jesús.\nDeseaban contemplar y adorar al\nSeñor;\na la estrella siguieron\npor su resplandor.",
+      "rawTimestamp": "01:56:00",
+      "startMs": 116000,
+      "endMs": 148000,
+      "durationMs": 32000
+    },
+    {
+      "index": 7,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Navidad, Navidad,",
+        "Jesús nació.",
+        "Es el Mesías, el Rey de Israel."
+      ],
+      "text": "Navidad, Navidad,\nJesús nació.\nEs el Mesías, el Rey de Israel.",
+      "rawTimestamp": "02:28:00",
+      "startMs": 148000,
+      "endMs": 165000,
+      "durationMs": 17000
+    },
+    {
+      "index": 8,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Los sabios, al llegar al humilde",
+        "mesón,",
+        "reverentes se postran en",
+        "adoración.",
+        "Oro y mirra le ofrecen al niño",
+        "Jesús",
+        "y regresan gozosos",
+        "con la nueva luz."
+      ],
+      "text": "Los sabios, al llegar al humilde\nmesón,\nreverentes se postran en\nadoración.\nOro y mirra le ofrecen al niño\nJesús\ny regresan gozosos\ncon la nueva luz.",
+      "rawTimestamp": "02:45:00",
+      "startMs": 165000,
+      "endMs": 198000,
+      "durationMs": 33000
+    },
+    {
+      "index": 9,
+      "kind": "chorus",
+      "label": "Coro",
+      "lines": [
+        "Navidad, Navidad,",
+        "Jesús nació.",
+        "Es el Mesías, el Rey de Israel."
+      ],
+      "text": "Navidad, Navidad,\nJesús nació.\nEs el Mesías, el Rey de Israel.",
+      "rawTimestamp": "03:18:00",
+      "startMs": 198000,
+      "endMs": 219768,
+      "durationMs": 21768
+    }
+  ]
+}

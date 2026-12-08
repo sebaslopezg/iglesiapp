@@ -1,0 +1,101 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 243,
+  "paddedNumber": "243",
+  "title": "Entrego todo a Cristo",
+  "bibleReference": "Isaías 1:18",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "243 - Entrego todo a Cristo.mp3",
+      "durationMs": 170161
+    },
+    "instrumental": {
+      "file": "243 - Entrego todo a Cristo.mp3",
+      "durationMs": 170162
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "Entrego todo a Cristo"
+      ],
+      "text": "Entrego todo a Cristo",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 20000,
+      "durationMs": 20000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "Todo mi vil pecado",
+        "dejo ante mi Jesús;",
+        "él lleva toda carga,",
+        "li beración me da,",
+        "liberación me da."
+      ],
+      "text": "Todo mi vil pecado\ndejo ante mi Jesús;\nél lleva toda carga,\nli beración me da,\nliberación me da.",
+      "rawTimestamp": "00:20:00",
+      "startMs": 20000,
+      "endMs": 56000,
+      "durationMs": 36000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Mis culpas traigo a Cristo,",
+        "vengo a lavar mi mal;",
+        "en su preciosa sangre,",
+        "cual nieve quedará,",
+        "cual nieve quedará."
+      ],
+      "text": "Mis culpas traigo a Cristo,\nvengo a lavar mi mal;\nen su preciosa sangre,\ncual nieve quedará,\ncual nieve quedará.",
+      "rawTimestamp": "00:56:00",
+      "startMs": 56000,
+      "endMs": 93000,
+      "durationMs": 37000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Le entrego mi miseria,",
+        "su plenitud me da;",
+        "él sana mi alma enferma,",
+        "y redención me da,",
+        "y redención me da."
+      ],
+      "text": "Le entrego mi miseria,\nsu plenitud me da;\nél sana mi alma enferma,\ny redención me da,\ny redención me da.",
+      "rawTimestamp": "01:33:00",
+      "startMs": 93000,
+      "endMs": 130000,
+      "durationMs": 37000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 4",
+      "lines": [
+        "Yo quiero ser cual Cristo,",
+        "con humildad vivir;",
+        "yo anhelo estar con Cristo,",
+        "siempre vivir con él,",
+        "siempre vivir con él."
+      ],
+      "text": "Yo quiero ser cual Cristo,\ncon humildad vivir;\nyo anhelo estar con Cristo,\nsiempre vivir con él,\nsiempre vivir con él.",
+      "rawTimestamp": "02:10:00",
+      "startMs": 130000,
+      "endMs": 170161,
+      "durationMs": 40161
+    }
+  ]
+}

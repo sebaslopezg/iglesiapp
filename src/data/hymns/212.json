@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "number": 212,
+  "paddedNumber": "212",
+  "title": "A tu puerta Cristo está",
+  "bibleReference": "Apocalipsis 3:20",
+  "syncStatus": "ok",
+  "audio": {
+    "sung": {
+      "file": "212 - A tu puerta Cristo esta.mp3",
+      "durationMs": 142602
+    },
+    "instrumental": {
+      "file": "212 - A tu puerta Cristo esta.mp3",
+      "durationMs": 142602
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "kind": "cover",
+      "label": "Portada",
+      "lines": [
+        "A tu puerta Cristo está"
+      ],
+      "text": "A tu puerta Cristo está",
+      "rawTimestamp": "00:00:00",
+      "startMs": 0,
+      "endMs": 9000,
+      "durationMs": 9000
+    },
+    {
+      "index": 2,
+      "kind": "stanza",
+      "label": "Estrofa 1",
+      "lines": [
+        "A tu puerta Cristo está.",
+        "Ábrele.",
+        "Si le abres entrará.",
+        "Ábrele."
+      ],
+      "text": "A tu puerta Cristo está.\nÁbrele.\nSi le abres entrará.\nÁbrele.",
+      "rawTimestamp": "00:09:00",
+      "startMs": 9000,
+      "endMs": 30000,
+      "durationMs": 21000
+    },
+    {
+      "index": 3,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Tu pecado quitará,",
+        "luz y paz derramará,",
+        "su perdón te otorgará.",
+        "Ábrele."
+      ],
+      "text": "Tu pecado quitará,\nluz y paz derramará,\nsu perdón te otorgará.\nÁbrele.",
+      "rawTimestamp": "00:30:00",
+      "startMs": 30000,
+      "endMs": 52000,
+      "durationMs": 22000
+    },
+    {
+      "index": 4,
+      "kind": "stanza",
+      "label": "Estrofa 2",
+      "lines": [
+        "Ábrele, oh pecador.",
+        "Ábrele.",
+        "Al amante Salvador",
+        "ábrele."
+      ],
+      "text": "Ábrele, oh pecador.\nÁbrele.\nAl amante Salvador\nábrele.",
+      "rawTimestamp": "00:52:00",
+      "startMs": 52000,
+      "endMs": 73000,
+      "durationMs": 21000
+    },
+    {
+      "index": 5,
+      "kind": "stanza",
+      "label": "Estrofa 3",
+      "lines": [
+        "Hoy te ofrece salvación,",
+        "del pecado el perdón;",
+        "saciará tu corazón.",
+        "Ábrele."
+      ],
+      "text": "Hoy te ofrece salvación,\ndel pecado el perdón;\nsaciará tu corazón.\nÁbrele.",
+      "rawTimestamp": "01:13:00",
+      "startMs": 73000,
+      "endMs": 94000,
+      "durationMs": 21000
+    },
+    {
+      "index": 6,
+      "kind": "stanza",
+      "label": "Estrofa 13",
+      "lines": [
+        "No le hagas esperar.",
+        "Ábrele.",
+        "No le obligues a marchar.",
+        "Ábrele."
+      ],
+      "text": "No le hagas esperar.\nÁbrele.\nNo le obligues a marchar.\nÁbrele.",
+      "rawTimestamp": "01:34:00",
+      "startMs": 94000,
+      "endMs": 115000,
+      "durationMs": 21000
+    },
+    {
+      "index": 7,
+      "kind": "stanza",
+      "label": "Estrofa 14",
+      "lines": [
+        "iQué dolor después tendrás,",
+        "cuando en vano clamarás",
+        "y perdido te hallarás!",
+        "Ábrele."
+      ],
+      "text": "iQué dolor después tendrás,\ncuando en vano clamarás\ny perdido te hallarás!\nÁbrele.",
+      "rawTimestamp": "01:55:00",
+      "startMs": 115000,
+      "endMs": 142602,
+      "durationMs": 27602
+    }
+  ]
+}
