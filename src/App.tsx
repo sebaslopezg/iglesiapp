@@ -20,6 +20,7 @@ import {
 import {
   DEFAULT_HYMNAL_CONFIG,
   ExportedHymnalConfigPayload,
+  fetchHymnalAudioFolders,
   HymnalConfig,
   loadHymnalFavorites,
   loadHymnalPlaylists,
@@ -42,6 +43,7 @@ import {
   ProjectorState,
   ProjectorStyle,
   readTextFile,
+  registerBackgroundVideo,
   saveProjectorBackgroundDataUrl,
   saveProjectorBackgroundImage,
   setProjectorVisibility,
@@ -85,6 +87,9 @@ const DEFAULT_PROJECTOR_CONFIG: ProjectorConfig = {
   fontFamily: PROJECTOR_FONT_OPTIONS[0].cssFamily,
   projectionMode: "click",
   autoProjectOnNavigate: true,
+  backgroundVideo: null,
+  bgVideoLoop: true,
+  bgVideoFade: true,
   bgBlur: 0,
   bgBrightness: 100,
   bgContrast: 100,
@@ -116,10 +121,20 @@ export function App() {
             return {
               ...DEFAULT_PROJECTOR_CONFIG,
               ...parsed,
-              enabled:
-                typeof parsed.enabled === "boolean"
-                  ? parsed.enabled
-                  : DEFAULT_PROJECTOR_CONFIG.enabled,
+              backgroundVideo:
+                typeof parsed.backgroundVideo === "string" &&
+                parsed.backgroundVideo.trim()
+                  ? parsed.backgroundVideo.trim()
+                  : null,
+              bgVideoLoop:
+                typeof parsed.bgVideoLoop === "boolean"
+                  ? parsed.bgVideoLoop
+                  : DEFAULT_PROJECTOR_CONFIG.bgVideoLoop,
+              bgVideoFade:
+                typeof parsed.bgVideoFade === "boolean"
+                  ? parsed.bgVideoFade
+                  : DEFAULT_PROJECTOR_CONFIG.bgVideoFade,
+              enabled: false,
             };
           }
         }
@@ -170,6 +185,7 @@ export function App() {
   const [versionsRefreshKey, setVersionsRefreshKey] = useState(0);
   const [hymnalAudioRefreshKey, setHymnalAudioRefreshKey] = useState(0);
   const [hymnalDataRefreshKey, setHymnalDataRefreshKey] = useState(0);
+  const [hymnalSlidesValid, setHymnalSlidesValid] = useState(false);
   const [settingsSection, setSettingsSection] =
     useState<SettingsSection>("appearance");
 
@@ -182,6 +198,9 @@ export function App() {
       text_color: projectorConfig.textColor,
       font_family: projectorConfig.fontFamily,
       background_image: projectorBackgroundImage,
+      background_video: projectorConfig.backgroundVideo,
+      bg_video_loop: projectorConfig.bgVideoLoop,
+      bg_video_fade: projectorConfig.bgVideoFade,
       bg_blur: projectorConfig.bgBlur,
       bg_brightness: projectorConfig.bgBrightness,
       bg_contrast: projectorConfig.bgContrast,
@@ -285,12 +304,28 @@ export function App() {
   }, [hymnalConfig, hymnalConfigLoaded]);
 
   useEffect(() => {
+    let active = true;
+    fetchHymnalAudioFolders()
+      .then((status) => {
+        if (active) {
+          setHymnalSlidesValid(status.slides_valid);
+        }
+      })
+      .catch(() => {});
+    return () => {
+      active = false;
+    };
+  }, [hymnalAudioRefreshKey]);
+
+  useEffect(() => {
     setProjectedContent((prev) => {
       if (!prev || prev.kind !== "hymn") return prev;
       return {
         kind: "hymn",
         slide: {
           ...prev.slide,
+          use_slide_image: hymnalConfig.useSlideImages && hymnalSlidesValid,
+          media_revision: hymnalAudioRefreshKey + 1,
           style: hymnalStyleToProjectorStyle(hymnalConfig.projectorStyle),
           show_footer_title: hymnalConfig.showFooterTitle,
           show_hymn_number: hymnalConfig.showHymnNumber,
@@ -299,6 +334,9 @@ export function App() {
       };
     });
   }, [
+    hymnalConfig.useSlideImages,
+    hymnalSlidesValid,
+    hymnalAudioRefreshKey,
     hymnalConfig.projectorStyle,
     hymnalConfig.showFooterTitle,
     hymnalConfig.showHymnNumber,
@@ -383,12 +421,11 @@ export function App() {
       ],
     });
     if (typeof selected === "string") {
-      try {
-        const dataUrl = await saveProjectorBackgroundImage(selected);
-        setProjectorBackgroundImage(dataUrl);
-      } catch {
-        // Ignore read/save errors
-      }
+      const dataUrl = await saveProjectorBackgroundImage(selected);
+      setProjectorBackgroundImage(dataUrl);
+      setProjectorConfig((prev) =>
+        prev.backgroundVideo ? { ...prev, backgroundVideo: null } : prev
+      );
     }
   }
 
@@ -399,6 +436,34 @@ export function App() {
       // Ignore delete errors
     }
     setProjectorBackgroundImage(null);
+  }
+
+  async function handlePickBackgroundVideo() {
+    const selected = await open({
+      multiple: false,
+      title: "Seleccionar video de fondo",
+      filters: [
+        { name: "Videos", extensions: ["mp4", "webm", "mov", "m4v"] },
+      ],
+    });
+    if (typeof selected !== "string") return;
+    const videoId = await registerBackgroundVideo(selected);
+    try {
+      await clearProjectorBackgroundImage();
+    } catch {
+      // Ignore delete errors
+    }
+    setProjectorBackgroundImage(null);
+    setProjectorConfig((prev) => ({
+      ...prev,
+      backgroundVideo: videoId,
+    }));
+  }
+
+  function handleClearBackgroundVideo() {
+    setProjectorConfig((prev) =>
+      prev.backgroundVideo ? { ...prev, backgroundVideo: null } : prev
+    );
   }
 
   async function handleExportConfig(): Promise<string | null> {
@@ -447,9 +512,23 @@ export function App() {
       setDefaultBibleVersionId(parsed.defaultBibleVersionId);
     }
     if (parsed.projectorConfig && typeof parsed.projectorConfig === "object") {
+      const imported = parsed.projectorConfig;
       setProjectorConfig((prev) => ({
         ...DEFAULT_PROJECTOR_CONFIG,
-        ...parsed.projectorConfig,
+        ...imported,
+        backgroundVideo:
+          typeof imported.backgroundVideo === "string" &&
+          imported.backgroundVideo.trim()
+            ? imported.backgroundVideo.trim()
+            : null,
+        bgVideoLoop:
+          typeof imported.bgVideoLoop === "boolean"
+            ? imported.bgVideoLoop
+            : DEFAULT_PROJECTOR_CONFIG.bgVideoLoop,
+        bgVideoFade:
+          typeof imported.bgVideoFade === "boolean"
+            ? imported.bgVideoFade
+            : DEFAULT_PROJECTOR_CONFIG.bgVideoFade,
         enabled: prev.enabled,
       }));
     }
@@ -673,6 +752,14 @@ export function App() {
     }
   }, [isProjectorHidden, projectorConfig.enabled, projectorConfig.monitorIndex]);
 
+  const handleToggleUseSlideImages = useCallback((useSlideImages: boolean) => {
+    setHymnalConfig((prev) =>
+      prev.useSlideImages === useSlideImages
+        ? prev
+        : { ...prev, useSlideImages }
+    );
+  }, []);
+
   useEffect(() => {
     function handleMainWindowKeyDown(event: KeyboardEvent) {
       if (
@@ -760,6 +847,17 @@ export function App() {
         </div>
 
         <div className="flex items-center gap-2">
+          {activeView === "bible" && !projectorConfig.enabled && (
+            <button
+              type="button"
+              onClick={handleToggleProjectorEnabled}
+              className="inline-flex items-center gap-1.5 rounded-xl border border-primary-600 bg-primary-50 px-3 py-1.5 text-xs font-semibold text-primary-700 transition-colors hover:bg-primary-100 dark:border-primary-500 dark:bg-primary-950/50 dark:text-primary-300 dark:hover:bg-primary-900/70"
+            >
+              <MonitorUp className="h-3.5 w-3.5" />
+              Abrir proyector
+            </button>
+          )}
+
           {projectorConfig.enabled &&
             projectorConfig.projectionMode === "manual" &&
             activeView === "bible" && (
@@ -855,6 +953,7 @@ export function App() {
               onToggleProjectorEnabled={handleToggleProjectorEnabled}
               onCloseProjector={handleCloseProjector}
               onToggleProjectorBlanked={handleToggleProjectorBlanked}
+              onToggleUseSlideImages={handleToggleUseSlideImages}
               onPlaybackStateChange={setIsHymnPlaying}
               onModalOpenChange={setIsHymnalModalOpen}
             />
@@ -876,6 +975,8 @@ export function App() {
             projectorBackgroundImage={projectorBackgroundImage}
             onPickBackgroundImage={handlePickBackgroundImage}
             onClearBackgroundImage={handleClearBackgroundImage}
+            onPickBackgroundVideo={handlePickBackgroundVideo}
+            onClearBackgroundVideo={handleClearBackgroundVideo}
             hymnalConfig={hymnalConfig}
             onChangeHymnalConfig={setHymnalConfig}
             shortcutsConfig={shortcutsConfig}

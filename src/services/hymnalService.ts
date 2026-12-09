@@ -3,6 +3,8 @@ import { PROJECTOR_FONT_OPTIONS } from "../constants/projector";
 
 export type AudioTrackMode = "sung" | "instrumental";
 
+export type HymnalMediaFolderType = AudioTrackMode | "slides";
+
 export type LyricSlideKind =
   | "cover"
   | "stanza"
@@ -15,6 +17,9 @@ export interface HymnalProjectorStyle {
   backgroundColor: string;
   textColor: string;
   backgroundImage: string | null;
+  backgroundVideo: string | null;
+  bgVideoLoop: boolean;
+  bgVideoFade: boolean;
   bgBlur: number;
   bgBrightness: number;
   bgContrast: number;
@@ -34,6 +39,8 @@ export interface HymnalConfig {
   showFooterTitle: boolean;
   showHymnNumber: boolean;
   showCurrentStanza: boolean;
+  showSlideStrip: boolean;
+  useSlideImages: boolean;
   projectorStyle: HymnalProjectorStyle;
   activeThemeId: string | null;
   savedThemes: HymnalTheme[];
@@ -44,6 +51,9 @@ export const DEFAULT_HYMNAL_PROJECTOR_STYLE: HymnalProjectorStyle = {
   backgroundColor: "#000000",
   textColor: "#ffffff",
   backgroundImage: null,
+  backgroundVideo: null,
+  bgVideoLoop: true,
+  bgVideoFade: true,
   bgBlur: 0,
   bgBrightness: 100,
   bgContrast: 100,
@@ -57,6 +67,8 @@ export const DEFAULT_HYMNAL_CONFIG: HymnalConfig = {
   showFooterTitle: true,
   showHymnNumber: true,
   showCurrentStanza: true,
+  showSlideStrip: true,
+  useSlideImages: false,
   projectorStyle: DEFAULT_HYMNAL_PROJECTOR_STYLE,
   activeThemeId: null,
   savedThemes: [],
@@ -74,6 +86,7 @@ export interface FavoriteHymnItem {
   hymnNumber: number;
   trackMode: AudioTrackMode;
   variantIndex?: number;
+  stopAtSlideIndex?: number | null;
   addedAt: string;
 }
 
@@ -82,6 +95,7 @@ export interface PlaylistHymnItem {
   hymnNumber: number;
   trackMode: AudioTrackMode;
   variantIndex?: number;
+  stopAtSlideIndex?: number | null;
 }
 
 export interface HymnPlaylist {
@@ -129,6 +143,7 @@ export interface HymnLyricsSlide {
   label: string;
   lines: string[];
   text: string;
+  file?: string;
   rawTimestamp: string | null;
   startMs: number | null;
   endMs: number | null;
@@ -160,6 +175,7 @@ export interface SlideCue {
   label: string;
   lines: string[];
   text: string;
+  file: string;
   rawTimestamp: string | null;
   startMs: number | null;
   endMs: number | null;
@@ -199,10 +215,13 @@ export interface HymnalManifest {
 export interface HymnalAudioFoldersStatus {
   sung_dir: string | null;
   instrumental_dir: string | null;
+  slides_dir: string | null;
   sung_valid: boolean;
   instrumental_valid: boolean;
+  slides_valid: boolean;
   sung_mp3_count: number;
   instrumental_mp3_count: number;
+  slides_folder_count: number;
 }
 
 export interface HymnSearchEntry {
@@ -212,6 +231,7 @@ export interface HymnSearchEntry {
 
 interface RawManifestSlide {
   index?: number;
+  file?: string;
   rawTimestamp?: string | null;
   startMs?: number | null;
   endMs?: number | null;
@@ -263,6 +283,42 @@ export function extractAudioFileName(rawPath: string): string {
     .replace(/^musica\/instrumental\//i, "");
   const parts = withoutPrefix.split("/").filter(Boolean);
   return parts[parts.length - 1] ?? withoutPrefix;
+}
+
+export function extractSlideRelativePath(
+  rawFile: string,
+  slug: string,
+  slideIndex: number
+): string {
+  const cleanSlug =
+    slug
+      .replace(/\\/g, "/")
+      .trim()
+      .replace(/^\.\//, "")
+      .replace(/^\/+/, "")
+      .replace(/^letra\//i, "")
+      .split("/")
+      .filter((seg) => seg && seg !== "." && seg !== "..")
+      .pop() ?? slug.trim();
+
+  const normalized = rawFile
+    .replace(/\\/g, "/")
+    .trim()
+    .replace(/^\.\//, "")
+    .replace(/^\/+/, "")
+    .replace(/^letra\//i, "");
+
+  const parts = normalized
+    .split("/")
+    .filter((seg) => seg && seg !== "." && seg !== "..");
+
+  if (parts.length >= 2) {
+    return `${parts[parts.length - 2]}/${parts[parts.length - 1]}`;
+  }
+
+  const fallbackFile = `${String(Math.max(1, slideIndex)).padStart(2, "0")}.jpg`;
+  const fileName = parts[0] || fallbackFile;
+  return cleanSlug ? `${cleanSlug}/${fileName}` : fileName;
 }
 
 function normalizeAudioMeta(
@@ -356,17 +412,26 @@ export async function loadHymnalManifest(): Promise<HymnalManifest> {
       };
 
       if (lyricsEntry && Array.isArray(lyricsEntry.slides) && lyricsEntry.slides.length > 0) {
-        const slides: SlideCue[] = lyricsEntry.slides.map((slide, idx) => ({
-          index: slide.index ?? idx + 1,
-          kind: slide.kind,
-          label: slide.label,
-          lines: Array.isArray(slide.lines) ? slide.lines : [],
-          text: slide.text ?? "",
-          rawTimestamp: slide.rawTimestamp ?? null,
-          startMs: slide.startMs ?? null,
-          endMs: slide.endMs ?? null,
-          durationMs: slide.durationMs ?? null,
-        }));
+        const slides: SlideCue[] = lyricsEntry.slides.map((slide, idx) => {
+          const index = slide.index ?? idx + 1;
+          const matchedManifestSlide =
+            rawHymn.slides[idx] ??
+            rawHymn.slides.find((entry) => entry.index === index);
+          const rawSlideFile = slide.file ?? matchedManifestSlide?.file ?? "";
+
+          return {
+            index,
+            kind: slide.kind,
+            label: slide.label,
+            lines: Array.isArray(slide.lines) ? slide.lines : [],
+            text: slide.text ?? "",
+            file: extractSlideRelativePath(rawSlideFile, rawHymn.slug, index),
+            rawTimestamp: slide.rawTimestamp ?? null,
+            startMs: slide.startMs ?? null,
+            endMs: slide.endMs ?? null,
+            durationMs: slide.durationMs ?? null,
+          };
+        });
 
         return {
           number: rawHymn.number,
@@ -393,6 +458,7 @@ export async function loadHymnalManifest(): Promise<HymnalManifest> {
           label: isCover ? "Portada" : `Diapositiva ${index}`,
           lines: isCover ? [rawHymn.title] : [],
           text: isCover ? rawHymn.title : "",
+          file: extractSlideRelativePath(slide.file ?? "", rawHymn.slug, index),
           rawTimestamp: slide.rawTimestamp ?? null,
           startMs: slide.startMs ?? null,
           endMs: slide.endMs ?? null,
@@ -433,10 +499,13 @@ export async function loadHymnalManifest(): Promise<HymnalManifest> {
 const DEFAULT_BROWSER_AUDIO_STATUS: HymnalAudioFoldersStatus = {
   sung_dir: null,
   instrumental_dir: null,
+  slides_dir: null,
   sung_valid: false,
   instrumental_valid: false,
+  slides_valid: false,
   sung_mp3_count: 0,
   instrumental_mp3_count: 0,
+  slides_folder_count: 0,
 };
 
 export async function fetchHymnalAudioFolders(): Promise<HymnalAudioFoldersStatus> {
@@ -445,7 +514,7 @@ export async function fetchHymnalAudioFolders(): Promise<HymnalAudioFoldersStatu
 }
 
 export async function setHymnalAudioFolder(
-  trackType: AudioTrackMode,
+  trackType: HymnalMediaFolderType,
   path: string
 ): Promise<HymnalAudioFoldersStatus> {
   if (!isTauri()) return DEFAULT_BROWSER_AUDIO_STATUS;
@@ -456,7 +525,7 @@ export async function setHymnalAudioFolder(
 }
 
 export async function clearHymnalAudioFolder(
-  trackType: AudioTrackMode
+  trackType: HymnalMediaFolderType
 ): Promise<HymnalAudioFoldersStatus> {
   if (!isTauri()) return DEFAULT_BROWSER_AUDIO_STATUS;
   return invoke<HymnalAudioFoldersStatus>("clear_hymnal_audio_folder", {
@@ -472,6 +541,44 @@ export function resolveHymnalAudioUrl(
   const cleanFileName = extractAudioFileName(relativeFileName);
   if (!cleanFileName || !isTauri()) return null;
   const baseUrl = convertFileSrc(`${trackType}/${cleanFileName}`, "hymnal");
+  if (mediaRevision === undefined || mediaRevision === null) {
+    return baseUrl;
+  }
+  const separator = baseUrl.includes("?") ? "&" : "?";
+  return `${baseUrl}${separator}rev=${mediaRevision}`;
+}
+
+export function resolveHymnalSlideImageUrl(
+  relativeSlidePath: string,
+  mediaRevision?: number | null
+): string | null {
+  if (!relativeSlidePath || !isTauri()) return null;
+  const normalized = relativeSlidePath
+    .replace(/\\/g, "/")
+    .trim()
+    .replace(/^\.\//, "")
+    .replace(/^\/+/, "")
+    .replace(/^letra\//i, "")
+    .replace(/^slides\//i, "");
+
+  if (!normalized || normalized.includes("\0") || normalized.includes(":")) {
+    return null;
+  }
+
+  const segments = normalized.split("/");
+  if (
+    segments.length !== 2 ||
+    segments.some((seg) => !seg || seg === "." || seg === "..")
+  ) {
+    return null;
+  }
+
+  const [folderName, fileName] = segments;
+  if (!/\.(jpe?g)$/i.test(fileName) || fileName.startsWith(".")) {
+    return null;
+  }
+
+  const baseUrl = convertFileSrc(`slides/${folderName}/${fileName}`, "hymnal");
   if (mediaRevision === undefined || mediaRevision === null) {
     return baseUrl;
   }
@@ -622,6 +729,19 @@ export function normalizeHymnalProjectorStyle(
       source.backgroundImage.trim()
         ? source.backgroundImage
         : null,
+    backgroundVideo:
+      typeof source.backgroundVideo === "string" &&
+      source.backgroundVideo.trim()
+        ? source.backgroundVideo.trim()
+        : null,
+    bgVideoLoop:
+      typeof source.bgVideoLoop === "boolean"
+        ? source.bgVideoLoop
+        : DEFAULT_HYMNAL_PROJECTOR_STYLE.bgVideoLoop,
+    bgVideoFade:
+      typeof source.bgVideoFade === "boolean"
+        ? source.bgVideoFade
+        : DEFAULT_HYMNAL_PROJECTOR_STYLE.bgVideoFade,
     bgBlur: finiteNumberOr(source.bgBlur, DEFAULT_HYMNAL_PROJECTOR_STYLE.bgBlur),
     bgBrightness: finiteNumberOr(
       source.bgBrightness,
@@ -696,6 +816,14 @@ export function normalizeHymnalConfig(raw: unknown): HymnalConfig {
       typeof source.showCurrentStanza === "boolean"
         ? source.showCurrentStanza
         : legacyShowNumberAndStanza ?? DEFAULT_HYMNAL_CONFIG.showCurrentStanza,
+    showSlideStrip:
+      typeof source.showSlideStrip === "boolean"
+        ? source.showSlideStrip
+        : DEFAULT_HYMNAL_CONFIG.showSlideStrip,
+    useSlideImages:
+      typeof source.useSlideImages === "boolean"
+        ? source.useSlideImages
+        : DEFAULT_HYMNAL_CONFIG.useSlideImages,
     projectorStyle: normalizeHymnalProjectorStyle(source.projectorStyle),
     activeThemeId,
     savedThemes,
@@ -770,6 +898,12 @@ export function createClientId(prefix: string): string {
   return `${prefix}_${Date.now()}_${Math.random().toString(36).slice(2, 9)}`;
 }
 
+function normalizeStopAtSlideIndex(value: unknown): number | null {
+  return typeof value === "number" && Number.isInteger(value) && value >= 1
+    ? value
+    : null;
+}
+
 export function normalizeHymnalFavorites(raw: unknown): FavoriteHymnItem[] {
   if (!Array.isArray(raw)) return [];
   return raw
@@ -785,6 +919,7 @@ export function normalizeHymnalFavorites(raw: unknown): FavoriteHymnItem[] {
       trackMode: item.trackMode,
       variantIndex:
         typeof item.variantIndex === "number" ? item.variantIndex : -1,
+      stopAtSlideIndex: normalizeStopAtSlideIndex(item.stopAtSlideIndex),
       addedAt:
         typeof item.addedAt === "string"
           ? item.addedAt
@@ -845,6 +980,7 @@ export function normalizeHymnalPlaylists(raw: unknown): HymnPlaylist[] {
           trackMode: item.trackMode,
           variantIndex:
             typeof item.variantIndex === "number" ? item.variantIndex : -1,
+          stopAtSlideIndex: normalizeStopAtSlideIndex(item.stopAtSlideIndex),
         })),
     }));
 }

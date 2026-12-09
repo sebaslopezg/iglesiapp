@@ -1,4 +1,4 @@
-import { invoke } from "@tauri-apps/api/core";
+import { convertFileSrc, invoke, isTauri } from "@tauri-apps/api/core";
 import type { HymnalProjectorStyle, LyricSlideKind } from "./hymnalService";
 
 export type { LyricSlideKind };
@@ -19,6 +19,9 @@ export interface ProjectorStyle {
   text_color: string;
   font_family: string;
   background_image: string | null;
+  background_video?: string | null;
+  bg_video_loop?: boolean;
+  bg_video_fade?: boolean;
   bg_blur: number;
   bg_brightness: number;
   bg_contrast: number;
@@ -34,6 +37,9 @@ export function hymnalStyleToProjectorStyle(
     text_color: style.textColor,
     font_family: style.fontFamily,
     background_image: style.backgroundImage,
+    background_video: style.backgroundVideo,
+    bg_video_loop: style.bgVideoLoop,
+    bg_video_fade: style.bgVideoFade,
     bg_blur: style.bgBlur,
     bg_brightness: style.bgBrightness,
     bg_contrast: style.bgContrast,
@@ -59,6 +65,9 @@ export interface ProjectedHymnSlide {
   label: string;
   lines: string[];
   text: string;
+  image_file?: string | null;
+  use_slide_image?: boolean | null;
+  media_revision?: number | null;
   style?: ProjectorStyle | null;
   show_footer_title?: boolean | null;
   show_hymn_number?: boolean | null;
@@ -113,6 +122,27 @@ export function loadProjectorBackgroundImage(): Promise<string | null> {
 
 export function clearProjectorBackgroundImage(): Promise<void> {
   return invoke<void>("clear_projector_background_image");
+}
+
+export function registerBackgroundVideo(filePath: string): Promise<string> {
+  return invoke<string>("register_background_video", { filePath });
+}
+
+export function resolveBackgroundVideoUrl(
+  videoId: string | null | undefined
+): string | null {
+  const trimmed = videoId?.trim();
+  if (!trimmed || !isTauri()) return null;
+  if (
+    trimmed.includes("/") ||
+    trimmed.includes("\\") ||
+    trimmed.includes("..") ||
+    trimmed.includes("\0") ||
+    trimmed.includes(":")
+  ) {
+    return null;
+  }
+  return convertFileSrc(trimmed, "bgmedia");
 }
 
 export function writeTextFile(filePath: string, content: string): Promise<void> {

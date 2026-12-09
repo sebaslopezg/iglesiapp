@@ -40,6 +40,7 @@ import {
   matchesShortcut,
   ShortcutsConfig,
 } from "../utils/shortcuts";
+import { CustomSelect, CustomSelectOption } from "./CustomSelect";
 
 export type VerseSelectionSource = "click" | "navigate";
 
@@ -415,6 +416,26 @@ export function BibleViewer({
   const favoriteIds = useMemo(
     () => new Set(favorites.map((item) => item.id)),
     [favorites]
+  );
+
+  const versionOptions = useMemo<CustomSelectOption[]>(
+    () =>
+      versions.map((version) => ({
+        value: version.id,
+        label: version.name
+          ? `${version.id} — ${version.name}`
+          : version.id,
+      })),
+    [versions]
+  );
+
+  const chapterOptions = useMemo<CustomSelectOption[]>(
+    () =>
+      chapters.map((chapter) => ({
+        value: String(chapter),
+        label: String(chapter),
+      })),
+    [chapters]
   );
 
   const bookSuggestions = useMemo(() => {
@@ -886,18 +907,17 @@ export function BibleViewer({
             >
               Versión
             </label>
-            <select
+            <CustomSelect
               id="bible-version-select"
               value={versionId}
-              onChange={(e) => setVersionId(e.target.value)}
-              className="w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm font-medium text-slate-900 shadow-xs transition-colors focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary-500/30 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100 dark:focus:border-primary-400 dark:focus:bg-slate-900"
-            >
-              {versions.map((version) => (
-                <option key={version.id} value={version.id}>
-                  {version.id} — {version.name}
-                </option>
-              ))}
-            </select>
+              options={versionOptions}
+              onChange={setVersionId}
+              searchable={true}
+              searchLabel="Buscar versión de la Biblia"
+              emptyText="No se encontraron versiones"
+              size="md"
+              ariaLabel="Versión de la Biblia"
+            />
           </div>
 
           <div>
@@ -931,18 +951,17 @@ export function BibleViewer({
             >
               Capítulo
             </label>
-            <select
+            <CustomSelect
               id="bible-chapter-select"
-              value={chapterNumber}
-              onChange={(e) => handleChapterChange(Number(e.target.value))}
-              className="w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm font-medium text-slate-900 shadow-xs transition-colors focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary-500/30 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100 dark:focus:border-primary-400 dark:focus:bg-slate-900"
-            >
-              {chapters.map((chapter) => (
-                <option key={chapter} value={chapter}>
-                  {chapter}
-                </option>
-              ))}
-            </select>
+              value={String(chapterNumber)}
+              options={chapterOptions}
+              onChange={(nextChapter) =>
+                handleChapterChange(Number(nextChapter))
+              }
+              emptyText="Sin capítulos"
+              size="md"
+              ariaLabel="Capítulo"
+            />
           </div>
 
           <div className="flex items-center gap-1 rounded-xl border border-slate-300 bg-slate-50 p-1 shadow-xs dark:border-slate-700 dark:bg-slate-950">

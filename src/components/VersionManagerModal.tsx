@@ -16,6 +16,7 @@ import {
   fetchBibleCatalog,
   importBibleJson,
 } from "../services/bibleService";
+import { CustomSelect, CustomSelectOption } from "./CustomSelect";
 
 interface VersionManagerModalProps {
   isOpen: boolean;
@@ -72,6 +73,20 @@ export function VersionManagerModal({
     }
     return Array.from(unique).sort((a, b) => a.localeCompare(b));
   }, [catalog]);
+
+  const languageOptions = useMemo<CustomSelectOption[]>(
+    () => [
+      {
+        value: "ALL",
+        label: `Todos (${availableLanguages.length})`,
+      },
+      ...availableLanguages.map((lang) => ({
+        value: lang,
+        label: lang,
+      })),
+    ],
+    [availableLanguages]
+  );
 
   const filteredCatalog = useMemo(() => {
     const query = filterText.trim().toLowerCase();
@@ -173,7 +188,7 @@ export function VersionManagerModal({
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/60 p-4 backdrop-blur-xs">
-      <div className="flex max-h-[85vh] w-full max-w-2xl flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-2xl dark:border-slate-800 dark:bg-slate-900">
+      <div className="flex max-h-[85vh] min-h-[min(32rem,85vh)] w-full max-w-2xl flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-2xl dark:border-slate-800 dark:bg-slate-900">
         <div className="flex items-center justify-between border-b border-slate-200 px-6 py-4 dark:border-slate-800">
           <div>
             <h2 className="text-lg font-bold tracking-tight text-slate-900 dark:text-slate-100">
@@ -238,21 +253,17 @@ export function VersionManagerModal({
               >
                 Idioma
               </label>
-              <select
+              <CustomSelect
                 id="catalog-language-select"
                 value={selectedLanguage}
-                onChange={(e) => setSelectedLanguage(e.target.value)}
-                className="w-full rounded-xl border border-slate-300 bg-slate-50 px-3 py-2 text-sm font-medium text-slate-900 shadow-xs transition-colors focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary-500/30 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100 dark:focus:border-primary-400 dark:focus:bg-slate-900"
-              >
-                <option value="ALL">
-                  Todos ({availableLanguages.length})
-                </option>
-                {availableLanguages.map((lang) => (
-                  <option key={lang} value={lang}>
-                    {lang}
-                  </option>
-                ))}
-              </select>
+                options={languageOptions}
+                onChange={setSelectedLanguage}
+                searchable={true}
+                searchLabel="Buscar idioma"
+                emptyText="No se encontraron idiomas"
+                size="md"
+                ariaLabel="Idioma"
+              />
             </div>
 
             <div className="flex items-end sm:col-span-3">

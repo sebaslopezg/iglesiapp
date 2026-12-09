@@ -1,11 +1,14 @@
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { emit, listen } from "@tauri-apps/api/event";
+import { resolveHymnalSlideImageUrl } from "../services/hymnalService";
 import {
   fetchProjectorState,
   ProjectedHymnSlide,
   ProjectorState,
+  resolveBackgroundVideoUrl,
 } from "../services/projectorService";
 import { ForwardedKeyEvent, MODIFIER_KEYS } from "../utils/shortcuts";
+import { BackgroundVideoLayer } from "./BackgroundVideoLayer";
 
 function buildHymnFooterText(
   slide: ProjectedHymnSlide,
@@ -31,6 +34,9 @@ const DEFAULT_STATE: ProjectorState = {
     text_color: "#ffffff",
     font_family: "Inter, 'Segoe UI', system-ui, sans-serif",
     background_image: null,
+    background_video: null,
+    bg_video_loop: true,
+    bg_video_fade: true,
     bg_blur: 0,
     bg_brightness: 100,
     bg_contrast: 100,
@@ -44,6 +50,8 @@ export function ProjectorView() {
   const [state, setState] = useState<ProjectorState>(DEFAULT_STATE);
   const [fittedFontSize, setFittedFontSize] = useState(64);
   const [resizeTick, setResizeTick] = useState(0);
+  const [failedImageUrl, setFailedImageUrl] = useState<string | null>(null);
+  const [failedVideoUrl, setFailedVideoUrl] = useState<string | null>(null);
 
   const containerRef = useRef<HTMLDivElement | null>(null);
   const textRef = useRef<HTMLDivElement | null>(null);
@@ -109,6 +117,19 @@ export function ProjectorView() {
   const showHymnNumber = hymnSlide?.show_hymn_number ?? true;
   const showCurrentStanza = hymnSlide?.show_current_stanza ?? true;
 
+  const showHymn = Boolean(hymnSlide && !state.is_blanked);
+  const showVerse = Boolean(!hymnSlide && state.verse && !state.is_blanked);
+  const slideImageUrl =
+    showHymn && hymnSlide?.use_slide_image && hymnSlide.image_file
+      ? resolveHymnalSlideImageUrl(
+          hymnSlide.image_file,
+          hymnSlide.media_revision
+        )
+      : null;
+  const showSlideImage = Boolean(
+    slideImageUrl && failedImageUrl !== slideImageUrl
+  );
+
   useLayoutEffect(() => {
     const container = containerRef.current;
     const textEl = textRef.current;
@@ -116,6 +137,7 @@ export function ProjectorView() {
       !container ||
       !textEl ||
       state.is_blanked ||
+      showSlideImage ||
       (!state.verse && !state.hymn_slide)
     ) {
       return;
@@ -157,15 +179,17 @@ export function ProjectorView() {
     showFooterTitle,
     showHymnNumber,
     showCurrentStanza,
+    showSlideImage,
     state.is_blanked,
     resizeTick,
   ]);
 
-  const showHymn = Boolean(hymnSlide && !state.is_blanked);
-  const showVerse = Boolean(!hymnSlide && state.verse && !state.is_blanked);
-  const hasBgImage = Boolean(effectiveStyle.background_image);
-  const imageFilter = `blur(${effectiveStyle.bg_blur}px) brightness(${effectiveStyle.bg_brightness}%) contrast(${effectiveStyle.bg_contrast}%) saturate(${effectiveStyle.bg_saturate}%)`;
-  const textShadow = hasBgImage ? "0 3px 18px rgba(0, 0, 0, 0.55)" : "none";
+  const bgVideoUrl = resolveBackgroundVideoUrl(effectiveStyle.background_video);
+  const hasBgVideo = Boolean(bgVideoUrl && failedVideoUrl !== bgVideoUrl);
+  const hasBgImage = Boolean(!hasBgVideo && effectiveStyle.background_image);
+  const hasBgMedia = hasBgVideo || hasBgImage;
+  const mediaFilter = `blur(${effectiveStyle.bg_blur}px) brightness(${effectiveStyle.bg_brightness}%) contrast(${effectiveStyle.bg_contrast}%) saturate(${effectiveStyle.bg_saturate}%)`;
+  const textShadow = hasBgMedia ? "0 3px 18px rgba(0, 0, 0, 0.55)" : "none";
 
   const hymnLyricLines = hymnSlide
     ? hymnSlide.lines.length > 0
@@ -194,12 +218,46 @@ export function ProjectorView() {
       }}
       className="relative flex h-screen w-screen select-none flex-col overflow-hidden px-[6vw] py-[6vh] transition-colors duration-200"
     >
-      {hasBgImage && effectiveStyle.background_image && (
+      {state.is_blanked && hymnSlide?.use_slide_image && (
+        <div className="absolute inset-0 z-20 bg-black" />
+      )}
+
+      {showSlideImage && slideImageUrl && (
+        <div className="absolute inset-0 z-20 flex items-center justify-center bg-black">
+          <img
+            key={slideImageUrl}
+            src={slideImageUrl}
+            alt=""
+            onError={() => setFailedImageUrl(slideImageUrl)}
+            className="h-full w-full object-contain"
+          />
+        </div>
+      )}
+
+      {!showSlideImage && hasBgVideo && bgVideoUrl && (
+        <>
+          <BackgroundVideoLayer
+            src={bgVideoUrl}
+            loop={effectiveStyle.bg_video_loop ?? true}
+            fade={effectiveStyle.bg_video_fade ?? true}
+            filter={mediaFilter}
+            onError={() => setFailedVideoUrl(bgVideoUrl)}
+          />
+          <div
+            style={{
+              backgroundColor: `rgba(0, 0, 0, ${effectiveStyle.bg_overlay_opacity / 100})`,
+            }}
+            className="pointer-events-none absolute inset-0"
+          />
+        </>
+      )}
+
+      {!showSlideImage && hasBgImage && effectiveStyle.background_image && (
         <>
           <img
             src={effectiveStyle.background_image}
             alt=""
-            style={{ filter: imageFilter }}
+            style={{ filter: mediaFilter }}
             className="pointer-events-none absolute inset-0 h-full w-full scale-105 object-cover"
           />
           <div
@@ -215,7 +273,7 @@ export function ProjectorView() {
         ref={containerRef}
         className="relative z-10 flex min-h-0 flex-1 items-center justify-center overflow-hidden"
       >
-        {showHymn && hymnSlide && hymnSlide.kind === "cover" && (
+        {showHymn && !showSlideImage && hymnSlide && hymnSlide.kind === "cover" && (
           <div
             ref={textRef}
             style={{
@@ -253,7 +311,7 @@ export function ProjectorView() {
           </div>
         )}
 
-        {showHymn && hymnSlide && hymnSlide.kind !== "cover" && (
+        {showHymn && !showSlideImage && hymnSlide && hymnSlide.kind !== "cover" && (
           <div
             ref={textRef}
             style={{
@@ -295,12 +353,12 @@ export function ProjectorView() {
         )}
       </div>
 
-      {showHymn && hymnFooterText && (
+      {showHymn && !showSlideImage && hymnFooterText && (
         <footer className="relative z-10 mt-6 shrink-0 text-center">
           <p
             style={{
               fontSize: "clamp(18px, 2.2vw, 38px)",
-              textShadow: hasBgImage
+              textShadow: hasBgMedia
                 ? "0 2px 12px rgba(0, 0, 0, 0.55)"
                 : "none",
             }}
@@ -316,7 +374,7 @@ export function ProjectorView() {
           <p
             style={{
               fontSize: "clamp(20px, 2.4vw, 42px)",
-              textShadow: hasBgImage
+              textShadow: hasBgMedia
                 ? "0 2px 12px rgba(0, 0, 0, 0.55)"
                 : "none",
             }}

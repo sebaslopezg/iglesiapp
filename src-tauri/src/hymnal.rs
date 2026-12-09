@@ -15,6 +15,7 @@ const MAX_OPEN_RANGE_CHUNK: u64 = 1024 * 1024;
 pub struct HymnalMediaState {
     pub sung_dir: Option<PathBuf>,
     pub instrumental_dir: Option<PathBuf>,
+    pub slides_dir: Option<PathBuf>,
 }
 
 pub struct ManagedHymnalState(pub Mutex<HymnalMediaState>);
@@ -25,16 +26,28 @@ struct StoredHymnalConfig {
     sung_dir: Option<String>,
     #[serde(default)]
     instrumental_dir: Option<String>,
+    #[serde(default)]
+    slides_dir: Option<String>,
 }
 
 #[derive(Debug, Clone, Serialize)]
 pub struct HymnalAudioFoldersStatus {
     pub sung_dir: Option<String>,
     pub instrumental_dir: Option<String>,
+    pub slides_dir: Option<String>,
     pub sung_valid: bool,
     pub instrumental_valid: bool,
+    pub slides_valid: bool,
     pub sung_mp3_count: usize,
     pub instrumental_mp3_count: usize,
+    pub slides_folder_count: usize,
+}
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+enum MediaFolderKind {
+    Sung,
+    Instrumental,
+    Slides,
 }
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
@@ -43,11 +56,15 @@ enum AudioTrackKind {
     Instrumental,
 }
 
-fn parse_track_type(track_type: &str) -> Result<AudioTrackKind, String> {
+fn parse_media_folder_type(track_type: &str) -> Result<MediaFolderKind, String> {
     match track_type.trim() {
-        "sung" => Ok(AudioTrackKind::Sung),
-        "instrumental" => Ok(AudioTrackKind::Instrumental),
-        _ => Err("Tipo de pista inválido. Usa \"sung\" o \"instrumental\".".to_string()),
+        "sung" => Ok(MediaFolderKind::Sung),
+        "instrumental" => Ok(MediaFolderKind::Instrumental),
+        "slides" => Ok(MediaFolderKind::Slides),
+        _ => Err(
+            "Tipo de carpeta inválido. Usa \"sung\", \"instrumental\" o \"slides\"."
+                .to_string(),
+        ),
     }
 }
 
@@ -109,18 +126,56 @@ fn inspect_audio_folder(dir: Option<&Path>) -> (Option<String>, bool, usize) {
     (display, true, mp3_count)
 }
 
+fn is_numbered_hymn_dir(path: &Path, name: &str) -> bool {
+    path.is_dir()
+        && name
+            .chars()
+            .next()
+            .map(|ch| ch.is_ascii_digit())
+            .unwrap_or(false)
+}
+
+fn inspect_slides_folder(dir: Option<&Path>) -> (Option<String>, bool, usize) {
+    let Some(path) = dir else {
+        return (None, false, 0);
+    };
+    let display = Some(normalize_display_path(path));
+    if !path.is_dir() {
+        return (display, false, 0);
+    }
+    let Ok(entries) = fs::read_dir(path) else {
+        return (display, false, 0);
+    };
+    let folder_count = entries
+        .flatten()
+        .filter(|entry| {
+            entry
+                .file_name()
+                .to_str()
+                .map(|name| is_numbered_hymn_dir(&entry.path(), name))
+                .unwrap_or(false)
+        })
+        .count();
+    (display, true, folder_count)
+}
+
 fn build_status(state: &HymnalMediaState) -> HymnalAudioFoldersStatus {
     let (sung_dir, sung_valid, sung_mp3_count) = inspect_audio_folder(state.sung_dir.as_deref());
     let (instrumental_dir, instrumental_valid, instrumental_mp3_count) =
         inspect_audio_folder(state.instrumental_dir.as_deref());
+    let (slides_dir, slides_valid, slides_folder_count) =
+        inspect_slides_folder(state.slides_dir.as_deref());
 
     HymnalAudioFoldersStatus {
         sung_dir,
         instrumental_dir,
+        slides_dir,
         sung_valid,
         instrumental_valid,
+        slides_valid,
         sung_mp3_count,
         instrumental_mp3_count,
+        slides_folder_count,
     }
 }
 
@@ -132,6 +187,7 @@ fn save_stored_config(app: &AppHandle, state: &HymnalMediaState) -> Result<(), S
             .instrumental_dir
             .as_deref()
             .map(normalize_display_path),
+        slides_dir: state.slides_dir.as_deref().map(normalize_display_path),
     };
     let json = serde_json::to_string_pretty(&payload)
         .map_err(|e| format!("Failed to serialize hymnal config: {e}"))?;
@@ -152,6 +208,7 @@ pub fn init_hymnal_state(app: &AppHandle) -> HymnalMediaState {
                     return HymnalMediaState {
                         sung_dir: non_empty_path(parsed.sung_dir),
                         instrumental_dir: non_empty_path(parsed.instrumental_dir),
+                        slides_dir: non_empty_path(parsed.slides_dir),
                     };
                 }
             }
@@ -179,7 +236,7 @@ pub fn set_hymnal_audio_folder(
     track_type: String,
     path: String,
 ) -> Result<HymnalAudioFoldersStatus, String> {
-    let track_kind = parse_track_type(&track_type)?;
+    let folder_kind = parse_media_folder_type(&track_type)?;
     let trimmed = path.trim();
     if trimmed.is_empty() {
         return Err("Debes seleccionar una carpeta válida.".to_string());
@@ -199,9 +256,10 @@ pub fn set_hymnal_audio_folder(
         .map_err(|_| "Failed to lock hymnal media state".to_string())?;
 
     let mut next_state = guard.clone();
-    match track_kind {
-        AudioTrackKind::Sung => next_state.sung_dir = Some(canonical),
-        AudioTrackKind::Instrumental => next_state.instrumental_dir = Some(canonical),
+    match folder_kind {
+        MediaFolderKind::Sung => next_state.sung_dir = Some(canonical),
+        MediaFolderKind::Instrumental => next_state.instrumental_dir = Some(canonical),
+        MediaFolderKind::Slides => next_state.slides_dir = Some(canonical),
     }
 
     save_stored_config(&app, &next_state)?;
@@ -215,16 +273,17 @@ pub fn clear_hymnal_audio_folder(
     state: State<'_, ManagedHymnalState>,
     track_type: String,
 ) -> Result<HymnalAudioFoldersStatus, String> {
-    let track_kind = parse_track_type(&track_type)?;
+    let folder_kind = parse_media_folder_type(&track_type)?;
     let mut guard = state
         .0
         .lock()
         .map_err(|_| "Failed to lock hymnal media state".to_string())?;
 
     let mut next_state = guard.clone();
-    match track_kind {
-        AudioTrackKind::Sung => next_state.sung_dir = None,
-        AudioTrackKind::Instrumental => next_state.instrumental_dir = None,
+    match folder_kind {
+        MediaFolderKind::Sung => next_state.sung_dir = None,
+        MediaFolderKind::Instrumental => next_state.instrumental_dir = None,
+        MediaFolderKind::Slides => next_state.slides_dir = None,
     }
 
     save_stored_config(&app, &next_state)?;
@@ -285,7 +344,7 @@ fn find_child_file(parent: &Path, expected_name: &str) -> Option<PathBuf> {
     None
 }
 
-fn percent_decode(input: &str) -> Result<String, ()> {
+pub(crate) fn percent_decode(input: &str) -> Result<String, ()> {
     let bytes = input.as_bytes();
     let mut out = Vec::with_capacity(bytes.len());
     let mut i = 0;
@@ -308,7 +367,49 @@ fn percent_decode(input: &str) -> Result<String, ()> {
     String::from_utf8(out).map_err(|_| ())
 }
 
-fn parse_hymnal_audio_route(rel_path: &str) -> Result<(AudioTrackKind, &str), StatusCode> {
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+enum HymnalRoute<'a> {
+    Audio {
+        kind: AudioTrackKind,
+        file_name: &'a str,
+    },
+    SlideImage {
+        subfolder: &'a str,
+        file_name: &'a str,
+    },
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+enum ResolvedMedia {
+    Audio(PathBuf),
+    Image(PathBuf),
+}
+
+fn is_mp3_filename(file_name: &str) -> bool {
+    Path::new(file_name)
+        .extension()
+        .and_then(|ext| ext.to_str())
+        .map(|ext| ext.eq_ignore_ascii_case("mp3"))
+        .unwrap_or(false)
+        && file_name.len() > 4
+}
+
+fn is_jpg_filename(file_name: &str) -> bool {
+    let path = Path::new(file_name);
+    let has_valid_ext = path
+        .extension()
+        .and_then(|ext| ext.to_str())
+        .map(|ext| ext.eq_ignore_ascii_case("jpg") || ext.eq_ignore_ascii_case("jpeg"))
+        .unwrap_or(false);
+    let has_stem = path
+        .file_stem()
+        .and_then(|stem| stem.to_str())
+        .map(|stem| !stem.is_empty())
+        .unwrap_or(false);
+    has_valid_ext && has_stem && !file_name.starts_with('.')
+}
+
+fn parse_hymnal_route(rel_path: &str) -> Result<HymnalRoute<'_>, StatusCode> {
     if rel_path.is_empty()
         || rel_path.contains('\0')
         || rel_path.contains('\\')
@@ -325,50 +426,104 @@ fn parse_hymnal_audio_route(rel_path: &str) -> Result<(AudioTrackKind, &str), St
         return Err(StatusCode::FORBIDDEN);
     }
 
-    if segments.len() != 2 {
-        return Err(StatusCode::FORBIDDEN);
-    }
-
     for component in Path::new(rel_path).components() {
         if !matches!(component, Component::Normal(_)) {
             return Err(StatusCode::FORBIDDEN);
         }
     }
 
-    let track_kind = if segments[0].eq_ignore_ascii_case("sung") {
-        AudioTrackKind::Sung
-    } else if segments[0].eq_ignore_ascii_case("instrumental") {
-        AudioTrackKind::Instrumental
-    } else {
-        return Err(StatusCode::FORBIDDEN);
-    };
-
-    let file_name = segments[1];
-    let has_mp3_ext = Path::new(file_name)
-        .extension()
-        .and_then(|ext| ext.to_str())
-        .map(|ext| ext.eq_ignore_ascii_case("mp3"))
-        .unwrap_or(false);
-    if !has_mp3_ext || file_name.len() <= 4 {
-        return Err(StatusCode::FORBIDDEN);
+    if segments[0].eq_ignore_ascii_case("sung") {
+        if segments.len() != 2 || !is_mp3_filename(segments[1]) {
+            return Err(StatusCode::FORBIDDEN);
+        }
+        return Ok(HymnalRoute::Audio {
+            kind: AudioTrackKind::Sung,
+            file_name: segments[1],
+        });
     }
 
-    Ok((track_kind, file_name))
+    if segments[0].eq_ignore_ascii_case("instrumental") {
+        if segments.len() != 2 || !is_mp3_filename(segments[1]) {
+            return Err(StatusCode::FORBIDDEN);
+        }
+        return Ok(HymnalRoute::Audio {
+            kind: AudioTrackKind::Instrumental,
+            file_name: segments[1],
+        });
+    }
+
+    if segments[0].eq_ignore_ascii_case("slides") {
+        if segments.len() != 3 || !is_jpg_filename(segments[2]) {
+            return Err(StatusCode::FORBIDDEN);
+        }
+        return Ok(HymnalRoute::SlideImage {
+            subfolder: segments[1],
+            file_name: segments[2],
+        });
+    }
+
+    Err(StatusCode::FORBIDDEN)
 }
 
-fn resolve_audio_request_path(
-    sung_dir: Option<&Path>,
-    instrumental_dir: Option<&Path>,
-    rel_path: &str,
-) -> Result<PathBuf, StatusCode> {
-    let (track_kind, file_name) = parse_hymnal_audio_route(rel_path)?;
-    let target_dir = match track_kind {
-        AudioTrackKind::Sung => sung_dir,
-        AudioTrackKind::Instrumental => instrumental_dir,
+#[cfg(test)]
+fn parse_hymnal_audio_route(rel_path: &str) -> Result<(AudioTrackKind, &str), StatusCode> {
+    match parse_hymnal_route(rel_path)? {
+        HymnalRoute::Audio { kind, file_name } => Ok((kind, file_name)),
+        HymnalRoute::SlideImage { .. } => Err(StatusCode::FORBIDDEN),
     }
-    .ok_or(StatusCode::NOT_FOUND)?;
+}
 
-    let canonical_dir = fs::canonicalize(target_dir).map_err(|_| StatusCode::NOT_FOUND)?;
+fn extract_three_digit_prefix(folder_name: &str) -> Option<&str> {
+    let bytes = folder_name.as_bytes();
+    if bytes.len() < 3 || !bytes[..3].iter().all(|b| b.is_ascii_digit()) {
+        return None;
+    }
+    if bytes.len() > 3 && bytes[3].is_ascii_digit() {
+        return None;
+    }
+    std::str::from_utf8(&bytes[..3]).ok()
+}
+
+fn matches_hymn_number_prefix(dir_name: &str, prefix: &str) -> bool {
+    if dir_name == prefix {
+        return true;
+    }
+    let Some(rest) = dir_name.strip_prefix(prefix) else {
+        return false;
+    };
+    rest.starts_with(' ') || rest.starts_with('-') || rest.starts_with('_')
+}
+
+fn find_slide_subfolder(parent: &Path, expected_name: &str) -> Option<PathBuf> {
+    let direct = parent.join(expected_name);
+    if direct.is_dir() {
+        return Some(direct);
+    }
+
+    let entries = fs::read_dir(parent).ok()?;
+    let mut dirs: Vec<(String, PathBuf)> = Vec::new();
+    for entry in entries.flatten() {
+        let path = entry.path();
+        if path.is_dir() {
+            if let Some(name) = entry.file_name().to_str() {
+                if name.eq_ignore_ascii_case(expected_name) {
+                    return Some(path);
+                }
+                dirs.push((name.to_string(), path));
+            }
+        }
+    }
+
+    let prefix = extract_three_digit_prefix(expected_name)?;
+    dirs.sort_by(|a, b| a.0.cmp(&b.0));
+    dirs.into_iter()
+        .find(|(name, _)| matches_hymn_number_prefix(name, prefix))
+        .map(|(_, path)| path)
+}
+
+fn resolve_audio_file(target_dir: Option<&Path>, file_name: &str) -> Result<PathBuf, StatusCode> {
+    let dir = target_dir.ok_or(StatusCode::NOT_FOUND)?;
+    let canonical_dir = fs::canonicalize(dir).map_err(|_| StatusCode::NOT_FOUND)?;
     if !canonical_dir.is_dir() {
         return Err(StatusCode::NOT_FOUND);
     }
@@ -380,6 +535,69 @@ fn resolve_audio_request_path(
     }
 
     Ok(canonical_file)
+}
+
+fn resolve_slide_request_path(
+    slides_dir: Option<&Path>,
+    subfolder: &str,
+    file_name: &str,
+) -> Result<PathBuf, StatusCode> {
+    let root_dir = slides_dir.ok_or(StatusCode::NOT_FOUND)?;
+    let canonical_root = fs::canonicalize(root_dir).map_err(|_| StatusCode::NOT_FOUND)?;
+    if !canonical_root.is_dir() {
+        return Err(StatusCode::NOT_FOUND);
+    }
+
+    let subdir = find_slide_subfolder(&canonical_root, subfolder).ok_or(StatusCode::NOT_FOUND)?;
+    let canonical_subdir = fs::canonicalize(&subdir).map_err(|_| StatusCode::NOT_FOUND)?;
+    if !canonical_subdir.starts_with(&canonical_root) || !canonical_subdir.is_dir() {
+        return Err(StatusCode::FORBIDDEN);
+    }
+
+    let candidate_file =
+        find_child_file(&canonical_subdir, file_name).ok_or(StatusCode::NOT_FOUND)?;
+    let canonical_file = fs::canonicalize(&candidate_file).map_err(|_| StatusCode::NOT_FOUND)?;
+    if !canonical_file.starts_with(&canonical_root)
+        || !canonical_file.starts_with(&canonical_subdir)
+        || !canonical_file.is_file()
+    {
+        return Err(StatusCode::FORBIDDEN);
+    }
+
+    Ok(canonical_file)
+}
+
+fn resolve_hymnal_request_path(
+    sung_dir: Option<&Path>,
+    instrumental_dir: Option<&Path>,
+    slides_dir: Option<&Path>,
+    rel_path: &str,
+) -> Result<ResolvedMedia, StatusCode> {
+    match parse_hymnal_route(rel_path)? {
+        HymnalRoute::Audio { kind, file_name } => {
+            let target_dir = match kind {
+                AudioTrackKind::Sung => sung_dir,
+                AudioTrackKind::Instrumental => instrumental_dir,
+            };
+            resolve_audio_file(target_dir, file_name).map(ResolvedMedia::Audio)
+        }
+        HymnalRoute::SlideImage {
+            subfolder,
+            file_name,
+        } => resolve_slide_request_path(slides_dir, subfolder, file_name).map(ResolvedMedia::Image),
+    }
+}
+
+#[cfg(test)]
+fn resolve_audio_request_path(
+    sung_dir: Option<&Path>,
+    instrumental_dir: Option<&Path>,
+    rel_path: &str,
+) -> Result<PathBuf, StatusCode> {
+    match resolve_hymnal_request_path(sung_dir, instrumental_dir, None, rel_path)? {
+        ResolvedMedia::Audio(path) => Ok(path),
+        ResolvedMedia::Image(_) => Err(StatusCode::FORBIDDEN),
+    }
 }
 
 enum ParsedRange {
@@ -428,7 +646,7 @@ fn parse_byte_range(header_value: &str, total_len: u64) -> Option<ParsedRange> {
     Some(ParsedRange::Range(start, end.min(total_len - 1)))
 }
 
-fn status_response(status: StatusCode) -> Response<Vec<u8>> {
+pub(crate) fn status_response(status: StatusCode) -> Response<Vec<u8>> {
     Response::builder()
         .status(status)
         .header(header::ACCESS_CONTROL_ALLOW_ORIGIN, "*")
@@ -442,7 +660,37 @@ fn status_response(status: StatusCode) -> Response<Vec<u8>> {
         .unwrap_or_else(|_| Response::new(Vec::new()))
 }
 
-pub fn handle_hymnal_request(app: &AppHandle, request: Request<Vec<u8>>) -> Response<Vec<u8>> {
+fn ok_media_response(
+    mime: &str,
+    total_len: u64,
+    include_accept_ranges: bool,
+    body: Vec<u8>,
+) -> Response<Vec<u8>> {
+    let mut builder = Response::builder()
+        .status(StatusCode::OK)
+        .header(header::CONTENT_TYPE, mime);
+    if include_accept_ranges {
+        builder = builder.header(header::ACCEPT_RANGES, "bytes");
+    }
+    builder
+        .header(header::CONTENT_LENGTH, total_len.to_string())
+        .header(header::CACHE_CONTROL, "private, max-age=300")
+        .header(header::ACCESS_CONTROL_ALLOW_ORIGIN, "*")
+        .header(header::ACCESS_CONTROL_ALLOW_METHODS, "GET, HEAD, OPTIONS")
+        .header(header::ACCESS_CONTROL_ALLOW_HEADERS, "Range")
+        .header(
+            header::ACCESS_CONTROL_EXPOSE_HEADERS,
+            "Content-Range, Accept-Ranges, Content-Length",
+        )
+        .body(body)
+        .unwrap_or_else(|_| Response::new(Vec::new()))
+}
+
+pub(crate) fn serve_file_with_range(
+    request: &Request<Vec<u8>>,
+    file_path: &Path,
+    mime: &str,
+) -> Response<Vec<u8>> {
     if request.method() == Method::OPTIONS {
         return status_response(StatusCode::NO_CONTENT);
     }
@@ -452,29 +700,7 @@ pub fn handle_hymnal_request(app: &AppHandle, request: Request<Vec<u8>>) -> Resp
         return status_response(StatusCode::METHOD_NOT_ALLOWED);
     }
 
-    let raw_path = request.uri().path().trim_start_matches('/');
-    let Ok(decoded_path) = percent_decode(raw_path) else {
-        return status_response(StatusCode::BAD_REQUEST);
-    };
-
-    let (sung_dir, instrumental_dir) = {
-        let state = app.state::<ManagedHymnalState>();
-        let Ok(guard) = state.0.lock() else {
-            return status_response(StatusCode::INTERNAL_SERVER_ERROR);
-        };
-        (guard.sung_dir.clone(), guard.instrumental_dir.clone())
-    };
-
-    let file_path = match resolve_audio_request_path(
-        sung_dir.as_deref(),
-        instrumental_dir.as_deref(),
-        &decoded_path,
-    ) {
-        Ok(path) => path,
-        Err(status) => return status_response(status),
-    };
-
-    let Ok(mut file) = File::open(&file_path) else {
+    let Ok(mut file) = File::open(file_path) else {
         return status_response(StatusCode::NOT_FOUND);
     };
     let Ok(metadata) = file.metadata() else {
@@ -482,7 +708,6 @@ pub fn handle_hymnal_request(app: &AppHandle, request: Request<Vec<u8>>) -> Resp
     };
 
     let total_len = metadata.len();
-    let mime = "audio/mpeg";
 
     if let Some(range_header) = request
         .headers()
@@ -544,21 +769,68 @@ pub fn handle_hymnal_request(app: &AppHandle, request: Request<Vec<u8>>) -> Resp
         }
     }
 
-    Response::builder()
-        .status(StatusCode::OK)
-        .header(header::CONTENT_TYPE, mime)
-        .header(header::ACCEPT_RANGES, "bytes")
-        .header(header::CONTENT_LENGTH, total_len.to_string())
-        .header(header::CACHE_CONTROL, "private, max-age=300")
-        .header(header::ACCESS_CONTROL_ALLOW_ORIGIN, "*")
-        .header(header::ACCESS_CONTROL_ALLOW_METHODS, "GET, HEAD, OPTIONS")
-        .header(header::ACCESS_CONTROL_ALLOW_HEADERS, "Range")
-        .header(
-            header::ACCESS_CONTROL_EXPOSE_HEADERS,
-            "Content-Range, Accept-Ranges, Content-Length",
+    ok_media_response(mime, total_len, true, body)
+}
+
+pub fn handle_hymnal_request(app: &AppHandle, request: Request<Vec<u8>>) -> Response<Vec<u8>> {
+    if request.method() == Method::OPTIONS {
+        return status_response(StatusCode::NO_CONTENT);
+    }
+
+    let is_head = request.method() == Method::HEAD;
+    if !is_head && request.method() != Method::GET {
+        return status_response(StatusCode::METHOD_NOT_ALLOWED);
+    }
+
+    let raw_path = request.uri().path().trim_start_matches('/');
+    let Ok(decoded_path) = percent_decode(raw_path) else {
+        return status_response(StatusCode::BAD_REQUEST);
+    };
+
+    let (sung_dir, instrumental_dir, slides_dir) = {
+        let state = app.state::<ManagedHymnalState>();
+        let Ok(guard) = state.0.lock() else {
+            return status_response(StatusCode::INTERNAL_SERVER_ERROR);
+        };
+        (
+            guard.sung_dir.clone(),
+            guard.instrumental_dir.clone(),
+            guard.slides_dir.clone(),
         )
-        .body(body)
-        .unwrap_or_else(|_| Response::new(Vec::new()))
+    };
+
+    let resolved = match resolve_hymnal_request_path(
+        sung_dir.as_deref(),
+        instrumental_dir.as_deref(),
+        slides_dir.as_deref(),
+        &decoded_path,
+    ) {
+        Ok(media) => media,
+        Err(status) => return status_response(status),
+    };
+
+    match resolved {
+        ResolvedMedia::Audio(file_path) => serve_file_with_range(&request, &file_path, "audio/mpeg"),
+        ResolvedMedia::Image(file_path) => {
+            let Ok(mut file) = File::open(&file_path) else {
+                return status_response(StatusCode::NOT_FOUND);
+            };
+            let Ok(metadata) = file.metadata() else {
+                return status_response(StatusCode::INTERNAL_SERVER_ERROR);
+            };
+
+            let total_len = metadata.len();
+            let mut body = Vec::new();
+            if !is_head {
+                body.reserve(total_len as usize);
+                if file.read_to_end(&mut body).is_err() {
+                    return status_response(StatusCode::INTERNAL_SERVER_ERROR);
+                }
+            }
+
+            ok_media_response("image/jpeg", total_len, false, body)
+        }
+    }
 }
 
 #[cfg(test)]
@@ -720,6 +992,194 @@ mod tests {
         fs::write(&txt_path, b"hello").expect("write txt");
         assert!(read_image_as_data_url(txt_path.to_string_lossy().into_owned()).is_err());
         assert!(read_image_as_data_url(String::new()).is_err());
+
+        let _ = fs::remove_dir_all(&base);
+    }
+
+    #[test]
+    fn parse_hymnal_route_accepts_slides_jpg_and_jpeg_and_blocks_traversal() {
+        assert_eq!(
+            parse_hymnal_route("slides/001 - Cantad alegres al Senor/01.jpg"),
+            Ok(HymnalRoute::SlideImage {
+                subfolder: "001 - Cantad alegres al Senor",
+                file_name: "01.jpg"
+            })
+        );
+        assert_eq!(
+            parse_hymnal_route("slides/002 - Da gloria al Senor/03.JPEG"),
+            Ok(HymnalRoute::SlideImage {
+                subfolder: "002 - Da gloria al Senor",
+                file_name: "03.JPEG"
+            })
+        );
+
+        assert_eq!(
+            parse_hymnal_route("slides/../secret.jpg"),
+            Err(StatusCode::FORBIDDEN)
+        );
+        assert_eq!(
+            parse_hymnal_route("slides/001 - Test/../01.jpg"),
+            Err(StatusCode::FORBIDDEN)
+        );
+        assert_eq!(
+            parse_hymnal_route("slides/001 - Test/nested/01.jpg"),
+            Err(StatusCode::FORBIDDEN)
+        );
+        assert_eq!(
+            parse_hymnal_route("slides/01.jpg"),
+            Err(StatusCode::FORBIDDEN)
+        );
+        assert_eq!(
+            parse_hymnal_route("slides/001 - Test/.jpg"),
+            Err(StatusCode::FORBIDDEN)
+        );
+        assert_eq!(
+            parse_hymnal_route("slides/001 - Test/01.png"),
+            Err(StatusCode::FORBIDDEN)
+        );
+        assert_eq!(
+            parse_hymnal_route("slides/001 - Test/01.mp3"),
+            Err(StatusCode::FORBIDDEN)
+        );
+        assert_eq!(
+            parse_hymnal_route(r"slides\001 - Test\01.jpg"),
+            Err(StatusCode::BAD_REQUEST)
+        );
+        assert_eq!(
+            parse_hymnal_route("slides/C:001/01.jpg"),
+            Err(StatusCode::BAD_REQUEST)
+        );
+        assert_eq!(
+            parse_hymnal_route("slides/001 - Test/01\0.jpg"),
+            Err(StatusCode::BAD_REQUEST)
+        );
+    }
+
+    #[test]
+    fn resolve_hymnal_request_path_resolves_slides_and_numeric_prefix_fallback() {
+        let unique = format!("iglesiapp_hymnal_slides_test_{}", std::process::id());
+        let base = std::env::temp_dir().join(unique);
+        let slides_dir = base.join("Letra");
+        let _ = fs::remove_dir_all(&base);
+
+        let exact_dir = slides_dir.join("001 - Cantad alegres al Senor");
+        let accented_dir = slides_dir.join("002 - Da Glória al Señor");
+        let dash_dir = slides_dir.join("003-Unidos");
+        let underscore_dir = slides_dir.join("004_Alabanzas");
+        let bare_dir = slides_dir.join("005");
+        let extra_digit_dir = slides_dir.join("0060 - Otro");
+        let ignored_dir = slides_dir.join("extras");
+
+        for dir in [
+            &exact_dir,
+            &accented_dir,
+            &dash_dir,
+            &underscore_dir,
+            &bare_dir,
+            &extra_digit_dir,
+            &ignored_dir,
+        ] {
+            fs::create_dir_all(dir).expect("create slide subfolder");
+        }
+
+        let slide_001 = exact_dir.join("01.jpg");
+        let slide_002 = accented_dir.join("02.JPG");
+        let slide_003 = dash_dir.join("01.jpeg");
+        let slide_004 = underscore_dir.join("01.jpg");
+        let slide_005 = bare_dir.join("01.jpg");
+        let slide_0060 = extra_digit_dir.join("01.jpg");
+
+        for file in [
+            &slide_001,
+            &slide_002,
+            &slide_003,
+            &slide_004,
+            &slide_005,
+            &slide_0060,
+        ] {
+            fs::write(file, b"jpg-bytes").expect("write slide image");
+        }
+
+        let resolved_exact = resolve_hymnal_request_path(
+            None,
+            None,
+            Some(&slides_dir),
+            "slides/001 - cantad alegres al senor/01.jpg",
+        )
+        .expect("should resolve exact subfolder case-insensitively");
+        assert_eq!(
+            resolved_exact,
+            ResolvedMedia::Image(fs::canonicalize(&slide_001).expect("canonical 001"))
+        );
+
+        let resolved_fallback_accent = resolve_hymnal_request_path(
+            None,
+            None,
+            Some(&slides_dir),
+            "slides/002 - Da gloria al Senor/02.jpg",
+        )
+        .expect("should fallback by 3-digit prefix");
+        assert_eq!(
+            resolved_fallback_accent,
+            ResolvedMedia::Image(fs::canonicalize(&slide_002).expect("canonical 002"))
+        );
+
+        assert_eq!(
+            resolve_hymnal_request_path(
+                None,
+                None,
+                Some(&slides_dir),
+                "slides/003 - Unidos en espiritu/01.jpeg",
+            ),
+            Ok(ResolvedMedia::Image(
+                fs::canonicalize(&slide_003).expect("canonical 003")
+            ))
+        );
+        assert_eq!(
+            resolve_hymnal_request_path(
+                None,
+                None,
+                Some(&slides_dir),
+                "slides/004 - Alabanzas sin cesar/01.jpg",
+            ),
+            Ok(ResolvedMedia::Image(
+                fs::canonicalize(&slide_004).expect("canonical 004")
+            ))
+        );
+        assert_eq!(
+            resolve_hymnal_request_path(
+                None,
+                None,
+                Some(&slides_dir),
+                "slides/005 - A ti glorioso Dios/01.jpg",
+            ),
+            Ok(ResolvedMedia::Image(
+                fs::canonicalize(&slide_005).expect("canonical 005")
+            ))
+        );
+
+        assert_eq!(
+            resolve_hymnal_request_path(
+                None,
+                None,
+                Some(&slides_dir),
+                "slides/006 - Hosanna/01.jpg",
+            ),
+            Err(StatusCode::NOT_FOUND)
+        );
+        assert_eq!(
+            resolve_hymnal_request_path(
+                None,
+                None,
+                None,
+                "slides/001 - Cantad alegres al Senor/01.jpg",
+            ),
+            Err(StatusCode::NOT_FOUND)
+        );
+
+        let (_, valid, count) = inspect_slides_folder(Some(&slides_dir));
+        assert!(valid);
+        assert_eq!(count, 6);
 
         let _ = fs::remove_dir_all(&base);
     }

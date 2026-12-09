@@ -202,12 +202,21 @@ pub fn run() {
         .setup(|app| {
             let hymnal_state = hymnal::init_hymnal_state(app.handle());
             app.manage(hymnal::ManagedHymnalState(Mutex::new(hymnal_state)));
+            let bg_video_state = projector::init_bg_video_state(app.handle());
+            app.manage(projector::ManagedBgVideoState(Mutex::new(bg_video_state)));
             Ok(())
         })
         .register_asynchronous_uri_scheme_protocol("hymnal", |ctx, request, responder| {
             let app = ctx.app_handle().clone();
             tauri::async_runtime::spawn_blocking(move || {
                 let response = hymnal::handle_hymnal_request(&app, request);
+                responder.respond(response);
+            });
+        })
+        .register_asynchronous_uri_scheme_protocol("bgmedia", |ctx, request, responder| {
+            let app = ctx.app_handle().clone();
+            tauri::async_runtime::spawn_blocking(move || {
+                let response = projector::handle_bgmedia_request(&app, request);
                 responder.respond(response);
             });
         })
@@ -246,6 +255,7 @@ pub fn run() {
             projector::save_projector_background_data_url,
             projector::load_projector_background_image,
             projector::clear_projector_background_image,
+            projector::register_background_video,
             hymnal::get_hymnal_audio_folders,
             hymnal::set_hymnal_audio_folder,
             hymnal::clear_hymnal_audio_folder,
