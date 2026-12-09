@@ -16,6 +16,7 @@ import {
   Palette,
   RefreshCw,
   RotateCcw,
+  Save,
   Sun,
   Trash2,
   Wrench,
@@ -32,9 +33,13 @@ import {
 import {
   AudioTrackMode,
   clearHymnalAudioFolder,
+  createClientId,
   fetchHymnalAudioFolders,
   HymnalAudioFoldersStatus,
   HymnalConfig,
+  HymnalProjectorStyle,
+  HymnalTheme,
+  readImageAsDataUrl,
   setHymnalAudioFolder,
 } from "../services/hymnalService";
 import {
@@ -102,6 +107,264 @@ interface SettingsPageProps {
   onOpenUpdates: () => void;
   onExportConfig: () => Promise<string | null>;
   onImportConfig: () => Promise<string | null>;
+  onExportHymnalConfig: () => Promise<string | null>;
+  onImportHymnalConfig: () => Promise<string | null>;
+}
+
+interface ProjectorStyleFieldsProps {
+  idPrefix: string;
+  styleValue: HymnalProjectorStyle;
+  onChange: (patch: Partial<Omit<HymnalProjectorStyle, "backgroundImage">>) => void;
+  onPickBackgroundImage: () => void;
+  onClearBackgroundImage: () => void;
+  imageError?: string | null;
+}
+
+function ProjectorStyleFields({
+  idPrefix,
+  styleValue,
+  onChange,
+  onPickBackgroundImage,
+  onClearBackgroundImage,
+  imageError,
+}: ProjectorStyleFieldsProps) {
+  return (
+    <div className="space-y-5">
+      <div>
+        <label
+          htmlFor={`${idPrefix}-font-select`}
+          className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400"
+        >
+          Tipo de letra
+        </label>
+        <select
+          id={`${idPrefix}-font-select`}
+          value={styleValue.fontFamily}
+          onChange={(e) => onChange({ fontFamily: e.target.value })}
+          className="w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm font-medium text-slate-900 shadow-xs transition-colors focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary-500/30 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100 dark:focus:border-primary-400 dark:focus:bg-slate-900"
+        >
+          {PROJECTOR_FONT_OPTIONS.map((font) => (
+            <option key={font.id} value={font.cssFamily}>
+              {font.label}
+            </option>
+          ))}
+        </select>
+      </div>
+
+      <div>
+        <span className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+          Fondo y color de letra
+        </span>
+        <div className="mb-3 grid grid-cols-2 gap-2.5 sm:grid-cols-4">
+          {PROJECTOR_BACKGROUND_PRESETS.map((preset) => {
+            const isSelected =
+              styleValue.backgroundColor.toLowerCase() ===
+                preset.backgroundColor.toLowerCase() &&
+              styleValue.textColor.toLowerCase() ===
+                preset.textColor.toLowerCase();
+            return (
+              <button
+                key={preset.id}
+                type="button"
+                onClick={() =>
+                  onChange({
+                    backgroundColor: preset.backgroundColor,
+                    textColor: preset.textColor,
+                  })
+                }
+                className={`flex items-center gap-2 rounded-xl border px-3 py-2 text-xs font-semibold transition-colors ${
+                  isSelected
+                    ? "border-primary-500 bg-primary-50 text-primary-700 dark:border-primary-400 dark:bg-primary-950/60 dark:text-primary-300"
+                    : "border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-200 dark:hover:bg-slate-800"
+                }`}
+              >
+                <span
+                  className="flex h-4 w-4 shrink-0 items-center justify-center rounded border border-slate-400/50 text-[10px] font-bold"
+                  style={{
+                    backgroundColor: preset.backgroundColor,
+                    color: preset.textColor,
+                  }}
+                >
+                  A
+                </span>
+                <span className="truncate">{preset.label}</span>
+              </button>
+            );
+          })}
+        </div>
+
+        <div className="grid grid-cols-2 gap-3">
+          <label className="flex items-center justify-between rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2 text-xs font-semibold text-slate-700 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200">
+            <span>Color de fondo</span>
+            <input
+              type="color"
+              value={styleValue.backgroundColor}
+              onChange={(e) => onChange({ backgroundColor: e.target.value })}
+              className="h-6 w-8 cursor-pointer rounded border-0 bg-transparent"
+            />
+          </label>
+          <label className="flex items-center justify-between rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2 text-xs font-semibold text-slate-700 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200">
+            <span>Color de letra</span>
+            <input
+              type="color"
+              value={styleValue.textColor}
+              onChange={(e) => onChange({ textColor: e.target.value })}
+              className="h-6 w-8 cursor-pointer rounded border-0 bg-transparent"
+            />
+          </label>
+        </div>
+      </div>
+
+      <div>
+        <span className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+          Imagen de fondo
+        </span>
+        {imageError && (
+          <p className="mb-2 rounded-xl border border-rose-200 bg-rose-50 px-3 py-2 text-xs font-medium text-rose-700 dark:border-rose-900/60 dark:bg-rose-950/50 dark:text-rose-300">
+            {imageError}
+          </p>
+        )}
+        <div className="flex items-center gap-2">
+          <button
+            type="button"
+            onClick={onPickBackgroundImage}
+            className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-xl border border-slate-300 bg-slate-50 px-4 py-2.5 text-xs font-semibold text-slate-700 transition-colors hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200 dark:hover:bg-slate-800"
+          >
+            <Image className="h-4 w-4" />
+            {styleValue.backgroundImage
+              ? "Cambiar imagen de fondo"
+              : "Elegir imagen de fondo"}
+          </button>
+          {styleValue.backgroundImage && (
+            <button
+              type="button"
+              onClick={onClearBackgroundImage}
+              className="inline-flex items-center gap-1.5 rounded-xl border border-rose-200 bg-rose-50 px-4 py-2.5 text-xs font-semibold text-rose-700 transition-colors hover:bg-rose-100 dark:border-rose-900/60 dark:bg-rose-950/50 dark:text-rose-300 dark:hover:bg-rose-900/70"
+            >
+              <Trash2 className="h-4 w-4" />
+              Quitar
+            </button>
+          )}
+        </div>
+
+        {styleValue.backgroundImage && (
+          <div className="mt-3 space-y-3 rounded-xl border border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950">
+            <div className="flex items-center justify-between">
+              <span className="text-xs font-semibold text-slate-700 dark:text-slate-200">
+                Filtros de imagen
+              </span>
+              <button
+                type="button"
+                onClick={() =>
+                  onChange({
+                    bgBlur: 0,
+                    bgBrightness: 100,
+                    bgContrast: 100,
+                    bgSaturate: 100,
+                    bgOverlayOpacity: 35,
+                  })
+                }
+                className="inline-flex items-center gap-1 text-xs font-semibold text-slate-500 hover:text-primary-600 dark:text-slate-400 dark:hover:text-primary-400"
+              >
+                <RotateCcw className="h-3 w-3" />
+                Restablecer
+              </button>
+            </div>
+
+            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+              <label className="block">
+                <div className="mb-1 flex justify-between text-xs font-medium text-slate-600 dark:text-slate-300">
+                  <span>Desenfoque (Blur)</span>
+                  <span>{styleValue.bgBlur}px</span>
+                </div>
+                <input
+                  type="range"
+                  min={0}
+                  max={24}
+                  step={1}
+                  value={styleValue.bgBlur}
+                  onChange={(e) => onChange({ bgBlur: Number(e.target.value) })}
+                  className="w-full cursor-pointer accent-primary-600 dark:accent-primary-400"
+                />
+              </label>
+
+              <label className="block">
+                <div className="mb-1 flex justify-between text-xs font-medium text-slate-600 dark:text-slate-300">
+                  <span>Brillo</span>
+                  <span>{styleValue.bgBrightness}%</span>
+                </div>
+                <input
+                  type="range"
+                  min={20}
+                  max={160}
+                  step={5}
+                  value={styleValue.bgBrightness}
+                  onChange={(e) =>
+                    onChange({ bgBrightness: Number(e.target.value) })
+                  }
+                  className="w-full cursor-pointer accent-primary-600 dark:accent-primary-400"
+                />
+              </label>
+
+              <label className="block">
+                <div className="mb-1 flex justify-between text-xs font-medium text-slate-600 dark:text-slate-300">
+                  <span>Contraste</span>
+                  <span>{styleValue.bgContrast}%</span>
+                </div>
+                <input
+                  type="range"
+                  min={50}
+                  max={160}
+                  step={5}
+                  value={styleValue.bgContrast}
+                  onChange={(e) =>
+                    onChange({ bgContrast: Number(e.target.value) })
+                  }
+                  className="w-full cursor-pointer accent-primary-600 dark:accent-primary-400"
+                />
+              </label>
+
+              <label className="block">
+                <div className="mb-1 flex justify-between text-xs font-medium text-slate-600 dark:text-slate-300">
+                  <span>Saturación</span>
+                  <span>{styleValue.bgSaturate}%</span>
+                </div>
+                <input
+                  type="range"
+                  min={0}
+                  max={200}
+                  step={5}
+                  value={styleValue.bgSaturate}
+                  onChange={(e) =>
+                    onChange({ bgSaturate: Number(e.target.value) })
+                  }
+                  className="w-full cursor-pointer accent-primary-600 dark:accent-primary-400"
+                />
+              </label>
+
+              <label className="block sm:col-span-2">
+                <div className="mb-1 flex justify-between text-xs font-medium text-slate-600 dark:text-slate-300">
+                  <span>Oscurecimiento</span>
+                  <span>{styleValue.bgOverlayOpacity}%</span>
+                </div>
+                <input
+                  type="range"
+                  min={0}
+                  max={85}
+                  step={5}
+                  value={styleValue.bgOverlayOpacity}
+                  onChange={(e) =>
+                    onChange({ bgOverlayOpacity: Number(e.target.value) })
+                  }
+                  className="w-full cursor-pointer accent-primary-600 dark:accent-primary-400"
+                />
+              </label>
+            </div>
+          </div>
+        )}
+      </div>
+    </div>
+  );
 }
 
 export function SettingsPage({
@@ -128,6 +391,8 @@ export function SettingsPage({
   onOpenUpdates,
   onExportConfig,
   onImportConfig,
+  onExportHymnalConfig,
+  onImportHymnalConfig,
 }: SettingsPageProps) {
   const [activeSection, setActiveSection] = useState<SettingsSection>(
     initialSection ?? "appearance"
@@ -141,6 +406,15 @@ export function SettingsPage({
     useState<HymnalAudioFoldersStatus | null>(null);
   const [loadingAudioFolders, setLoadingAudioFolders] = useState(false);
   const [audioFolderError, setAudioFolderError] = useState<string | null>(null);
+  const [themeNameDraft, setThemeNameDraft] = useState("");
+  const [hymnalPreviewMode, setHymnalPreviewMode] = useState<
+    "stanza" | "cover"
+  >("stanza");
+  const [hymnalImageError, setHymnalImageError] = useState<string | null>(null);
+  const [hymnalBackupMessage, setHymnalBackupMessage] = useState<{
+    type: "success" | "error";
+    text: string;
+  } | null>(null);
   const [backupMessage, setBackupMessage] = useState<{
     type: "success" | "error";
     text: string;
@@ -273,6 +547,115 @@ export function SettingsPage({
     }
   }
 
+  function handleUpdateHymnalStyle(patch: Partial<HymnalProjectorStyle>) {
+    onChangeHymnalConfig({
+      ...hymnalConfig,
+      activeThemeId: null,
+      projectorStyle: {
+        ...hymnalConfig.projectorStyle,
+        ...patch,
+      },
+    });
+  }
+
+  async function handlePickHymnalBackgroundImage() {
+    setHymnalImageError(null);
+    try {
+      const selected = await open({
+        multiple: false,
+        title: "Seleccionar imagen de fondo para himnos",
+        filters: [
+          { name: "Imágenes", extensions: ["png", "jpg", "jpeg", "webp"] },
+        ],
+      });
+      if (typeof selected !== "string") return;
+      const dataUrl = await readImageAsDataUrl(selected);
+      handleUpdateHymnalStyle({ backgroundImage: dataUrl });
+    } catch (err) {
+      setHymnalImageError(String(err));
+    }
+  }
+
+  function handleSaveHymnalTheme() {
+    const trimmed = themeNameDraft.trim();
+    if (!trimmed) return;
+
+    const styleCopy: HymnalProjectorStyle = { ...hymnalConfig.projectorStyle };
+    const existing = hymnalConfig.savedThemes.find(
+      (theme) => theme.name.trim().toLowerCase() === trimmed.toLowerCase()
+    );
+
+    if (existing) {
+      onChangeHymnalConfig({
+        ...hymnalConfig,
+        activeThemeId: existing.id,
+        savedThemes: hymnalConfig.savedThemes.map((theme) =>
+          theme.id === existing.id
+            ? { ...theme, name: trimmed, style: styleCopy }
+            : theme
+        ),
+      });
+    } else {
+      const created: HymnalTheme = {
+        id: createClientId("theme"),
+        name: trimmed,
+        style: styleCopy,
+      };
+      onChangeHymnalConfig({
+        ...hymnalConfig,
+        activeThemeId: created.id,
+        savedThemes: [...hymnalConfig.savedThemes, created],
+      });
+    }
+    setThemeNameDraft("");
+  }
+
+  function handleApplyHymnalTheme(theme: HymnalTheme) {
+    setHymnalImageError(null);
+    onChangeHymnalConfig({
+      ...hymnalConfig,
+      activeThemeId: theme.id,
+      projectorStyle: { ...theme.style },
+    });
+  }
+
+  function handleDeleteHymnalTheme(themeId: string) {
+    onChangeHymnalConfig({
+      ...hymnalConfig,
+      activeThemeId:
+        hymnalConfig.activeThemeId === themeId
+          ? null
+          : hymnalConfig.activeThemeId,
+      savedThemes: hymnalConfig.savedThemes.filter(
+        (theme) => theme.id !== themeId
+      ),
+    });
+  }
+
+  async function handleExportHymnalClick() {
+    setHymnalBackupMessage(null);
+    try {
+      const result = await onExportHymnalConfig();
+      if (result) {
+        setHymnalBackupMessage({ type: "success", text: result });
+      }
+    } catch (err) {
+      setHymnalBackupMessage({ type: "error", text: String(err) });
+    }
+  }
+
+  async function handleImportHymnalClick() {
+    setHymnalBackupMessage(null);
+    try {
+      const result = await onImportHymnalConfig();
+      if (result) {
+        setHymnalBackupMessage({ type: "success", text: result });
+      }
+    } catch (err) {
+      setHymnalBackupMessage({ type: "error", text: String(err) });
+    }
+  }
+
   const primarySwatches = PRIMARY_COLOR_OPTIONS.filter(
     (item) => item.group === "primary"
   );
@@ -301,7 +684,7 @@ export function SettingsPage({
           Volver
         </button>
 
-        <h1 className="mb-3 px-2 text-xs font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500">
+        <h1 className="mb-3 px-2 text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
           Configuración
         </h1>
 
@@ -316,7 +699,7 @@ export function SettingsPage({
                 onClick={() => setActiveSection(item.id)}
                 className={`flex w-full items-center gap-2.5 rounded-xl px-3 py-2.5 text-sm font-semibold transition-colors ${
                   isActive
-                    ? "bg-primary-600 text-white shadow-xs dark:bg-primary-500"
+                    ? "bg-primary-600 text-white shadow-xs hover:bg-primary-700 dark:bg-primary-500 dark:hover:bg-primary-400"
                     : "text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800"
                 }`}
               >
@@ -370,8 +753,8 @@ export function SettingsPage({
                     onClick={onToggleDarkMode}
                     className={`relative inline-flex h-6 w-11 items-center rounded-full transition-colors ${
                       isDarkMode
-                        ? "bg-primary-600 dark:bg-primary-500"
-                        : "bg-slate-300 dark:bg-slate-700"
+                        ? "bg-primary-600 hover:bg-primary-700 dark:bg-primary-500 dark:hover:bg-primary-400"
+                        : "bg-slate-300 hover:bg-slate-400 dark:bg-slate-700 dark:hover:bg-slate-600"
                     }`}
                   >
                     <span
@@ -403,7 +786,11 @@ export function SettingsPage({
                           }`}
                         >
                           <span
-                            className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg text-white shadow-xs"
+                            className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-lg shadow-xs ${
+                              option.id === "warm"
+                                ? "text-slate-950"
+                                : "text-white"
+                            }`}
                             style={{ backgroundColor: option.swatchHex }}
                           >
                             {isSelected && <Check className="h-3.5 w-3.5" />}
@@ -441,7 +828,11 @@ export function SettingsPage({
                           }`}
                         >
                           <span
-                            className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg text-white shadow-xs"
+                            className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-lg shadow-xs ${
+                              option.id === "warm"
+                                ? "text-slate-950"
+                                : "text-white"
+                            }`}
                             style={{ backgroundColor: option.swatchHex }}
                           >
                             {isSelected && <Check className="h-3.5 w-3.5" />}
@@ -497,8 +888,8 @@ export function SettingsPage({
                     }
                     className={`relative inline-flex h-6 w-11 items-center rounded-full transition-colors ${
                       projectorConfig.enabled
-                        ? "bg-primary-600 dark:bg-primary-500"
-                        : "bg-slate-300 dark:bg-slate-700"
+                        ? "bg-primary-600 hover:bg-primary-700 dark:bg-primary-500 dark:hover:bg-primary-400"
+                        : "bg-slate-300 hover:bg-slate-400 dark:bg-slate-700 dark:hover:bg-slate-600"
                     }`}
                   >
                     <span
@@ -523,7 +914,7 @@ export function SettingsPage({
                       type="button"
                       onClick={loadMonitors}
                       disabled={loadingMonitors}
-                      className="inline-flex items-center gap-1 text-xs font-semibold text-primary-600 hover:underline dark:text-primary-400"
+                      className="inline-flex items-center gap-1 text-xs font-semibold text-primary-600 hover:underline disabled:opacity-50 dark:text-primary-400"
                     >
                       <RefreshCw
                         className={`h-3 w-3 ${loadingMonitors ? "animate-spin" : ""}`}
@@ -540,7 +931,7 @@ export function SettingsPage({
                         monitorIndex: Number(e.target.value),
                       })
                     }
-                    className="w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm font-medium text-slate-900 shadow-xs focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary-500/30 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100 dark:focus:bg-slate-900"
+                    className="w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm font-medium text-slate-900 shadow-xs transition-colors focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary-500/30 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100 dark:focus:border-primary-400 dark:focus:bg-slate-900"
                   >
                     {monitors.length === 0 ? (
                       <option value={0}>Pantalla 1</option>
@@ -626,8 +1017,8 @@ export function SettingsPage({
                         }
                         className={`relative inline-flex h-6 w-11 shrink-0 items-center rounded-full transition-colors ${
                           projectorConfig.autoProjectOnNavigate
-                            ? "bg-primary-600 dark:bg-primary-500"
-                            : "bg-slate-300 dark:bg-slate-700"
+                            ? "bg-primary-600 hover:bg-primary-700 dark:bg-primary-500 dark:hover:bg-primary-400"
+                            : "bg-slate-300 hover:bg-slate-400 dark:bg-slate-700 dark:hover:bg-slate-600"
                         }`}
                       >
                         <span
@@ -644,268 +1035,25 @@ export function SettingsPage({
               </div>
 
               <div className="space-y-5 rounded-2xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
-                <div>
-                  <label
-                    htmlFor="projector-font-select"
-                    className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400"
-                  >
-                    Tipo de letra
-                  </label>
-                  <select
-                    id="projector-font-select"
-                    value={projectorConfig.fontFamily}
-                    onChange={(e) =>
-                      onChangeProjectorConfig({
-                        ...projectorConfig,
-                        fontFamily: e.target.value,
-                      })
-                    }
-                    className="w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm font-medium text-slate-900 shadow-xs focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary-500/30 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100 dark:focus:bg-slate-900"
-                  >
-                    {PROJECTOR_FONT_OPTIONS.map((font) => (
-                      <option key={font.id} value={font.cssFamily}>
-                        {font.label}
-                      </option>
-                    ))}
-                  </select>
-                </div>
-
-                <div>
-                  <span className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
-                    Fondo y color de letra
-                  </span>
-                  <div className="mb-3 grid grid-cols-2 gap-2.5 sm:grid-cols-4">
-                    {PROJECTOR_BACKGROUND_PRESETS.map((preset) => {
-                      const isSelected =
-                        projectorConfig.backgroundColor.toLowerCase() ===
-                          preset.backgroundColor.toLowerCase() &&
-                        projectorConfig.textColor.toLowerCase() ===
-                          preset.textColor.toLowerCase();
-                      return (
-                        <button
-                          key={preset.id}
-                          type="button"
-                          onClick={() =>
-                            onChangeProjectorConfig({
-                              ...projectorConfig,
-                              backgroundColor: preset.backgroundColor,
-                              textColor: preset.textColor,
-                            })
-                          }
-                          className={`flex items-center gap-2 rounded-xl border px-3 py-2 text-xs font-semibold transition-colors ${
-                            isSelected
-                              ? "border-primary-500 bg-primary-50 text-primary-700 dark:border-primary-400 dark:bg-primary-950/60 dark:text-primary-300"
-                              : "border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-200 dark:hover:bg-slate-800"
-                          }`}
-                        >
-                          <span
-                            className="flex h-4 w-4 shrink-0 items-center justify-center rounded border border-slate-400/50 text-[10px] font-bold"
-                            style={{
-                              backgroundColor: preset.backgroundColor,
-                              color: preset.textColor,
-                            }}
-                          >
-                            A
-                          </span>
-                          <span className="truncate">{preset.label}</span>
-                        </button>
-                      );
-                    })}
-                  </div>
-
-                  <div className="grid grid-cols-2 gap-3">
-                    <label className="flex items-center justify-between rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2 text-xs font-semibold text-slate-700 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200">
-                      <span>Color de fondo</span>
-                      <input
-                        type="color"
-                        value={projectorConfig.backgroundColor}
-                        onChange={(e) =>
-                          onChangeProjectorConfig({
-                            ...projectorConfig,
-                            backgroundColor: e.target.value,
-                          })
-                        }
-                        className="h-6 w-8 cursor-pointer rounded border-0 bg-transparent"
-                      />
-                    </label>
-                    <label className="flex items-center justify-between rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2 text-xs font-semibold text-slate-700 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200">
-                      <span>Color de letra</span>
-                      <input
-                        type="color"
-                        value={projectorConfig.textColor}
-                        onChange={(e) =>
-                          onChangeProjectorConfig({
-                            ...projectorConfig,
-                            textColor: e.target.value,
-                          })
-                        }
-                        className="h-6 w-8 cursor-pointer rounded border-0 bg-transparent"
-                      />
-                    </label>
-                  </div>
-                </div>
-
-                <div>
-                  <span className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
-                    Imagen de fondo
-                  </span>
-                  <div className="flex items-center gap-2">
-                    <button
-                      type="button"
-                      onClick={onPickBackgroundImage}
-                      className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-xl border border-slate-300 bg-slate-50 px-4 py-2.5 text-xs font-semibold text-slate-700 transition-colors hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200 dark:hover:bg-slate-800"
-                    >
-                      <Image className="h-4 w-4" />
-                      {projectorBackgroundImage
-                        ? "Cambiar imagen de fondo"
-                        : "Elegir imagen de fondo"}
-                    </button>
-                    {projectorBackgroundImage && (
-                      <button
-                        type="button"
-                        onClick={onClearBackgroundImage}
-                        className="inline-flex items-center gap-1.5 rounded-xl border border-rose-200 bg-rose-50 px-4 py-2.5 text-xs font-semibold text-rose-700 transition-colors hover:bg-rose-100 dark:border-rose-900/60 dark:bg-rose-950/50 dark:text-rose-300"
-                      >
-                        <Trash2 className="h-4 w-4" />
-                        Quitar
-                      </button>
-                    )}
-                  </div>
-
-                  {projectorBackgroundImage && (
-                    <div className="mt-3 space-y-3 rounded-xl border border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950">
-                      <div className="flex items-center justify-between">
-                        <span className="text-xs font-semibold text-slate-700 dark:text-slate-200">
-                          Filtros de imagen
-                        </span>
-                        <button
-                          type="button"
-                          onClick={() =>
-                            onChangeProjectorConfig({
-                              ...projectorConfig,
-                              bgBlur: 0,
-                              bgBrightness: 100,
-                              bgContrast: 100,
-                              bgSaturate: 100,
-                              bgOverlayOpacity: 35,
-                            })
-                          }
-                          className="inline-flex items-center gap-1 text-xs font-semibold text-slate-500 hover:text-primary-600 dark:text-slate-400 dark:hover:text-primary-400"
-                        >
-                          <RotateCcw className="h-3 w-3" />
-                          Restablecer
-                        </button>
-                      </div>
-
-                      <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-                        <label className="block">
-                          <div className="mb-1 flex justify-between text-xs font-medium text-slate-600 dark:text-slate-300">
-                            <span>Desenfoque (Blur)</span>
-                            <span>{projectorConfig.bgBlur}px</span>
-                          </div>
-                          <input
-                            type="range"
-                            min={0}
-                            max={24}
-                            step={1}
-                            value={projectorConfig.bgBlur}
-                            onChange={(e) =>
-                              onChangeProjectorConfig({
-                                ...projectorConfig,
-                                bgBlur: Number(e.target.value),
-                              })
-                            }
-                            className="w-full accent-primary-600"
-                          />
-                        </label>
-
-                        <label className="block">
-                          <div className="mb-1 flex justify-between text-xs font-medium text-slate-600 dark:text-slate-300">
-                            <span>Brillo</span>
-                            <span>{projectorConfig.bgBrightness}%</span>
-                          </div>
-                          <input
-                            type="range"
-                            min={20}
-                            max={160}
-                            step={5}
-                            value={projectorConfig.bgBrightness}
-                            onChange={(e) =>
-                              onChangeProjectorConfig({
-                                ...projectorConfig,
-                                bgBrightness: Number(e.target.value),
-                              })
-                            }
-                            className="w-full accent-primary-600"
-                          />
-                        </label>
-
-                        <label className="block">
-                          <div className="mb-1 flex justify-between text-xs font-medium text-slate-600 dark:text-slate-300">
-                            <span>Contraste</span>
-                            <span>{projectorConfig.bgContrast}%</span>
-                          </div>
-                          <input
-                            type="range"
-                            min={50}
-                            max={160}
-                            step={5}
-                            value={projectorConfig.bgContrast}
-                            onChange={(e) =>
-                              onChangeProjectorConfig({
-                                ...projectorConfig,
-                                bgContrast: Number(e.target.value),
-                              })
-                            }
-                            className="w-full accent-primary-600"
-                          />
-                        </label>
-
-                        <label className="block">
-                          <div className="mb-1 flex justify-between text-xs font-medium text-slate-600 dark:text-slate-300">
-                            <span>Saturación</span>
-                            <span>{projectorConfig.bgSaturate}%</span>
-                          </div>
-                          <input
-                            type="range"
-                            min={0}
-                            max={200}
-                            step={5}
-                            value={projectorConfig.bgSaturate}
-                            onChange={(e) =>
-                              onChangeProjectorConfig({
-                                ...projectorConfig,
-                                bgSaturate: Number(e.target.value),
-                              })
-                            }
-                            className="w-full accent-primary-600"
-                          />
-                        </label>
-
-                        <label className="block sm:col-span-2">
-                          <div className="mb-1 flex justify-between text-xs font-medium text-slate-600 dark:text-slate-300">
-                            <span>Oscurecimiento</span>
-                            <span>{projectorConfig.bgOverlayOpacity}%</span>
-                          </div>
-                          <input
-                            type="range"
-                            min={0}
-                            max={85}
-                            step={5}
-                            value={projectorConfig.bgOverlayOpacity}
-                            onChange={(e) =>
-                              onChangeProjectorConfig({
-                                ...projectorConfig,
-                                bgOverlayOpacity: Number(e.target.value),
-                              })
-                            }
-                            className="w-full accent-primary-600"
-                          />
-                        </label>
-                      </div>
-                    </div>
-                  )}
-                </div>
+                <ProjectorStyleFields
+                  idPrefix="projector"
+                  styleValue={{
+                    fontFamily: projectorConfig.fontFamily,
+                    backgroundColor: projectorConfig.backgroundColor,
+                    textColor: projectorConfig.textColor,
+                    backgroundImage: projectorBackgroundImage,
+                    bgBlur: projectorConfig.bgBlur,
+                    bgBrightness: projectorConfig.bgBrightness,
+                    bgContrast: projectorConfig.bgContrast,
+                    bgSaturate: projectorConfig.bgSaturate,
+                    bgOverlayOpacity: projectorConfig.bgOverlayOpacity,
+                  }}
+                  onChange={(patch) =>
+                    onChangeProjectorConfig({ ...projectorConfig, ...patch })
+                  }
+                  onPickBackgroundImage={onPickBackgroundImage}
+                  onClearBackgroundImage={onClearBackgroundImage}
+                />
 
                 <div
                   style={{
@@ -951,8 +1099,9 @@ export function SettingsPage({
                   Himnos
                 </h2>
                 <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
-                  Configura las carpetas locales de audio y el comportamiento
-                  del proyector al reproducir o finalizar un himno.
+                  Configura las carpetas de audio, el estilo propio de segunda
+                  pantalla, los temas guardados y la automatización del
+                  proyector.
                 </p>
               </div>
 
@@ -1072,7 +1221,7 @@ export function SettingsPage({
                             onClick={() =>
                               handleClearAudioFolder(item.trackType)
                             }
-                            className="inline-flex items-center gap-1.5 rounded-xl border border-rose-200 bg-rose-50 px-3.5 py-2 text-xs font-semibold text-rose-700 transition-colors hover:bg-rose-100 disabled:opacity-50 dark:border-rose-900/60 dark:bg-rose-950/50 dark:text-rose-300"
+                            className="inline-flex items-center gap-1.5 rounded-xl border border-rose-200 bg-rose-50 px-3.5 py-2 text-xs font-semibold text-rose-700 transition-colors hover:bg-rose-100 disabled:opacity-50 dark:border-rose-900/60 dark:bg-rose-950/50 dark:text-rose-300 dark:hover:bg-rose-900/70"
                           >
                             <Trash2 className="h-3.5 w-3.5" />
                             Quitar
@@ -1108,8 +1257,8 @@ export function SettingsPage({
                     }
                     className={`relative inline-flex h-6 w-11 shrink-0 items-center rounded-full transition-colors ${
                       hymnalConfig.autoOpenProjectorOnPlay
-                        ? "bg-primary-600 dark:bg-primary-500"
-                        : "bg-slate-300 dark:bg-slate-700"
+                        ? "bg-primary-600 hover:bg-primary-700 dark:bg-primary-500 dark:hover:bg-primary-400"
+                        : "bg-slate-300 hover:bg-slate-400 dark:bg-slate-700 dark:hover:bg-slate-600"
                     }`}
                   >
                     <span
@@ -1145,8 +1294,8 @@ export function SettingsPage({
                     }
                     className={`relative inline-flex h-6 w-11 shrink-0 items-center rounded-full transition-colors ${
                       hymnalConfig.closeProjectorOnHymnEnd
-                        ? "bg-primary-600 dark:bg-primary-500"
-                        : "bg-slate-300 dark:bg-slate-700"
+                        ? "bg-primary-600 hover:bg-primary-700 dark:bg-primary-500 dark:hover:bg-primary-400"
+                        : "bg-slate-300 hover:bg-slate-400 dark:bg-slate-700 dark:hover:bg-slate-600"
                     }`}
                   >
                     <span
@@ -1157,6 +1306,400 @@ export function SettingsPage({
                       }`}
                     />
                   </button>
+                </div>
+              </div>
+
+              <div className="space-y-5 rounded-2xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
+                <div>
+                  <h3 className="text-sm font-bold text-slate-900 dark:text-slate-100">
+                    Visualización en diapositivas
+                  </h3>
+                  <p className="mt-0.5 text-xs text-slate-500 dark:text-slate-400">
+                    Elige qué elementos informativos se muestran al proyectar las
+                    diapositivas del himnario.
+                  </p>
+                </div>
+
+                <div className="flex items-center justify-between gap-4">
+                  <div>
+                    <p className="text-sm font-semibold text-slate-900 dark:text-slate-100">
+                      Mostrar título en la parte inferior de las diapositivas
+                    </p>
+                    <p className="text-xs text-slate-500 dark:text-slate-400">
+                      Incluye el título del himno en el pie de cada estrofa o
+                      coro proyectado
+                    </p>
+                  </div>
+                  <button
+                    type="button"
+                    role="switch"
+                    aria-checked={hymnalConfig.showFooterTitle}
+                    onClick={() =>
+                      onChangeHymnalConfig({
+                        ...hymnalConfig,
+                        showFooterTitle: !hymnalConfig.showFooterTitle,
+                      })
+                    }
+                    className={`relative inline-flex h-6 w-11 shrink-0 items-center rounded-full transition-colors ${
+                      hymnalConfig.showFooterTitle
+                        ? "bg-primary-600 hover:bg-primary-700 dark:bg-primary-500 dark:hover:bg-primary-400"
+                        : "bg-slate-300 hover:bg-slate-400 dark:bg-slate-700 dark:hover:bg-slate-600"
+                    }`}
+                  >
+                    <span
+                      className={`inline-block h-4 w-4 transform rounded-full bg-white transition-transform ${
+                        hymnalConfig.showFooterTitle
+                          ? "translate-x-6"
+                          : "translate-x-1"
+                      }`}
+                    />
+                  </button>
+                </div>
+
+                <div className="flex items-center justify-between gap-4 border-t border-slate-200 pt-5 dark:border-slate-800">
+                  <div>
+                    <p className="text-sm font-semibold text-slate-900 dark:text-slate-100">
+                      Mostrar número de himno
+                    </p>
+                    <p className="text-xs text-slate-500 dark:text-slate-400">
+                      Muestra la insignia # en la portada y el número del himno
+                      en el pie de cada diapositiva
+                    </p>
+                  </div>
+                  <button
+                    type="button"
+                    role="switch"
+                    aria-checked={hymnalConfig.showHymnNumber}
+                    onClick={() =>
+                      onChangeHymnalConfig({
+                        ...hymnalConfig,
+                        showHymnNumber: !hymnalConfig.showHymnNumber,
+                      })
+                    }
+                    className={`relative inline-flex h-6 w-11 shrink-0 items-center rounded-full transition-colors ${
+                      hymnalConfig.showHymnNumber
+                        ? "bg-primary-600 hover:bg-primary-700 dark:bg-primary-500 dark:hover:bg-primary-400"
+                        : "bg-slate-300 hover:bg-slate-400 dark:bg-slate-700 dark:hover:bg-slate-600"
+                    }`}
+                  >
+                    <span
+                      className={`inline-block h-4 w-4 transform rounded-full bg-white transition-transform ${
+                        hymnalConfig.showHymnNumber
+                          ? "translate-x-6"
+                          : "translate-x-1"
+                      }`}
+                    />
+                  </button>
+                </div>
+
+                <div className="flex items-center justify-between gap-4 border-t border-slate-200 pt-5 dark:border-slate-800">
+                  <div>
+                    <p className="text-sm font-semibold text-slate-900 dark:text-slate-100">
+                      Mostrar estrofa actual
+                    </p>
+                    <p className="text-xs text-slate-500 dark:text-slate-400">
+                      Muestra la etiqueta de la estrofa o coro actual en la
+                      tarjeta y en el pie de cada diapositiva
+                    </p>
+                  </div>
+                  <button
+                    type="button"
+                    role="switch"
+                    aria-checked={hymnalConfig.showCurrentStanza}
+                    onClick={() =>
+                      onChangeHymnalConfig({
+                        ...hymnalConfig,
+                        showCurrentStanza: !hymnalConfig.showCurrentStanza,
+                      })
+                    }
+                    className={`relative inline-flex h-6 w-11 shrink-0 items-center rounded-full transition-colors ${
+                      hymnalConfig.showCurrentStanza
+                        ? "bg-primary-600 hover:bg-primary-700 dark:bg-primary-500 dark:hover:bg-primary-400"
+                        : "bg-slate-300 hover:bg-slate-400 dark:bg-slate-700 dark:hover:bg-slate-600"
+                    }`}
+                  >
+                    <span
+                      className={`inline-block h-4 w-4 transform rounded-full bg-white transition-transform ${
+                        hymnalConfig.showCurrentStanza
+                          ? "translate-x-6"
+                          : "translate-x-1"
+                      }`}
+                    />
+                  </button>
+                </div>
+              </div>
+
+              <div className="space-y-5 rounded-2xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
+                <div>
+                  <h3 className="text-sm font-bold text-slate-900 dark:text-slate-100">
+                    Segunda pantalla del Himnario y Temas
+                  </h3>
+                  <p className="mt-0.5 text-xs text-slate-500 dark:text-slate-400">
+                    Personaliza la apariencia exclusiva para la proyección de
+                    himnos y guarda temas para reutilizarlos al instante.
+                  </p>
+                </div>
+
+                <div className="space-y-3 rounded-xl border border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+                      Temas guardados
+                    </span>
+                    <span className="text-xs font-medium text-slate-500 dark:text-slate-400">
+                      {hymnalConfig.savedThemes.length}{" "}
+                      {hymnalConfig.savedThemes.length === 1 ? "tema" : "temas"}
+                    </span>
+                  </div>
+
+                  {hymnalConfig.savedThemes.length === 0 ? (
+                    <p className="rounded-xl border border-dashed border-slate-300 bg-white px-3.5 py-3 text-xs text-slate-500 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-400">
+                      Aún no tienes temas guardados. Ajusta los colores, letra o
+                      fondo abajo y guárdalo con un nombre.
+                    </p>
+                  ) : (
+                    <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
+                      {hymnalConfig.savedThemes.map((theme) => {
+                        const isActiveTheme =
+                          hymnalConfig.activeThemeId === theme.id;
+                        return (
+                          <div
+                            key={theme.id}
+                            className={`flex items-center gap-2 rounded-xl border px-3 py-2 transition-colors ${
+                              isActiveTheme
+                                ? "border-primary-500 bg-primary-50 text-primary-800 dark:border-primary-400 dark:bg-primary-950/60 dark:text-primary-200"
+                                : "border-slate-200 bg-white text-slate-700 hover:bg-slate-100 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800/80"
+                            }`}
+                          >
+                            <button
+                              type="button"
+                              onClick={() => handleApplyHymnalTheme(theme)}
+                              className="flex min-w-0 flex-1 items-center gap-2.5 text-left"
+                            >
+                              <span
+                                className="relative flex h-8 w-10 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-slate-300/80 text-xs font-bold dark:border-slate-700"
+                                style={{
+                                  backgroundColor: theme.style.backgroundColor,
+                                  color: theme.style.textColor,
+                                  fontFamily: theme.style.fontFamily,
+                                }}
+                              >
+                                {theme.style.backgroundImage && (
+                                  <img
+                                    src={theme.style.backgroundImage}
+                                    alt=""
+                                    className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-75"
+                                  />
+                                )}
+                                <span className="relative z-10">Aa</span>
+                              </span>
+                              <span className="min-w-0 flex-1">
+                                <span className="block truncate text-xs font-semibold">
+                                  {theme.name}
+                                </span>
+                                <span className="block text-[10px] opacity-75">
+                                  {isActiveTheme
+                                    ? "Tema activo"
+                                    : "Clic para aplicar"}
+                                </span>
+                              </span>
+                            </button>
+
+                            <button
+                              type="button"
+                              onClick={() => handleDeleteHymnalTheme(theme.id)}
+                              aria-label="Eliminar tema"
+                              title="Eliminar tema"
+                              className="rounded-lg p-1.5 text-slate-400 transition-colors hover:bg-rose-100 hover:text-rose-600 dark:hover:bg-rose-950 dark:hover:text-rose-400"
+                            >
+                              <Trash2 className="h-3.5 w-3.5" />
+                            </button>
+                          </div>
+                        );
+                      })}
+                    </div>
+                  )}
+
+                  <div className="border-t border-slate-200 pt-3 dark:border-slate-800">
+                    <label
+                      htmlFor="hymnal-theme-name-input"
+                      className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400"
+                    >
+                      Guardar configuración actual como tema
+                    </label>
+                    <div className="flex flex-wrap gap-2">
+                      <input
+                        id="hymnal-theme-name-input"
+                        type="text"
+                        value={themeNameDraft}
+                        onChange={(e) => setThemeNameDraft(e.target.value)}
+                        onKeyDown={(e) => {
+                          if (e.key === "Enter") {
+                            e.preventDefault();
+                            handleSaveHymnalTheme();
+                          }
+                        }}
+                        placeholder=""
+                        className="min-w-0 flex-1 rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 shadow-xs transition-colors focus:border-primary-500 focus:outline-none focus:ring-2 focus:ring-primary-500/30 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:focus:border-primary-400"
+                      />
+                      <button
+                        type="button"
+                        disabled={!themeNameDraft.trim()}
+                        onClick={handleSaveHymnalTheme}
+                        className="inline-flex shrink-0 items-center gap-1.5 rounded-xl bg-primary-600 px-4 py-2 text-xs font-semibold text-white shadow-xs transition-colors hover:bg-primary-700 disabled:opacity-40 dark:bg-primary-500 dark:hover:bg-primary-400"
+                      >
+                        <Save className="h-3.5 w-3.5" />
+                        Guardar tema
+                      </button>
+                    </div>
+                  </div>
+                </div>
+
+                <ProjectorStyleFields
+                  idPrefix="hymnal-projector"
+                  styleValue={hymnalConfig.projectorStyle}
+                  onChange={handleUpdateHymnalStyle}
+                  onPickBackgroundImage={handlePickHymnalBackgroundImage}
+                  onClearBackgroundImage={() => {
+                    setHymnalImageError(null);
+                    handleUpdateHymnalStyle({ backgroundImage: null });
+                  }}
+                  imageError={hymnalImageError}
+                />
+
+                <div className="space-y-2">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+                      Vista previa en vivo
+                    </span>
+                    <div className="inline-flex rounded-xl border border-slate-200 bg-slate-100 p-0.5 dark:border-slate-800 dark:bg-slate-950">
+                      <button
+                        type="button"
+                        onClick={() => setHymnalPreviewMode("stanza")}
+                        className={`rounded-lg px-2.5 py-1 text-[11px] font-semibold transition-colors ${
+                          hymnalPreviewMode === "stanza"
+                            ? "bg-primary-600 text-white shadow-xs hover:bg-primary-700 dark:bg-primary-500 dark:hover:bg-primary-400"
+                            : "text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-slate-100"
+                        }`}
+                      >
+                        Estrofa
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => setHymnalPreviewMode("cover")}
+                        className={`rounded-lg px-2.5 py-1 text-[11px] font-semibold transition-colors ${
+                          hymnalPreviewMode === "cover"
+                            ? "bg-primary-600 text-white shadow-xs hover:bg-primary-700 dark:bg-primary-500 dark:hover:bg-primary-400"
+                            : "text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-slate-100"
+                        }`}
+                      >
+                        Portada
+                      </button>
+                    </div>
+                  </div>
+
+                  <div
+                    style={{
+                      backgroundColor:
+                        hymnalConfig.projectorStyle.backgroundColor,
+                      color: hymnalConfig.projectorStyle.textColor,
+                      fontFamily: hymnalConfig.projectorStyle.fontFamily,
+                    }}
+                    className="relative flex min-h-48 flex-col justify-between overflow-hidden rounded-2xl border border-slate-300 px-8 py-7 text-center dark:border-slate-700"
+                  >
+                    {hymnalConfig.projectorStyle.backgroundImage && (
+                      <>
+                        <img
+                          src={hymnalConfig.projectorStyle.backgroundImage}
+                          alt=""
+                          style={{
+                            filter: `blur(${hymnalConfig.projectorStyle.bgBlur}px) brightness(${hymnalConfig.projectorStyle.bgBrightness}%) contrast(${hymnalConfig.projectorStyle.bgContrast}%) saturate(${hymnalConfig.projectorStyle.bgSaturate}%)`,
+                          }}
+                          className="pointer-events-none absolute inset-0 h-full w-full scale-105 object-cover"
+                        />
+                        <div
+                          style={{
+                            backgroundColor: `rgba(0, 0, 0, ${hymnalConfig.projectorStyle.bgOverlayOpacity / 100})`,
+                          }}
+                          className="pointer-events-none absolute inset-0"
+                        />
+                      </>
+                    )}
+
+                    {hymnalPreviewMode === "cover" ? (
+                      <div
+                        style={{
+                          textShadow: hymnalConfig.projectorStyle
+                            .backgroundImage
+                            ? "0 2px 12px rgba(0, 0, 0, 0.55)"
+                            : "none",
+                        }}
+                        className="relative z-10 my-auto flex flex-col items-center gap-2"
+                      >
+                        {hymnalConfig.showHymnNumber && (
+                          <span
+                            style={{
+                              backgroundColor:
+                                "color-mix(in srgb, currentColor 12%, transparent)",
+                              borderColor:
+                                "color-mix(in srgb, currentColor 28%, transparent)",
+                            }}
+                            className="inline-flex items-center rounded-full border px-3 py-0.5 text-xs font-bold tracking-wider tabular-nums"
+                          >
+                            #001
+                          </span>
+                        )}
+                        <p className="text-xl font-bold tracking-tight">
+                          Cantad alegres al Señor
+                        </p>
+                        <p className="text-xs font-semibold opacity-80">
+                          Salmos 100:1-2
+                        </p>
+                      </div>
+                    ) : (
+                      <>
+                        <div
+                          style={{
+                            textShadow: hymnalConfig.projectorStyle
+                              .backgroundImage
+                              ? "0 2px 12px rgba(0, 0, 0, 0.55)"
+                              : "none",
+                          }}
+                          className="relative z-10 my-auto space-y-1 text-base font-semibold leading-snug"
+                        >
+                          <p>Cantad alegres al Señor,</p>
+                          <p>mortales todos por doquier;</p>
+                          <p>servidle siempre con fervor,</p>
+                          <p>obedecedle con placer.</p>
+                        </div>
+
+                        {(hymnalConfig.showHymnNumber ||
+                          hymnalConfig.showFooterTitle ||
+                          hymnalConfig.showCurrentStanza) && (
+                          <p
+                            style={{
+                              textShadow: hymnalConfig.projectorStyle
+                                .backgroundImage
+                                ? "0 2px 10px rgba(0, 0, 0, 0.55)"
+                                : "none",
+                            }}
+                            className="relative z-10 mt-4 text-xs font-bold tracking-wide opacity-85"
+                          >
+                            {[
+                              hymnalConfig.showHymnNumber ? "#001" : null,
+                              hymnalConfig.showFooterTitle
+                                ? "Cantad alegres al Señor"
+                                : null,
+                              hymnalConfig.showCurrentStanza
+                                ? "Estrofa 1"
+                                : null,
+                            ]
+                              .filter(Boolean)
+                              .join(" · ")}
+                          </p>
+                        )}
+                      </>
+                    )}
+                  </div>
                 </div>
               </div>
 
@@ -1174,6 +1717,51 @@ export function SettingsPage({
                   <span className="shrink-0 rounded-lg border border-slate-300 bg-slate-50 px-3 py-1.5 text-xs font-bold text-slate-800 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200">
                     Esc
                   </span>
+                </div>
+              </div>
+
+              <div className="space-y-4 rounded-2xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
+                <div>
+                  <h3 className="text-sm font-bold text-slate-900 dark:text-slate-100">
+                    Respaldo de configuración de himnos (JSON)
+                  </h3>
+                  <p className="mt-0.5 text-xs text-slate-500 dark:text-slate-400">
+                    Exporta o importa el estilo de segunda pantalla del
+                    himnario, temas guardados, favoritos y listas de
+                    reproducción.
+                  </p>
+                </div>
+
+                {hymnalBackupMessage && (
+                  <div
+                    className={`rounded-xl border px-4 py-2.5 text-xs font-medium ${
+                      hymnalBackupMessage.type === "success"
+                        ? "border-emerald-200 bg-emerald-50 text-emerald-800 dark:border-emerald-900/60 dark:bg-emerald-950/50 dark:text-emerald-300"
+                        : "border-rose-200 bg-rose-50 text-rose-700 dark:border-rose-900/60 dark:bg-rose-950/50 dark:text-rose-300"
+                    }`}
+                  >
+                    {hymnalBackupMessage.text}
+                  </div>
+                )}
+
+                <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+                  <button
+                    type="button"
+                    onClick={handleExportHymnalClick}
+                    className="inline-flex items-center justify-center gap-2 rounded-xl bg-primary-600 px-4 py-2.5 text-xs font-semibold text-white shadow-xs transition-colors hover:bg-primary-700 dark:bg-primary-500 dark:hover:bg-primary-400"
+                  >
+                    <FileDown className="h-4 w-4" />
+                    Exportar configuración de himnos (.json)
+                  </button>
+
+                  <button
+                    type="button"
+                    onClick={handleImportHymnalClick}
+                    className="inline-flex items-center justify-center gap-2 rounded-xl border border-slate-300 bg-slate-50 px-4 py-2.5 text-xs font-semibold text-slate-700 transition-colors hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200 dark:hover:bg-slate-800"
+                  >
+                    <FileUp className="h-4 w-4" />
+                    Importar configuración de himnos (.json)
+                  </button>
                 </div>
               </div>
             </>
@@ -1213,8 +1801,8 @@ export function SettingsPage({
                     }
                     className={`relative inline-flex h-6 w-11 items-center rounded-full transition-colors ${
                       shortcutsConfig.navEnabled
-                        ? "bg-primary-600 dark:bg-primary-500"
-                        : "bg-slate-300 dark:bg-slate-700"
+                        ? "bg-primary-600 hover:bg-primary-700 dark:bg-primary-500 dark:hover:bg-primary-400"
+                        : "bg-slate-300 hover:bg-slate-400 dark:bg-slate-700 dark:hover:bg-slate-600"
                     }`}
                   >
                     <span
@@ -1239,7 +1827,7 @@ export function SettingsPage({
                             nextVerseShortcut: "Ctrl+ArrowRight",
                           })
                         }
-                        className="flex-1 rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-xs font-semibold text-slate-700 transition-colors hover:border-primary-400 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-200"
+                        className="flex-1 rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-xs font-semibold text-slate-700 transition-colors hover:border-primary-400 hover:bg-primary-50/40 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-200 dark:hover:border-primary-400 dark:hover:bg-slate-900"
                       >
                         Ctrl + Flechas
                       </button>
@@ -1252,7 +1840,7 @@ export function SettingsPage({
                             nextVerseShortcut: "ArrowRight",
                           })
                         }
-                        className="flex-1 rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-xs font-semibold text-slate-700 transition-colors hover:border-primary-400 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-200"
+                        className="flex-1 rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-xs font-semibold text-slate-700 transition-colors hover:border-primary-400 hover:bg-primary-50/40 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-200 dark:hover:border-primary-400 dark:hover:bg-slate-900"
                       >
                         Solo flechas
                       </button>
@@ -1267,8 +1855,8 @@ export function SettingsPage({
                         onClick={() => setCapturingField("prevVerseShortcut")}
                         className={`rounded-lg border px-3 py-1.5 text-xs font-bold transition-colors ${
                           capturingField === "prevVerseShortcut"
-                            ? "border-primary-500 bg-primary-50 text-primary-700 dark:bg-primary-950 dark:text-primary-300"
-                            : "border-slate-300 bg-white text-slate-800 hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
+                            ? "border-primary-500 bg-primary-50 text-primary-700 dark:border-primary-400 dark:bg-primary-950 dark:text-primary-300"
+                            : "border-slate-300 bg-white text-slate-800 hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
                         }`}
                       >
                         {capturingField === "prevVerseShortcut"
@@ -1288,8 +1876,8 @@ export function SettingsPage({
                         onClick={() => setCapturingField("nextVerseShortcut")}
                         className={`rounded-lg border px-3 py-1.5 text-xs font-bold transition-colors ${
                           capturingField === "nextVerseShortcut"
-                            ? "border-primary-500 bg-primary-50 text-primary-700 dark:bg-primary-950 dark:text-primary-300"
-                            : "border-slate-300 bg-white text-slate-800 hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
+                            ? "border-primary-500 bg-primary-50 text-primary-700 dark:border-primary-400 dark:bg-primary-950 dark:text-primary-300"
+                            : "border-slate-300 bg-white text-slate-800 hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
                         }`}
                       >
                         {capturingField === "nextVerseShortcut"
@@ -1323,8 +1911,8 @@ export function SettingsPage({
                     }
                     className={`relative inline-flex h-6 w-11 shrink-0 items-center rounded-full transition-colors ${
                       shortcutsConfig.presenterEnabled
-                        ? "bg-primary-600 dark:bg-primary-500"
-                        : "bg-slate-300 dark:bg-slate-700"
+                        ? "bg-primary-600 hover:bg-primary-700 dark:bg-primary-500 dark:hover:bg-primary-400"
+                        : "bg-slate-300 hover:bg-slate-400 dark:bg-slate-700 dark:hover:bg-slate-600"
                     }`}
                   >
                     <span
@@ -1346,8 +1934,8 @@ export function SettingsPage({
                     onClick={() => setCapturingField("showVerseShortcut")}
                     className={`rounded-lg border px-3 py-1.5 text-xs font-bold transition-colors ${
                       capturingField === "showVerseShortcut"
-                        ? "border-primary-500 bg-primary-50 text-primary-700 dark:bg-primary-950 dark:text-primary-300"
-                        : "border-slate-300 bg-white text-slate-800 hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
+                        ? "border-primary-500 bg-primary-50 text-primary-700 dark:border-primary-400 dark:bg-primary-950 dark:text-primary-300"
+                        : "border-slate-300 bg-white text-slate-800 hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
                     }`}
                   >
                     {capturingField === "showVerseShortcut"
@@ -1413,7 +2001,7 @@ export function SettingsPage({
                       onChange={(e) =>
                         onChangeDefaultBibleVersionId(e.target.value)
                       }
-                      className="w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm font-medium text-slate-900 shadow-xs focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary-500/30 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100 dark:focus:bg-slate-900"
+                      className="w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm font-medium text-slate-900 shadow-xs transition-colors focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary-500/30 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100 dark:focus:border-primary-400 dark:focus:bg-slate-900"
                     >
                       {installedVersions.map((version) => (
                         <option key={version.id} value={version.id}>

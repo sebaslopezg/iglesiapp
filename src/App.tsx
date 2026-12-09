@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { listen } from "@tauri-apps/api/event";
 import { open, save } from "@tauri-apps/plugin-dialog";
 import { BookOpen, Eye, EyeOff, MonitorUp, Music, Settings } from "lucide-react";
@@ -19,11 +19,22 @@ import {
 } from "./constants/themes";
 import {
   DEFAULT_HYMNAL_CONFIG,
+  ExportedHymnalConfigPayload,
   HymnalConfig,
+  loadHymnalFavorites,
+  loadHymnalPlaylists,
+  loadStoredHymnalConfig,
+  normalizeHymnalConfig,
+  normalizeHymnalFavorites,
+  normalizeHymnalPlaylists,
+  saveHymnalFavorites,
+  saveHymnalPlaylists,
+  saveStoredHymnalConfig,
 } from "./services/hymnalService";
 import {
   clearProjectorBackgroundImage,
   closeProjectorWindow,
+  hymnalStyleToProjectorStyle,
   loadProjectorBackgroundImage,
   openProjectorWindow,
   ProjectedHymnSlide,
@@ -39,6 +50,7 @@ import {
 } from "./services/projectorService";
 import {
   DEFAULT_SHORTCUTS_CONFIG,
+  ForwardedKeyEvent,
   matchesShortcut,
   ShortcutsConfig,
 } from "./utils/shortcuts";
@@ -62,7 +74,6 @@ interface ExportedConfigPayload {
 }
 
 const PROJECTOR_CONFIG_KEY = "projector_config";
-const HYMNAL_CONFIG_KEY = "hymnal_config";
 const SHORTCUTS_CONFIG_KEY = "shortcuts_config";
 const DEFAULT_BIBLE_VERSION_KEY = "default_bible_version";
 
@@ -100,11 +111,17 @@ export function App() {
       try {
         const saved = localStorage.getItem(PROJECTOR_CONFIG_KEY);
         if (saved) {
-          return {
-            ...DEFAULT_PROJECTOR_CONFIG,
-            ...JSON.parse(saved),
-            enabled: false,
-          };
+          const parsed = JSON.parse(saved) as Partial<ProjectorConfig>;
+          if (parsed && typeof parsed === "object") {
+            return {
+              ...DEFAULT_PROJECTOR_CONFIG,
+              ...parsed,
+              enabled:
+                typeof parsed.enabled === "boolean"
+                  ? parsed.enabled
+                  : DEFAULT_PROJECTOR_CONFIG.enabled,
+            };
+          }
         }
       } catch {
         // Fallback to defaults
@@ -130,17 +147,11 @@ export function App() {
     }
   );
 
-  const [hymnalConfig, setHymnalConfig] = useState<HymnalConfig>(() => {
-    try {
-      const saved = localStorage.getItem(HYMNAL_CONFIG_KEY);
-      if (saved) {
-        return { ...DEFAULT_HYMNAL_CONFIG, ...JSON.parse(saved) };
-      }
-    } catch {
-      // Fallback to defaults
-    }
-    return DEFAULT_HYMNAL_CONFIG;
-  });
+  const [hymnalConfig, setHymnalConfig] = useState<HymnalConfig>(
+    DEFAULT_HYMNAL_CONFIG
+  );
+  const [hymnalConfigLoaded, setHymnalConfigLoaded] = useState(false);
+  const skipNextHymnalPersistRef = useRef(false);
 
   const [selectedVerse, setSelectedVerse] = useState<ProjectedVerse | null>(
     null
@@ -158,6 +169,7 @@ export function App() {
   const [isUpdateModalOpen, setIsUpdateModalOpen] = useState(false);
   const [versionsRefreshKey, setVersionsRefreshKey] = useState(0);
   const [hymnalAudioRefreshKey, setHymnalAudioRefreshKey] = useState(0);
+  const [hymnalDataRefreshKey, setHymnalDataRefreshKey] = useState(0);
   const [settingsSection, setSettingsSection] =
     useState<SettingsSection>("appearance");
 
@@ -185,13 +197,38 @@ export function App() {
   }, []);
 
   useEffect(() => {
+    let active = true;
+    loadStoredHymnalConfig()
+      .then((loaded) => {
+        if (!active) return;
+        skipNextHymnalPersistRef.current = true;
+        setHymnalConfig(loaded);
+        setHymnalConfigLoaded(true);
+      })
+      .catch(() => {
+        if (!active) return;
+        skipNextHymnalPersistRef.current = true;
+        setHymnalConfigLoaded(true);
+      });
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  useEffect(() => {
+    let disposed = false;
     let unlisten: (() => void) | undefined;
     listen<boolean>("projector:visibility-changed", (event) => {
       setIsProjectorHidden(!event.payload);
     }).then((fn) => {
-      unlisten = fn;
+      if (disposed) {
+        fn();
+      } else {
+        unlisten = fn;
+      }
     });
     return () => {
+      disposed = true;
       unlisten?.();
     };
   }, []);
@@ -239,12 +276,34 @@ export function App() {
   }, [shortcutsConfig]);
 
   useEffect(() => {
-    try {
-      localStorage.setItem(HYMNAL_CONFIG_KEY, JSON.stringify(hymnalConfig));
-    } catch {
-      // Ignore storage errors
+    if (!hymnalConfigLoaded) return;
+    if (skipNextHymnalPersistRef.current) {
+      skipNextHymnalPersistRef.current = false;
+      return;
     }
-  }, [hymnalConfig]);
+    saveStoredHymnalConfig(hymnalConfig).catch(() => {});
+  }, [hymnalConfig, hymnalConfigLoaded]);
+
+  useEffect(() => {
+    setProjectedContent((prev) => {
+      if (!prev || prev.kind !== "hymn") return prev;
+      return {
+        kind: "hymn",
+        slide: {
+          ...prev.slide,
+          style: hymnalStyleToProjectorStyle(hymnalConfig.projectorStyle),
+          show_footer_title: hymnalConfig.showFooterTitle,
+          show_hymn_number: hymnalConfig.showHymnNumber,
+          show_current_stanza: hymnalConfig.showCurrentStanza,
+        },
+      };
+    });
+  }, [
+    hymnalConfig.projectorStyle,
+    hymnalConfig.showFooterTitle,
+    hymnalConfig.showHymnNumber,
+    hymnalConfig.showCurrentStanza,
+  ]);
 
   useEffect(() => {
     const payload: ProjectorState = {
@@ -401,10 +460,7 @@ export function App() {
       });
     }
     if (parsed.hymnalConfig && typeof parsed.hymnalConfig === "object") {
-      setHymnalConfig({
-        ...DEFAULT_HYMNAL_CONFIG,
-        ...parsed.hymnalConfig,
-      });
+      setHymnalConfig(normalizeHymnalConfig(parsed.hymnalConfig));
     }
     if (parsed.projectorBackgroundImage) {
       await saveProjectorBackgroundDataUrl(parsed.projectorBackgroundImage);
@@ -415,6 +471,76 @@ export function App() {
     }
 
     return "Configuración importada y aplicada correctamente.";
+  }
+
+  async function handleExportHymnalConfig(): Promise<string | null> {
+    const targetPath = await save({
+      defaultPath: "iglesiapp-himnos-config.json",
+      filters: [{ name: "JSON", extensions: ["json"] }],
+    });
+    if (!targetPath) return null;
+
+    const payload: ExportedHymnalConfigPayload = {
+      schemaVersion: 1,
+      exportedAt: new Date().toISOString(),
+      hymnalConfig,
+      favorites: loadHymnalFavorites(),
+      playlists: loadHymnalPlaylists(),
+    };
+
+    await writeTextFile(targetPath, JSON.stringify(payload, null, 2));
+    return "Configuración de himnos exportada correctamente.";
+  }
+
+  async function handleImportHymnalConfig(): Promise<string | null> {
+    const selected = await open({
+      multiple: false,
+      filters: [{ name: "JSON", extensions: ["json"] }],
+    });
+    if (typeof selected !== "string") return null;
+
+    const raw = await readTextFile(selected);
+    let parsed: unknown;
+    try {
+      parsed = JSON.parse(raw);
+    } catch {
+      throw new Error("El archivo seleccionado no es un JSON válido.");
+    }
+
+    if (!parsed || typeof parsed !== "object") {
+      throw new Error(
+        "El archivo no tiene un formato válido de configuración de himnos."
+      );
+    }
+
+    const candidate = parsed as Partial<ExportedHymnalConfigPayload>;
+    const hasHymnalConfig =
+      candidate.hymnalConfig !== undefined &&
+      candidate.hymnalConfig !== null &&
+      typeof candidate.hymnalConfig === "object";
+    const hasFavorites = Array.isArray(candidate.favorites);
+    const hasPlaylists = Array.isArray(candidate.playlists);
+
+    if (!hasHymnalConfig && !hasFavorites && !hasPlaylists) {
+      throw new Error(
+        "El archivo JSON no contiene configuración, favoritos ni listas de himnos."
+      );
+    }
+
+    if (hasHymnalConfig) {
+      setHymnalConfig(normalizeHymnalConfig(candidate.hymnalConfig));
+    }
+    if (hasFavorites) {
+      saveHymnalFavorites(normalizeHymnalFavorites(candidate.favorites));
+    }
+    if (hasPlaylists) {
+      saveHymnalPlaylists(normalizeHymnalPlaylists(candidate.playlists));
+    }
+    if (hasFavorites || hasPlaylists) {
+      setHymnalDataRefreshKey((prev) => prev + 1);
+    }
+
+    return "Configuración de himnos importada y aplicada correctamente.";
   }
 
   const handleShowSelectedVerse = useCallback(() => {
@@ -508,16 +634,34 @@ export function App() {
   }, [handleCloseProjector]);
 
   useEffect(() => {
+    let disposed = false;
     let unlisten: (() => void) | undefined;
-    listen("hymnal:escape-stop", () => {
-      handleStopHymnAndCloseProjector();
+    listen<ForwardedKeyEvent>("projector:keydown", (event) => {
+      const payload = event.payload;
+      window.dispatchEvent(
+        new KeyboardEvent("keydown", {
+          key: payload.key,
+          code: payload.code,
+          ctrlKey: payload.ctrlKey,
+          altKey: payload.altKey,
+          shiftKey: payload.shiftKey,
+          metaKey: payload.metaKey,
+          bubbles: true,
+          cancelable: true,
+        })
+      );
     }).then((fn) => {
-      unlisten = fn;
+      if (disposed) {
+        fn();
+      } else {
+        unlisten = fn;
+      }
     });
     return () => {
+      disposed = true;
       unlisten?.();
     };
-  }, [handleStopHymnAndCloseProjector]);
+  }, []);
 
   const handleToggleProjectorBlanked = useCallback(() => {
     setIsProjectorBlanked((prev) => !prev);
@@ -594,7 +738,7 @@ export function App() {
             onClick={() => handleSelectMainTab("bible")}
             className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold transition-colors ${
               activeView === "bible"
-                ? "bg-primary-600 text-white shadow-xs dark:bg-primary-500"
+                ? "bg-primary-600 text-white shadow-xs hover:bg-primary-700 dark:bg-primary-500 dark:hover:bg-primary-400"
                 : "text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-slate-100"
             }`}
           >
@@ -606,7 +750,7 @@ export function App() {
             onClick={() => handleSelectMainTab("hymnal")}
             className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold transition-colors ${
               activeView === "hymnal"
-                ? "bg-primary-600 text-white shadow-xs dark:bg-primary-500"
+                ? "bg-primary-600 text-white shadow-xs hover:bg-primary-700 dark:bg-primary-500 dark:hover:bg-primary-400"
                 : "text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-slate-100"
             }`}
           >
@@ -640,8 +784,8 @@ export function App() {
               }
               className={`inline-flex items-center gap-1.5 rounded-xl border px-3 py-1.5 text-xs font-semibold transition-colors ${
                 isProjectorHidden || isProjectorBlanked
-                  ? "border-amber-300 bg-amber-50 text-amber-800 hover:bg-amber-100 dark:border-amber-800 dark:bg-amber-950/60 dark:text-amber-300"
-                  : "border-emerald-300 bg-emerald-50 text-emerald-800 hover:bg-emerald-100 dark:border-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300"
+                  ? "border-amber-300 bg-amber-50 text-amber-800 hover:bg-amber-100 dark:border-amber-800 dark:bg-amber-950/60 dark:text-amber-300 dark:hover:bg-amber-900/70"
+                  : "border-emerald-300 bg-emerald-50 text-emerald-800 hover:bg-emerald-100 dark:border-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300 dark:hover:bg-emerald-900/70"
               }`}
             >
               {isProjectorHidden ? (
@@ -669,7 +813,7 @@ export function App() {
             aria-label="Configuración"
             className={`inline-flex items-center justify-center rounded-xl border p-2 transition-colors ${
               activeView === "settings"
-                ? "border-primary-600 bg-primary-600 text-white dark:border-primary-500 dark:bg-primary-500"
+                ? "border-primary-600 bg-primary-600 text-white hover:bg-primary-700 dark:border-primary-500 dark:bg-primary-500 dark:hover:border-primary-400 dark:hover:bg-primary-400"
                 : "border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200 dark:hover:bg-slate-800"
             }`}
           >
@@ -705,6 +849,7 @@ export function App() {
               hymnalConfig={hymnalConfig}
               stopSignal={hymnalStopSignal}
               audioFoldersRefreshKey={hymnalAudioRefreshKey}
+              dataRefreshKey={hymnalDataRefreshKey}
               onOpenHymnalSettings={handleOpenHymnalSettings}
               onProjectHymnSlide={handleProjectHymnSlide}
               onToggleProjectorEnabled={handleToggleProjectorEnabled}
@@ -742,6 +887,8 @@ export function App() {
             onOpenUpdates={() => setIsUpdateModalOpen(true)}
             onExportConfig={handleExportConfig}
             onImportConfig={handleImportConfig}
+            onExportHymnalConfig={handleExportHymnalConfig}
+            onImportHymnalConfig={handleImportHymnalConfig}
           />
         )}
       </div>

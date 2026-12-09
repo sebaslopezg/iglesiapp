@@ -248,7 +248,10 @@ pub fn run() {
             projector::clear_projector_background_image,
             hymnal::get_hymnal_audio_folders,
             hymnal::set_hymnal_audio_folder,
-            hymnal::clear_hymnal_audio_folder
+            hymnal::clear_hymnal_audio_folder,
+            hymnal::load_hymnal_settings,
+            hymnal::save_hymnal_settings,
+            hymnal::read_image_as_data_url
         ])
         .run(tauri::generate_context!())
         .expect("error while running tauri application");

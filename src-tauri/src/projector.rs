@@ -83,6 +83,14 @@ pub struct ProjectedHymnSlide {
     pub label: String,
     pub lines: Vec<String>,
     pub text: String,
+    #[serde(default)]
+    pub style: Option<ProjectorStyle>,
+    #[serde(default)]
+    pub show_footer_title: Option<bool>,
+    #[serde(default)]
+    pub show_hymn_number: Option<bool>,
+    #[serde(default)]
+    pub show_current_stanza: Option<bool>,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize, Default)]

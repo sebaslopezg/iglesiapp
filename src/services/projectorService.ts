@@ -1,5 +1,5 @@
 import { invoke } from "@tauri-apps/api/core";
-import type { LyricSlideKind } from "./hymnalService";
+import type { HymnalProjectorStyle, LyricSlideKind } from "./hymnalService";
 
 export type { LyricSlideKind };
 
@@ -26,6 +26,22 @@ export interface ProjectorStyle {
   bg_overlay_opacity: number;
 }
 
+export function hymnalStyleToProjectorStyle(
+  style: HymnalProjectorStyle
+): ProjectorStyle {
+  return {
+    background_color: style.backgroundColor,
+    text_color: style.textColor,
+    font_family: style.fontFamily,
+    background_image: style.backgroundImage,
+    bg_blur: style.bgBlur,
+    bg_brightness: style.bgBrightness,
+    bg_contrast: style.bgContrast,
+    bg_saturate: style.bgSaturate,
+    bg_overlay_opacity: style.bgOverlayOpacity,
+  };
+}
+
 export interface ProjectedVerse {
   reference: string;
   version_id: string;
@@ -43,6 +59,10 @@ export interface ProjectedHymnSlide {
   label: string;
   lines: string[];
   text: string;
+  style?: ProjectorStyle | null;
+  show_footer_title?: boolean | null;
+  show_hymn_number?: boolean | null;
+  show_current_stanza?: boolean | null;
 }
 
 export interface ProjectorState {

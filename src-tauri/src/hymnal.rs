@@ -1,3 +1,4 @@
+use base64::{engine::general_purpose::STANDARD, Engine as _};
 use serde::{Deserialize, Serialize};
 use std::fs::{self, File};
 use std::io::{Read, Seek, SeekFrom};
@@ -7,6 +8,7 @@ use tauri::http::{header, Method, Request, Response, StatusCode};
 use tauri::{AppHandle, Manager, State};
 
 const HYMNAL_CONFIG_FILE: &str = "hymnal_config.json";
+const HYMNAL_SETTINGS_FILE: &str = "hymnal_settings.json";
 const MAX_OPEN_RANGE_CHUNK: u64 = 1024 * 1024;
 
 #[derive(Debug, Clone, Default)]
@@ -49,13 +51,30 @@ fn parse_track_type(track_type: &str) -> Result<AudioTrackKind, String> {
     }
 }
 
-fn resolve_config_path(app: &AppHandle) -> Result<PathBuf, String> {
+fn resolve_app_data_file(app: &AppHandle, file_name: &str) -> Result<PathBuf, String> {
     let dir = app
         .path()
         .app_data_dir()
         .map_err(|e| format!("Failed to resolve app data directory: {e}"))?;
     fs::create_dir_all(&dir).map_err(|e| format!("Failed to create app data directory: {e}"))?;
-    Ok(dir.join(HYMNAL_CONFIG_FILE))
+    Ok(dir.join(file_name))
+}
+
+fn resolve_config_path(app: &AppHandle) -> Result<PathBuf, String> {
+    resolve_app_data_file(app, HYMNAL_CONFIG_FILE)
+}
+
+fn image_mime_for_path(path: &Path) -> Result<&'static str, String> {
+    let ext = path
+        .extension()
+        .and_then(|value| value.to_str())
+        .map(|value| value.to_ascii_lowercase());
+    match ext.as_deref() {
+        Some("png") => Ok("image/png"),
+        Some("jpg") | Some("jpeg") => Ok("image/jpeg"),
+        Some("webp") => Ok("image/webp"),
+        _ => Err("Formato de imagen no compatible. Usa PNG, JPG, JPEG o WEBP.".to_string()),
+    }
 }
 
 fn normalize_display_path(path: &Path) -> String {
@@ -211,6 +230,39 @@ pub fn clear_hymnal_audio_folder(
     save_stored_config(&app, &next_state)?;
     *guard = next_state;
     Ok(build_status(&guard))
+}
+
+#[tauri::command]
+pub fn load_hymnal_settings(app: AppHandle) -> Result<Option<String>, String> {
+    let settings_path = resolve_app_data_file(&app, HYMNAL_SETTINGS_FILE)?;
+    if !settings_path.exists() {
+        return Ok(None);
+    }
+    let raw = fs::read_to_string(&settings_path)
+        .map_err(|e| format!("Failed to read hymnal settings: {e}"))?;
+    if raw.trim().is_empty() {
+        Ok(None)
+    } else {
+        Ok(Some(raw))
+    }
+}
+
+#[tauri::command]
+pub fn save_hymnal_settings(app: AppHandle, content: String) -> Result<(), String> {
+    let settings_path = resolve_app_data_file(&app, HYMNAL_SETTINGS_FILE)?;
+    fs::write(settings_path, content).map_err(|e| format!("Failed to save hymnal settings: {e}"))
+}
+
+#[tauri::command]
+pub fn read_image_as_data_url(file_path: String) -> Result<String, String> {
+    let trimmed = file_path.trim();
+    if trimmed.is_empty() {
+        return Err("Debes seleccionar una imagen válida.".to_string());
+    }
+    let path = Path::new(trimmed);
+    let mime = image_mime_for_path(path)?;
+    let bytes = fs::read(path).map_err(|e| format!("No se pudo leer la imagen: {e}"))?;
+    Ok(format!("data:{mime};base64,{}", STANDARD.encode(&bytes)))
 }
 
 fn find_child_file(parent: &Path, expected_name: &str) -> Option<PathBuf> {
@@ -641,6 +693,33 @@ mod tests {
             resolve_audio_request_path(None, Some(&inst_dir), "sung/001 - Cantad alegres al Senor.mp3"),
             Err(StatusCode::NOT_FOUND)
         );
+
+        let _ = fs::remove_dir_all(&base);
+    }
+
+    #[test]
+    fn read_image_as_data_url_encodes_supported_formats_and_rejects_others() {
+        let unique = format!("iglesiapp_hymnal_img_test_{}", std::process::id());
+        let base = std::env::temp_dir().join(unique);
+        let _ = fs::remove_dir_all(&base);
+        fs::create_dir_all(&base).expect("create temp image dir");
+
+        let png_path = base.join("bg.PNG");
+        fs::write(&png_path, b"png-data").expect("write png");
+        let encoded = read_image_as_data_url(png_path.to_string_lossy().into_owned())
+            .expect("should encode png");
+        assert!(encoded.starts_with("data:image/png;base64,"));
+
+        let webp_path = base.join("bg.webp");
+        fs::write(&webp_path, b"webp-data").expect("write webp");
+        let encoded_webp = read_image_as_data_url(webp_path.to_string_lossy().into_owned())
+            .expect("should encode webp");
+        assert!(encoded_webp.starts_with("data:image/webp;base64,"));
+
+        let txt_path = base.join("notes.txt");
+        fs::write(&txt_path, b"hello").expect("write txt");
+        assert!(read_image_as_data_url(txt_path.to_string_lossy().into_owned()).is_err());
+        assert!(read_image_as_data_url(String::new()).is_err());
 
         let _ = fs::remove_dir_all(&base);
     }

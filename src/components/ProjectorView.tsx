@@ -1,11 +1,27 @@
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { emit, listen } from "@tauri-apps/api/event";
 import {
-  closeProjectorWindow,
   fetchProjectorState,
+  ProjectedHymnSlide,
   ProjectorState,
-  setProjectorVisibility,
 } from "../services/projectorService";
+import { ForwardedKeyEvent, MODIFIER_KEYS } from "../utils/shortcuts";
+
+function buildHymnFooterText(
+  slide: ProjectedHymnSlide,
+  showFooterTitle: boolean,
+  showHymnNumber: boolean,
+  showCurrentStanza: boolean
+): string | null {
+  const text = [
+    showHymnNumber ? `#${slide.padded_number}` : null,
+    showFooterTitle ? slide.title : null,
+    showCurrentStanza ? slide.label : null,
+  ]
+    .filter(Boolean)
+    .join(" · ");
+  return text || null;
+}
 
 const DEFAULT_STATE: ProjectorState = {
   verse: null,
@@ -31,38 +47,46 @@ export function ProjectorView() {
 
   const containerRef = useRef<HTMLDivElement | null>(null);
   const textRef = useRef<HTMLDivElement | null>(null);
-  const isHymnActiveRef = useRef(false);
 
   useEffect(() => {
-    isHymnActiveRef.current = Boolean(state.hymn_slide);
-  }, [state.hymn_slide]);
-
-  useEffect(() => {
+    let disposed = false;
     let unlisten: (() => void) | undefined;
-
-    fetchProjectorState()
-      .then((initial) => setState(initial))
-      .catch(() => {});
 
     listen<ProjectorState>("projector:update", (event) => {
       setState(event.payload);
-    }).then((fn) => {
-      unlisten = fn;
-    });
+    })
+      .then((fn) => {
+        if (disposed) {
+          fn();
+          return null;
+        }
+        unlisten = fn;
+        return fetchProjectorState();
+      })
+      .then((initial) => {
+        if (!disposed && initial) {
+          setState(initial);
+        }
+      })
+      .catch(() => {});
 
     function handleKeyDown(event: KeyboardEvent) {
-      if (event.key === "Escape") {
-        if (isHymnActiveRef.current) {
-          emit("hymnal:escape-stop").catch(() => {});
-          closeProjectorWindow().catch(() => {});
-        } else {
-          setProjectorVisibility(false).catch(() => {});
-        }
-      }
+      if (MODIFIER_KEYS.has(event.key)) return;
+      event.preventDefault();
+      const payload: ForwardedKeyEvent = {
+        key: event.key,
+        code: event.code,
+        ctrlKey: event.ctrlKey,
+        altKey: event.altKey,
+        shiftKey: event.shiftKey,
+        metaKey: event.metaKey,
+      };
+      emit("projector:keydown", payload).catch(() => {});
     }
     window.addEventListener("keydown", handleKeyDown);
 
     return () => {
+      disposed = true;
       unlisten?.();
       window.removeEventListener("keydown", handleKeyDown);
     };
@@ -78,6 +102,12 @@ export function ProjectorView() {
     observer.observe(container);
     return () => observer.disconnect();
   }, []);
+
+  const hymnSlide = state.hymn_slide ?? null;
+  const effectiveStyle = hymnSlide?.style ?? state.style;
+  const showFooterTitle = hymnSlide?.show_footer_title ?? true;
+  const showHymnNumber = hymnSlide?.show_hymn_number ?? true;
+  const showCurrentStanza = hymnSlide?.show_current_stanza ?? true;
 
   useLayoutEffect(() => {
     const container = containerRef.current;
@@ -123,16 +153,18 @@ export function ProjectorView() {
   }, [
     state.verse,
     state.hymn_slide,
-    state.style.font_family,
+    effectiveStyle.font_family,
+    showFooterTitle,
+    showHymnNumber,
+    showCurrentStanza,
     state.is_blanked,
     resizeTick,
   ]);
 
-  const hymnSlide = state.hymn_slide ?? null;
   const showHymn = Boolean(hymnSlide && !state.is_blanked);
   const showVerse = Boolean(!hymnSlide && state.verse && !state.is_blanked);
-  const hasBgImage = Boolean(state.style.background_image);
-  const imageFilter = `blur(${state.style.bg_blur}px) brightness(${state.style.bg_brightness}%) contrast(${state.style.bg_contrast}%) saturate(${state.style.bg_saturate}%)`;
+  const hasBgImage = Boolean(effectiveStyle.background_image);
+  const imageFilter = `blur(${effectiveStyle.bg_blur}px) brightness(${effectiveStyle.bg_brightness}%) contrast(${effectiveStyle.bg_contrast}%) saturate(${effectiveStyle.bg_saturate}%)`;
   const textShadow = hasBgImage ? "0 3px 18px rgba(0, 0, 0, 0.55)" : "none";
 
   const hymnLyricLines = hymnSlide
@@ -143,26 +175,36 @@ export function ProjectorView() {
         : []
     : [];
 
+  const hymnFooterText =
+    hymnSlide && hymnSlide.kind !== "cover"
+      ? buildHymnFooterText(
+          hymnSlide,
+          showFooterTitle,
+          showHymnNumber,
+          showCurrentStanza
+        )
+      : null;
+
   return (
     <div
       style={{
-        backgroundColor: state.style.background_color,
-        color: state.style.text_color,
-        fontFamily: state.style.font_family,
+        backgroundColor: effectiveStyle.background_color,
+        color: effectiveStyle.text_color,
+        fontFamily: effectiveStyle.font_family,
       }}
       className="relative flex h-screen w-screen select-none flex-col overflow-hidden px-[6vw] py-[6vh] transition-colors duration-200"
     >
-      {hasBgImage && state.style.background_image && (
+      {hasBgImage && effectiveStyle.background_image && (
         <>
           <img
-            src={state.style.background_image}
+            src={effectiveStyle.background_image}
             alt=""
             style={{ filter: imageFilter }}
             className="pointer-events-none absolute inset-0 h-full w-full scale-105 object-cover"
           />
           <div
             style={{
-              backgroundColor: `rgba(0, 0, 0, ${state.style.bg_overlay_opacity / 100})`,
+              backgroundColor: `rgba(0, 0, 0, ${effectiveStyle.bg_overlay_opacity / 100})`,
             }}
             className="pointer-events-none absolute inset-0"
           />
@@ -183,18 +225,20 @@ export function ProjectorView() {
             }}
             className="flex w-full flex-col items-center justify-center gap-[0.35em] break-words text-center"
           >
-            <span
-              style={{
-                fontSize: "0.34em",
-                backgroundColor:
-                  "color-mix(in srgb, currentColor 12%, transparent)",
-                borderColor:
-                  "color-mix(in srgb, currentColor 28%, transparent)",
-              }}
-              className="inline-flex items-center rounded-full border px-[0.75em] py-[0.2em] font-bold tracking-wider tabular-nums"
-            >
-              #{hymnSlide.padded_number}
-            </span>
+            {showHymnNumber && (
+              <span
+                style={{
+                  fontSize: "0.34em",
+                  backgroundColor:
+                    "color-mix(in srgb, currentColor 12%, transparent)",
+                  borderColor:
+                    "color-mix(in srgb, currentColor 28%, transparent)",
+                }}
+                className="inline-flex items-center rounded-full border px-[0.75em] py-[0.2em] font-bold tracking-wider tabular-nums"
+              >
+                #{hymnSlide.padded_number}
+              </span>
+            )}
 
             <h1 className="font-bold tracking-tight">{hymnSlide.title}</h1>
 
@@ -251,7 +295,7 @@ export function ProjectorView() {
         )}
       </div>
 
-      {showHymn && hymnSlide && hymnSlide.kind !== "cover" && (
+      {showHymn && hymnFooterText && (
         <footer className="relative z-10 mt-6 shrink-0 text-center">
           <p
             style={{
@@ -262,7 +306,7 @@ export function ProjectorView() {
             }}
             className="font-bold tracking-wide opacity-85"
           >
-            #{hymnSlide.padded_number} · {hymnSlide.title} · {hymnSlide.label}
+            {hymnFooterText}
           </p>
         </footer>
       )}

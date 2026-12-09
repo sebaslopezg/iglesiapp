@@ -14,7 +14,16 @@ export const DEFAULT_SHORTCUTS_CONFIG: ShortcutsConfig = {
   showVerseShortcut: "Ctrl+Enter",
 };
 
-const MODIFIER_KEYS = new Set(["Control", "Alt", "Shift", "Meta"]);
+export interface ForwardedKeyEvent {
+  key: string;
+  code: string;
+  ctrlKey: boolean;
+  altKey: boolean;
+  shiftKey: boolean;
+  metaKey: boolean;
+}
+
+export const MODIFIER_KEYS = new Set(["Control", "Alt", "Shift", "Meta"]);
 
 export function eventToShortcutString(event: KeyboardEvent): string | null {
   if (MODIFIER_KEYS.has(event.key)) return null;

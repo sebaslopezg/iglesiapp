@@ -63,12 +63,69 @@ interface SavedVerseItem {
   previewText: string;
 }
 
+interface LastBiblePosition {
+  book: number;
+  chapter: number;
+  verse: number;
+  verseEnd?: number;
+  versionId?: string;
+}
+
 type SidebarTab = "history" | "favorites";
 
 const HISTORY_STORAGE_KEY = "bible_verse_history";
 const FAVORITES_STORAGE_KEY = "bible_verse_favorites";
 const SIDEBAR_OPEN_STORAGE_KEY = "bible_sidebar_open";
+const LAST_POSITION_STORAGE_KEY = "bible_last_position_v1";
 const MAX_HISTORY_ITEMS = 40;
+
+function readLastPosition(): LastBiblePosition | null {
+  try {
+    const raw = localStorage.getItem(LAST_POSITION_STORAGE_KEY);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw) as Partial<LastBiblePosition>;
+    if (
+      typeof parsed.book !== "number" ||
+      !Number.isInteger(parsed.book) ||
+      parsed.book < 1 ||
+      typeof parsed.chapter !== "number" ||
+      !Number.isInteger(parsed.chapter) ||
+      parsed.chapter < 1 ||
+      typeof parsed.verse !== "number" ||
+      !Number.isInteger(parsed.verse) ||
+      parsed.verse < 1
+    ) {
+      return null;
+    }
+    const verseEnd =
+      typeof parsed.verseEnd === "number" &&
+      Number.isInteger(parsed.verseEnd) &&
+      parsed.verseEnd >= parsed.verse
+        ? parsed.verseEnd
+        : undefined;
+    const versionId =
+      typeof parsed.versionId === "string" && parsed.versionId.trim()
+        ? parsed.versionId
+        : undefined;
+    return {
+      book: parsed.book,
+      chapter: parsed.chapter,
+      verse: parsed.verse,
+      verseEnd,
+      versionId,
+    };
+  } catch {
+    return null;
+  }
+}
+
+function writeLastPosition(position: LastBiblePosition): void {
+  try {
+    localStorage.setItem(LAST_POSITION_STORAGE_KEY, JSON.stringify(position));
+  } catch {
+    // Ignore storage quota errors
+  }
+}
 
 function normalizeForMatch(value: string): string {
   return value
@@ -107,21 +164,37 @@ export function BibleViewer({
   shortcutsConfig,
   shortcutsDisabled,
 }: BibleViewerProps) {
+  const [initialPosition] = useState<LastBiblePosition | null>(() =>
+    readLastPosition()
+  );
+  const hasValidatedInitialRef = useRef(false);
+
   const [books, setBooks] = useState<BookMeta[]>([]);
   const [versions, setVersions] = useState<VersionInfo[]>([]);
   const [loadingInit, setLoadingInit] = useState(true);
 
   const [versionId, setVersionId] = useState("");
-  const [bookNumber, setBookNumber] = useState(1);
+  const [bookNumber, setBookNumber] = useState(
+    () => initialPosition?.book ?? 1
+  );
   const [chapters, setChapters] = useState<number[]>([]);
-  const [chapterNumber, setChapterNumber] = useState(1);
+  const [chapterNumber, setChapterNumber] = useState(
+    () => initialPosition?.chapter ?? 1
+  );
   const [verses, setVerses] = useState<VerseRow[]>([]);
   const [loadingVerses, setLoadingVerses] = useState(false);
 
   const [highlightedRange, setHighlightedRange] = useState<{
     start: number;
     end: number;
-  } | null>(null);
+  } | null>(() =>
+    initialPosition
+      ? {
+          start: initialPosition.verse,
+          end: initialPosition.verseEnd ?? initialPosition.verse,
+        }
+      : null
+  );
   const [searchQuery, setSearchQuery] = useState("");
   const [searchResults, setSearchResults] = useState<VerseRow[] | null>(null);
   const [searchError, setSearchError] = useState<string | null>(null);
@@ -202,6 +275,17 @@ export function BibleViewer({
         if (!active) return;
         setBooks(loadedBooks);
         setVersions(loadedVersions);
+        if (initialPosition && !hasValidatedInitialRef.current) {
+          hasValidatedInitialRef.current = true;
+          const bookExists = loadedBooks.some(
+            (b) => b.number === initialPosition.book
+          );
+          if (!bookExists) {
+            setBookNumber(loadedBooks[0]?.number ?? 1);
+            setChapterNumber(1);
+            setHighlightedRange(null);
+          }
+        }
         setVersionId((prev) => {
           if (prev && loadedVersions.some((v) => v.id === prev)) return prev;
           if (
@@ -209,6 +293,12 @@ export function BibleViewer({
             loadedVersions.some((v) => v.id === defaultBibleVersionId)
           ) {
             return defaultBibleVersionId;
+          }
+          if (
+            initialPosition?.versionId &&
+            loadedVersions.some((v) => v.id === initialPosition.versionId)
+          ) {
+            return initialPosition.versionId;
           }
           return loadedVersions[0]?.id ?? "";
         });
@@ -222,7 +312,7 @@ export function BibleViewer({
     return () => {
       active = false;
     };
-  }, [versionsRefreshKey, defaultBibleVersionId]);
+  }, [versionsRefreshKey, defaultBibleVersionId, initialPosition]);
 
   useEffect(() => {
     if (!versionId) {
@@ -244,6 +334,7 @@ export function BibleViewer({
         !availableChapters.includes(chapterNumber)
       ) {
         setChapterNumber(availableChapters[0]);
+        setHighlightedRange(null);
       }
     }
     loadChapters();
@@ -266,6 +357,10 @@ export function BibleViewer({
         );
         if (!active) return;
         setVerses(rows);
+        setHighlightedRange((prev) => {
+          if (!prev) return null;
+          return rows.some((row) => row.verse === prev.start) ? prev : null;
+        });
       } finally {
         if (active) setLoadingVerses(false);
       }
@@ -277,11 +372,27 @@ export function BibleViewer({
   }, [versionId, bookNumber, chapterNumber]);
 
   useEffect(() => {
-    if (highlightedRange && !loadingVerses) {
+    if (loadingInit || !versionId) return;
+    const verse = highlightedRange?.start ?? 1;
+    const verseEnd =
+      highlightedRange && highlightedRange.end > highlightedRange.start
+        ? highlightedRange.end
+        : undefined;
+    writeLastPosition({
+      book: bookNumber,
+      chapter: chapterNumber,
+      verse,
+      ...(verseEnd ? { verseEnd } : {}),
+      versionId,
+    });
+  }, [loadingInit, versionId, bookNumber, chapterNumber, highlightedRange]);
+
+  useEffect(() => {
+    if (highlightedRange && !loadingVerses && !loadingInit) {
       const target = verseRefs.current[highlightedRange.start];
       target?.scrollIntoView({ behavior: "smooth", block: "center" });
     }
-  }, [highlightedRange, verses, loadingVerses]);
+  }, [highlightedRange, verses, loadingVerses, loadingInit]);
 
   const currentVersion = useMemo(
     () => versions.find((v) => v.id === versionId) ?? null,
@@ -757,7 +868,7 @@ export function BibleViewer({
                         }`}
                       >
                         <span>{book.name}</span>
-                        <span className="text-xs font-medium text-slate-400 dark:text-slate-500">
+                        <span className="text-xs font-medium text-slate-500 dark:text-slate-400">
                           {book.testament}
                         </span>
                       </button>
@@ -920,7 +1031,7 @@ export function BibleViewer({
 
             <div className="flex-1 overflow-y-auto p-2.5">
               {activeSidebarItems.length === 0 ? (
-                <p className="px-2 py-6 text-center text-xs text-slate-400 dark:text-slate-500">
+                <p className="px-2 py-6 text-center text-xs text-slate-500 dark:text-slate-400">
                   {sidebarTab === "history"
                     ? "Los versículos que selecciones aparecerán aquí para navegar rápidamente."
                     : "Marca versículos con la estrella para guardarlos como favoritos."}
@@ -960,7 +1071,7 @@ export function BibleViewer({
                             <span className="truncate text-xs font-bold text-primary-700 dark:text-primary-300">
                               {referenceLabel}
                             </span>
-                            <span className="shrink-0 text-[10px] font-semibold text-slate-400 dark:text-slate-500">
+                            <span className="shrink-0 text-[10px] font-semibold text-slate-500 dark:text-slate-400">
                               {item.versionId}
                             </span>
                           </div>
@@ -982,7 +1093,7 @@ export function BibleViewer({
                               className={`rounded-md p-1 transition-colors ${
                                 isFav
                                   ? "text-amber-500"
-                                  : "text-slate-400 opacity-0 hover:bg-slate-200 hover:text-amber-500 group-hover:opacity-100 dark:hover:bg-slate-800"
+                                  : "text-slate-400 opacity-0 hover:bg-slate-200 hover:text-amber-500 focus-visible:opacity-100 group-hover:opacity-100 dark:hover:bg-slate-800"
                               }`}
                             >
                               <Star
@@ -995,7 +1106,7 @@ export function BibleViewer({
                             type="button"
                             onClick={() => handleRemoveSidebarItem(item.id)}
                             aria-label={`Quitar ${referenceLabel}`}
-                            className="rounded-md p-1 text-slate-400 opacity-0 transition-opacity hover:bg-slate-200 hover:text-slate-700 group-hover:opacity-100 dark:hover:bg-slate-800 dark:hover:text-slate-200"
+                            className="rounded-md p-1 text-slate-400 opacity-0 transition-opacity hover:bg-slate-200 hover:text-slate-700 focus-visible:opacity-100 group-hover:opacity-100 dark:hover:bg-slate-800 dark:hover:text-slate-200"
                           >
                             <X className="h-3.5 w-3.5" />
                           </button>
@@ -1031,7 +1142,7 @@ export function BibleViewer({
                   <button
                     type="button"
                     onClick={() => setSearchResults(null)}
-                    className="inline-flex items-center gap-1 rounded-lg border border-slate-300 px-3 py-1.5 text-xs font-semibold text-slate-700 transition-colors hover:bg-slate-100 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
+                    className="inline-flex items-center gap-1 rounded-lg border border-slate-300 bg-slate-50 px-3 py-1.5 text-xs font-semibold text-slate-700 transition-colors hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200 dark:hover:bg-slate-800"
                   >
                     <X className="h-3.5 w-3.5" />
                     Volver al capítulo
@@ -1077,7 +1188,7 @@ export function BibleViewer({
                 </div>
 
                 {loadingVerses ? (
-                  <div className="flex items-center justify-center py-12 text-sm text-slate-500">
+                  <div className="flex items-center justify-center py-12 text-sm text-slate-500 dark:text-slate-400">
                     <Loader2 className="mr-2 h-4 w-4 animate-spin" />
                     Cargando capítulo...
                   </div>
@@ -1145,7 +1256,7 @@ export function BibleViewer({
                             className={`mt-1 shrink-0 rounded-lg p-1.5 transition-all ${
                               isFav
                                 ? "text-amber-500"
-                                : "text-slate-400 opacity-0 hover:bg-slate-200 hover:text-amber-500 group-hover:opacity-100 dark:hover:bg-slate-800"
+                                : "text-slate-400 opacity-0 hover:bg-slate-200 hover:text-amber-500 focus-visible:opacity-100 group-hover:opacity-100 dark:hover:bg-slate-800"
                             }`}
                           >
                             <Star

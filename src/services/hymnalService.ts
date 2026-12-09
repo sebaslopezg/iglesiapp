@@ -1,4 +1,5 @@
 import { convertFileSrc, invoke, isTauri } from "@tauri-apps/api/core";
+import { PROJECTOR_FONT_OPTIONS } from "../constants/projector";
 
 export type AudioTrackMode = "sung" | "instrumental";
 
@@ -9,15 +10,65 @@ export type LyricSlideKind =
   | "bridge"
   | "ending";
 
+export interface HymnalProjectorStyle {
+  fontFamily: string;
+  backgroundColor: string;
+  textColor: string;
+  backgroundImage: string | null;
+  bgBlur: number;
+  bgBrightness: number;
+  bgContrast: number;
+  bgSaturate: number;
+  bgOverlayOpacity: number;
+}
+
+export interface HymnalTheme {
+  id: string;
+  name: string;
+  style: HymnalProjectorStyle;
+}
+
 export interface HymnalConfig {
   autoOpenProjectorOnPlay: boolean;
   closeProjectorOnHymnEnd: boolean;
+  showFooterTitle: boolean;
+  showHymnNumber: boolean;
+  showCurrentStanza: boolean;
+  projectorStyle: HymnalProjectorStyle;
+  activeThemeId: string | null;
+  savedThemes: HymnalTheme[];
 }
+
+export const DEFAULT_HYMNAL_PROJECTOR_STYLE: HymnalProjectorStyle = {
+  fontFamily: PROJECTOR_FONT_OPTIONS[0].cssFamily,
+  backgroundColor: "#000000",
+  textColor: "#ffffff",
+  backgroundImage: null,
+  bgBlur: 0,
+  bgBrightness: 100,
+  bgContrast: 100,
+  bgSaturate: 100,
+  bgOverlayOpacity: 35,
+};
 
 export const DEFAULT_HYMNAL_CONFIG: HymnalConfig = {
   autoOpenProjectorOnPlay: false,
   closeProjectorOnHymnEnd: false,
+  showFooterTitle: true,
+  showHymnNumber: true,
+  showCurrentStanza: true,
+  projectorStyle: DEFAULT_HYMNAL_PROJECTOR_STYLE,
+  activeThemeId: null,
+  savedThemes: [],
 };
+
+export interface ExportedHymnalConfigPayload {
+  schemaVersion: 1;
+  exportedAt: string;
+  hymnalConfig: HymnalConfig;
+  favorites: FavoriteHymnItem[];
+  playlists: HymnPlaylist[];
+}
 
 export interface FavoriteHymnItem {
   hymnNumber: number;
@@ -535,9 +586,181 @@ export function formatTimeMs(ms: number | null | undefined): string {
 
 const HYMNAL_FAVORITES_KEY = "hymnal_favorites_v1";
 const HYMNAL_PLAYLISTS_KEY = "hymnal_playlists_v1";
+const HYMNAL_CONFIG_STORAGE_KEY = "hymnal_config";
 
 function isTrackMode(value: unknown): value is AudioTrackMode {
   return value === "sung" || value === "instrumental";
+}
+
+function finiteNumberOr(value: unknown, fallback: number): number {
+  return typeof value === "number" && Number.isFinite(value) ? value : fallback;
+}
+
+export function normalizeHymnalProjectorStyle(
+  raw: unknown
+): HymnalProjectorStyle {
+  if (!raw || typeof raw !== "object") {
+    return { ...DEFAULT_HYMNAL_PROJECTOR_STYLE };
+  }
+  const source = raw as Partial<HymnalProjectorStyle>;
+  return {
+    fontFamily:
+      typeof source.fontFamily === "string" && source.fontFamily.trim()
+        ? source.fontFamily
+        : DEFAULT_HYMNAL_PROJECTOR_STYLE.fontFamily,
+    backgroundColor:
+      typeof source.backgroundColor === "string" &&
+      source.backgroundColor.trim()
+        ? source.backgroundColor
+        : DEFAULT_HYMNAL_PROJECTOR_STYLE.backgroundColor,
+    textColor:
+      typeof source.textColor === "string" && source.textColor.trim()
+        ? source.textColor
+        : DEFAULT_HYMNAL_PROJECTOR_STYLE.textColor,
+    backgroundImage:
+      typeof source.backgroundImage === "string" &&
+      source.backgroundImage.trim()
+        ? source.backgroundImage
+        : null,
+    bgBlur: finiteNumberOr(source.bgBlur, DEFAULT_HYMNAL_PROJECTOR_STYLE.bgBlur),
+    bgBrightness: finiteNumberOr(
+      source.bgBrightness,
+      DEFAULT_HYMNAL_PROJECTOR_STYLE.bgBrightness
+    ),
+    bgContrast: finiteNumberOr(
+      source.bgContrast,
+      DEFAULT_HYMNAL_PROJECTOR_STYLE.bgContrast
+    ),
+    bgSaturate: finiteNumberOr(
+      source.bgSaturate,
+      DEFAULT_HYMNAL_PROJECTOR_STYLE.bgSaturate
+    ),
+    bgOverlayOpacity: finiteNumberOr(
+      source.bgOverlayOpacity,
+      DEFAULT_HYMNAL_PROJECTOR_STYLE.bgOverlayOpacity
+    ),
+  };
+}
+
+export function normalizeHymnalConfig(raw: unknown): HymnalConfig {
+  if (!raw || typeof raw !== "object") {
+    return {
+      ...DEFAULT_HYMNAL_CONFIG,
+      projectorStyle: { ...DEFAULT_HYMNAL_PROJECTOR_STYLE },
+      savedThemes: [],
+    };
+  }
+  const source = raw as Partial<HymnalConfig> & {
+    showSlideNumberAndStanza?: unknown;
+  };
+  const legacyShowNumberAndStanza =
+    typeof source.showSlideNumberAndStanza === "boolean"
+      ? source.showSlideNumberAndStanza
+      : undefined;
+  const savedThemes: HymnalTheme[] = Array.isArray(source.savedThemes)
+    ? source.savedThemes
+        .filter(
+          (theme): theme is HymnalTheme =>
+            Boolean(theme) &&
+            typeof theme === "object" &&
+            typeof theme.id === "string" &&
+            theme.id.trim().length > 0 &&
+            typeof theme.name === "string" &&
+            theme.name.trim().length > 0
+        )
+        .map((theme) => ({
+          id: theme.id,
+          name: theme.name.trim(),
+          style: normalizeHymnalProjectorStyle(theme.style),
+        }))
+    : [];
+
+  const activeThemeId =
+    typeof source.activeThemeId === "string" &&
+    savedThemes.some((theme) => theme.id === source.activeThemeId)
+      ? source.activeThemeId
+      : null;
+
+  return {
+    autoOpenProjectorOnPlay: Boolean(source.autoOpenProjectorOnPlay),
+    closeProjectorOnHymnEnd: Boolean(source.closeProjectorOnHymnEnd),
+    showFooterTitle:
+      typeof source.showFooterTitle === "boolean"
+        ? source.showFooterTitle
+        : DEFAULT_HYMNAL_CONFIG.showFooterTitle,
+    showHymnNumber:
+      typeof source.showHymnNumber === "boolean"
+        ? source.showHymnNumber
+        : legacyShowNumberAndStanza ?? DEFAULT_HYMNAL_CONFIG.showHymnNumber,
+    showCurrentStanza:
+      typeof source.showCurrentStanza === "boolean"
+        ? source.showCurrentStanza
+        : legacyShowNumberAndStanza ?? DEFAULT_HYMNAL_CONFIG.showCurrentStanza,
+    projectorStyle: normalizeHymnalProjectorStyle(source.projectorStyle),
+    activeThemeId,
+    savedThemes,
+  };
+}
+
+export async function loadStoredHymnalConfig(): Promise<HymnalConfig> {
+  if (isTauri()) {
+    const rawFile = await invoke<string | null>("load_hymnal_settings");
+    if (rawFile) {
+      try {
+        return normalizeHymnalConfig(JSON.parse(rawFile));
+      } catch {
+        return normalizeHymnalConfig(null);
+      }
+    }
+
+    try {
+      const legacyRaw = localStorage.getItem(HYMNAL_CONFIG_STORAGE_KEY);
+      if (legacyRaw) {
+        const migrated = normalizeHymnalConfig(JSON.parse(legacyRaw));
+        await saveStoredHymnalConfig(migrated);
+        return migrated;
+      }
+    } catch {
+      // Ignore malformed legacy localStorage data
+    }
+
+    return normalizeHymnalConfig(null);
+  }
+
+  try {
+    const raw = localStorage.getItem(HYMNAL_CONFIG_STORAGE_KEY);
+    if (raw) {
+      return normalizeHymnalConfig(JSON.parse(raw));
+    }
+  } catch {
+    // Ignore storage read errors
+  }
+  return normalizeHymnalConfig(null);
+}
+
+export async function saveStoredHymnalConfig(
+  config: HymnalConfig
+): Promise<void> {
+  const serialized = JSON.stringify(normalizeHymnalConfig(config));
+  if (isTauri()) {
+    await invoke<void>("save_hymnal_settings", { content: serialized });
+    return;
+  }
+
+  try {
+    localStorage.setItem(HYMNAL_CONFIG_STORAGE_KEY, serialized);
+  } catch {
+    // Ignore storage quota errors
+  }
+}
+
+export async function readImageAsDataUrl(filePath: string): Promise<string> {
+  if (!isTauri()) {
+    throw new Error(
+      "La lectura de imágenes locales solo está disponible en la aplicación de escritorio."
+    );
+  }
+  return invoke<string>("read_image_as_data_url", { filePath });
 }
 
 export function createClientId(prefix: string): string {
@@ -547,30 +770,33 @@ export function createClientId(prefix: string): string {
   return `${prefix}_${Date.now()}_${Math.random().toString(36).slice(2, 9)}`;
 }
 
+export function normalizeHymnalFavorites(raw: unknown): FavoriteHymnItem[] {
+  if (!Array.isArray(raw)) return [];
+  return raw
+    .filter(
+      (item): item is FavoriteHymnItem =>
+        Boolean(item) &&
+        typeof item === "object" &&
+        typeof item.hymnNumber === "number" &&
+        isTrackMode(item.trackMode)
+    )
+    .map((item) => ({
+      hymnNumber: item.hymnNumber,
+      trackMode: item.trackMode,
+      variantIndex:
+        typeof item.variantIndex === "number" ? item.variantIndex : -1,
+      addedAt:
+        typeof item.addedAt === "string"
+          ? item.addedAt
+          : new Date().toISOString(),
+    }));
+}
+
 export function loadHymnalFavorites(): FavoriteHymnItem[] {
   try {
     const raw = localStorage.getItem(HYMNAL_FAVORITES_KEY);
     if (!raw) return [];
-    const parsed = JSON.parse(raw);
-    if (!Array.isArray(parsed)) return [];
-    return parsed
-      .filter(
-        (item): item is FavoriteHymnItem =>
-          item &&
-          typeof item === "object" &&
-          typeof item.hymnNumber === "number" &&
-          isTrackMode(item.trackMode)
-      )
-      .map((item) => ({
-        hymnNumber: item.hymnNumber,
-        trackMode: item.trackMode,
-        variantIndex:
-          typeof item.variantIndex === "number" ? item.variantIndex : -1,
-        addedAt:
-          typeof item.addedAt === "string"
-            ? item.addedAt
-            : new Date().toISOString(),
-      }));
+    return normalizeHymnalFavorites(JSON.parse(raw));
   } catch {
     return [];
   }
@@ -584,47 +810,50 @@ export function saveHymnalFavorites(items: FavoriteHymnItem[]): void {
   }
 }
 
+export function normalizeHymnalPlaylists(raw: unknown): HymnPlaylist[] {
+  if (!Array.isArray(raw)) return [];
+  return raw
+    .filter(
+      (pl): pl is HymnPlaylist =>
+        Boolean(pl) &&
+        typeof pl === "object" &&
+        typeof pl.id === "string" &&
+        typeof pl.name === "string" &&
+        Array.isArray(pl.items)
+    )
+    .map((pl) => ({
+      id: pl.id,
+      name: pl.name,
+      autoPlayNext: Boolean(pl.autoPlayNext),
+      loop: Boolean(pl.loop),
+      createdAt:
+        typeof pl.createdAt === "string"
+          ? pl.createdAt
+          : new Date().toISOString(),
+      items: pl.items
+        .filter(
+          (item): item is PlaylistHymnItem =>
+            Boolean(item) &&
+            typeof item === "object" &&
+            typeof item.hymnNumber === "number" &&
+            isTrackMode(item.trackMode)
+        )
+        .map((item) => ({
+          id:
+            typeof item.id === "string" ? item.id : createClientId("plitem"),
+          hymnNumber: item.hymnNumber,
+          trackMode: item.trackMode,
+          variantIndex:
+            typeof item.variantIndex === "number" ? item.variantIndex : -1,
+        })),
+    }));
+}
+
 export function loadHymnalPlaylists(): HymnPlaylist[] {
   try {
     const raw = localStorage.getItem(HYMNAL_PLAYLISTS_KEY);
     if (!raw) return [];
-    const parsed = JSON.parse(raw);
-    if (!Array.isArray(parsed)) return [];
-    return parsed
-      .filter(
-        (pl): pl is HymnPlaylist =>
-          pl &&
-          typeof pl === "object" &&
-          typeof pl.id === "string" &&
-          typeof pl.name === "string" &&
-          Array.isArray(pl.items)
-      )
-      .map((pl) => ({
-        id: pl.id,
-        name: pl.name,
-        autoPlayNext: Boolean(pl.autoPlayNext),
-        loop: Boolean(pl.loop),
-        createdAt:
-          typeof pl.createdAt === "string"
-            ? pl.createdAt
-            : new Date().toISOString(),
-        items: pl.items
-          .filter(
-            (item): item is PlaylistHymnItem =>
-              item &&
-              typeof item === "object" &&
-              typeof item.hymnNumber === "number" &&
-              isTrackMode(item.trackMode)
-          )
-          .map((item) => ({
-            id:
-              typeof item.id === "string" ? item.id : createClientId("plitem"),
-            hymnNumber: item.hymnNumber,
-            trackMode: item.trackMode,
-            variantIndex:
-              typeof item.variantIndex === "number" ? item.variantIndex : -1,
-          })),
-      }));
+    return normalizeHymnalPlaylists(JSON.parse(raw));
   } catch {
     return [];
   }
