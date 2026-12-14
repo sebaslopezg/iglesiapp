@@ -1,0 +1,28 @@
+[
+  {
+    "version": "0.5.0",
+    "date": "2026-12-13",
+    "title": "Novedades de IglesiApp 0.5.0",
+    "highlights": [
+      "Letras corregidas y limpiadas en los 614 himnos del Himnario Adventista Nuevo, conservando la sincronización original.",
+      "Modo imágenes sin parpadeo negro al cambiar de diapositiva y nueva opción de transición suave (fade) para imágenes y letra.",
+      "Controles del proyector unificados en la barra superior (Abrir/Cerrar proyector y Ocultar/Mostrar pantalla) y eliminación de Pantalla en negro.",
+      "Videos de fondo en bucle con fade solapado para evitar destellos negros al repetirse en Biblia e Himnario.",
+      "Temas de proyección compartidos: guarda y reutiliza tus fondos y estilos entre Biblia e Himnario.",
+      "Nuevos ajustes en Biblia para mostrar u ocultar la cita y la versión, elegir su posición (superior o inferior) y cambiar su tamaño.",
+      "Listas de reproducción del himnario con modo aleatorio e iconos rápidos para reproducción automática y bucle.",
+      "Barra lateral del himnario mejorada: muestra la duración de cada himno, buscador independiente por número y búsqueda por frases dentro de la letra.",
+      "Notificaciones automáticas de nuevas versiones disponibles y ventana de novedades al iniciar una versión nueva."
+    ]
+  },
+  {
+    "version": "0.4.0",
+    "date": "2026-12-10",
+    "title": "Novedades de IglesiApp 0.4.0",
+    "highlights": [
+      "Modo opcional de diapositivas con imágenes del himnario y detención programada.",
+      "Videos de fondo con controles de bucle, fade y filtros visuales.",
+      "Configuración reorganizada y selectores personalizados."
+    ]
+  }
+]

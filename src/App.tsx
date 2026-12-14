@@ -1,14 +1,20 @@
 import { useCallback, useEffect, useRef, useState } from "react";
+import { getVersion } from "@tauri-apps/api/app";
+import { isTauri } from "@tauri-apps/api/core";
 import { listen } from "@tauri-apps/api/event";
 import { open, save } from "@tauri-apps/plugin-dialog";
+import { check, Update } from "@tauri-apps/plugin-updater";
 import {
   BookOpen,
+  Download,
   Eye,
   EyeOff,
   MonitorOff,
   MonitorUp,
   Music,
   Settings,
+  Sparkles,
+  X,
 } from "lucide-react";
 import { BibleViewer, VerseSelectionSource } from "./components/BibleViewer";
 import { HymnalView } from "./components/HymnalView";
@@ -17,8 +23,16 @@ import {
   SettingsPage,
   SettingsSection,
 } from "./components/SettingsPage";
-import { UpdateModal } from "./components/UpdateModal";
+import {
+  parseReleaseNotesLines,
+  UpdateModal,
+} from "./components/UpdateModal";
 import { VersionManagerModal } from "./components/VersionManagerModal";
+import {
+  ReleaseNoteEntry,
+  WhatsNewModal,
+} from "./components/WhatsNewModal";
+import releaseNotesJson from "./data/releaseNotes.json";
 import { PROJECTOR_FONT_OPTIONS } from "./constants/projector";
 import {
   DEFAULT_PRIMARY_COLOR,
@@ -220,6 +234,11 @@ export function App() {
 
   const [isVersionModalOpen, setIsVersionModalOpen] = useState(false);
   const [isUpdateModalOpen, setIsUpdateModalOpen] = useState(false);
+  const [pendingUpdate, setPendingUpdate] = useState<Update | null>(null);
+  const [updateBannerDismissed, setUpdateBannerDismissed] = useState(false);
+  const [whatsNewEntry, setWhatsNewEntry] = useState<ReleaseNoteEntry | null>(
+    null
+  );
   const [versionsRefreshKey, setVersionsRefreshKey] = useState(0);
   const [hymnalAudioRefreshKey, setHymnalAudioRefreshKey] = useState(0);
   const [hymnalDataRefreshKey, setHymnalDataRefreshKey] = useState(0);
@@ -227,8 +246,56 @@ export function App() {
   const [settingsSection, setSettingsSection] =
     useState<SettingsSection>("appearance");
 
-  const anyModalOpen = isVersionModalOpen || isUpdateModalOpen;
+  const anyModalOpen =
+    isVersionModalOpen || isUpdateModalOpen || Boolean(whatsNewEntry);
   const shortcutsDisabled = anyModalOpen || activeView === "settings";
+
+  useEffect(() => {
+    if (!isTauri()) return;
+    let active = true;
+
+    getVersion()
+      .then((currentVersion) => {
+        if (!active) return;
+        const lastSeen = localStorage.getItem("last_seen_version");
+        if (lastSeen !== currentVersion) {
+          const notes = releaseNotesJson as ReleaseNoteEntry[];
+          const matched = notes.find((item) => item.version === currentVersion);
+          if (matched) {
+            setWhatsNewEntry(matched);
+          } else {
+            localStorage.setItem("last_seen_version", currentVersion);
+          }
+        }
+      })
+      .catch(() => {});
+
+    const timer = window.setTimeout(() => {
+      check()
+        .then((update) => {
+          if (!active || !update) return;
+          setPendingUpdate(update);
+          setUpdateBannerDismissed(false);
+        })
+        .catch(() => {});
+    }, 1500);
+
+    return () => {
+      active = false;
+      window.clearTimeout(timer);
+    };
+  }, []);
+
+  const handleCloseWhatsNew = useCallback(() => {
+    if (whatsNewEntry) {
+      try {
+        localStorage.setItem("last_seen_version", whatsNewEntry.version);
+      } catch {
+        // Ignore storage errors
+      }
+    }
+    setWhatsNewEntry(null);
+  }, [whatsNewEntry]);
 
   const buildProjectorStyle = useCallback((): ProjectorStyle => {
     return {
@@ -918,6 +985,17 @@ export function App() {
         </div>
 
         <div className="flex items-center gap-2">
+          {pendingUpdate && (
+            <button
+              type="button"
+              onClick={() => setIsUpdateModalOpen(true)}
+              className="inline-flex items-center gap-1.5 rounded-xl border border-primary-300 bg-primary-50 px-3 py-1.5 text-xs font-semibold text-primary-700 transition-colors hover:bg-primary-100 dark:border-primary-700 dark:bg-primary-950/60 dark:text-primary-300 dark:hover:bg-primary-900/70"
+            >
+              <Download className="h-3.5 w-3.5" />
+              Actualizar a v{pendingUpdate.version}
+            </button>
+          )}
+
           {activeView !== "settings" && !projectorConfig.enabled && (
             <button
               type="button"
@@ -1073,8 +1151,88 @@ export function App() {
 
       <UpdateModal
         isOpen={isUpdateModalOpen}
+        initialUpdate={pendingUpdate}
+        onUpdateFound={(update) => {
+          setPendingUpdate(update);
+          if (update) setUpdateBannerDismissed(false);
+        }}
         onClose={() => setIsUpdateModalOpen(false)}
       />
+
+      <WhatsNewModal
+        isOpen={Boolean(whatsNewEntry)}
+        entry={whatsNewEntry}
+        onClose={handleCloseWhatsNew}
+      />
+
+      {pendingUpdate && !updateBannerDismissed && !isUpdateModalOpen && (
+        <div className="fixed right-4 bottom-4 z-40 w-full max-w-sm overflow-hidden rounded-2xl border border-primary-200 bg-white shadow-2xl dark:border-primary-800/80 dark:bg-slate-900">
+          <div className="flex items-start justify-between gap-2 border-b border-slate-100 bg-primary-50/70 px-4 py-3 dark:border-slate-800 dark:bg-primary-950/40">
+            <div className="flex items-center gap-2">
+              <Sparkles className="h-4 w-4 shrink-0 text-primary-600 dark:text-primary-400" />
+              <p className="text-xs font-bold text-primary-900 dark:text-primary-200">
+                Nueva versión v{pendingUpdate.version} disponible
+              </p>
+            </div>
+            <button
+              type="button"
+              onClick={() => setUpdateBannerDismissed(true)}
+              aria-label="Cerrar notificación"
+              className="rounded-md p-0.5 text-slate-400 transition-colors hover:bg-slate-200/70 hover:text-slate-700 dark:hover:bg-slate-800 dark:hover:text-slate-200"
+            >
+              <X className="h-3.5 w-3.5" />
+            </button>
+          </div>
+          <div className="space-y-3 px-4 py-3">
+            {(() => {
+              const lines = parseReleaseNotesLines(pendingUpdate.body);
+              if (lines.length === 0) {
+                return (
+                  <p className="text-xs text-slate-600 dark:text-slate-300">
+                    Hay una nueva actualización lista para descargar e instalar.
+                  </p>
+                );
+              }
+              const preview = lines.slice(0, 3);
+              const remaining = lines.length - preview.length;
+              return (
+                <div className="space-y-1.5">
+                  <ul className="space-y-1 text-xs leading-snug text-slate-700 dark:text-slate-200">
+                    {preview.map((line, idx) => (
+                      <li key={idx} className="flex items-start gap-1.5">
+                        <span className="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-primary-500 dark:bg-primary-400" />
+                        <span className="line-clamp-2">{line}</span>
+                      </li>
+                    ))}
+                  </ul>
+                  {remaining > 0 && (
+                    <p className="text-[11px] font-medium text-primary-600 dark:text-primary-400">
+                      +{remaining} novedades más...
+                    </p>
+                  )}
+                </div>
+              );
+            })()}
+            <div className="flex items-center justify-end gap-2">
+              <button
+                type="button"
+                onClick={() => setUpdateBannerDismissed(true)}
+                className="rounded-lg px-2.5 py-1.5 text-xs font-medium text-slate-600 transition-colors hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800"
+              >
+                Más tarde
+              </button>
+              <button
+                type="button"
+                onClick={() => setIsUpdateModalOpen(true)}
+                className="inline-flex items-center gap-1.5 rounded-lg bg-primary-600 px-3 py-1.5 text-xs font-semibold text-white shadow-xs transition-colors hover:bg-primary-700 dark:bg-primary-500 dark:hover:bg-primary-400"
+              >
+                <Download className="h-3.5 w-3.5" />
+                Ver novedades y actualizar
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 }

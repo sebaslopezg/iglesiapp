@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { check, Update } from "@tauri-apps/plugin-updater";
 import { relaunch } from "@tauri-apps/plugin-process";
 import {
@@ -6,23 +6,50 @@ import {
   Download,
   Loader2,
   RefreshCw,
+  Sparkles,
   X,
 } from "lucide-react";
 
 interface UpdateModalProps {
   isOpen: boolean;
+  initialUpdate?: Update | null;
+  onUpdateFound?: (update: Update | null) => void;
   onClose: () => void;
 }
 
-export function UpdateModal({ isOpen, onClose }: UpdateModalProps) {
+export function parseReleaseNotesLines(body?: string | null): string[] {
+  if (!body) return [];
+  return body
+    .split(/\r?\n/)
+    .map((line) => line.replace(/^[-*•]\s*/, "").trim())
+    .filter(Boolean);
+}
+
+export function UpdateModal({
+  isOpen,
+  initialUpdate = null,
+  onUpdateFound,
+  onClose,
+}: UpdateModalProps) {
   const [checking, setChecking] = useState(false);
   const [installing, setInstalling] = useState(false);
-  const [availableUpdate, setAvailableUpdate] = useState<Update | null>(null);
+  const [availableUpdate, setAvailableUpdate] = useState<Update | null>(
+    initialUpdate
+  );
   const [upToDate, setUpToDate] = useState(false);
   const [progressPercent, setProgressPercent] = useState<number | null>(null);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
 
+  useEffect(() => {
+    if (initialUpdate) {
+      setAvailableUpdate(initialUpdate);
+      setUpToDate(false);
+    }
+  }, [initialUpdate]);
+
   if (!isOpen) return null;
+
+  const noteLines = parseReleaseNotesLines(availableUpdate?.body);
 
   async function handleCheckUpdates() {
     setChecking(true);
@@ -33,8 +60,10 @@ export function UpdateModal({ isOpen, onClose }: UpdateModalProps) {
       const update = await check();
       if (update) {
         setAvailableUpdate(update);
+        onUpdateFound?.(update);
       } else {
         setUpToDate(true);
+        onUpdateFound?.(null);
       }
     } catch (err) {
       setErrorMessage(String(err));
@@ -76,7 +105,7 @@ export function UpdateModal({ isOpen, onClose }: UpdateModalProps) {
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/60 p-4 backdrop-blur-xs">
-      <div className="w-full max-w-md overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-2xl dark:border-slate-800 dark:bg-slate-900">
+      <div className="flex max-h-[85vh] w-full max-w-lg flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-2xl dark:border-slate-800 dark:bg-slate-900">
         <div className="flex items-center justify-between border-b border-slate-200 px-6 py-4 dark:border-slate-800">
           <h2 className="text-lg font-bold tracking-tight text-slate-900 dark:text-slate-100">
             Actualizaciones
@@ -91,10 +120,10 @@ export function UpdateModal({ isOpen, onClose }: UpdateModalProps) {
           </button>
         </div>
 
-        <div className="space-y-4 px-6 py-5">
+        <div className="space-y-4 overflow-y-auto px-6 py-5">
           <p className="text-sm text-slate-600 dark:text-slate-300">
-            Verifica si existe una nueva versión de IglesiApp publicada en el
-            repositorio de actualizaciones.
+            Verifica si existe una nueva versión de IglesiApp disponible para
+            descargar e instalar.
           </p>
 
           {errorMessage && (
@@ -112,16 +141,29 @@ export function UpdateModal({ isOpen, onClose }: UpdateModalProps) {
 
           {availableUpdate && (
             <div className="space-y-3 rounded-xl border border-primary-200 bg-primary-50/70 p-4 dark:border-primary-900/60 dark:bg-primary-950/40">
-              <div className="flex items-center justify-between">
+              <div className="flex items-center gap-2">
+                <Sparkles className="h-4 w-4 text-primary-600 dark:text-primary-400" />
                 <span className="text-sm font-bold text-primary-900 dark:text-primary-200">
-                  Nueva versión {availableUpdate.version}
+                  Nueva versión v{availableUpdate.version} disponible
                 </span>
               </div>
-              {availableUpdate.body && (
-                <p className="whitespace-pre-line text-xs text-slate-700 dark:text-slate-300">
-                  {availableUpdate.body}
-                </p>
+
+              {noteLines.length > 0 && (
+                <div className="space-y-1.5">
+                  <p className="text-[11px] font-semibold tracking-wide text-slate-500 uppercase dark:text-slate-400">
+                    Novedades de esta versión
+                  </p>
+                  <ul className="max-h-48 space-y-1.5 overflow-y-auto pr-1 text-xs leading-relaxed text-slate-700 dark:text-slate-200">
+                    {noteLines.map((line, idx) => (
+                      <li key={idx} className="flex items-start gap-2">
+                        <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-primary-500 dark:bg-primary-400" />
+                        <span>{line}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               )}
+
               {installing && progressPercent !== null && (
                 <div className="space-y-1">
                   <div className="h-2 w-full overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800">
@@ -135,6 +177,7 @@ export function UpdateModal({ isOpen, onClose }: UpdateModalProps) {
                   </p>
                 </div>
               )}
+
               <button
                 type="button"
                 disabled={installing}

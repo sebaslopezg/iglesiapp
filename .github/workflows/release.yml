@@ -43,6 +43,24 @@ jobs:
       - name: Build frontend check
         run: npm run build
 
+      - name: Load release notes for version
+        id: release_notes
+        shell: bash
+        run: |
+          node -e '
+            const fs = require("fs");
+            const version = require("./src-tauri/tauri.conf.json").version;
+            let body = "Actualización de IglesiApp.";
+            try {
+              const notesList = JSON.parse(fs.readFileSync("./src/data/releaseNotes.json", "utf8"));
+              const entry = notesList.find((item) => item.version === version);
+              if (entry && Array.isArray(entry.highlights) && entry.highlights.length > 0) {
+                body = entry.highlights.map((h) => `- ${h}`).join("\n");
+              }
+            } catch {}
+            fs.appendFileSync(process.env.GITHUB_OUTPUT, `body<<EOF_NOTES\n${body}\nEOF_NOTES\n`);
+          '
+
       - name: Build and publish release
         uses: tauri-apps/tauri-action@v0
         env:
@@ -52,7 +70,7 @@ jobs:
         with:
           tagName: v__VERSION__
           releaseName: "IglesiApp v__VERSION__"
-          releaseBody: "Actualización de IglesiApp."
+          releaseBody: ${{ steps.release_notes.outputs.body }}
           releaseDraft: false
           prerelease: false
           args: ${{ matrix.args }}
