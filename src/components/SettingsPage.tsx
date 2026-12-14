@@ -78,6 +78,11 @@ export interface ProjectorConfig {
   bgContrast: number;
   bgSaturate: number;
   bgOverlayOpacity: number;
+  showVerseReference: boolean;
+  showVerseVersion: boolean;
+  verseMetaPosition: "top" | "bottom";
+  verseMetaFontSize: number;
+  activeThemeId?: string | null;
 }
 
 export type SettingsSection =
@@ -103,6 +108,9 @@ interface SettingsPageProps {
   projectorConfig: ProjectorConfig;
   onChangeProjectorConfig: (next: ProjectorConfig) => void;
   projectorBackgroundImage: string | null;
+  onApplyBackgroundImageDataUrl: (
+    dataUrl: string | null
+  ) => Promise<void> | void;
   onPickBackgroundImage: () => Promise<void> | void;
   onClearBackgroundImage: () => Promise<void> | void;
   onPickBackgroundVideo: () => Promise<void> | void;
@@ -473,6 +481,146 @@ function ProjectorStyleFields({
   );
 }
 
+interface SavedThemesSectionProps {
+  inputId: string;
+  themes: HymnalTheme[];
+  activeThemeId: string | null | undefined;
+  draftName: string;
+  onChangeDraftName: (value: string) => void;
+  onApplyTheme: (theme: HymnalTheme) => void;
+  onSaveTheme: () => void;
+  onDeleteTheme: (themeId: string) => void;
+}
+
+function SavedThemesSection({
+  inputId,
+  themes,
+  activeThemeId,
+  draftName,
+  onChangeDraftName,
+  onApplyTheme,
+  onSaveTheme,
+  onDeleteTheme,
+}: SavedThemesSectionProps) {
+  return (
+    <div className="space-y-3 rounded-xl border border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950">
+      <div className="flex items-center justify-between gap-2">
+        <span className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+          Temas guardados
+        </span>
+        <span className="text-xs font-medium text-slate-500 dark:text-slate-400">
+          {themes.length} {themes.length === 1 ? "tema" : "temas"}
+        </span>
+      </div>
+
+      {themes.length === 0 ? (
+        <p className="rounded-xl border border-dashed border-slate-300 bg-white px-3.5 py-3 text-xs text-slate-500 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-400">
+          Aún no tienes temas guardados. Ajusta los colores, letra o fondo abajo
+          y guárdalo con un nombre para usarlo en Biblia e Himnario.
+        </p>
+      ) : (
+        <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
+          {themes.map((theme) => {
+            const isActiveTheme = activeThemeId === theme.id;
+            return (
+              <div
+                key={theme.id}
+                className={`flex items-center gap-2 rounded-xl border px-3 py-2 transition-colors ${
+                  isActiveTheme
+                    ? "border-primary-500 bg-primary-50 text-primary-800 dark:border-primary-400 dark:bg-primary-950/60 dark:text-primary-200"
+                    : "border-slate-200 bg-white text-slate-700 hover:bg-slate-100 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800/80"
+                }`}
+              >
+                <button
+                  type="button"
+                  onClick={() => onApplyTheme(theme)}
+                  className="flex min-w-0 flex-1 items-center gap-2.5 text-left"
+                >
+                  <span
+                    className="relative flex h-8 w-10 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-slate-300/80 text-xs font-bold dark:border-slate-700"
+                    style={{
+                      backgroundColor: theme.style.backgroundColor,
+                      color: theme.style.textColor,
+                      fontFamily: theme.style.fontFamily,
+                    }}
+                  >
+                    {theme.style.backgroundImage ? (
+                      <img
+                        src={theme.style.backgroundImage}
+                        alt=""
+                        className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-75"
+                      />
+                    ) : theme.style.backgroundVideo ? (
+                      <Video
+                        aria-hidden="true"
+                        className="pointer-events-none absolute right-0.5 bottom-0.5 h-3 w-3 opacity-80"
+                      />
+                    ) : null}
+                    <span className="relative z-10">Aa</span>
+                  </span>
+                  <span className="min-w-0 flex-1">
+                    <span className="block truncate text-xs font-semibold">
+                      {theme.name}
+                    </span>
+                    <span className="block text-[10px] opacity-75">
+                      {isActiveTheme ? "Tema activo" : "Clic para aplicar"}
+                    </span>
+                  </span>
+                </button>
+
+                <button
+                  type="button"
+                  onClick={() => onDeleteTheme(theme.id)}
+                  aria-label="Eliminar tema"
+                  title="Eliminar tema"
+                  className="rounded-lg p-1.5 text-slate-400 transition-colors hover:bg-rose-100 hover:text-rose-600 dark:hover:bg-rose-950 dark:hover:text-rose-400"
+                >
+                  <Trash2 className="h-3.5 w-3.5" />
+                </button>
+              </div>
+            );
+          })}
+        </div>
+      )}
+
+      <div className="border-t border-slate-200 pt-3 dark:border-slate-800">
+        <label
+          htmlFor={inputId}
+          className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400"
+        >
+          Guardar configuración actual como tema
+        </label>
+        <div className="flex flex-wrap gap-2">
+          <input
+            id={inputId}
+            type="text"
+            aria-label="Nombre del tema"
+            value={draftName}
+            onChange={(e) => onChangeDraftName(e.target.value)}
+            onKeyDown={(e) => {
+              if (e.key === "Enter") {
+                e.preventDefault();
+                onSaveTheme();
+              }
+            }}
+            placeholder=""
+            className="min-w-0 flex-1 rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 shadow-xs transition-colors focus:border-primary-500 focus:outline-none focus:ring-2 focus:ring-primary-500/30 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:focus:border-primary-400"
+          />
+          <button
+            type="button"
+            disabled={!draftName.trim()}
+            onClick={onSaveTheme}
+            className="inline-flex shrink-0 items-center gap-1.5 rounded-xl bg-primary-600 px-4 py-2 text-xs font-semibold text-white shadow-xs transition-colors hover:bg-primary-700 disabled:opacity-40 dark:bg-primary-500 dark:hover:bg-primary-400"
+          >
+            <Save className="h-3.5 w-3.5" />
+            Guardar tema
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+}
+
 export function SettingsPage({
   onBack,
   isDarkMode,
@@ -482,6 +630,7 @@ export function SettingsPage({
   projectorConfig,
   onChangeProjectorConfig,
   projectorBackgroundImage,
+  onApplyBackgroundImageDataUrl,
   onPickBackgroundImage,
   onClearBackgroundImage,
   onPickBackgroundVideo,
@@ -515,6 +664,7 @@ export function SettingsPage({
   const [loadingAudioFolders, setLoadingAudioFolders] = useState(false);
   const [audioFolderError, setAudioFolderError] = useState<string | null>(null);
   const [themeNameDraft, setThemeNameDraft] = useState("");
+  const [bibleThemeNameDraft, setBibleThemeNameDraft] = useState("");
   const [hymnalPreviewMode, setHymnalPreviewMode] = useState<
     "stanza" | "cover"
   >("stanza");
@@ -729,6 +879,85 @@ export function SettingsPage({
     }
   }
 
+  function handleSaveBibleTheme() {
+    const trimmed = bibleThemeNameDraft.trim();
+    if (!trimmed) return;
+
+    const styleCopy: HymnalProjectorStyle = {
+      fontFamily: projectorConfig.fontFamily,
+      backgroundColor: projectorConfig.backgroundColor,
+      textColor: projectorConfig.textColor,
+      backgroundImage: projectorBackgroundImage,
+      backgroundVideo: projectorConfig.backgroundVideo,
+      bgVideoLoop: projectorConfig.bgVideoLoop,
+      bgVideoFade: projectorConfig.bgVideoFade,
+      bgBlur: projectorConfig.bgBlur,
+      bgBrightness: projectorConfig.bgBrightness,
+      bgContrast: projectorConfig.bgContrast,
+      bgSaturate: projectorConfig.bgSaturate,
+      bgOverlayOpacity: projectorConfig.bgOverlayOpacity,
+    };
+
+    const existing = hymnalConfig.savedThemes.find(
+      (theme) => theme.name.trim().toLowerCase() === trimmed.toLowerCase()
+    );
+
+    if (existing) {
+      onChangeHymnalConfig({
+        ...hymnalConfig,
+        savedThemes: hymnalConfig.savedThemes.map((theme) =>
+          theme.id === existing.id
+            ? { ...theme, name: trimmed, style: styleCopy }
+            : theme
+        ),
+      });
+      onChangeProjectorConfig({
+        ...projectorConfig,
+        activeThemeId: existing.id,
+      });
+    } else {
+      const created: HymnalTheme = {
+        id: createClientId("theme"),
+        name: trimmed,
+        style: styleCopy,
+      };
+      onChangeHymnalConfig({
+        ...hymnalConfig,
+        savedThemes: [...hymnalConfig.savedThemes, created],
+      });
+      onChangeProjectorConfig({
+        ...projectorConfig,
+        activeThemeId: created.id,
+      });
+    }
+    setBibleThemeNameDraft("");
+  }
+
+  async function handleApplyBibleTheme(theme: HymnalTheme) {
+    setBibleMediaError(null);
+    const normalized = normalizeHymnalProjectorStyle(theme.style);
+    onChangeProjectorConfig({
+      ...projectorConfig,
+      fontFamily: normalized.fontFamily,
+      backgroundColor: normalized.backgroundColor,
+      textColor: normalized.textColor,
+      backgroundVideo: normalized.backgroundVideo,
+      bgVideoLoop: normalized.bgVideoLoop,
+      bgVideoFade: normalized.bgVideoFade,
+      bgBlur: normalized.bgBlur,
+      bgBrightness: normalized.bgBrightness,
+      bgContrast: normalized.bgContrast,
+      bgSaturate: normalized.bgSaturate,
+      bgOverlayOpacity: normalized.bgOverlayOpacity,
+      activeThemeId: theme.id,
+    });
+    try {
+      await onApplyBackgroundImageDataUrl(normalized.backgroundImage);
+    } catch (err) {
+      setBibleMediaError(String(err));
+    }
+  }
+
   function handleSaveHymnalTheme() {
     const trimmed = themeNameDraft.trim();
     if (!trimmed) return;
@@ -772,7 +1001,7 @@ export function SettingsPage({
     });
   }
 
-  function handleDeleteHymnalTheme(themeId: string) {
+  function handleDeleteSharedTheme(themeId: string) {
     onChangeHymnalConfig({
       ...hymnalConfig,
       activeThemeId:
@@ -783,6 +1012,12 @@ export function SettingsPage({
         (theme) => theme.id !== themeId
       ),
     });
+    if (projectorConfig.activeThemeId === themeId) {
+      onChangeProjectorConfig({
+        ...projectorConfig,
+        activeThemeId: null,
+      });
+    }
   }
 
   async function handleExportHymnalClick() {
@@ -820,6 +1055,16 @@ export function SettingsPage({
     projectorConfig.backgroundVideo
   );
   const hasBibleBgMedia = Boolean(bibleBgVideoUrl || projectorBackgroundImage);
+  const previewBibleVersion =
+    installedVersions.find((v) => v.id === defaultBibleVersionId)?.id ||
+    installedVersions[0]?.id ||
+    "RVR1960";
+  const biblePreviewMetaText = [
+    projectorConfig.showVerseReference ? "Génesis 1:1" : null,
+    projectorConfig.showVerseVersion ? previewBibleVersion : null,
+  ]
+    .filter(Boolean)
+    .join(" · ");
   const hymnalBgVideoUrl = resolveBackgroundVideoUrl(
     hymnalConfig.projectorStyle.backgroundVideo
   );
@@ -1282,10 +1527,21 @@ export function SettingsPage({
                     Estilo de segunda pantalla de Biblia
                   </h3>
                   <p className="mt-0.5 text-xs text-slate-500 dark:text-slate-400">
-                    Personaliza la letra, colores e imagen o video de fondo al
+                    Personaliza la letra, colores, fondo y temas compartidos al
                     proyectar versículos.
                   </p>
                 </div>
+
+                <SavedThemesSection
+                  inputId="bible-theme-name-input"
+                  themes={hymnalConfig.savedThemes}
+                  activeThemeId={projectorConfig.activeThemeId}
+                  draftName={bibleThemeNameDraft}
+                  onChangeDraftName={setBibleThemeNameDraft}
+                  onApplyTheme={(theme) => void handleApplyBibleTheme(theme)}
+                  onSaveTheme={handleSaveBibleTheme}
+                  onDeleteTheme={handleDeleteSharedTheme}
+                />
 
                 <ProjectorStyleFields
                   idPrefix="projector"
@@ -1304,7 +1560,11 @@ export function SettingsPage({
                     bgOverlayOpacity: projectorConfig.bgOverlayOpacity,
                   }}
                   onChange={(patch) =>
-                    onChangeProjectorConfig({ ...projectorConfig, ...patch })
+                    onChangeProjectorConfig({
+                      ...projectorConfig,
+                      activeThemeId: null,
+                      ...patch,
+                    })
                   }
                   onPickBackgroundImage={handlePickBibleBackgroundImage}
                   onClearBackgroundImage={() => {
@@ -1318,6 +1578,146 @@ export function SettingsPage({
                   }}
                   mediaError={bibleMediaError}
                 />
+
+                <div className="space-y-4 rounded-xl border border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950">
+                  <span className="block text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+                    Cita bíblica y versión
+                  </span>
+
+                  <div className="flex items-center justify-between gap-4">
+                    <div>
+                      <p className="text-xs font-semibold text-slate-700 dark:text-slate-200">
+                        Mostrar cita bíblica
+                      </p>
+                      <p className="text-[11px] text-slate-500 dark:text-slate-400">
+                        Muestra el libro, capítulo y versículo en pantalla
+                      </p>
+                    </div>
+                    <button
+                      type="button"
+                      role="switch"
+                      aria-checked={projectorConfig.showVerseReference}
+                      onClick={() =>
+                        onChangeProjectorConfig({
+                          ...projectorConfig,
+                          showVerseReference:
+                            !projectorConfig.showVerseReference,
+                        })
+                      }
+                      className={`relative inline-flex h-6 w-11 shrink-0 items-center rounded-full transition-colors ${
+                        projectorConfig.showVerseReference
+                          ? "bg-primary-600 hover:bg-primary-700 dark:bg-primary-500 dark:hover:bg-primary-400"
+                          : "bg-slate-300 hover:bg-slate-400 dark:bg-slate-700 dark:hover:bg-slate-600"
+                      }`}
+                    >
+                      <span
+                        className={`inline-block h-4 w-4 transform rounded-full bg-white transition-transform ${
+                          projectorConfig.showVerseReference
+                            ? "translate-x-6"
+                            : "translate-x-1"
+                        }`}
+                      />
+                    </button>
+                  </div>
+
+                  <div className="flex items-center justify-between gap-4 border-t border-slate-200 pt-3 dark:border-slate-800">
+                    <div>
+                      <p className="text-xs font-semibold text-slate-700 dark:text-slate-200">
+                        Mostrar versión de la Biblia
+                      </p>
+                      <p className="text-[11px] text-slate-500 dark:text-slate-400">
+                        Incluye el código de la traducción junto a la cita
+                      </p>
+                    </div>
+                    <button
+                      type="button"
+                      role="switch"
+                      aria-checked={projectorConfig.showVerseVersion}
+                      onClick={() =>
+                        onChangeProjectorConfig({
+                          ...projectorConfig,
+                          showVerseVersion: !projectorConfig.showVerseVersion,
+                        })
+                      }
+                      className={`relative inline-flex h-6 w-11 shrink-0 items-center rounded-full transition-colors ${
+                        projectorConfig.showVerseVersion
+                          ? "bg-primary-600 hover:bg-primary-700 dark:bg-primary-500 dark:hover:bg-primary-400"
+                          : "bg-slate-300 hover:bg-slate-400 dark:bg-slate-700 dark:hover:bg-slate-600"
+                      }`}
+                    >
+                      <span
+                        className={`inline-block h-4 w-4 transform rounded-full bg-white transition-transform ${
+                          projectorConfig.showVerseVersion
+                            ? "translate-x-6"
+                            : "translate-x-1"
+                        }`}
+                      />
+                    </button>
+                  </div>
+
+                  <div className="border-t border-slate-200 pt-3 dark:border-slate-800">
+                    <span className="mb-2 block text-xs font-semibold text-slate-700 dark:text-slate-200">
+                      Posición de cita y versión
+                    </span>
+                    <div className="grid grid-cols-2 gap-2.5">
+                      <button
+                        type="button"
+                        onClick={() =>
+                          onChangeProjectorConfig({
+                            ...projectorConfig,
+                            verseMetaPosition: "top",
+                          })
+                        }
+                        className={`rounded-xl border px-3 py-2 text-xs font-semibold transition-colors ${
+                          projectorConfig.verseMetaPosition === "top"
+                            ? "border-primary-500 bg-primary-50 text-primary-700 dark:border-primary-400 dark:bg-primary-950/60 dark:text-primary-300"
+                            : "border-slate-200 bg-white text-slate-700 hover:bg-slate-100 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
+                        }`}
+                      >
+                        Parte superior
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() =>
+                          onChangeProjectorConfig({
+                            ...projectorConfig,
+                            verseMetaPosition: "bottom",
+                          })
+                        }
+                        className={`rounded-xl border px-3 py-2 text-xs font-semibold transition-colors ${
+                          projectorConfig.verseMetaPosition === "bottom"
+                            ? "border-primary-500 bg-primary-50 text-primary-700 dark:border-primary-400 dark:bg-primary-950/60 dark:text-primary-300"
+                            : "border-slate-200 bg-white text-slate-700 hover:bg-slate-100 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
+                        }`}
+                      >
+                        Parte inferior
+                      </button>
+                    </div>
+                  </div>
+
+                  <label className="block border-t border-slate-200 pt-3 dark:border-slate-800">
+                    <div className="mb-1 flex justify-between text-xs font-semibold text-slate-700 dark:text-slate-200">
+                      <span>Tamaño de cita y versión</span>
+                      <span className="tabular-nums">
+                        {projectorConfig.verseMetaFontSize}%
+                      </span>
+                    </div>
+                    <input
+                      type="range"
+                      min={60}
+                      max={200}
+                      step={5}
+                      value={projectorConfig.verseMetaFontSize}
+                      onChange={(e) =>
+                        onChangeProjectorConfig({
+                          ...projectorConfig,
+                          verseMetaFontSize: Number(e.target.value),
+                        })
+                      }
+                      className="w-full cursor-pointer accent-primary-600 dark:accent-primary-400"
+                    />
+                  </label>
+                </div>
 
                 <div className="space-y-2">
                   <span className="block text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
@@ -1343,7 +1743,7 @@ export function SettingsPage({
                           style={{
                             backgroundColor: `rgba(0, 0, 0, ${projectorConfig.bgOverlayOpacity / 100})`,
                           }}
-                          className="pointer-events-none absolute inset-0"
+                          className="pointer-events-none absolute inset-0 z-[3]"
                         />
                       </>
                     ) : (
@@ -1361,11 +1761,25 @@ export function SettingsPage({
                             style={{
                               backgroundColor: `rgba(0, 0, 0, ${projectorConfig.bgOverlayOpacity / 100})`,
                             }}
-                            className="pointer-events-none absolute inset-0"
+                            className="pointer-events-none absolute inset-0 z-[3]"
                           />
                         </>
                       )
                     )}
+                    {biblePreviewMetaText &&
+                      projectorConfig.verseMetaPosition === "top" && (
+                        <p
+                          style={{
+                            fontSize: `${(0.75 * projectorConfig.verseMetaFontSize) / 100}rem`,
+                            textShadow: hasBibleBgMedia
+                              ? "0 2px 10px rgba(0, 0, 0, 0.55)"
+                              : "none",
+                          }}
+                          className="relative z-10 mb-3 font-bold tracking-wide opacity-80"
+                        >
+                          {biblePreviewMetaText}
+                        </p>
+                      )}
                     <p
                       style={{
                         textShadow: hasBibleBgMedia
@@ -1376,16 +1790,20 @@ export function SettingsPage({
                     >
                       En el principio creó Dios los cielos y la tierra.
                     </p>
-                    <p
-                      style={{
-                        textShadow: hasBibleBgMedia
-                          ? "0 2px 10px rgba(0, 0, 0, 0.55)"
-                          : "none",
-                      }}
-                      className="relative z-10 mt-3 text-xs font-bold opacity-80"
-                    >
-                      Génesis 1:1
-                    </p>
+                    {biblePreviewMetaText &&
+                      projectorConfig.verseMetaPosition === "bottom" && (
+                        <p
+                          style={{
+                            fontSize: `${(0.75 * projectorConfig.verseMetaFontSize) / 100}rem`,
+                            textShadow: hasBibleBgMedia
+                              ? "0 2px 10px rgba(0, 0, 0, 0.55)"
+                              : "none",
+                          }}
+                          className="relative z-10 mt-3 font-bold tracking-wide opacity-80"
+                        >
+                          {biblePreviewMetaText}
+                        </p>
+                      )}
                   </div>
                 </div>
               </div>
@@ -1831,6 +2249,42 @@ export function SettingsPage({
                     />
                   </button>
                 </div>
+
+                <div className="flex items-center justify-between gap-4 border-t border-slate-200 pt-5 dark:border-slate-800">
+                  <div>
+                    <p className="text-sm font-semibold text-slate-900 dark:text-slate-100">
+                      Transición suave (fade) entre diapositivas
+                    </p>
+                    <p className="text-xs text-slate-500 dark:text-slate-400">
+                      Aplica un fundido suave al cambiar de diapositiva tanto en
+                      modo de imágenes como en modo de texto
+                    </p>
+                  </div>
+                  <button
+                    type="button"
+                    role="switch"
+                    aria-checked={hymnalConfig.slideFadeTransition}
+                    onClick={() =>
+                      onChangeHymnalConfig({
+                        ...hymnalConfig,
+                        slideFadeTransition: !hymnalConfig.slideFadeTransition,
+                      })
+                    }
+                    className={`relative inline-flex h-6 w-11 shrink-0 items-center rounded-full transition-colors ${
+                      hymnalConfig.slideFadeTransition
+                        ? "bg-primary-600 hover:bg-primary-700 dark:bg-primary-500 dark:hover:bg-primary-400"
+                        : "bg-slate-300 hover:bg-slate-400 dark:bg-slate-700 dark:hover:bg-slate-600"
+                    }`}
+                  >
+                    <span
+                      className={`inline-block h-4 w-4 transform rounded-full bg-white transition-transform ${
+                        hymnalConfig.slideFadeTransition
+                          ? "translate-x-6"
+                          : "translate-x-1"
+                      }`}
+                    />
+                  </button>
+                </div>
               </div>
 
               <div className="space-y-5 rounded-2xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
@@ -1839,129 +2293,21 @@ export function SettingsPage({
                     Segunda pantalla del Himnario y Temas
                   </h3>
                   <p className="mt-0.5 text-xs text-slate-500 dark:text-slate-400">
-                    Personaliza la apariencia exclusiva para la proyección de
-                    himnos y guarda temas para reutilizarlos al instante.
+                    Personaliza la apariencia para la proyección de himnos y
+                    guarda temas compartidos para usarlos en Biblia e Himnario.
                   </p>
                 </div>
 
-                <div className="space-y-3 rounded-xl border border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950">
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
-                      Temas guardados
-                    </span>
-                    <span className="text-xs font-medium text-slate-500 dark:text-slate-400">
-                      {hymnalConfig.savedThemes.length}{" "}
-                      {hymnalConfig.savedThemes.length === 1 ? "tema" : "temas"}
-                    </span>
-                  </div>
-
-                  {hymnalConfig.savedThemes.length === 0 ? (
-                    <p className="rounded-xl border border-dashed border-slate-300 bg-white px-3.5 py-3 text-xs text-slate-500 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-400">
-                      Aún no tienes temas guardados. Ajusta los colores, letra o
-                      fondo abajo y guárdalo con un nombre.
-                    </p>
-                  ) : (
-                    <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-                      {hymnalConfig.savedThemes.map((theme) => {
-                        const isActiveTheme =
-                          hymnalConfig.activeThemeId === theme.id;
-                        return (
-                          <div
-                            key={theme.id}
-                            className={`flex items-center gap-2 rounded-xl border px-3 py-2 transition-colors ${
-                              isActiveTheme
-                                ? "border-primary-500 bg-primary-50 text-primary-800 dark:border-primary-400 dark:bg-primary-950/60 dark:text-primary-200"
-                                : "border-slate-200 bg-white text-slate-700 hover:bg-slate-100 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800/80"
-                            }`}
-                          >
-                            <button
-                              type="button"
-                              onClick={() => handleApplyHymnalTheme(theme)}
-                              className="flex min-w-0 flex-1 items-center gap-2.5 text-left"
-                            >
-                              <span
-                                className="relative flex h-8 w-10 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-slate-300/80 text-xs font-bold dark:border-slate-700"
-                                style={{
-                                  backgroundColor: theme.style.backgroundColor,
-                                  color: theme.style.textColor,
-                                  fontFamily: theme.style.fontFamily,
-                                }}
-                              >
-                                {theme.style.backgroundImage ? (
-                                  <img
-                                    src={theme.style.backgroundImage}
-                                    alt=""
-                                    className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-75"
-                                  />
-                                ) : theme.style.backgroundVideo ? (
-                                  <Video
-                                    aria-hidden="true"
-                                    className="pointer-events-none absolute right-0.5 bottom-0.5 h-3 w-3 opacity-80"
-                                  />
-                                ) : null}
-                                <span className="relative z-10">Aa</span>
-                              </span>
-                              <span className="min-w-0 flex-1">
-                                <span className="block truncate text-xs font-semibold">
-                                  {theme.name}
-                                </span>
-                                <span className="block text-[10px] opacity-75">
-                                  {isActiveTheme
-                                    ? "Tema activo"
-                                    : "Clic para aplicar"}
-                                </span>
-                              </span>
-                            </button>
-
-                            <button
-                              type="button"
-                              onClick={() => handleDeleteHymnalTheme(theme.id)}
-                              aria-label="Eliminar tema"
-                              title="Eliminar tema"
-                              className="rounded-lg p-1.5 text-slate-400 transition-colors hover:bg-rose-100 hover:text-rose-600 dark:hover:bg-rose-950 dark:hover:text-rose-400"
-                            >
-                              <Trash2 className="h-3.5 w-3.5" />
-                            </button>
-                          </div>
-                        );
-                      })}
-                    </div>
-                  )}
-
-                  <div className="border-t border-slate-200 pt-3 dark:border-slate-800">
-                    <label
-                      htmlFor="hymnal-theme-name-input"
-                      className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400"
-                    >
-                      Guardar configuración actual como tema
-                    </label>
-                    <div className="flex flex-wrap gap-2">
-                      <input
-                        id="hymnal-theme-name-input"
-                        type="text"
-                        value={themeNameDraft}
-                        onChange={(e) => setThemeNameDraft(e.target.value)}
-                        onKeyDown={(e) => {
-                          if (e.key === "Enter") {
-                            e.preventDefault();
-                            handleSaveHymnalTheme();
-                          }
-                        }}
-                        placeholder=""
-                        className="min-w-0 flex-1 rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 shadow-xs transition-colors focus:border-primary-500 focus:outline-none focus:ring-2 focus:ring-primary-500/30 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:focus:border-primary-400"
-                      />
-                      <button
-                        type="button"
-                        disabled={!themeNameDraft.trim()}
-                        onClick={handleSaveHymnalTheme}
-                        className="inline-flex shrink-0 items-center gap-1.5 rounded-xl bg-primary-600 px-4 py-2 text-xs font-semibold text-white shadow-xs transition-colors hover:bg-primary-700 disabled:opacity-40 dark:bg-primary-500 dark:hover:bg-primary-400"
-                      >
-                        <Save className="h-3.5 w-3.5" />
-                        Guardar tema
-                      </button>
-                    </div>
-                  </div>
-                </div>
+                <SavedThemesSection
+                  inputId="hymnal-theme-name-input"
+                  themes={hymnalConfig.savedThemes}
+                  activeThemeId={hymnalConfig.activeThemeId}
+                  draftName={themeNameDraft}
+                  onChangeDraftName={setThemeNameDraft}
+                  onApplyTheme={handleApplyHymnalTheme}
+                  onSaveTheme={handleSaveHymnalTheme}
+                  onDeleteTheme={handleDeleteSharedTheme}
+                />
 
                 <ProjectorStyleFields
                   idPrefix="hymnal-projector"
@@ -2032,7 +2378,7 @@ export function SettingsPage({
                           style={{
                             backgroundColor: `rgba(0, 0, 0, ${hymnalConfig.projectorStyle.bgOverlayOpacity / 100})`,
                           }}
-                          className="pointer-events-none absolute inset-0"
+                          className="pointer-events-none absolute inset-0 z-[3]"
                         />
                       </>
                     ) : (
@@ -2050,7 +2396,7 @@ export function SettingsPage({
                             style={{
                               backgroundColor: `rgba(0, 0, 0, ${hymnalConfig.projectorStyle.bgOverlayOpacity / 100})`,
                             }}
-                            className="pointer-events-none absolute inset-0"
+                            className="pointer-events-none absolute inset-0 z-[3]"
                           />
                         </>
                       )

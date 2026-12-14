@@ -50,10 +50,22 @@ pub struct ProjectorStyle {
     pub bg_saturate: f32,
     #[serde(default = "default_overlay")]
     pub bg_overlay_opacity: f32,
+    #[serde(default = "default_true")]
+    pub show_verse_reference: bool,
+    #[serde(default = "default_true")]
+    pub show_verse_version: bool,
+    #[serde(default = "default_meta_position")]
+    pub verse_meta_position: String,
+    #[serde(default = "default_hundred")]
+    pub verse_meta_font_size: f32,
 }
 
 fn default_true() -> bool {
     true
+}
+
+fn default_meta_position() -> String {
+    "bottom".to_string()
 }
 
 fn default_hundred() -> f32 {
@@ -79,6 +91,10 @@ impl Default for ProjectorStyle {
             bg_contrast: 100.0,
             bg_saturate: 100.0,
             bg_overlay_opacity: 35.0,
+            show_verse_reference: true,
+            show_verse_version: true,
+            verse_meta_position: "bottom".to_string(),
+            verse_meta_font_size: 100.0,
         }
     }
 }
@@ -117,6 +133,8 @@ pub struct ProjectedHymnSlide {
     pub show_hymn_number: Option<bool>,
     #[serde(default)]
     pub show_current_stanza: Option<bool>,
+    #[serde(default)]
+    pub slide_fade_transition: Option<bool>,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize, Default)]

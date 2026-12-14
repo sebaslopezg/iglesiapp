@@ -26,6 +26,8 @@ function buildHymnFooterText(
   return text || null;
 }
 
+const SLIDE_FADE_MS = 350;
+
 const DEFAULT_STATE: ProjectorState = {
   verse: null,
   hymn_slide: null,
@@ -42,6 +44,10 @@ const DEFAULT_STATE: ProjectorState = {
     bg_contrast: 100,
     bg_saturate: 100,
     bg_overlay_opacity: 35,
+    show_verse_reference: true,
+    show_verse_version: true,
+    verse_meta_position: "bottom",
+    verse_meta_font_size: 100,
   },
   is_blanked: false,
 };
@@ -53,8 +59,14 @@ export function ProjectorView() {
   const [failedImageUrl, setFailedImageUrl] = useState<string | null>(null);
   const [failedVideoUrl, setFailedVideoUrl] = useState<string | null>(null);
 
+  const [baseImageUrl, setBaseImageUrl] = useState<string | null>(null);
+  const [incomingImageUrl, setIncomingImageUrl] = useState<string | null>(null);
+  const [incomingVisible, setIncomingVisible] = useState(false);
+
   const containerRef = useRef<HTMLDivElement | null>(null);
   const textRef = useRef<HTMLDivElement | null>(null);
+  const imageFadeTimerRef = useRef<number | null>(null);
+  const imageFadeRafRef = useRef<number | null>(null);
 
   useEffect(() => {
     let disposed = false;
@@ -111,11 +123,28 @@ export function ProjectorView() {
     return () => observer.disconnect();
   }, []);
 
+  useEffect(() => {
+    return () => {
+      if (imageFadeTimerRef.current !== null) {
+        window.clearTimeout(imageFadeTimerRef.current);
+      }
+      if (imageFadeRafRef.current !== null) {
+        cancelAnimationFrame(imageFadeRafRef.current);
+      }
+    };
+  }, []);
+
   const hymnSlide = state.hymn_slide ?? null;
   const effectiveStyle = hymnSlide?.style ?? state.style;
   const showFooterTitle = hymnSlide?.show_footer_title ?? true;
   const showHymnNumber = hymnSlide?.show_hymn_number ?? true;
   const showCurrentStanza = hymnSlide?.show_current_stanza ?? true;
+  const slideFadeTransition = hymnSlide?.slide_fade_transition ?? false;
+
+  const showVerseReference = effectiveStyle.show_verse_reference ?? true;
+  const showVerseVersion = effectiveStyle.show_verse_version ?? true;
+  const verseMetaPosition = effectiveStyle.verse_meta_position ?? "bottom";
+  const verseMetaFontSize = effectiveStyle.verse_meta_font_size ?? 100;
 
   const showHymn = Boolean(hymnSlide && !state.is_blanked);
   const showVerse = Boolean(!hymnSlide && state.verse && !state.is_blanked);
@@ -129,6 +158,77 @@ export function ProjectorView() {
   const showSlideImage = Boolean(
     slideImageUrl && failedImageUrl !== slideImageUrl
   );
+
+  useEffect(() => {
+    if (imageFadeTimerRef.current !== null) {
+      window.clearTimeout(imageFadeTimerRef.current);
+      imageFadeTimerRef.current = null;
+    }
+    if (imageFadeRafRef.current !== null) {
+      cancelAnimationFrame(imageFadeRafRef.current);
+      imageFadeRafRef.current = null;
+    }
+
+    if (!showSlideImage || !slideImageUrl) {
+      setBaseImageUrl(null);
+      setIncomingImageUrl(null);
+      setIncomingVisible(false);
+      return;
+    }
+
+    if (!baseImageUrl) {
+      setBaseImageUrl(slideImageUrl);
+      setIncomingImageUrl(null);
+      setIncomingVisible(false);
+      return;
+    }
+
+    if (slideImageUrl === baseImageUrl) {
+      setIncomingImageUrl(null);
+      setIncomingVisible(false);
+      return;
+    }
+
+    setIncomingImageUrl(slideImageUrl);
+    setIncomingVisible(false);
+  }, [slideImageUrl, showSlideImage, baseImageUrl]);
+
+  function handleIncomingImageLoad(
+    loadedUrl: string,
+    imgEl: HTMLImageElement
+  ) {
+    const commit = () => {
+      if (loadedUrl !== slideImageUrl) return;
+      if (!slideFadeTransition) {
+        setBaseImageUrl(loadedUrl);
+        setIncomingImageUrl(null);
+        setIncomingVisible(false);
+        return;
+      }
+      if (imageFadeRafRef.current !== null) {
+        cancelAnimationFrame(imageFadeRafRef.current);
+      }
+      imageFadeRafRef.current = requestAnimationFrame(() => {
+        imageFadeRafRef.current = null;
+        setIncomingVisible(true);
+      });
+      if (imageFadeTimerRef.current !== null) {
+        window.clearTimeout(imageFadeTimerRef.current);
+      }
+      imageFadeTimerRef.current = window.setTimeout(() => {
+        imageFadeTimerRef.current = null;
+        setBaseImageUrl(loadedUrl);
+        setIncomingImageUrl(null);
+        setIncomingVisible(false);
+      }, SLIDE_FADE_MS + 20);
+    };
+
+    if (typeof imgEl.decode === "function") {
+      imgEl.decode().catch(() => {}).finally(commit);
+    } else {
+      commit();
+    }
+  }
 
   useLayoutEffect(() => {
     const container = containerRef.current;
@@ -179,6 +279,10 @@ export function ProjectorView() {
     showFooterTitle,
     showHymnNumber,
     showCurrentStanza,
+    showVerseReference,
+    showVerseVersion,
+    verseMetaPosition,
+    verseMetaFontSize,
     showSlideImage,
     state.is_blanked,
     resizeTick,
@@ -209,6 +313,41 @@ export function ProjectorView() {
         )
       : null;
 
+  const verseMetaText =
+    showVerse && state.verse
+      ? [
+          showVerseReference ? state.verse.reference : null,
+          showVerseVersion && state.verse.version_id
+            ? state.verse.version_id
+            : null,
+        ]
+          .filter(Boolean)
+          .join(" · ") || null
+      : null;
+
+  const verseMetaElement = verseMetaText ? (
+    <div
+      className={`relative z-10 shrink-0 text-center ${
+        verseMetaPosition === "top" ? "mb-6" : "mt-6"
+      }`}
+    >
+      <p
+        style={{
+          fontSize: `calc(clamp(20px, 2.4vw, 42px) * ${verseMetaFontSize / 100})`,
+          textShadow: hasBgMedia ? "0 2px 12px rgba(0, 0, 0, 0.55)" : "none",
+        }}
+        className="font-bold tracking-wide opacity-85"
+      >
+        {verseMetaText}
+      </p>
+    </div>
+  ) : null;
+
+  const hymnSlideAnimKey =
+    hymnSlide && slideFadeTransition
+      ? `${hymnSlide.hymn_number}-${hymnSlide.slide_index}`
+      : undefined;
+
   return (
     <div
       style={{
@@ -218,19 +357,38 @@ export function ProjectorView() {
       }}
       className="relative flex h-screen w-screen select-none flex-col overflow-hidden px-[6vw] py-[6vh] transition-colors duration-200"
     >
+      <style>{`@keyframes projectorSlideFadeIn { from { opacity: 0; } to { opacity: 1; } }`}</style>
+
       {state.is_blanked && hymnSlide?.use_slide_image && (
         <div className="absolute inset-0 z-20 bg-black" />
       )}
 
-      {showSlideImage && slideImageUrl && (
+      {showSlideImage && baseImageUrl && (
         <div className="absolute inset-0 z-20 flex items-center justify-center bg-black">
           <img
-            key={slideImageUrl}
-            src={slideImageUrl}
+            src={baseImageUrl}
             alt=""
-            onError={() => setFailedImageUrl(slideImageUrl)}
-            className="h-full w-full object-contain"
+            onError={() => setFailedImageUrl(baseImageUrl)}
+            className="absolute inset-0 h-full w-full object-contain"
           />
+          {incomingImageUrl && (
+            <img
+              key={incomingImageUrl}
+              src={incomingImageUrl}
+              alt=""
+              onLoad={(e) =>
+                handleIncomingImageLoad(incomingImageUrl, e.currentTarget)
+              }
+              onError={() => setFailedImageUrl(incomingImageUrl)}
+              style={{
+                opacity: incomingVisible ? 1 : 0,
+                transition: slideFadeTransition
+                  ? `opacity ${SLIDE_FADE_MS}ms ease-in-out`
+                  : "none",
+              }}
+              className="absolute inset-0 h-full w-full object-contain"
+            />
+          )}
         </div>
       )}
 
@@ -246,6 +404,7 @@ export function ProjectorView() {
           <div
             style={{
               backgroundColor: `rgba(0, 0, 0, ${effectiveStyle.bg_overlay_opacity / 100})`,
+              zIndex: 3,
             }}
             className="pointer-events-none absolute inset-0"
           />
@@ -269,17 +428,23 @@ export function ProjectorView() {
         </>
       )}
 
+      {verseMetaPosition === "top" && verseMetaElement}
+
       <div
         ref={containerRef}
         className="relative z-10 flex min-h-0 flex-1 items-center justify-center overflow-hidden"
       >
         {showHymn && !showSlideImage && hymnSlide && hymnSlide.kind === "cover" && (
           <div
+            key={hymnSlideAnimKey}
             ref={textRef}
             style={{
               fontSize: `${fittedFontSize}px`,
               lineHeight: 1.2,
               textShadow,
+              animation: slideFadeTransition
+                ? `projectorSlideFadeIn ${SLIDE_FADE_MS}ms ease-in-out`
+                : undefined,
             }}
             className="flex w-full flex-col items-center justify-center gap-[0.35em] break-words text-center"
           >
@@ -313,11 +478,15 @@ export function ProjectorView() {
 
         {showHymn && !showSlideImage && hymnSlide && hymnSlide.kind !== "cover" && (
           <div
+            key={hymnSlideAnimKey}
             ref={textRef}
             style={{
               fontSize: `${fittedFontSize}px`,
               lineHeight: 1.32,
               textShadow,
+              animation: slideFadeTransition
+                ? `projectorSlideFadeIn ${SLIDE_FADE_MS}ms ease-in-out`
+                : undefined,
             }}
             className="w-full break-words text-center font-semibold tracking-tight"
           >
@@ -353,7 +522,7 @@ export function ProjectorView() {
         )}
       </div>
 
-      {showHymn && !showSlideImage && hymnFooterText && (
+      {showHymn && !showSlideImage && hymnSlide && hymnFooterText && (
         <footer className="relative z-10 mt-6 shrink-0 text-center">
           <p
             style={{
@@ -369,22 +538,7 @@ export function ProjectorView() {
         </footer>
       )}
 
-      {showVerse && state.verse && (
-        <footer className="relative z-10 mt-6 shrink-0 text-center">
-          <p
-            style={{
-              fontSize: "clamp(20px, 2.4vw, 42px)",
-              textShadow: hasBgMedia
-                ? "0 2px 12px rgba(0, 0, 0, 0.55)"
-                : "none",
-            }}
-            className="font-bold tracking-wide opacity-85"
-          >
-            {state.verse.reference}
-            {state.verse.version_id ? ` · ${state.verse.version_id}` : ""}
-          </p>
-        </footer>
-      )}
+      {verseMetaPosition === "bottom" && verseMetaElement}
     </div>
   );
 }

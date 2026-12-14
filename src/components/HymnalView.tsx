@@ -16,11 +16,12 @@ import {
   FileText,
   FolderOpen,
   GripVertical,
+  Hash,
   Image as ImageIcon,
   ListMusic,
   ListPlus,
+  ListVideo,
   Loader2,
-  MonitorOff,
   MonitorUp,
   Music,
   PanelLeftClose,
@@ -31,6 +32,7 @@ import {
   Plus,
   Repeat,
   Search,
+  Shuffle,
   Square,
   Star,
   Timer,
@@ -47,7 +49,9 @@ import {
   FavoriteHymnItem,
   fetchHymnalAudioFolders,
   filterHymns,
+  filterHymnsByNumber,
   findActiveSlideIndex,
+  formatHymnDurationMs,
   formatTimeMs,
   hasReliableSlideTimings,
   HymnalAudioFoldersStatus,
@@ -55,6 +59,7 @@ import {
   HymnalManifest,
   HymnEntry,
   HymnPlaylist,
+  HymnSearchMatch,
   loadHymnalFavorites,
   loadHymnalManifest,
   loadHymnalPlaylists,
@@ -64,8 +69,11 @@ import {
   resolveHymnalSlideImageUrl,
   saveHymnalFavorites,
   saveHymnalPlaylists,
+  searchHymnsWithMatches,
+  splitNormalizedHighlights,
 } from "../services/hymnalService";
 import {
+  closeProjectorWindow,
   hymnalStyleToProjectorStyle,
   ProjectedHymnSlide,
 } from "../services/projectorService";
@@ -87,7 +95,6 @@ interface ActivePlaylistContext {
 interface HymnalViewProps {
   isActive: boolean;
   projectorEnabled: boolean;
-  isProjectorBlanked: boolean;
   projectedHymnSlide: ProjectedHymnSlide | null;
   isHymnLive: boolean;
   shortcutsDisabled: boolean;
@@ -100,9 +107,7 @@ interface HymnalViewProps {
     slide: ProjectedHymnSlide,
     options?: { openIfClosed?: boolean; preserveBlank?: boolean }
   ) => void;
-  onToggleProjectorEnabled: () => void;
-  onCloseProjector: () => void;
-  onToggleProjectorBlanked: () => void;
+  onToggleProjectorEnabled?: () => void;
   onToggleUseSlideImages?: (useSlideImages: boolean) => void;
   onPlaybackStateChange?: (playing: boolean) => void;
   onModalOpenChange?: (open: boolean) => void;
@@ -140,6 +145,7 @@ function buildProjectedSlidePayload(
     show_footer_title: hymnalConfig.showFooterTitle,
     show_hymn_number: hymnalConfig.showHymnNumber,
     show_current_stanza: hymnalConfig.showCurrentStanza,
+    slide_fade_transition: hymnalConfig.slideFadeTransition,
   };
 }
 
@@ -147,10 +153,24 @@ function trackModeLabel(mode: AudioTrackMode): string {
   return mode === "sung" ? "Cantado" : "Instrumental";
 }
 
+function renderHighlightedSegments(text: string, tokens: string[]) {
+  return splitNormalizedHighlights(text, tokens).map((seg, idx) =>
+    seg.highlighted ? (
+      <mark
+        key={idx}
+        className="rounded bg-amber-200/85 px-0.5 font-semibold text-slate-950 dark:bg-amber-400/30 dark:text-amber-100"
+      >
+        {seg.text}
+      </mark>
+    ) : (
+      <span key={idx}>{seg.text}</span>
+    )
+  );
+}
+
 export function HymnalView({
   isActive,
   projectorEnabled,
-  isProjectorBlanked,
   projectedHymnSlide,
   isHymnLive,
   shortcutsDisabled,
@@ -161,8 +181,6 @@ export function HymnalView({
   onOpenHymnalSettings,
   onProjectHymnSlide,
   onToggleProjectorEnabled,
-  onCloseProjector,
-  onToggleProjectorBlanked,
   onToggleUseSlideImages,
   onPlaybackStateChange,
   onModalOpenChange,
@@ -183,6 +201,7 @@ export function HymnalView({
     return localStorage.getItem(SIDEBAR_OPEN_STORAGE_KEY) !== "false";
   });
   const [searchQuery, setSearchQuery] = useState("");
+  const [numberQuery, setNumberQuery] = useState("");
   const [favoritesQuery, setFavoritesQuery] = useState("");
   const [selectedHymnNumber, setSelectedHymnNumber] = useState<number>(1);
   const [activeSlideIndex, setActiveSlideIndex] = useState(0);
@@ -235,6 +254,14 @@ export function HymnalView({
     return localStorage.getItem(MUTED_STORAGE_KEY) === "true";
   });
 
+  const [previewBaseImageUrl, setPreviewBaseImageUrl] = useState<string | null>(
+    null
+  );
+  const [previewIncomingImageUrl, setPreviewIncomingImageUrl] = useState<
+    string | null
+  >(null);
+  const [previewIncomingVisible, setPreviewIncomingVisible] = useState(false);
+
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const activeSlideIndexRef = useRef(0);
   const pendingSeekMsRef = useRef<number | null>(null);
@@ -242,6 +269,10 @@ export function HymnalView({
   const scheduledStopTriggeredRef = useRef(false);
   const lastStopSignalRef = useRef(stopSignal);
   const thumbRefs = useRef<Record<number, HTMLButtonElement | null>>({});
+  const playedPlaylistItemIdsRef = useRef<Set<string>>(new Set());
+  const previewFadeTimerRef = useRef<number | null>(null);
+  const previewFadeRafRef = useRef<number | null>(null);
+  const activeSlideImageUrlRef = useRef<string | null>(null);
 
   useEffect(() => {
     onPlaybackStateChange?.(isPlaying);
@@ -368,10 +399,24 @@ export function HymnalView({
 
   const searchIndex = useMemo(() => buildHymnSearchIndex(hymns), [hymns]);
 
-  const filteredHymns = useMemo(
-    () => filterHymns(hymns, searchQuery, searchIndex),
-    [hymns, searchQuery, searchIndex]
-  );
+  const searchResults = useMemo<HymnSearchMatch[]>(() => {
+    const byNumber = numberQuery.trim()
+      ? filterHymnsByNumber(hymns, numberQuery)
+      : hymns;
+
+    if (searchQuery.trim()) {
+      return searchHymnsWithMatches(byNumber, searchQuery, searchIndex);
+    }
+
+    return byNumber.map((hymn) => ({
+      hymn,
+      matchedBy: "number",
+      score: 0,
+      snippetLabel: null,
+      snippetText: null,
+      matchedTokens: [],
+    }));
+  }, [hymns, numberQuery, searchQuery, searchIndex]);
 
   const filteredFavorites = useMemo(() => {
     const resolved = favorites
@@ -527,6 +572,90 @@ export function HymnalView({
     img.src = nextSlideImageUrl;
   }, [nextSlideImageUrl]);
 
+  activeSlideImageUrlRef.current = activeSlideImageUrl;
+
+  useEffect(() => {
+    return () => {
+      if (previewFadeTimerRef.current !== null) {
+        window.clearTimeout(previewFadeTimerRef.current);
+      }
+      if (previewFadeRafRef.current !== null) {
+        cancelAnimationFrame(previewFadeRafRef.current);
+      }
+    };
+  }, []);
+
+  useEffect(() => {
+    if (previewFadeTimerRef.current !== null) {
+      window.clearTimeout(previewFadeTimerRef.current);
+      previewFadeTimerRef.current = null;
+    }
+    if (previewFadeRafRef.current !== null) {
+      cancelAnimationFrame(previewFadeRafRef.current);
+      previewFadeRafRef.current = null;
+    }
+
+    if (!showActiveSlideImage || !activeSlideImageUrl) {
+      setPreviewBaseImageUrl(null);
+      setPreviewIncomingImageUrl(null);
+      setPreviewIncomingVisible(false);
+      return;
+    }
+
+    if (!previewBaseImageUrl) {
+      setPreviewBaseImageUrl(activeSlideImageUrl);
+      setPreviewIncomingImageUrl(null);
+      setPreviewIncomingVisible(false);
+      return;
+    }
+
+    if (activeSlideImageUrl === previewBaseImageUrl) {
+      setPreviewIncomingImageUrl(null);
+      setPreviewIncomingVisible(false);
+      return;
+    }
+
+    setPreviewIncomingImageUrl(activeSlideImageUrl);
+    setPreviewIncomingVisible(false);
+  }, [activeSlideImageUrl, showActiveSlideImage, previewBaseImageUrl]);
+
+  const handlePreviewIncomingImageLoad = useCallback(
+    (loadedUrl: string, imgEl: HTMLImageElement) => {
+      const commit = () => {
+        if (loadedUrl !== activeSlideImageUrlRef.current) return;
+        if (!hymnalConfig.slideFadeTransition) {
+          setPreviewBaseImageUrl(loadedUrl);
+          setPreviewIncomingImageUrl(null);
+          setPreviewIncomingVisible(false);
+          return;
+        }
+        if (previewFadeRafRef.current !== null) {
+          cancelAnimationFrame(previewFadeRafRef.current);
+        }
+        previewFadeRafRef.current = requestAnimationFrame(() => {
+          previewFadeRafRef.current = null;
+          setPreviewIncomingVisible(true);
+        });
+        if (previewFadeTimerRef.current !== null) {
+          window.clearTimeout(previewFadeTimerRef.current);
+        }
+        previewFadeTimerRef.current = window.setTimeout(() => {
+          previewFadeTimerRef.current = null;
+          setPreviewBaseImageUrl(loadedUrl);
+          setPreviewIncomingImageUrl(null);
+          setPreviewIncomingVisible(false);
+        }, 370);
+      };
+
+      if (typeof imgEl.decode === "function") {
+        imgEl.decode().catch(() => {}).finally(commit);
+      } else {
+        commit();
+      }
+    },
+    [hymnalConfig.slideFadeTransition]
+  );
+
   const totalDurationMs =
     audioDurationMs ?? activeAudioMeta?.durationMs ?? null;
 
@@ -669,6 +798,9 @@ export function HymnalView({
       setAudioError(null);
       setActiveSlideIndex(0);
       activeSlideIndexRef.current = 0;
+      if (!options?.playlistContext) {
+        playedPlaylistItemIdsRef.current.clear();
+      }
       setActivePlaylistContext(options?.playlistContext ?? null);
 
       if (options?.projectOnLoad) {
@@ -769,11 +901,24 @@ export function HymnalView({
   );
 
   const handleSelectPlaylistItem = useCallback(
-    (playlist: HymnPlaylist, itemIndex: number, autoPlay: boolean) => {
+    (
+      playlist: HymnPlaylist,
+      itemIndex: number,
+      autoPlay: boolean,
+      selectOptions?: { resetPlayed?: boolean }
+    ) => {
       const item = playlist.items[itemIndex];
       if (!item) return;
       const hymn = hymnsByNumber.get(item.hymnNumber);
       if (!hymn) return;
+      if (
+        selectOptions?.resetPlayed ||
+        activePlaylistContext?.playlistId !== playlist.id
+      ) {
+        playedPlaylistItemIdsRef.current = new Set([item.id]);
+      } else {
+        playedPlaylistItemIdsRef.current.add(item.id);
+      }
       const shouldProject =
         autoPlay && (projectorEnabled || hymnalConfig.autoOpenProjectorOnPlay);
       loadHymnSelection(hymn, {
@@ -786,11 +931,28 @@ export function HymnalView({
       });
     },
     [
+      activePlaylistContext?.playlistId,
       hymnsByNumber,
       projectorEnabled,
       hymnalConfig.autoOpenProjectorOnPlay,
       loadHymnSelection,
     ]
+  );
+
+  const handlePlayPlaylist = useCallback(
+    (playlist: HymnPlaylist) => {
+      const validIndices = playlist.items
+        .map((item, idx) => (hymnsByNumber.has(item.hymnNumber) ? idx : -1))
+        .filter((idx) => idx >= 0);
+      if (validIndices.length === 0) return;
+      const startIndex = playlist.shuffle
+        ? validIndices[Math.floor(Math.random() * validIndices.length)]
+        : validIndices[0];
+      handleSelectPlaylistItem(playlist, startIndex, true, {
+        resetPlayed: true,
+      });
+    },
+    [hymnsByNumber, handleSelectPlaylistItem]
   );
 
   const seekAudioToMs = useCallback(
@@ -963,6 +1125,7 @@ export function HymnalView({
   useEffect(() => {
     if (stopSignal === lastStopSignalRef.current) return;
     lastStopSignalRef.current = stopSignal;
+    playedPlaylistItemIdsRef.current.clear();
     setActivePlaylistContext(null);
     handleStopAudio();
   }, [stopSignal, handleStopAudio]);
@@ -974,14 +1137,66 @@ export function HymnalView({
           (pl) => pl.id === activePlaylistContext.playlistId
         );
         if (playlist && playlist.autoPlayNext && playlist.items.length > 0) {
-          const nextIndex = activePlaylistContext.itemIndex + 1;
-          if (nextIndex < playlist.items.length) {
-            handleSelectPlaylistItem(playlist, nextIndex, true);
-            return;
-          }
-          if (playlist.loop) {
-            handleSelectPlaylistItem(playlist, 0, true);
-            return;
+          if (playlist.shuffle) {
+            const currentItem =
+              playlist.items[activePlaylistContext.itemIndex];
+            if (currentItem) {
+              playedPlaylistItemIdsRef.current.add(currentItem.id);
+            }
+
+            const unplayedIndices: number[] = [];
+            for (let idx = 0; idx < playlist.items.length; idx += 1) {
+              const candidate = playlist.items[idx];
+              if (
+                hymnsByNumber.has(candidate.hymnNumber) &&
+                !playedPlaylistItemIdsRef.current.has(candidate.id)
+              ) {
+                unplayedIndices.push(idx);
+              }
+            }
+
+            if (unplayedIndices.length > 0) {
+              const nextIndex =
+                unplayedIndices[
+                  Math.floor(Math.random() * unplayedIndices.length)
+                ];
+              handleSelectPlaylistItem(playlist, nextIndex, true);
+              return;
+            }
+
+            if (playlist.loop) {
+              const validIndices = playlist.items
+                .map((item, idx) =>
+                  hymnsByNumber.has(item.hymnNumber) ? idx : -1
+                )
+                .filter((idx) => idx >= 0);
+              const candidateIndices =
+                validIndices.length > 1
+                  ? validIndices.filter(
+                      (idx) => idx !== activePlaylistContext.itemIndex
+                    )
+                  : validIndices;
+              if (candidateIndices.length > 0) {
+                const nextIndex =
+                  candidateIndices[
+                    Math.floor(Math.random() * candidateIndices.length)
+                  ];
+                handleSelectPlaylistItem(playlist, nextIndex, true, {
+                  resetPlayed: true,
+                });
+                return;
+              }
+            }
+          } else {
+            const nextIndex = activePlaylistContext.itemIndex + 1;
+            if (nextIndex < playlist.items.length) {
+              handleSelectPlaylistItem(playlist, nextIndex, true);
+              return;
+            }
+            if (playlist.loop) {
+              handleSelectPlaylistItem(playlist, 0, true);
+              return;
+            }
           }
         }
       }
@@ -991,16 +1206,22 @@ export function HymnalView({
         setCurrentMs(totalDurationMs);
       }
       if (hymnalConfig.closeProjectorOnHymnEnd) {
-        onCloseProjector();
+        if (projectorEnabled && onToggleProjectorEnabled) {
+          onToggleProjectorEnabled();
+        } else {
+          closeProjectorWindow().catch(() => {});
+        }
       }
     },
     [
       activePlaylistContext,
       playlists,
+      hymnsByNumber,
       handleSelectPlaylistItem,
       totalDurationMs,
       hymnalConfig.closeProjectorOnHymnEnd,
-      onCloseProjector,
+      projectorEnabled,
+      onToggleProjectorEnabled,
     ]
   );
 
@@ -1219,6 +1440,7 @@ export function HymnalView({
       name: trimmed,
       autoPlayNext: true,
       loop: false,
+      shuffle: false,
       items: [],
       createdAt: new Date().toISOString(),
     };
@@ -1275,6 +1497,7 @@ export function HymnalView({
         name: trimmed,
         autoPlayNext: true,
         loop: false,
+        shuffle: false,
         items: [newItem],
         createdAt: new Date().toISOString(),
       };
@@ -1288,7 +1511,9 @@ export function HymnalView({
   const handleUpdatePlaylistSettings = useCallback(
     (
       playlistId: string,
-      patch: Partial<Pick<HymnPlaylist, "name" | "autoPlayNext" | "loop">>
+      patch: Partial<
+        Pick<HymnPlaylist, "name" | "autoPlayNext" | "loop" | "shuffle">
+      >
     ) => {
       setPlaylists((prev) =>
         prev.map((pl) => (pl.id === playlistId ? { ...pl, ...patch } : pl))
@@ -1556,53 +1781,15 @@ export function HymnalView({
           )}
           <button
             type="button"
-            onClick={onToggleProjectorEnabled}
-            className={`inline-flex items-center gap-1.5 rounded-xl border px-3 py-1.5 text-xs font-semibold transition-colors ${
-              projectorEnabled
-                ? "border-slate-300 bg-slate-50 text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200 dark:hover:bg-slate-800"
-                : "border-primary-600 bg-primary-50 text-primary-700 hover:bg-primary-100 dark:border-primary-500 dark:bg-primary-950/60 dark:text-primary-300 dark:hover:border-primary-400 dark:hover:bg-primary-900/70"
-            }`}
-          >
-            {projectorEnabled ? (
-              <>
-                <MonitorOff className="h-3.5 w-3.5" />
-                Cerrar proyector
-              </>
-            ) : (
-              <>
-                <MonitorUp className="h-3.5 w-3.5" />
-                Abrir proyector
-              </>
-            )}
-          </button>
-
-          {projectorEnabled && (
-            <button
-              type="button"
-              onClick={onToggleProjectorBlanked}
-              className={`inline-flex items-center gap-1.5 rounded-xl border px-3 py-1.5 text-xs font-semibold transition-colors ${
-                isProjectorBlanked
-                  ? "border-amber-400 bg-amber-100 text-amber-900 hover:bg-amber-200 dark:border-amber-700 dark:bg-amber-950 dark:text-amber-200 dark:hover:bg-amber-900/80"
-                  : "border-slate-300 bg-slate-50 text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200 dark:hover:bg-slate-800"
-              }`}
-            >
-              {isProjectorBlanked
-                ? "Quitar pantalla en negro"
-                : "Pantalla en negro"}
-            </button>
-          )}
-
-          <button
-            type="button"
             disabled={!selectedHymn || !activeSlide}
             onClick={handleProjectCurrentSlide}
             className={`inline-flex items-center gap-1.5 rounded-xl px-3.5 py-1.5 text-xs font-semibold text-white shadow-xs transition-colors disabled:opacity-40 ${
-              isCurrentHymnProjected && !isProjectorBlanked
+              isCurrentHymnProjected
                 ? "bg-primary-600 ring-2 ring-primary-500/40 hover:bg-primary-700 dark:bg-primary-500 dark:ring-primary-400/40 dark:hover:bg-primary-400"
                 : "bg-primary-600 hover:bg-primary-700 dark:bg-primary-500 dark:hover:bg-primary-400"
             }`}
           >
-            {isCurrentHymnProjected && !isProjectorBlanked ? (
+            {isCurrentHymnProjected ? (
               <span
                 className="h-2 w-2 rounded-full bg-emerald-300 shadow-[0_0_6px_rgba(110,231,183,0.85)]"
                 aria-hidden="true"
@@ -1610,7 +1797,7 @@ export function HymnalView({
             ) : (
               <MonitorUp className="h-3.5 w-3.5" />
             )}
-            {isCurrentHymnProjected && !isProjectorBlanked
+            {isCurrentHymnProjected
               ? "Proyectando en vivo"
               : "Proyectar diapositiva"}
           </button>
@@ -1685,52 +1872,112 @@ export function HymnalView({
           {sidebarTab === "all" && (
             <>
               <div className="border-b border-slate-200 p-4 dark:border-slate-800">
-                <label
-                  htmlFor="hymn-search-input"
-                  className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400"
-                >
-                  Buscar himno por número o título
-                </label>
-                <div className="relative flex items-center">
-                  <Search className="pointer-events-none absolute left-3.5 h-4 w-4 text-slate-400" />
-                  <input
-                    id="hymn-search-input"
-                    type="text"
-                    value={searchQuery}
-                    onChange={(e) => setSearchQuery(e.target.value)}
-                    autoComplete="off"
-                    autoCorrect="off"
-                    autoCapitalize="off"
-                    spellCheck={false}
-                    placeholder=""
-                    className="w-full rounded-xl border border-slate-300 bg-slate-50 py-2.5 pl-10 pr-9 text-sm text-slate-900 shadow-xs transition-colors focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary-500/30 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100 dark:focus:border-primary-400 dark:focus:bg-slate-900"
-                  />
-                  {searchQuery && (
-                    <button
-                      type="button"
-                      onClick={() => setSearchQuery("")}
-                      aria-label="Limpiar búsqueda"
-                      className="absolute right-2.5 rounded-md p-1 text-slate-400 hover:bg-slate-200 hover:text-slate-700 dark:hover:bg-slate-800 dark:hover:text-slate-200"
-                    >
-                      <X className="h-3.5 w-3.5" />
-                    </button>
-                  )}
+                <div className="mb-1.5 flex items-center gap-2">
+                  <label
+                    htmlFor="hymn-number-input"
+                    className="w-20 shrink-0 text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400"
+                  >
+                    Número
+                  </label>
+                  <label
+                    htmlFor="hymn-search-input"
+                    className="flex-1 text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400"
+                  >
+                    Título o letra
+                  </label>
+                </div>
+                <div className="flex items-center gap-2">
+                  <div className="relative flex w-20 shrink-0 items-center">
+                    <Hash className="pointer-events-none absolute left-2.5 h-3.5 w-3.5 text-slate-400" />
+                    <input
+                      id="hymn-number-input"
+                      type="text"
+                      inputMode="numeric"
+                      pattern="[0-9]*"
+                      maxLength={4}
+                      value={numberQuery}
+                      onChange={(e) =>
+                        setNumberQuery(e.target.value.replace(/\D/g, ""))
+                      }
+                      onKeyDown={(e) => {
+                        if (e.key === "Enter") {
+                          const targetNum = Number(numberQuery.trim());
+                          if (targetNum > 0) {
+                            const found = hymnsByNumber.get(targetNum);
+                            if (found) {
+                              e.preventDefault();
+                              handleSelectHymn(found);
+                            }
+                          }
+                        }
+                      }}
+                      aria-label="Número de himno"
+                      title="Número de himno"
+                      autoComplete="off"
+                      autoCorrect="off"
+                      autoCapitalize="off"
+                      spellCheck={false}
+                      placeholder=""
+                      className={`w-full rounded-xl border border-slate-300 bg-slate-50 py-2.5 pl-7 text-sm tabular-nums text-slate-900 shadow-xs transition-colors focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary-500/30 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100 dark:focus:border-primary-400 dark:focus:bg-slate-900 ${
+                        numberQuery ? "pr-6" : "pr-2.5"
+                      }`}
+                    />
+                    {numberQuery && (
+                      <button
+                        type="button"
+                        onClick={() => setNumberQuery("")}
+                        aria-label="Limpiar número"
+                        className="absolute right-1.5 rounded-md p-0.5 text-slate-400 hover:bg-slate-200 hover:text-slate-700 dark:hover:bg-slate-800 dark:hover:text-slate-200"
+                      >
+                        <X className="h-3 w-3" />
+                      </button>
+                    )}
+                  </div>
+
+                  <div className="relative flex min-w-0 flex-1 items-center">
+                    <Search className="pointer-events-none absolute left-3 h-4 w-4 text-slate-400" />
+                    <input
+                      id="hymn-search-input"
+                      type="text"
+                      value={searchQuery}
+                      onChange={(e) => setSearchQuery(e.target.value)}
+                      aria-label="Buscar por título o letra"
+                      title="Buscar por título o letra"
+                      autoComplete="off"
+                      autoCorrect="off"
+                      autoCapitalize="off"
+                      spellCheck={false}
+                      placeholder=""
+                      className="w-full rounded-xl border border-slate-300 bg-slate-50 py-2.5 pl-9 pr-8 text-sm text-slate-900 shadow-xs transition-colors focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary-500/30 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100 dark:focus:border-primary-400 dark:focus:bg-slate-900"
+                    />
+                    {searchQuery && (
+                      <button
+                        type="button"
+                        onClick={() => setSearchQuery("")}
+                        aria-label="Limpiar búsqueda"
+                        className="absolute right-2 rounded-md p-1 text-slate-400 hover:bg-slate-200 hover:text-slate-700 dark:hover:bg-slate-800 dark:hover:text-slate-200"
+                      >
+                        <X className="h-3.5 w-3.5" />
+                      </button>
+                    )}
+                  </div>
                 </div>
                 <p className="mt-2 text-xs font-medium text-slate-500 dark:text-slate-400">
-                  {searchQuery.trim()
-                    ? `${filteredHymns.length} de ${hymns.length} himnos`
+                  {numberQuery.trim() || searchQuery.trim()
+                    ? `${searchResults.length} de ${hymns.length} himnos`
                     : `${hymns.length} himnos disponibles`}
                 </p>
               </div>
 
               <div className="flex-1 overflow-y-auto p-2.5">
-                {filteredHymns.length === 0 ? (
+                {searchResults.length === 0 ? (
                   <p className="px-3 py-8 text-center text-xs text-slate-500 dark:text-slate-400">
                     No se encontraron himnos con esa búsqueda.
                   </p>
                 ) : (
                   <div className="space-y-1">
-                    {filteredHymns.map((hymn) => {
+                    {searchResults.map((match) => {
+                      const { hymn } = match;
                       const isSelected = selectedHymn?.number === hymn.number;
                       const isProjected =
                         isHymnLive &&
@@ -1738,6 +1985,13 @@ export function HymnalView({
                       const hasVariants =
                         (hymn.audio.variants?.length ?? 0) > 0;
                       const favEntry = favoritesByNumber.get(hymn.number);
+                      const durationLabel = formatHymnDurationMs(
+                        hymn.audio.sung?.durationMs ??
+                          hymn.audio.instrumental?.durationMs
+                      );
+                      const hasTitleHighlights =
+                        match.matchedBy === "title" &&
+                        match.matchedTokens.length > 0;
 
                       return (
                         <button
@@ -1746,16 +2000,16 @@ export function HymnalView({
                           onClick={() => handleSelectHymn(hymn)}
                           style={{
                             contentVisibility: "auto",
-                            containIntrinsicSize: "56px",
+                            containIntrinsicSize: "64px",
                           }}
-                          className={`flex w-full items-center gap-3 rounded-xl px-3 py-2.5 text-left transition-colors ${
+                          className={`flex w-full items-start gap-3 rounded-xl px-3 py-2.5 text-left transition-colors ${
                             isSelected
                               ? "border-l-4 border-primary-600 bg-primary-50 text-slate-900 dark:border-primary-400 dark:bg-primary-950/60 dark:text-white"
                               : "border-l-4 border-transparent text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800/70"
                           }`}
                         >
                           <span
-                            className={`inline-flex w-11 shrink-0 items-center justify-center rounded-lg px-1.5 py-1 text-xs font-bold tabular-nums ${
+                            className={`mt-0.5 inline-flex w-11 shrink-0 items-center justify-center rounded-lg px-1.5 py-1 text-xs font-bold tabular-nums ${
                               isSelected
                                 ? "bg-primary-600 text-white dark:bg-primary-500"
                                 : "bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300"
@@ -1765,10 +2019,31 @@ export function HymnalView({
                           </span>
                           <div className="min-w-0 flex-1">
                             <p className="truncate text-sm font-semibold">
-                              {hymn.title}
+                              {hasTitleHighlights
+                                ? renderHighlightedSegments(
+                                    hymn.title,
+                                    match.matchedTokens
+                                  )
+                                : hymn.title}
                             </p>
+                            {match.matchedBy === "lyrics" &&
+                              match.snippetText && (
+                                <p className="mt-0.5 line-clamp-2 text-xs leading-snug text-slate-600 dark:text-slate-300">
+                                  {match.snippetLabel && (
+                                    <span className="font-semibold text-primary-700 dark:text-primary-300">
+                                      {match.snippetLabel}:{" "}
+                                    </span>
+                                  )}
+                                  {renderHighlightedSegments(
+                                    match.snippetText,
+                                    match.matchedTokens
+                                  )}
+                                </p>
+                              )}
                             <div className="mt-0.5 flex flex-wrap items-center gap-1.5 text-[11px] text-slate-500 dark:text-slate-400">
-                              <span>{hymn.slideCount} diap.</span>
+                              <span className="tabular-nums">
+                                {durationLabel}
+                              </span>
                               {hymn.hasLyrics && (
                                 <span className="rounded bg-primary-100 px-1.5 py-0.2 font-semibold text-primary-700 dark:bg-primary-950 dark:text-primary-300">
                                   Letra
@@ -2124,6 +2399,12 @@ export function HymnalView({
                                   Automática
                                 </span>
                               )}
+                              {pl.shuffle && (
+                                <span className="inline-flex items-center gap-0.5 rounded bg-slate-200 px-1.5 py-0.5 font-semibold text-slate-700 dark:bg-slate-800 dark:text-slate-300">
+                                  <Shuffle className="h-2.5 w-2.5" />
+                                  Aleatorio
+                                </span>
+                              )}
                               {pl.loop && (
                                 <span className="inline-flex items-center gap-0.5 rounded bg-slate-200 px-1.5 py-0.5 font-semibold text-slate-700 dark:bg-slate-800 dark:text-slate-300">
                                   <Repeat className="h-2.5 w-2.5" />
@@ -2139,7 +2420,7 @@ export function HymnalView({
                               disabled={pl.items.length === 0}
                               onClick={() => {
                                 setOpenedPlaylistId(pl.id);
-                                handleSelectPlaylistItem(pl, 0, true);
+                                handlePlayPlaylist(pl);
                               }}
                               aria-label="Reproducir lista"
                               title="Reproducir lista"
@@ -2253,9 +2534,7 @@ export function HymnalView({
                   <button
                     type="button"
                     disabled={openedPlaylist.items.length === 0}
-                    onClick={() =>
-                      handleSelectPlaylistItem(openedPlaylist, 0, true)
-                    }
+                    onClick={() => handlePlayPlaylist(openedPlaylist)}
                     className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-primary-600 px-3 py-2 text-xs font-semibold text-white shadow-xs transition-colors hover:bg-primary-700 disabled:opacity-40 dark:bg-primary-500 dark:hover:bg-primary-400"
                   >
                     <Play className="h-3.5 w-3.5" />
@@ -2274,61 +2553,77 @@ export function HymnalView({
                   </button>
                 </div>
 
-                <div className="space-y-2 rounded-xl border border-slate-200 bg-slate-50 p-2.5 dark:border-slate-800 dark:bg-slate-950">
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="text-[11px] font-semibold text-slate-700 dark:text-slate-200">
-                      Reproducción automática
-                    </span>
+                <div className="flex items-center justify-between gap-2 pt-0.5">
+                  <span className="text-[11px] font-semibold text-slate-500 dark:text-slate-400">
+                    {openedPlaylist.items.length}{" "}
+                    {openedPlaylist.items.length === 1 ? "himno" : "himnos"}
+                  </span>
+                  <div className="flex items-center gap-1.5">
                     <button
                       type="button"
-                      role="switch"
-                      aria-checked={openedPlaylist.autoPlayNext}
+                      aria-label="Reproducción aleatoria"
+                      aria-pressed={openedPlaylist.shuffle}
+                      title={
+                        openedPlaylist.shuffle
+                          ? "Reproducción aleatoria activada"
+                          : "Reproducción aleatoria desactivada"
+                      }
+                      onClick={() =>
+                        handleUpdatePlaylistSettings(openedPlaylist.id, {
+                          shuffle: !openedPlaylist.shuffle,
+                        })
+                      }
+                      className={`inline-flex h-8 w-8 items-center justify-center rounded-xl border transition-colors ${
+                        openedPlaylist.shuffle
+                          ? "border-primary-500 bg-primary-50 text-primary-700 ring-1 ring-primary-500/30 hover:bg-primary-100 dark:border-primary-400 dark:bg-primary-950/60 dark:text-primary-300 dark:hover:bg-primary-900/70"
+                          : "border-slate-200 bg-slate-50 text-slate-500 hover:bg-slate-100 hover:text-slate-800 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-slate-200"
+                      }`}
+                    >
+                      <Shuffle className="h-3.5 w-3.5" />
+                    </button>
+                    <button
+                      type="button"
+                      aria-label="Reproducción automática"
+                      aria-pressed={openedPlaylist.autoPlayNext}
+                      title={
+                        openedPlaylist.autoPlayNext
+                          ? "Reproducción automática activada"
+                          : "Reproducción automática desactivada"
+                      }
                       onClick={() =>
                         handleUpdatePlaylistSettings(openedPlaylist.id, {
                           autoPlayNext: !openedPlaylist.autoPlayNext,
                         })
                       }
-                      className={`relative inline-flex h-5 w-9 shrink-0 items-center rounded-full transition-colors ${
+                      className={`inline-flex h-8 w-8 items-center justify-center rounded-xl border transition-colors ${
                         openedPlaylist.autoPlayNext
-                          ? "bg-primary-600 hover:bg-primary-700 dark:bg-primary-500 dark:hover:bg-primary-400"
-                          : "bg-slate-300 hover:bg-slate-400 dark:bg-slate-700 dark:hover:bg-slate-600"
+                          ? "border-primary-500 bg-primary-50 text-primary-700 ring-1 ring-primary-500/30 hover:bg-primary-100 dark:border-primary-400 dark:bg-primary-950/60 dark:text-primary-300 dark:hover:bg-primary-900/70"
+                          : "border-slate-200 bg-slate-50 text-slate-500 hover:bg-slate-100 hover:text-slate-800 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-slate-200"
                       }`}
                     >
-                      <span
-                        className={`inline-block h-3.5 w-3.5 transform rounded-full bg-white transition-transform ${
-                          openedPlaylist.autoPlayNext
-                            ? "translate-x-4.5"
-                            : "translate-x-1"
-                        }`}
-                      />
+                      <ListVideo className="h-3.5 w-3.5" />
                     </button>
-                  </div>
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="text-[11px] font-semibold text-slate-700 dark:text-slate-200">
-                      Reproducir en bucle
-                    </span>
                     <button
                       type="button"
-                      role="switch"
-                      aria-checked={openedPlaylist.loop}
+                      aria-label="Reproducir en bucle"
+                      aria-pressed={openedPlaylist.loop}
+                      title={
+                        openedPlaylist.loop
+                          ? "Reproducir en bucle activado"
+                          : "Reproducir en bucle desactivado"
+                      }
                       onClick={() =>
                         handleUpdatePlaylistSettings(openedPlaylist.id, {
                           loop: !openedPlaylist.loop,
                         })
                       }
-                      className={`relative inline-flex h-5 w-9 shrink-0 items-center rounded-full transition-colors ${
+                      className={`inline-flex h-8 w-8 items-center justify-center rounded-xl border transition-colors ${
                         openedPlaylist.loop
-                          ? "bg-primary-600 hover:bg-primary-700 dark:bg-primary-500 dark:hover:bg-primary-400"
-                          : "bg-slate-300 hover:bg-slate-400 dark:bg-slate-700 dark:hover:bg-slate-600"
+                          ? "border-primary-500 bg-primary-50 text-primary-700 ring-1 ring-primary-500/30 hover:bg-primary-100 dark:border-primary-400 dark:bg-primary-950/60 dark:text-primary-300 dark:hover:bg-primary-900/70"
+                          : "border-slate-200 bg-slate-50 text-slate-500 hover:bg-slate-100 hover:text-slate-800 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-slate-200"
                       }`}
                     >
-                      <span
-                        className={`inline-block h-3.5 w-3.5 transform rounded-full bg-white transition-transform ${
-                          openedPlaylist.loop
-                            ? "translate-x-4.5"
-                            : "translate-x-1"
-                        }`}
-                      />
+                      <Repeat className="h-3.5 w-3.5" />
                     </button>
                   </div>
                 </div>
@@ -2618,14 +2913,40 @@ export function HymnalView({
                   </div>
 
                   {showActiveSlideImage && activeSlideImageUrl ? (
-                    <div className="mt-2 flex min-h-0 flex-1 items-center justify-center overflow-hidden rounded-xl bg-slate-950">
-                      <img
-                        key={activeSlideImageUrl}
-                        src={activeSlideImageUrl}
-                        alt={`${selectedHymn.title} — ${activeSlide.label}`}
-                        onError={() => markSlideImageFailed(activeSlideImageUrl)}
-                        className="h-full w-full object-contain"
-                      />
+                    <div className="relative mt-2 flex min-h-0 flex-1 items-center justify-center overflow-hidden rounded-xl bg-slate-950">
+                      {previewBaseImageUrl && (
+                        <img
+                          src={previewBaseImageUrl}
+                          alt={`${selectedHymn.title} — ${activeSlide.label}`}
+                          onError={() =>
+                            markSlideImageFailed(previewBaseImageUrl)
+                          }
+                          className="h-full w-full object-contain"
+                        />
+                      )}
+                      {previewIncomingImageUrl && (
+                        <img
+                          key={previewIncomingImageUrl}
+                          src={previewIncomingImageUrl}
+                          alt={`${selectedHymn.title} — ${activeSlide.label}`}
+                          onLoad={(e) =>
+                            handlePreviewIncomingImageLoad(
+                              previewIncomingImageUrl,
+                              e.currentTarget
+                            )
+                          }
+                          onError={() =>
+                            markSlideImageFailed(previewIncomingImageUrl)
+                          }
+                          style={{
+                            opacity: previewIncomingVisible ? 1 : 0,
+                            transition: hymnalConfig.slideFadeTransition
+                              ? "opacity 350ms ease-in-out"
+                              : "none",
+                          }}
+                          className="absolute inset-0 h-full w-full object-contain"
+                        />
+                      )}
                     </div>
                   ) : (
                     <>
@@ -2800,7 +3121,6 @@ export function HymnalView({
                           showThumbImage && slideThumbUrl ? (
                             <div className="aspect-[4/3] w-full overflow-hidden bg-slate-950">
                               <img
-                                key={slideThumbUrl}
                                 src={slideThumbUrl}
                                 alt={`${selectedHymn.title} — ${slide.label}`}
                                 loading="lazy"

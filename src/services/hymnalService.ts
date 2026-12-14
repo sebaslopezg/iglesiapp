@@ -41,6 +41,7 @@ export interface HymnalConfig {
   showCurrentStanza: boolean;
   showSlideStrip: boolean;
   useSlideImages: boolean;
+  slideFadeTransition: boolean;
   projectorStyle: HymnalProjectorStyle;
   activeThemeId: string | null;
   savedThemes: HymnalTheme[];
@@ -69,6 +70,7 @@ export const DEFAULT_HYMNAL_CONFIG: HymnalConfig = {
   showCurrentStanza: true,
   showSlideStrip: true,
   useSlideImages: false,
+  slideFadeTransition: false,
   projectorStyle: DEFAULT_HYMNAL_PROJECTOR_STYLE,
   activeThemeId: null,
   savedThemes: [],
@@ -103,6 +105,7 @@ export interface HymnPlaylist {
   name: string;
   autoPlayNext: boolean;
   loop: boolean;
+  shuffle: boolean;
   items: PlaylistHymnItem[];
   createdAt: string;
 }
@@ -224,9 +227,38 @@ export interface HymnalAudioFoldersStatus {
   slides_folder_count: number;
 }
 
+export interface HymnSlideSearchEntry {
+  slideArrayIndex: number;
+  slideIndex: number;
+  label: string;
+  lines: string[];
+  lineNorms: string[];
+  slideNorm: string;
+  tokens: string[];
+}
+
 export interface HymnSearchEntry {
   titleNorm: string;
+  titleTokens: string[];
   slugNorm: string;
+  allLyricsNorm: string;
+  slides: HymnSlideSearchEntry[];
+}
+
+export type HymnMatchSource = "number" | "title" | "lyrics";
+
+export interface HymnSearchMatch {
+  hymn: HymnEntry;
+  matchedBy: HymnMatchSource;
+  score: number;
+  snippetLabel: string | null;
+  snippetText: string | null;
+  matchedTokens: string[];
+}
+
+export interface TextHighlightSegment {
+  text: string;
+  highlighted: boolean;
 }
 
 interface RawManifestSlide {
@@ -586,14 +618,376 @@ export function resolveHymnalSlideImageUrl(
   return `${baseUrl}${separator}rev=${mediaRevision}`;
 }
 
+const SPANISH_STOPWORDS = new Set([
+  "a",
+  "al",
+  "con",
+  "de",
+  "del",
+  "e",
+  "el",
+  "en",
+  "es",
+  "la",
+  "las",
+  "le",
+  "lo",
+  "los",
+  "mi",
+  "no",
+  "nos",
+  "o",
+  "os",
+  "por",
+  "que",
+  "se",
+  "si",
+  "su",
+  "tu",
+  "u",
+  "un",
+  "una",
+  "y",
+]);
+
 export function normalizeHymnalSearch(value: string): string {
   return value
     .normalize("NFKD")
     .replace(/[\u0300-\u036f]/g, "")
     .toLowerCase()
-    .replace(/[¡!¿?.,;:'"()\-_/\\]/g, " ")
+    .replace(/[^\p{L}\p{N}\s]/gu, " ")
     .replace(/\s+/g, " ")
     .trim();
+}
+
+function matchSearchTokenQuality(
+  candidateToken: string,
+  queryToken: string
+): 0 | 1 | 2 | 3 {
+  if (candidateToken === queryToken) return 3;
+  if (queryToken.length >= 2 && candidateToken.startsWith(queryToken)) return 2;
+  if (queryToken.length >= 3 && candidateToken.includes(queryToken)) return 1;
+  return 0;
+}
+
+interface TokenSpanResult {
+  span: number;
+  exactCount: number;
+  inOrder: boolean;
+}
+
+function computeTokenSpan(
+  tokens: string[],
+  queryTokens: string[]
+): TokenSpanResult | null {
+  if (tokens.length === 0 || queryTokens.length === 0) return null;
+
+  const uniqueTokens: string[] = [];
+  const requiredCounts: number[] = [];
+  const tokenToId = new Map<string, number>();
+
+  for (const qt of queryTokens) {
+    const existingId = tokenToId.get(qt);
+    if (existingId !== undefined) {
+      requiredCounts[existingId] += 1;
+    } else {
+      tokenToId.set(qt, uniqueTokens.length);
+      uniqueTokens.push(qt);
+      requiredCounts.push(1);
+    }
+  }
+
+  const hits: { pos: number; uid: number; quality: 1 | 2 | 3 }[] = [];
+  for (let pos = 0; pos < tokens.length; pos += 1) {
+    const tok = tokens[pos];
+    let bestUid = -1;
+    let bestQuality: 0 | 1 | 2 | 3 = 0;
+    for (let uid = 0; uid < uniqueTokens.length; uid += 1) {
+      const q = matchSearchTokenQuality(tok, uniqueTokens[uid]);
+      if (q > bestQuality) {
+        bestQuality = q;
+        bestUid = uid;
+      }
+    }
+    if (bestUid !== -1 && bestQuality !== 0) {
+      hits.push({ pos, uid: bestUid, quality: bestQuality });
+    }
+  }
+
+  if (hits.length < queryTokens.length) return null;
+
+  const windowCounts = new Array<number>(uniqueTokens.length).fill(0);
+  let satisfied = 0;
+  let left = 0;
+  let bestSpan = Infinity;
+  let bestLeft = 0;
+  let bestRight = 0;
+
+  for (let right = 0; right < hits.length; right += 1) {
+    const rh = hits[right];
+    windowCounts[rh.uid] += 1;
+    if (windowCounts[rh.uid] === requiredCounts[rh.uid]) {
+      satisfied += 1;
+    }
+
+    while (satisfied === uniqueTokens.length) {
+      const span = hits[right].pos - hits[left].pos;
+      if (span < bestSpan) {
+        bestSpan = span;
+        bestLeft = left;
+        bestRight = right;
+      }
+      const lh = hits[left];
+      if (windowCounts[lh.uid] === requiredCounts[lh.uid]) {
+        satisfied -= 1;
+      }
+      windowCounts[lh.uid] -= 1;
+      left += 1;
+    }
+  }
+
+  if (!Number.isFinite(bestSpan)) return null;
+
+  let exactCount = 0;
+  const bestPosByUid = new Map<number, number>();
+  for (let i = bestLeft; i <= bestRight; i += 1) {
+    const hit = hits[i];
+    if (hit.quality === 3) exactCount += 1;
+    if (!bestPosByUid.has(hit.uid)) {
+      bestPosByUid.set(hit.uid, hit.pos);
+    }
+  }
+
+  let inOrder = true;
+  let prevPos = -1;
+  for (let uid = 0; uid < uniqueTokens.length; uid += 1) {
+    const pos = bestPosByUid.get(uid);
+    if (pos === undefined || pos < prevPos) {
+      inOrder = false;
+      break;
+    }
+    prevPos = pos;
+  }
+
+  return { span: bestSpan, exactCount, inOrder };
+}
+
+function buildLyricSnippet(
+  slide: HymnSlideSearchEntry,
+  queryTokens: string[]
+): string {
+  const lines = slide.lines;
+  if (lines.length === 0) return "";
+  if (lines.length === 1) return cropSnippetAroundMatch(lines[0], queryTokens);
+
+  const lineMatches = slide.lineNorms.map((lineNorm, idx) => {
+    const lineTokens = lineNorm ? lineNorm.split(" ").filter(Boolean) : [];
+    const matchedUids = new Set<number>();
+    let exactHits = 0;
+    let sigHits = 0;
+    for (let qi = 0; qi < queryTokens.length; qi += 1) {
+      const qt = queryTokens[qi];
+      let bestQ: 0 | 1 | 2 | 3 = 0;
+      for (const lt of lineTokens) {
+        const q = matchSearchTokenQuality(lt, qt);
+        if (q > bestQ) bestQ = q;
+      }
+      if (bestQ > 0) {
+        matchedUids.add(qi);
+        if (bestQ === 3) exactHits += 1;
+        if (!SPANISH_STOPWORDS.has(qt)) sigHits += 1;
+      }
+    }
+    return { idx, matchedCount: matchedUids.size, sigHits, exactHits };
+  });
+
+  const sortedByScore = [...lineMatches].sort(
+    (a, b) =>
+      b.matchedCount - a.matchedCount ||
+      b.sigHits - a.sigHits ||
+      b.exactHits - a.exactHits ||
+      a.idx - b.idx
+  );
+
+  const bestLine = sortedByScore[0];
+  if (!bestLine || bestLine.matchedCount === 0) {
+    return cropSnippetAroundMatch(lines.slice(0, 2).join(" / "), queryTokens);
+  }
+
+  if (bestLine.matchedCount >= queryTokens.length) {
+    return cropSnippetAroundMatch(lines[bestLine.idx], queryTokens);
+  }
+
+  const secondLine = sortedByScore.find(
+    (candidate) => candidate.idx !== bestLine.idx && candidate.matchedCount > 0
+  );
+  if (secondLine) {
+    const pairIndices =
+      bestLine.idx < secondLine.idx
+        ? [bestLine.idx, secondLine.idx]
+        : [secondLine.idx, bestLine.idx];
+    const joined = `${lines[pairIndices[0]]} / ${lines[pairIndices[1]]}`;
+    return cropSnippetAroundMatch(joined, queryTokens);
+  }
+
+  return cropSnippetAroundMatch(lines[bestLine.idx], queryTokens);
+}
+
+function cropSnippetAroundMatch(
+  text: string,
+  queryTokens: string[],
+  maxLength = 115
+): string {
+  const clean = text.replace(/\s+/g, " ").trim();
+  if (clean.length <= maxLength) return clean;
+
+  const segments = splitNormalizedHighlights(clean, queryTokens);
+  let firstHighlightOffset = 0;
+  let runningLen = 0;
+  for (const seg of segments) {
+    if (seg.highlighted) {
+      firstHighlightOffset = runningLen;
+      break;
+    }
+    runningLen += seg.text.length;
+  }
+
+  const startRaw = Math.max(0, firstHighlightOffset - 28);
+  let start = startRaw;
+  if (start > 0) {
+    const nextSpace = clean.indexOf(" ", start);
+    if (nextSpace !== -1 && nextSpace - start < 14) {
+      start = nextSpace + 1;
+    }
+  }
+
+  let end = Math.min(clean.length, start + maxLength);
+  if (end < clean.length) {
+    const prevSpace = clean.lastIndexOf(" ", end);
+    if (prevSpace > start + 40) {
+      end = prevSpace;
+    }
+  }
+
+  const prefix = start > 0 ? "…" : "";
+  const suffix = end < clean.length ? "…" : "";
+  return `${prefix}${clean.slice(start, end).trim()}${suffix}`;
+}
+
+export function splitNormalizedHighlights(
+  text: string,
+  queryTokens: string[]
+): TextHighlightSegment[] {
+  if (!text || queryTokens.length === 0) {
+    return text ? [{ text, highlighted: false }] : [];
+  }
+
+  interface NormCharEntry {
+    ch: string;
+    origStart: number;
+    origEnd: number;
+  }
+
+  const normMap: NormCharEntry[] = [];
+  let cursor = 0;
+  while (cursor < text.length) {
+    const cp = text.codePointAt(cursor)!;
+    const raw = String.fromCodePoint(cp);
+    const step = raw.length;
+    const stripped = raw.normalize("NFKD").replace(/[\u0300-\u036f]/g, "");
+    if (!stripped) {
+      if (normMap.length > 0) {
+        normMap[normMap.length - 1].origEnd = cursor + step;
+      }
+    } else {
+      for (const ch of stripped.toLowerCase()) {
+        const mapped = /[\p{L}\p{N}]/u.test(ch) ? ch : " ";
+        normMap.push({ ch: mapped, origStart: cursor, origEnd: cursor + step });
+      }
+    }
+    cursor += step;
+  }
+
+  if (normMap.length === 0) return [{ text, highlighted: false }];
+  const normText = normMap.map((entry) => entry.ch).join("");
+
+  const uniqueTokens = Array.from(
+    new Set(queryTokens.map((t) => normalizeHymnalSearch(t)).filter(Boolean))
+  ).sort((a, b) => b.length - a.length);
+
+  const intervals: [number, number][] = [];
+
+  for (const token of uniqueTokens) {
+    let from = 0;
+    const wholeWordRanges: [number, number][] = [];
+    const prefixRanges: [number, number][] = [];
+    const substrRanges: [number, number][] = [];
+
+    while (from <= normText.length - token.length) {
+      const idx = normText.indexOf(token, from);
+      if (idx === -1) break;
+      const end = idx + token.length;
+      const atStart = idx === 0 || normText[idx - 1] === " ";
+      const atEnd = end === normText.length || normText[end] === " ";
+
+      if (atStart && atEnd) {
+        wholeWordRanges.push([idx, end]);
+      } else if (atStart) {
+        prefixRanges.push([idx, end]);
+      } else {
+        substrRanges.push([idx, end]);
+      }
+      from = idx + 1;
+    }
+
+    const chosen =
+      wholeWordRanges.length > 0
+        ? [...wholeWordRanges, ...(token.length >= 2 ? prefixRanges : [])]
+        : prefixRanges.length > 0
+          ? token.length >= 2
+            ? prefixRanges
+            : []
+          : token.length >= 3
+            ? substrRanges
+            : [];
+
+    for (const [normStart, normEnd] of chosen) {
+      const origStart = normMap[normStart].origStart;
+      const origEnd = normMap[normEnd - 1].origEnd;
+      if (origEnd > origStart) {
+        intervals.push([origStart, origEnd]);
+      }
+    }
+  }
+
+  if (intervals.length === 0) {
+    return [{ text, highlighted: false }];
+  }
+
+  intervals.sort((a, b) => a[0] - b[0] || a[1] - b[1]);
+  const merged: [number, number][] = [];
+  for (const [start, end] of intervals) {
+    const last = merged[merged.length - 1];
+    if (!last || start > last[1]) {
+      merged.push([start, end]);
+    } else if (end > last[1]) {
+      last[1] = end;
+    }
+  }
+
+  const segments: TextHighlightSegment[] = [];
+  let pos = 0;
+  for (const [start, end] of merged) {
+    if (start > pos) {
+      segments.push({ text: text.slice(pos, start), highlighted: false });
+    }
+    segments.push({ text: text.slice(start, end), highlighted: true });
+    pos = end;
+  }
+  if (pos < text.length) {
+    segments.push({ text: text.slice(pos), highlighted: false });
+  }
+  return segments;
 }
 
 export function buildHymnSearchIndex(
@@ -601,12 +995,353 @@ export function buildHymnSearchIndex(
 ): Map<number, HymnSearchEntry> {
   const index = new Map<number, HymnSearchEntry>();
   for (const hymn of hymns) {
+    const titleNorm = normalizeHymnalSearch(hymn.title);
+    const titleTokens = titleNorm ? titleNorm.split(" ").filter(Boolean) : [];
+    const slugNorm = normalizeHymnalSearch(hymn.slug);
+
+    const candidateSlides = hymn.hasLyrics
+      ? hymn.slides.filter((slide) => slide.kind !== "cover")
+      : [];
+    const slidesSource =
+      candidateSlides.length > 0
+        ? candidateSlides
+        : hymn.hasLyrics
+          ? hymn.slides
+          : [];
+
+    const slides: HymnSlideSearchEntry[] = [];
+    for (let i = 0; i < hymn.slides.length; i += 1) {
+      const slide = hymn.slides[i];
+      if (slidesSource !== hymn.slides && slide.kind === "cover") continue;
+      if (slidesSource.length === 0) continue;
+
+      const rawLines =
+        slide.lines.length > 0
+          ? slide.lines
+          : slide.text
+            ? slide.text.split(/\r?\n/)
+            : [];
+      const lines = rawLines.map((line) => line.trim()).filter(Boolean);
+      const lineNorms = lines.map(normalizeHymnalSearch);
+      const slideNorm = lineNorms
+        .filter(Boolean)
+        .join(" ")
+        .replace(/\s+/g, " ")
+        .trim();
+      if (!slideNorm) continue;
+
+      slides.push({
+        slideArrayIndex: i,
+        slideIndex: slide.index,
+        label: slide.label,
+        lines,
+        lineNorms,
+        slideNorm,
+        tokens: slideNorm.split(" ").filter(Boolean),
+      });
+    }
+
     index.set(hymn.number, {
-      titleNorm: normalizeHymnalSearch(hymn.title),
-      slugNorm: normalizeHymnalSearch(hymn.slug),
+      titleNorm,
+      titleTokens,
+      slugNorm,
+      allLyricsNorm: slides.map((slide) => slide.slideNorm).join(" "),
+      slides,
     });
   }
   return index;
+}
+
+export function filterHymnsByNumber(
+  hymns: HymnEntry[],
+  numberQuery: string
+): HymnEntry[] {
+  const numericCandidate = numberQuery.replace(/^#/, "").replace(/\D/g, "").trim();
+  if (!numericCandidate) return hymns;
+
+  const exactNum = Number(numericCandidate);
+  const exact: HymnEntry[] = [];
+  const prefix: HymnEntry[] = [];
+  const partial: HymnEntry[] = [];
+
+  for (const hymn of hymns) {
+    const numStr = String(hymn.number);
+    if (hymn.number === exactNum) {
+      exact.push(hymn);
+    } else if (
+      numStr.startsWith(numericCandidate) ||
+      hymn.paddedNumber.startsWith(numericCandidate)
+    ) {
+      prefix.push(hymn);
+    } else if (
+      numStr.includes(numericCandidate) ||
+      hymn.paddedNumber.includes(numericCandidate)
+    ) {
+      partial.push(hymn);
+    }
+  }
+  return [...exact, ...prefix, ...partial];
+}
+
+export function searchHymnsWithMatches(
+  hymns: HymnEntry[],
+  query: string,
+  searchIndex?: Map<number, HymnSearchEntry>
+): HymnSearchMatch[] {
+  const normalizedQuery = normalizeHymnalSearch(query);
+  if (!normalizedQuery) {
+    return hymns.map((hymn) => ({
+      hymn,
+      matchedBy: "number",
+      score: 0,
+      snippetLabel: null,
+      snippetText: null,
+      matchedTokens: [],
+    }));
+  }
+
+  const queryTokens = normalizedQuery.split(" ").filter(Boolean);
+  if (queryTokens.length === 0) {
+    return hymns.map((hymn) => ({
+      hymn,
+      matchedBy: "number",
+      score: 0,
+      snippetLabel: null,
+      snippetText: null,
+      matchedTokens: [],
+    }));
+  }
+
+  const effectiveIndex = searchIndex ?? buildHymnSearchIndex(hymns);
+  const uniqueQueryTokens = Array.from(new Set(queryTokens));
+  const significantTokens = uniqueQueryTokens.filter(
+    (tok) => !SPANISH_STOPWORDS.has(tok)
+  );
+
+  const fullMatches: HymnSearchMatch[] = [];
+  const partialMatches: HymnSearchMatch[] = [];
+
+  for (const hymn of hymns) {
+    const entry = effectiveIndex.get(hymn.number);
+    if (!entry) continue;
+
+    // 1. Evaluate title match
+    let titleScore = 0;
+    if (entry.titleNorm === normalizedQuery) {
+      titleScore = 1_000_000;
+    } else if (
+      ` ${entry.titleNorm} `.includes(` ${normalizedQuery} `)
+    ) {
+      titleScore =
+        850_000 +
+        (entry.titleNorm.startsWith(normalizedQuery) ? 20_000 : 0) -
+        entry.titleNorm.length;
+    } else if (entry.titleNorm.includes(normalizedQuery)) {
+      titleScore =
+        800_000 -
+        entry.titleNorm.indexOf(normalizedQuery) * 10 -
+        entry.titleNorm.length;
+    } else {
+      const titleSpan = computeTokenSpan(entry.titleTokens, queryTokens);
+      if (titleSpan) {
+        titleScore =
+          700_000 +
+          titleSpan.exactCount * 5_000 +
+          (titleSpan.inOrder ? 2_000 : 0) -
+          titleSpan.span * 200 -
+          entry.titleNorm.length;
+      }
+    }
+
+    if (titleScore > 0) {
+      fullMatches.push({
+        hymn,
+        matchedBy: "title",
+        score: titleScore,
+        snippetLabel: null,
+        snippetText: null,
+        matchedTokens: uniqueQueryTokens,
+      });
+      continue;
+    }
+
+    // Quick hymn-level filter before scanning individual slides
+    const combinedText = `${entry.titleNorm} ${entry.allLyricsNorm}`;
+    let hymnHasEveryToken = true;
+    let hymnHasAnySignificant = false;
+    for (const qt of uniqueQueryTokens) {
+      const present = combinedText.includes(qt);
+      if (!present) {
+        hymnHasEveryToken = false;
+      } else if (!SPANISH_STOPWORDS.has(qt) || significantTokens.length === 0) {
+        hymnHasAnySignificant = true;
+      }
+    }
+
+    if (!hymnHasAnySignificant && !hymnHasEveryToken) continue;
+
+    // 2. Evaluate single-slide matches (exact phrase & same-slide proximity)
+    let bestSlideScore = 0;
+    let bestSlide: HymnSlideSearchEntry | null = null;
+
+    if (hymnHasEveryToken) {
+      for (const slide of entry.slides) {
+        let slideScore = 0;
+        const hasWholeWordPhrase = ` ${slide.slideNorm} `.includes(
+          ` ${normalizedQuery} `
+        );
+
+        if (hasWholeWordPhrase) {
+          const sameLine = slide.lineNorms.some((ln) =>
+            ` ${ln} `.includes(` ${normalizedQuery} `)
+          );
+          slideScore =
+            (sameLine ? 620_000 : 590_000) - slide.slideArrayIndex * 10;
+        } else if (slide.slideNorm.includes(normalizedQuery)) {
+          const sameLine = slide.lineNorms.some((ln) =>
+            ln.includes(normalizedQuery)
+          );
+          slideScore =
+            (sameLine ? 560_000 : 540_000) - slide.slideArrayIndex * 10;
+        } else if (queryTokens.length >= 2) {
+          const spanResult = computeTokenSpan(slide.tokens, queryTokens);
+          if (spanResult) {
+            const sameLine = slide.lineNorms.some((ln) => {
+              const lineTokens = ln ? ln.split(" ").filter(Boolean) : [];
+              return computeTokenSpan(lineTokens, queryTokens) !== null;
+            });
+            slideScore =
+              400_000 +
+              (sameLine ? 40_000 : 0) +
+              spanResult.exactCount * 4_000 +
+              (spanResult.inOrder ? 5_000 : 0) -
+              Math.min(spanResult.span, 100) * 1_000 -
+              slide.slideArrayIndex * 10;
+          }
+        }
+
+        if (slideScore > bestSlideScore) {
+          bestSlideScore = slideScore;
+          bestSlide = slide;
+        }
+      }
+    }
+
+    if (bestSlide && bestSlideScore > 0) {
+      fullMatches.push({
+        hymn,
+        matchedBy: "lyrics",
+        score: bestSlideScore,
+        snippetLabel: bestSlide.label,
+        snippetText: buildLyricSnippet(bestSlide, uniqueQueryTokens),
+        matchedTokens: uniqueQueryTokens,
+      });
+      continue;
+    }
+
+    // 3. Cross-slide / partial matches across the hymn
+    const matchedInHymn = new Set<string>();
+    let bestExactCount = 0;
+    for (const qt of uniqueQueryTokens) {
+      let bestQ: 0 | 1 | 2 | 3 = 0;
+      for (const tt of entry.titleTokens) {
+        const q = matchSearchTokenQuality(tt, qt);
+        if (q > bestQ) bestQ = q;
+      }
+      for (const slide of entry.slides) {
+        for (const st of slide.tokens) {
+          const q = matchSearchTokenQuality(st, qt);
+          if (q > bestQ) bestQ = q;
+        }
+      }
+      if (bestQ > 0) {
+        matchedInHymn.add(qt);
+        if (bestQ === 3) bestExactCount += 1;
+      }
+    }
+
+    if (matchedInHymn.size === 0) continue;
+
+    let partialBestSlide: HymnSlideSearchEntry | null = null;
+    let partialBestSlideScore = -1;
+    let partialBestMatchedTokens: string[] = [];
+
+    for (const slide of entry.slides) {
+      const slideMatched: string[] = [];
+      let slideSigCount = 0;
+      let slideExactCount = 0;
+      for (const qt of uniqueQueryTokens) {
+        let bestQ: 0 | 1 | 2 | 3 = 0;
+        for (const st of slide.tokens) {
+          const q = matchSearchTokenQuality(st, qt);
+          if (q > bestQ) bestQ = q;
+        }
+        if (bestQ > 0) {
+          slideMatched.push(qt);
+          if (bestQ === 3) slideExactCount += 1;
+          if (!SPANISH_STOPWORDS.has(qt)) slideSigCount += 1;
+        }
+      }
+      if (slideMatched.length === 0) continue;
+      const candidateScore =
+        slideSigCount * 1_000 +
+        slideMatched.length * 100 +
+        slideExactCount * 20 -
+        slide.slideArrayIndex;
+      if (candidateScore > partialBestSlideScore) {
+        partialBestSlideScore = candidateScore;
+        partialBestSlide = slide;
+        partialBestMatchedTokens = slideMatched;
+      }
+    }
+
+    const matchedTokenList = Array.from(matchedInHymn);
+    const matchedSigCount = matchedTokenList.filter(
+      (tok) => !SPANISH_STOPWORDS.has(tok)
+    ).length;
+
+    if (matchedInHymn.size === uniqueQueryTokens.length) {
+      fullMatches.push({
+        hymn,
+        matchedBy: partialBestSlide ? "lyrics" : "title",
+        score:
+          200_000 +
+          partialBestMatchedTokens.length * 10_000 +
+          bestExactCount * 1_000 -
+          hymn.slideCount * 5,
+        snippetLabel: partialBestSlide?.label ?? null,
+        snippetText: partialBestSlide
+          ? buildLyricSnippet(partialBestSlide, partialBestMatchedTokens)
+          : null,
+        matchedTokens: matchedTokenList,
+      });
+    } else if (
+      queryTokens.length >= 2 &&
+      matchedSigCount >= 1 &&
+      (significantTokens.length <= 1 ||
+        matchedSigCount >= Math.ceil(significantTokens.length / 2))
+    ) {
+      partialMatches.push({
+        hymn,
+        matchedBy: partialBestSlide ? "lyrics" : "title",
+        score:
+          50_000 +
+          matchedSigCount * 15_000 +
+          matchedInHymn.size * 5_000 +
+          partialBestMatchedTokens.length * 3_000 +
+          bestExactCount * 500,
+        snippetLabel: partialBestSlide?.label ?? null,
+        snippetText: partialBestSlide
+          ? buildLyricSnippet(partialBestSlide, partialBestMatchedTokens)
+          : null,
+        matchedTokens: matchedTokenList,
+      });
+    }
+  }
+
+  const results = fullMatches.length > 0 ? fullMatches : partialMatches;
+  results.sort((a, b) => b.score - a.score || a.hymn.number - b.hymn.number);
+  return results;
 }
 
 export function filterHymns(
@@ -619,46 +1354,12 @@ export function filterHymns(
 
   const numericCandidate = trimmed.replace(/^#/, "").trim();
   if (/^\d+$/.test(numericCandidate)) {
-    const exactNum = Number(numericCandidate);
-    const exact: HymnEntry[] = [];
-    const prefix: HymnEntry[] = [];
-    const partial: HymnEntry[] = [];
-
-    for (const hymn of hymns) {
-      const numStr = String(hymn.number);
-      if (hymn.number === exactNum) {
-        exact.push(hymn);
-      } else if (
-        numStr.startsWith(numericCandidate) ||
-        hymn.paddedNumber.startsWith(numericCandidate)
-      ) {
-        prefix.push(hymn);
-      } else if (
-        numStr.includes(numericCandidate) ||
-        hymn.paddedNumber.includes(numericCandidate)
-      ) {
-        partial.push(hymn);
-      }
-    }
-    return [...exact, ...prefix, ...partial];
+    return filterHymnsByNumber(hymns, numericCandidate);
   }
 
-  const normalized = normalizeHymnalSearch(trimmed);
-  if (!normalized) return hymns;
-  const tokens = normalized.split(" ").filter(Boolean);
-
-  return hymns.filter((hymn) => {
-    const indexed = searchIndex?.get(hymn.number);
-    const titleNorm = indexed?.titleNorm ?? normalizeHymnalSearch(hymn.title);
-    const slugNorm = indexed?.slugNorm ?? normalizeHymnalSearch(hymn.slug);
-    const numStr = String(hymn.number);
-    return tokens.every(
-      (token) =>
-        titleNorm.includes(token) ||
-        slugNorm.includes(token) ||
-        numStr.includes(token)
-    );
-  });
+  return searchHymnsWithMatches(hymns, trimmed, searchIndex).map(
+    (match) => match.hymn
+  );
 }
 
 export function hasReliableSlideTimings(hymn: HymnEntry): boolean {
@@ -689,6 +1390,18 @@ export function formatTimeMs(ms: number | null | undefined): string {
   const minutes = Math.floor(totalSeconds / 60);
   const seconds = totalSeconds % 60;
   return `${String(minutes).padStart(2, "0")}:${String(seconds).padStart(2, "0")}`;
+}
+
+export function formatHymnDurationMs(
+  ms: number | null | undefined
+): string {
+  if (ms === null || ms === undefined || !Number.isFinite(ms) || ms < 0) {
+    return "—";
+  }
+  const totalSeconds = Math.floor(ms / 1000);
+  const minutes = Math.floor(totalSeconds / 60);
+  const seconds = totalSeconds % 60;
+  return `${minutes}:${String(seconds).padStart(2, "0")}`;
 }
 
 const HYMNAL_FAVORITES_KEY = "hymnal_favorites_v1";
@@ -824,6 +1537,10 @@ export function normalizeHymnalConfig(raw: unknown): HymnalConfig {
       typeof source.useSlideImages === "boolean"
         ? source.useSlideImages
         : DEFAULT_HYMNAL_CONFIG.useSlideImages,
+    slideFadeTransition:
+      typeof source.slideFadeTransition === "boolean"
+        ? source.slideFadeTransition
+        : DEFAULT_HYMNAL_CONFIG.slideFadeTransition,
     projectorStyle: normalizeHymnalProjectorStyle(source.projectorStyle),
     activeThemeId,
     savedThemes,
@@ -961,6 +1678,7 @@ export function normalizeHymnalPlaylists(raw: unknown): HymnPlaylist[] {
       name: pl.name,
       autoPlayNext: Boolean(pl.autoPlayNext),
       loop: Boolean(pl.loop),
+      shuffle: Boolean(pl.shuffle),
       createdAt:
         typeof pl.createdAt === "string"
           ? pl.createdAt

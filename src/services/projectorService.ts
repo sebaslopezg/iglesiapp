@@ -27,6 +27,10 @@ export interface ProjectorStyle {
   bg_contrast: number;
   bg_saturate: number;
   bg_overlay_opacity: number;
+  show_verse_reference?: boolean;
+  show_verse_version?: boolean;
+  verse_meta_position?: "top" | "bottom";
+  verse_meta_font_size?: number;
 }
 
 export function hymnalStyleToProjectorStyle(
@@ -72,6 +76,7 @@ export interface ProjectedHymnSlide {
   show_footer_title?: boolean | null;
   show_hymn_number?: boolean | null;
   show_current_stanza?: boolean | null;
+  slide_fade_transition?: boolean | null;
 }
 
 export interface ProjectorState {

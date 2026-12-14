@@ -1,7 +1,15 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { listen } from "@tauri-apps/api/event";
 import { open, save } from "@tauri-apps/plugin-dialog";
-import { BookOpen, Eye, EyeOff, MonitorUp, Music, Settings } from "lucide-react";
+import {
+  BookOpen,
+  Eye,
+  EyeOff,
+  MonitorOff,
+  MonitorUp,
+  Music,
+  Settings,
+} from "lucide-react";
 import { BibleViewer, VerseSelectionSource } from "./components/BibleViewer";
 import { HymnalView } from "./components/HymnalView";
 import {
@@ -95,6 +103,11 @@ const DEFAULT_PROJECTOR_CONFIG: ProjectorConfig = {
   bgContrast: 100,
   bgSaturate: 100,
   bgOverlayOpacity: 35,
+  showVerseReference: true,
+  showVerseVersion: true,
+  verseMetaPosition: "bottom",
+  verseMetaFontSize: 100,
+  activeThemeId: null,
 };
 
 export function App() {
@@ -134,6 +147,32 @@ export function App() {
                 typeof parsed.bgVideoFade === "boolean"
                   ? parsed.bgVideoFade
                   : DEFAULT_PROJECTOR_CONFIG.bgVideoFade,
+              showVerseReference:
+                typeof parsed.showVerseReference === "boolean"
+                  ? parsed.showVerseReference
+                  : DEFAULT_PROJECTOR_CONFIG.showVerseReference,
+              showVerseVersion:
+                typeof parsed.showVerseVersion === "boolean"
+                  ? parsed.showVerseVersion
+                  : DEFAULT_PROJECTOR_CONFIG.showVerseVersion,
+              verseMetaPosition:
+                parsed.verseMetaPosition === "top" ||
+                parsed.verseMetaPosition === "bottom"
+                  ? parsed.verseMetaPosition
+                  : DEFAULT_PROJECTOR_CONFIG.verseMetaPosition,
+              verseMetaFontSize:
+                typeof parsed.verseMetaFontSize === "number" &&
+                Number.isFinite(parsed.verseMetaFontSize)
+                  ? Math.min(
+                      200,
+                      Math.max(60, Math.round(parsed.verseMetaFontSize))
+                    )
+                  : DEFAULT_PROJECTOR_CONFIG.verseMetaFontSize,
+              activeThemeId:
+                typeof parsed.activeThemeId === "string" &&
+                parsed.activeThemeId.trim()
+                  ? parsed.activeThemeId.trim()
+                  : null,
               enabled: false,
             };
           }
@@ -174,7 +213,6 @@ export function App() {
   const [projectedContent, setProjectedContent] =
     useState<ProjectedContent>(null);
   const [isProjectorHidden, setIsProjectorHidden] = useState(false);
-  const [isProjectorBlanked, setIsProjectorBlanked] = useState(false);
   const [hasVisitedHymnal, setHasVisitedHymnal] = useState(false);
   const [isHymnPlaying, setIsHymnPlaying] = useState(false);
   const [isHymnalModalOpen, setIsHymnalModalOpen] = useState(false);
@@ -206,6 +244,10 @@ export function App() {
       bg_contrast: projectorConfig.bgContrast,
       bg_saturate: projectorConfig.bgSaturate,
       bg_overlay_opacity: projectorConfig.bgOverlayOpacity,
+      show_verse_reference: projectorConfig.showVerseReference,
+      show_verse_version: projectorConfig.showVerseVersion,
+      verse_meta_position: projectorConfig.verseMetaPosition,
+      verse_meta_font_size: projectorConfig.verseMetaFontSize,
     };
   }, [projectorConfig, projectorBackgroundImage]);
 
@@ -330,6 +372,7 @@ export function App() {
           show_footer_title: hymnalConfig.showFooterTitle,
           show_hymn_number: hymnalConfig.showHymnNumber,
           show_current_stanza: hymnalConfig.showCurrentStanza,
+          slide_fade_transition: hymnalConfig.slideFadeTransition,
         },
       };
     });
@@ -341,6 +384,7 @@ export function App() {
     hymnalConfig.showFooterTitle,
     hymnalConfig.showHymnNumber,
     hymnalConfig.showCurrentStanza,
+    hymnalConfig.slideFadeTransition,
   ]);
 
   useEffect(() => {
@@ -350,7 +394,7 @@ export function App() {
       hymn_slide:
         projectedContent?.kind === "hymn" ? projectedContent.slide : null,
       style: buildProjectorStyle(),
-      is_blanked: isProjectorBlanked,
+      is_blanked: false,
     };
 
     if (projectorConfig.enabled) {
@@ -371,14 +415,9 @@ export function App() {
       hymn_slide:
         projectedContent?.kind === "hymn" ? projectedContent.slide : null,
       style: buildProjectorStyle(),
-      is_blanked: isProjectorBlanked,
+      is_blanked: false,
     }).catch(() => {});
-  }, [
-    projectedContent,
-    isProjectorBlanked,
-    buildProjectorStyle,
-    projectorConfig.enabled,
-  ]);
+  }, [projectedContent, buildProjectorStyle, projectorConfig.enabled]);
 
   function handleSelectMainTab(tab: MainTab) {
     if (tab === "hymnal") {
@@ -423,9 +462,11 @@ export function App() {
     if (typeof selected === "string") {
       const dataUrl = await saveProjectorBackgroundImage(selected);
       setProjectorBackgroundImage(dataUrl);
-      setProjectorConfig((prev) =>
-        prev.backgroundVideo ? { ...prev, backgroundVideo: null } : prev
-      );
+      setProjectorConfig((prev) => ({
+        ...prev,
+        backgroundVideo: null,
+        activeThemeId: null,
+      }));
     }
   }
 
@@ -436,6 +477,23 @@ export function App() {
       // Ignore delete errors
     }
     setProjectorBackgroundImage(null);
+    setProjectorConfig((prev) =>
+      prev.activeThemeId ? { ...prev, activeThemeId: null } : prev
+    );
+  }
+
+  async function handleApplyBackgroundImageDataUrl(dataUrl: string | null) {
+    if (dataUrl) {
+      await saveProjectorBackgroundDataUrl(dataUrl);
+      setProjectorBackgroundImage(dataUrl);
+    } else {
+      try {
+        await clearProjectorBackgroundImage();
+      } catch {
+        // Ignore delete errors
+      }
+      setProjectorBackgroundImage(null);
+    }
   }
 
   async function handlePickBackgroundVideo() {
@@ -457,12 +515,15 @@ export function App() {
     setProjectorConfig((prev) => ({
       ...prev,
       backgroundVideo: videoId,
+      activeThemeId: null,
     }));
   }
 
   function handleClearBackgroundVideo() {
     setProjectorConfig((prev) =>
-      prev.backgroundVideo ? { ...prev, backgroundVideo: null } : prev
+      prev.backgroundVideo || prev.activeThemeId
+        ? { ...prev, backgroundVideo: null, activeThemeId: null }
+        : prev
     );
   }
 
@@ -529,6 +590,32 @@ export function App() {
           typeof imported.bgVideoFade === "boolean"
             ? imported.bgVideoFade
             : DEFAULT_PROJECTOR_CONFIG.bgVideoFade,
+        showVerseReference:
+          typeof imported.showVerseReference === "boolean"
+            ? imported.showVerseReference
+            : DEFAULT_PROJECTOR_CONFIG.showVerseReference,
+        showVerseVersion:
+          typeof imported.showVerseVersion === "boolean"
+            ? imported.showVerseVersion
+            : DEFAULT_PROJECTOR_CONFIG.showVerseVersion,
+        verseMetaPosition:
+          imported.verseMetaPosition === "top" ||
+          imported.verseMetaPosition === "bottom"
+            ? imported.verseMetaPosition
+            : DEFAULT_PROJECTOR_CONFIG.verseMetaPosition,
+        verseMetaFontSize:
+          typeof imported.verseMetaFontSize === "number" &&
+          Number.isFinite(imported.verseMetaFontSize)
+            ? Math.min(
+                200,
+                Math.max(60, Math.round(imported.verseMetaFontSize))
+              )
+            : DEFAULT_PROJECTOR_CONFIG.verseMetaFontSize,
+        activeThemeId:
+          typeof imported.activeThemeId === "string" &&
+          imported.activeThemeId.trim()
+            ? imported.activeThemeId.trim()
+            : null,
         enabled: prev.enabled,
       }));
     }
@@ -625,7 +712,6 @@ export function App() {
   const handleShowSelectedVerse = useCallback(() => {
     if (!selectedVerse) return;
     setProjectedContent({ kind: "verse", verse: selectedVerse });
-    setIsProjectorBlanked(false);
     if (isProjectorHidden && projectorConfig.enabled) {
       setIsProjectorHidden(false);
       setProjectorVisibility(true, projectorConfig.monitorIndex).catch(
@@ -650,7 +736,6 @@ export function App() {
 
       if (shouldAutoProject) {
         setProjectedContent({ kind: "verse", verse });
-        setIsProjectorBlanked(false);
         if (isProjectorHidden && projectorConfig.enabled) {
           setIsProjectorHidden(false);
           setProjectorVisibility(true, projectorConfig.monitorIndex).catch(
@@ -674,9 +759,6 @@ export function App() {
       options?: { openIfClosed?: boolean; preserveBlank?: boolean }
     ) => {
       setProjectedContent({ kind: "hymn", slide });
-      if (!options?.preserveBlank) {
-        setIsProjectorBlanked(false);
-      }
       if (options?.openIfClosed && !projectorConfig.enabled) {
         setProjectorConfig((prev) => ({ ...prev, enabled: true }));
       }
@@ -700,7 +782,6 @@ export function App() {
 
   const handleCloseProjector = useCallback(() => {
     setIsProjectorHidden(false);
-    setIsProjectorBlanked(false);
     setProjectorConfig((prev) =>
       prev.enabled ? { ...prev, enabled: false } : prev
     );
@@ -741,16 +822,6 @@ export function App() {
       unlisten?.();
     };
   }, []);
-
-  const handleToggleProjectorBlanked = useCallback(() => {
-    setIsProjectorBlanked((prev) => !prev);
-    if (isProjectorHidden && projectorConfig.enabled) {
-      setIsProjectorHidden(false);
-      setProjectorVisibility(true, projectorConfig.monitorIndex).catch(
-        () => {}
-      );
-    }
-  }, [isProjectorHidden, projectorConfig.enabled, projectorConfig.monitorIndex]);
 
   const handleToggleUseSlideImages = useCallback((useSlideImages: boolean) => {
     setHymnalConfig((prev) =>
@@ -847,7 +918,7 @@ export function App() {
         </div>
 
         <div className="flex items-center gap-2">
-          {activeView === "bible" && !projectorConfig.enabled && (
+          {activeView !== "settings" && !projectorConfig.enabled && (
             <button
               type="button"
               onClick={handleToggleProjectorEnabled}
@@ -873,36 +944,38 @@ export function App() {
             )}
 
           {projectorConfig.enabled && (
-            <button
-              type="button"
-              onClick={
-                !isProjectorHidden && isProjectorBlanked
-                  ? handleToggleProjectorBlanked
-                  : handleToggleProjectorVisibility
-              }
-              className={`inline-flex items-center gap-1.5 rounded-xl border px-3 py-1.5 text-xs font-semibold transition-colors ${
-                isProjectorHidden || isProjectorBlanked
-                  ? "border-amber-300 bg-amber-50 text-amber-800 hover:bg-amber-100 dark:border-amber-800 dark:bg-amber-950/60 dark:text-amber-300 dark:hover:bg-amber-900/70"
-                  : "border-emerald-300 bg-emerald-50 text-emerald-800 hover:bg-emerald-100 dark:border-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300 dark:hover:bg-emerald-900/70"
-              }`}
-            >
-              {isProjectorHidden ? (
-                <>
-                  <EyeOff className="h-3.5 w-3.5" />
-                  Pantalla oculta
-                </>
-              ) : isProjectorBlanked ? (
-                <>
-                  <EyeOff className="h-3.5 w-3.5" />
-                  Pantalla en negro
-                </>
-              ) : (
-                <>
-                  <Eye className="h-3.5 w-3.5" />
-                  Proyectando
-                </>
-              )}
-            </button>
+            <>
+              <button
+                type="button"
+                onClick={handleToggleProjectorVisibility}
+                className={`inline-flex items-center gap-1.5 rounded-xl border px-3 py-1.5 text-xs font-semibold transition-colors ${
+                  isProjectorHidden
+                    ? "border-amber-300 bg-amber-50 text-amber-800 hover:bg-amber-100 dark:border-amber-800 dark:bg-amber-950/60 dark:text-amber-300 dark:hover:bg-amber-900/70"
+                    : "border-emerald-300 bg-emerald-50 text-emerald-800 hover:bg-emerald-100 dark:border-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300 dark:hover:bg-emerald-900/70"
+                }`}
+              >
+                {isProjectorHidden ? (
+                  <>
+                    <Eye className="h-3.5 w-3.5" />
+                    Mostrar pantalla
+                  </>
+                ) : (
+                  <>
+                    <EyeOff className="h-3.5 w-3.5" />
+                    Ocultar pantalla
+                  </>
+                )}
+              </button>
+
+              <button
+                type="button"
+                onClick={handleCloseProjector}
+                className="inline-flex items-center gap-1.5 rounded-xl border border-rose-200 bg-rose-50 px-3 py-1.5 text-xs font-semibold text-rose-700 transition-colors hover:bg-rose-100 dark:border-rose-900/60 dark:bg-rose-950/50 dark:text-rose-300 dark:hover:bg-rose-900/70"
+              >
+                <MonitorOff className="h-3.5 w-3.5" />
+                Cerrar proyector
+              </button>
+            </>
           )}
 
           <button
@@ -936,7 +1009,6 @@ export function App() {
             <HymnalView
               isActive={activeView === "hymnal"}
               projectorEnabled={projectorConfig.enabled}
-              isProjectorBlanked={isProjectorBlanked}
               projectedHymnSlide={
                 projectedContent?.kind === "hymn"
                   ? projectedContent.slide
@@ -951,8 +1023,6 @@ export function App() {
               onOpenHymnalSettings={handleOpenHymnalSettings}
               onProjectHymnSlide={handleProjectHymnSlide}
               onToggleProjectorEnabled={handleToggleProjectorEnabled}
-              onCloseProjector={handleCloseProjector}
-              onToggleProjectorBlanked={handleToggleProjectorBlanked}
               onToggleUseSlideImages={handleToggleUseSlideImages}
               onPlaybackStateChange={setIsHymnPlaying}
               onModalOpenChange={setIsHymnalModalOpen}
@@ -973,6 +1043,7 @@ export function App() {
             projectorConfig={projectorConfig}
             onChangeProjectorConfig={setProjectorConfig}
             projectorBackgroundImage={projectorBackgroundImage}
+            onApplyBackgroundImageDataUrl={handleApplyBackgroundImageDataUrl}
             onPickBackgroundImage={handlePickBackgroundImage}
             onClearBackgroundImage={handleClearBackgroundImage}
             onPickBackgroundVideo={handlePickBackgroundVideo}
