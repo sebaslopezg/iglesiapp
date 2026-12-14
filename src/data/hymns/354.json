@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Voy caminando siempre",
-        "contento,",
+        "Voy caminando siempre contento,",
         "rumbo al cielo con Jesús."
       ],
-      "text": "Voy caminando siempre\ncontento,\nrumbo al cielo con Jesús.",
+      "text": "Voy caminando siempre contento,\nrumbo al cielo con Jesús.",
       "rawTimestamp": "00:09:00",
       "startMs": 9000,
       "endMs": 18000,
@@ -49,11 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "No tengo miedo, no tengo",
-        "dudas,",
+        "No tengo miedo, no tengo dudas,",
         "pues Jesús conmigo está."
       ],
-      "text": "No tengo miedo, no tengo\ndudas,\npues Jesús conmigo está.",
+      "text": "No tengo miedo, no tengo dudas,\npues Jesús conmigo está.",
       "rawTimestamp": "00:18:00",
       "startMs": 18000,
       "endMs": 27000,
@@ -80,11 +78,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Voy caminando siempre",
-        "contento,",
+        "Voy caminando siempre contento,",
         "rumbo al cielo con Jesús."
       ],
-      "text": "Voy caminando siempre\ncontento,\nrumbo al cielo con Jesús.",
+      "text": "Voy caminando siempre contento,\nrumbo al cielo con Jesús.",
       "rawTimestamp": "00:46:00",
       "startMs": 46000,
       "endMs": 54000,
@@ -95,11 +92,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "No tengo miedo, no tengo",
-        "dudas,",
+        "No tengo miedo, no tengo dudas,",
         "pues Jesús conmigo está."
       ],
-      "text": "No tengo miedo, no tengo\ndudas,\npues Jesús conmigo está.",
+      "text": "No tengo miedo, no tengo dudas,\npues Jesús conmigo está.",
       "rawTimestamp": "00:54:00",
       "startMs": 54000,
       "endMs": 70138,

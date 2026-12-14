@@ -52,11 +52,10 @@
       "lines": [
         "Amanece ya la mañana de oro",
         "tras la noche terrenal,",
-        "cuando surgirá del sepulcro",
-        "abierto",
+        "cuando surgirá del sepulcro abierto",
         "vida inmortal."
       ],
-      "text": "Amanece ya la mañana de oro\ntras la noche terrenal,\ncuando surgirá del sepulcro\nabierto\nvida inmortal.",
+      "text": "Amanece ya la mañana de oro\ntras la noche terrenal,\ncuando surgirá del sepulcro abierto\nvida inmortal.",
       "rawTimestamp": "00:31:00",
       "startMs": 31000,
       "endMs": 53000,
@@ -85,11 +84,10 @@
       "lines": [
         "Amanece ya la mañana de oro",
         "tras la noche terrenal,",
-        "cuando surgirá del sepulcro",
-        "abierto",
+        "cuando surgirá del sepulcro abierto",
         "vida inmortal."
       ],
-      "text": "Amanece ya la mañana de oro\ntras la noche terrenal,\ncuando surgirá del sepulcro\nabierto\nvida inmortal.",
+      "text": "Amanece ya la mañana de oro\ntras la noche terrenal,\ncuando surgirá del sepulcro abierto\nvida inmortal.",
       "rawTimestamp": "01:15:00",
       "startMs": 75000,
       "endMs": 98000,
@@ -100,13 +98,12 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Con sus ángeles de esplendente",
-        "aspecto",
+        "Con sus ángeles de esplendente aspecto",
         "Cristo, el Juez, vendrá,",
         "a llevar su iglesia a donde en gloria",
         "siempre morará."
       ],
-      "text": "Con sus ángeles de esplendente\naspecto\nCristo, el Juez, vendrá,\na llevar su iglesia a donde en gloria\nsiempre morará.",
+      "text": "Con sus ángeles de esplendente aspecto\nCristo, el Juez, vendrá,\na llevar su iglesia a donde en gloria\nsiempre morará.",
       "rawTimestamp": "01:38:00",
       "startMs": 98000,
       "endMs": 120000,
@@ -119,11 +116,10 @@
       "lines": [
         "Amanece ya la mañana de oro",
         "tras la noche terrenal,",
-        "cuando surgirá del sepulcro",
-        "abierto",
+        "cuando surgirá del sepulcro abierto",
         "vida inmortal."
       ],
-      "text": "Amanece ya la mañana de oro\ntras la noche terrenal,\ncuando surgirá del sepulcro\nabierto\nvida inmortal.",
+      "text": "Amanece ya la mañana de oro\ntras la noche terrenal,\ncuando surgirá del sepulcro abierto\nvida inmortal.",
       "rawTimestamp": "02:00:00",
       "startMs": 120000,
       "endMs": 142000,
@@ -136,11 +132,10 @@
       "lines": [
         "Cuando llegue a todos el evangelio",
         "anunciando el fin,",
-        "cesará el tardar del Esposo",
-        "entonces,",
+        "cesará el tardar del Esposo entonces,",
         "sonará el clarín."
       ],
-      "text": "Cuando llegue a todos el evangelio\nanunciando el fin,\ncesará el tardar del Esposo\nentonces,\nsonará el clarín.",
+      "text": "Cuando llegue a todos el evangelio\nanunciando el fin,\ncesará el tardar del Esposo entonces,\nsonará el clarín.",
       "rawTimestamp": "02:22:00",
       "startMs": 142000,
       "endMs": 164000,
@@ -153,11 +148,10 @@
       "lines": [
         "Amanece ya la mañana de oro",
         "tras la noche terrenal,",
-        "cuando surgirá del sepulcro",
-        "abierto",
+        "cuando surgirá del sepulcro abierto",
         "vida inmortal."
       ],
-      "text": "Amanece ya la mañana de oro\ntras la noche terrenal,\ncuando surgirá del sepulcro\nabierto\nvida inmortal.",
+      "text": "Amanece ya la mañana de oro\ntras la noche terrenal,\ncuando surgirá del sepulcro abierto\nvida inmortal.",
       "rawTimestamp": "02:44:00",
       "startMs": 164000,
       "endMs": 191399,

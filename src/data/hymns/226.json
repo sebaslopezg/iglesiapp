@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Buscad primero el reino",
-        "de Dios",
+        "Buscad primero el reino de Dios",
         "y su perfecta justicia;"
       ],
-      "text": "Buscad primero el reino\nde Dios\ny su perfecta justicia;",
+      "text": "Buscad primero el reino de Dios\ny su perfecta justicia;",
       "rawTimestamp": "00:11:00",
       "startMs": 11000,
       "endMs": 25000,
@@ -63,11 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "No solo de pan el hombre",
-        "vivirá,",
+        "No solo de pan el hombre vivirá,",
         "sino de toda palabra"
       ],
-      "text": "No solo de pan el hombre\nvivirá,\nsino de toda palabra",
+      "text": "No solo de pan el hombre vivirá,\nsino de toda palabra",
       "rawTimestamp": "00:41:00",
       "startMs": 41000,
       "endMs": 55000,

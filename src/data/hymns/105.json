@@ -34,15 +34,12 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Cristo ha resucitado, jaleluya!,",
-        "ya la muerte ha vencido,",
-        "jaleluya!",
-        "Con poder y con virtud,",
-        "jaleluya!,",
-        "cautivó la esclavitud.",
-        "iAleluya!"
+        "Cristo ha resucitado, ¡aleluya!,",
+        "ya la muerte ha vencido, ¡aleluya!",
+        "Con poder y con virtud, ¡aleluya!,",
+        "cautivó la esclavitud. ¡Aleluya!"
       ],
-      "text": "Cristo ha resucitado, jaleluya!,\nya la muerte ha vencido,\njaleluya!\nCon poder y con virtud,\njaleluya!,\ncautivó la esclavitud.\niAleluya!",
+      "text": "Cristo ha resucitado, ¡aleluya!,\nya la muerte ha vencido, ¡aleluya!\nCon poder y con virtud, ¡aleluya!,\ncautivó la esclavitud. ¡Aleluya!",
       "rawTimestamp": "00:05:00",
       "startMs": 5000,
       "endMs": 44000,
@@ -53,15 +50,12 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Hasta el polvo se humilló,",
-        "jaleluya!,",
-        "vencedor se levantó, jaleluya!",
-        "Hoy cantamos en verdad,",
-        "jaleluya!,",
-        "su gloriosa majestad.",
-        "iAleluya!"
+        "Hasta el polvo se humilló, ¡aleluya!,",
+        "vencedor se levantó, ¡aleluya!",
+        "Hoy cantamos en verdad, ¡aleluya!,",
+        "su gloriosa majestad. ¡Aleluya!"
       ],
-      "text": "Hasta el polvo se humilló,\njaleluya!,\nvencedor se levantó, jaleluya!\nHoy cantamos en verdad,\njaleluya!,\nsu gloriosa majestad.\niAleluya!",
+      "text": "Hasta el polvo se humilló, ¡aleluya!,\nvencedor se levantó, ¡aleluya!\nHoy cantamos en verdad, ¡aleluya!,\nsu gloriosa majestad. ¡Aleluya!",
       "rawTimestamp": "00:44:00",
       "startMs": 44000,
       "endMs": 82000,
@@ -72,14 +66,12 @@
       "kind": "stanza",
       "label": "Estrofa 13",
       "lines": [
-        "A la muerte se entregó, jaleluya!,",
-        "el que así nos redimió, jaleluya!",
-        "Hoy en gloria celestial,",
-        "jaleluya!,",
-        "reina en vida triunfal.",
-        "iAleluya!"
+        "A la muerte se entregó, ¡aleluya!,",
+        "el que así nos redimió, ¡aleluya!",
+        "Hoy en gloria celestial, ¡aleluya!,",
+        "reina en vida triunfal. ¡Aleluya!"
       ],
-      "text": "A la muerte se entregó, jaleluya!,\nel que así nos redimió, jaleluya!\nHoy en gloria celestial,\njaleluya!,\nreina en vida triunfal.\niAleluya!",
+      "text": "A la muerte se entregó, ¡aleluya!,\nel que así nos redimió, ¡aleluya!\nHoy en gloria celestial, ¡aleluya!,\nreina en vida triunfal. ¡Aleluya!",
       "rawTimestamp": "01:22:00",
       "startMs": 82000,
       "endMs": 120000,
@@ -90,13 +82,12 @@
       "kind": "stanza",
       "label": "Estrofa 14",
       "lines": [
-        "Cristo, nuestro Salvador, jaleluya!,",
-        "de la muerte vencedor, jaleluya!,",
-        "todos te hemos de cantar,",
-        "jaleluya!,",
-        "alabanzas sin cesar. iAleluya!"
+        "Cristo, nuestro Salvador, ¡aleluya!,",
+        "de la muerte vencedor, ¡aleluya!,",
+        "todos te hemos de cantar, ¡aleluya!,",
+        "alabanzas sin cesar. ¡Aleluya!"
       ],
-      "text": "Cristo, nuestro Salvador, jaleluya!,\nde la muerte vencedor, jaleluya!,\ntodos te hemos de cantar,\njaleluya!,\nalabanzas sin cesar. iAleluya!",
+      "text": "Cristo, nuestro Salvador, ¡aleluya!,\nde la muerte vencedor, ¡aleluya!,\ntodos te hemos de cantar, ¡aleluya!,\nalabanzas sin cesar. ¡Aleluya!",
       "rawTimestamp": "02:00:00",
       "startMs": 120000,
       "endMs": 164310,

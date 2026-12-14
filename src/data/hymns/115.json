@@ -34,13 +34,13 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "iOh, cuán grande amor!",
-        "iOh, cuán grande amor!",
-        "iOh, qué maravilla!",
+        "¡Oh, cuán grande amor!",
+        "¡Oh, cuán grande amor!",
+        "¡Oh, qué maravilla!",
         "Es mío, Señor,",
-        "iqué maravilla de amor!"
+        "¡qué maravilla de amor!"
       ],
-      "text": "iOh, cuán grande amor!\niOh, cuán grande amor!\niOh, qué maravilla!\nEs mío, Señor,\niqué maravilla de amor!",
+      "text": "¡Oh, cuán grande amor!\n¡Oh, cuán grande amor!\n¡Oh, qué maravilla!\nEs mío, Señor,\n¡qué maravilla de amor!",
       "rawTimestamp": "00:08:00",
       "startMs": 8000,
       "endMs": 29000,
@@ -51,13 +51,13 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "iOh, cuán grande amor!",
-        "iTan grande es, Señor,",
+        "¡Oh, cuán grande amor!",
+        "¡Tan grande es, Señor,",
         "que a mi alma cautiva",
         "para el Salvador!",
-        "iQué maravilla de amor!"
+        "¡Qué maravilla de amor!"
       ],
-      "text": "iOh, cuán grande amor!\niTan grande es, Señor,\nque a mi alma cautiva\npara el Salvador!\niQué maravilla de amor!",
+      "text": "¡Oh, cuán grande amor!\n¡Tan grande es, Señor,\nque a mi alma cautiva\npara el Salvador!\n¡Qué maravilla de amor!",
       "rawTimestamp": "00:29:00",
       "startMs": 29000,
       "endMs": 57574,

@@ -36,10 +36,10 @@
       "lines": [
         "Señor Jesús, el día ya se fue;",
         "la noche cierra, oh, conmigo sé;",
-        "al desvalido, portu compasión",
+        "al desvalido, por tu compasión",
         "dale tu amparo y consolación."
       ],
-      "text": "Señor Jesús, el día ya se fue;\nla noche cierra, oh, conmigo sé;\nal desvalido, portu compasión\ndale tu amparo y consolación.",
+      "text": "Señor Jesús, el día ya se fue;\nla noche cierra, oh, conmigo sé;\nal desvalido, por tu compasión\ndale tu amparo y consolación.",
       "rawTimestamp": "00:09:00",
       "startMs": 9000,
       "endMs": 49000,
@@ -66,12 +66,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Tu gracia en todo el día he",
-        "menester.",
-        "¿Quién otro puede al tentador",
-        "vencer?"
+        "Tu gracia en todo el día he menester.",
+        "¿Quién otro puede al tentador vencer?"
       ],
-      "text": "Tu gracia en todo el día he\nmenester.\n¿Quién otro puede al tentador\nvencer?",
+      "text": "Tu gracia en todo el día he menester.\n¿Quién otro puede al tentador vencer?",
       "rawTimestamp": "01:29:00",
       "startMs": 89000,
       "endMs": 109000,
@@ -82,12 +80,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "¿Qué otro amante guía",
-        "encontraré?",
-        "En sombra o sol, Señor,",
-        "conmigo sé."
+        "¿Qué otro amante guía encontraré?",
+        "En sombra o sol, Señor, conmigo sé."
       ],
-      "text": "¿Qué otro amante guía\nencontraré?\nEn sombra o sol, Señor,\nconmigo sé.",
+      "text": "¿Qué otro amante guía encontraré?\nEn sombra o sol, Señor, conmigo sé.",
       "rawTimestamp": "01:49:00",
       "startMs": 109000,
       "endMs": 129000,
@@ -98,12 +94,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "Que vea al fin en mi postrer",
-        "visión",
-        "de luz la senda que me lleve a",
-        "Sion,"
+        "Que vea al fin en mi postrer visión",
+        "de luz la senda que me lleve a Sion,"
       ],
-      "text": "Que vea al fin en mi postrer\nvisión\nde luz la senda que me lleve a\nSion,",
+      "text": "Que vea al fin en mi postrer visión\nde luz la senda que me lleve a Sion,",
       "rawTimestamp": "02:09:00",
       "startMs": 129000,
       "endMs": 149000,
@@ -115,10 +109,9 @@
       "label": "Estrofa 5",
       "lines": [
         "do alegre cantaré al triunfar la fe:",
-        "\"Jesús conmigo en vida y muerte",
-        "fue\"."
+        "“Jesús conmigo en vida y muerte fue”."
       ],
-      "text": "do alegre cantaré al triunfar la fe:\n\"Jesús conmigo en vida y muerte\nfue\".",
+      "text": "do alegre cantaré al triunfar la fe:\n“Jesús conmigo en vida y muerte fue”.",
       "rawTimestamp": "02:29:00",
       "startMs": 149000,
       "endMs": 174680,

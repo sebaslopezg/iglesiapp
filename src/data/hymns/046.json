@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Hoy amanece como al",
-        "principio",
+        "Hoy amanece como al principio",
         "del primigenio, glorioso, Edén."
       ],
-      "text": "Hoy amanece como al\nprincipio\ndel primigenio, glorioso, Edén.",
+      "text": "Hoy amanece como al principio\ndel primigenio, glorioso, Edén.",
       "rawTimestamp": "00:15:00",
       "startMs": 15000,
       "endMs": 33000,
@@ -50,10 +49,9 @@
       "label": "Estrofa 2",
       "lines": [
         "Aves canoras alzan sus trinos",
-        "al que es la Fuente de todo",
-        "bien."
+        "al que es la Fuente de todo bien."
       ],
-      "text": "Aves canoras alzan sus trinos\nal que es la Fuente de todo\nbien.",
+      "text": "Aves canoras alzan sus trinos\nal que es la Fuente de todo bien.",
       "rawTimestamp": "00:33:00",
       "startMs": 33000,
       "endMs": 49000,

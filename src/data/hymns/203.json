@@ -37,9 +37,9 @@
         "Santo Espíritu llena mi vida,",
         "pues por Cristo yo quiero brillar.",
         "Santo Espíritu llena mi vida,",
-        "usame las almas a salvar."
+        "úsame las almas a salvar."
       ],
-      "text": "Santo Espíritu llena mi vida,\npues por Cristo yo quiero brillar.\nSanto Espíritu llena mi vida,\nusame las almas a salvar.",
+      "text": "Santo Espíritu llena mi vida,\npues por Cristo yo quiero brillar.\nSanto Espíritu llena mi vida,\núsame las almas a salvar.",
       "rawTimestamp": "00:12:00",
       "startMs": 12000,
       "endMs": 37000,
@@ -66,12 +66,12 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Quiero dartu mensaje a otros",
-        "asta que Cristo vuelva otra vez.",
-        "Quiero dartu mensaje a otros,",
+        "Quiero dar tu mensaje a otros",
+        "hasta que Cristo vuelva otra vez.",
+        "Quiero dar tu mensaje a otros,",
         "úsame las almas a salvar."
       ],
-      "text": "Quiero dartu mensaje a otros\nasta que Cristo vuelva otra vez.\nQuiero dartu mensaje a otros,\núsame las almas a salvar.",
+      "text": "Quiero dar tu mensaje a otros\nhasta que Cristo vuelva otra vez.\nQuiero dar tu mensaje a otros,\núsame las almas a salvar.",
       "rawTimestamp": "01:00:00",
       "startMs": 60000,
       "endMs": 85000,

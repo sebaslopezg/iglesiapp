@@ -35,11 +35,11 @@
       "label": "Estrofa 1",
       "lines": [
         "Lejos de mi Padre Dios,",
-        "porJesús hallado,",
+        "por Jesús hallado,",
         "por su gracia y por su amor",
         "solo fui salvado."
       ],
-      "text": "Lejos de mi Padre Dios,\nporJesús hallado,\npor su gracia y por su amor\nsolo fui salvado.",
+      "text": "Lejos de mi Padre Dios,\npor Jesús hallado,\npor su gracia y por su amor\nsolo fui salvado.",
       "rawTimestamp": "00:10:00",
       "startMs": 10000,
       "endMs": 34000,
@@ -50,12 +50,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "En Jesús, mi Señor,",
-        "es mi gloria eterna;",
-        "él me amó y me salvó",
-        "en su gracia tierna."
+        "En Jesús, mi Señor, es mi gloria eterna;",
+        "él me amó y me salvó en su gracia tierna."
       ],
-      "text": "En Jesús, mi Señor,\nes mi gloria eterna;\nél me amó y me salvó\nen su gracia tierna.",
+      "text": "En Jesús, mi Señor, es mi gloria eterna;\nél me amó y me salvó en su gracia tierna.",
       "rawTimestamp": "00:34:00",
       "startMs": 34000,
       "endMs": 57000,
@@ -82,12 +80,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "En Jesús, mi Señor,",
-        "es mi gloria eterna;",
-        "él me amó y me salvó",
-        "en su gracia tierna."
+        "En Jesús, mi Señor, es mi gloria eterna;",
+        "él me amó y me salvó en su gracia tierna."
       ],
-      "text": "En Jesús, mi Señor,\nes mi gloria eterna;\nél me amó y me salvó\nen su gracia tierna.",
+      "text": "En Jesús, mi Señor, es mi gloria eterna;\nél me amó y me salvó en su gracia tierna.",
       "rawTimestamp": "01:20:00",
       "startMs": 80000,
       "endMs": 104000,
@@ -114,12 +110,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "En Jesús, mi Señor,",
-        "es mi gloria eterna;",
-        "él me amó y me salvó",
-        "en su gracia tierna."
+        "En Jesús, mi Señor, es mi gloria eterna;",
+        "él me amó y me salvó en su gracia tierna."
       ],
-      "text": "En Jesús, mi Señor,\nes mi gloria eterna;\nél me amó y me salvó\nen su gracia tierna.",
+      "text": "En Jesús, mi Señor, es mi gloria eterna;\nél me amó y me salvó en su gracia tierna.",
       "rawTimestamp": "02:07:00",
       "startMs": 127000,
       "endMs": 150000,
@@ -146,12 +140,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "En Jesús, mi Señor,",
-        "es mi gloria eterna;",
-        "él me amó y me salvó",
-        "en su gracia tierna."
+        "En Jesús, mi Señor, es mi gloria eterna;",
+        "él me amó y me salvó en su gracia tierna."
       ],
-      "text": "En Jesús, mi Señor,\nes mi gloria eterna;\nél me amó y me salvó\nen su gracia tierna.",
+      "text": "En Jesús, mi Señor, es mi gloria eterna;\nél me amó y me salvó en su gracia tierna.",
       "rawTimestamp": "02:53:00",
       "startMs": 173000,
       "endMs": 202083,

@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Oíd, oíd lo que nos manda el",
-        "Salvador:",
-        "\"Marchad, marchad, y proclamad",
-        "mi amor;"
+        "Oíd, oíd lo que nos manda el Salvador:",
+        "“Marchad, marchad, y proclamad mi amor;"
       ],
-      "text": "Oíd, oíd lo que nos manda el\nSalvador:\n\"Marchad, marchad, y proclamad\nmi amor;",
+      "text": "Oíd, oíd lo que nos manda el Salvador:\n“Marchad, marchad, y proclamad mi amor;",
       "rawTimestamp": "00:08:00",
       "startMs": 8000,
       "endMs": 19000,
@@ -51,10 +49,9 @@
       "label": "Estrofa 1",
       "lines": [
         "pues he aquí yo con vosotros estaré;",
-        "los días todos hasta el fin os",
-        "guardaré\"."
+        "los días todos hasta el fin os guardaré”."
       ],
-      "text": "pues he aquí yo con vosotros estaré;\nlos días todos hasta el fin os\nguardaré\".",
+      "text": "pues he aquí yo con vosotros estaré;\nlos días todos hasta el fin os guardaré”.",
       "rawTimestamp": "00:19:00",
       "startMs": 19000,
       "endMs": 29000,
@@ -97,10 +94,9 @@
       "lines": [
         "Nuestras almas él salvó,",
         "nuestras manchas él lavó;",
-        "proclamemos, pues, a todos su",
-        "amor."
+        "proclamemos, pues, a todos su amor."
       ],
-      "text": "Nuestras almas él salvó,\nnuestras manchas él lavó;\nproclamemos, pues, a todos su\namor.",
+      "text": "Nuestras almas él salvó,\nnuestras manchas él lavó;\nproclamemos, pues, a todos su amor.",
       "rawTimestamp": "00:58:00",
       "startMs": 58000,
       "endMs": 68000,
@@ -111,11 +107,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Mirad, mirad la condición del",
-        "pecador;",
-        "iqué triste es! iqué llena de dolor!"
+        "Mirad, mirad la condición del pecador;",
+        "¡qué triste es! ¡qué llena de dolor!"
       ],
-      "text": "Mirad, mirad la condición del\npecador;\niqué triste es! iqué llena de dolor!",
+      "text": "Mirad, mirad la condición del pecador;\n¡qué triste es! ¡qué llena de dolor!",
       "rawTimestamp": "01:08:00",
       "startMs": 68000,
       "endMs": 78000,
@@ -126,12 +121,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Sin luz, sin paz, camina a la",
-        "destrucción,",
-        "y no conoce el gran peligro en que",
-        "está."
+        "Sin luz, sin paz, camina a la destrucción,",
+        "y no conoce el gran peligro en que está."
       ],
-      "text": "Sin luz, sin paz, camina a la\ndestrucción,\ny no conoce el gran peligro en que\nestá.",
+      "text": "Sin luz, sin paz, camina a la destrucción,\ny no conoce el gran peligro en que está.",
       "rawTimestamp": "01:18:00",
       "startMs": 78000,
       "endMs": 88000,
@@ -174,10 +167,9 @@
       "lines": [
         "Nuestras almas él salvó,",
         "nuestras manchas él lavó;",
-        "proclamemos, pues, a todos su",
-        "amor."
+        "proclamemos, pues, a todos su amor."
       ],
-      "text": "Nuestras almas él salvó,\nnuestras manchas él lavó;\nproclamemos, pues, a todos su\namor.",
+      "text": "Nuestras almas él salvó,\nnuestras manchas él lavó;\nproclamemos, pues, a todos su amor.",
       "rawTimestamp": "01:57:00",
       "startMs": 117000,
       "endMs": 127000,
@@ -202,11 +194,10 @@
       "kind": "stanza",
       "label": "Estrofa 7",
       "lines": [
-        "Aprovechad el tiempo que el Señor",
-        "os da,",
+        "Aprovechad el tiempo que el Señor os da,",
         "pues pronto el día de salud acabará."
       ],
-      "text": "Aprovechad el tiempo que el Señor\nos da,\npues pronto el día de salud acabará.",
+      "text": "Aprovechad el tiempo que el Señor os da,\npues pronto el día de salud acabará.",
       "rawTimestamp": "02:17:00",
       "startMs": 137000,
       "endMs": 147000,
@@ -249,10 +240,9 @@
       "lines": [
         "Nuestras almas él salvó,",
         "nuestras manchas él lavó;",
-        "proclamemos, pues, a todos su",
-        "amor."
+        "proclamemos, pues, a todos su amor."
       ],
-      "text": "Nuestras almas él salvó,\nnuestras manchas él lavó;\nproclamemos, pues, a todos su\namor.",
+      "text": "Nuestras almas él salvó,\nnuestras manchas él lavó;\nproclamemos, pues, a todos su amor.",
       "rawTimestamp": "02:56:00",
       "startMs": 176000,
       "endMs": 190929,

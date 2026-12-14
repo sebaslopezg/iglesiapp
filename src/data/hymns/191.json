@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "La nueva proclamad",
-        "doquier que el hombre esté,",
-        "doquier haya aflicción,",
-        "miserias y dolor;"
+        "La nueva proclamad doquier que el hombre esté,",
+        "doquier haya aflicción, miserias y dolor;"
       ],
-      "text": "La nueva proclamad\ndoquier que el hombre esté,\ndoquier haya aflicción,\nmiserias y dolor;",
+      "text": "La nueva proclamad doquier que el hombre esté,\ndoquier haya aflicción, miserias y dolor;",
       "rawTimestamp": "00:09:00",
       "startMs": 9000,
       "endMs": 28000,
@@ -50,11 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "cristianos, anunciad",
-        "que el Padre nos envió",
-        "elfiel Consolador."
+        "cristianos, anunciad que el Padre nos envió",
+        "el fiel Consolador."
       ],
-      "text": "cristianos, anunciad\nque el Padre nos envió\nelfiel Consolador.",
+      "text": "cristianos, anunciad que el Padre nos envió\nel fiel Consolador.",
       "rawTimestamp": "00:28:00",
       "startMs": 28000,
       "endMs": 45000,
@@ -65,12 +62,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Al mundo vino ya",
-        "el fiel Consolador",
-        "que Dios nos prometió,",
-        "la prenda de su amor;"
+        "Al mundo vino ya el fiel Consolador",
+        "que Dios nos prometió, la prenda de su amor;"
       ],
-      "text": "Al mundo vino ya\nel fiel Consolador\nque Dios nos prometió,\nla prenda de su amor;",
+      "text": "Al mundo vino ya el fiel Consolador\nque Dios nos prometió, la prenda de su amor;",
       "rawTimestamp": "00:45:00",
       "startMs": 45000,
       "endMs": 65000,
@@ -82,10 +77,9 @@
       "label": "Coro",
       "lines": [
         "doquier que el hombre esté,",
-        "decid que descendió",
-        "el fiel Consolador."
+        "decid que descendió el fiel Consolador."
       ],
-      "text": "doquier que el hombre esté,\ndecid que descendió\nel fiel Consolador.",
+      "text": "doquier que el hombre esté,\ndecid que descendió el fiel Consolador.",
       "rawTimestamp": "01:05:00",
       "startMs": 65000,
       "endMs": 84000,
@@ -96,12 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "La noche ya pasó;",
-        ".rillando está la luz",
-        "que habrá de disipar",
-        "lás sombras del terror;"
+        "La noche ya pasó; brillando está la luz",
+        "que habrá de disipar las sombras del terror;"
       ],
-      "text": "La noche ya pasó;\n.rillando está la luz\nque habrá de disipar\nlás sombras del terror;",
+      "text": "La noche ya pasó; brillando está la luz\nque habrá de disipar las sombras del terror;",
       "rawTimestamp": "01:24:00",
       "startMs": 84000,
       "endMs": 103000,
@@ -112,11 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "es para el pecador",
-        "la aurora celestial",
+        "es para el pecador la aurora celestial",
         "el fiel Consolador."
       ],
-      "text": "es para el pecador\nla aurora celestial\nel fiel Consolador.",
+      "text": "es para el pecador la aurora celestial\nel fiel Consolador.",
       "rawTimestamp": "01:43:00",
       "startMs": 103000,
       "endMs": 120000,
@@ -127,12 +118,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Al mundo vino ya",
-        "el fiel Consolador",
-        "que Dios nos prometió,",
-        "la prenda de su amor;"
+        "Al mundo vino ya el fiel Consolador",
+        "que Dios nos prometió, la prenda de su amor;"
       ],
-      "text": "Al mundo vino ya\nel fiel Consolador\nque Dios nos prometió,\nla prenda de su amor;",
+      "text": "Al mundo vino ya el fiel Consolador\nque Dios nos prometió, la prenda de su amor;",
       "rawTimestamp": "02:00:00",
       "startMs": 120000,
       "endMs": 139000,
@@ -144,10 +133,9 @@
       "label": "Coro",
       "lines": [
         "doquier que el hombre esté,",
-        "decid que descendió",
-        "el fiel Consolador."
+        "decid que descendió el fiel Consolador."
       ],
-      "text": "doquier que el hombre esté,\ndecid que descendió\nel fiel Consolador.",
+      "text": "doquier que el hombre esté,\ndecid que descendió el fiel Consolador.",
       "rawTimestamp": "02:19:00",
       "startMs": 139000,
       "endMs": 158000,
@@ -158,12 +146,10 @@
       "kind": "stanza",
       "label": "Estrofa 13",
       "lines": [
-        "Es él quien da salud",
-        "y plena libertad",
-        "a los que encadenó",
-        "e fiero tentador;"
+        "Es él quien da salud y plena libertad",
+        "a los que encadenó el fiero tentador;"
       ],
-      "text": "Es él quien da salud\ny plena libertad\na los que encadenó\ne fiero tentador;",
+      "text": "Es él quien da salud y plena libertad\na los que encadenó el fiero tentador;",
       "rawTimestamp": "02:38:00",
       "startMs": 158000,
       "endMs": 177000,
@@ -174,11 +160,10 @@
       "kind": "stanza",
       "label": "Estrofa 13",
       "lines": [
-        "los rotos hierros hoy",
-        "dirán que vino ya",
+        "los rotos hierros hoy dirán que vino ya",
         "el fiel Consolador."
       ],
-      "text": "los rotos hierros hoy\ndirán que vino ya\nel fiel Consolador.",
+      "text": "los rotos hierros hoy dirán que vino ya\nel fiel Consolador.",
       "rawTimestamp": "02:57:00",
       "startMs": 177000,
       "endMs": 195000,
@@ -189,12 +174,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Al mundo vino ya",
-        "el fiel Consolador",
-        "que Dios nos prometió,",
-        "la prenda de su amor;"
+        "Al mundo vino ya el fiel Consolador",
+        "que Dios nos prometió, la prenda de su amor;"
       ],
-      "text": "Al mundo vino ya\nel fiel Consolador\nque Dios nos prometió,\nla prenda de su amor;",
+      "text": "Al mundo vino ya el fiel Consolador\nque Dios nos prometió, la prenda de su amor;",
       "rawTimestamp": "03:15:00",
       "startMs": 195000,
       "endMs": 214000,
@@ -206,10 +189,9 @@
       "label": "Coro",
       "lines": [
         "doquier que el hombre esté,",
-        "decid que descendió",
-        "el fiel Consolador."
+        "decid que descendió el fiel Consolador."
       ],
-      "text": "doquier que el hombre esté,\ndecid que descendió\nel fiel Consolador.",
+      "text": "doquier que el hombre esté,\ndecid que descendió el fiel Consolador.",
       "rawTimestamp": "03:34:00",
       "startMs": 214000,
       "endMs": 232000,
@@ -220,12 +202,10 @@
       "kind": "stanza",
       "label": "Estrofa 14",
       "lines": [
-        "Mi lengua mueve tú,",
-        "que sepa hablar aquí",
-        "del don que recibí,",
-        "oh grande Dios de amor,"
+        "Mi lengua mueve tú, que sepa hablar aquí",
+        "del don que recibí, oh grande Dios de amor,"
       ],
-      "text": "Mi lengua mueve tú,\nque sepa hablar aquí\ndel don que recibí,\noh grande Dios de amor,",
+      "text": "Mi lengua mueve tú, que sepa hablar aquí\ndel don que recibí, oh grande Dios de amor,",
       "rawTimestamp": "03:52:00",
       "startMs": 232000,
       "endMs": 252000,
@@ -236,11 +216,10 @@
       "kind": "stanza",
       "label": "Estrofa 14",
       "lines": [
-        "al renovar en mí",
-        "a imagen celestial",
+        "al renovar en mí la imagen celestial",
         "el fiel Consolador."
       ],
-      "text": "al renovar en mí\na imagen celestial\nel fiel Consolador.",
+      "text": "al renovar en mí la imagen celestial\nel fiel Consolador.",
       "rawTimestamp": "04:12:00",
       "startMs": 252000,
       "endMs": 269000,
@@ -251,12 +230,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Al mundo vino ya",
-        "el fiel Consolador",
-        "que Dios nos prometió,",
-        "la prenda de su amor;"
+        "Al mundo vino ya el fiel Consolador",
+        "que Dios nos prometió, la prenda de su amor;"
       ],
-      "text": "Al mundo vino ya\nel fiel Consolador\nque Dios nos prometió,\nla prenda de su amor;",
+      "text": "Al mundo vino ya el fiel Consolador\nque Dios nos prometió, la prenda de su amor;",
       "rawTimestamp": "04:29:00",
       "startMs": 269000,
       "endMs": 289000,
@@ -268,10 +245,9 @@
       "label": "Coro",
       "lines": [
         "doquier que el hombre esté,",
-        "decid que descendió",
-        "el fiel Consolador."
+        "decid que descendió el fiel Consolador."
       ],
-      "text": "doquier que el hombre esté,\ndecid que descendió\nel fiel Consolador.",
+      "text": "doquier que el hombre esté,\ndecid que descendió el fiel Consolador.",
       "rawTimestamp": "04:49:00",
       "startMs": 289000,
       "endMs": 314122,

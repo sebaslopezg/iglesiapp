@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Allá en el pesebre,",
-        "sin cuna especial,",
-        "Jesús tiernamente",
-        "reposa en paz."
+        "Allá en el pesebre, sin cuna especial,",
+        "Jesús tiernamente reposa en paz."
       ],
-      "text": "Allá en el pesebre,\nsin cuna especial,\nJesús tiernamente\nreposa en paz.",
+      "text": "Allá en el pesebre, sin cuna especial,\nJesús tiernamente reposa en paz.",
       "rawTimestamp": "00:08:00",
       "startMs": 8000,
       "endMs": 26000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Los astros nocturnos",
-        "derraman su luz",
-        "al rostro divino",
-        "del niño Jesús."
+        "Los astros nocturnos derraman su luz",
+        "al rostro divino del niño Jesús."
       ],
-      "text": "Los astros nocturnos\nderraman su luz\nal rostro divino\ndel niño Jesús.",
+      "text": "Los astros nocturnos derraman su luz\nal rostro divino del niño Jesús.",
       "rawTimestamp": "00:26:00",
       "startMs": 26000,
       "endMs": 44000,
@@ -66,12 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "La vaca mugiendo",
-        "despierta al bebé,",
-        "mas este, tranquilo,",
-        "sonríe en solaz."
+        "La vaca mugiendo despierta al bebé,",
+        "mas este, tranquilo, sonríe en solaz."
       ],
-      "text": "La vaca mugiendo\ndespierta al bebé,\nmas este, tranquilo,\nsonríe en solaz.",
+      "text": "La vaca mugiendo despierta al bebé,\nmas este, tranquilo, sonríe en solaz.",
       "rawTimestamp": "00:44:00",
       "startMs": 44000,
       "endMs": 62000,
@@ -82,12 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Humildes pastores",
-        "con gran emoción",
-        "adoran al Niño",
-        "que trae salvación."
+        "Humildes pastores con gran emoción",
+        "adoran al Niño que trae salvación."
       ],
-      "text": "Humildes pastores\ncon gran emoción\nadoran al Niño\nque trae salvación.",
+      "text": "Humildes pastores con gran emoción\nadoran al Niño que trae salvación.",
       "rawTimestamp": "01:02:00",
       "startMs": 62000,
       "endMs": 81000,
@@ -98,12 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Jesús, yo te amo;",
-        "anhelo, Señor,",
-        "andar en tus sendas,",
-        "brindarte mi amor."
+        "Jesús, yo te amo; anhelo, Señor,",
+        "andar en tus sendas, brindarte mi amor."
       ],
-      "text": "Jesús, yo te amo;\nanhelo, Señor,\nandar en tus sendas,\nbrindarte mi amor.",
+      "text": "Jesús, yo te amo; anhelo, Señor,\nandar en tus sendas, brindarte mi amor.",
       "rawTimestamp": "01:21:00",
       "startMs": 81000,
       "endMs": 98000,
@@ -114,12 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "El día se acerca",
-        "en que te veré,",
-        "y en tus mansiones",
-        "feliz viviré."
+        "El día se acerca en que te veré,",
+        "y en tus mansiones feliz viviré."
       ],
-      "text": "El día se acerca\nen que te veré,\ny en tus mansiones\nfeliz viviré.",
+      "text": "El día se acerca en que te veré,\ny en tus mansiones feliz viviré.",
       "rawTimestamp": "01:38:00",
       "startMs": 98000,
       "endMs": 120607,

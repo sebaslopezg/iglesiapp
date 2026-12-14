@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Tu pueblo jubiloso",
-        "se acerca a ti, Señor,",
-        "y con triunfantes voces",
-        "hoy canta tu loor;"
+        "Tu pueblo jubiloso se acerca a ti, Señor,",
+        "y con triunfantes voces hoy canta tu loor;"
       ],
-      "text": "Tu pueblo jubiloso\nse acerca a ti, Señor,\ny con triunfantes voces\nhoy canta tu loor;",
+      "text": "Tu pueblo jubiloso se acerca a ti, Señor,\ny con triunfantes voces hoy canta tu loor;",
       "rawTimestamp": "00:22:00",
       "startMs": 22000,
       "endMs": 46000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "por todas tus bondades",
-        "que das en plenitud,",
-        "tu pueblo humildemente",
-        "te expresa gratitud."
+        "por todas tus bondades que das en plenitud,",
+        "tu pueblo humildemente te expresa gratitud."
       ],
-      "text": "por todas tus bondades\nque das en plenitud,\ntu pueblo humildemente\nte expresa gratitud.",
+      "text": "por todas tus bondades que das en plenitud,\ntu pueblo humildemente te expresa gratitud.",
       "rawTimestamp": "00:46:00",
       "startMs": 46000,
       "endMs": 69000,
@@ -66,12 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Aunque el humano nunca",
-        "te pueda aquí palpar,",
-        "tú siempre con los tuyos",
-        "has prometido estar;"
+        "Aunque el humano nunca te pueda aquí palpar,",
+        "tú siempre con los tuyos has prometido estar;"
       ],
-      "text": "Aunque el humano nunca\nte pueda aquí palpar,\ntú siempre con los tuyos\nhas prometido estar;",
+      "text": "Aunque el humano nunca te pueda aquí palpar,\ntú siempre con los tuyos has prometido estar;",
       "rawTimestamp": "01:09:00",
       "startMs": 69000,
       "endMs": 92000,
@@ -82,12 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "los cielos te revelan,",
-        "Rey nuestro y Creador,",
-        "sentimos tu presencia",
-        "en nuestro ser, Señor."
+        "los cielos te revelan, Rey nuestro y Creador,",
+        "sentimos tu presencia en nuestro ser, Señor."
       ],
-      "text": "los cielos te revelan,\nRey nuestro y Creador,\nsentimos tu presencia\nen nuestro ser, Señor.",
+      "text": "los cielos te revelan, Rey nuestro y Creador,\nsentimos tu presencia en nuestro ser, Señor.",
       "rawTimestamp": "01:32:00",
       "startMs": 92000,
       "endMs": 116000,
@@ -98,12 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "iOh, Cristo!, te adoramos,",
-        "te damos nuestro amor;",
-        "iOh!, llena nuestras vidas",
-        "de fuerza, fe y valor;"
+        "¡Oh, Cristo!, te adoramos, te damos nuestro amor;",
+        "¡oh!, llena nuestras vidas de fuerza, fe y valor;"
       ],
-      "text": "iOh, Cristo!, te adoramos,\nte damos nuestro amor;\niOh!, llena nuestras vidas\nde fuerza, fe y valor;",
+      "text": "¡Oh, Cristo!, te adoramos, te damos nuestro amor;\n¡oh!, llena nuestras vidas de fuerza, fe y valor;",
       "rawTimestamp": "01:56:00",
       "startMs": 116000,
       "endMs": 139000,
@@ -114,12 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "impártanos tu gracia",
-        "la vida celestial;",
-        "que siempre te rindamos",
-        "adoración leal."
+        "impártanos tu gracia la vida celestial;",
+        "que siempre te rindamos adoración leal."
       ],
-      "text": "impártanos tu gracia\nla vida celestial;\nque siempre te rindamos\nadoración leal.",
+      "text": "impártanos tu gracia la vida celestial;\nque siempre te rindamos adoración leal.",
       "rawTimestamp": "02:19:00",
       "startMs": 139000,
       "endMs": 170684,

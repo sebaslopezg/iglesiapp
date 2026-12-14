@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Junto a la cruz de Cristo",
-        "anhelo siempre estar,",
-        "refugio y sombra en la Roca",
-        "puedo encontrar."
+        "Junto a la cruz de Cristo anhelo siempre estar,",
+        "refugio y sombra en la Roca puedo encontrar."
       ],
-      "text": "Junto a la cruz de Cristo\nanhelo siempre estar,\nrefugio y sombra en la Roca\npuedo encontrar.",
+      "text": "Junto a la cruz de Cristo anhelo siempre estar,\nrefugio y sombra en la Roca puedo encontrar.",
       "rawTimestamp": "00:10:00",
       "startMs": 10000,
       "endMs": 32000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "En medio del desierto aquí,",
-        "allí encuentro hogar",
-        "do del calor y del trajín",
-        "yo puedo descansar."
+        "En medio del desierto aquí, allí encuentro hogar",
+        "do del calor y del trajín yo puedo descansar."
       ],
-      "text": "En medio del desierto aquí,\nallí encuentro hogar\ndo del calor y del trajín\nyo puedo descansar.",
+      "text": "En medio del desierto aquí, allí encuentro hogar\ndo del calor y del trajín yo puedo descansar.",
       "rawTimestamp": "00:32:00",
       "startMs": 32000,
       "endMs": 55000,
@@ -66,12 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Bendita cruz de Cristo,",
-        "a veces veo en ti",
-        "la misma forma en fiel visión",
-        "del que sufrió por mí;"
+        "Bendita cruz de Cristo, a veces veo en ti",
+        "la misma forma en fiel visión del que sufrió por mí;"
       ],
-      "text": "Bendita cruz de Cristo,\na veces veo en ti\nla misma forma en fiel visión\ndel que sufrió por mí;",
+      "text": "Bendita cruz de Cristo, a veces veo en ti\nla misma forma en fiel visión del que sufrió por mí;",
       "rawTimestamp": "00:55:00",
       "startMs": 55000,
       "endMs": 77000,
@@ -82,12 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "hoy mi contrito corazón",
-        "confiesa la verdad",
-        "de tu asombrosa redención",
-        "y de mi indignidad."
+        "hoy mi contrito corazón confiesa la verdad",
+        "de tu asombrosa redención y de mi indignidad."
       ],
-      "text": "hoy mi contrito corazón\nconfiesa la verdad\nde tu asombrosa redención\ny de mi indignidad.",
+      "text": "hoy mi contrito corazón confiesa la verdad\nde tu asombrosa redención y de mi indignidad.",
       "rawTimestamp": "01:17:00",
       "startMs": 77000,
       "endMs": 99000,
@@ -98,12 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Oh, Cristo, en ti he hallado",
-        "completa y dulce paz;",
-        "no busco bendición mayor",
-        "que la de ver tu faz;"
+        "Oh, Cristo, en ti he hallado completa y dulce paz;",
+        "no busco bendición mayor que la de ver tu faz;"
       ],
-      "text": "Oh, Cristo, en ti he hallado\ncompleta y dulce paz;\nno busco bendición mayor\nque la de ver tu faz;",
+      "text": "Oh, Cristo, en ti he hallado completa y dulce paz;\nno busco bendición mayor que la de ver tu faz;",
       "rawTimestamp": "01:39:00",
       "startMs": 99000,
       "endMs": 121000,
@@ -114,12 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "sin atractivo el mundo está,",
-        "pues ando en tu luz;",
-        "avergonzado de mi mal,",
-        "mi gloria es ya la cruz."
+        "sin atractivo el mundo está, pues ando en tu luz;",
+        "avergonzado de mi mal, mi gloria es ya la cruz."
       ],
-      "text": "sin atractivo el mundo está,\npues ando en tu luz;\navergonzado de mi mal,\nmi gloria es ya la cruz.",
+      "text": "sin atractivo el mundo está, pues ando en tu luz;\navergonzado de mi mal, mi gloria es ya la cruz.",
       "rawTimestamp": "02:01:00",
       "startMs": 121000,
       "endMs": 148663,

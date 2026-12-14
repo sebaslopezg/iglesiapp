@@ -50,11 +50,12 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Dame a Cristo, dame a Cristo.",
-        "Nada más quiero yo, dame a",
-        "Cristo."
+        "Dame a Cristo,",
+        "dame a Cristo.",
+        "Nada más quiero yo,",
+        "dame a Cristo."
       ],
-      "text": "Dame a Cristo, dame a Cristo.\nNada más quiero yo, dame a\nCristo.",
+      "text": "Dame a Cristo,\ndame a Cristo.\nNada más quiero yo,\ndame a Cristo.",
       "rawTimestamp": "00:59:00",
       "startMs": 59000,
       "endMs": 89000,
@@ -81,11 +82,12 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Dame a Cristo, dame a Cristo.",
-        "Nada más quiero yo, dame a",
-        "Cristo."
+        "Dame a Cristo,",
+        "dame a Cristo.",
+        "Nada más quiero yo,",
+        "dame a Cristo."
       ],
-      "text": "Dame a Cristo, dame a Cristo.\nNada más quiero yo, dame a\nCristo.",
+      "text": "Dame a Cristo,\ndame a Cristo.\nNada más quiero yo,\ndame a Cristo.",
       "rawTimestamp": "01:58:00",
       "startMs": 118000,
       "endMs": 153939,

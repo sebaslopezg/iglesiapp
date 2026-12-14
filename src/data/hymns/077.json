@@ -34,13 +34,11 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Sea exaltado el Señor,",
-        "exaltado",
+        "Sea exaltado el Señor, exaltado",
         "en cielo y tierra.",
-        "Sea exaltado, por siempre",
-        "exaltado;"
+        "Sea exaltado, por siempre exaltado;"
       ],
-      "text": "Sea exaltado el Señor,\nexaltado\nen cielo y tierra.\nSea exaltado, por siempre\nexaltado;",
+      "text": "Sea exaltado el Señor, exaltado\nen cielo y tierra.\nSea exaltado, por siempre exaltado;",
       "rawTimestamp": "00:07:00",
       "startMs": 7000,
       "endMs": 19000,

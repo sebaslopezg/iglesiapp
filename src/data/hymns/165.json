@@ -2,7 +2,7 @@
   "schemaVersion": "2.0.0",
   "number": 165,
   "paddedNumber": "165",
-  "title": "¡Vendrá el Senor!",
+  "title": "¡Vendrá el Señor!",
   "bibleReference": null,
   "syncStatus": "ok",
   "audio": {
@@ -21,9 +21,9 @@
       "kind": "cover",
       "label": "Portada",
       "lines": [
-        "¡Vendrá el Senor!"
+        "¡Vendrá el Señor!"
       ],
-      "text": "¡Vendrá el Senor!",
+      "text": "¡Vendrá el Señor!",
       "rawTimestamp": "00:00:00",
       "startMs": 0,
       "endMs": 23000,
@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "iVendrá el Señor! Nadie sabe la",
-        "hora;",
+        "¡Vendrá el Señor! Nadie sabe la hora;",
         "del día anhelado se ve la aurora."
       ],
-      "text": "iVendrá el Señor! Nadie sabe la\nhora;\ndel día anhelado se ve la aurora.",
+      "text": "¡Vendrá el Señor! Nadie sabe la hora;\ndel día anhelado se ve la aurora.",
       "rawTimestamp": "00:23:00",
       "startMs": 23000,
       "endMs": 40000,
@@ -49,11 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "iOh, siervos de Dios!, anunciad",
-        "sin demora",
+        "¡Oh, siervos de Dios!, anunciad sin demora",
         "que muy pronto vendrá."
       ],
-      "text": "iOh, siervos de Dios!, anunciad\nsin demora\nque muy pronto vendrá.",
+      "text": "¡Oh, siervos de Dios!, anunciad sin demora\nque muy pronto vendrá.",
       "rawTimestamp": "00:40:00",
       "startMs": 40000,
       "endMs": 55000,
@@ -64,11 +62,11 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iÉl vendrá! iEsperad y velad, pues",
-        "él vendrá!",
-        "iAleluya! iAleluya!;"
+        "¡Él vendrá! ¡Esperad y velad,",
+        "pues él vendrá!",
+        "¡Aleluya! ¡Aleluya!;"
       ],
-      "text": "iÉl vendrá! iEsperad y velad, pues\nél vendrá!\niAleluya! iAleluya!;",
+      "text": "¡Él vendrá! ¡Esperad y velad,\npues él vendrá!\n¡Aleluya! ¡Aleluya!;",
       "rawTimestamp": "00:55:00",
       "startMs": 55000,
       "endMs": 71000,
@@ -94,12 +92,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "En cielo y tierra se anuncia el",
-        "portento",
-        "de Cristo en su glorioso",
-        "advenimiento."
+        "En cielo y tierra se anuncia el portento",
+        "de Cristo en su glorioso advenimiento."
       ],
-      "text": "En cielo y tierra se anuncia el\nportento\nde Cristo en su glorioso\nadvenimiento.",
+      "text": "En cielo y tierra se anuncia el portento\nde Cristo en su glorioso advenimiento.",
       "rawTimestamp": "01:26:00",
       "startMs": 86000,
       "endMs": 102000,
@@ -110,11 +106,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "iOh, pueblo de Dios!, es solemne",
-        "el momento,",
+        "¡Oh, pueblo de Dios!, es solemne el momento,",
         "pues muy pronto vendrá."
       ],
-      "text": "iOh, pueblo de Dios!, es solemne\nel momento,\npues muy pronto vendrá.",
+      "text": "¡Oh, pueblo de Dios!, es solemne el momento,\npues muy pronto vendrá.",
       "rawTimestamp": "01:42:00",
       "startMs": 102000,
       "endMs": 117000,
@@ -125,11 +120,11 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iÉl vendrá! iEsperad y velad, pues",
-        "él vendrá!",
-        "iAleluya! iAleluya!;"
+        "¡Él vendrá! ¡Esperad y velad,",
+        "pues él vendrá!",
+        "¡Aleluya! ¡Aleluya!;"
       ],
-      "text": "iÉl vendrá! iEsperad y velad, pues\nél vendrá!\niAleluya! iAleluya!;",
+      "text": "¡Él vendrá! ¡Esperad y velad,\npues él vendrá!\n¡Aleluya! ¡Aleluya!;",
       "rawTimestamp": "01:57:00",
       "startMs": 117000,
       "endMs": 133000,
@@ -156,10 +151,9 @@
       "label": "Estrofa 3",
       "lines": [
         "Velad y orad con la vista alzada;",
-        "salid y luchad con la santa",
-        "espada;"
+        "salid y luchad con la santa espada;"
       ],
-      "text": "Velad y orad con la vista alzada;\nsalid y luchad con la santa\nespada;",
+      "text": "Velad y orad con la vista alzada;\nsalid y luchad con la santa espada;",
       "rawTimestamp": "02:28:00",
       "startMs": 148000,
       "endMs": 165000,
@@ -184,11 +178,11 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iÉl vendrá! iEsperad y velad, pues",
-        "él vendrá!",
-        "iAleluya! iAleluya!;"
+        "¡Él vendrá! ¡Esperad y velad,",
+        "pues él vendrá!",
+        "¡Aleluya! ¡Aleluya!;"
       ],
-      "text": "iÉl vendrá! iEsperad y velad, pues\nél vendrá!\niAleluya! iAleluya!;",
+      "text": "¡Él vendrá! ¡Esperad y velad,\npues él vendrá!\n¡Aleluya! ¡Aleluya!;",
       "rawTimestamp": "03:00:00",
       "startMs": 180000,
       "endMs": 196000,

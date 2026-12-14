@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "\"El Pan de vida soy\", dice el Señor;",
-        "\"ven, alma hambrienta, ahora al",
-        "Salvador;"
+        "“El Pan de vida soy”, dice el Señor;",
+        "“ven, alma hambrienta, ahora al Salvador;"
       ],
-      "text": "\"El Pan de vida soy\", dice el Señor;\n\"ven, alma hambrienta, ahora al\nSalvador;",
+      "text": "“El Pan de vida soy”, dice el Señor;\n“ven, alma hambrienta, ahora al Salvador;",
       "rawTimestamp": "00:24:00",
       "startMs": 24000,
       "endMs": 46000,
@@ -49,11 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "hambre jamás tendrá quien viene",
-        "a mí,",
-        "sed nunca sentirá quien cree en mí\"."
+        "hambre jamás tendrá quien viene a mí,",
+        "sed nunca sentirá quien cree en mí”."
       ],
-      "text": "hambre jamás tendrá quien viene\na mí,\nsed nunca sentirá quien cree en mí\".",
+      "text": "hambre jamás tendrá quien viene a mí,\nsed nunca sentirá quien cree en mí”.",
       "rawTimestamp": "00:46:00",
       "startMs": 46000,
       "endMs": 68000,
@@ -65,10 +63,9 @@
       "label": "Estrofa 2",
       "lines": [
         "Vertiste tú por mí, buen Salvador,",
-        "tu sangre, en prueba de tu santo",
-        "amor."
+        "tu sangre, en prueba de tu santo amor."
       ],
-      "text": "Vertiste tú por mí, buen Salvador,\ntu sangre, en prueba de tu santo\namor.",
+      "text": "Vertiste tú por mí, buen Salvador,\ntu sangre, en prueba de tu santo amor.",
       "rawTimestamp": "01:08:00",
       "startMs": 68000,
       "endMs": 91000,
@@ -96,9 +93,9 @@
         "Hazme vivir, Señor, cerca de ti;",
         "la deuda de tu amor la siento en mí;",
         "te entrego a ti mi ser, mi corazón.",
-        "i Loor a ti, Señor, y bendición!"
+        "¡Loor a ti, Señor, y bendición!"
       ],
-      "text": "Hazme vivir, Señor, cerca de ti;\nla deuda de tu amor la siento en mí;\nte entrego a ti mi ser, mi corazón.\ni Loor a ti, Señor, y bendición!",
+      "text": "Hazme vivir, Señor, cerca de ti;\nla deuda de tu amor la siento en mí;\nte entrego a ti mi ser, mi corazón.\n¡Loor a ti, Señor, y bendición!",
       "rawTimestamp": "01:55:00",
       "startMs": 115000,
       "endMs": 166556,

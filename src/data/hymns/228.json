@@ -2,7 +2,7 @@
   "schemaVersion": "2.0.0",
   "number": 228,
   "paddedNumber": "228",
-  "title": "Me buscareis y me hallaréis",
+  "title": "Me buscaréis y me hallaréis",
   "bibleReference": "Jeremías 29",
   "syncStatus": "ok",
   "audio": {
@@ -21,9 +21,9 @@
       "kind": "cover",
       "label": "Portada",
       "lines": [
-        "Me buscareis y me hallaréis"
+        "Me buscaréis y me hallaréis"
       ],
-      "text": "Me buscareis y me hallaréis",
+      "text": "Me buscaréis y me hallaréis",
       "rawTimestamp": "00:00:00",
       "startMs": 0,
       "endMs": 23000,

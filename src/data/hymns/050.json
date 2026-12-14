@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Baja el sol tras las montañas,",
-        "y la tarde ya llegó;",
-        "calma y quieta cae la noche;",
-        "otro día terminó;"
+        "Baja el sol tras las montañas, y la tarde ya llegó;",
+        "calma y quieta cae la noche; otro día terminó;"
       ],
-      "text": "Baja el sol tras las montañas,\ny la tarde ya llegó;\ncalma y quieta cae la noche;\notro día terminó;",
+      "text": "Baja el sol tras las montañas, y la tarde ya llegó;\ncalma y quieta cae la noche; otro día terminó;",
       "rawTimestamp": "00:09:00",
       "startMs": 9000,
       "endMs": 27000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "ya se fue con sus problemas,",
-        "viene otro anochecer;",
-        "más cercano está el día",
-        "cuando a Cristo he de ver."
+        "ya se fue con sus problemas, viene otro anochecer;",
+        "más cercano está el día cuando a Cristo he de ver."
       ],
-      "text": "ya se fue con sus problemas,\nviene otro anochecer;\nmás cercano está el día\ncuando a Cristo he de ver.",
+      "text": "ya se fue con sus problemas, viene otro anochecer;\nmás cercano está el día cuando a Cristo he de ver.",
       "rawTimestamp": "00:27:00",
       "startMs": 27000,
       "endMs": 45000,
@@ -96,12 +92,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Muy cansado el peregrino",
-        "ve el fin del día llegar,",
-        "porque del trabajo arduo",
-        "otra vez va a descansar."
+        "Muy cansado el peregrino ve el fin del día llegar,",
+        "porque del trabajo arduo otra vez va a descansar."
       ],
-      "text": "Muy cansado el peregrino\nve el fin del día llegar,\nporque del trabajo arduo\notra vez va a descansar.",
+      "text": "Muy cansado el peregrino ve el fin del día llegar,\nporque del trabajo arduo otra vez va a descansar.",
       "rawTimestamp": "01:08:00",
       "startMs": 68000,
       "endMs": 87000,
@@ -112,12 +106,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Tal la vida en este mundo,",
-        "que me toca afrontar,",
-        "y las sombras de la noche",
-        "sé que pronto he de probar."
+        "Tal la vida en este mundo, que me toca afrontar,",
+        "y las sombras de la noche sé que pronto he de probar."
       ],
-      "text": "Tal la vida en este mundo,\nque me toca afrontar,\ny las sombras de la noche\nsé que pronto he de probar.",
+      "text": "Tal la vida en este mundo, que me toca afrontar,\ny las sombras de la noche sé que pronto he de probar.",
       "rawTimestamp": "01:27:00",
       "startMs": 87000,
       "endMs": 104000,
@@ -158,12 +150,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Otro día en el viaje",
-        "a mi hogar, el celestial;",
-        "ya más cerca está el río",
-        "claro como el cristal;"
+        "Otro día en el viaje a mi hogar, el celestial;",
+        "ya más cerca está el río claro como el cristal;"
       ],
-      "text": "Otro día en el viaje\na mi hogar, el celestial;\nya más cerca está el río\nclaro como el cristal;",
+      "text": "Otro día en el viaje a mi hogar, el celestial;\nya más cerca está el río claro como el cristal;",
       "rawTimestamp": "02:08:00",
       "startMs": 128000,
       "endMs": 146000,
@@ -174,12 +164,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "ya el cielo se aclara,",
-        "puedo ver su áurea luz;",
-        "cada día más me acerco",
-        "a la patria de Jesús."
+        "ya el cielo se aclara, puedo ver su áurea luz;",
+        "cada día más me acerco a la patria de Jesús."
       ],
-      "text": "ya el cielo se aclara,\npuedo ver su áurea luz;\ncada día más me acerco\na la patria de Jesús.",
+      "text": "ya el cielo se aclara, puedo ver su áurea luz;\ncada día más me acerco a la patria de Jesús.",
       "rawTimestamp": "02:26:00",
       "startMs": 146000,
       "endMs": 163000,

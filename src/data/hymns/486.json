@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Sigo por el camino angosto al vivir",
-        "aquí,",
-        "donde cada paso en falso puede",
-        "ser mi fin."
+        "Sigo por el camino angosto al vivir aquí,",
+        "donde cada paso en falso puede ser mi fin."
       ],
-      "text": "Sigo por el camino angosto al vivir\naquí,\ndonde cada paso en falso puede\nser mi fin.",
+      "text": "Sigo por el camino angosto al vivir aquí,\ndonde cada paso en falso puede ser mi fin.",
       "rawTimestamp": "00:08:00",
       "startMs": 8000,
       "endMs": 28000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Pero sigo al frente, siempre pongo",
-        "yo mis pies",
-        "sobre las pisadas que Jesús dejó",
-        "pormí."
+        "Pero sigo al frente, siempre pongo yo mis pies",
+        "sobre las pisadas que Jesús dejó por mí."
       ],
-      "text": "Pero sigo al frente, siempre pongo\nyo mis pies\nsobre las pisadas que Jesús dejó\npormí.",
+      "text": "Pero sigo al frente, siempre pongo yo mis pies\nsobre las pisadas que Jesús dejó por mí.",
       "rawTimestamp": "00:28:00",
       "startMs": 28000,
       "endMs": 48000,
@@ -66,12 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Sigo hacia donde esta senda me",
-        "guiará;",
-        "sé que me llevará hasta el hogar de",
-        "mi Jesús."
+        "Sigo hacia donde esta senda me guiará;",
+        "sé que me llevará hasta el hogar de mi Jesús."
       ],
-      "text": "Sigo hacia donde esta senda me\nguiará;\nsé que me llevará hasta el hogar de\nmi Jesús.",
+      "text": "Sigo hacia donde esta senda me guiará;\nsé que me llevará hasta el hogar de mi Jesús.",
       "rawTimestamp": "00:48:00",
       "startMs": 48000,
       "endMs": 68000,
@@ -82,12 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Y si detrás de mí viniera alguien",
-        "como yo,",
-        "vería solo una huella, pues sigo a",
-        "mi Jesús."
+        "Y si detrás de mí viniera alguien como yo,",
+        "vería solo una huella, pues sigo a mi Jesús."
       ],
-      "text": "Y si detrás de mí viniera alguien\ncomo yo,\nvería solo una huella, pues sigo a\nmi Jesús.",
+      "text": "Y si detrás de mí viniera alguien como yo,\nvería solo una huella, pues sigo a mi Jesús.",
       "rawTimestamp": "01:08:00",
       "startMs": 68000,
       "endMs": 97123,

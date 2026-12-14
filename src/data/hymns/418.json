@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Padre, yo vengo a ti;",
-        "solo hay en ti poder.",
-        "Prótegeme, Señor,",
-        "mi ayudador."
+        "Padre, yo vengo a ti; solo hay en ti poder.",
+        "Protégeme, Señor, mi ayudador."
       ],
-      "text": "Padre, yo vengo a ti;\nsolo hay en ti poder.\nPrótegeme, Señor,\nmi ayudador.",
+      "text": "Padre, yo vengo a ti; solo hay en ti poder.\nProtégeme, Señor, mi ayudador.",
       "rawTimestamp": "00:03:00",
       "startMs": 3000,
       "endMs": 25000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Sombras tan solo aquí,",
-        "mas densas hoy que ayer,",
-        "me cercan, mas me harás",
-        "un vencedor."
+        "Sombras tan solo aquí, más densas hoy que ayer,",
+        "me cercan, mas me harás un vencedor."
       ],
-      "text": "Sombras tan solo aquí,\nmas densas hoy que ayer,\nme cercan, mas me harás\nun vencedor.",
+      "text": "Sombras tan solo aquí, más densas hoy que ayer,\nme cercan, mas me harás un vencedor.",
       "rawTimestamp": "00:25:00",
       "startMs": 25000,
       "endMs": 46000,
@@ -82,12 +78,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Ampárame, Señor;",
-        "dame tu dulce amor.",
-        "Aleja el mal de mí,",
-        "dame tu paz."
+        "Ampárame, Señor; dame tu dulce amor.",
+        "Aleja el mal de mí, dame tu paz."
       ],
-      "text": "Ampárame, Señor;\ndame tu dulce amor.\nAleja el mal de mí,\ndame tu paz.",
+      "text": "Ampárame, Señor; dame tu dulce amor.\nAleja el mal de mí, dame tu paz.",
       "rawTimestamp": "01:10:00",
       "startMs": 70000,
       "endMs": 91000,
@@ -98,12 +92,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "iOh, Padre, líbrame",
-        "de todo cruel dolor,",
-        "y en el cielo al fin",
-        "vea tu faz!"
+        "¡Oh, Padre, líbrame de todo cruel dolor,",
+        "y en el cielo al fin vea tu faz!"
       ],
-      "text": "iOh, Padre, líbrame\nde todo cruel dolor,\ny en el cielo al fin\nvea tu faz!",
+      "text": "¡Oh, Padre, líbrame de todo cruel dolor,\ny en el cielo al fin vea tu faz!",
       "rawTimestamp": "01:31:00",
       "startMs": 91000,
       "endMs": 113000,
@@ -130,12 +122,10 @@
       "kind": "stanza",
       "label": "Estrofa 7",
       "lines": [
-        "Padre, yo vengo a ti;",
-        "dame tu bendición.",
-        "Confío en ti, Señor;",
-        "sé mi sostén."
+        "Padre, yo vengo a ti; dame tu bendición.",
+        "Confío en ti, Señor; sé mi sostén."
       ],
-      "text": "Padre, yo vengo a ti;\ndame tu bendición.\nConfío en ti, Señor;\nsé mi sostén.",
+      "text": "Padre, yo vengo a ti; dame tu bendición.\nConfío en ti, Señor; sé mi sostén.",
       "rawTimestamp": "02:17:00",
       "startMs": 137000,
       "endMs": 158000,
@@ -146,12 +136,10 @@
       "kind": "stanza",
       "label": "Estrofa 8",
       "lines": [
-        "Tu gracia y tu poder",
-        "llenen mi corazón.",
-        "Guíame por tu amor",
-        "al santo Edén."
+        "Tu gracia y tu poder llenen mi corazón.",
+        "Guíame por tu amor al santo Edén."
       ],
-      "text": "Tu gracia y tu poder\nllenen mi corazón.\nGuíame por tu amor\nal santo Edén.",
+      "text": "Tu gracia y tu poder llenen mi corazón.\nGuíame por tu amor al santo Edén.",
       "rawTimestamp": "02:38:00",
       "startMs": 158000,
       "endMs": 180000,

@@ -66,12 +66,12 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Cordero manso, igloria a ti!",
+        "Cordero manso, ¡gloria a ti!",
         "Por Salvador te aclamo.",
         "Tu dulce nombre es para mí",
         "la joya que más amo."
       ],
-      "text": "Cordero manso, igloria a ti!\nPor Salvador te aclamo.\nTu dulce nombre es para mí\nla joya que más amo.",
+      "text": "Cordero manso, ¡gloria a ti!\nPor Salvador te aclamo.\nTu dulce nombre es para mí\nla joya que más amo.",
       "rawTimestamp": "01:00:00",
       "startMs": 60000,
       "endMs": 85000,
@@ -98,12 +98,12 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "\"Borradas ya tus culpas son\",",
+        "“Borradas ya tus culpas son”,",
         "su voz hoy te pregona;",
         "acepta, pues, la salvación,",
         "y espera la corona."
       ],
-      "text": "\"Borradas ya tus culpas son\",\nsu voz hoy te pregona;\nacepta, pues, la salvación,\ny espera la corona.",
+      "text": "“Borradas ya tus culpas son”,\nsu voz hoy te pregona;\nacepta, pues, la salvación,\ny espera la corona.",
       "rawTimestamp": "01:50:00",
       "startMs": 110000,
       "endMs": 133000,

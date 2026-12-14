@@ -2,7 +2,7 @@
   "schemaVersion": "2.0.0",
   "number": 408,
   "paddedNumber": "408",
-  "title": "Cristo me ayuda por el a vivir",
+  "title": "Cristo me ayuda por él a vivir",
   "bibleReference": "Isaías 639",
   "syncStatus": "ok",
   "audio": {
@@ -21,9 +21,9 @@
       "kind": "cover",
       "label": "Portada",
       "lines": [
-        "Cristo me ayuda por el a vivir"
+        "Cristo me ayuda por él a vivir"
       ],
-      "text": "Cristo me ayuda por el a vivir",
+      "text": "Cristo me ayuda por él a vivir",
       "rawTimestamp": "00:00:00",
       "startMs": 0,
       "endMs": 19000,
@@ -66,11 +66,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "¿Siento pesares? Muy cerca él",
-        "está.",
+        "¿Siento pesares? Muy cerca él está.",
         "¿Siento dolores? Alivio me da."
       ],
-      "text": "¿Siento pesares? Muy cerca él\nestá.\n¿Siento dolores? Alivio me da.",
+      "text": "¿Siento pesares? Muy cerca él está.\n¿Siento dolores? Alivio me da.",
       "rawTimestamp": "01:20:00",
       "startMs": 80000,
       "endMs": 95000,
@@ -81,12 +80,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "¿Tengo aflicciones? Me muestra",
-        "su amor;",
-        "cada momento me guarda el",
-        "Señor."
+        "¿Tengo aflicciones? Me muestra su amor;",
+        "cada momento me guarda el Señor."
       ],
-      "text": "¿Tengo aflicciones? Me muestra\nsu amor;\ncada momento me guarda el\nSeñor.",
+      "text": "¿Tengo aflicciones? Me muestra su amor;\ncada momento me guarda el Señor.",
       "rawTimestamp": "01:35:00",
       "startMs": 95000,
       "endMs": 110000,
@@ -113,12 +110,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "¿Tengo amarguras? o ¿tengo",
-        "temor?",
-        "¿Tengo tristezas? Me inspira",
-        "valor."
+        "¿Tengo amarguras? o ¿tengo temor?",
+        "¿Tengo tristezas? Me inspira valor."
       ],
-      "text": "¿Tengo amarguras? o ¿tengo\ntemor?\n¿Tengo tristezas? Me inspira\nvalor.",
+      "text": "¿Tengo amarguras? o ¿tengo temor?\n¿Tengo tristezas? Me inspira valor.",
       "rawTimestamp": "02:21:00",
       "startMs": 141000,
       "endMs": 156000,
@@ -159,12 +154,10 @@
       "kind": "stanza",
       "label": "Estrofa 9",
       "lines": [
-        "¿Tengo flaquezas? o ¿débil",
-        "estoy?",
-        "Cristo me dice: \"Tu amparo yo",
-        "soy\"."
+        "¿Tengo flaquezas? o ¿débil estoy?",
+        "Cristo me dice: “Tu amparo yo soy”."
       ],
-      "text": "¿Tengo flaquezas? o ¿débil\nestoy?\nCristo me dice: \"Tu amparo yo\nsoy\".",
+      "text": "¿Tengo flaquezas? o ¿débil estoy?\nCristo me dice: “Tu amparo yo soy”.",
       "rawTimestamp": "03:22:00",
       "startMs": 202000,
       "endMs": 217000,
@@ -175,12 +168,10 @@
       "kind": "stanza",
       "label": "Estrofa 10",
       "lines": [
-        "Cada momento, en sombra o en",
-        "luz,",
-        "siempre anda junto conmigo",
-        "Jesús."
+        "Cada momento, en sombra o en luz,",
+        "siempre anda junto conmigo Jesús."
       ],
-      "text": "Cada momento, en sombra o en\nluz,\nsiempre anda junto conmigo\nJesús.",
+      "text": "Cada momento, en sombra o en luz,\nsiempre anda junto conmigo Jesús.",
       "rawTimestamp": "03:37:00",
       "startMs": 217000,
       "endMs": 232000,

@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Mi hermano, eleva tu alma",
-        "hacia lo mejor.",
-        "Deja lo que es pasajero,",
-        "busca al Señor."
+        "Mi hermano, eleva tu alma hacia lo mejor.",
+        "Deja lo que es pasajero, busca al Señor."
       ],
-      "text": "Mi hermano, eleva tu alma\nhacia lo mejor.\nDeja lo que es pasajero,\nbusca al Señor.",
+      "text": "Mi hermano, eleva tu alma hacia lo mejor.\nDeja lo que es pasajero, busca al Señor.",
       "rawTimestamp": "00:19:00",
       "startMs": 19000,
       "endMs": 40000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Esta tierra pasará,",
-        "ella nada puede dar-",
-        "Ya es hora de elevarse",
-        "al celeste hogar."
+        "Esta tierra pasará, ella nada puede dar.",
+        "Ya es hora de elevarse al celeste hogar."
       ],
-      "text": "Esta tierra pasará,\nella nada puede dar-\nYa es hora de elevarse\nal celeste hogar.",
+      "text": "Esta tierra pasará, ella nada puede dar.\nYa es hora de elevarse al celeste hogar.",
       "rawTimestamp": "00:40:00",
       "startMs": 40000,
       "endMs": 62000,
@@ -66,12 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Como un río corre al mar",
-        "sin interrupción;",
-        "como un astro en su curso",
-        "va sin variación;"
+        "Como un río corre al mar sin interrupción;",
+        "como un astro en su curso va sin variación;"
       ],
-      "text": "Como un río corre al mar\nsin interrupción;\ncomo un astro en su curso\nva sin variación;",
+      "text": "Como un río corre al mar sin interrupción;\ncomo un astro en su curso va sin variación;",
       "rawTimestamp": "01:02:00",
       "startMs": 62000,
       "endMs": 83000,
@@ -82,12 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "el que aceptó al Señor",
-        "busca contemplar su faz;",
-        "tiende hacia el cielo siempre,",
-        "y recibe paz."
+        "el que aceptó al Señor busca contemplar su faz;",
+        "tiende hacia el cielo siempre, y recibe paz."
       ],
-      "text": "el que aceptó al Señor\nbusca contemplar su faz;\ntiende hacia el cielo siempre,\ny recibe paz.",
+      "text": "el que aceptó al Señor busca contemplar su faz;\ntiende hacia el cielo siempre, y recibe paz.",
       "rawTimestamp": "01:23:00",
       "startMs": 83000,
       "endMs": 105000,
@@ -98,12 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 13",
       "lines": [
-        "Peregrino, enjuga el llanto,",
-        "hacia el premio vas.",
-        "Pronto al Salvador viniendo",
-        "en gran luz verás."
+        "Peregrino, enjuga el llanto, hacia el premio vas.",
+        "Pronto al Salvador viniendo en gran luz verás."
       ],
-      "text": "Peregrino, enjuga el llanto,\nhacia el premio vas.\nPronto al Salvador viniendo\nen gran luz verás.",
+      "text": "Peregrino, enjuga el llanto, hacia el premio vas.\nPronto al Salvador viniendo en gran luz verás.",
       "rawTimestamp": "01:45:00",
       "startMs": 105000,
       "endMs": 126000,
@@ -114,12 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 14",
       "lines": [
-        "Ya muy poco tardará,",
-        "el hogar más cerca está.",
-        "Quedarán atrás las penas,",
-        "gozo nos dará."
+        "Ya muy poco tardará, el hogar más cerca está.",
+        "Quedarán atrás las penas, gozo nos dará."
       ],
-      "text": "Ya muy poco tardará,\nel hogar más cerca está.\nQuedarán atrás las penas,\ngozo nos dará.",
+      "text": "Ya muy poco tardará, el hogar más cerca está.\nQuedarán atrás las penas, gozo nos dará.",
       "rawTimestamp": "02:06:00",
       "startMs": 126000,
       "endMs": 153992,

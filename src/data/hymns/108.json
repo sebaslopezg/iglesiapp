@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Amigo fiel es Cristo,",
-        "alivio él me da;",
-        "me ama con un tierno amor",
-        "que siempre durará."
+        "Amigo fiel es Cristo, alivio él me da;",
+        "me ama con un tierno amor que siempre durará."
       ],
-      "text": "Amigo fiel es Cristo,\nalivio él me da;\nme ama con un tierno amor\nque siempre durará.",
+      "text": "Amigo fiel es Cristo, alivio él me da;\nme ama con un tierno amor que siempre durará.",
       "rawTimestamp": "00:18:00",
       "startMs": 18000,
       "endMs": 37000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Sin él vivir no puedo ya;",
-        "cercano siempre está.",
-        "Así moramos juntos",
-        "Jesús y yo."
+        "Sin él vivir no puedo ya; cercano siempre está.",
+        "Así moramos juntos Jesús y yo."
       ],
-      "text": "Sin él vivir no puedo ya;\ncercano siempre está.\nAsí moramos juntos\nJesús y yo.",
+      "text": "Sin él vivir no puedo ya; cercano siempre está.\nAsí moramos juntos Jesús y yo.",
       "rawTimestamp": "00:37:00",
       "startMs": 37000,
       "endMs": 56000,
@@ -66,12 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Mis faltas no ignora.",
-        "Mis males puede ver.",
-        "Anhela que me apoye en él:",
-        "me puede sostener."
+        "Mis faltas no ignora. Mis males puede ver.",
+        "Anhela que me apoye en él: me puede sostener."
       ],
-      "text": "Mis faltas no ignora.\nMis males puede ver.\nAnhela que me apoye en él:\nme puede sostener.",
+      "text": "Mis faltas no ignora. Mis males puede ver.\nAnhela que me apoye en él: me puede sostener.",
       "rawTimestamp": "00:56:00",
       "startMs": 56000,
       "endMs": 75000,
@@ -82,12 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "El guía mi alma a la luz,",
-        "me indica mi deber.",
-        "Así andamos juntos",
-        "Jesús y yo."
+        "El guía mi alma a la luz, me indica mi deber.",
+        "Así andamos juntos Jesús y yo."
       ],
-      "text": "El guía mi alma a la luz,\nme indica mi deber.\nAsí andamos juntos\nJesús y yo.",
+      "text": "El guía mi alma a la luz, me indica mi deber.\nAsí andamos juntos Jesús y yo.",
       "rawTimestamp": "01:15:00",
       "startMs": 75000,
       "endMs": 94000,
@@ -98,12 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "Confíole mis penas,",
-        "le digo mi gozar.",
-        "Con él no siento ya temor,",
-        "y alegre puedo andar."
+        "Confíole mis penas, le digo mi gozar.",
+        "Con él no siento ya temor, y alegre puedo andar."
       ],
-      "text": "Confíole mis penas,\nle digo mi gozar.\nCon él no siento ya temor,\ny alegre puedo andar.",
+      "text": "Confíole mis penas, le digo mi gozar.\nCon él no siento ya temor, y alegre puedo andar.",
       "rawTimestamp": "01:34:00",
       "startMs": 94000,
       "endMs": 113000,
@@ -114,12 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "Me dice lo que debo hacer,",
-        "me impulsa a progresar.",
-        "Así hablamos juntos",
-        "Jesús y yo."
+        "Me dice lo que debo hacer, me impulsa a progresar.",
+        "Así hablamos juntos Jesús y yo."
       ],
-      "text": "Me dice lo que debo hacer,\nme impulsa a progresar.\nAsí hablamos juntos\nJesús y yo.",
+      "text": "Me dice lo que debo hacer, me impulsa a progresar.\nAsí hablamos juntos Jesús y yo.",
       "rawTimestamp": "01:53:00",
       "startMs": 113000,
       "endMs": 132000,
@@ -130,12 +118,10 @@
       "kind": "stanza",
       "label": "Estrofa 7",
       "lines": [
-        "Él sabe cuánto anhelo",
-        "salvar a un pecador;",
-        "me ruega ir a pregonar",
-        "cuán grande es su amor,"
+        "Él sabe cuánto anhelo salvar a un pecador;",
+        "me ruega ir a pregonar cuán grande es su amor,"
       ],
-      "text": "Él sabe cuánto anhelo\nsalvar a un pecador;\nme ruega ir a pregonar\ncuán grande es su amor,",
+      "text": "Él sabe cuánto anhelo salvar a un pecador;\nme ruega ir a pregonar cuán grande es su amor,",
       "rawTimestamp": "02:12:00",
       "startMs": 132000,
       "endMs": 151000,
@@ -146,12 +132,10 @@
       "kind": "stanza",
       "label": "Estrofa 7",
       "lines": [
-        "que anuncie eterna redención",
-        "con fe y con fervor.",
-        "Así obramos juntos",
-        "Jesús y yo."
+        "que anuncie eterna redención con fe y con fervor.",
+        "Así obramos juntos Jesús y yo."
       ],
-      "text": "que anuncie eterna redención\ncon fe y con fervor.\nAsí obramos juntos\nJesús y yo.",
+      "text": "que anuncie eterna redención con fe y con fervor.\nAsí obramos juntos Jesús y yo.",
       "rawTimestamp": "02:31:00",
       "startMs": 151000,
       "endMs": 174890,

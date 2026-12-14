@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "¿Has oído el mensaje del regreso",
-        "del Señor?",
+        "¿Has oído el mensaje del regreso del Señor?",
         "La trompeta a medianoche sonará;"
       ],
-      "text": "¿Has oído el mensaje del regreso\ndel Señor?\nLa trompeta a medianoche sonará;",
+      "text": "¿Has oído el mensaje del regreso del Señor?\nLa trompeta a medianoche sonará;",
       "rawTimestamp": "00:12:00",
       "startMs": 12000,
       "endMs": 24000,
@@ -49,11 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "a sus fieles todos llamará sin",
-        "olvi darte a ti,",
+        "a sus fieles todos llamará sin olvidarte a ti,",
         "si con Cristo te alistas a vivir."
       ],
-      "text": "a sus fieles todos llamará sin\nolvi darte a ti,\nsi con Cristo te alistas a vivir.",
+      "text": "a sus fieles todos llamará sin olvidarte a ti,\nsi con Cristo te alistas a vivir.",
       "rawTimestamp": "00:24:00",
       "startMs": 24000,
       "endMs": 35000,
@@ -64,12 +62,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Él viene, él viene, mirad;",
-        "cercano, cercano él está.",
-        "Las perlinas puertas ya",
-        "ábrense de par en par"
+        "Él viene, él viene, mirad; cercano, cercano él está.",
+        "Las perlinas puertas ya ábrense de par en par"
       ],
-      "text": "Él viene, él viene, mirad;\ncercano, cercano él está.\nLas perlinas puertas ya\nábrense de par en par",
+      "text": "Él viene, él viene, mirad; cercano, cercano él está.\nLas perlinas puertas ya ábrense de par en par",
       "rawTimestamp": "00:35:00",
       "startMs": 35000,
       "endMs": 52000,
@@ -81,11 +77,10 @@
       "label": "Coro",
       "lines": [
         "y los salvos entrarán en el Edén;",
-        "y sus voces jubilosas con los",
-        "ángeles se oirán,",
+        "y sus voces jubilosas con los ángeles se oirán,",
         "pues allí habitaremos con Jesús."
       ],
-      "text": "y los salvos entrarán en el Edén;\ny sus voces jubilosas con los\nángeles se oirán,\npues allí habitaremos con Jesús.",
+      "text": "y los salvos entrarán en el Edén;\ny sus voces jubilosas con los ángeles se oirán,\npues allí habitaremos con Jesús.",
       "rawTimestamp": "00:52:00",
       "startMs": 52000,
       "endMs": 70000,
@@ -96,11 +91,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "A los cielos subiremos con los",
-        "ángeles de luz;",
+        "A los cielos subiremos con los ángeles de luz;",
         "los amados separados se unirán"
       ],
-      "text": "A los cielos subiremos con los\nángeles de luz;\nlos amados separados se unirán",
+      "text": "A los cielos subiremos con los ángeles de luz;\nlos amados separados se unirán",
       "rawTimestamp": "01:10:00",
       "startMs": 70000,
       "endMs": 82000,
@@ -111,11 +105,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "con nosotros para siempre; nunca",
-        "se apartarán,",
+        "con nosotros para siempre; nunca se apartarán,",
         "pues allí habitaremos con Jesús."
       ],
-      "text": "con nosotros para siempre; nunca\nse apartarán,\npues allí habitaremos con Jesús.",
+      "text": "con nosotros para siempre; nunca se apartarán,\npues allí habitaremos con Jesús.",
       "rawTimestamp": "01:22:00",
       "startMs": 82000,
       "endMs": 93000,
@@ -126,12 +119,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Él viene, él viene, mirad;",
-        "cercano, cercano él está.",
-        "Las perlinas puertas ya",
-        "ábrense de par en par"
+        "Él viene, él viene, mirad; cercano, cercano él está.",
+        "Las perlinas puertas ya ábrense de par en par"
       ],
-      "text": "Él viene, él viene, mirad;\ncercano, cercano él está.\nLas perlinas puertas ya\nábrense de par en par",
+      "text": "Él viene, él viene, mirad; cercano, cercano él está.\nLas perlinas puertas ya ábrense de par en par",
       "rawTimestamp": "01:33:00",
       "startMs": 93000,
       "endMs": 110000,
@@ -143,11 +134,10 @@
       "label": "Coro",
       "lines": [
         "y los salvos entrarán en el Edén;",
-        "y sus voces jubilosas con los",
-        "ángeles se oirán,",
+        "y sus voces jubilosas con los ángeles se oirán,",
         "pues allí habitaremos con Jesús."
       ],
-      "text": "y los salvos entrarán en el Edén;\ny sus voces jubilosas con los\nángeles se oirán,\npues allí habitaremos con Jesús.",
+      "text": "y los salvos entrarán en el Edén;\ny sus voces jubilosas con los ángeles se oirán,\npues allí habitaremos con Jesús.",
       "rawTimestamp": "01:50:00",
       "startMs": 110000,
       "endMs": 129000,
@@ -158,11 +148,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Andaremos por los mundos do el",
-        "pecado no entró;",
+        "Andaremos por los mundos do el pecado no entró;",
         "del amor les hablaremos de Jesús,"
       ],
-      "text": "Andaremos por los mundos do el\npecado no entró;\ndel amor les hablaremos de Jesús,",
+      "text": "Andaremos por los mundos do el pecado no entró;\ndel amor les hablaremos de Jesús,",
       "rawTimestamp": "02:09:00",
       "startMs": 129000,
       "endMs": 140000,
@@ -173,11 +162,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "que a buscarnos vino para darnos",
-        "vida eternal,",
+        "que a buscarnos vino para darnos vida eternal,",
         "pues allí habitaremos con Jesús."
       ],
-      "text": "que a buscarnos vino para darnos\nvida eternal,\npues allí habitaremos con Jesús.",
+      "text": "que a buscarnos vino para darnos vida eternal,\npues allí habitaremos con Jesús.",
       "rawTimestamp": "02:20:00",
       "startMs": 140000,
       "endMs": 151000,
@@ -188,12 +176,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Él viene, él viene, mirad;",
-        "cercano, cercano él está.",
-        "Las perlinas puertas ya",
-        "ábrense de par en par"
+        "Él viene, él viene, mirad; cercano, cercano él está.",
+        "Las perlinas puertas ya ábrense de par en par"
       ],
-      "text": "Él viene, él viene, mirad;\ncercano, cercano él está.\nLas perlinas puertas ya\nábrense de par en par",
+      "text": "Él viene, él viene, mirad; cercano, cercano él está.\nLas perlinas puertas ya ábrense de par en par",
       "rawTimestamp": "02:31:00",
       "startMs": 151000,
       "endMs": 168000,
@@ -205,11 +191,10 @@
       "label": "Coro",
       "lines": [
         "y los salvos entrarán en el Edén;",
-        "y sus voces jubilosas con los",
-        "ángeles se oirán,",
+        "y sus voces jubilosas con los ángeles se oirán,",
         "pues allí habitaremos con Jesús."
       ],
-      "text": "y los salvos entrarán en el Edén;\ny sus voces jubilosas con los\nángeles se oirán,\npues allí habitaremos con Jesús.",
+      "text": "y los salvos entrarán en el Edén;\ny sus voces jubilosas con los ángeles se oirán,\npues allí habitaremos con Jesús.",
       "rawTimestamp": "02:48:00",
       "startMs": 168000,
       "endMs": 187000,
@@ -220,11 +205,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Pasarán los siglos uno tras el otro",
-        "sin cesar,",
+        "Pasarán los siglos uno tras el otro sin cesar,",
         "y el vigor perenne no se perderá"
       ],
-      "text": "Pasarán los siglos uno tras el otro\nsin cesar,\ny el vigor perenne no se perderá",
+      "text": "Pasarán los siglos uno tras el otro sin cesar,\ny el vigor perenne no se perderá",
       "rawTimestamp": "03:07:00",
       "startMs": 187000,
       "endMs": 199000,
@@ -235,11 +219,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "de esa juventud eterna, primavera",
-        "sin menguar,",
+        "de esa juventud eterna, primavera sin menguar,",
         "pues allí habitaremos con Jesús."
       ],
-      "text": "de esa juventud eterna, primavera\nsin menguar,\npues allí habitaremos con Jesús.",
+      "text": "de esa juventud eterna, primavera sin menguar,\npues allí habitaremos con Jesús.",
       "rawTimestamp": "03:19:00",
       "startMs": 199000,
       "endMs": 210000,
@@ -250,12 +233,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Él viene, él viene, mirad;",
-        "cercano, cercano él está.",
-        "Las perlinas puertas ya",
-        "ábrense de par en par"
+        "Él viene, él viene, mirad; cercano, cercano él está.",
+        "Las perlinas puertas ya ábrense de par en par"
       ],
-      "text": "Él viene, él viene, mirad;\ncercano, cercano él está.\nLas perlinas puertas ya\nábrense de par en par",
+      "text": "Él viene, él viene, mirad; cercano, cercano él está.\nLas perlinas puertas ya ábrense de par en par",
       "rawTimestamp": "03:30:00",
       "startMs": 210000,
       "endMs": 227000,
@@ -267,11 +248,10 @@
       "label": "Coro",
       "lines": [
         "y los salvos entrarán en el Edén;",
-        "y sus voces jubilosas con los",
-        "ángeles se oirán,",
+        "y sus voces jubilosas con los ángeles se oirán,",
         "pues allí habitaremos con Jesús."
       ],
-      "text": "y los salvos entrarán en el Edén;\ny sus voces jubilosas con los\nángeles se oirán,\npues allí habitaremos con Jesús.",
+      "text": "y los salvos entrarán en el Edén;\ny sus voces jubilosas con los ángeles se oirán,\npues allí habitaremos con Jesús.",
       "rawTimestamp": "03:47:00",
       "startMs": 227000,
       "endMs": 249547,

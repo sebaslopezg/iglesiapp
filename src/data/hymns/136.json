@@ -50,12 +50,12 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iOh, cuánto amo a Cristo!",
-        "iOh, cuánto amo a Cristo!",
-        "iOh, cuánto amo a Cristo!",
-        "i Primero Jesús me amó!"
+        "¡Oh, cuánto amo a Cristo!",
+        "¡Oh, cuánto amo a Cristo!",
+        "¡Oh, cuánto amo a Cristo!",
+        "¡Primero Jesús me amó!"
       ],
-      "text": "iOh, cuánto amo a Cristo!\niOh, cuánto amo a Cristo!\niOh, cuánto amo a Cristo!\ni Primero Jesús me amó!",
+      "text": "¡Oh, cuánto amo a Cristo!\n¡Oh, cuánto amo a Cristo!\n¡Oh, cuánto amo a Cristo!\n¡Primero Jesús me amó!",
       "rawTimestamp": "00:24:00",
       "startMs": 24000,
       "endMs": 42000,
@@ -82,12 +82,12 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iOh, cuánto amo a Cristo!",
-        "iOh, cuánto amo a Cristo!",
-        "iOh, cuánto amo a Cristo!",
-        "i Primero Jesús me amó!"
+        "¡Oh, cuánto amo a Cristo!",
+        "¡Oh, cuánto amo a Cristo!",
+        "¡Oh, cuánto amo a Cristo!",
+        "¡Primero Jesús me amó!"
       ],
-      "text": "iOh, cuánto amo a Cristo!\niOh, cuánto amo a Cristo!\niOh, cuánto amo a Cristo!\ni Primero Jesús me amó!",
+      "text": "¡Oh, cuánto amo a Cristo!\n¡Oh, cuánto amo a Cristo!\n¡Oh, cuánto amo a Cristo!\n¡Primero Jesús me amó!",
       "rawTimestamp": "00:59:00",
       "startMs": 59000,
       "endMs": 76000,
@@ -98,13 +98,12 @@
       "kind": "stanza",
       "label": "Estrofa 13",
       "lines": [
-        "Su nombre me habla de gran",
-        "bondad.",
+        "Su nombre me habla de gran bondad.",
         "Él siente mi aflicción.",
         "Comprende penas, dolor, temor,",
         "cual nadie jamás podrá."
       ],
-      "text": "Su nombre me habla de gran\nbondad.\nÉl siente mi aflicción.\nComprende penas, dolor, temor,\ncual nadie jamás podrá.",
+      "text": "Su nombre me habla de gran bondad.\nÉl siente mi aflicción.\nComprende penas, dolor, temor,\ncual nadie jamás podrá.",
       "rawTimestamp": "01:16:00",
       "startMs": 76000,
       "endMs": 93000,
@@ -115,12 +114,12 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iOh, cuánto amo a Cristo!",
-        "iOh, cuánto amo a Cristo!",
-        "iOh, cuánto amo a Cristo!",
-        "i Primero Jesús me amó!"
+        "¡Oh, cuánto amo a Cristo!",
+        "¡Oh, cuánto amo a Cristo!",
+        "¡Oh, cuánto amo a Cristo!",
+        "¡Primero Jesús me amó!"
       ],
-      "text": "iOh, cuánto amo a Cristo!\niOh, cuánto amo a Cristo!\niOh, cuánto amo a Cristo!\ni Primero Jesús me amó!",
+      "text": "¡Oh, cuánto amo a Cristo!\n¡Oh, cuánto amo a Cristo!\n¡Oh, cuánto amo a Cristo!\n¡Primero Jesús me amó!",
       "rawTimestamp": "01:33:00",
       "startMs": 93000,
       "endMs": 115017,

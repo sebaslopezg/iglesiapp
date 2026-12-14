@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Gozaos, Cristo es Rey,",
-        "brindadle todo honor.",
-        "Gozaos y cantad",
-        "por siempre su loor."
+        "Gozaos, Cristo es Rey, brindadle todo honor.",
+        "Gozaos y cantad por siempre su loor."
       ],
-      "text": "Gozaos, Cristo es Rey,\nbrindadle todo honor.\nGozaos y cantad\npor siempre su loor.",
+      "text": "Gozaos, Cristo es Rey, brindadle todo honor.\nGozaos y cantad por siempre su loor.",
       "rawTimestamp": "00:09:00",
       "startMs": 9000,
       "endMs": 32000,
@@ -50,11 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Alzad la voz,",
-        "os digo que os gocéis",
+        "Alzad la voz, os digo que os gocéis",
         "de todo corazón."
       ],
-      "text": "Alzad la voz,\nos digo que os gocéis\nde todo corazón.",
+      "text": "Alzad la voz, os digo que os gocéis\nde todo corazón.",
       "rawTimestamp": "00:32:00",
       "startMs": 32000,
       "endMs": 48000,
@@ -65,12 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Jesús, el Salvador,",
-        "ya reina con amor.",
-        "Lavó las manchas",
-        "ascendió con gran honor."
+        "Jesús, el Salvador, ya reina con amor.",
+        "Lavó las manchas ascendió con gran honor."
       ],
-      "text": "Jesús, el Salvador,\nya reina con amor.\nLavó las manchas\nascendió con gran honor.",
+      "text": "Jesús, el Salvador, ya reina con amor.\nLavó las manchas ascendió con gran honor.",
       "rawTimestamp": "00:48:00",
       "startMs": 48000,
       "endMs": 71000,
@@ -81,11 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Alzad la voz,",
-        "os digo que os gocéis",
+        "Alzad la voz, os digo que os gocéis",
         "de todo corazón."
       ],
-      "text": "Alzad la voz,\nos digo que os gocéis\nde todo corazón.",
+      "text": "Alzad la voz, os digo que os gocéis\nde todo corazón.",
       "rawTimestamp": "01:11:00",
       "startMs": 71000,
       "endMs": 87000,
@@ -96,12 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "Su reino es eternal",
-        "y nunca fallará;",
-        "la llave de la muerte",
-        "en su mano está."
+        "Su reino es eternal y nunca fallará;",
+        "la llave de la muerte en su mano está."
       ],
-      "text": "Su reino es eternal\ny nunca fallará;\nla llave de la muerte\nen su mano está.",
+      "text": "Su reino es eternal y nunca fallará;\nla llave de la muerte en su mano está.",
       "rawTimestamp": "01:27:00",
       "startMs": 87000,
       "endMs": 109000,
@@ -112,11 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "Alzad la voz,",
-        "os digo que os gocéis",
+        "Alzad la voz, os digo que os gocéis",
         "de todo corazón."
       ],
-      "text": "Alzad la voz,\nos digo que os gocéis\nde todo corazón.",
+      "text": "Alzad la voz, os digo que os gocéis\nde todo corazón.",
       "rawTimestamp": "01:49:00",
       "startMs": 109000,
       "endMs": 126000,
@@ -127,12 +118,10 @@
       "kind": "stanza",
       "label": "Estrofa 7",
       "lines": [
-        "Gozaos y esperad,",
-        "muy pronto el Juez vendrá;",
-        "a su hogar eterno",
-        "él os llevará."
+        "Gozaos y esperad, muy pronto el Juez vendrá;",
+        "a su hogar eterno él os llevará."
       ],
-      "text": "Gozaos y esperad,\nmuy pronto el Juez vendrá;\na su hogar eterno\nél os llevará.",
+      "text": "Gozaos y esperad, muy pronto el Juez vendrá;\na su hogar eterno él os llevará.",
       "rawTimestamp": "02:06:00",
       "startMs": 126000,
       "endMs": 148000,
@@ -143,11 +132,10 @@
       "kind": "stanza",
       "label": "Estrofa 8",
       "lines": [
-        "Alzad la voz,",
-        "os digo que os gocéis",
+        "Alzad la voz, os digo que os gocéis",
         "de todo corazón."
       ],
-      "text": "Alzad la voz,\nos digo que os gocéis\nde todo corazón.",
+      "text": "Alzad la voz, os digo que os gocéis\nde todo corazón.",
       "rawTimestamp": "02:28:00",
       "startMs": 148000,
       "endMs": 171415,

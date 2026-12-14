@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Suenen las palabras",
-        "del buen Salvador:",
-        "“¡Oh!, traedme el diezmo",
-        "al granero”."
+        "Suenen las palabras del buen Salvador:",
+        "“¡Oh!, traedme el diezmo al granero”."
       ],
-      "text": "Suenen las palabras\ndel buen Salvador:\n“¡Oh!, traedme el diezmo\nal granero”.",
+      "text": "Suenen las palabras del buen Salvador:\n“¡Oh!, traedme el diezmo al granero”.",
       "rawTimestamp": "00:10:00",
       "startMs": 10000,
       "endMs": 22000,
@@ -50,11 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Aclamad a Cristo Dueño",
-        "y Creador,",
+        "Aclamad a Cristo Dueño y Creador,",
         "dadle lo mejor primero."
       ],
-      "text": "Aclamad a Cristo Dueño\ny Creador,\ndadle lo mejor primero.",
+      "text": "Aclamad a Cristo Dueño y Creador,\ndadle lo mejor primero.",
       "rawTimestamp": "00:22:00",
       "startMs": 22000,
       "endMs": 32000,
@@ -65,12 +62,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "“Oh, traedme el diezmo",
-        "al granero,",
-        "probadme hoy”, dice",
-        "Jehová;"
+        "“Oh, traedme el diezmo al granero,",
+        "probadme hoy”, dice Jehová;"
       ],
-      "text": "“Oh, traedme el diezmo\nal granero,\nprobadme hoy”, dice\nJehová;",
+      "text": "“Oh, traedme el diezmo al granero,\nprobadme hoy”, dice Jehová;",
       "rawTimestamp": "00:32:00",
       "startMs": 32000,
       "endMs": 44000,
@@ -81,12 +76,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "quienso",
-        "yzdinefoV",
-        "bendiciones abundantes",
-        "pondrá."
+        "quien sobre tierras y dinero,",
+        "bendiciones abundantes pondrá."
       ],
-      "text": "quienso\nyzdinefoV\nbendiciones abundantes\npondrá.",
+      "text": "quien sobre tierras y dinero,\nbendiciones abundantes pondrá.",
       "rawTimestamp": "00:44:00",
       "startMs": 44000,
       "endMs": 55000,
@@ -111,11 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "muchos el mensaje hoy",
-        "podrán oír",
+        "muchos el mensaje hoy podrán oír",
         "y hallarán la santa senda”."
       ],
-      "text": "muchos el mensaje hoy\npodrán oír\ny hallarán la santa senda”.",
+      "text": "muchos el mensaje hoy podrán oír\ny hallarán la santa senda”.",
       "rawTimestamp": "01:07:00",
       "startMs": 67000,
       "endMs": 78000,
@@ -126,12 +118,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "“Oh, traedme el diezmo",
-        "al granero,",
-        "probadme hoy”, dice",
-        "Jehová;"
+        "“Oh, traedme el diezmo al granero,",
+        "probadme hoy”, dice Jehová;"
       ],
-      "text": "“Oh, traedme el diezmo\nal granero,\nprobadme hoy”, dice\nJehová;",
+      "text": "“Oh, traedme el diezmo al granero,\nprobadme hoy”, dice Jehová;",
       "rawTimestamp": "01:18:00",
       "startMs": 78000,
       "endMs": 89000,
@@ -142,12 +132,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "quienso",
-        "yzdinefoV",
-        "bendiciones abundantes",
-        "pondrá."
+        "quien sobre tierras y dinero,",
+        "bendiciones abundantes pondrá."
       ],
-      "text": "quienso\nyzdinefoV\nbendiciones abundantes\npondrá.",
+      "text": "quien sobre tierras y dinero,\nbendiciones abundantes pondrá.",
       "rawTimestamp": "01:29:00",
       "startMs": 89000,
       "endMs": 100000,
@@ -158,12 +146,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Dad a Dios mejor y más",
-        "completo don:",
-        "vuestra vida entera y vuestra",
-        "hacienda."
+        "Dad a Dios mejor y más completo don:",
+        "vuestra vida entera y vuestra hacienda."
       ],
-      "text": "Dad a Dios mejor y más\ncompleto don:\nvuestra vida entera y vuestra\nhacienda.",
+      "text": "Dad a Dios mejor y más completo don:\nvuestra vida entera y vuestra hacienda.",
       "rawTimestamp": "01:40:00",
       "startMs": 100000,
       "endMs": 112000,
@@ -174,12 +160,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Entregad a Cristo hoy el",
-        "corazón,",
-        "que es la más preciosa",
-        "ofrenda."
+        "Entregad a Cristo hoy el corazón,",
+        "que es la más preciosa ofrenda."
       ],
-      "text": "Entregad a Cristo hoy el\ncorazón,\nque es la más preciosa\nofrenda.",
+      "text": "Entregad a Cristo hoy el corazón,\nque es la más preciosa ofrenda.",
       "rawTimestamp": "01:52:00",
       "startMs": 112000,
       "endMs": 123000,
@@ -190,12 +174,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "“Oh, traedme el diezmo",
-        "al granero,",
-        "probadme hoy”, dice",
-        "Jehová;"
+        "“Oh, traedme el diezmo al granero,",
+        "probadme hoy”, dice Jehová;"
       ],
-      "text": "“Oh, traedme el diezmo\nal granero,\nprobadme hoy”, dice\nJehová;",
+      "text": "“Oh, traedme el diezmo al granero,\nprobadme hoy”, dice Jehová;",
       "rawTimestamp": "02:03:00",
       "startMs": 123000,
       "endMs": 134000,
@@ -206,12 +188,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "quienso",
-        "yzdinefoV",
-        "bendiciones abundantes",
-        "pondrá."
+        "quien sobre tierras y dinero,",
+        "bendiciones abundantes pondrá."
       ],
-      "text": "quienso\nyzdinefoV\nbendiciones abundantes\npondrá.",
+      "text": "quien sobre tierras y dinero,\nbendiciones abundantes pondrá.",
       "rawTimestamp": "02:14:00",
       "startMs": 134000,
       "endMs": 150700,

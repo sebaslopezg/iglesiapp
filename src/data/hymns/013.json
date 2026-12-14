@@ -35,10 +35,9 @@
       "label": "Estrofa 1",
       "lines": [
         "Al Dios invisible, al Rey inmortal,",
-        "que habita en la altura y en la",
-        "santidad;"
+        "que habita en la altura y en la santidad;"
       ],
-      "text": "Al Dios invisible, al Rey inmortal,\nque habita en la altura y en la\nsantidad;",
+      "text": "Al Dios invisible, al Rey inmortal,\nque habita en la altura y en la santidad;",
       "rawTimestamp": "00:12:00",
       "startMs": 12000,
       "endMs": 26000,
@@ -63,12 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Sin prisa, ni pausa, constante",
-        "y leal,",
-        "gobiernas el mundo con",
-        "solicitud;"
+        "Sin prisa, ni pausa, constante y leal,",
+        "gobiernas el mundo con solicitud;"
       ],
-      "text": "Sin prisa, ni pausa, constante\ny leal,\ngobiernas el mundo con\nsolicitud;",
+      "text": "Sin prisa, ni pausa, constante y leal,\ngobiernas el mundo con solicitud;",
       "rawTimestamp": "00:40:00",
       "startMs": 40000,
       "endMs": 53000,
@@ -79,11 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "tú muestras a todos justicia",
-        "imparcial;",
+        "tú muestras a todos justicia imparcial;",
         "abundas en gracia, amor y virtud."
       ],
-      "text": "tú muestras a todos justicia\nimparcial;\nabundas en gracia, amor y virtud.",
+      "text": "tú muestras a todos justicia imparcial;\nabundas en gracia, amor y virtud.",
       "rawTimestamp": "00:53:00",
       "startMs": 53000,
       "endMs": 68000,
@@ -96,10 +92,9 @@
       "lines": [
         "De cada ser vivo tú eres autor;",
         "sustentas la vida de todo mortal.",
-        "Nosotros morimos, cual flor",
-        "al calor;"
+        "Nosotros morimos, cual flor al calor;"
       ],
-      "text": "De cada ser vivo tú eres autor;\nsustentas la vida de todo mortal.\nNosotros morimos, cual flor\nal calor;",
+      "text": "De cada ser vivo tú eres autor;\nsustentas la vida de todo mortal.\nNosotros morimos, cual flor al calor;",
       "rawTimestamp": "01:08:00",
       "startMs": 68000,
       "endMs": 88000,
@@ -110,10 +105,9 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "mas tú permaneces por siempre",
-        "inmortal."
+        "mas tú permaneces por siempre inmortal."
       ],
-      "text": "mas tú permaneces por siempre\ninmortal.",
+      "text": "mas tú permaneces por siempre inmortal.",
       "rawTimestamp": "01:28:00",
       "startMs": 88000,
       "endMs": 96000,
@@ -125,12 +119,10 @@
       "label": "Estrofa 5",
       "lines": [
         "Señor, te rodea infinito fulgor;",
-        "los ángeles cubren su rostro",
-        "ante ti.",
-        "Nosotros con gran reverencia",
-        "y fervor'"
+        "los ángeles cubren su rostro ante ti.",
+        "Nosotros con gran reverencia y fervor,"
       ],
-      "text": "Señor, te rodea infinito fulgor;\nlos ángeles cubren su rostro\nante ti.\nNosotros con gran reverencia\ny fervor'",
+      "text": "Señor, te rodea infinito fulgor;\nlos ángeles cubren su rostro ante ti.\nNosotros con gran reverencia y fervor,",
       "rawTimestamp": "01:36:00",
       "startMs": 96000,
       "endMs": 116000,
@@ -141,10 +133,9 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "te damos sincera alabanza",
-        "aquí."
+        "te damos sincera alabanza aquí."
       ],
-      "text": "te damos sincera alabanza\naquí.",
+      "text": "te damos sincera alabanza aquí.",
       "rawTimestamp": "01:56:00",
       "startMs": 116000,
       "endMs": 138971,

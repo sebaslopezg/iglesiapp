@@ -65,10 +65,9 @@
       "label": "Estrofa 3",
       "lines": [
         "Duelo, muerte, amarga pena,",
-        "nunca, nunca más se encontrarán",
-        "allá;"
+        "nunca, nunca más se encontrarán allá;"
       ],
-      "text": "Duelo, muerte, amarga pena,\nnunca, nunca más se encontrarán\nallá;",
+      "text": "Duelo, muerte, amarga pena,\nnunca, nunca más se encontrarán allá;",
       "rawTimestamp": "00:53:00",
       "startMs": 53000,
       "endMs": 65000,
@@ -107,12 +106,12 @@
       "kind": "stanza",
       "label": "Estrofa 13",
       "lines": [
-        "iTierra santa, hermosa y pura!",
-        "entraré en ti, salvado por)esús;",
+        "¡Tierra santa, hermosa y pura!",
+        "entraré en ti, salvado por Jesús;",
         "y gozaré siempre la ventura,",
         "iluminado con santa luz."
       ],
-      "text": "iTierra santa, hermosa y pura!\nentraré en ti, salvado por)esús;\ny gozaré siempre la ventura,\niluminado con santa luz.",
+      "text": "¡Tierra santa, hermosa y pura!\nentraré en ti, salvado por Jesús;\ny gozaré siempre la ventura,\niluminado con santa luz.",
       "rawTimestamp": "01:30:00",
       "startMs": 90000,
       "endMs": 115000,

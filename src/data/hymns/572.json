@@ -35,12 +35,12 @@
       "label": "Estrofa 1",
       "lines": [
         "Pescadores de hombres seréis,",
-        "de hombres seréis, de hombres",
-        "seréis;",
+        "de hombres seréis,",
+        "de hombres seréis;",
         "pescadores de hombres seréis",
         "al seguirme a mí."
       ],
-      "text": "Pescadores de hombres seréis,\nde hombres seréis, de hombres\nseréis;\npescadores de hombres seréis\nal seguirme a mí.",
+      "text": "Pescadores de hombres seréis,\nde hombres seréis,\nde hombres seréis;\npescadores de hombres seréis\nal seguirme a mí.",
       "rawTimestamp": "00:20:00",
       "startMs": 20000,
       "endMs": 41000,
@@ -51,12 +51,11 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Al seguirme a mí,",
-        "al seguirme a mí.",
+        "Al seguirme a mí, al seguirme a mí.",
         "Pescadores de hombres seréis,",
         "al seguirme a mí."
       ],
-      "text": "Al seguirme a mí,\nal seguirme a mí.\nPescadores de hombres seréis,\nal seguirme a mí.",
+      "text": "Al seguirme a mí, al seguirme a mí.\nPescadores de hombres seréis,\nal seguirme a mí.",
       "rawTimestamp": "00:41:00",
       "startMs": 41000,
       "endMs": 62000,
@@ -67,12 +66,12 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Cristo (lama: \"Venid a mí,",
-        "venid a mí, venid a mí\".",
-        "Cristo (lama: \"Venid a mí,",
-        "y descansaréis\"."
+        "Cristo llama: “Venid a mí,",
+        "venid a mí, venid a mí”.",
+        "Cristo llama: “Venid a mí,",
+        "y descansaréis”."
       ],
-      "text": "Cristo (lama: \"Venid a mí,\nvenid a mí, venid a mí\".\nCristo (lama: \"Venid a mí,\ny descansaréis\".",
+      "text": "Cristo llama: “Venid a mí,\nvenid a mí, venid a mí”.\nCristo llama: “Venid a mí,\ny descansaréis”.",
       "rawTimestamp": "01:02:00",
       "startMs": 62000,
       "endMs": 83000,
@@ -83,12 +82,12 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "\"Y descansaréis,",
-        "y descansaréis\".",
-        "Cristo (lama: \"Venid a mí,",
-        "y descansaréis\"."
+        "“Y descansaréis,",
+        "y descansaréis”.",
+        "Cristo llama: “Venid a mí,",
+        "y descansaréis”."
       ],
-      "text": "\"Y descansaréis,\ny descansaréis\".\nCristo (lama: \"Venid a mí,\ny descansaréis\".",
+      "text": "“Y descansaréis,\ny descansaréis”.\nCristo llama: “Venid a mí,\ny descansaréis”.",
       "rawTimestamp": "01:23:00",
       "startMs": 83000,
       "endMs": 104000,
@@ -99,12 +98,12 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "Cristo dice: \"Yo soy la Luz,",
-        "Yo soy la Luz, Yo soy la Luz\".",
-        "Cristo dice: \"Yo soy la Luz,",
-        "a la Luz venid\"."
+        "Cristo dice: “Yo soy la Luz,",
+        "Yo soy la Luz, Yo soy la Luz”.",
+        "Cristo dice: “Yo soy la Luz,",
+        "a la Luz venid”."
       ],
-      "text": "Cristo dice: \"Yo soy la Luz,\nYo soy la Luz, Yo soy la Luz\".\nCristo dice: \"Yo soy la Luz,\na la Luz venid\".",
+      "text": "Cristo dice: “Yo soy la Luz,\nYo soy la Luz, Yo soy la Luz”.\nCristo dice: “Yo soy la Luz,\na la Luz venid”.",
       "rawTimestamp": "01:44:00",
       "startMs": 104000,
       "endMs": 126000,
@@ -115,12 +114,11 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "\"A la Luz venid,",
-        "a la Luz venid\".",
-        "Cristo dice: \"Yo soy la Luz,",
-        "a la Luz venid\"."
+        "“A la Luz venid, a la Luz venid”.",
+        "Cristo dice: “Yo soy la Luz,",
+        "a la Luz venid”."
       ],
-      "text": "\"A la Luz venid,\na la Luz venid\".\nCristo dice: \"Yo soy la Luz,\na la Luz venid\".",
+      "text": "“A la Luz venid, a la Luz venid”.\nCristo dice: “Yo soy la Luz,\na la Luz venid”.",
       "rawTimestamp": "02:06:00",
       "startMs": 126000,
       "endMs": 153208,

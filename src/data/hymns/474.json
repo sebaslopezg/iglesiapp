@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "¿Qué me importan del mundo",
-        "las penas",
+        "¿Qué me importan del mundo las penas",
         "y doblada tener la cerviz?"
       ],
-      "text": "¿Qué me importan del mundo\nlas penas\ny doblada tener la cerviz?",
+      "text": "¿Qué me importan del mundo las penas\ny doblada tener la cerviz?",
       "rawTimestamp": "00:24:00",
       "startMs": 24000,
       "endMs": 38000,
@@ -49,11 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "¿Qué me importa sufrir en",
-        "cadenas",
+        "¿Qué me importa sufrir en cadenas",
         "si me espera una patria feliz?"
       ],
-      "text": "¿Qué me importa sufrir en\ncadenas\nsi me espera una patria feliz?",
+      "text": "¿Qué me importa sufrir en cadenas\nsi me espera una patria feliz?",
       "rawTimestamp": "00:38:00",
       "startMs": 38000,
       "endMs": 51000,
@@ -64,12 +62,12 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Resignado, tranqui lo y dichoso,",
+        "Resignado, tranquilo y dichoso,",
         "de la aurora vislumbro la luz;",
         "mis prisiones las llevo gozoso",
-        "porJesús, quien venció en la cruz."
+        "por Jesús, quien venció en la cruz."
       ],
-      "text": "Resignado, tranqui lo y dichoso,\nde la aurora vislumbro la luz;\nmis prisiones las llevo gozoso\nporJesús, quien venció en la cruz.",
+      "text": "Resignado, tranquilo y dichoso,\nde la aurora vislumbro la luz;\nmis prisiones las llevo gozoso\npor Jesús, quien venció en la cruz.",
       "rawTimestamp": "00:51:00",
       "startMs": 51000,
       "endMs": 78000,
@@ -82,10 +80,9 @@
       "lines": [
         "Aunque preso, las horas se vuelan",
         "en gratísimo y santo solaz:",
-        "con la Biblia mis males se",
-        "ausentan,"
+        "con la Biblia mis males se ausentan,"
       ],
-      "text": "Aunque preso, las horas se vuelan\nen gratísimo y santo solaz:\ncon la Biblia mis males se\nausentan,",
+      "text": "Aunque preso, las horas se vuelan\nen gratísimo y santo solaz:\ncon la Biblia mis males se ausentan,",
       "rawTimestamp": "01:18:00",
       "startMs": 78000,
       "endMs": 99000,
@@ -97,10 +94,10 @@
       "label": "Estrofa 4",
       "lines": [
         "pues de darme la dicha es capaz.",
-        "iLibro santol, mi vida ilumina;",
+        "¡Libro santo!, mi vida ilumina;",
         "nunca, nunca te apartes de mí;"
       ],
-      "text": "pues de darme la dicha es capaz.\niLibro santol, mi vida ilumina;\nnunca, nunca te apartes de mí;",
+      "text": "pues de darme la dicha es capaz.\n¡Libro santo!, mi vida ilumina;\nnunca, nunca te apartes de mí;",
       "rawTimestamp": "01:39:00",
       "startMs": 99000,
       "endMs": 118000,
@@ -125,12 +122,12 @@
       "kind": "stanza",
       "label": "Estrofa 13",
       "lines": [
-        "iEvangelio sublime, preciado!",
-        "iBello pacto de amor sin igual!",
+        "¡Evangelio sublime, preciado!",
+        "¡Bello pacto de amor sin igual!",
         "Quiero siempre tenerte a mi lado,",
         "refulgiendo cual puro fanal."
       ],
-      "text": "iEvangelio sublime, preciado!\niBello pacto de amor sin igual!\nQuiero siempre tenerte a mi lado,\nrefulgiendo cual puro fanal.",
+      "text": "¡Evangelio sublime, preciado!\n¡Bello pacto de amor sin igual!\nQuiero siempre tenerte a mi lado,\nrefulgiendo cual puro fanal.",
       "rawTimestamp": "02:12:00",
       "startMs": 132000,
       "endMs": 158000,

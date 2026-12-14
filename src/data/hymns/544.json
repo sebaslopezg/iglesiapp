@@ -36,10 +36,10 @@
       "lines": [
         "Hoy el sábado glorioso",
         "nos invita a descansar.",
-        "iQué tranquilo es el reposo,",
+        "¡Qué tranquilo es el reposo,",
         "tras el arduo trabajar!"
       ],
-      "text": "Hoy el sábado glorioso\nnos invita a descansar.\niQué tranquilo es el reposo,\ntras el arduo trabajar!",
+      "text": "Hoy el sábado glorioso\nnos invita a descansar.\n¡Qué tranquilo es el reposo,\ntras el arduo trabajar!",
       "rawTimestamp": "00:09:00",
       "startMs": 9000,
       "endMs": 31000,
@@ -52,10 +52,10 @@
       "lines": [
         "Dios, que el día nos señala",
         "con mil pruebas de su amor,",
-        "\"santo sábado\" lo llama:",
+        "“santo sábado” lo llama:",
         "es el día del Señor."
       ],
-      "text": "Dios, que el día nos señala\ncon mil pruebas de su amor,\n\"santo sábado\" lo llama:\nes el día del Señor.",
+      "text": "Dios, que el día nos señala\ncon mil pruebas de su amor,\n“santo sábado” lo llama:\nes el día del Señor.",
       "rawTimestamp": "00:31:00",
       "startMs": 31000,
       "endMs": 53000,

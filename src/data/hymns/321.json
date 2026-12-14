@@ -35,12 +35,11 @@
       "label": "Estrofa 1",
       "lines": [
         "Allá sobre montes, en feliz país,",
-        "la ciudad divina reposando está.",
-        "Nufftros pies, aquí cansados,",
-        "subirán:",
-        "Cla mansión eterna divisamos ya."
+        "la ciudad divina reposando está,",
+        "Nuestros pies, aquí cansados, subirán:",
+        "la mansión eterna divisamos ya."
       ],
-      "text": "Allá sobre montes, en feliz país,\nla ciudad divina reposando está.\nNufftros pies, aquí cansados,\nsubirán:\nCla mansión eterna divisamos ya.",
+      "text": "Allá sobre montes, en feliz país,\nla ciudad divina reposando está,\nNuestros pies, aquí cansados, subirán:\nla mansión eterna divisamos ya.",
       "rawTimestamp": "00:14:00",
       "startMs": 14000,
       "endMs": 39000,
@@ -51,13 +50,11 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "iVamos al hogar! iVamos al hogar!",
-        "iVed, sus torres brillan con gran",
-        "esplendor!",
-        "iVed la gloria cómo emana del",
-        "Señor!"
+        "¡Vamos al hogar! ¡Vamos al hogar!",
+        "¡Ved, sus torres brillan con gran esplendor!",
+        "¡Ved la gloria cómo emana del Señor!"
       ],
-      "text": "iVamos al hogar! iVamos al hogar!\niVed, sus torres brillan con gran\nesplendor!\niVed la gloria cómo emana del\nSeñor!",
+      "text": "¡Vamos al hogar! ¡Vamos al hogar!\n¡Ved, sus torres brillan con gran esplendor!\n¡Ved la gloria cómo emana del Señor!",
       "rawTimestamp": "00:39:00",
       "startMs": 39000,
       "endMs": 61000,
@@ -69,11 +66,10 @@
       "label": "Estrofa 3",
       "lines": [
         "Estaremos juntos por la eternidad",
-        "con los ángeles, cantando en la",
-        "Ciudad.",
-        "iVamos al hogar!"
+        "con los ángeles, cantando en la Ciudad.",
+        "¡Vamos al hogar!"
       ],
-      "text": "Estaremos juntos por la eternidad\ncon los ángeles, cantando en la\nCiudad.\niVamos al hogar!",
+      "text": "Estaremos juntos por la eternidad\ncon los ángeles, cantando en la Ciudad.\n¡Vamos al hogar!",
       "rawTimestamp": "01:01:00",
       "startMs": 61000,
       "endMs": 79000,
@@ -84,12 +80,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "os antiguos profetas",
-        "nos hablaron ya",
-        "delas calles de oro de esa",
-        "gran ciudad."
+        "Los antiguos profetas nos hablaron ya",
+        "de las calles de oro de esa gran ciudad."
       ],
-      "text": "os antiguos profetas\nnos hablaron ya\ndelas calles de oro de esa\ngran ciudad.",
+      "text": "Los antiguos profetas nos hablaron ya\nde las calles de oro de esa gran ciudad.",
       "rawTimestamp": "01:19:00",
       "startMs": 79000,
       "endMs": 91000,
@@ -100,12 +94,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "Per la fe hoy la podemos",
-        "contemplar,",
-        "con sus muros de oro y jaspe,",
-        "sin igual."
+        "Por la fe hoy la podemos contemplar,",
+        "con sus muros de oro y jaspe, sin igual."
       ],
-      "text": "Per la fe hoy la podemos\ncontemplar,\ncon sus muros de oro y jaspe,\nsin igual.",
+      "text": "Por la fe hoy la podemos contemplar,\ncon sus muros de oro y jaspe, sin igual.",
       "rawTimestamp": "01:31:00",
       "startMs": 91000,
       "endMs": 103000,
@@ -116,13 +108,11 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "iVamos al hogar! iVamos al hogar!",
-        "iVed, sus torres brillan con gran",
-        "esplendor!",
-        "iVed la gloria cómo emana del",
-        "Señor!"
+        "¡Vamos al hogar! ¡Vamos al hogar!",
+        "¡Ved, sus torres brillan con gran esplendor!",
+        "¡Ved la gloria cómo emana del Señor!"
       ],
-      "text": "iVamos al hogar! iVamos al hogar!\niVed, sus torres brillan con gran\nesplendor!\niVed la gloria cómo emana del\nSeñor!",
+      "text": "¡Vamos al hogar! ¡Vamos al hogar!\n¡Ved, sus torres brillan con gran esplendor!\n¡Ved la gloria cómo emana del Señor!",
       "rawTimestamp": "01:43:00",
       "startMs": 103000,
       "endMs": 126000,
@@ -134,11 +124,10 @@
       "label": "Estrofa 7",
       "lines": [
         "Estaremos juntos por la eternidad",
-        "con los ángeles, cantando en la",
-        "Ciudad.",
-        "iVamos al hogar!"
+        "con los ángeles, cantando en la Ciudad.",
+        "¡Vamos al hogar!"
       ],
-      "text": "Estaremos juntos por la eternidad\ncon los ángeles, cantando en la\nCiudad.\niVamos al hogar!",
+      "text": "Estaremos juntos por la eternidad\ncon los ángeles, cantando en la Ciudad.\n¡Vamos al hogar!",
       "rawTimestamp": "02:06:00",
       "startMs": 126000,
       "endMs": 142000,
@@ -149,13 +138,12 @@
       "kind": "stanza",
       "label": "Estrofa 8",
       "lines": [
-        "ermano, hermana, ¿estarás atlá,",
-        "en aquella tierra do pesar",
-        "no habrá?",
-        "NEI mensaje santo hoy acepta fiel,",
+        "Hermano, hermana, ¿estarás allá,",
+        "en aquella tierra do pesar no habrá?",
+        "El mensaje santo hoy acepta fiel,",
         "y al venir el Salvador te llamará."
       ],
-      "text": "ermano, hermana, ¿estarás atlá,\nen aquella tierra do pesar\nno habrá?\nNEI mensaje santo hoy acepta fiel,\ny al venir el Salvador te llamará.",
+      "text": "Hermano, hermana, ¿estarás allá,\nen aquella tierra do pesar no habrá?\nEl mensaje santo hoy acepta fiel,\ny al venir el Salvador te llamará.",
       "rawTimestamp": "02:22:00",
       "startMs": 142000,
       "endMs": 168000,
@@ -166,13 +154,11 @@
       "kind": "stanza",
       "label": "Estrofa 9",
       "lines": [
-        "iVamos al hogar! iVamos al hogar!",
-        "iVed, sus torres brillan con gran",
-        "esplendor!",
-        "iVed la gloria cómo emana del",
-        "Señor!"
+        "¡Vamos al hogar! ¡Vamos al hogar!",
+        "¡Ved, sus torres brillan con gran esplendor!",
+        "¡Ved la gloria cómo emana del Señor!"
       ],
-      "text": "iVamos al hogar! iVamos al hogar!\niVed, sus torres brillan con gran\nesplendor!\niVed la gloria cómo emana del\nSeñor!",
+      "text": "¡Vamos al hogar! ¡Vamos al hogar!\n¡Ved, sus torres brillan con gran esplendor!\n¡Ved la gloria cómo emana del Señor!",
       "rawTimestamp": "02:48:00",
       "startMs": 168000,
       "endMs": 190000,
@@ -184,11 +170,10 @@
       "label": "Estrofa 10",
       "lines": [
         "Estaremos juntos por la eternidad",
-        "con los ángeles, cantando en la",
-        "Ciudad.",
-        "iVamos al hogar!"
+        "con los ángeles, cantando en la Ciudad.",
+        "¡Vamos al hogar!"
       ],
-      "text": "Estaremos juntos por la eternidad\ncon los ángeles, cantando en la\nCiudad.\niVamos al hogar!",
+      "text": "Estaremos juntos por la eternidad\ncon los ángeles, cantando en la Ciudad.\n¡Vamos al hogar!",
       "rawTimestamp": "03:10:00",
       "startMs": 190000,
       "endMs": 213237,

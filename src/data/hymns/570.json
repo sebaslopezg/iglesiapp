@@ -2,7 +2,7 @@
   "schemaVersion": "2.0.0",
   "number": 570,
   "paddedNumber": "570",
-  "title": "Voluntario del Senor",
+  "title": "Voluntario del Señor",
   "bibleReference": "Mateo 25:21",
   "syncStatus": "ok",
   "audio": {
@@ -21,9 +21,9 @@
       "kind": "cover",
       "label": "Portada",
       "lines": [
-        "Voluntario del Senor"
+        "Voluntario del Señor"
       ],
-      "text": "Voluntario del Senor",
+      "text": "Voluntario del Señor",
       "rawTimestamp": "00:00:00",
       "startMs": 0,
       "endMs": 4000,
@@ -84,10 +84,10 @@
       "lines": [
         "En su viña quiero obrar",
         "y ocupado estar,",
-        "mientras intercede Cristo",
-        "presto a salvar."
+        "mientras intercede",
+        "Cristo presto a salvar."
       ],
-      "text": "En su viña quiero obrar\ny ocupado estar,\nmientras intercede Cristo\npresto a salvar.",
+      "text": "En su viña quiero obrar\ny ocupado estar,\nmientras intercede\nCristo presto a salvar.",
       "rawTimestamp": "00:43:00",
       "startMs": 43000,
       "endMs": 56000,
@@ -132,10 +132,10 @@
       "lines": [
         "Cuando venga el Señor,",
         "él me premiará,",
-        "y su tierna voz: \"Bien hecho",
-        "siervo fiel\", dirá."
+        "y su tierna voz:",
+        "“Bien hecho siervo fiel”, dirá."
       ],
-      "text": "Cuando venga el Señor,\nél me premiará,\ny su tierna voz: \"Bien hecho\nsiervo fiel\", dirá.",
+      "text": "Cuando venga el Señor,\nél me premiará,\ny su tierna voz:\n“Bien hecho siervo fiel”, dirá.",
       "rawTimestamp": "01:22:00",
       "startMs": 82000,
       "endMs": 95000,

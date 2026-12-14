@@ -35,10 +35,9 @@
       "label": "Estrofa 1",
       "lines": [
         "Feliz hogar, el que a ti recibe,",
-        "Señor Jesús, el huésped",
-        "de honor."
+        "Señor Jesús, el huésped de honor."
       ],
-      "text": "Feliz hogar, el que a ti recibe,\nSeñor Jesús, el huésped\nde honor.",
+      "text": "Feliz hogar, el que a ti recibe,\nSeñor Jesús, el huésped de honor.",
       "rawTimestamp": "00:24:00",
       "startMs": 24000,
       "endMs": 48000,
@@ -64,10 +63,9 @@
       "label": "Estrofa 3",
       "lines": [
         "Feliz hogar, dichosos los esposos",
-        "que en unidad te buscan,",
-        "oh Señor."
+        "que en unidad te buscan, oh Señor."
       ],
-      "text": "Feliz hogar, dichosos los esposos\nque en unidad te buscan,\noh Señor.",
+      "text": "Feliz hogar, dichosos los esposos\nque en unidad te buscan, oh Señor.",
       "rawTimestamp": "01:13:00",
       "startMs": 73000,
       "endMs": 97000,
@@ -78,11 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Tu mano pueda, en toda",
-        "circunstancia,",
+        "Tu mano pueda, en toda circunstancia,",
         "rodearlos de un muro protector."
       ],
-      "text": "Tu mano pueda, en toda\ncircunstancia,\nrodearlos de un muro protector.",
+      "text": "Tu mano pueda, en toda circunstancia,\nrodearlos de un muro protector.",
       "rawTimestamp": "01:37:00",
       "startMs": 97000,
       "endMs": 121000,

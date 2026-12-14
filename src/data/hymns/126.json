@@ -50,12 +50,11 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "por el monte escabroso y",
-        "aterrador,",
+        "por el monte escabroso y aterrador,",
         "muy lejos vagando del Pastor,",
         "muy lejos vagando del Pastor."
       ],
-      "text": "por el monte escabroso y\naterrador,\nmuy lejos vagando del Pastor,\nmuy lejos vagando del Pastor.",
+      "text": "por el monte escabroso y aterrador,\nmuy lejos vagando del Pastor,\nmuy lejos vagando del Pastor.",
       "rawTimestamp": "00:36:00",
       "startMs": 36000,
       "endMs": 57000,
@@ -66,13 +65,12 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "\"¿Del rebaño no bastan, tierno Pastor,",
-        "las noventa y nueve aquí?\"",
-        "Mas responde el Pastor. \"Una",
-        "oveja hoy",
+        "“¿Del rebaño no bastan, tierno Pastor,",
+        "las noventa y nueve aquí?”",
+        "Mas responde el Pastor “Una oveja hoy",
         "descarriada va lejos de mí."
       ],
-      "text": "\"¿Del rebaño no bastan, tierno Pastor,\nlas noventa y nueve aquí?\"\nMas responde el Pastor. \"Una\noveja hoy\ndescarriada va lejos de mí.",
+      "text": "“¿Del rebaño no bastan, tierno Pastor,\nlas noventa y nueve aquí?”\nMas responde el Pastor “Una oveja hoy\ndescarriada va lejos de mí.",
       "rawTimestamp": "00:57:00",
       "startMs": 57000,
       "endMs": 80000,
@@ -83,12 +81,11 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Y en la sierra escarpada ya voy",
-        "a entrar,",
+        "Y en la sierra escarpada ya voy a entrar,",
         "mi pobre oveja a rescatar,",
-        "mi pobre oveja a rescatar\"."
+        "mi pobre oveja a rescatar”."
       ],
-      "text": "Y en la sierra escarpada ya voy\na entrar,\nmi pobre oveja a rescatar,\nmi pobre oveja a rescatar\".",
+      "text": "Y en la sierra escarpada ya voy a entrar,\nmi pobre oveja a rescatar,\nmi pobre oveja a rescatar”.",
       "rawTimestamp": "01:20:00",
       "startMs": 80000,
       "endMs": 100000,
@@ -101,11 +98,10 @@
       "lines": [
         "No sabrá el mortal del río veloz",
         "que el Pastor tuvo que cruzar;",
-        "ni cuán negra la noche fue en que",
-        "él salió",
+        "ni cuán negra la noche fue en que él salió",
         "su oveja perdida a buscar."
       ],
-      "text": "No sabrá el mortal del río veloz\nque el Pastor tuvo que cruzar;\nni cuán negra la noche fue en que\nél salió\nsu oveja perdida a buscar.",
+      "text": "No sabrá el mortal del río veloz\nque el Pastor tuvo que cruzar;\nni cuán negra la noche fue en que él salió\nsu oveja perdida a buscar.",
       "rawTimestamp": "01:40:00",
       "startMs": 100000,
       "endMs": 124000,
@@ -134,9 +130,9 @@
         "Una grande algazara luego se oyó,",
         "por doquier retumbando fue,",
         "a la célica puerta la voz llegó:",
-        "\"Alegraos, que mi oveja encontré\"."
+        "“Alegraos, que mi oveja encontré”."
       ],
-      "text": "Una grande algazara luego se oyó,\npor doquier retumbando fue,\na la célica puerta la voz llegó:\n\"Alegraos, que mi oveja encontré\".",
+      "text": "Una grande algazara luego se oyó,\npor doquier retumbando fue,\na la célica puerta la voz llegó:\n“Alegraos, que mi oveja encontré”.",
       "rawTimestamp": "02:24:00",
       "startMs": 144000,
       "endMs": 168000,
@@ -148,10 +144,10 @@
       "label": "Estrofa 7",
       "lines": [
         "Y cantaban los ángeles en redor:",
-        "\" iLo suyo rescata el buen Pastor,",
-        "lo suyo rescata el buen Pastor!\""
+        "“Lo suyo rescata el buen Pastor,",
+        "lo suyo rescata el buen Pastor”"
       ],
-      "text": "Y cantaban los ángeles en redor:\n\" iLo suyo rescata el buen Pastor,\nlo suyo rescata el buen Pastor!\"",
+      "text": "Y cantaban los ángeles en redor:\n“Lo suyo rescata el buen Pastor,\nlo suyo rescata el buen Pastor”",
       "rawTimestamp": "02:48:00",
       "startMs": 168000,
       "endMs": 192313,

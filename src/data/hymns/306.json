@@ -35,10 +35,9 @@
       "label": "Estrofa 1",
       "lines": [
         "Muy solitario, junto al sendero,",
-        "un pobre ciego mendigaba",
-        "pan;"
+        "un pobre ciego mendigaba pan;"
       ],
-      "text": "Muy solitario, junto al sendero,\nun pobre ciego mendigaba\npan;",
+      "text": "Muy solitario, junto al sendero,\nun pobre ciego mendigaba pan;",
       "rawTimestamp": "00:11:00",
       "startMs": 11000,
       "endMs": 24000,
@@ -49,11 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "iba sin rumbo a tientas,",
-        "en tinieblas.",
+        "iba sin rumbo a tientas, en tinieblas.",
         "Llegó Jesús, y al ciego vista dio."
       ],
-      "text": "iba sin rumbo a tientas,\nen tinieblas.\nLlegó Jesús, y al ciego vista dio.",
+      "text": "iba sin rumbo a tientas, en tinieblas.\nLlegó Jesús, y al ciego vista dio.",
       "rawTimestamp": "00:24:00",
       "startMs": 24000,
       "endMs": 37000,
@@ -64,12 +62,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Llegó Jesús, y huyó el",
-        "enemigo;",
-        "llegó Jesús, el llanto a",
-        "enjugar;"
+        "Llegó Jesús, y huyó el enemigo;",
+        "llegó Jesús, el llanto a enjugar;"
       ],
-      "text": "Llegó Jesús, y huyó el\nenemigo;\nllegó Jesús, el llanto a\nenjugar;",
+      "text": "Llegó Jesús, y huyó el enemigo;\nllegó Jesús, el llanto a enjugar;",
       "rawTimestamp": "00:37:00",
       "startMs": 37000,
       "endMs": 49000,
@@ -80,11 +76,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "se irán las sombras y entrará",
-        "su gloria",
+        "se irán las sombras y entrará su gloria",
         "si a Jesús entrada quieres dar."
       ],
-      "text": "se irán las sombras y entrará\nsu gloria\nsi a Jesús entrada quieres dar.",
+      "text": "se irán las sombras y entrará su gloria\nsi a Jesús entrada quieres dar.",
       "rawTimestamp": "00:49:00",
       "startMs": 49000,
       "endMs": 62000,
@@ -96,10 +91,9 @@
       "label": "Estrofa 2",
       "lines": [
         "Atormentado por el enemigo",
-        "entre las tumbas iba un",
-        "hombre vil;"
+        "entre las tumbas iba un hombre vil;"
       ],
-      "text": "Atormentado por el enemigo\nentre las tumbas iba un\nhombre vil;",
+      "text": "Atormentado por el enemigo\nentre las tumbas iba un hombre vil;",
       "rawTimestamp": "01:02:00",
       "startMs": 62000,
       "endMs": 75000,
@@ -110,11 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "su cuerpo el templo era del",
-        "demonio.",
+        "su cuerpo el templo era del demonio.",
         "Llegó Jesús, y al diablo derrotó."
       ],
-      "text": "su cuerpo el templo era del\ndemonio.\nLlegó Jesús, y al diablo derrotó.",
+      "text": "su cuerpo el templo era del demonio.\nLlegó Jesús, y al diablo derrotó.",
       "rawTimestamp": "01:15:00",
       "startMs": 75000,
       "endMs": 87000,
@@ -125,12 +118,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Llegó Jesús, y huyó el",
-        "enemigo;",
-        "llegó Jesús, el llanto a",
-        "enjugar;"
+        "Llegó Jesús, y huyó el enemigo;",
+        "llegó Jesús, el llanto a enjugar;"
       ],
-      "text": "Llegó Jesús, y huyó el\nenemigo;\nllegó Jesús, el llanto a\nenjugar;",
+      "text": "Llegó Jesús, y huyó el enemigo;\nllegó Jesús, el llanto a enjugar;",
       "rawTimestamp": "01:27:00",
       "startMs": 87000,
       "endMs": 100000,
@@ -141,11 +132,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "se irán las sombras y entrará",
-        "su gloria",
+        "se irán las sombras y entrará su gloria",
         "si a Jesús entrada quieres dar."
       ],
-      "text": "se irán las sombras y entrará\nsu gloria\nsi a Jesús entrada quieres dar.",
+      "text": "se irán las sombras y entrará su gloria\nsi a Jesús entrada quieres dar.",
       "rawTimestamp": "01:40:00",
       "startMs": 100000,
       "endMs": 112000,
@@ -156,12 +146,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "\"Inmundo soy\", clamaba el",
-        "leproso;",
-        "el sordomudo no podía",
-        "hablar;"
+        "“Inmundo soy”, clamaba el leproso;",
+        "el sordomudo no podía hablar;"
       ],
-      "text": "\"Inmundo soy\", clamaba el\nleproso;\nel sordomudo no podía\nhablar;",
+      "text": "“Inmundo soy”, clamaba el leproso;\nel sordomudo no podía hablar;",
       "rawTimestamp": "01:52:00",
       "startMs": 112000,
       "endMs": 125000,
@@ -172,11 +160,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "la fiebre alzó la víctima",
-        "en sus garras.",
+        "la fiebre alzó la víctima en sus garras.",
         "Llegó Jesús, la raza a libertar."
       ],
-      "text": "la fiebre alzó la víctima\nen sus garras.\nLlegó Jesús, la raza a libertar.",
+      "text": "la fiebre alzó la víctima en sus garras.\nLlegó Jesús, la raza a libertar.",
       "rawTimestamp": "02:05:00",
       "startMs": 125000,
       "endMs": 137000,
@@ -187,12 +174,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Llegó Jesús, y huyó el",
-        "enemigo;",
-        "llegó Jesús, el llanto a",
-        "enjugar;"
+        "Llegó Jesús, y huyó el enemigo;",
+        "llegó Jesús, el llanto a enjugar;"
       ],
-      "text": "Llegó Jesús, y huyó el\nenemigo;\nllegó Jesús, el llanto a\nenjugar;",
+      "text": "Llegó Jesús, y huyó el enemigo;\nllegó Jesús, el llanto a enjugar;",
       "rawTimestamp": "02:17:00",
       "startMs": 137000,
       "endMs": 150000,
@@ -203,11 +188,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "se irán las sombras y entrará",
-        "su gloria",
+        "se irán las sombras y entrará su gloria",
         "si a Jesús entrada quieres dar."
       ],
-      "text": "se irán las sombras y entrará\nsu gloria\nsi a Jesús entrada quieres dar.",
+      "text": "se irán las sombras y entrará su gloria\nsi a Jesús entrada quieres dar.",
       "rawTimestamp": "02:30:00",
       "startMs": 150000,
       "endMs": 163000,
@@ -218,12 +202,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Así los hombres de hoy son",
-        "incapaces",
-        "de dominar sus vicios,",
-        "su temor;"
+        "Así los hombres de hoy son incapaces",
+        "de dominar sus vicios, su temor;"
       ],
-      "text": "Así los hombres de hoy son\nincapaces\nde dominar sus vicios,\nsu temor;",
+      "text": "Así los hombres de hoy son incapaces\nde dominar sus vicios, su temor;",
       "rawTimestamp": "02:43:00",
       "startMs": 163000,
       "endMs": 176000,
@@ -234,12 +216,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "el corazón lo tienen",
-        "quebrantado.",
-        "Jesús les brinda el bálsamo",
-        "de amor."
+        "el corazón lo tienen quebrantado.",
+        "Jesús les brinda el bálsamo de amor."
       ],
-      "text": "el corazón lo tienen\nquebrantado.\nJesús les brinda el bálsamo\nde amor.",
+      "text": "el corazón lo tienen quebrantado.\nJesús les brinda el bálsamo de amor.",
       "rawTimestamp": "02:56:00",
       "startMs": 176000,
       "endMs": 188000,
@@ -250,12 +230,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Llegó Jesús, y huyó el",
-        "enemigo;",
-        "llegó Jesús, el llanto a",
-        "enjugar;"
+        "Llegó Jesús, y huyó el enemigo;",
+        "llegó Jesús, el llanto a enjugar;"
       ],
-      "text": "Llegó Jesús, y huyó el\nenemigo;\nllegó Jesús, el llanto a\nenjugar;",
+      "text": "Llegó Jesús, y huyó el enemigo;\nllegó Jesús, el llanto a enjugar;",
       "rawTimestamp": "03:08:00",
       "startMs": 188000,
       "endMs": 200000,
@@ -266,11 +244,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "se irán las sombras y entrará",
-        "su gloria",
+        "se irán las sombras y entrará su gloria",
         "si a Jesús entrada quieres dar."
       ],
-      "text": "se irán las sombras y entrará\nsu gloria\nsi a Jesús entrada quieres dar.",
+      "text": "se irán las sombras y entrará su gloria\nsi a Jesús entrada quieres dar.",
       "rawTimestamp": "03:20:00",
       "startMs": 200000,
       "endMs": 218148,

@@ -48,11 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "¿Cómo hemos de estar en el",
-        "juicio,",
+        "¿Cómo hemos de estar en el juicio,",
         "el fallo del Juez al saber?"
       ],
-      "text": "¿Cómo hemos de estar en el\njuicio,\nel fallo del Juez al saber?",
+      "text": "¿Cómo hemos de estar en el juicio,\nel fallo del Juez al saber?",
       "rawTimestamp": "00:28:00",
       "startMs": 28000,
       "endMs": 38000,
@@ -77,12 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "¿Cómo hemos de estar en el",
-        "juicio",
-        "del gran día que pronto",
-        "vendrá?"
+        "¿Cómo hemos de estar en el juicio",
+        "del gran día que pronto vendrá?"
       ],
-      "text": "¿Cómo hemos de estar en el\njuicio\ndel gran día que pronto\nvendrá?",
+      "text": "¿Cómo hemos de estar en el juicio\ndel gran día que pronto vendrá?",
       "rawTimestamp": "00:48:00",
       "startMs": 48000,
       "endMs": 59000,
@@ -94,9 +91,9 @@
       "label": "Estrofa 2",
       "lines": [
         "¿Del Señor las palabras oiremos:",
-        "\"Bien hecho, mi buen siervo fiel\"?"
+        "“Bien hecho, mi buen siervo fiel”?"
       ],
-      "text": "¿Del Señor las palabras oiremos:\n\"Bien hecho, mi buen siervo fiel\"?",
+      "text": "¿Del Señor las palabras oiremos:\n“Bien hecho, mi buen siervo fiel”?",
       "rawTimestamp": "00:59:00",
       "startMs": 59000,
       "endMs": 69000,
@@ -107,11 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "¿O temblando de espanto,",
-        "seremos",
+        "¿O temblando de espanto, seremos",
         "borrados del libro por él?"
       ],
-      "text": "¿O temblando de espanto,\nseremos\nborrados del libro por él?",
+      "text": "¿O temblando de espanto, seremos\nborrados del libro por él?",
       "rawTimestamp": "01:09:00",
       "startMs": 69000,
       "endMs": 79000,
@@ -136,12 +132,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "¿Cómo hemos de estar en el",
-        "juicio",
-        "del gran día que pronto",
-        "vendrá?"
+        "¿Cómo hemos de estar en el juicio",
+        "del gran día que pronto vendrá?"
       ],
-      "text": "¿Cómo hemos de estar en el\njuicio\ndel gran día que pronto\nvendrá?",
+      "text": "¿Cómo hemos de estar en el juicio\ndel gran día que pronto vendrá?",
       "rawTimestamp": "01:29:00",
       "startMs": 89000,
       "endMs": 100000,
@@ -166,11 +160,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "mientras ellos de hinojos le",
-        "adoren,",
+        "mientras ellos de hinojos le adoren,",
         "coronas de luz les pondrá."
       ],
-      "text": "mientras ellos de hinojos le\nadoren,\ncoronas de luz les pondrá.",
+      "text": "mientras ellos de hinojos le adoren,\ncoronas de luz les pondrá.",
       "rawTimestamp": "01:49:00",
       "startMs": 109000,
       "endMs": 120000,
@@ -195,12 +188,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "¿Cómo hemos de estar en el",
-        "juicio",
-        "del gran día que pronto",
-        "vendrá?"
+        "¿Cómo hemos de estar en el juicio",
+        "del gran día que pronto vendrá?"
       ],
-      "text": "¿Cómo hemos de estar en el\njuicio\ndel gran día que pronto\nvendrá?",
+      "text": "¿Cómo hemos de estar en el juicio\ndel gran día que pronto vendrá?",
       "rawTimestamp": "02:10:00",
       "startMs": 130000,
       "endMs": 144170,

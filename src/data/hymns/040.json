@@ -51,11 +51,11 @@
       "label": "Estrofa 2",
       "lines": [
         "Misericordia tenga de ti,",
-        "shalom, shalom.",
-        "Y resplandezca su bondad,",
+        "shalom, shalom,",
+        "y resplandezca su bondad,",
         "shalom, shalom."
       ],
-      "text": "Misericordia tenga de ti,\nshalom, shalom.\nY resplandezca su bondad,\nshalom, shalom.",
+      "text": "Misericordia tenga de ti,\nshalom, shalom,\ny resplandezca su bondad,\nshalom, shalom.",
       "rawTimestamp": "00:34:00",
       "startMs": 34000,
       "endMs": 58000,

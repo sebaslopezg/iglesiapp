@@ -36,10 +36,9 @@
       "lines": [
         "Hay un lugar de paz,",
         "de sin igual solaz,",
-        "do Cristo alivio a mi",
-        "alma da."
+        "do Cristo alivio a mi alma da."
       ],
-      "text": "Hay un lugar de paz,\nde sin igual solaz,\ndo Cristo alivio a mi\nalma da.",
+      "text": "Hay un lugar de paz,\nde sin igual solaz,\ndo Cristo alivio a mi alma da.",
       "rawTimestamp": "00:25:00",
       "startMs": 25000,
       "endMs": 48000,
@@ -81,11 +80,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "para servir donde él",
-        "me lleve,",
+        "para servir donde él me lleve,",
         "brindando su amor."
       ],
-      "text": "para servir donde él\nme lleve,\nbrindando su amor.",
+      "text": "para servir donde él me lleve,\nbrindando su amor.",
       "rawTimestamp": "01:39:00",
       "startMs": 99000,
       "endMs": 126694,

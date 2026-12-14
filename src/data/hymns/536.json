@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "En sombras de (atarde el día ya",
-        "declina,",
-        "y el sábado se anuncia con gloria",
-        "vespertina."
+        "En sombras de la tarde el día ya declina,",
+        "y el sábado se anuncia con gloria vespertina."
       ],
-      "text": "En sombras de (atarde el día ya\ndeclina,\ny el sábado se anuncia con gloria\nvespertina.",
+      "text": "En sombras de la tarde el día ya declina,\ny el sábado se anuncia con gloria vespertina.",
       "rawTimestamp": "00:08:00",
       "startMs": 8000,
       "endMs": 31000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Cual brisa refrescante en cálido",
-        "camino,",
-        "cual palma en el desierto, alivia al",
-        "peregrino."
+        "Cual brisa refrescante en cálido camino,",
+        "cual palma en el desierto, alivia al peregrino."
       ],
-      "text": "Cual brisa refrescante en cálido\ncamino,\ncual palma en el desierto, alivia al\nperegrino.",
+      "text": "Cual brisa refrescante en cálido camino,\ncual palma en el desierto, alivia al peregrino.",
       "rawTimestamp": "00:31:00",
       "startMs": 31000,
       "endMs": 54000,
@@ -66,12 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Durante la jornada que ahora ha",
-        "terminado",
-        "trabajo honesto y arduo las horas",
-        "han llenado."
+        "Durante la jornada que ahora ha terminado",
+        "trabajo honesto y arduo las horas han llenado."
       ],
-      "text": "Durante la jornada que ahora ha\nterminado\ntrabajo honesto y arduo las horas\nhan llenado.",
+      "text": "Durante la jornada que ahora ha terminado\ntrabajo honesto y arduo las horas han llenado.",
       "rawTimestamp": "00:54:00",
       "startMs": 54000,
       "endMs": 76000,
@@ -82,12 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Ahora a tu reposo mi alma",
-        "agradecida",
-        "se entrega, yte suplica la colmes",
-        "de tu vida."
+        "Ahora a tu reposo mi alma agradecida",
+        "se entrega, y te suplica la colmes de tu vida."
       ],
-      "text": "Ahora a tu reposo mi alma\nagradecida\nse entrega, yte suplica la colmes\nde tu vida.",
+      "text": "Ahora a tu reposo mi alma agradecida\nse entrega, y te suplica la colmes de tu vida.",
       "rawTimestamp": "01:16:00",
       "startMs": 76000,
       "endMs": 98000,
@@ -98,12 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "En este santo día anhelo tu",
-        "presencia,",
-        "pues quiero sin medida gozar de",
-        "tu influencia."
+        "En este santo día anhelo tu presencia,",
+        "pues quiero sin medida gozar de tu influencia."
       ],
-      "text": "En este santo día anhelo tu\npresencia,\npues quiero sin medida gozar de\ntu influencia.",
+      "text": "En este santo día anhelo tu presencia,\npues quiero sin medida gozar de tu influencia.",
       "rawTimestamp": "01:38:00",
       "startMs": 98000,
       "endMs": 121000,
@@ -114,12 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "Mi alma fatigada en ti hallará",
-        "reposo,",
-        "y el sábado bendito darame santo",
-        "gozo."
+        "Mi alma fatigada en ti hallará reposo,",
+        "y el sábado bendito darame santo gozo."
       ],
-      "text": "Mi alma fatigada en ti hallará\nreposo,\ny el sábado bendito darame santo\ngozo.",
+      "text": "Mi alma fatigada en ti hallará reposo,\ny el sábado bendito darame santo gozo.",
       "rawTimestamp": "02:01:00",
       "startMs": 121000,
       "endMs": 149342,

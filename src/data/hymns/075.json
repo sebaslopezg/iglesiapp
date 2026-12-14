@@ -34,13 +34,11 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Grande es Jehová, poderoso",
-        "Señor;",
+        "Grande es Jehová, poderoso Señor;",
         "a su nombre rendimos honor.",
-        "Grande es Jehová, el supremo",
-        "Hacedor;"
+        "Grande es Jehová, el supremo Hacedor;"
       ],
-      "text": "Grande es Jehová, poderoso\nSeñor;\na su nombre rendimos honor.\nGrande es Jehová, el supremo\nHacedor;",
+      "text": "Grande es Jehová, poderoso Señor;\na su nombre rendimos honor.\nGrande es Jehová, el supremo Hacedor;",
       "rawTimestamp": "00:22:00",
       "startMs": 22000,
       "endMs": 34000,
@@ -52,11 +50,10 @@
       "label": "Estrofa 1",
       "lines": [
         "bondadoso nos da su amor.",
-        "Grande es Jehová, y digno de",
-        "gloria;",
+        "Grande es Jehová, y digno de gloria;",
         "Dios sin igual, bendito Señor."
       ],
-      "text": "bondadoso nos da su amor.\nGrande es Jehová, y digno de\ngloria;\nDios sin igual, bendito Señor.",
+      "text": "bondadoso nos da su amor.\nGrande es Jehová, y digno de gloria;\nDios sin igual, bendito Señor.",
       "rawTimestamp": "00:34:00",
       "startMs": 34000,
       "endMs": 46000,
@@ -67,12 +64,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Grande es Jehová, alcemos la voz",
-        "con santa unción;",
-        "grande es Jehová, grande es",
-        "Jehová."
+        "Grande es Jehová, alcemos la voz con santa unción;",
+        "grande es Jehová, grande es Jehová."
       ],
-      "text": "Grande es Jehová, alcemos la voz\ncon santa unción;\ngrande es Jehová, grande es\nJehová.",
+      "text": "Grande es Jehová, alcemos la voz con santa unción;\ngrande es Jehová, grande es Jehová.",
       "rawTimestamp": "00:46:00",
       "startMs": 46000,
       "endMs": 67000,
@@ -83,13 +78,11 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Grande es Jehová, poderoso",
-        "Señor;",
+        "Grande es Jehová, poderoso Señor;",
         "a su nombre rendimos honor.",
-        "Grande es Jehová, el supremo",
-        "Hacedor;"
+        "Grande es Jehová, el supremo Hacedor;"
       ],
-      "text": "Grande es Jehová, poderoso\nSeñor;\na su nombre rendimos honor.\nGrande es Jehová, el supremo\nHacedor;",
+      "text": "Grande es Jehová, poderoso Señor;\na su nombre rendimos honor.\nGrande es Jehová, el supremo Hacedor;",
       "rawTimestamp": "01:07:00",
       "startMs": 67000,
       "endMs": 79000,
@@ -101,11 +94,10 @@
       "label": "Estrofa 3",
       "lines": [
         "bondadoso nos da su amor.",
-        "Grande eres tú, y digno de",
-        "gloria;",
+        "Grande eres tú, y digno de gloria;",
         "te exaltaré, mi Dios y mi Rey."
       ],
-      "text": "bondadoso nos da su amor.\nGrande eres tú, y digno de\ngloria;\nte exaltaré, mi Dios y mi Rey.",
+      "text": "bondadoso nos da su amor.\nGrande eres tú, y digno de gloria;\nte exaltaré, mi Dios y mi Rey.",
       "rawTimestamp": "01:19:00",
       "startMs": 79000,
       "endMs": 91000,
@@ -116,11 +108,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Grande eres tú, te alabaré con todo",
-        "mi ser;",
+        "Grande eres tú, te alabaré con todo mi ser;",
         "grande eres tú, grande eres tú."
       ],
-      "text": "Grande eres tú, te alabaré con todo\nmi ser;\ngrande eres tú, grande eres tú.",
+      "text": "Grande eres tú, te alabaré con todo mi ser;\ngrande eres tú, grande eres tú.",
       "rawTimestamp": "01:31:00",
       "startMs": 91000,
       "endMs": 118465,

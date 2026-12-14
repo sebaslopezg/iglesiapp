@@ -35,10 +35,9 @@
       "label": "Estrofa 1",
       "lines": [
         "Yo quiero trabajar por el Señor,",
-        "creyendo en su Palabra y en su",
-        "amor;"
+        "creyendo en su Palabra y en su amor;"
       ],
-      "text": "Yo quiero trabajar por el Señor,\ncreyendo en su Palabra y en su\namor;",
+      "text": "Yo quiero trabajar por el Señor,\ncreyendo en su Palabra y en su amor;",
       "rawTimestamp": "00:09:00",
       "startMs": 9000,
       "endMs": 20000,
@@ -116,10 +115,9 @@
       "label": "Estrofa 3",
       "lines": [
         "Yo quiero ser obrero de valor,",
-        "confiando en el poder del",
-        "Salvador."
+        "confiando en el poder del Salvador."
       ],
-      "text": "Yo quiero ser obrero de valor,\nconfiando en el poder del\nSalvador.",
+      "text": "Yo quiero ser obrero de valor,\nconfiando en el poder del Salvador.",
       "rawTimestamp": "01:36:00",
       "startMs": 96000,
       "endMs": 108000,

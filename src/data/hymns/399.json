@@ -113,10 +113,9 @@
       "label": "Estrofa 6",
       "lines": [
         "Debes tener seguridad",
-        "de que tu ancla en la",
-        "Roca esté."
+        "de que tu ancla en la Roca esté."
       ],
-      "text": "Debes tener seguridad\nde que tu ancla en la\nRoca esté.",
+      "text": "Debes tener seguridad\nde que tu ancla en la Roca esté.",
       "rawTimestamp": "01:44:00",
       "startMs": 104000,
       "endMs": 117000,

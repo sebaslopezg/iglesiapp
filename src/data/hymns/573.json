@@ -50,12 +50,12 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Te envío a ti, a un mundo desolado",
+        "Te envío a ti, aun mundo desolado",
         "que olvidó el precio de la cruz;",
         "ve a decirles cuánto Dios los ama,",
         "que por salvarlos a su Hijo dio."
       ],
-      "text": "Te envío a ti, a un mundo desolado\nque olvidó el precio de la cruz;\nve a decirles cuánto Dios los ama,\nque por salvarlos a su Hijo dio.",
+      "text": "Te envío a ti, aun mundo desolado\nque olvidó el precio de la cruz;\nve a decirles cuánto Dios los ama,\nque por salvarlos a su Hijo dio.",
       "rawTimestamp": "00:40:00",
       "startMs": 40000,
       "endMs": 69000,
@@ -84,10 +84,9 @@
       "lines": [
         "Te envío a ti, aunque el sendero pase",
         "por valles negros de tribulación.",
-        "Se acerca el día en que podré",
-        "decirte:"
+        "Se acerca el día en que podré decirte:"
       ],
-      "text": "Te envío a ti, aunque el sendero pase\npor valles negros de tribulación.\nSe acerca el día en que podré\ndecirte:",
+      "text": "Te envío a ti, aunque el sendero pase\npor valles negros de tribulación.\nSe acerca el día en que podré decirte:",
       "rawTimestamp": "01:39:00",
       "startMs": 99000,
       "endMs": 120000,

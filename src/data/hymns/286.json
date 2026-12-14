@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Hay una fuente sin igual,",
-        "la sangre de Emanuel,",
-        "en donde lava cada cual",
-        "las manchas que hay en él,"
+        "Hay una fuente sin igual, la sangre de Emanuel,",
+        "en donde lava cada cual las manchas que hay en él,"
       ],
-      "text": "Hay una fuente sin igual,\nla sangre de Emanuel,\nen donde lava cada cual\nlas manchas que hay en él,",
+      "text": "Hay una fuente sin igual, la sangre de Emanuel,\nen donde lava cada cual las manchas que hay en él,",
       "rawTimestamp": "00:08:00",
       "startMs": 8000,
       "endMs": 30000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "las manchas que hay en él,",
-        "las manchas que hay en él;",
-        "en donde lava cada cual",
-        "las manchas que hay en él."
+        "las manchas que hay en él, las manchas que hay en él;",
+        "en donde lava cada cual las manchas que hay en él."
       ],
-      "text": "las manchas que hay en él,\nlas manchas que hay en él;\nen donde lava cada cual\nlas manchas que hay en él.",
+      "text": "las manchas que hay en él, las manchas que hay en él;\nen donde lava cada cual las manchas que hay en él.",
       "rawTimestamp": "00:30:00",
       "startMs": 30000,
       "endMs": 51000,
@@ -66,12 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "El malhechor se convirtió",
-        "muriendo en una cruz,",
-        "al ver la sangre que vertió",
-        "sin culpa el buen Jesús,"
+        "El malhechor se convirtió muriendo en una cruz,",
+        "al ver la sangre que vertió sin culpa el buen Jesús,."
       ],
-      "text": "El malhechor se convirtió\nmuriendo en una cruz,\nal ver la sangre que vertió\nsin culpa el buen Jesús,",
+      "text": "El malhechor se convirtió muriendo en una cruz,\nal ver la sangre que vertió sin culpa el buen Jesús,.",
       "rawTimestamp": "00:51:00",
       "startMs": 51000,
       "endMs": 79000,
@@ -82,12 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "sin culpa el buen Jesús,",
-        "sin culpa el buen Jesús;",
-        "al ver la sangre que vertió",
-        "sin culpa el buen Jesús."
+        "sin culpa el buen Jesús, sin culpa el buen Jesús;",
+        "al ver la sangre que vertió sin culpa el buen Jesús."
       ],
-      "text": "sin culpa el buen Jesús,\nsin culpa el buen Jesús;\nal ver la sangre que vertió\nsin culpa el buen Jesús.",
+      "text": "sin culpa el buen Jesús, sin culpa el buen Jesús;\nal ver la sangre que vertió sin culpa el buen Jesús.",
       "rawTimestamp": "01:19:00",
       "startMs": 79000,
       "endMs": 95000,
@@ -98,12 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Y yo también, cuan malo soy,",
-        "lavarme allí podré;",
-        "y en tanto que en el mundo",
-        "estoy"
+        "Y yo también, cuan malo soy, lavarme allí podré;",
+        "y en tanto que en el mundo estoy"
       ],
-      "text": "Y yo también, cuan malo soy,\nlavarme allí podré;\ny en tanto que en el mundo\nestoy",
+      "text": "Y yo también, cuan malo soy, lavarme allí podré;\ny en tanto que en el mundo estoy",
       "rawTimestamp": "01:35:00",
       "startMs": 95000,
       "endMs": 112000,
@@ -115,10 +105,9 @@
       "label": "Estrofa 3",
       "lines": [
         "su gloria cantaré,",
-        "su gloria cantaré,",
-        "su gloria cantaré;"
+        "su gloria cantaré, su gloria cantaré;"
       ],
-      "text": "su gloria cantaré,\nsu gloria cantaré,\nsu gloria cantaré;",
+      "text": "su gloria cantaré,\nsu gloria cantaré, su gloria cantaré;",
       "rawTimestamp": "01:52:00",
       "startMs": 112000,
       "endMs": 127000,
@@ -129,11 +118,9 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "y en tanto que en el mundo",
-        "estoy",
-        "su gloria cantaré."
+        "y en tanto que en el mundo estoy su gloria cantaré."
       ],
-      "text": "y en tanto que en el mundo\nestoy\nsu gloria cantaré.",
+      "text": "y en tanto que en el mundo estoy su gloria cantaré.",
       "rawTimestamp": "02:07:00",
       "startMs": 127000,
       "endMs": 138000,
@@ -144,12 +131,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Y cuando del sepulcro ya",
-        "resucitado esté,",
-        "canción más noble y dulce allá",
-        "en gloria entonaré,"
+        "Y cuando del sepulcro ya resucitado esté,",
+        "canción más noble y dulce allá en gloria entonaré,"
       ],
-      "text": "Y cuando del sepulcro ya\nresucitado esté,\ncanción más noble y dulce allá\nen gloria entonaré,",
+      "text": "Y cuando del sepulcro ya resucitado esté,\ncanción más noble y dulce allá en gloria entonaré,",
       "rawTimestamp": "02:18:00",
       "startMs": 138000,
       "endMs": 160000,
@@ -160,13 +145,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "en gloria entonaré,",
-        "en gloria entonaré;",
-        "canción más noble y dulce",
-        "allá",
-        "en gloria entonaré."
+        "en gloria entonaré, en gloria entonaré;",
+        "canción más noble y dulce allá en gloria entonaré."
       ],
-      "text": "en gloria entonaré,\nen gloria entonaré;\ncanción más noble y dulce\nallá\nen gloria entonaré.",
+      "text": "en gloria entonaré, en gloria entonaré;\ncanción más noble y dulce allá en gloria entonaré.",
       "rawTimestamp": "02:40:00",
       "startMs": 160000,
       "endMs": 187324,

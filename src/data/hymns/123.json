@@ -34,14 +34,13 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "iCuánto Jesús te ama a ti!",
-        "iCuánto me ama él a mí!",
+        "¡Cuánto Jesús te ama a ti!",
+        "¡Cuánto me ama él a mí!",
         "Su vida dio, no podía dar más.",
-        "iOh, cuánto te ama!",
-        "iOh, cuánto me ama!",
-        "iCuánto nos ama Jesús!"
+        "¡Oh, cuánto te ama! ¡Oh, cuánto me ama!",
+        "¡Cuánto nos ama Jesús!"
       ],
-      "text": "iCuánto Jesús te ama a ti!\niCuánto me ama él a mí!\nSu vida dio, no podía dar más.\niOh, cuánto te ama!\niOh, cuánto me ama!\niCuánto nos ama Jesús!",
+      "text": "¡Cuánto Jesús te ama a ti!\n¡Cuánto me ama él a mí!\nSu vida dio, no podía dar más.\n¡Oh, cuánto te ama! ¡Oh, cuánto me ama!\n¡Cuánto nos ama Jesús!",
       "rawTimestamp": "00:15:00",
       "startMs": 15000,
       "endMs": 57000,
@@ -55,11 +54,10 @@
         "En el Calvario murió,",
         "su sangre allí derramó,",
         "el buen Jesús, nos compró en la cruz.",
-        "iOh, cuánto te ama!",
-        "iOh, cuánto me ama!",
-        "iCuánto nos ama Jesús!"
+        "¡Oh, cuánto te ama! ¡Oh, cuánto me ama!",
+        "¡Cuánto nos ama Jesús!"
       ],
-      "text": "En el Calvario murió,\nsu sangre allí derramó,\nel buen Jesús, nos compró en la cruz.\niOh, cuánto te ama!\niOh, cuánto me ama!\niCuánto nos ama Jesús!",
+      "text": "En el Calvario murió,\nsu sangre allí derramó,\nel buen Jesús, nos compró en la cruz.\n¡Oh, cuánto te ama! ¡Oh, cuánto me ama!\n¡Cuánto nos ama Jesús!",
       "rawTimestamp": "00:57:00",
       "startMs": 57000,
       "endMs": 104124,

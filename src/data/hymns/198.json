@@ -35,11 +35,11 @@
       "label": "Estrofa 1",
       "lines": [
         "Desciende, Espíritu de amor,",
-        "aloma celestial,",
+        "Paloma celestial,",
         "promesa fiel del Salvador,",
-        "e gracia manantial."
+        "de gracia manantial."
       ],
-      "text": "Desciende, Espíritu de amor,\naloma celestial,\npromesa fiel del Salvador,\ne gracia manantial.",
+      "text": "Desciende, Espíritu de amor,\nPaloma celestial,\npromesa fiel del Salvador,\nde gracia manantial.",
       "rawTimestamp": "00:14:00",
       "startMs": 14000,
       "endMs": 43000,
@@ -67,11 +67,11 @@
       "label": "Estrofa 3",
       "lines": [
         "Consuela nuestro corazón",
-        "phabita siempre en él;",
+        "y habita siempre en él;",
         "concédele el precioso don",
-        "e serte siempre fiel."
+        "de serte siempre fiel."
       ],
-      "text": "Consuela nuestro corazón\nphabita siempre en él;\nconcédele el precioso don\ne serte siempre fiel.",
+      "text": "Consuela nuestro corazón\ny habita siempre en él;\nconcédele el precioso don\nde serte siempre fiel.",
       "rawTimestamp": "01:12:00",
       "startMs": 72000,
       "endMs": 100000,
@@ -84,10 +84,10 @@
       "lines": [
         "A nuestro Padre, celestial;",
         "al Hijo, autor del bien,",
-        "al Santo Espíritu eternal,",
-        "sea la gloria. Amén"
+        "y al Santo Espíritu eternal,",
+        "sea la gloria. Amén."
       ],
-      "text": "A nuestro Padre, celestial;\nal Hijo, autor del bien,\nal Santo Espíritu eternal,\nsea la gloria. Amén",
+      "text": "A nuestro Padre, celestial;\nal Hijo, autor del bien,\ny al Santo Espíritu eternal,\nsea la gloria. Amén.",
       "rawTimestamp": "01:40:00",
       "startMs": 100000,
       "endMs": 135418,

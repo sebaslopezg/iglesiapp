@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Los tesoros del mundo",
-        "no deseo juntar.",
-        "Quiero entrar en tu aprisco,",
-        "en tu célico hogar."
+        "Los tesoros del mundo no deseo juntar.",
+        "Quiero entrar en tu aprisco, en tu célico hogar."
       ],
-      "text": "Los tesoros del mundo\nno deseo juntar.\nQuiero entrar en tu aprisco,\nen tu célico hogar.",
+      "text": "Los tesoros del mundo no deseo juntar.\nQuiero entrar en tu aprisco, en tu célico hogar.",
       "rawTimestamp": "00:06:00",
       "startMs": 6000,
       "endMs": 21000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "En el libro del reino",
-        "que en los cielos está,",
-        "dime, Cristo benigno,",
-        "¿se halla mi nombre allá?"
+        "En el libro del reino que en los cielos está,",
+        "dime, Cristo benigno, ¿se halla mi nombre allá?"
       ],
-      "text": "En el libro del reino\nque en los cielos está,\ndime, Cristo benigno,\n¿se halla mi nombre allá?",
+      "text": "En el libro del reino que en los cielos está,\ndime, Cristo benigno, ¿se halla mi nombre allá?",
       "rawTimestamp": "00:21:00",
       "startMs": 21000,
       "endMs": 36000,
@@ -82,12 +78,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Mis pecados son muchos",
-        "cual la arena del mar;",
-        "mas, Jesús, en tu sangre,",
-        "me los puedes lavar."
+        "Mis pecados son muchos cual la arena del mar;",
+        "mas, Jesús, en tu sangre, me los puedes lavar."
       ],
-      "text": "Mis pecados son muchos\ncual la arena del mar;\nmas, Jesús, en tu sangre,\nme los puedes lavar.",
+      "text": "Mis pecados son muchos cual la arena del mar;\nmas, Jesús, en tu sangre, me los puedes lavar.",
       "rawTimestamp": "00:52:00",
       "startMs": 52000,
       "endMs": 66000,
@@ -98,12 +92,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "He aquí tus promesas,",
-        "las que escritas están:",
-        "\"Aunque rojos cual grana",
-        "como nieve serán\"."
+        "He aquí tus promesas, las que escritas están:",
+        "“Aunque rojos cual grana como nieve serán”."
       ],
-      "text": "He aquí tus promesas,\nlas que escritas están:\n\"Aunque rojos cual grana\ncomo nieve serán\".",
+      "text": "He aquí tus promesas, las que escritas están:\n“Aunque rojos cual grana como nieve serán”.",
       "rawTimestamp": "01:06:00",
       "startMs": 66000,
       "endMs": 81000,
@@ -130,12 +122,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "En la bella ciudad",
-        "con sus mansiones de luz,",
-        "do los santificados",
-        "andarán con Jesús,"
+        "En la bella ciudad con sus mansiones de luz,",
+        "do los santificados andarán con Jesús,"
       ],
-      "text": "En la bella ciudad\ncon sus mansiones de luz,\ndo los santificados\nandarán con Jesús,",
+      "text": "En la bella ciudad con sus mansiones de luz,\ndo los santificados andarán con Jesús,",
       "rawTimestamp": "01:37:00",
       "startMs": 97000,
       "endMs": 111000,
@@ -146,12 +136,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "donde el mal no entra nunca,",
-        "donde el bien reinará,",
-        "dime, Cristo benigno,",
-        "¿se halla mi nombre allá?"
+        "donde el mal no entra nunca, donde el bien reinará,",
+        "dime, Cristo benigno, ¿se halla mi nombre allá?"
       ],
-      "text": "donde el mal no entra nunca,\ndonde el bien reinará,\ndime, Cristo benigno,\n¿se halla mi nombre allá?",
+      "text": "donde el mal no entra nunca, donde el bien reinará,\ndime, Cristo benigno, ¿se halla mi nombre allá?",
       "rawTimestamp": "01:51:00",
       "startMs": 111000,
       "endMs": 126000,

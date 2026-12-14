@@ -50,10 +50,9 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Sí, de luz y vida;",
-        "son sostén y guía."
+        "Sí, de luz y vida; son sostén y guía."
       ],
-      "text": "Sí, de luz y vida;\nson sostén y guía.",
+      "text": "Sí, de luz y vida; son sostén y guía.",
       "rawTimestamp": "00:41:00",
       "startMs": 41000,
       "endMs": 51000,
@@ -64,12 +63,12 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iQué bellas son! iQué bellas son!",
+        "¡Qué bellas son! ¡Qué bellas son!",
         "Bellas palabras de vida.",
-        "iQué bellas son! iQué bellas son!",
+        "¡Qué bellas son! ¡Qué bellas son!",
         "Bellas palabras de vida."
       ],
-      "text": "iQué bellas son! iQué bellas son!\nBellas palabras de vida.\niQué bellas son! iQué bellas son!\nBellas palabras de vida.",
+      "text": "¡Qué bellas son! ¡Qué bellas son!\nBellas palabras de vida.\n¡Qué bellas son! ¡Qué bellas son!\nBellas palabras de vida.",
       "rawTimestamp": "00:51:00",
       "startMs": 51000,
       "endMs": 70000,
@@ -96,10 +95,9 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Bondadoso te salva,",
-        "y al cielo te llama."
+        "Bondadoso te salva, y al cielo te llama."
       ],
-      "text": "Bondadoso te salva,\ny al cielo te llama.",
+      "text": "Bondadoso te salva, y al cielo te llama.",
       "rawTimestamp": "01:30:00",
       "startMs": 90000,
       "endMs": 100000,
@@ -110,12 +108,12 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iQué bellas son! iQué bellas son!",
+        "¡Qué bellas son! ¡Qué bellas son!",
         "Bellas palabras de vida.",
-        "iQué bellas son! iQué bellas son!",
+        "¡Qué bellas son! ¡Qué bellas son!",
         "Bellas palabras de vida."
       ],
-      "text": "iQué bellas son! iQué bellas son!\nBellas palabras de vida.\niQué bellas son! iQué bellas son!\nBellas palabras de vida.",
+      "text": "¡Qué bellas son! ¡Qué bellas son!\nBellas palabras de vida.\n¡Qué bellas son! ¡Qué bellas son!\nBellas palabras de vida.",
       "rawTimestamp": "01:40:00",
       "startMs": 100000,
       "endMs": 119000,
@@ -142,10 +140,9 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "Sí, de luz y vida;",
-        "son sostén y guía."
+        "Sí, de luz y vida; son sostén y guía."
       ],
-      "text": "Sí, de luz y vida;\nson sostén y guía.",
+      "text": "Sí, de luz y vida; son sostén y guía.",
       "rawTimestamp": "02:20:00",
       "startMs": 140000,
       "endMs": 150000,
@@ -156,12 +153,12 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iQué bellas son! iQué bellas son!",
+        "¡Qué bellas son! ¡Qué bellas son!",
         "Bellas palabras de vida.",
-        "iQué bellas son! iQué bellas son!",
+        "¡Qué bellas son! ¡Qué bellas son!",
         "Bellas palabras de vida."
       ],
-      "text": "iQué bellas son! iQué bellas son!\nBellas palabras de vida.\niQué bellas son! iQué bellas son!\nBellas palabras de vida.",
+      "text": "¡Qué bellas son! ¡Qué bellas son!\nBellas palabras de vida.\n¡Qué bellas son! ¡Qué bellas son!\nBellas palabras de vida.",
       "rawTimestamp": "02:30:00",
       "startMs": 150000,
       "endMs": 174890,

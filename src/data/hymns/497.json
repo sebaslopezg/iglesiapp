@@ -65,12 +65,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Manos ocupadas",
-        "en la causa del amor.",
-        "Manos consagradas",
-        "al servicio del Señor."
+        "Manos ocupadas en la causa del amor.",
+        "Manos consagradas al servicio del Señor."
       ],
-      "text": "Manos ocupadas\nen la causa del amor.\nManos consagradas\nal servicio del Señor.",
+      "text": "Manos ocupadas en la causa del amor.\nManos consagradas al servicio del Señor.",
       "rawTimestamp": "00:50:00",
       "startMs": 50000,
       "endMs": 64000,
@@ -81,12 +79,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Manos preocupadas",
-        "por asirse de Jesús.",
-        "Manos que no temen",
-        "el encuentro con la luz."
+        "Manos preocupadas por asirse de Jesús.",
+        "Manos que no temen el encuentro con la luz."
       ],
-      "text": "Manos preocupadas\npor asirse de Jesús.\nManos que no temen\nel encuentro con la luz.",
+      "text": "Manos preocupadas por asirse de Jesús.\nManos que no temen el encuentro con la luz.",
       "rawTimestamp": "01:04:00",
       "startMs": 64000,
       "endMs": 80000,
@@ -115,9 +111,9 @@
       "lines": [
         "Tú también puedes andar",
         "de la mano de aquel",
-        "que porti su vida dio."
+        "que por ti su vida dio."
       ],
-      "text": "Tú también puedes andar\nde la mano de aquel\nque porti su vida dio.",
+      "text": "Tú también puedes andar\nde la mano de aquel\nque por ti su vida dio.",
       "rawTimestamp": "01:36:00",
       "startMs": 96000,
       "endMs": 109000,
@@ -128,12 +124,10 @@
       "kind": "stanza",
       "label": "Estrofa 7",
       "lines": [
-        "Manos ocupadas",
-        "en la causa del amor.",
-        "Manos consagradas",
-        "al servicio del Señor."
+        "Manos ocupadas en la causa del amor.",
+        "Manos consagradas al servicio del Señor."
       ],
-      "text": "Manos ocupadas\nen la causa del amor.\nManos consagradas\nal servicio del Señor.",
+      "text": "Manos ocupadas en la causa del amor.\nManos consagradas al servicio del Señor.",
       "rawTimestamp": "01:49:00",
       "startMs": 109000,
       "endMs": 124000,
@@ -144,12 +138,10 @@
       "kind": "stanza",
       "label": "Estrofa 8",
       "lines": [
-        "Manos preocupadas",
-        "por asirse de Jesús.",
-        "Manos que no temen",
-        "el encuentro con la luz."
+        "Manos preocupadas por asirse de Jesús.",
+        "Manos que no temen el encuentro con la luz."
       ],
-      "text": "Manos preocupadas\npor asirse de Jesús.\nManos que no temen\nel encuentro con la luz.",
+      "text": "Manos preocupadas por asirse de Jesús.\nManos que no temen el encuentro con la luz.",
       "rawTimestamp": "02:04:00",
       "startMs": 124000,
       "endMs": 147774,

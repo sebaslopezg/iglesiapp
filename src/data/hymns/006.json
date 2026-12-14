@@ -34,12 +34,11 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "iHosanna! iHosanna!",
-        "iHosanna!",
+        "¡Hosanna! ¡Hosanna! ¡Hosanna!",
         "En cielo y tierra, es del Señor",
         "la gloria y potestad,"
       ],
-      "text": "iHosanna! iHosanna!\niHosanna!\nEn cielo y tierra, es del Señor\nla gloria y potestad,",
+      "text": "¡Hosanna! ¡Hosanna! ¡Hosanna!\nEn cielo y tierra, es del Señor\nla gloria y potestad,",
       "rawTimestamp": "00:06:00",
       "startMs": 6000,
       "endMs": 24000,
@@ -68,10 +67,10 @@
       "lines": [
         "a él rindamos todo honor",
         "ahora y siempre, amén.",
-        "iA Dios rindamos todo honor,",
+        "¡A Dios rindamos todo honor,",
         "todo honor, todo honor!"
       ],
-      "text": "a él rindamos todo honor\nahora y siempre, amén.\niA Dios rindamos todo honor,\ntodo honor, todo honor!",
+      "text": "a él rindamos todo honor\nahora y siempre, amén.\n¡A Dios rindamos todo honor,\ntodo honor, todo honor!",
       "rawTimestamp": "00:41:00",
       "startMs": 41000,
       "endMs": 58000,
@@ -82,10 +81,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "iA Dios rindamos todo honor,",
+        "¡A Dios rindamos todo honor,",
         "ahora y siempre! Amén."
       ],
-      "text": "iA Dios rindamos todo honor,\nahora y siempre! Amén.",
+      "text": "¡A Dios rindamos todo honor,\nahora y siempre! Amén.",
       "rawTimestamp": "00:58:00",
       "startMs": 58000,
       "endMs": 73848,

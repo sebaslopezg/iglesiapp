@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Preste oídos el humano",
-        "a la voz del Salvador,",
-        "regocíjese el que siente",
-        "el pecado abrumador."
+        "Preste oídos el humano a la voz del Salvador,",
+        "regocíjese el que siente el pecado abrumador."
       ],
-      "text": "Preste oídos el humano\na la voz del Salvador,\nregocíjese el que siente\nel pecado abrumador.",
+      "text": "Preste oídos el humano a la voz del Salvador,\nregocíjese el que siente el pecado abrumador.",
       "rawTimestamp": "00:10:00",
       "startMs": 10000,
       "endMs": 32000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Ya resuena el evangelio",
-        "de la tierra en la ancha faz",
-        "y de gracia ofrece al hombre",
-        "el perdón, consuelo y paz."
+        "Ya resuena el evangelio de la tierra en la ancha faz",
+        "y de gracia ofrece al hombre el perdón, consuelo y paz."
       ],
-      "text": "Ya resuena el evangelio\nde la tierra en la ancha faz\ny de gracia ofrece al hombre\nel perdón, consuelo y paz.",
+      "text": "Ya resuena el evangelio de la tierra en la ancha faz\ny de gracia ofrece al hombre el perdón, consuelo y paz.",
       "rawTimestamp": "00:32:00",
       "startMs": 32000,
       "endMs": 55000,
@@ -66,11 +62,9 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Vengan cuantos se",
-        "acongojan",
-        "por lograr con qué vivir,"
+        "Vengan cuantos se acongojan por lograr con qué vivir,"
       ],
-      "text": "Vengan cuantos se\nacongojan\npor lograr con qué vivir,",
+      "text": "Vengan cuantos se acongojan por lograr con qué vivir,",
       "rawTimestamp": "00:55:00",
       "startMs": 55000,
       "endMs": 66000,
@@ -81,11 +75,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "y en su afán tan solo rinden",
-        "servidumbre hasta morir.",
+        "y en su afán tan solo rinden servidumbre hasta morir.",
         "Hay vestido más precioso,"
       ],
-      "text": "y en su afán tan solo rinden\nservidumbre hasta morir.\nHay vestido más precioso,",
+      "text": "y en su afán tan solo rinden servidumbre hasta morir.\nHay vestido más precioso,",
       "rawTimestamp": "01:06:00",
       "startMs": 66000,
       "endMs": 83000,
@@ -97,10 +90,9 @@
       "label": "Estrofa 3",
       "lines": [
         "blanco, puro y eternal;",
-        "es Jesús quien da a las almas",
-        "ese manto celestial."
+        "es Jesús quien da a las almas ese manto celestial."
       ],
-      "text": "blanco, puro y eternal;\nes Jesús quien da a las almas\nese manto celestial.",
+      "text": "blanco, puro y eternal;\nes Jesús quien da a las almas ese manto celestial.",
       "rawTimestamp": "01:23:00",
       "startMs": 83000,
       "endMs": 100000,
@@ -111,12 +103,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Vengan todos los que sufran,",
-        "los que sientan hambre y sed,",
-        "los que débiles se",
-        "encuentren,"
+        "Vengan todos los que sufran, los que sientan hambre y sed,",
+        "los que débiles se encuentren,"
       ],
-      "text": "Vengan todos los que sufran,\nlos que sientan hambre y sed,\nlos que débiles se\nencuentren,",
+      "text": "Vengan todos los que sufran, los que sientan hambre y sed,\nlos que débiles se encuentren,",
       "rawTimestamp": "01:40:00",
       "startMs": 100000,
       "endMs": 116000,
@@ -128,10 +118,9 @@
       "label": "Estrofa 4",
       "lines": [
         "de este mundo a la merced.",
-        "En Jesús hay pronto auxilio,",
-        "hay hartura y bienestar;"
+        "En Jesús hay pronto auxilio, hay hartura y bienestar;"
       ],
-      "text": "de este mundo a la merced.\nEn Jesús hay pronto auxilio,\nhay hartura y bienestar;",
+      "text": "de este mundo a la merced.\nEn Jesús hay pronto auxilio, hay hartura y bienestar;",
       "rawTimestamp": "01:56:00",
       "startMs": 116000,
       "endMs": 132000,
@@ -142,10 +131,9 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "hay salud y fortaleza",
-        "cual ninguno puede dar-"
+        "hay salud y fortaleza cual ninguno puede dar."
       ],
-      "text": "hay salud y fortaleza\ncual ninguno puede dar-",
+      "text": "hay salud y fortaleza cual ninguno puede dar.",
       "rawTimestamp": "02:12:00",
       "startMs": 132000,
       "endMs": 143000,
@@ -156,13 +144,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "¿Por qué en rumbo siempre",
-        "incierto",
-        "vuestra vida recorréis?",
-        "A Jesús venid, mortales,",
-        "que muy cerca le tenéis."
+        "¿Por qué en rumbo siempre incierto vuestra vida recorréis?",
+        "A Jesús venid, mortales, que muy cerca le tenéis."
       ],
-      "text": "¿Por qué en rumbo siempre\nincierto\nvuestra vida recorréis?\nA Jesús venid, mortales,\nque muy cerca le tenéis.",
+      "text": "¿Por qué en rumbo siempre incierto vuestra vida recorréis?\nA Jesús venid, mortales, que muy cerca le tenéis.",
       "rawTimestamp": "02:23:00",
       "startMs": 143000,
       "endMs": 166000,
@@ -173,12 +158,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "Él es vida en cielo y tierra,",
-        "y la riqueza de su amor",
-        "os mejora la presente",
-        "y os reserva otra mejor."
+        "Él es vida en cielo y tierra, y la riqueza de su amor",
+        "os mejora la presente y os reserva otra mejor."
       ],
-      "text": "Él es vida en cielo y tierra,\ny la riqueza de su amor\nos mejora la presente\ny os reserva otra mejor.",
+      "text": "Él es vida en cielo y tierra, y la riqueza de su amor\nos mejora la presente y os reserva otra mejor.",
       "rawTimestamp": "02:46:00",
       "startMs": 166000,
       "endMs": 195970,

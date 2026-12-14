@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "¿Cómo podré estar triste,",
-        "cómo entre sombras ir,",
-        "cómo sentirme solo",
-        "y en el dolor vivir?"
+        "¿Cómo podré estar triste, cómo entre sombras ir,",
+        "cómo sentirme solo y en el dolor vivir?"
       ],
-      "text": "¿Cómo podré estar triste,\ncómo entre sombras ir,\ncómo sentirme solo\ny en el dolor vivir?",
+      "text": "¿Cómo podré estar triste, cómo entre sombras ir,\ncómo sentirme solo y en el dolor vivir?",
       "rawTimestamp": "00:16:00",
       "startMs": 16000,
       "endMs": 37000,
@@ -50,11 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Si Cristo es mi consuelo,",
-        "mi amigo siempre fiel;",
+        "Si Cristo es mi consuelo, mi amigo siempre fiel;",
         "si aun las aves tienen"
       ],
-      "text": "Si Cristo es mi consuelo,\nmi amigo siempre fiel;\nsi aun las aves tienen",
+      "text": "Si Cristo es mi consuelo, mi amigo siempre fiel;\nsi aun las aves tienen",
       "rawTimestamp": "00:37:00",
       "startMs": 37000,
       "endMs": 53000,
@@ -66,10 +63,9 @@
       "label": "Estrofa 2",
       "lines": [
         "seguro asilo en él.",
-        "Si aun las aves tienen",
-        "seguro asilo en él."
+        "Si aun las aves tienen seguro asilo en él."
       ],
-      "text": "seguro asilo en él.\nSi aun las aves tienen\nseguro asilo en él.",
+      "text": "seguro asilo en él.\nSi aun las aves tienen seguro asilo en él.",
       "rawTimestamp": "00:53:00",
       "startMs": 53000,
       "endMs": 70000,
@@ -80,12 +76,12 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "feliz cantando, alegre,",
+        "¡Feliz cantando, alegre,",
         "yo vivo siempre aquí.",
         "Si él cuida de las aves,",
         "cuidará también de mí!"
       ],
-      "text": "feliz cantando, alegre,\nyo vivo siempre aquí.\nSi él cuida de las aves,\ncuidará también de mí!",
+      "text": "¡Feliz cantando, alegre,\nyo vivo siempre aquí.\nSi él cuida de las aves,\ncuidará también de mí!",
       "rawTimestamp": "01:10:00",
       "startMs": 70000,
       "endMs": 90000,
@@ -96,12 +92,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "\"Nunca te desalientes\",",
-        "oigo al Señor decir;",
-        "y en su Palabra fiado",
-        "hago al dolor huir."
+        "“Nunca te desalientes”, oigo al Señor decir;",
+        "y en su Palabra fiado hago al dolor huir."
       ],
-      "text": "\"Nunca te desalientes\",\noigo al Señor decir;\ny en su Palabra fiado\nhago al dolor huir.",
+      "text": "“Nunca te desalientes”, oigo al Señor decir;\ny en su Palabra fiado hago al dolor huir.",
       "rawTimestamp": "01:30:00",
       "startMs": 90000,
       "endMs": 111000,
@@ -112,11 +106,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "A Cristo paso a paso",
-        "yo sigo sin cesar;",
+        "A Cristo paso a paso yo sigo sin cesar;",
         "y todas sus bondades"
       ],
-      "text": "A Cristo paso a paso\nyo sigo sin cesar;\ny todas sus bondades",
+      "text": "A Cristo paso a paso yo sigo sin cesar;\ny todas sus bondades",
       "rawTimestamp": "01:51:00",
       "startMs": 111000,
       "endMs": 128000,
@@ -128,10 +121,9 @@
       "label": "Estrofa 5",
       "lines": [
         "me da sin limitar.",
-        "Y todas sus bondades",
-        "me da sin limitar."
+        "Y todas sus bondades me da sin limitar."
       ],
-      "text": "me da sin limitar.\nY todas sus bondades\nme da sin limitar.",
+      "text": "me da sin limitar.\nY todas sus bondades me da sin limitar.",
       "rawTimestamp": "02:08:00",
       "startMs": 128000,
       "endMs": 145000,
@@ -142,12 +134,12 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "feliz cantando, alegre,",
+        "¡Feliz cantando, alegre,",
         "yo vivo siempre aquí.",
         "Si él cuida de las aves,",
         "cuidará también de mí!"
       ],
-      "text": "feliz cantando, alegre,\nyo vivo siempre aquí.\nSi él cuida de las aves,\ncuidará también de mí!",
+      "text": "¡Feliz cantando, alegre,\nyo vivo siempre aquí.\nSi él cuida de las aves,\ncuidará también de mí!",
       "rawTimestamp": "02:25:00",
       "startMs": 145000,
       "endMs": 165000,
@@ -158,12 +150,10 @@
       "kind": "stanza",
       "label": "Estrofa 7",
       "lines": [
-        "Siempre que soy tentado",
-        "o que en la sombra estoy,",
-        "más cerca de él camino,",
-        "y protegido voy."
+        "Siempre que soy tentado o que en la sombra estoy,",
+        "más cerca de él camino, y protegido voy."
       ],
-      "text": "Siempre que soy tentado\no que en la sombra estoy,\nmás cerca de él camino,\ny protegido voy.",
+      "text": "Siempre que soy tentado o que en la sombra estoy,\nmás cerca de él camino, y protegido voy.",
       "rawTimestamp": "02:45:00",
       "startMs": 165000,
       "endMs": 187000,
@@ -174,11 +164,10 @@
       "kind": "stanza",
       "label": "Estrofa 8",
       "lines": [
-        "Si en mí la fe desmaya,",
-        "y caigo en la ansiedad,",
-        "iTan solo él me levanta,"
+        "Si en mí la fe desmaya, y caigo en la ansiedad,",
+        "¡Tan solo él me levanta,"
       ],
-      "text": "Si en mí la fe desmaya,\ny caigo en la ansiedad,\niTan solo él me levanta,",
+      "text": "Si en mí la fe desmaya, y caigo en la ansiedad,\n¡Tan solo él me levanta,",
       "rawTimestamp": "03:07:00",
       "startMs": 187000,
       "endMs": 203000,
@@ -190,10 +179,9 @@
       "label": "Estrofa 8",
       "lines": [
         "me da seguridad!",
-        "iTan solo él me levanta,",
-        "me da seguridad!"
+        "¡Tan solo él me levanta, me da seguridad!"
       ],
-      "text": "me da seguridad!\niTan solo él me levanta,\nme da seguridad!",
+      "text": "me da seguridad!\n¡Tan solo él me levanta, me da seguridad!",
       "rawTimestamp": "03:23:00",
       "startMs": 203000,
       "endMs": 220000,
@@ -204,12 +192,12 @@
       "kind": "stanza",
       "label": "Estrofa 9",
       "lines": [
-        "feliz cantando, alegre,",
+        "¡Feliz cantando, alegre,",
         "yo vivo siempre aquí.",
         "Si él cuida de las aves,",
         "cuidará también de mí!"
       ],
-      "text": "feliz cantando, alegre,\nyo vivo siempre aquí.\nSi él cuida de las aves,\ncuidará también de mí!",
+      "text": "¡Feliz cantando, alegre,\nyo vivo siempre aquí.\nSi él cuida de las aves,\ncuidará también de mí!",
       "rawTimestamp": "03:40:00",
       "startMs": 220000,
       "endMs": 248764,

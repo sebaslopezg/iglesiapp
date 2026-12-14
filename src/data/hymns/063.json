@@ -64,12 +64,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Su carro de fuego en las nubes",
-        "mirad,",
-        "refulgen sus huellas en la",
-        "tempestad."
+        "Su carro de fuego en las nubes mirad,",
+        "refulgen sus huellas en la tempestad."
       ],
-      "text": "Su carro de fuego en las nubes\nmirad,\nrefulgen sus huellas en la\ntempestad.",
+      "text": "Su carro de fuego en las nubes mirad,\nrefulgen sus huellas en la tempestad.",
       "rawTimestamp": "00:49:00",
       "startMs": 49000,
       "endMs": 65000,
@@ -80,11 +78,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Tu inmensa bondad, ¿quién",
-        "puede contar?",
+        "Tu inmensa bondad, ¿quién puede contar?",
         "El cielo azul la muestra sin par."
       ],
-      "text": "Tu inmensa bondad, ¿quién\npuede contar?\nEl cielo azul la muestra sin par.",
+      "text": "Tu inmensa bondad, ¿quién puede contar?\nEl cielo azul la muestra sin par.",
       "rawTimestamp": "01:05:00",
       "startMs": 65000,
       "endMs": 80000,
@@ -95,12 +92,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "En valles y en montes alumbra",
-        "tu luz,",
-        "y con gran dulzura me cuidas,",
-        "Jesús."
+        "En valles y en montes alumbra tu luz,",
+        "y con gran dulzura me cuidas, Jesús."
       ],
-      "text": "En valles y en montes alumbra\ntu luz,\ny con gran dulzura me cuidas,\nJesús.",
+      "text": "En valles y en montes alumbra tu luz,\ny con gran dulzura me cuidas, Jesús.",
       "rawTimestamp": "01:20:00",
       "startMs": 80000,
       "endMs": 95000,
@@ -111,12 +106,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "Muy frágiles son los hombres",
-        "aquí,",
-        "mas portu bondad confiamos",
-        "en ti."
+        "Muy frágiles son los hombres aquí,",
+        "mas por tu bondad confiamos en ti."
       ],
-      "text": "Muy frágiles son los hombres\naquí,\nmas portu bondad confiamos\nen ti.",
+      "text": "Muy frágiles son los hombres aquí,\nmas por tu bondad confiamos en ti.",
       "rawTimestamp": "01:35:00",
       "startMs": 95000,
       "endMs": 111000,
@@ -127,12 +120,10 @@
       "kind": "stanza",
       "label": "Estrofa 7",
       "lines": [
-        "Tu misericordia aceptamos,",
-        "Señor,",
-        "Creador nuestro, Amigo fiel y",
-        "Redentor."
+        "Tu misericordia aceptamos, Señor,",
+        "Creador nuestro, Amigo fiel y Redentor."
       ],
-      "text": "Tu misericordia aceptamos,\nSeñor,\nCreador nuestro, Amigo fiel y\nRedentor.",
+      "text": "Tu misericordia aceptamos, Señor,\nCreador nuestro, Amigo fiel y Redentor.",
       "rawTimestamp": "01:51:00",
       "startMs": 111000,
       "endMs": 133381,

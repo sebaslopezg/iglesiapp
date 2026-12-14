@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Un hombre llegose de noche a",
-        "Jesús,",
-        "buscando la senda de vida",
-        "y luz;"
+        "Un hombre llegose de noche a Jesús,",
+        "buscando la senda de vida y luz;"
       ],
-      "text": "Un hombre llegose de noche a\nJesús,\nbuscando la senda de vida\ny luz;",
+      "text": "Un hombre llegose de noche a Jesús,\nbuscando la senda de vida y luz;",
       "rawTimestamp": "00:21:00",
       "startMs": 21000,
       "endMs": 33000,
@@ -50,11 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "mas Cristo le dijo: \"Si a Dios",
-        "quieres ver,",
-        "tendrás que renacer\"."
+        "mas Cristo le dijo: “Si a Dios quieres ver,",
+        "tendrás que renacer”."
       ],
-      "text": "mas Cristo le dijo: \"Si a Dios\nquieres ver,\ntendrás que renacer\".",
+      "text": "mas Cristo le dijo: “Si a Dios quieres ver,\ntendrás que renacer”.",
       "rawTimestamp": "00:33:00",
       "startMs": 33000,
       "endMs": 44000,
@@ -65,12 +62,12 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "\"Tendrás que renacer,",
+        "“Tendrás que renacer,",
         "tendrás que renacer;",
         "de cierto, de cierto te digo a ti:",
-        "Tendrás que renacer\"."
+        "Tendrás que renacer”."
       ],
-      "text": "\"Tendrás que renacer,\ntendrás que renacer;\nde cierto, de cierto te digo a ti:\nTendrás que renacer\".",
+      "text": "“Tendrás que renacer,\ntendrás que renacer;\nde cierto, de cierto te digo a ti:\nTendrás que renacer”.",
       "rawTimestamp": "00:44:00",
       "startMs": 44000,
       "endMs": 68000,
@@ -81,12 +78,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Y tú, si en el cielo quisieres",
-        "entrar",
-        "y con los benditos allí",
-        "descansar;"
+        "Y tú, si en el cielo quisieres entrar",
+        "y con los benditos allí descansar;"
       ],
-      "text": "Y tú, si en el cielo quisieres\nentrar\ny con los benditos allí\ndescansar;",
+      "text": "Y tú, si en el cielo quisieres entrar\ny con los benditos allí descansar;",
       "rawTimestamp": "01:08:00",
       "startMs": 68000,
       "endMs": 80000,
@@ -111,12 +106,12 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "\"Tendrás que renacer,",
+        "“Tendrás que renacer,",
         "tendrás que renacer;",
         "de cierto, de cierto te digo a ti:",
-        "Tendrás que renacer\"."
+        "Tendrás que renacer”."
       ],
-      "text": "\"Tendrás que renacer,\ntendrás que renacer;\nde cierto, de cierto te digo a ti:\nTendrás que renacer\".",
+      "text": "“Tendrás que renacer,\ntendrás que renacer;\nde cierto, de cierto te digo a ti:\nTendrás que renacer”.",
       "rawTimestamp": "01:31:00",
       "startMs": 91000,
       "endMs": 115000,
@@ -128,10 +123,9 @@
       "label": "Estrofa 3",
       "lines": [
         "Amigo, no debes jamás desechar",
-        "palabras que Cristo dignose",
-        "hablar;"
+        "palabras que Cristo dignose hablar;"
       ],
-      "text": "Amigo, no debes jamás desechar\npalabras que Cristo dignose\nhablar;",
+      "text": "Amigo, no debes jamás desechar\npalabras que Cristo dignose hablar;",
       "rawTimestamp": "01:55:00",
       "startMs": 115000,
       "endMs": 127000,
@@ -142,11 +136,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "si tú no deseas el cielo",
-        "perder,",
+        "si tú no deseas el cielo perder,",
         "tendrás que renacer."
       ],
-      "text": "si tú no deseas el cielo\nperder,\ntendrás que renacer.",
+      "text": "si tú no deseas el cielo perder,\ntendrás que renacer.",
       "rawTimestamp": "02:07:00",
       "startMs": 127000,
       "endMs": 138000,
@@ -157,12 +150,12 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "\"Tendrás que renacer,",
+        "“Tendrás que renacer,",
         "tendrás que renacer;",
         "de cierto, de cierto te digo a ti:",
-        "Tendrás que renacer\"."
+        "Tendrás que renacer”."
       ],
-      "text": "\"Tendrás que renacer,\ntendrás que renacer;\nde cierto, de cierto te digo a ti:\nTendrás que renacer\".",
+      "text": "“Tendrás que renacer,\ntendrás que renacer;\nde cierto, de cierto te digo a ti:\nTendrás que renacer”.",
       "rawTimestamp": "02:18:00",
       "startMs": 138000,
       "endMs": 162000,
@@ -174,10 +167,9 @@
       "label": "Estrofa 4",
       "lines": [
         "Hay quienes Jesús ha de resucitar,",
-        "los cuales querrás aquel día",
-        "encontrar;"
+        "los cuales querrás aquel día encontrar;"
       ],
-      "text": "Hay quienes Jesús ha de resucitar,\nlos cuales querrás aquel día\nencontrar;",
+      "text": "Hay quienes Jesús ha de resucitar,\nlos cuales querrás aquel día encontrar;",
       "rawTimestamp": "02:42:00",
       "startMs": 162000,
       "endMs": 174000,
@@ -188,11 +180,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "pues este mensaje hoy",
-        "debes creer:",
+        "pues este mensaje hoy debes creer:",
         "Tendrás que renacer."
       ],
-      "text": "pues este mensaje hoy\ndebes creer:\nTendrás que renacer.",
+      "text": "pues este mensaje hoy debes creer:\nTendrás que renacer.",
       "rawTimestamp": "02:54:00",
       "startMs": 174000,
       "endMs": 184000,
@@ -203,12 +194,12 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "\"Tendrás que renacer,",
+        "“Tendrás que renacer,",
         "tendrás que renacer;",
         "de cierto, de cierto te digo a ti:",
-        "Tendrás que renacer\"."
+        "Tendrás que renacer”."
       ],
-      "text": "\"Tendrás que renacer,\ntendrás que renacer;\nde cierto, de cierto te digo a ti:\nTendrás que renacer\".",
+      "text": "“Tendrás que renacer,\ntendrás que renacer;\nde cierto, de cierto te digo a ti:\nTendrás que renacer”.",
       "rawTimestamp": "03:04:00",
       "startMs": 184000,
       "endMs": 217992,

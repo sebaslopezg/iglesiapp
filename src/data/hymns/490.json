@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Mejor que los sacrificios es",
-        "obedecer;",
-        "la Ley guardar y atender a Dios,",
-        "que ofrendar."
+        "Mejor que los sacrificios es obedecer;",
+        "la Ley guardar y atender a Dios, que ofrendar."
       ],
-      "text": "Mejor que los sacrificios es\nobedecer;\nla Ley guardar y atender a Dios,\nque ofrendar.",
+      "text": "Mejor que los sacrificios es obedecer;\nla Ley guardar y atender a Dios, que ofrendar.",
       "rawTimestamp": "00:15:00",
       "startMs": 15000,
       "endMs": 32000,
@@ -52,10 +50,9 @@
       "lines": [
         "Vuelve al Señor; será bondadoso.",
         "Camina en sus Mandamientos.",
-        "Mejor que los sacrificios es",
-        "obedecer;"
+        "Mejor que los sacrificios es obedecer;"
       ],
-      "text": "Vuelve al Señor; será bondadoso.\nCamina en sus Mandamientos.\nMejor que los sacrificios es\nobedecer;",
+      "text": "Vuelve al Señor; será bondadoso.\nCamina en sus Mandamientos.\nMejor que los sacrificios es obedecer;",
       "rawTimestamp": "00:32:00",
       "startMs": 32000,
       "endMs": 58000,
@@ -66,10 +63,9 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "la Ley guardar y atender a Dios,",
-        "que ofrendar."
+        "la Ley guardar y atender a Dios, que ofrendar."
       ],
-      "text": "la Ley guardar y atender a Dios,\nque ofrendar.",
+      "text": "la Ley guardar y atender a Dios, que ofrendar.",
       "rawTimestamp": "00:58:00",
       "startMs": 58000,
       "endMs": 68000,
@@ -80,12 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "¿Dirás que Cristo te dispensó; que",
-        "ya pagó?",
-        "Recuerda sus Mandamientos, pues",
-        "él lo ordenó."
+        "¿Dirás que Cristo te dispensó; que ya pagó?",
+        "Recuerda sus Mandamientos, pues él lo ordenó."
       ],
-      "text": "¿Dirás que Cristo te dispensó; que\nya pagó?\nRecuerda sus Mandamientos, pues\nél lo ordenó.",
+      "text": "¿Dirás que Cristo te dispensó; que ya pagó?\nRecuerda sus Mandamientos, pues él lo ordenó.",
       "rawTimestamp": "01:08:00",
       "startMs": 68000,
       "endMs": 85000,
@@ -98,10 +92,9 @@
       "lines": [
         "Vuelve al Señor; será bondadoso.",
         "Camina en sus Mandamientos.",
-        "Mejor que los sacrificios es",
-        "obedecer;"
+        "Mejor que los sacrificios es obedecer;"
       ],
-      "text": "Vuelve al Señor; será bondadoso.\nCamina en sus Mandamientos.\nMejor que los sacrificios es\nobedecer;",
+      "text": "Vuelve al Señor; será bondadoso.\nCamina en sus Mandamientos.\nMejor que los sacrificios es obedecer;",
       "rawTimestamp": "01:25:00",
       "startMs": 85000,
       "endMs": 111000,
@@ -112,10 +105,9 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "la Ley guardar y atender a Dios,",
-        "que ofrendar."
+        "la Ley guardar y atender a Dios, que ofrendar."
       ],
-      "text": "la Ley guardar y atender a Dios,\nque ofrendar.",
+      "text": "la Ley guardar y atender a Dios, que ofrendar.",
       "rawTimestamp": "01:51:00",
       "startMs": 111000,
       "endMs": 121000,
@@ -127,10 +119,9 @@
       "label": "Estrofa 5",
       "lines": [
         "Los hacedores de la Palabra vivirán.",
-        "Es bueno oír y creer a Dios, y",
-        "obedecer."
+        "Es bueno oír y creer a Dios, y obedecer."
       ],
-      "text": "Los hacedores de la Palabra vivirán.\nEs bueno oír y creer a Dios, y\nobedecer.",
+      "text": "Los hacedores de la Palabra vivirán.\nEs bueno oír y creer a Dios, y obedecer.",
       "rawTimestamp": "02:01:00",
       "startMs": 121000,
       "endMs": 138000,
@@ -143,10 +134,9 @@
       "lines": [
         "Vuelve al Señor; será bondadoso.",
         "Camina en sus Mandamientos.",
-        "Mejor que los sacrificios es",
-        "obedecer;"
+        "Mejor que los sacrificios es obedecer;"
       ],
-      "text": "Vuelve al Señor; será bondadoso.\nCamina en sus Mandamientos.\nMejor que los sacrificios es\nobedecer;",
+      "text": "Vuelve al Señor; será bondadoso.\nCamina en sus Mandamientos.\nMejor que los sacrificios es obedecer;",
       "rawTimestamp": "02:18:00",
       "startMs": 138000,
       "endMs": 164000,
@@ -157,10 +147,9 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "la Ley guardar y atender a Dios,",
-        "que ofrendar."
+        "la Ley guardar y atender a Dios, que ofrendar."
       ],
-      "text": "la Ley guardar y atender a Dios,\nque ofrendar.",
+      "text": "la Ley guardar y atender a Dios, que ofrendar.",
       "rawTimestamp": "02:44:00",
       "startMs": 164000,
       "endMs": 181368,

@@ -34,10 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "iOh, Dios, que oyes cada oración,",
+        "¡Oh, Dios, que oyes cada oración,",
         "escucha nuestra humilde petición!"
       ],
-      "text": "iOh, Dios, que oyes cada oración,\nescucha nuestra humilde petición!",
+      "text": "¡Oh, Dios, que oyes cada oración,\nescucha nuestra humilde petición!",
       "rawTimestamp": "00:15:00",
       "startMs": 15000,
       "endMs": 38000,

@@ -36,10 +36,9 @@
       "lines": [
         "Alabemos al Señor;",
         "demos gloria al Señor.",
-        "Aleluya, amén,",
-        "aleluya, amén."
+        "Aleluya, amén, aleluya, amén."
       ],
-      "text": "Alabemos al Señor;\ndemos gloria al Señor.\nAleluya, amén,\naleluya, amén.",
+      "text": "Alabemos al Señor;\ndemos gloria al Señor.\nAleluya, amén, aleluya, amén.",
       "rawTimestamp": "00:09:00",
       "startMs": 9000,
       "endMs": 31000,

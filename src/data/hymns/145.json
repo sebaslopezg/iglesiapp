@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Con acentos de alegría",
-        "hoy loamos al Señor,",
-        "que en este grato día",
-        "nos constriñe con su amor."
+        "Con acentos de alegría hoy loamos al Señor,",
+        "que en este grato día nos constriñe con su amor."
       ],
-      "text": "Con acentos de alegría\nhoy loamos al Señor,\nque en este grato día\nnos constriñe con su amor.",
+      "text": "Con acentos de alegría hoy loamos al Señor,\nque en este grato día nos constriñe con su amor.",
       "rawTimestamp": "00:09:00",
       "startMs": 9000,
       "endMs": 29000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Adoremos al que quiso",
-        "congregarnos otra vez",
-        "como miembros de su iglesia,",
-        "todos de una misma fe."
+        "Adoremos al que quiso congregarnos otra vez",
+        "como miembros de su iglesia, todos de una misma fe."
       ],
-      "text": "Adoremos al que quiso\ncongregarnos otra vez\ncomo miembros de su iglesia,\ntodos de una misma fe.",
+      "text": "Adoremos al que quiso congregarnos otra vez\ncomo miembros de su iglesia, todos de una misma fe.",
       "rawTimestamp": "00:29:00",
       "startMs": 29000,
       "endMs": 48000,
@@ -82,12 +78,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Gloria a nuestro Rey amante",
-        "que nos da su santa paz,",
-        "que en su gracia desbordante,",
-        "para todos da solaz."
+        "Gloria a nuestro Rey amante que nos da su santa paz,",
+        "que en su gracia desbordante, para todos da solaz."
       ],
-      "text": "Gloria a nuestro Rey amante\nque nos da su santa paz,\nque en su gracia desbordante,\npara todos da solaz.",
+      "text": "Gloria a nuestro Rey amante que nos da su santa paz,\nque en su gracia desbordante, para todos da solaz.",
       "rawTimestamp": "01:09:00",
       "startMs": 69000,
       "endMs": 88000,
@@ -98,12 +92,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Levantemos nuestras voces",
-        "y digamos con fervor:",
-        "iGloria al Hijo bondadoso!",
-        "iGloria a nuestro Redentor!"
+        "Levantemos nuestras voces y digamos con fervor:",
+        "¡Gloria al Hijo bondadoso! ¡Gloria a nuestro Redentor!"
       ],
-      "text": "Levantemos nuestras voces\ny digamos con fervor:\niGloria al Hijo bondadoso!\niGloria a nuestro Redentor!",
+      "text": "Levantemos nuestras voces y digamos con fervor:\n¡Gloria al Hijo bondadoso! ¡Gloria a nuestro Redentor!",
       "rawTimestamp": "01:28:00",
       "startMs": 88000,
       "endMs": 107000,
@@ -130,12 +122,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "iOh, Señor!, hoy te adoramos",
-        "con fervor y gratitud,",
-        "y anhelosos te pedimos",
-        "que nos brindes tu salud."
+        "¡Oh, Señor!, hoy te adoramos con fervor y gratitud,",
+        "y anhelosos te pedimos que nos brindes tu salud."
       ],
-      "text": "iOh, Señor!, hoy te adoramos\ncon fervor y gratitud,\ny anhelosos te pedimos\nque nos brindes tu salud.",
+      "text": "¡Oh, Señor!, hoy te adoramos con fervor y gratitud,\ny anhelosos te pedimos que nos brindes tu salud.",
       "rawTimestamp": "02:07:00",
       "startMs": 127000,
       "endMs": 147000,
@@ -146,12 +136,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Que unidos como hermanos",
-        "te adoremos sin cesar,",
-        "y en tu gracia bienhechora",
-        "procuremos siempre estar."
+        "Que unidos como hermanos te adoremos sin cesar,",
+        "y en tu gracia bienhechora procuremos siempre estar."
       ],
-      "text": "Que unidos como hermanos\nte adoremos sin cesar,\ny en tu gracia bienhechora\nprocuremos siempre estar.",
+      "text": "Que unidos como hermanos te adoremos sin cesar,\ny en tu gracia bienhechora procuremos siempre estar.",
       "rawTimestamp": "02:27:00",
       "startMs": 147000,
       "endMs": 165000,

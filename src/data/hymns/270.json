@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Meditar en Jesús ha de ser",
-        "mi afán:",
+        "Meditar en Jesús ha de ser mi afán:",
         "me amó siendo yo un pecador;"
       ],
-      "text": "Meditar en Jesús ha de ser\nmi afán:\nme amó siendo yo un pecador;",
+      "text": "Meditar en Jesús ha de ser mi afán:\nme amó siendo yo un pecador;",
       "rawTimestamp": "00:12:00",
       "startMs": 12000,
       "endMs": 25000,
@@ -49,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "él ganó para mí la diadema",
-        "celestial,",
-        "en la cruz, do mostrome",
-        "su amor."
+        "él ganó para mí la diadema celestial,",
+        "en la cruz, do mostrome su amor."
       ],
-      "text": "él ganó para mí la diadema\ncelestial,\nen la cruz, do mostrome\nsu amor.",
+      "text": "él ganó para mí la diadema celestial,\nen la cruz, do mostrome su amor.",
       "rawTimestamp": "00:25:00",
       "startMs": 25000,
       "endMs": 38000,
@@ -81,11 +78,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Consultar a Jesús ha de ser",
-        "mi afán,",
-        "y Jesús me dará su clara luz,"
+        "Consultar a Jesús ha de ser mi afán,",
+        "y Jesús me dará su clara luz."
       ],
-      "text": "Consultar a Jesús ha de ser\nmi afán,\ny Jesús me dará su clara luz,",
+      "text": "Consultar a Jesús ha de ser mi afán,\ny Jesús me dará su clara luz.",
       "rawTimestamp": "01:00:00",
       "startMs": 60000,
       "endMs": 74000,
@@ -96,12 +92,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Sin Jesús, y por mí, nada quiero",
-        "practicar;",
-        "mis acciones inspire",
-        "Jesús."
+        "Sin Jesús, y por mí, nada quiero practicar;",
+        "mis acciones inspire Jesús."
       ],
-      "text": "Sin Jesús, y por mí, nada quiero\npracticar;\nmis acciones inspire\nJesús.",
+      "text": "Sin Jesús, y por mí, nada quiero practicar;\nmis acciones inspire Jesús.",
       "rawTimestamp": "01:14:00",
       "startMs": 74000,
       "endMs": 87000,
@@ -128,11 +122,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Predicar a Jesús ha de ser mi",
-        "afán,",
+        "Predicar a Jesús ha de ser mi afán,",
         "y Jesús me dará fuerza y poder."
       ],
-      "text": "Predicar a Jesús ha de ser mi\nafán,\ny Jesús me dará fuerza y poder.",
+      "text": "Predicar a Jesús ha de ser mi afán,\ny Jesús me dará fuerza y poder.",
       "rawTimestamp": "01:49:00",
       "startMs": 109000,
       "endMs": 122000,
@@ -143,11 +136,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "Sin Jesús y su amor, vano fuera",
-        "trabajar;",
+        "Sin Jesús y su amor, vano fuera trabajar;",
         "de Jesús en la cruz, hablaré."
       ],
-      "text": "Sin Jesús y su amor, vano fuera\ntrabajar;\nde Jesús en la cruz, hablaré.",
+      "text": "Sin Jesús y su amor, vano fuera trabajar;\nde Jesús en la cruz, hablaré.",
       "rawTimestamp": "02:02:00",
       "startMs": 122000,
       "endMs": 135000,
@@ -188,12 +180,10 @@
       "kind": "stanza",
       "label": "Estrofa 7",
       "lines": [
-        "Sin mirar a Jesús, nada bueno",
-        "puedo hacer;",
-        "mas fijándome en él,",
-        "todo es bien."
+        "Sin mirar a Jesús, nada bueno puedo hacer;",
+        "mas fijándome en él, todo es bien."
       ],
-      "text": "Sin mirar a Jesús, nada bueno\npuedo hacer;\nmas fijándome en él,\ntodo es bien.",
+      "text": "Sin mirar a Jesús, nada bueno puedo hacer;\nmas fijándome en él, todo es bien.",
       "rawTimestamp": "02:51:00",
       "startMs": 171000,
       "endMs": 185000,

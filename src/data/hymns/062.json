@@ -34,12 +34,12 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Santo, santo, santo,",
-        "santo es el Señor.",
-        "Santo, santo, santo,",
-        "santo es nuestro Dios."
+        "Santo, Santo, Santo,",
+        "Santo es el Señor.",
+        "Santo, Santo, Santo,",
+        "Santo es nuestro Dios."
       ],
-      "text": "Santo, santo, santo,\nsanto es el Señor.\nSanto, santo, santo,\nsanto es nuestro Dios.",
+      "text": "Santo, Santo, Santo,\nSanto es el Señor.\nSanto, Santo, Santo,\nSanto es nuestro Dios.",
       "rawTimestamp": "00:13:00",
       "startMs": 13000,
       "endMs": 42000,
@@ -66,12 +66,12 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Santo, santo, santo,",
-        "santo es el Señor.",
-        "Santo, santo, santo,",
-        "santo es nuestro Dios."
+        "Santo, Santo, Santo,",
+        "Santo es el Señor.",
+        "Santo, Santo, Santo,",
+        "Santo es nuestro Dios."
       ],
-      "text": "Santo, santo, santo,\nsanto es el Señor.\nSanto, santo, santo,\nsanto es nuestro Dios.",
+      "text": "Santo, Santo, Santo,\nSanto es el Señor.\nSanto, Santo, Santo,\nSanto es nuestro Dios.",
       "rawTimestamp": "01:10:00",
       "startMs": 70000,
       "endMs": 99000,

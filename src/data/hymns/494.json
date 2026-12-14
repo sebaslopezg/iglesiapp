@@ -51,9 +51,9 @@
       "label": "Coro",
       "lines": [
         "Ve y ayúdala hoy.",
-        "No tardes, mas di: \"Ya voy\"."
+        "No tardes, mas di: “Ya voy”."
       ],
-      "text": "Ve y ayúdala hoy.\nNo tardes, mas di: \"Ya voy\".",
+      "text": "Ve y ayúdala hoy.\nNo tardes, mas di: “Ya voy”.",
       "rawTimestamp": "00:33:00",
       "startMs": 33000,
       "endMs": 41000,
@@ -64,11 +64,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Al débil sé escudo y viste al",
-        "desnudo.",
-        "iOh, ve y ayúdala hoy!"
+        "Al débil sé escudo y viste al desnudo.",
+        "¡Oh, ve y ayúdala hoy!"
       ],
-      "text": "Al débil sé escudo y viste al\ndesnudo.\niOh, ve y ayúdala hoy!",
+      "text": "Al débil sé escudo y viste al desnudo.\n¡Oh, ve y ayúdala hoy!",
       "rawTimestamp": "00:41:00",
       "startMs": 41000,
       "endMs": 52000,
@@ -96,9 +95,9 @@
       "label": "Coro",
       "lines": [
         "Ve y ayúdale hoy.",
-        "No tardes, mas di: \"Ya voy\"."
+        "No tardes, mas di: “Ya voy”."
       ],
-      "text": "Ve y ayúdale hoy.\nNo tardes, mas di: \"Ya voy\".",
+      "text": "Ve y ayúdale hoy.\nNo tardes, mas di: “Ya voy”.",
       "rawTimestamp": "01:10:00",
       "startMs": 70000,
       "endMs": 79000,
@@ -109,11 +108,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Al débil sé escudo y viste al",
-        "desnudo.",
-        "iOh, ve y ayúdale hoy!"
+        "Al débil sé escudo y viste al desnudo.",
+        "¡Oh, ve y ayúdale hoy!"
       ],
-      "text": "Al débil sé escudo y viste al\ndesnudo.\niOh, ve y ayúdale hoy!",
+      "text": "Al débil sé escudo y viste al desnudo.\n¡Oh, ve y ayúdale hoy!",
       "rawTimestamp": "01:19:00",
       "startMs": 79000,
       "endMs": 89000,
@@ -124,11 +122,10 @@
       "kind": "stanza",
       "label": "Estrofa 13",
       "lines": [
-        "¿Otro confronta una cruel",
-        "tentación?",
+        "¿Otro confronta una cruel tentación?",
         "Ve y ayúdale hoy;"
       ],
-      "text": "¿Otro confronta una cruel\ntentación?\nVe y ayúdale hoy;",
+      "text": "¿Otro confronta una cruel tentación?\nVe y ayúdale hoy;",
       "rawTimestamp": "01:29:00",
       "startMs": 89000,
       "endMs": 98000,
@@ -139,11 +136,10 @@
       "kind": "stanza",
       "label": "Estrofa 13",
       "lines": [
-        "clama al Señor en ferviente",
-        "oración,",
+        "clama al Señor en ferviente oración,",
         "ve y ayúdale hoy."
       ],
-      "text": "clama al Señor en ferviente\noración,\nve y ayúdale hoy.",
+      "text": "clama al Señor en ferviente oración,\nve y ayúdale hoy.",
       "rawTimestamp": "01:38:00",
       "startMs": 98000,
       "endMs": 107000,
@@ -155,9 +151,9 @@
       "label": "Coro",
       "lines": [
         "Ve y ayúdale hoy.",
-        "No tardes, mas di: \"Ya voy\"."
+        "No tardes, mas di: “Ya voy”."
       ],
-      "text": "Ve y ayúdale hoy.\nNo tardes, mas di: \"Ya voy\".",
+      "text": "Ve y ayúdale hoy.\nNo tardes, mas di: “Ya voy”.",
       "rawTimestamp": "01:47:00",
       "startMs": 107000,
       "endMs": 116000,
@@ -168,11 +164,10 @@
       "kind": "stanza",
       "label": "Estrofa 14",
       "lines": [
-        "Al débil sé escudo y viste al",
-        "desnudo.",
-        "iOh, ve y ayúdale hoy!"
+        "Al débil sé escudo y viste al desnudo.",
+        "¡Oh, ve y ayúdale hoy!"
       ],
-      "text": "Al débil sé escudo y viste al\ndesnudo.\niOh, ve y ayúdale hoy!",
+      "text": "Al débil sé escudo y viste al desnudo.\n¡Oh, ve y ayúdale hoy!",
       "rawTimestamp": "01:56:00",
       "startMs": 116000,
       "endMs": 126000,
@@ -213,9 +208,9 @@
       "label": "Coro",
       "lines": [
         "Ve y ayúdale hoy.",
-        "No tardes, mas di: \"Ya voy\"."
+        "No tardes, mas di: “Ya voy”."
       ],
-      "text": "Ve y ayúdale hoy.\nNo tardes, mas di: \"Ya voy\".",
+      "text": "Ve y ayúdale hoy.\nNo tardes, mas di: “Ya voy”.",
       "rawTimestamp": "02:24:00",
       "startMs": 144000,
       "endMs": 153000,
@@ -226,11 +221,10 @@
       "kind": "stanza",
       "label": "Estrofa 16",
       "lines": [
-        "Al débil sé escudo y viste al",
-        "desnudo.",
-        "iOh, ve y ayúdale hoy!"
+        "Al débil sé escudo y viste al desnudo.",
+        "¡Oh, ve y ayúdale hoy!"
       ],
-      "text": "Al débil sé escudo y viste al\ndesnudo.\niOh, ve y ayúdale hoy!",
+      "text": "Al débil sé escudo y viste al desnudo.\n¡Oh, ve y ayúdale hoy!",
       "rawTimestamp": "02:33:00",
       "startMs": 153000,
       "endMs": 170893,

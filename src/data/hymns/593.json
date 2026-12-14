@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Hogar de mis recuerdos,",
-        "a ti volver anhelo;",
-        "no hay sitio bajo el cielo",
-        "más dulce que el hogar."
+        "Hogar de mis recuerdos, a ti volver anhelo;",
+        "no hay sitio bajo el cielo más dulce que el hogar."
       ],
-      "text": "Hogar de mis recuerdos,\na ti volver anhelo;\nno hay sitio bajo el cielo\nmás dulce que el hogar.",
+      "text": "Hogar de mis recuerdos, a ti volver anhelo;\nno hay sitio bajo el cielo más dulce que el hogar.",
       "rawTimestamp": "00:25:00",
       "startMs": 25000,
       "endMs": 46000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Posara yo en palacios,",
-        "corriendo el mundo entero,",
-        "a todos yo prefiero",
-        "mi hogar, mi dulce hogar."
+        "Posara yo en palacios, corriendo el mundo entero,",
+        "a todos yo prefiero mi hogar, mi dulce hogar."
       ],
-      "text": "Posara yo en palacios,\ncorriendo el mundo entero,\na todos yo prefiero\nmi hogar, mi dulce hogar.",
+      "text": "Posara yo en palacios, corriendo el mundo entero,\na todos yo prefiero mi hogar, mi dulce hogar.",
       "rawTimestamp": "00:46:00",
       "startMs": 46000,
       "endMs": 67000,
@@ -66,11 +62,11 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iMi hogar, mi hogar!",
+        "¡Mi hogar, mi hogar!",
         "No hay sitio bajo el cielo",
         "más dulce que mi hogar."
       ],
-      "text": "iMi hogar, mi hogar!\nNo hay sitio bajo el cielo\nmás dulce que mi hogar.",
+      "text": "¡Mi hogar, mi hogar!\nNo hay sitio bajo el cielo\nmás dulce que mi hogar.",
       "rawTimestamp": "01:07:00",
       "startMs": 67000,
       "endMs": 87000,
@@ -81,12 +77,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Allí la luz del cielo",
-        "desciende más serena;",
-        "de mil delicias llena",
-        "la dicha del hogar."
+        "Allí la luz del cielo desciende más serena;",
+        "de mil delicias llena la dicha del hogar."
       ],
-      "text": "Allí la luz del cielo\ndesciende más serena;\nde mil delicias llena\nla dicha del hogar.",
+      "text": "Allí la luz del cielo desciende más serena;\nde mil delicias llena la dicha del hogar.",
       "rawTimestamp": "01:27:00",
       "startMs": 87000,
       "endMs": 109000,
@@ -97,12 +91,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Allí las horas corren",
-        "más breves y gozosas;",
-        "memorias muy dichosas",
-        "nos hablan sin cesar."
+        "Allí las horas corren más breves y gozosas;",
+        "memorias muy dichosas nos hablan sin cesar."
       ],
-      "text": "Allí las horas corren\nmás breves y gozosas;\nmemorias muy dichosas\nnos hablan sin cesar.",
+      "text": "Allí las horas corren más breves y gozosas;\nmemorias muy dichosas nos hablan sin cesar.",
       "rawTimestamp": "01:49:00",
       "startMs": 109000,
       "endMs": 129000,
@@ -113,11 +105,11 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iMi hogar, mi hogar!",
+        "¡Mi hogar, mi hogar!",
         "No hay sitio bajo el cielo",
         "más dulce que mi hogar."
       ],
-      "text": "iMi hogar, mi hogar!\nNo hay sitio bajo el cielo\nmás dulce que mi hogar.",
+      "text": "¡Mi hogar, mi hogar!\nNo hay sitio bajo el cielo\nmás dulce que mi hogar.",
       "rawTimestamp": "02:09:00",
       "startMs": 129000,
       "endMs": 153000,
@@ -128,12 +120,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "Más quiero que placeres",
-        "que brinda tierra extraña,",
-        "volver a la cabaña",
-        "de mi tranquilo hogar."
+        "Más quiero que placeres que brinda tierra extraña,",
+        "volver a la cabaña de mi tranquilo hogar."
       ],
-      "text": "Más quiero que placeres\nque brinda tierra extraña,\nvolver a la cabaña\nde mi tranquilo hogar.",
+      "text": "Más quiero que placeres que brinda tierra extraña,\nvolver a la cabaña de mi tranquilo hogar.",
       "rawTimestamp": "02:33:00",
       "startMs": 153000,
       "endMs": 176000,
@@ -144,12 +134,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "Allí mis pajarillos",
-        "me alegran con sus cantos;",
-        "allí con mil encantos",
-        "está la dulce paz."
+        "Allí mis pajarillos me alegran con sus cantos;",
+        "allí con mil encantos está la dulce paz."
       ],
-      "text": "Allí mis pajarillos\nme alegran con sus cantos;\nallí con mil encantos\nestá la dulce paz.",
+      "text": "Allí mis pajarillos me alegran con sus cantos;\nallí con mil encantos está la dulce paz.",
       "rawTimestamp": "02:56:00",
       "startMs": 176000,
       "endMs": 197000,
@@ -160,11 +148,11 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iMi hogar, mi hogar!",
+        "¡Mi hogar, mi hogar!",
         "No hay sitio bajo el cielo",
         "más dulce que mi hogar."
       ],
-      "text": "iMi hogar, mi hogar!\nNo hay sitio bajo el cielo\nmás dulce que mi hogar.",
+      "text": "¡Mi hogar, mi hogar!\nNo hay sitio bajo el cielo\nmás dulce que mi hogar.",
       "rawTimestamp": "03:17:00",
       "startMs": 197000,
       "endMs": 214000,
@@ -175,12 +163,10 @@
       "kind": "stanza",
       "label": "Estrofa 7",
       "lines": [
-        "Un día muy cercano",
-        "iré al hogar celeste,",
-        "de dicha inefable,",
-        "reposo y solaz."
+        "Un día muy cercano iré al hogar celeste,",
+        "de dicha inefable, reposo y solaz."
       ],
-      "text": "Un día muy cercano\niré al hogar celeste,\nde dicha inefable,\nreposo y solaz.",
+      "text": "Un día muy cercano iré al hogar celeste,\nde dicha inefable, reposo y solaz.",
       "rawTimestamp": "03:34:00",
       "startMs": 214000,
       "endMs": 235000,
@@ -191,12 +177,10 @@
       "kind": "stanza",
       "label": "Estrofa 8",
       "lines": [
-        "Allí no habrá más llanto,",
-        "enfermedad, ni muerte;",
-        "rebosará mi mente",
-        "de gozo, amor y paz."
+        "Allí no habrá más llanto, enfermedad, ni muerte;",
+        "rebosará mi mente de gozo, amor y paz."
       ],
-      "text": "Allí no habrá más llanto,\nenfermedad, ni muerte;\nrebosará mi mente\nde gozo, amor y paz.",
+      "text": "Allí no habrá más llanto, enfermedad, ni muerte;\nrebosará mi mente de gozo, amor y paz.",
       "rawTimestamp": "03:55:00",
       "startMs": 235000,
       "endMs": 256000,
@@ -207,11 +191,11 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iMi hogar, mi hogar!",
+        "¡Mi hogar, mi hogar!",
         "Anhelo ir al cielo,",
         "mi eterno y dulce hogar."
       ],
-      "text": "iMi hogar, mi hogar!\nAnhelo ir al cielo,\nmi eterno y dulce hogar.",
+      "text": "¡Mi hogar, mi hogar!\nAnhelo ir al cielo,\nmi eterno y dulce hogar.",
       "rawTimestamp": "04:16:00",
       "startMs": 256000,
       "endMs": 284134,

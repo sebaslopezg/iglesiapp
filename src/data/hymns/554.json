@@ -50,11 +50,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Él cumplirá",
-        "fielmente lo que a",
+        "Él cumplirá fielmente lo que a",
         "su iglesia prometió."
       ],
-      "text": "Él cumplirá\nfielmente lo que a\nsu iglesia prometió.",
+      "text": "Él cumplirá fielmente lo que a\nsu iglesia prometió.",
       "rawTimestamp": "00:40:00",
       "startMs": 40000,
       "endMs": 57000,

@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "En las aguas de la muerte",
-        "sumergido fue Jesús;",
-        "mas su amor no fue apagado",
-        "por las penas de la cruz."
+        "En las aguas de la muerte sumergido fue Jesús;",
+        "mas su amor no fue apagado por las penas de la cruz."
       ],
-      "text": "En las aguas de la muerte\nsumergido fue Jesús;\nmas su amor no fue apagado\npor las penas de la cruz.",
+      "text": "En las aguas de la muerte sumergido fue Jesús;\nmas su amor no fue apagado por las penas de la cruz.",
       "rawTimestamp": "00:10:00",
       "startMs": 10000,
       "endMs": 33000,
@@ -98,12 +96,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Ya que estoy crucificado,",
-        "¿cómo más podré pecar?;",
-        "por su gracia transformado,",
-        "vida nueva he de llevar."
+        "Ya que estoy crucificado, ¿cómo más podré pecar?;",
+        "por su gracia transformado, vida nueva he de llevar."
       ],
-      "text": "Ya que estoy crucificado,\n¿cómo más podré pecar?;\npor su gracia transformado,\nvida nueva he de llevar.",
+      "text": "Ya que estoy crucificado, ¿cómo más podré pecar?;\npor su gracia transformado, vida nueva he de llevar.",
       "rawTimestamp": "01:41:00",
       "startMs": 101000,
       "endMs": 124000,
@@ -116,10 +112,9 @@
       "lines": [
         "A las aguas del bautismo",
         "me llevó la contrición;",
-        "desde ahora me consagro",
-        "al que obró mi redención."
+        "desde ahora me consagro al que obró mi redención."
       ],
-      "text": "A las aguas del bautismo\nme llevó la contrición;\ndesde ahora me consagro\nal que obró mi redención.",
+      "text": "A las aguas del bautismo\nme llevó la contrición;\ndesde ahora me consagro al que obró mi redención.",
       "rawTimestamp": "02:04:00",
       "startMs": 124000,
       "endMs": 153260,

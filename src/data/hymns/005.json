@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "A ti, glorioso Dios,",
-        "cantamos alabanzas;",
-        "rendímoste honor",
-        "por todas tus grandezas."
+        "A ti, glorioso Dios, cantamos alabanzas;",
+        "rendímoste honor por todas tus grandezas."
       ],
-      "text": "A ti, glorioso Dios,\ncantamos alabanzas;\nrendímoste honor\npor todas tus grandezas.",
+      "text": "A ti, glorioso Dios, cantamos alabanzas;\nrendímoste honor por todas tus grandezas.",
       "rawTimestamp": "00:09:00",
       "startMs": 9000,
       "endMs": 33000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Nos das tu bendición",
-        "en nuestra senda aquí;",
-        "nos guiarás, Señor,",
-        "a tu mansión allí."
+        "Nos das tu bendición en nuestra senda aquí;",
+        "nos guiarás, Señor, a tu mansión allí."
       ],
-      "text": "Nos das tu bendición\nen nuestra senda aquí;\nnos guiarás, Señor,\na tu mansión allí.",
+      "text": "Nos das tu bendición en nuestra senda aquí;\nnos guiarás, Señor, a tu mansión allí.",
       "rawTimestamp": "00:33:00",
       "startMs": 33000,
       "endMs": 59000,
@@ -66,12 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Ven siempre, oh gran Dios,",
-        "muy cerca de nosotros;",
-        "con celo y con fervor",
-        "queremos ir a otros."
+        "Ven siempre, oh gran Dios, muy cerca de nosotros;",
+        "con celo y con fervor queremos ir a otros."
       ],
-      "text": "Ven siempre, oh gran Dios,\nmuy cerca de nosotros;\ncon celo y con fervor\nqueremos ir a otros.",
+      "text": "Ven siempre, oh gran Dios, muy cerca de nosotros;\ncon celo y con fervor queremos ir a otros.",
       "rawTimestamp": "00:59:00",
       "startMs": 59000,
       "endMs": 84000,
@@ -82,12 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Tu brazo protector",
-        "del mal nos guardará;",
-        "en lucha y aflicción",
-        "consuelo nos será."
+        "Tu brazo protector del mal nos guardará;",
+        "en lucha y aflicción consuelo nos será."
       ],
-      "text": "Tu brazo protector\ndel mal nos guardará;\nen lucha y aflicción\nconsuelo nos será.",
+      "text": "Tu brazo protector del mal nos guardará;\nen lucha y aflicción consuelo nos será.",
       "rawTimestamp": "01:24:00",
       "startMs": 84000,
       "endMs": 105000,
@@ -98,12 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "Oh Padre, eterno Dios,",
-        "cantámoste loores,",
-        "y al Hijo Redentor,",
-        "Señor de los señores,"
+        "Oh Padre, eterno Dios, cantámoste loores,",
+        "y al Hijo Redentor, Señor de los señores,"
       ],
-      "text": "Oh Padre, eterno Dios,\ncantámoste loores,\ny al Hijo Redentor,\nSeñor de los señores,",
+      "text": "Oh Padre, eterno Dios, cantámoste loores,\ny al Hijo Redentor, Señor de los señores,",
       "rawTimestamp": "01:45:00",
       "startMs": 105000,
       "endMs": 130000,
@@ -114,12 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "y al Santo Espíritu,",
-        "el gran Consolador:",
-        "al grande, trino Dios",
-        "cantamos con fervor."
+        "y al Santo Espíritu, el gran Consolador:",
+        "al grande, trino Dios cantamos con fervor."
       ],
-      "text": "y al Santo Espíritu,\nel gran Consolador:\nal grande, trino Dios\ncantamos con fervor.",
+      "text": "y al Santo Espíritu, el gran Consolador:\nal grande, trino Dios cantamos con fervor.",
       "rawTimestamp": "02:10:00",
       "startMs": 130000,
       "endMs": 158720,

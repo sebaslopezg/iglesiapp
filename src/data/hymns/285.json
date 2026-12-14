@@ -2,7 +2,7 @@
   "schemaVersion": "2.0.0",
   "number": 285,
   "paddedNumber": "285",
-  "title": "Confíuo en Jesucristo",
+  "title": "Confío en Jesucristo",
   "bibleReference": "Romanos 1:17",
   "syncStatus": "ok",
   "audio": {
@@ -21,9 +21,9 @@
       "kind": "cover",
       "label": "Portada",
       "lines": [
-        "Confíuo en Jesucristo"
+        "Confío en Jesucristo"
       ],
-      "text": "Confíuo en Jesucristo",
+      "text": "Confío en Jesucristo",
       "rawTimestamp": "00:00:00",
       "startMs": 0,
       "endMs": 18000,
@@ -53,9 +53,9 @@
         "Con sangre tan preciosa",
         "mis culpas lava él:",
         "la derramó copiosa",
-        "por míya Emanuel."
+        "por mí ya Emanuel."
       ],
-      "text": "Con sangre tan preciosa\nmis culpas lava él:\nla derramó copiosa\npor míya Emanuel.",
+      "text": "Con sangre tan preciosa\nmis culpas lava él:\nla derramó copiosa\npor mí ya Emanuel.",
       "rawTimestamp": "00:39:00",
       "startMs": 39000,
       "endMs": 59000,
@@ -100,10 +100,9 @@
       "lines": [
         "A disfrutar invitas.",
         "Acepto, mi Señor,",
-        "delicias infinitas",
-        "y celestial amor."
+        "delicias infinitas y celestial amor."
       ],
-      "text": "A disfrutar invitas.\nAcepto, mi Señor,\ndelicias infinitas\ny celestial amor.",
+      "text": "A disfrutar invitas.\nAcepto, mi Señor,\ndelicias infinitas y celestial amor.",
       "rawTimestamp": "01:40:00",
       "startMs": 100000,
       "endMs": 121000,
@@ -115,11 +114,11 @@
       "label": "Estrofa 5",
       "lines": [
         "Espero al fin mirarte,",
-        "oírtu dulce voz;",
+        "oír tu dulce voz;",
         "espero yo cantarte,",
         "mi Salvador, mi Dios."
       ],
-      "text": "Espero al fin mirarte,\noírtu dulce voz;\nespero yo cantarte,\nmi Salvador, mi Dios.",
+      "text": "Espero al fin mirarte,\noír tu dulce voz;\nespero yo cantarte,\nmi Salvador, mi Dios.",
       "rawTimestamp": "02:01:00",
       "startMs": 121000,
       "endMs": 148349,

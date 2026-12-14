@@ -36,10 +36,10 @@
       "lines": [
         "Grande es el amor divino,",
         "es más amplio que el mar.",
-        "iQué bondad en su justicia!",
+        "¡Qué bondad en su justicia!",
         "Vino el mundo a libertar."
       ],
-      "text": "Grande es el amor divino,\nes más amplio que el mar.\niQué bondad en su justicia!\nVino el mundo a libertar.",
+      "text": "Grande es el amor divino,\nes más amplio que el mar.\n¡Qué bondad en su justicia!\nVino el mundo a libertar.",
       "rawTimestamp": "00:08:00",
       "startMs": 8000,
       "endMs": 31000,
@@ -51,9 +51,9 @@
       "label": "Coro",
       "lines": [
         "Él nos llama con amor;",
-        "iOh, sigamos al Señor!"
+        "¡oh, sigamos al Señor!"
       ],
-      "text": "Él nos llama con amor;\niOh, sigamos al Señor!",
+      "text": "Él nos llama con amor;\n¡oh, sigamos al Señor!",
       "rawTimestamp": "00:31:00",
       "startMs": 31000,
       "endMs": 43000,
@@ -81,9 +81,9 @@
       "label": "Coro",
       "lines": [
         "Él nos llama con amor;",
-        "iOh, sigamos al Señor!"
+        "¡oh, sigamos al Señor!"
       ],
-      "text": "Él nos llama con amor;\niOh, sigamos al Señor!",
+      "text": "Él nos llama con amor;\n¡oh, sigamos al Señor!",
       "rawTimestamp": "01:07:00",
       "startMs": 67000,
       "endMs": 79000,
@@ -111,9 +111,9 @@
       "label": "Coro",
       "lines": [
         "Él nos llama con amor;",
-        "iOh, sigamos al Señor!"
+        "¡oh, sigamos al Señor!"
       ],
-      "text": "Él nos llama con amor;\niOh, sigamos al Señor!",
+      "text": "Él nos llama con amor;\n¡oh, sigamos al Señor!",
       "rawTimestamp": "01:43:00",
       "startMs": 103000,
       "endMs": 116000,
@@ -141,9 +141,9 @@
       "label": "Coro",
       "lines": [
         "Él nos llama con amor;",
-        "iOh, sigamos al Señor!"
+        "¡oh, sigamos al Señor!"
       ],
-      "text": "Él nos llama con amor;\niOh, sigamos al Señor!",
+      "text": "Él nos llama con amor;\n¡oh, sigamos al Señor!",
       "rawTimestamp": "02:19:00",
       "startMs": 139000,
       "endMs": 158406,

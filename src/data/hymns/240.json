@@ -34,13 +34,12 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Te ruego, oh Dios:",
-        "i Escúchame a mí!,",
-        "jven, gran Libertador!,",
-        "pues agobiado, anhelo ir a ti.",
-        "jven, gran Libertador!"
+        "Te ruego, oh Dios: ¡Escúchame a mí!,",
+        "¡ven, gran Libertador!,",
+        "pues agobiado, anhelo ir a ti,",
+        "¡ven, gran Libertador!"
       ],
-      "text": "Te ruego, oh Dios:\ni Escúchame a mí!,\njven, gran Libertador!,\npues agobiado, anhelo ir a ti.\njven, gran Libertador!",
+      "text": "Te ruego, oh Dios: ¡Escúchame a mí!,\n¡ven, gran Libertador!,\npues agobiado, anhelo ir a ti,\n¡ven, gran Libertador!",
       "rawTimestamp": "00:10:00",
       "startMs": 10000,
       "endMs": 31000,
@@ -53,10 +52,10 @@
       "lines": [
         "Por áridas montañas yo vagué,",
         "muy lejos de mi buen Pastor.",
-        "iOh, sálvame y llévame al redil,",
+        "¡Oh, sálvame y llévame al redil,",
         "ven, gran Libertador!"
       ],
-      "text": "Por áridas montañas yo vagué,\nmuy lejos de mi buen Pastor.\niOh, sálvame y llévame al redil,\nven, gran Libertador!",
+      "text": "Por áridas montañas yo vagué,\nmuy lejos de mi buen Pastor.\n¡Oh, sálvame y llévame al redil,\nven, gran Libertador!",
       "rawTimestamp": "00:31:00",
       "startMs": 31000,
       "endMs": 55000,
@@ -67,13 +66,12 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "No puedo abrigo en noche",
-        "oscura hallar,",
-        "jven, gran Libertador!,",
+        "No puedo abrigo en noche oscura hallar,",
+        "¡ven, gran Libertador!,",
         "mas luz y vida tú me puedes dar,",
-        "jven, gran Libertador!"
+        "¡ven, gran Libertador!"
       ],
-      "text": "No puedo abrigo en noche\noscura hallar,\njven, gran Libertador!,\nmas luz y vida tú me puedes dar,\njven, gran Libertador!",
+      "text": "No puedo abrigo en noche oscura hallar,\n¡ven, gran Libertador!,\nmas luz y vida tú me puedes dar,\n¡ven, gran Libertador!",
       "rawTimestamp": "00:55:00",
       "startMs": 55000,
       "endMs": 77000,
@@ -86,10 +84,10 @@
       "lines": [
         "Por áridas montañas yo vagué,",
         "muy lejos de mi buen Pastor.",
-        "iOh, sálvame y llévame al redil,",
+        "¡Oh, sálvame y llévame al redil,",
         "ven, gran Libertador!"
       ],
-      "text": "Por áridas montañas yo vagué,\nmuy lejos de mi buen Pastor.\niOh, sálvame y llévame al redil,\nven, gran Libertador!",
+      "text": "Por áridas montañas yo vagué,\nmuy lejos de mi buen Pastor.\n¡Oh, sálvame y llévame al redil,\nven, gran Libertador!",
       "rawTimestamp": "01:17:00",
       "startMs": 77000,
       "endMs": 101000,
@@ -101,11 +99,11 @@
       "label": "Estrofa 3",
       "lines": [
         "Atormentado, sin descanso y paz,",
-        "jven, gran Libertador!,",
-        "los ojos alzo atu benigna faz,",
-        "iven, gran Libertador!"
+        "¡ven, gran Libertador!,",
+        "los ojos alzo a tu benigna faz,",
+        "¡ven, gran Libertador!"
       ],
-      "text": "Atormentado, sin descanso y paz,\njven, gran Libertador!,\nlos ojos alzo atu benigna faz,\niven, gran Libertador!",
+      "text": "Atormentado, sin descanso y paz,\n¡ven, gran Libertador!,\nlos ojos alzo a tu benigna faz,\n¡ven, gran Libertador!",
       "rawTimestamp": "01:41:00",
       "startMs": 101000,
       "endMs": 122000,
@@ -118,10 +116,10 @@
       "lines": [
         "Por áridas montañas yo vagué,",
         "muy lejos de mi buen Pastor.",
-        "iOh, sálvame y llévame al redil,",
+        "¡Oh, sálvame y llévame al redil,",
         "ven, gran Libertador!"
       ],
-      "text": "Por áridas montañas yo vagué,\nmuy lejos de mi buen Pastor.\niOh, sálvame y llévame al redil,\nven, gran Libertador!",
+      "text": "Por áridas montañas yo vagué,\nmuy lejos de mi buen Pastor.\n¡Oh, sálvame y llévame al redil,\nven, gran Libertador!",
       "rawTimestamp": "02:02:00",
       "startMs": 122000,
       "endMs": 145000,
@@ -133,12 +131,11 @@
       "label": "Estrofa 4",
       "lines": [
         "Mi voz contrita tú no desoirás,",
-        "jven, gran Libertador!,",
-        "mi humilde ruego pronto",
-        "atenderás,",
-        "jven, gran Libertador!"
+        "¡ven, gran Libertador!,",
+        "mi humilde ruego pronto atenderás,",
+        "¡ven, gran Libertador!"
       ],
-      "text": "Mi voz contrita tú no desoirás,\njven, gran Libertador!,\nmi humilde ruego pronto\natenderás,\njven, gran Libertador!",
+      "text": "Mi voz contrita tú no desoirás,\n¡ven, gran Libertador!,\nmi humilde ruego pronto atenderás,\n¡ven, gran Libertador!",
       "rawTimestamp": "02:25:00",
       "startMs": 145000,
       "endMs": 168000,
@@ -151,10 +148,10 @@
       "lines": [
         "Por áridas montañas yo vagué,",
         "muy lejos de mi buen Pastor.",
-        "iOh, sálvame y llévame al redil,",
+        "¡Oh, sálvame y llévame al redil,",
         "ven, gran Libertador!"
       ],
-      "text": "Por áridas montañas yo vagué,\nmuy lejos de mi buen Pastor.\niOh, sálvame y llévame al redil,\nven, gran Libertador!",
+      "text": "Por áridas montañas yo vagué,\nmuy lejos de mi buen Pastor.\n¡Oh, sálvame y llévame al redil,\nven, gran Libertador!",
       "rawTimestamp": "02:48:00",
       "startMs": 168000,
       "endMs": 196545,

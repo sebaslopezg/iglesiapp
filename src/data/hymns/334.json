@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Cuánto anhelo llegar al",
-        "celeste hogar,",
+        "Cuánto anhelo llegar al celeste hogar,",
         "a la margen del río de vida;"
       ],
-      "text": "Cuánto anhelo llegar al\nceleste hogar,\na la margen del río de vida;",
+      "text": "Cuánto anhelo llegar al celeste hogar,\na la margen del río de vida;",
       "rawTimestamp": "00:23:00",
       "startMs": 23000,
       "endMs": 35000,
@@ -49,11 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "sorpresas sin fin me",
-        "aguardan allá;",
-        "mas iOh, qué será ver a Cristo!"
+        "sorpresas sin fin me aguardan allá;",
+        "mas ¡oh, qué será ver a Cristo!"
       ],
-      "text": "sorpresas sin fin me\naguardan allá;\nmas iOh, qué será ver a Cristo!",
+      "text": "sorpresas sin fin me aguardan allá;\nmas ¡oh, qué será ver a Cristo!",
       "rawTimestamp": "00:35:00",
       "startMs": 35000,
       "endMs": 47000,
@@ -64,13 +62,12 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "iOh, qué será ver a Cristo!",
-        "iQué será ver al Señor!",
-        "Pronto nos llevará",
-        "al eterno hogar,",
-        "mas joh, qué será ver a Cristo!"
+        "¡Oh, qué será ver a Cristo!",
+        "¡Qué será ver al Señor!",
+        "Pronto nos llevará al eterno hogar,",
+        "mas ¡oh, qué será ver a Cristo!"
       ],
-      "text": "iOh, qué será ver a Cristo!\niQué será ver al Señor!\nPronto nos llevará\nal eterno hogar,\nmas joh, qué será ver a Cristo!",
+      "text": "¡Oh, qué será ver a Cristo!\n¡Qué será ver al Señor!\nPronto nos llevará al eterno hogar,\nmas ¡oh, qué será ver a Cristo!",
       "rawTimestamp": "00:47:00",
       "startMs": 47000,
       "endMs": 73000,
@@ -81,13 +78,12 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Unos han de morir para no más",
-        "vivir,",
+        "Unos han de morir para no más vivir,",
         "mas los justos a vida retornan.",
-        "iQué gozo será volverlos a ver!,",
-        "mas joh, qué será ver a Cristo!"
+        "¡Qué gozo será volverlos a ver!,",
+        "mas ¡oh, qué será ver a Cristo!"
       ],
-      "text": "Unos han de morir para no más\nvivir,\nmas los justos a vida retornan.\niQué gozo será volverlos a ver!,\nmas joh, qué será ver a Cristo!",
+      "text": "Unos han de morir para no más vivir,\nmas los justos a vida retornan.\n¡Qué gozo será volverlos a ver!,\nmas ¡oh, qué será ver a Cristo!",
       "rawTimestamp": "01:13:00",
       "startMs": 73000,
       "endMs": 97000,
@@ -98,13 +94,12 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "iOh, qué será ver a Cristo!",
-        "iQué será ver al Señor!",
-        "Pronto nos llevará",
-        "al eterno hogar,",
-        "mas joh, qué será ver a Cristo!"
+        "¡Oh, qué será ver a Cristo!",
+        "¡Qué será ver al Señor!",
+        "Pronto nos llevará al eterno hogar,",
+        "mas ¡oh, qué será ver a Cristo!"
       ],
-      "text": "iOh, qué será ver a Cristo!\niQué será ver al Señor!\nPronto nos llevará\nal eterno hogar,\nmas joh, qué será ver a Cristo!",
+      "text": "¡Oh, qué será ver a Cristo!\n¡Qué será ver al Señor!\nPronto nos llevará al eterno hogar,\nmas ¡oh, qué será ver a Cristo!",
       "rawTimestamp": "01:37:00",
       "startMs": 97000,
       "endMs": 123000,
@@ -115,14 +110,12 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "Cuando vaya a vivir en aquella",
-        "ciudad,",
+        "Cuando vaya a vivir en aquella ciudad,",
         "cuando vea el rostro divino,",
-        "no habrá más dolor, ni muerte",
-        "jamás.",
-        "iOh, sí, qué será ver a Cristo!"
+        "no habrá más dolor, ni muerte jamás.",
+        "¡Oh, sí, qué será ver a Cristo!"
       ],
-      "text": "Cuando vaya a vivir en aquella\nciudad,\ncuando vea el rostro divino,\nno habrá más dolor, ni muerte\njamás.\niOh, sí, qué será ver a Cristo!",
+      "text": "Cuando vaya a vivir en aquella ciudad,\ncuando vea el rostro divino,\nno habrá más dolor, ni muerte jamás.\n¡Oh, sí, qué será ver a Cristo!",
       "rawTimestamp": "02:03:00",
       "startMs": 123000,
       "endMs": 147000,
@@ -133,13 +126,12 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "iOh, qué será ver a Cristo!",
-        "iQué será ver al Señor!",
-        "Pronto nos llevará",
-        "al eterno hogar,",
-        "mas joh, qué será ver a Cristo!"
+        "¡Oh, qué será ver a Cristo!",
+        "¡Qué será ver al Señor!",
+        "Pronto nos llevará al eterno hogar,",
+        "mas ¡oh, qué será ver a Cristo!"
       ],
-      "text": "iOh, qué será ver a Cristo!\niQué será ver al Señor!\nPronto nos llevará\nal eterno hogar,\nmas joh, qué será ver a Cristo!",
+      "text": "¡Oh, qué será ver a Cristo!\n¡Qué será ver al Señor!\nPronto nos llevará al eterno hogar,\nmas ¡oh, qué será ver a Cristo!",
       "rawTimestamp": "02:27:00",
       "startMs": 147000,
       "endMs": 180166,

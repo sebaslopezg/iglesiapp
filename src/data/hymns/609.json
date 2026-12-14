@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "iOh jóvenes, venid!",
-        "Su brillante pabellón",
-        "Cristo ha desplegado",
-        "ante la nación."
+        "¡Oh jóvenes, venid! Su brillante pabellón",
+        "Cristo ha desplegado ante la nación."
       ],
-      "text": "iOh jóvenes, venid!\nSu brillante pabellón\nCristo ha desplegado\nante la nación.",
+      "text": "¡Oh jóvenes, venid! Su brillante pabellón\nCristo ha desplegado ante la nación.",
       "rawTimestamp": "00:24:00",
       "startMs": 24000,
       "endMs": 37000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "A todos en sus filas",
-        "os quiere recibir,",
-        "y consigo a la pelea",
-        "os hará salir."
+        "A todos en sus filas os quiere recibir,",
+        "y consigo a la pelea os hará salir."
       ],
-      "text": "A todos en sus filas\nos quiere recibir,\ny consigo a la pelea\nos hará salir.",
+      "text": "A todos en sus filas os quiere recibir,\ny consigo a la pelea os hará salir.",
       "rawTimestamp": "00:37:00",
       "startMs": 37000,
       "endMs": 50000,
@@ -66,12 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "iVamos con Jesús,",
-        "alistados sin temor!",
-        "iVamos a la lid,",
-        "inflamados de valor!"
+        "¡Vamos con Jesús, alistados sin temor!",
+        "¡Vamos a la lid, inflamados de valor!"
       ],
-      "text": "iVamos con Jesús,\nalistados sin temor!\niVamos a la lid,\ninflamados de valor!",
+      "text": "¡Vamos con Jesús, alistados sin temor!\n¡Vamos a la lid, inflamados de valor!",
       "rawTimestamp": "00:50:00",
       "startMs": 50000,
       "endMs": 61000,
@@ -82,12 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Jóvenes, luchemos",
-        "todos contra el mal,",
-        "que en Jesús tenemos",
-        "nuestro General."
+        "Jóvenes, luchemos todos contra el mal,",
+        "que en Jesús tenemos nuestro General."
       ],
-      "text": "Jóvenes, luchemos\ntodos contra el mal,\nque en Jesús tenemos\nnuestro General.",
+      "text": "Jóvenes, luchemos todos contra el mal,\nque en Jesús tenemos nuestro General.",
       "rawTimestamp": "01:01:00",
       "startMs": 61000,
       "endMs": 74000,
@@ -98,12 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "iOh jóvenes, venid!",
-        "El Caudillo Salvador",
-        "quiere recibiros",
-        "en su derredor;"
+        "¡Oh jóvenes, venid! El Caudillo Salvador",
+        "quiere recibiros en su derredor;"
       ],
-      "text": "iOh jóvenes, venid!\nEl Caudillo Salvador\nquiere recibiros\nen su derredor;",
+      "text": "¡Oh jóvenes, venid! El Caudillo Salvador\nquiere recibiros en su derredor;",
       "rawTimestamp": "01:14:00",
       "startMs": 74000,
       "endMs": 87000,
@@ -114,12 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "con él a la batalla",
-        "salid sin vacilar.",
-        "¡Vamos presto, compañeros,",
-        "vamos a luchar!"
+        "con él a la batalla salid sin vacilar.",
+        "¡Vamos presto, compañeros, vamos a luchar!"
       ],
-      "text": "con él a la batalla\nsalid sin vacilar.\n¡Vamos presto, compañeros,\nvamos a luchar!",
+      "text": "con él a la batalla salid sin vacilar.\n¡Vamos presto, compañeros, vamos a luchar!",
       "rawTimestamp": "01:27:00",
       "startMs": 87000,
       "endMs": 99000,
@@ -130,12 +118,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "iVamos con Jesús,",
-        "alistados sin temor!",
-        "iVamos a la lid,",
-        "inflamados de valor!"
+        "¡Vamos con Jesús, alistados sin temor!",
+        "¡Vamos a la lid, inflamados de valor!"
       ],
-      "text": "iVamos con Jesús,\nalistados sin temor!\niVamos a la lid,\ninflamados de valor!",
+      "text": "¡Vamos con Jesús, alistados sin temor!\n¡Vamos a la lid, inflamados de valor!",
       "rawTimestamp": "01:39:00",
       "startMs": 99000,
       "endMs": 111000,
@@ -146,12 +132,10 @@
       "kind": "stanza",
       "label": "Estrofa 7",
       "lines": [
-        "Jóvenes, luchemos",
-        "todos contra el mal,",
-        "que en Jesús tenemos",
-        "nuestro General."
+        "Jóvenes, luchemos todos contra el mal,",
+        "que en Jesús tenemos nuestro General."
       ],
-      "text": "Jóvenes, luchemos\ntodos contra el mal,\nque en Jesús tenemos\nnuestro General.",
+      "text": "Jóvenes, luchemos todos contra el mal,\nque en Jesús tenemos nuestro General.",
       "rawTimestamp": "01:51:00",
       "startMs": 111000,
       "endMs": 123000,
@@ -162,12 +146,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Las armas invencibles",
-        "del Jefe guiador",
-        "son el evangelio",
-        "y su gran amor."
+        "Las armas invencibles del Jefe guiador",
+        "son el evangelio y su gran amor."
       ],
-      "text": "Las armas invencibles\ndel Jefe guiador\nson el evangelio\ny su gran amor.",
+      "text": "Las armas invencibles del Jefe guiador\nson el evangelio y su gran amor.",
       "rawTimestamp": "02:03:00",
       "startMs": 123000,
       "endMs": 136000,
@@ -178,12 +160,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Con ellos revestidos",
-        "y llenos de poder,",
-        "icompañeros, acudamos,",
-        "vamos a vencer!"
+        "Con ellos revestidos y llenos de poder,",
+        "¡compañeros, acudamos, vamos a vencer!"
       ],
-      "text": "Con ellos revestidos\ny llenos de poder,\nicompañeros, acudamos,\nvamos a vencer!",
+      "text": "Con ellos revestidos y llenos de poder,\n¡compañeros, acudamos, vamos a vencer!",
       "rawTimestamp": "02:16:00",
       "startMs": 136000,
       "endMs": 149000,
@@ -194,12 +174,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "iVamos con Jesús,",
-        "alistados sin temor!",
-        "iVamos a la lid,",
-        "inflamados de valor!"
+        "¡Vamos con Jesús, alistados sin temor!",
+        "¡Vamos a la lid, inflamados de valor!"
       ],
-      "text": "iVamos con Jesús,\nalistados sin temor!\niVamos a la lid,\ninflamados de valor!",
+      "text": "¡Vamos con Jesús, alistados sin temor!\n¡Vamos a la lid, inflamados de valor!",
       "rawTimestamp": "02:29:00",
       "startMs": 149000,
       "endMs": 160000,
@@ -210,12 +188,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "Jóvenes, luchemos",
-        "todos contra el mal,",
-        "que en Jesús tenemos",
-        "nuestro General."
+        "Jóvenes, luchemos todos contra el mal,",
+        "que en Jesús tenemos nuestro General."
       ],
-      "text": "Jóvenes, luchemos\ntodos contra el mal,\nque en Jesús tenemos\nnuestro General.",
+      "text": "Jóvenes, luchemos todos contra el mal,\nque en Jesús tenemos nuestro General.",
       "rawTimestamp": "02:40:00",
       "startMs": 160000,
       "endMs": 173000,
@@ -226,12 +202,10 @@
       "kind": "stanza",
       "label": "Estrofa 7",
       "lines": [
-        "Quien venga a (a pelea",
-        "su voz escuchará;",
-        "Cristo la victoria",
-        "le concederá;"
+        "Quien venga a la pelea su voz escuchará;",
+        "Cristo la victoria le concederá;"
       ],
-      "text": "Quien venga a (a pelea\nsu voz escuchará;\nCristo la victoria\nle concederá;",
+      "text": "Quien venga a la pelea su voz escuchará;\nCristo la victoria le concederá;",
       "rawTimestamp": "02:53:00",
       "startMs": 173000,
       "endMs": 185000,
@@ -242,12 +216,10 @@
       "kind": "stanza",
       "label": "Estrofa 7",
       "lines": [
-        "salgamos, compañeros,",
-        "luchemos bien por él;",
-        "con Jesús conquistaremos",
-        "inmortal laurel."
+        "salgamos, compañeros, luchemos bien por él;",
+        "con Jesús conquistaremos inmortal laurel."
       ],
-      "text": "salgamos, compañeros,\nluchemos bien por él;\ncon Jesús conquistaremos\ninmortal laurel.",
+      "text": "salgamos, compañeros, luchemos bien por él;\ncon Jesús conquistaremos inmortal laurel.",
       "rawTimestamp": "03:05:00",
       "startMs": 185000,
       "endMs": 198000,
@@ -258,12 +230,10 @@
       "kind": "stanza",
       "label": "Estrofa 8",
       "lines": [
-        "iVamos con Jesús,",
-        "alistados sin temor!",
-        "iVamos a la lid,",
-        "inflamados de valor!"
+        "¡Vamos con Jesús, alistados sin temor!",
+        "¡Vamos a la lid, inflamados de valor!"
       ],
-      "text": "iVamos con Jesús,\nalistados sin temor!\niVamos a la lid,\ninflamados de valor!",
+      "text": "¡Vamos con Jesús, alistados sin temor!\n¡Vamos a la lid, inflamados de valor!",
       "rawTimestamp": "03:18:00",
       "startMs": 198000,
       "endMs": 209000,
@@ -274,12 +244,10 @@
       "kind": "stanza",
       "label": "Estrofa 9",
       "lines": [
-        "Jóvenes, luchemos",
-        "todos contra el mal,",
-        "que en Jesús tenemos",
-        "nuestro General."
+        "Jóvenes, luchemos todos contra el mal,",
+        "que en Jesús tenemos nuestro General."
       ],
-      "text": "Jóvenes, luchemos\ntodos contra el mal,\nque en Jesús tenemos\nnuestro General.",
+      "text": "Jóvenes, luchemos todos contra el mal,\nque en Jesús tenemos nuestro General.",
       "rawTimestamp": "03:29:00",
       "startMs": 209000,
       "endMs": 227474,

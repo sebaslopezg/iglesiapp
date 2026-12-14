@@ -114,12 +114,12 @@
       "kind": "stanza",
       "label": "Estrofa 14",
       "lines": [
-        "iQué dolor después tendrás,",
+        "¡Qué dolor después tendrás,",
         "cuando en vano clamarás",
         "y perdido te hallarás!",
         "Ábrele."
       ],
-      "text": "iQué dolor después tendrás,\ncuando en vano clamarás\ny perdido te hallarás!\nÁbrele.",
+      "text": "¡Qué dolor después tendrás,\ncuando en vano clamarás\ny perdido te hallarás!\nÁbrele.",
       "rawTimestamp": "01:55:00",
       "startMs": 115000,
       "endMs": 142602,

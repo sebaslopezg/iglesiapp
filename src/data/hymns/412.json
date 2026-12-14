@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Todas la promesas del Señor",
-        "Jesús",
+        "Todas la promesas del Señor Jesús",
         "son apoyo poderoso de mi fe."
       ],
-      "text": "Todas la promesas del Señor\nJesús\nson apoyo poderoso de mi fe.",
+      "text": "Todas la promesas del Señor Jesús\nson apoyo poderoso de mi fe.",
       "rawTimestamp": "00:06:00",
       "startMs": 6000,
       "endMs": 16000,
@@ -49,11 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Mientras luche aquí buscando yo",
-        "su luz,",
-        "siempre en sus promesas confiara"
+        "Mientras luche aquí buscando yo su luz,",
+        "siempre en sus promesas confiaré."
       ],
-      "text": "Mientras luche aquí buscando yo\nsu luz,\nsiempre en sus promesas confiara",
+      "text": "Mientras luche aquí buscando yo su luz,\nsiempre en sus promesas confiaré.",
       "rawTimestamp": "00:16:00",
       "startMs": 16000,
       "endMs": 24000,
@@ -65,10 +63,9 @@
       "label": "Estrofa 3",
       "lines": [
         "Grandes, fieles,",
-        "todas las promesas que el Señor",
-        "ha dado;"
+        "todas las promesas que el Señor ha dado;"
       ],
-      "text": "Grandes, fieles,\ntodas las promesas que el Señor\nha dado;",
+      "text": "Grandes, fieles,\ntodas las promesas que el Señor ha dado;",
       "rawTimestamp": "00:24:00",
       "startMs": 24000,
       "endMs": 34000,
@@ -93,11 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Todas sus promesas para el",
-        "hombre fiel,",
-        "el Señor, por su Palabra, cumplirá\""
+        "Todas sus promesas para el hombre fiel,",
+        "el Señor, por su Palabra, cumplirá;"
       ],
-      "text": "Todas sus promesas para el\nhombre fiel,\nel Señor, por su Palabra, cumplirá\"",
+      "text": "Todas sus promesas para el hombre fiel,\nel Señor, por su Palabra, cumplirá;",
       "rawTimestamp": "00:43:00",
       "startMs": 43000,
       "endMs": 52000,
@@ -108,10 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "y confiado sé que para siempre",
+        "y confiado sé que para siempre en él",
         "dulce paz mi vida gozará."
       ],
-      "text": "y confiado sé que para siempre\ndulce paz mi vida gozará.",
+      "text": "y confiado sé que para siempre en él\ndulce paz mi vida gozará.",
       "rawTimestamp": "00:52:00",
       "startMs": 52000,
       "endMs": 60000,
@@ -123,10 +119,9 @@
       "label": "Estrofa 5",
       "lines": [
         "Grandes, fieles,",
-        "todas las promesas que el Señor",
-        "ha dado;"
+        "todas las promesas que el Señor ha dado;"
       ],
-      "text": "Grandes, fieles,\ntodas las promesas que el Señor\nha dado;",
+      "text": "Grandes, fieles,\ntodas las promesas que el Señor ha dado;",
       "rawTimestamp": "01:00:00",
       "startMs": 60000,
       "endMs": 70000,
@@ -151,12 +146,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "Todas las promesas del Señor",
-        "serán",
-        "gozo y fuerza en nuestra vida",
-        "terrenal;"
+        "Todas las promesas del Señor serán",
+        "gozo y fuerza en nuestra vida terrenal;"
       ],
-      "text": "Todas las promesas del Señor\nserán\ngozo y fuerza en nuestra vida\nterrenal;",
+      "text": "Todas las promesas del Señor serán\ngozo y fuerza en nuestra vida terrenal;",
       "rawTimestamp": "01:18:00",
       "startMs": 78000,
       "endMs": 88000,
@@ -167,11 +160,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "ellas en la dura lid nos",
-        "sostendrán,",
+        "ellas en la dura lid nos sostendrán,",
         "y triunfar podremos sobre el mal."
       ],
-      "text": "ellas en la dura lid nos\nsostendrán,\ny triunfar podremos sobre el mal.",
+      "text": "ellas en la dura lid nos sostendrán,\ny triunfar podremos sobre el mal.",
       "rawTimestamp": "01:28:00",
       "startMs": 88000,
       "endMs": 96000,
@@ -183,10 +175,9 @@
       "label": "Estrofa 7",
       "lines": [
         "Grandes, fieles,",
-        "todas las promesas que el Señor",
-        "ha dado;"
+        "todas las promesas que el Señor ha dado;"
       ],
-      "text": "Grandes, fieles,\ntodas las promesas que el Señor\nha dado;",
+      "text": "Grandes, fieles,\ntodas las promesas que el Señor ha dado;",
       "rawTimestamp": "01:36:00",
       "startMs": 96000,
       "endMs": 106000,

@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "A Cristo coronad",
-        "divino Salvador.",
-        "Sentado en alta majestad",
-        "es digno de loor."
+        "A Cristo coronad divino Salvador.",
+        "Sentado en alta majestad es digno de loor."
       ],
-      "text": "A Cristo coronad\ndivino Salvador.\nSentado en alta majestad\nes digno de loor.",
+      "text": "A Cristo coronad divino Salvador.\nSentado en alta majestad es digno de loor.",
       "rawTimestamp": "00:08:00",
       "startMs": 8000,
       "endMs": 26000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Al Rey de gloria y paz",
-        "loores tributad,",
-        "y bendecid al Inmortal",
-        "por toda eternidad."
+        "Al Rey de gloria y paz loores tributad,",
+        "y bendecid al Inmortal por toda eternidad."
       ],
-      "text": "Al Rey de gloria y paz\nloores tributad,\ny bendecid al Inmortal\npor toda eternidad.",
+      "text": "Al Rey de gloria y paz loores tributad,\ny bendecid al Inmortal por toda eternidad.",
       "rawTimestamp": "00:26:00",
       "startMs": 26000,
       "endMs": 46000,
@@ -66,12 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "A Cristo coronad",
-        "Señor de nuestro amor,",
-        "al Triunfante celebrad,",
-        "glorioso Vencedor."
+        "A Cristo coronad Señor de nuestro amor,",
+        "al Triunfante celebrad, glorioso Vencedor."
       ],
-      "text": "A Cristo coronad\nSeñor de nuestro amor,\nal Triunfante celebrad,\nglorioso Vencedor.",
+      "text": "A Cristo coronad Señor de nuestro amor,\nal Triunfante celebrad, glorioso Vencedor.",
       "rawTimestamp": "00:46:00",
       "startMs": 46000,
       "endMs": 64000,
@@ -82,12 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Potente Rey de paz",
-        "el triunfo consumó,",
-        "y por su muerte en la cruz",
-        "su grande amor mostró."
+        "Potente Rey de paz el triunfo consumó,",
+        "y por su muerte en la cruz su grande amor mostró."
       ],
-      "text": "Potente Rey de paz\nel triunfo consumó,\ny por su muerte en la cruz\nsu grande amor mostró.",
+      "text": "Potente Rey de paz el triunfo consumó,\ny por su muerte en la cruz su grande amor mostró.",
       "rawTimestamp": "01:04:00",
       "startMs": 64000,
       "endMs": 83000,
@@ -98,12 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "A Cristo coronad",
-        "Señor de vida y luz;",
-        "con alabanzas proclamad",
-        "los triunfos de la cruz."
+        "A Cristo coronad Señor de vida y luz;",
+        "con alabanzas proclamad los triunfos de la cruz."
       ],
-      "text": "A Cristo coronad\nSeñor de vida y luz;\ncon alabanzas proclamad\nlos triunfos de la cruz.",
+      "text": "A Cristo coronad Señor de vida y luz;\ncon alabanzas proclamad los triunfos de la cruz.",
       "rawTimestamp": "01:23:00",
       "startMs": 83000,
       "endMs": 101000,
@@ -114,12 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "A él, pues, adorad,",
-        "Señor de salvación;",
-        "loor eterno tributad",
-        "de todo corazón."
+        "A él, pues, adorad, Señor de salvación;",
+        "loor eterno tributad de todo corazón."
       ],
-      "text": "A él, pues, adorad,\nSeñor de salvación;\nloor eterno tributad\nde todo corazón.",
+      "text": "A él, pues, adorad, Señor de salvación;\nloor eterno tributad de todo corazón.",
       "rawTimestamp": "01:41:00",
       "startMs": 101000,
       "endMs": 126641,

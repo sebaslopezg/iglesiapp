@@ -35,11 +35,11 @@
       "label": "Estrofa 1",
       "lines": [
         "Quiero, Jesús, contigo andar,",
-        "y en tu sewicio trabajar;",
+        "y en tu servicio trabajar;",
         "dime el secreto de saber",
-        "llevarmis cargas con placer."
+        "llevar mis cargas con placer."
       ],
-      "text": "Quiero, Jesús, contigo andar,\ny en tu sewicio trabajar;\ndime el secreto de saber\nllevarmis cargas con placer.",
+      "text": "Quiero, Jesús, contigo andar,\ny en tu servicio trabajar;\ndime el secreto de saber\nllevar mis cargas con placer.",
       "rawTimestamp": "00:13:00",
       "startMs": 13000,
       "endMs": 45000,
@@ -80,11 +80,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "que en tus pisadas",
-        "pueda andar,",
+        "que en tus pisadas pueda andar,",
         "y al abatido consolar."
       ],
-      "text": "que en tus pisadas\npueda andar,\ny al abatido consolar.",
+      "text": "que en tus pisadas pueda andar,\ny al abatido consolar.",
       "rawTimestamp": "01:29:00",
       "startMs": 89000,
       "endMs": 104000,

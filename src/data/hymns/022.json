@@ -34,12 +34,11 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Jehová está en su santo",
-        "templo,",
+        "Jehová está en su santo templo,",
         "Jehová está en su santo templo;",
         "seamos reverentes,"
       ],
-      "text": "Jehová está en su santo\ntemplo,\nJehová está en su santo templo;\nseamos reverentes,",
+      "text": "Jehová está en su santo templo,\nJehová está en su santo templo;\nseamos reverentes,",
       "rawTimestamp": "00:19:00",
       "startMs": 19000,
       "endMs": 41000,
@@ -52,10 +51,11 @@
       "lines": [
         "seamos reverentes",
         "ante el Señor.",
-        "Silencio!, isilencio!,",
-        "ante el Señor. Amén."
+        "¡Silencio!, ¡silencio!,",
+        "ante el Señor.",
+        "Amén."
       ],
-      "text": "seamos reverentes\nante el Señor.\nSilencio!, isilencio!,\nante el Señor. Amén.",
+      "text": "seamos reverentes\nante el Señor.\n¡Silencio!, ¡silencio!,\nante el Señor.\nAmén.",
       "rawTimestamp": "00:41:00",
       "startMs": 41000,
       "endMs": 67328,

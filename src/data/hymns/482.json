@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Al transitar por este mundo",
-        "oscuro,",
-        "puedo cantar, no importa la",
-        "aflicción."
+        "Al transitar por este mundo oscuro,",
+        "puedo cantar, no importa la aflicción."
       ],
-      "text": "Al transitar por este mundo\noscuro,\npuedo cantar, no importa la\naflicción.",
+      "text": "Al transitar por este mundo oscuro,\npuedo cantar, no importa la aflicción.",
       "rawTimestamp": "00:14:00",
       "startMs": 14000,
       "endMs": 29000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Al caminar, asciendo en el",
-        "sendero,",
-        "porque mi hogar está en el más",
-        "allá."
+        "Al caminar, asciendo en el sendero,",
+        "porque mi hogar está en el más allá."
       ],
-      "text": "Al caminar, asciendo en el\nsendero,\nporque mi hogar está en el más\nallá.",
+      "text": "Al caminar, asciendo en el sendero,\nporque mi hogar está en el más allá.",
       "rawTimestamp": "00:29:00",
       "startMs": 29000,
       "endMs": 46000,
@@ -66,12 +62,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Quiero cantar, seguir cantando",
-        "alegre,",
-        "con fervor, confiando en su",
-        "bondad;"
+        "Quiero cantar, seguir cantando alegre,",
+        "con fervor, confiando en su bondad;"
       ],
-      "text": "Quiero cantar, seguir cantando\nalegre,\ncon fervor, confiando en su\nbondad;",
+      "text": "Quiero cantar, seguir cantando alegre,\ncon fervor, confiando en su bondad;",
       "rawTimestamp": "00:46:00",
       "startMs": 46000,
       "endMs": 62000,
@@ -82,11 +76,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "hasta llegar a la Ciudad",
-        "hermosa",
+        "hasta llegar a la Ciudad hermosa",
         "que mi Señor fue a preparar."
       ],
-      "text": "hasta llegar a la Ciudad\nhermosa\nque mi Señor fue a preparar.",
+      "text": "hasta llegar a la Ciudad hermosa\nque mi Señor fue a preparar.",
       "rawTimestamp": "01:02:00",
       "startMs": 62000,
       "endMs": 79000,
@@ -113,12 +106,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Quiero cantar, seguir cantando",
-        "alegre,",
-        "con fervor, confiando en su",
-        "bondad;"
+        "Quiero cantar, seguir cantando alegre,",
+        "con fervor, confiando en su bondad;"
       ],
-      "text": "Quiero cantar, seguir cantando\nalegre,\ncon fervor, confiando en su\nbondad;",
+      "text": "Quiero cantar, seguir cantando alegre,\ncon fervor, confiando en su bondad;",
       "rawTimestamp": "01:52:00",
       "startMs": 112000,
       "endMs": 128000,
@@ -129,11 +120,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "hasta llegar a la Ciudad",
-        "hermosa",
+        "hasta llegar a la Ciudad hermosa",
         "que mi Señor fue a preparar."
       ],
-      "text": "hasta llegar a la Ciudad\nhermosa\nque mi Señor fue a preparar.",
+      "text": "hasta llegar a la Ciudad hermosa\nque mi Señor fue a preparar.",
       "rawTimestamp": "02:08:00",
       "startMs": 128000,
       "endMs": 149551,

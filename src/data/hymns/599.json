@@ -130,12 +130,12 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "iOh! Salvador bendito,",
+        "¡Oh! Salvador bendito,",
         "rogamos hoy a ti",
         "nos guardes del maligno",
         "en nuestra senda aquí."
       ],
-      "text": "iOh! Salvador bendito,\nrogamos hoy a ti\nnos guardes del maligno\nen nuestra senda aquí.",
+      "text": "¡Oh! Salvador bendito,\nrogamos hoy a ti\nnos guardes del maligno\nen nuestra senda aquí.",
       "rawTimestamp": "02:05:00",
       "startMs": 125000,
       "endMs": 142000,

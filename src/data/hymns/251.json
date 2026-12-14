@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "No yo, sino él, reciba amor y",
-        "honra;",
+        "No yo, sino él, reciba amor y honra;",
         "no yo, sino él, en mí ha de reinar;"
       ],
-      "text": "No yo, sino él, reciba amor y\nhonra;\nno yo, sino él, en mí ha de reinar;",
+      "text": "No yo, sino él, reciba amor y honra;\nno yo, sino él, en mí ha de reinar;",
       "rawTimestamp": "00:21:00",
       "startMs": 21000,
       "endMs": 43000,
@@ -49,11 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "no yo, sino él, en todo cuanto",
-        "haga;",
+        "no yo, sino él, en todo cuanto haga;",
         "no yo, sino él, en todo mi pensar."
       ],
-      "text": "no yo, sino él, en todo cuanto\nhaga;\nno yo, sino él, en todo mi pensar.",
+      "text": "no yo, sino él, en todo cuanto haga;\nno yo, sino él, en todo mi pensar.",
       "rawTimestamp": "00:43:00",
       "startMs": 43000,
       "endMs": 65000,
@@ -64,12 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "No yo, sino él, a confortar mis",
-        "penas;",
-        "no yo, sino él, mis llantos a",
-        "enjugar;"
+        "No yo, sino él, a confortar mis penas;",
+        "no yo, sino él, mis llantos a enjugar;"
       ],
-      "text": "No yo, sino él, a confortar mis\npenas;\nno yo, sino él, mis llantos a\nenjugar;",
+      "text": "No yo, sino él, a confortar mis penas;\nno yo, sino él, mis llantos a enjugar;",
       "rawTimestamp": "01:05:00",
       "startMs": 65000,
       "endMs": 88000,
@@ -94,11 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Jesús, no más diré palabra",
-        "ociosa;",
+        "Jesús, no más diré palabra ociosa;",
         "Jesús, no más, quisiera yo pecar;"
       ],
-      "text": "Jesús, no más diré palabra\nociosa;\nJesús, no más, quisiera yo pecar;",
+      "text": "Jesús, no más diré palabra ociosa;\nJesús, no más, quisiera yo pecar;",
       "rawTimestamp": "01:50:00",
       "startMs": 110000,
       "endMs": 132000,
@@ -109,12 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Jesús, no más, me venza el",
-        "orgullo;",
-        "Jesús, no más, inspire el \"yo\"",
-        "mi hablar."
+        "Jesús, no más, me venza el orgullo;",
+        "Jesús, no más, inspire el “yo” mi hablar."
       ],
-      "text": "Jesús, no más, me venza el\norgullo;\nJesús, no más, inspire el \"yo\"\nmi hablar.",
+      "text": "Jesús, no más, me venza el orgullo;\nJesús, no más, inspire el “yo” mi hablar.",
       "rawTimestamp": "02:12:00",
       "startMs": 132000,
       "endMs": 154000,
@@ -125,11 +118,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "No yo, sino él, lo que me falta",
-        "suple;",
+        "No yo, sino él, lo que me falta suple;",
         "no yo, sino él, da fuerza y sanidad;"
       ],
-      "text": "No yo, sino él, lo que me falta\nsuple;\nno yo, sino él, da fuerza y sanidad;",
+      "text": "No yo, sino él, lo que me falta suple;\nno yo, sino él, da fuerza y sanidad;",
       "rawTimestamp": "02:34:00",
       "startMs": 154000,
       "endMs": 176000,
@@ -140,11 +132,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "Jesús a ti, mi espíritu, alma y",
-        "cuerpo,",
+        "Jesús a ti, mi espíritu, alma y cuerpo,",
         "lo rindo hoy por la eternidad."
       ],
-      "text": "Jesús a ti, mi espíritu, alma y\ncuerpo,\nlo rindo hoy por la eternidad.",
+      "text": "Jesús a ti, mi espíritu, alma y cuerpo,\nlo rindo hoy por la eternidad.",
       "rawTimestamp": "02:56:00",
       "startMs": 176000,
       "endMs": 203232,

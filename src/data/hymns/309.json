@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Escuché muy dulce y llena de",
-        "amor",
+        "Escuché muy dulce y llena de amor",
         "la divina voz de Jesús:"
       ],
-      "text": "Escuché muy dulce y llena de\namor\nla divina voz de Jesús:",
+      "text": "Escuché muy dulce y llena de amor\nla divina voz de Jesús:",
       "rawTimestamp": "00:12:00",
       "startMs": 12000,
       "endMs": 27000,
@@ -49,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "\"Oh, querido hijo, yo soy tu",
-        "Salvador;",
-        "deja el mundo y ven hacia",
-        "la luz\"."
+        "“Oh, querido hijo, yo soy tu Salvador;",
+        "deja el mundo y ven hacia la luz”."
       ],
-      "text": "\"Oh, querido hijo, yo soy tu\nSalvador;\ndeja el mundo y ven hacia\nla luz\".",
+      "text": "“Oh, querido hijo, yo soy tu Salvador;\ndeja el mundo y ven hacia la luz”.",
       "rawTimestamp": "00:27:00",
       "startMs": 27000,
       "endMs": 41000,
@@ -65,11 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Renuncié al mundo, a Cristo",
-        "me entregué,",
+        "Renuncié al mundo, a Cristo me entregué,",
         "lo invité a mi corazón;"
       ],
-      "text": "Renuncié al mundo, a Cristo\nme entregué,\nlo invité a mi corazón;",
+      "text": "Renuncié al mundo, a Cristo me entregué,\nlo invité a mi corazón;",
       "rawTimestamp": "00:41:00",
       "startMs": 41000,
       "endMs": 56000,
@@ -80,11 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "y tan solo entonces su",
-        "dulce paz gocé,",
+        "y tan solo entonces su dulce paz gocé,",
         "pues en él hallé salvación."
       ],
-      "text": "y tan solo entonces su\ndulce paz gocé,\npues en él hallé salvación.",
+      "text": "y tan solo entonces su dulce paz gocé,\npues en él hallé salvación.",
       "rawTimestamp": "00:56:00",
       "startMs": 56000,
       "endMs": 71000,
@@ -95,11 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Siento la ternura en su voz,",
-        "al decir:",
-        "\"Alcanzaste pleno perdón;"
+        "Siento la ternura en su voz, al decir:",
+        "“Alcanzaste pleno perdón;"
       ],
-      "text": "Siento la ternura en su voz,\nal decir:\n\"Alcanzaste pleno perdón;",
+      "text": "Siento la ternura en su voz, al decir:\n“Alcanzaste pleno perdón;",
       "rawTimestamp": "01:11:00",
       "startMs": 71000,
       "endMs": 86000,
@@ -110,12 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "di a todos que muy feliz es tu",
-        "vivir,",
-        "y que al mundo ofrezco",
-        "salvación\"."
+        "di a todos que muy feliz es tu vivir,",
+        "y que al mundo ofrezco salvación”."
       ],
-      "text": "di a todos que muy feliz es tu\nvivir,\ny que al mundo ofrezco\nsalvación\".",
+      "text": "di a todos que muy feliz es tu vivir,\ny que al mundo ofrezco salvación”.",
       "rawTimestamp": "01:26:00",
       "startMs": 86000,
       "endMs": 100000,
@@ -126,11 +118,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Consagrado a él, mi deseo es",
-        "anunciar",
+        "Consagrado a él, mi deseo es anunciar",
         "su incomparable amor;"
       ],
-      "text": "Consagrado a él, mi deseo es\nanunciar\nsu incomparable amor;",
+      "text": "Consagrado a él, mi deseo es anunciar\nsu incomparable amor;",
       "rawTimestamp": "01:40:00",
       "startMs": 100000,
       "endMs": 115000,
@@ -141,11 +132,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "y que por su gracia él quiere",
-        "aceptar",
+        "y que por su gracia él quiere aceptar",
         "hasta al más vil pecador."
       ],
-      "text": "y que por su gracia él quiere\naceptar\nhasta al más vil pecador.",
+      "text": "y que por su gracia él quiere aceptar\nhasta al más vil pecador.",
       "rawTimestamp": "01:55:00",
       "startMs": 115000,
       "endMs": 130000,
@@ -156,11 +146,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Tengo la dichosa esperanza",
-        "de oír",
+        "Tengo la dichosa esperanza de oír",
         "esa bella voz, musical;"
       ],
-      "text": "Tengo la dichosa esperanza\nde oír\nesa bella voz, musical;",
+      "text": "Tengo la dichosa esperanza de oír\nesa bella voz, musical;",
       "rawTimestamp": "02:10:00",
       "startMs": 130000,
       "endMs": 145000,
@@ -171,11 +160,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "cuando salvo esté en eterno",
-        "porvenir,",
+        "cuando salvo esté en eterno porvenir,",
         "en la hermosa Patria celestial."
       ],
-      "text": "cuando salvo esté en eterno\nporvenir,\nen la hermosa Patria celestial.",
+      "text": "cuando salvo esté en eterno porvenir,\nen la hermosa Patria celestial.",
       "rawTimestamp": "02:25:00",
       "startMs": 145000,
       "endMs": 160000,
@@ -186,11 +174,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "Al eterno hogar finalmente",
-        "partiré;",
+        "Al eterno hogar finalmente partiré;",
         "dejaré este mundo atrás."
       ],
-      "text": "Al eterno hogar finalmente\npartiré;\ndejaré este mundo atrás.",
+      "text": "Al eterno hogar finalmente partiré;\ndejaré este mundo atrás.",
       "rawTimestamp": "02:40:00",
       "startMs": 160000,
       "endMs": 174000,
@@ -201,11 +188,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "Con los santos ángeles pronto",
-        "viviré",
-        "y oiré la voz deJesús."
+        "Con los santos ángeles pronto viviré",
+        "y oiré la voz de Jesús."
       ],
-      "text": "Con los santos ángeles pronto\nviviré\ny oiré la voz deJesús.",
+      "text": "Con los santos ángeles pronto viviré\ny oiré la voz de Jesús.",
       "rawTimestamp": "02:54:00",
       "startMs": 174000,
       "endMs": 196878,

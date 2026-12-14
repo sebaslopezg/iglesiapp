@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Tierno y amante,",
-        "Jesús nos invita.",
+        "Tierno y amante, Jesús nos invita.",
         "Llámate a ti, y a mí."
       ],
-      "text": "Tierno y amante,\nJesús nos invita.\nLlámate a ti, y a mí.",
+      "text": "Tierno y amante, Jesús nos invita.\nLlámate a ti, y a mí.",
       "rawTimestamp": "00:14:00",
       "startMs": 14000,
       "endMs": 28000,
@@ -49,11 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Mírale allá en la puerta",
-        "esperando;",
+        "Mírale allá en la puerta esperando;",
         "aguarda a ti y a mí."
       ],
-      "text": "Mírale allá en la puerta\nesperando;\naguarda a ti y a mí.",
+      "text": "Mírale allá en la puerta esperando;\naguarda a ti y a mí.",
       "rawTimestamp": "00:28:00",
       "startMs": 28000,
       "endMs": 42000,
@@ -64,13 +62,11 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iVenid, venid, tristes,",
-        "cansados, venid!",
-        "Tierno y amante, Jesús",
-        "nos invita:",
-        "iOh, pecadores, venid!"
+        "¡Venid, venid, tristes, cansados, venid!",
+        "Tierno y amante, Jesús nos invita:",
+        "¡Oh, pecadores, venid!"
       ],
-      "text": "iVenid, venid, tristes,\ncansados, venid!\nTierno y amante, Jesús\nnos invita:\niOh, pecadores, venid!",
+      "text": "¡Venid, venid, tristes, cansados, venid!\nTierno y amante, Jesús nos invita:\n¡Oh, pecadores, venid!",
       "rawTimestamp": "00:42:00",
       "startMs": 42000,
       "endMs": 74000,
@@ -81,11 +77,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Sigue llamando; ¿por qué",
-        "dilatamos?",
+        "Sigue llamando; ¿por qué dilatamos?",
         "Llámate a ti, y a mí."
       ],
-      "text": "Sigue llamando; ¿por qué\ndilatamos?\nLlámate a ti, y a mí.",
+      "text": "Sigue llamando; ¿por qué dilatamos?\nLlámate a ti, y a mí.",
       "rawTimestamp": "01:14:00",
       "startMs": 74000,
       "endMs": 87000,
@@ -96,11 +91,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "¿Tantas mercedes en poco",
-        "tendremos?",
-        "Ámate ati y a mí."
+        "¿Tantas mercedes en poco tendremos?",
+        "Ámate a ti y a mí."
       ],
-      "text": "¿Tantas mercedes en poco\ntendremos?\nÁmate ati y a mí.",
+      "text": "¿Tantas mercedes en poco tendremos?\nÁmate a ti y a mí.",
       "rawTimestamp": "01:27:00",
       "startMs": 87000,
       "endMs": 101000,
@@ -111,13 +105,11 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iVenid, venid, tristes,",
-        "cansados, venid!",
-        "Tierno y amante, Jesús",
-        "nos invita:",
-        "iOh, pecadores, venid!"
+        "¡Venid, venid, tristes, cansados, venid!",
+        "Tierno y amante, Jesús nos invita:",
+        "¡Oh, pecadores, venid!"
       ],
-      "text": "iVenid, venid, tristes,\ncansados, venid!\nTierno y amante, Jesús\nnos invita:\niOh, pecadores, venid!",
+      "text": "¡Venid, venid, tristes, cansados, venid!\nTierno y amante, Jesús nos invita:\n¡Oh, pecadores, venid!",
       "rawTimestamp": "01:41:00",
       "startMs": 101000,
       "endMs": 133000,
@@ -128,11 +120,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "iOh, maravilla de amor",
-        "prometido",
+        "¡Oh, maravilla de amor prometido",
         "tanto a ti como a mí!"
       ],
-      "text": "iOh, maravilla de amor\nprometido\ntanto a ti como a mí!",
+      "text": "¡Oh, maravilla de amor prometido\ntanto a ti como a mí!",
       "rawTimestamp": "02:13:00",
       "startMs": 133000,
       "endMs": 147000,
@@ -143,11 +134,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "Ven y recibe el perdón",
-        "ofrecido,",
+        "Ven y recibe el perdón ofrecido,",
         "dado de gracia a ti."
       ],
-      "text": "Ven y recibe el perdón\nofrecido,\ndado de gracia a ti.",
+      "text": "Ven y recibe el perdón ofrecido,\ndado de gracia a ti.",
       "rawTimestamp": "02:27:00",
       "startMs": 147000,
       "endMs": 161000,
@@ -158,13 +148,11 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iVenid, venid, tristes,",
-        "cansados, venid!",
-        "Tierno y amante, Jesús",
-        "nos invita:",
-        "iOh, pecadores, venid!"
+        "¡Venid, venid, tristes, cansados, venid!",
+        "Tierno y amante, Jesús nos invita:",
+        "¡Oh, pecadores, venid!"
       ],
-      "text": "iVenid, venid, tristes,\ncansados, venid!\nTierno y amante, Jesús\nnos invita:\niOh, pecadores, venid!",
+      "text": "¡Venid, venid, tristes, cansados, venid!\nTierno y amante, Jesús nos invita:\n¡Oh, pecadores, venid!",
       "rawTimestamp": "02:41:00",
       "startMs": 161000,
       "endMs": 200150,

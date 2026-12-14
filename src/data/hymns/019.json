@@ -80,10 +80,9 @@
       "label": "Estrofa 4",
       "lines": [
         "Elevamos nuestras voces",
-        "como signo de amor.",
-        "Jesucristo, Jesucristo."
+        "como signo de amor. Jesucristo, Jesucristo."
       ],
-      "text": "Elevamos nuestras voces\ncomo signo de amor.\nJesucristo, Jesucristo.",
+      "text": "Elevamos nuestras voces\ncomo signo de amor. Jesucristo, Jesucristo.",
       "rawTimestamp": "00:55:00",
       "startMs": 55000,
       "endMs": 70000,
@@ -95,10 +94,9 @@
       "label": "Estrofa 5",
       "lines": [
         "Santo Espíritu, Santo Espíritu;",
-        "llena nuestros corazones",
-        "plenamente."
+        "llena nuestros corazones plenamente."
       ],
-      "text": "Santo Espíritu, Santo Espíritu;\nllena nuestros corazones\nplenamente.",
+      "text": "Santo Espíritu, Santo Espíritu;\nllena nuestros corazones plenamente.",
       "rawTimestamp": "01:10:00",
       "startMs": 70000,
       "endMs": 83000,

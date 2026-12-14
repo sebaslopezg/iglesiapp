@@ -52,10 +52,11 @@
       "lines": [
         "Yo me rindo a ti,",
         "yo me rindo a ti;",
-        "mis flaquezas, mis pecados,",
+        "mis flaquezas,",
+        "mis pecados,",
         "todo rindo a ti."
       ],
-      "text": "Yo me rindo a ti,\nyo me rindo a ti;\nmis flaquezas, mis pecados,\ntodo rindo a ti.",
+      "text": "Yo me rindo a ti,\nyo me rindo a ti;\nmis flaquezas,\nmis pecados,\ntodo rindo a ti.",
       "rawTimestamp": "00:45:00",
       "startMs": 45000,
       "endMs": 68000,
@@ -84,10 +85,11 @@
       "lines": [
         "Yo me rindo a ti,",
         "yo me rindo a ti;",
-        "mis flaquezas, mis pecados,",
+        "mis flaquezas,",
+        "mis pecados,",
         "todo rindo a ti."
       ],
-      "text": "Yo me rindo a ti,\nyo me rindo a ti;\nmis flaquezas, mis pecados,\ntodo rindo a ti.",
+      "text": "Yo me rindo a ti,\nyo me rindo a ti;\nmis flaquezas,\nmis pecados,\ntodo rindo a ti.",
       "rawTimestamp": "01:32:00",
       "startMs": 92000,
       "endMs": 115000,
@@ -116,10 +118,11 @@
       "lines": [
         "Yo me rindo a ti,",
         "yo me rindo a ti;",
-        "mis flaquezas, mis pecados,",
+        "mis flaquezas,",
+        "mis pecados,",
         "todo rindo a ti."
       ],
-      "text": "Yo me rindo a ti,\nyo me rindo a ti;\nmis flaquezas, mis pecados,\ntodo rindo a ti.",
+      "text": "Yo me rindo a ti,\nyo me rindo a ti;\nmis flaquezas,\nmis pecados,\ntodo rindo a ti.",
       "rawTimestamp": "02:19:00",
       "startMs": 139000,
       "endMs": 161000,
@@ -130,12 +133,12 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "iOh, qué gozo encuentro en Cristo!",
-        "iCuánta paz a mi alma da!",
+        "¡Oh, qué gozo encuentro en Cristo!",
+        "¡Cuánta paz a mi alma da!",
         "A su causa me consagro,",
         "y su amor mi amor será."
       ],
-      "text": "iOh, qué gozo encuentro en Cristo!\niCuánta paz a mi alma da!\nA su causa me consagro,\ny su amor mi amor será.",
+      "text": "¡Oh, qué gozo encuentro en Cristo!\n¡Cuánta paz a mi alma da!\nA su causa me consagro,\ny su amor mi amor será.",
       "rawTimestamp": "02:41:00",
       "startMs": 161000,
       "endMs": 186000,
@@ -148,10 +151,11 @@
       "lines": [
         "Yo me rindo a ti,",
         "yo me rindo a ti;",
-        "mis flaquezas, mis pecados,",
+        "mis flaquezas,",
+        "mis pecados,",
         "todo rindo a ti."
       ],
-      "text": "Yo me rindo a ti,\nyo me rindo a ti;\nmis flaquezas, mis pecados,\ntodo rindo a ti.",
+      "text": "Yo me rindo a ti,\nyo me rindo a ti;\nmis flaquezas,\nmis pecados,\ntodo rindo a ti.",
       "rawTimestamp": "03:06:00",
       "startMs": 186000,
       "endMs": 216685,

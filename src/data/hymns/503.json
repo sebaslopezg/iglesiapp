@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Oh Dios, que deseas la vida",
-        "y el bien",
+        "Oh Dios, que deseas la vida y el bien",
         "de todos tus hijos mortales;"
       ],
-      "text": "Oh Dios, que deseas la vida\ny el bien\nde todos tus hijos mortales;",
+      "text": "Oh Dios, que deseas la vida y el bien\nde todos tus hijos mortales;",
       "rawTimestamp": "00:05:00",
       "startMs": 5000,
       "endMs": 22000,
@@ -79,11 +78,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Al sanar al enfermo y calmar el",
-        "dolor,",
+        "Al sanar al enfermo y calmar el dolor,",
         "impartan, Señor, tu amor;"
       ],
-      "text": "Al sanar al enfermo y calmar el\ndolor,\nimpartan, Señor, tu amor;",
+      "text": "Al sanar al enfermo y calmar el dolor,\nimpartan, Señor, tu amor;",
       "rawTimestamp": "01:10:00",
       "startMs": 70000,
       "endMs": 86000,

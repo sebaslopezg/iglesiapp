@@ -34,13 +34,12 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "En la Tierra adonde iré",
+        "En la tierra adonde iré",
         "muerte y llanto no habrá;",
         "gozo eterno allí tendré,",
-        "y no hay noche allá.",
-        "..v--rx"
+        "y no hay noche allá."
       ],
-      "text": "En la Tierra adonde iré\nmuerte y llanto no habrá;\ngozo eterno allí tendré,\ny no hay noche allá.\n..v--rx",
+      "text": "En la tierra adonde iré\nmuerte y llanto no habrá;\ngozo eterno allí tendré,\ny no hay noche allá.",
       "rawTimestamp": "00:09:00",
       "startMs": 9000,
       "endMs": 30000,

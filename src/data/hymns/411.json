@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Bajo sus alas iseguro descanso!",
-        "Aunque anochece y amaga el",
-        "turbión,"
+        "Bajo sus alas ¡seguro descanso!",
+        "Aunque anochece y amaga el turbión,"
       ],
-      "text": "Bajo sus alas iseguro descanso!\nAunque anochece y amaga el\nturbión,",
+      "text": "Bajo sus alas ¡seguro descanso!\nAunque anochece y amaga el turbión,",
       "rawTimestamp": "00:17:00",
       "startMs": 17000,
       "endMs": 34000,
@@ -79,10 +78,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Bajo sus alas jeterno refugio!",
+        "Bajo sus alas ¡eterno refugio!",
         "Tanto lo anhela este fiel corazón."
       ],
-      "text": "Bajo sus alas jeterno refugio!\nTanto lo anhela este fiel corazón.",
+      "text": "Bajo sus alas ¡eterno refugio!\nTanto lo anhela este fiel corazón.",
       "rawTimestamp": "01:22:00",
       "startMs": 82000,
       "endMs": 98000,
@@ -93,11 +92,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Si para mí no hay remedio en la",
-        "tierra,",
+        "Si para mí no hay remedio en la tierra,",
         "Cristo me sana y me da bendición."
       ],
-      "text": "Si para mí no hay remedio en la\ntierra,\nCristo me sana y me da bendición.",
+      "text": "Si para mí no hay remedio en la tierra,\nCristo me sana y me da bendición.",
       "rawTimestamp": "01:38:00",
       "startMs": 98000,
       "endMs": 114000,
@@ -124,11 +122,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "Bajo sus alas placer indecible!",
-        "Me escondo aquí mientras pase",
-        "mi afán."
+        "Bajo sus alas ¡placer indecible!",
+        "Me escondo aquí mientras pase mi afán."
       ],
-      "text": "Bajo sus alas placer indecible!\nMe escondo aquí mientras pase\nmi afán.",
+      "text": "Bajo sus alas ¡placer indecible!\nMe escondo aquí mientras pase mi afán.",
       "rawTimestamp": "02:26:00",
       "startMs": 146000,
       "endMs": 163000,
@@ -139,11 +136,10 @@
       "kind": "stanza",
       "label": "Estrofa 7",
       "lines": [
-        "Fiel protección de mi fiero",
-        "enemigo,",
+        "Fiel protección de mi fiero enemigo,",
         "paz y salud me proporcionarán."
       ],
-      "text": "Fiel protección de mi fiero\nenemigo,\npaz y salud me proporcionarán.",
+      "text": "Fiel protección de mi fiero enemigo,\npaz y salud me proporcionarán.",
       "rawTimestamp": "02:43:00",
       "startMs": 163000,
       "endMs": 179000,

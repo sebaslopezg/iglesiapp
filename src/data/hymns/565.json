@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "iVe, ve oh Sion!, tu gran destino",
-        "cumple;",
+        "¡Ve, ve oh Sion!, tu gran destino cumple;",
         "que Dios es luz al mundo proclamad;"
       ],
-      "text": "iVe, ve oh Sion!, tu gran destino\ncumple;\nque Dios es luz al mundo proclamad;",
+      "text": "¡Ve, ve oh Sion!, tu gran destino cumple;\nque Dios es luz al mundo proclamad;",
       "rawTimestamp": "00:43:00",
       "startMs": 43000,
       "endMs": 63000,
@@ -49,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "que el Hacedor de las naciones",
-        "quiere",
-        "que nadie muera en densa",
-        "oscuridad."
+        "que el Hacedor de las naciones quiere",
+        "que nadie muera en densa oscuridad."
       ],
-      "text": "que el Hacedor de las naciones\nquiere\nque nadie muera en densa\noscuridad.",
+      "text": "que el Hacedor de las naciones quiere\nque nadie muera en densa oscuridad.",
       "rawTimestamp": "01:03:00",
       "startMs": 63000,
       "endMs": 81000,
@@ -66,10 +63,9 @@
       "label": "Coro",
       "lines": [
         "Alegres nuevas al mundo dad,",
-        "nuevas de redención, de amor y",
-        "libertad."
+        "nuevas de redención, de amor y libertad."
       ],
-      "text": "Alegres nuevas al mundo dad,\nnuevas de redención, de amor y\nlibertad.",
+      "text": "Alegres nuevas al mundo dad,\nnuevas de redención, de amor y libertad.",
       "rawTimestamp": "01:21:00",
       "startMs": 81000,
       "endMs": 100000,
@@ -80,12 +76,12 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Ve cuántos mi les yacen todavía",
+        "Ve cuántos miles yacen todavía",
         "en las oscuras cárceles del mal;",
         "no saben que de Cristo la agonía",
         "fue para darles vida celestial."
       ],
-      "text": "Ve cuántos mi les yacen todavía\nen las oscuras cárceles del mal;\nno saben que de Cristo la agonía\nfue para darles vida celestial.",
+      "text": "Ve cuántos miles yacen todavía\nen las oscuras cárceles del mal;\nno saben que de Cristo la agonía\nfue para darles vida celestial.",
       "rawTimestamp": "01:40:00",
       "startMs": 100000,
       "endMs": 139000,
@@ -97,10 +93,9 @@
       "label": "Coro",
       "lines": [
         "Alegres nuevas al mundo dad,",
-        "nuevas de redención, de amor y",
-        "libertad."
+        "nuevas de redención, de amor y libertad."
       ],
-      "text": "Alegres nuevas al mundo dad,\nnuevas de redención, de amor y\nlibertad.",
+      "text": "Alegres nuevas al mundo dad,\nnuevas de redención, de amor y libertad.",
       "rawTimestamp": "02:19:00",
       "startMs": 139000,
       "endMs": 159000,
@@ -126,10 +121,9 @@
       "label": "Estrofa 4",
       "lines": [
         "Sé fiel, si no culpable quieres verte",
-        "de que se pierda lo que Dios",
-        "compró."
+        "de que se pierda lo que Dios compró."
       ],
-      "text": "Sé fiel, si no culpable quieres verte\nde que se pierda lo que Dios\ncompró.",
+      "text": "Sé fiel, si no culpable quieres verte\nde que se pierda lo que Dios compró.",
       "rawTimestamp": "02:59:00",
       "startMs": 179000,
       "endMs": 197000,
@@ -141,10 +135,9 @@
       "label": "Coro",
       "lines": [
         "Alegres nuevas al mundo dad,",
-        "nuevas de redención, de amor y",
-        "libertad."
+        "nuevas de redención, de amor y libertad."
       ],
-      "text": "Alegres nuevas al mundo dad,\nnuevas de redención, de amor y\nlibertad.",
+      "text": "Alegres nuevas al mundo dad,\nnuevas de redención, de amor y libertad.",
       "rawTimestamp": "03:17:00",
       "startMs": 197000,
       "endMs": 217000,
@@ -172,10 +165,9 @@
       "label": "Coro",
       "lines": [
         "Alegres nuevas al mundo dad,",
-        "nuevas de redención, de amor y",
-        "libertad."
+        "nuevas de redención, de amor y libertad."
       ],
-      "text": "Alegres nuevas al mundo dad,\nnuevas de redención, de amor y\nlibertad.",
+      "text": "Alegres nuevas al mundo dad,\nnuevas de redención, de amor y libertad.",
       "rawTimestamp": "04:15:00",
       "startMs": 255000,
       "endMs": 280529,

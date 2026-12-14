@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Por nuestro Señor, unidos en",
-        "verdad,",
+        "Por nuestro Señor, unidos en verdad,",
         "lo adoramos con fervor."
       ],
-      "text": "Por nuestro Señor, unidos en\nverdad,\nlo adoramos con fervor.",
+      "text": "Por nuestro Señor, unidos en verdad,\nlo adoramos con fervor.",
       "rawTimestamp": "00:11:00",
       "startMs": 11000,
       "endMs": 25000,
@@ -77,11 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Contigo, yo quiero cantar en el",
-        "cielo;",
+        "Contigo, yo quiero cantar en el cielo;",
         "vamos, mi hermano, al hogar."
       ],
-      "text": "Contigo, yo quiero cantar en el\ncielo;\nvamos, mi hermano, al hogar.",
+      "text": "Contigo, yo quiero cantar en el cielo;\nvamos, mi hermano, al hogar.",
       "rawTimestamp": "00:51:00",
       "startMs": 51000,
       "endMs": 65000,
@@ -94,10 +92,10 @@
       "lines": [
         "Al gran capitán habremos de seguir;",
         "la gran victoria cerca está.",
-        "Sin vacilación al cielo vamos, sí;",
-        "que nadie falte allá."
+        "Sin vacilación al cielo vamos,",
+        "sí; que nadie falte allá."
       ],
-      "text": "Al gran capitán habremos de seguir;\nla gran victoria cerca está.\nSin vacilación al cielo vamos, sí;\nque nadie falte allá.",
+      "text": "Al gran capitán habremos de seguir;\nla gran victoria cerca está.\nSin vacilación al cielo vamos,\nsí; que nadie falte allá.",
       "rawTimestamp": "01:05:00",
       "startMs": 65000,
       "endMs": 91000,
@@ -122,11 +120,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "Contigo, yo quiero cantar en el",
-        "cielo;",
+        "Contigo, yo quiero cantar en el cielo;",
         "vamos, mi hermano, al hogar."
       ],
-      "text": "Contigo, yo quiero cantar en el\ncielo;\nvamos, mi hermano, al hogar.",
+      "text": "Contigo, yo quiero cantar en el cielo;\nvamos, mi hermano, al hogar.",
       "rawTimestamp": "01:45:00",
       "startMs": 105000,
       "endMs": 123402,

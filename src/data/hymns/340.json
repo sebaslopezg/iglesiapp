@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "iOh, qué música divina se oye",
-        "desde el mar!",
-        "Embelesa los sentidos esta dulce",
-        "canción."
+        "¡Oh, qué música divina se oye desde el mar!",
+        "Embelesa los sentidos esta dulce canción."
       ],
-      "text": "iOh, qué música divina se oye\ndesde el mar!\nEmbelesa los sentidos esta dulce\ncanción.",
+      "text": "¡Oh, qué música divina se oye desde el mar!\nEmbelesa los sentidos esta dulce canción.",
       "rawTimestamp": "00:07:00",
       "startMs": 7000,
       "endMs": 24000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Son las voces celestiales, que me",
-        "invitan a cantar,",
-        "y me dan la bienvenida a la",
-        "celestial mansión."
+        "Son las voces celestiales, que me invitan a cantar,",
+        "y me dan la bienvenida a la celestial mansión."
       ],
-      "text": "Son las voces celestiales, que me\ninvitan a cantar,\ny me dan la bienvenida a la\ncelestial mansión.",
+      "text": "Son las voces celestiales, que me invitan a cantar,\ny me dan la bienvenida a la celestial mansión.",
       "rawTimestamp": "00:24:00",
       "startMs": 24000,
       "endMs": 43000,
@@ -66,12 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "A orillas del Jordán estoy,",
-        "meditando en Jesús;",
-        "y ansiosamente anhelo ya su",
-        "mano estrechar."
+        "A orillas del Jordán estoy, meditando en Jesús;",
+        "y ansiosamente anhelo ya su mano estrechar."
       ],
-      "text": "A orillas del Jordán estoy,\nmeditando en Jesús;\ny ansiosamente anhelo ya su\nmano estrechar.",
+      "text": "A orillas del Jordán estoy, meditando en Jesús;\ny ansiosamente anhelo ya su mano estrechar.",
       "rawTimestamp": "00:43:00",
       "startMs": 43000,
       "endMs": 60000,
@@ -82,12 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Yo te ruego que envíes a tus",
-        "ángeles de luz;",
-        "haz que pueda yo unirme a",
-        "ese canto sin par."
+        "Yo te ruego que envíes a tus ángeles de luz;",
+        "haz que pueda yo unirme a ese canto sin par."
       ],
-      "text": "Yo te ruego que envíes a tus\nángeles de luz;\nhaz que pueda yo unirme a\nese canto sin par.",
+      "text": "Yo te ruego que envíes a tus ángeles de luz;\nhaz que pueda yo unirme a ese canto sin par.",
       "rawTimestamp": "01:00:00",
       "startMs": 60000,
       "endMs": 79000,
@@ -98,12 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "Aun con aguas muy profundas y un",
-        "gran vendaval;",
-        "si Jesús me lo permite, los abismos",
-        "cruzaré."
+        "Aun con aguas muy profundas y un gran vendaval;",
+        "si Jesús me lo permite, los abismos cruzaré."
       ],
-      "text": "Aun con aguas muy profundas y un\ngran vendaval;\nsi Jesús me lo permite, los abismos\ncruzaré.",
+      "text": "Aun con aguas muy profundas y un gran vendaval;\nsi Jesús me lo permite, los abismos cruzaré.",
       "rawTimestamp": "01:19:00",
       "startMs": 79000,
       "endMs": 97000,
@@ -114,12 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "Pues su música divina es sublime,",
-        "sin igual;",
-        "quiero unirme al gran coro",
-        "y a Cristo cantaré."
+        "Pues su música divina es sublime, sin igual;",
+        "quiero unirme al gran coro y a Cristo cantaré."
       ],
-      "text": "Pues su música divina es sublime,\nsin igual;\nquiero unirme al gran coro\ny a Cristo cantaré.",
+      "text": "Pues su música divina es sublime, sin igual;\nquiero unirme al gran coro y a Cristo cantaré.",
       "rawTimestamp": "01:37:00",
       "startMs": 97000,
       "endMs": 133433,

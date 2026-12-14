@@ -49,11 +49,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Tú me guías por las sendas de",
-        "esta vi da,",
+        "Tú me guías por las sendas de esta vida,",
         "a tu lado nada faltará."
       ],
-      "text": "Tú me guías por las sendas de\nesta vi da,\na tu lado nada faltará.",
+      "text": "Tú me guías por las sendas de esta vida,\na tu lado nada faltará.",
       "rawTimestamp": "00:32:00",
       "startMs": 32000,
       "endMs": 47000,
@@ -109,11 +108,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "Tú me guías por las sendas de",
-        "esta vi da,",
+        "Tú me guías por las sendas de esta vida,",
         "a tu lado nada faltará."
       ],
-      "text": "Tú me guías por las sendas de\nesta vi da,\na tu lado nada faltará.",
+      "text": "Tú me guías por las sendas de esta vida,\na tu lado nada faltará.",
       "rawTimestamp": "01:37:00",
       "startMs": 97000,
       "endMs": 113000,
@@ -139,11 +137,11 @@
       "kind": "stanza",
       "label": "Estrofa 8",
       "lines": [
-        "Portu gracia, te imploro",
+        "Por tu gracia, te imploro",
         "que transformes hoy mi vida",
         "con tu bendición."
       ],
-      "text": "Portu gracia, te imploro\nque transformes hoy mi vida\ncon tu bendición.",
+      "text": "Por tu gracia, te imploro\nque transformes hoy mi vida\ncon tu bendición.",
       "rawTimestamp": "02:09:00",
       "startMs": 129000,
       "endMs": 156656,

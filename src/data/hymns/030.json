@@ -52,10 +52,10 @@
       "lines": [
         "Abre mi oído,",
         "hoy quiero escucharte.",
-        "iAbre mis ojos",
+        "¡Abre mis ojos",
         "para contemplarte!"
       ],
-      "text": "Abre mi oído,\nhoy quiero escucharte.\niAbre mis ojos\npara contemplarte!",
+      "text": "Abre mi oído,\nhoy quiero escucharte.\n¡Abre mis ojos\npara contemplarte!",
       "rawTimestamp": "00:44:00",
       "startMs": 44000,
       "endMs": 66596,

@@ -37,9 +37,9 @@
         "Puedo oír tu voz llamando,",
         "suavemente susurrando,",
         "que a mi alma está hablando:",
-        "\"Trae tu cruz y ven en pos de mí\"."
+        "“Trae tu cruz y ven en pos de mí”."
       ],
-      "text": "Puedo oír tu voz llamando,\nsuavemente susurrando,\nque a mi alma está hablando:\n\"Trae tu cruz y ven en pos de mí\".",
+      "text": "Puedo oír tu voz llamando,\nsuavemente susurrando,\nque a mi alma está hablando:\n“Trae tu cruz y ven en pos de mí”.",
       "rawTimestamp": "00:14:00",
       "startMs": 14000,
       "endMs": 46000,
@@ -66,12 +66,12 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Sufriré porti, Maestro.",
+        "Sufriré por ti, Maestro.",
         "Si el camino es siniestro",
         "tú serás refugio nuestro;",
         "moriré contigo, mi Jesús."
       ],
-      "text": "Sufriré porti, Maestro.\nSi el camino es siniestro\ntú serás refugio nuestro;\nmoriré contigo, mi Jesús.",
+      "text": "Sufriré por ti, Maestro.\nSi el camino es siniestro\ntú serás refugio nuestro;\nmoriré contigo, mi Jesús.",
       "rawTimestamp": "01:18:00",
       "startMs": 78000,
       "endMs": 110000,

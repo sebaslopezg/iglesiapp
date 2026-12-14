@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Salvo en los tiernos brazos",
-        "de mi Jesús seré,",
-        "y en su amoroso pecho",
-        "siempre reposaré."
+        "Salvo en los tiernos brazos de mi Jesús seré,",
+        "y en su amoroso pecho siempre reposaré."
       ],
-      "text": "Salvo en los tiernos brazos\nde mi Jesús seré,\ny en su amoroso pecho\nsiempre reposaré.",
+      "text": "Salvo en los tiernos brazos de mi Jesús seré,\ny en su amoroso pecho siempre reposaré.",
       "rawTimestamp": "00:07:00",
       "startMs": 7000,
       "endMs": 27000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Este es sin duda el eco",
-        "de celestial canción,",
-        "que de inefable gozo",
-        "llena mi corazón."
+        "Este es sin duda el eco de celestial canción,",
+        "que de inefable gozo llena mi corazón."
       ],
-      "text": "Este es sin duda el eco\nde celestial canción,\nque de inefable gozo\nllena mi corazón.",
+      "text": "Este es sin duda el eco de celestial canción,\nque de inefable gozo llena mi corazón.",
       "rawTimestamp": "00:27:00",
       "startMs": 27000,
       "endMs": 47000,
@@ -82,12 +78,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "En sus amantes brazos",
-        "hallo solicitud;",
-        "líbrame de tristeza,",
-        "líbrame de inquietud."
+        "En sus amantes brazos hallo solicitud;",
+        "líbrame de tristeza, líbrame de inquietud."
       ],
-      "text": "En sus amantes brazos\nhallo solicitud;\nlíbrame de tristeza,\nlíbrame de inquietud.",
+      "text": "En sus amantes brazos hallo solicitud;\nlíbrame de tristeza, líbrame de inquietud.",
       "rawTimestamp": "01:08:00",
       "startMs": 68000,
       "endMs": 88000,
@@ -98,12 +92,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "Y si vinieren pruebas,",
-        "fáci les pasarán;",
-        "lágrimas si vertiere,",
-        "pronto se enjugarán."
+        "Y si vinieren pruebas, fáciles pasarán;",
+        "lágrimas si vertiere, pronto se enjugarán."
       ],
-      "text": "Y si vinieren pruebas,\nfáci les pasarán;\nlágrimas si vertiere,\npronto se enjugarán.",
+      "text": "Y si vinieren pruebas, fáciles pasarán;\nlágrimas si vertiere, pronto se enjugarán.",
       "rawTimestamp": "01:28:00",
       "startMs": 88000,
       "endMs": 108000,
@@ -130,12 +122,10 @@
       "kind": "stanza",
       "label": "Estrofa 7",
       "lines": [
-        "Y cruzaré la noche",
-        "lóbrega, sin temor,",
-        "hasta que venga el día",
-        "de perennal fulgor."
+        "Y cruzaré la noche lóbrega, sin temor,",
+        "hasta que venga el día de perennal fulgor."
       ],
-      "text": "Y cruzaré la noche\nlóbrega, sin temor,\nhasta que venga el día\nde perennal fulgor.",
+      "text": "Y cruzaré la noche lóbrega, sin temor,\nhasta que venga el día de perennal fulgor.",
       "rawTimestamp": "02:08:00",
       "startMs": 128000,
       "endMs": 148000,
@@ -146,12 +136,10 @@
       "kind": "stanza",
       "label": "Estrofa 8",
       "lines": [
-        "iCuán placentero entonces",
-        "con él será morar,",
-        "y en la mansión de gloria",
-        "siempre con él reinar!"
+        "¡Cuán placentero entonces con él será morar,",
+        "y en la mansión de gloria siempre con él reinar!"
       ],
-      "text": "iCuán placentero entonces\ncon él será morar,\ny en la mansión de gloria\nsiempre con él reinar!",
+      "text": "¡Cuán placentero entonces con él será morar,\ny en la mansión de gloria siempre con él reinar!",
       "rawTimestamp": "02:28:00",
       "startMs": 148000,
       "endMs": 168000,

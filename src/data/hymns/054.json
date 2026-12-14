@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Tan bueno es Dios,",
-        "tan bueno es Dios,",
-        "tan bueno es Dios,",
-        "bueno para mí."
+        "Tan bueno es Dios, tan bueno es Dios,",
+        "tan bueno es Dios, bueno para mí."
       ],
-      "text": "Tan bueno es Dios,\ntan bueno es Dios,\ntan bueno es Dios,\nbueno para mí.",
+      "text": "Tan bueno es Dios, tan bueno es Dios,\ntan bueno es Dios, bueno para mí.",
       "rawTimestamp": "00:08:00",
       "startMs": 8000,
       "endMs": 27000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Cristo es real,",
-        "Cristo es real,",
-        "Cristo es real,",
-        "es real en mí."
+        "Cristo es real, Cristo es real,",
+        "Cristo es real, es real en mí."
       ],
-      "text": "Cristo es real,\nCristo es real,\nCristo es real,\nes real en mí.",
+      "text": "Cristo es real, Cristo es real,\nCristo es real, es real en mí.",
       "rawTimestamp": "00:27:00",
       "startMs": 27000,
       "endMs": 47000,
@@ -66,12 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Pronto él vendrá,",
-        "pronto él vendrá,",
-        "pronto él vendrá,",
-        "él vendrá por mí."
+        "Pronto él vendrá, pronto él vendrá,",
+        "pronto él vendrá, él vendrá por mí."
       ],
-      "text": "Pronto él vendrá,\npronto él vendrá,\npronto él vendrá,\nél vendrá por mí.",
+      "text": "Pronto él vendrá, pronto él vendrá,\npronto él vendrá, él vendrá por mí.",
       "rawTimestamp": "00:47:00",
       "startMs": 47000,
       "endMs": 70974,

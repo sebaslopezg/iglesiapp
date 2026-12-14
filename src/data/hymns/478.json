@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Sé fiel siempre, hermano, Jesús",
-        "volverá.",
+        "Sé fiel siempre, hermano, Jesús volverá.",
         "La espera se acerca al final."
       ],
-      "text": "Sé fiel siempre, hermano, Jesús\nvolverá.\nLa espera se acerca al final.",
+      "text": "Sé fiel siempre, hermano, Jesús volverá.\nLa espera se acerca al final.",
       "rawTimestamp": "00:08:00",
       "startMs": 8000,
       "endMs": 19000,
@@ -49,12 +48,11 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Muy pronto estarás junto a él más",
-        "allá,",
+        "Muy pronto estarás junto a él más allá,",
         "cantando su himno triunfal.",
-        "Hermano, sé fiel, permanece leal"
+        "Hermano, sé fiel. permanece leal"
       ],
-      "text": "Muy pronto estarás junto a él más\nallá,\ncantando su himno triunfal.\nHermano, sé fiel, permanece leal",
+      "text": "Muy pronto estarás junto a él más allá,\ncantando su himno triunfal.\nHermano, sé fiel. permanece leal",
       "rawTimestamp": "00:19:00",
       "startMs": 19000,
       "endMs": 35000,
@@ -80,11 +78,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Sé fiel siempre, hermano. La Santa",
-        "Ciudad",
+        "Sé fiel siempre, hermano. La Santa Ciudad",
         "que Cristo nos fue a preparar"
       ],
-      "text": "Sé fiel siempre, hermano. La Santa\nCiudad\nque Cristo nos fue a preparar",
+      "text": "Sé fiel siempre, hermano. La Santa Ciudad\nque Cristo nos fue a preparar",
       "rawTimestamp": "00:50:00",
       "startMs": 50000,
       "endMs": 61000,
@@ -95,11 +92,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "portales de perla abrirá en",
-        "brevedad,",
+        "portales de perla abrirá en brevedad,",
         "con júbilo, de par en par."
       ],
-      "text": "portales de perla abrirá en\nbrevedad,\ncon júbilo, de par en par.",
+      "text": "portales de perla abrirá en brevedad,\ncon júbilo, de par en par.",
       "rawTimestamp": "01:01:00",
       "startMs": 61000,
       "endMs": 71000,
@@ -126,11 +122,10 @@
       "kind": "stanza",
       "label": "Estrofa 13",
       "lines": [
-        "Sé fiel, siempre, hermano, que la",
-        "eternidad",
+        "Sé fiel, siempre, hermano, que la eternidad",
         "tendrás tras luchar y vencer."
       ],
-      "text": "Sé fiel, siempre, hermano, que la\neternidad\ntendrás tras luchar y vencer.",
+      "text": "Sé fiel, siempre, hermano, que la eternidad\ntendrás tras luchar y vencer.",
       "rawTimestamp": "01:32:00",
       "startMs": 92000,
       "endMs": 103000,
@@ -157,11 +152,11 @@
       "label": "Estrofa 14",
       "lines": [
         "al buen Salvador pronunciar:",
-        "\"Muy bien, siervo fiel,",
+        "“Muy bien, siervo fiel,",
         "es la hora de entrar",
-        "al gozo eternal del Señor\"."
+        "al gozo eternal del Señor”."
       ],
-      "text": "al buen Salvador pronunciar:\n\"Muy bien, siervo fiel,\nes la hora de entrar\nal gozo eternal del Señor\".",
+      "text": "al buen Salvador pronunciar:\n“Muy bien, siervo fiel,\nes la hora de entrar\nal gozo eternal del Señor”.",
       "rawTimestamp": "01:59:00",
       "startMs": 119000,
       "endMs": 140826,

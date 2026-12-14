@@ -48,11 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Ven, anímanos; ven,",
-        "transfórmanos;",
+        "Ven, anímanos; ven, transfórmanos;",
         "Señor, con tu poder y gloria."
       ],
-      "text": "Ven, anímanos; ven,\ntransfórmanos;\nSeñor, con tu poder y gloria.",
+      "text": "Ven, anímanos; ven, transfórmanos;\nSeñor, con tu poder y gloria.",
       "rawTimestamp": "00:30:00",
       "startMs": 30000,
       "endMs": 45000,
@@ -79,12 +78,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Ven, ayúdanos; ven,",
-        "consuélanos;",
-        "Señor, concédenos tu",
-        "dulce paz."
+        "Ven, ayúdanos; ven, consuélanos;",
+        "Señor, concédenos tu dulce paz."
       ],
-      "text": "Ven, ayúdanos; ven,\nconsuélanos;\nSeñor, concédenos tu\ndulce paz.",
+      "text": "Ven, ayúdanos; ven, consuélanos;\nSeñor, concédenos tu dulce paz.",
       "rawTimestamp": "01:14:00",
       "startMs": 74000,
       "endMs": 90000,

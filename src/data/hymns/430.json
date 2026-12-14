@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Solo no estoy, pues Cristo",
-        "me acompaña",
-        "por todas partes dondequiera",
-        "voy."
+        "Solo no estoy, pues Cristo me acompaña",
+        "por todas partes donde quiera voy."
       ],
-      "text": "Solo no estoy, pues Cristo\nme acompaña\npor todas partes dondequiera\nvoy.",
+      "text": "Solo no estoy, pues Cristo me acompaña\npor todas partes donde quiera voy.",
       "rawTimestamp": "00:11:00",
       "startMs": 11000,
       "endMs": 26000,
@@ -50,11 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Mi corazón se alegra con su gracia;",
-        "a cuantos quieran él les da su",
-        "amor."
+        "Mi corazón se alegra con su gracia:",
+        "a cuantos quieran él les da su amor."
       ],
-      "text": "Mi corazón se alegra con su gracia;\na cuantos quieran él les da su\namor.",
+      "text": "Mi corazón se alegra con su gracia:\na cuantos quieran él les da su amor.",
       "rawTimestamp": "00:26:00",
       "startMs": 26000,
       "endMs": 39000,
@@ -68,9 +65,9 @@
         "Solo no estoy, Jesús está a mi lado;",
         "en él hallé amigo sin igual.",
         "De tal amigo apoyo y guía tengo;",
-        "solo no estoy, Jesús conmigo está"
+        "solo no estoy, Jesús conmigo está."
       ],
-      "text": "Solo no estoy, Jesús está a mi lado;\nen él hallé amigo sin igual.\nDe tal amigo apoyo y guía tengo;\nsolo no estoy, Jesús conmigo está",
+      "text": "Solo no estoy, Jesús está a mi lado;\nen él hallé amigo sin igual.\nDe tal amigo apoyo y guía tengo;\nsolo no estoy, Jesús conmigo está.",
       "rawTimestamp": "00:39:00",
       "startMs": 39000,
       "endMs": 67000,
@@ -81,12 +78,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Solo no estoy, incluso en la",
-        "tormenta,",
-        "cuando me acosan vientos de",
-        "aflicción."
+        "Solo no estoy, incluso en la tormenta,",
+        "cuando me acosan vientos de aflicción."
       ],
-      "text": "Solo no estoy, incluso en la\ntormenta,\ncuando me acosan vientos de\naflicción.",
+      "text": "Solo no estoy, incluso en la tormenta,\ncuando me acosan vientos de aflicción.",
       "rawTimestamp": "01:07:00",
       "startMs": 67000,
       "endMs": 81000,
@@ -97,11 +92,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "Seguro estoy pues sé que va",
-        "conmigo",
+        "Seguro estoy pues sé que va conmigo",
         "y en sus brazos él me llevará."
       ],
-      "text": "Seguro estoy pues sé que va\nconmigo\ny en sus brazos él me llevará.",
+      "text": "Seguro estoy pues sé que va conmigo\ny en sus brazos él me llevará.",
       "rawTimestamp": "01:21:00",
       "startMs": 81000,
       "endMs": 95000,
@@ -115,9 +109,9 @@
         "Solo no estoy, Jesús está a mi lado;",
         "en él hallé amigo sin igual.",
         "De tal amigo apoyo y guía tengo;",
-        "solo no estoy, Jesús conmigo está"
+        "solo no estoy, Jesús conmigo está."
       ],
-      "text": "Solo no estoy, Jesús está a mi lado;\nen él hallé amigo sin igual.\nDe tal amigo apoyo y guía tengo;\nsolo no estoy, Jesús conmigo está",
+      "text": "Solo no estoy, Jesús está a mi lado;\nen él hallé amigo sin igual.\nDe tal amigo apoyo y guía tengo;\nsolo no estoy, Jesús conmigo está.",
       "rawTimestamp": "01:35:00",
       "startMs": 95000,
       "endMs": 147252,

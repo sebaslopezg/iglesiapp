@@ -96,10 +96,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "los hijos del gran Reyv",
+        "los hijos del gran Rey,",
         "los hijos del gran Rey."
       ],
-      "text": "los hijos del gran Reyv\nlos hijos del gran Rey.",
+      "text": "los hijos del gran Rey,\nlos hijos del gran Rey.",
       "rawTimestamp": "01:13:00",
       "startMs": 73000,
       "endMs": 81000,

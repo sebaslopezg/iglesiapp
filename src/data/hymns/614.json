@@ -34,12 +34,12 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Amen.",
-        "Amen.",
-        "Amen.",
-        "Amen, Amen, Amen."
+        "Amén.",
+        "Amén.",
+        "Amén.",
+        "Amén, Amén, Amén."
       ],
-      "text": "Amen.\nAmen.\nAmen.\nAmen, Amen, Amen.",
+      "text": "Amén.\nAmén.\nAmén.\nAmén, Amén, Amén.",
       "rawTimestamp": null,
       "startMs": null,
       "endMs": null,
@@ -50,11 +50,11 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Amen.",
-        "Amen, Amen.",
-        "Amen."
+        "Amén.",
+        "Amén, Amén.",
+        "Amén."
       ],
-      "text": "Amen.\nAmen, Amen.\nAmen.",
+      "text": "Amén.\nAmén, Amén.\nAmén.",
       "rawTimestamp": null,
       "startMs": null,
       "endMs": null,

@@ -34,12 +34,12 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Hay vida en mirar a la santa cruz.",
-        "Dice Jesús: \"Miradme a mí\".",
+        "Hay vida en mirar a la santa cruz,",
+        "Dice Jesús: “Miradme a mí”.",
         "Nada el mundo y sus glorias son;",
         "tesoros brillantes se ven allí."
       ],
-      "text": "Hay vida en mirar a la santa cruz.\nDice Jesús: \"Miradme a mí\".\nNada el mundo y sus glorias son;\ntesoros brillantes se ven allí.",
+      "text": "Hay vida en mirar a la santa cruz,\nDice Jesús: “Miradme a mí”.\nNada el mundo y sus glorias son;\ntesoros brillantes se ven allí.",
       "rawTimestamp": "00:10:00",
       "startMs": 10000,
       "endMs": 34000,
@@ -50,12 +50,12 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iOh, mirad, pues hallaréis",
+        "¡Oh, mirad, pues hallaréis",
         "vida eterna allá en la cruz!",
         "Salvación recibiréis",
-        "en el Redentor, Jesús."
+        "en el Redentor, Jesús,"
       ],
-      "text": "iOh, mirad, pues hallaréis\nvida eterna allá en la cruz!\nSalvación recibiréis\nen el Redentor, Jesús.",
+      "text": "¡Oh, mirad, pues hallaréis\nvida eterna allá en la cruz!\nSalvación recibiréis\nen el Redentor, Jesús,",
       "rawTimestamp": "00:34:00",
       "startMs": 34000,
       "endMs": 58000,
@@ -82,12 +82,12 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iOh, mirad, pues hallaréis",
+        "¡Oh, mirad, pues hallaréis",
         "vida eterna allá en la cruz!",
         "Salvación recibiréis",
-        "en el Redentor, Jesús."
+        "en el Redentor, Jesús,"
       ],
-      "text": "iOh, mirad, pues hallaréis\nvida eterna allá en la cruz!\nSalvación recibiréis\nen el Redentor, Jesús.",
+      "text": "¡Oh, mirad, pues hallaréis\nvida eterna allá en la cruz!\nSalvación recibiréis\nen el Redentor, Jesús,",
       "rawTimestamp": "01:22:00",
       "startMs": 82000,
       "endMs": 105000,
@@ -98,11 +98,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Mirando a Jesús, siempre",
-        "confiaré",
+        "Mirando a Jesús, siempre confiaré",
         "en sus promesas y poder;"
       ],
-      "text": "Mirando a Jesús, siempre\nconfiaré\nen sus promesas y poder;",
+      "text": "Mirando a Jesús, siempre confiaré\nen sus promesas y poder;",
       "rawTimestamp": "01:45:00",
       "startMs": 105000,
       "endMs": 118000,
@@ -114,10 +113,9 @@
       "label": "Estrofa 3",
       "lines": [
         "nunca vencido del mal seré;",
-        "el Cielo me ayuda a",
-        "obedecer."
+        "el Cielo me ayuda a obedecer."
       ],
-      "text": "nunca vencido del mal seré;\nel Cielo me ayuda a\nobedecer.",
+      "text": "nunca vencido del mal seré;\nel Cielo me ayuda a obedecer.",
       "rawTimestamp": "01:58:00",
       "startMs": 118000,
       "endMs": 130000,
@@ -128,12 +126,12 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iOh, mirad, pues hallaréis",
+        "¡Oh, mirad, pues hallaréis",
         "vida eterna allá en la cruz!",
         "Salvación recibiréis",
-        "en el Redentor, Jesús."
+        "en el Redentor, Jesús,"
       ],
-      "text": "iOh, mirad, pues hallaréis\nvida eterna allá en la cruz!\nSalvación recibiréis\nen el Redentor, Jesús.",
+      "text": "¡Oh, mirad, pues hallaréis\nvida eterna allá en la cruz!\nSalvación recibiréis\nen el Redentor, Jesús,",
       "rawTimestamp": "02:10:00",
       "startMs": 130000,
       "endMs": 159712,

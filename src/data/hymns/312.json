@@ -48,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "cuando justos y malos",
-        "separados quedarán.",
-        "iOh! hermano, ¿apercibido",
-        "estás?"
+        "cuando justos y malos separados quedarán.",
+        "¡Oh! hermano, ¿apercibido estás?"
       ],
-      "text": "cuando justos y malos\nseparados quedarán.\niOh! hermano, ¿apercibido\nestás?",
+      "text": "cuando justos y malos separados quedarán.\n¡Oh! hermano, ¿apercibido estás?",
       "rawTimestamp": "00:17:00",
       "startMs": 17000,
       "endMs": 27000,
@@ -64,11 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "¿Te hallas listo?,",
-        "¿te hallas listo para el fallo",
-        "del gran tribunal?"
+        "¿Te hallas listo?, ¿te hallas listo",
+        "para el fallo del gran tribunal?"
       ],
-      "text": "¿Te hallas listo?,\n¿te hallas listo para el fallo\ndel gran tribunal?",
+      "text": "¿Te hallas listo?, ¿te hallas listo\npara el fallo del gran tribunal?",
       "rawTimestamp": "00:27:00",
       "startMs": 27000,
       "endMs": 37000,
@@ -95,9 +92,9 @@
       "lines": [
         "Día triste viene, un día triste,",
         "día triste viene y cerca está,",
-        "cuando: \"Id pecadores,"
+        "cuando: “Id pecadores,"
       ],
-      "text": "Día triste viene, un día triste,\ndía triste viene y cerca está,\ncuando: \"Id pecadores,",
+      "text": "Día triste viene, un día triste,\ndía triste viene y cerca está,\ncuando: “Id pecadores,",
       "rawTimestamp": "00:47:00",
       "startMs": 47000,
       "endMs": 59000,
@@ -108,10 +105,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "no os conozco\", el Juez dirá.",
-        "iOh! hermano, ¿apercibido estás?"
+        "no os conozco”, el Juez dirá.",
+        "¡Oh! hermano, ¿apercibido estás?"
       ],
-      "text": "no os conozco\", el Juez dirá.\niOh! hermano, ¿apercibido estás?",
+      "text": "no os conozco”, el Juez dirá.\n¡Oh! hermano, ¿apercibido estás?",
       "rawTimestamp": "00:59:00",
       "startMs": 59000,
       "endMs": 67000,
@@ -122,11 +119,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "¿Te hallas listo?,",
-        "¿te hallas listo para el fallo",
-        "del gran tribunal?"
+        "¿Te hallas listo?, ¿te hallas listo",
+        "para el fallo del gran tribunal?"
       ],
-      "text": "¿Te hallas listo?,\n¿te hallas listo para el fallo\ndel gran tribunal?",
+      "text": "¿Te hallas listo?, ¿te hallas listo\npara el fallo del gran tribunal?",
       "rawTimestamp": "01:07:00",
       "startMs": 67000,
       "endMs": 77000,
@@ -167,9 +163,9 @@
       "label": "Estrofa 5",
       "lines": [
         "los que aman al Señor.",
-        "iOh! hermano, ¿apercibido estás?"
+        "¡Oh! hermano, ¿apercibido estás?"
       ],
-      "text": "los que aman al Señor.\niOh! hermano, ¿apercibido estás?",
+      "text": "los que aman al Señor.\n¡Oh! hermano, ¿apercibido estás?",
       "rawTimestamp": "01:39:00",
       "startMs": 99000,
       "endMs": 106000,
@@ -180,11 +176,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "¿Te hallas listo?,",
-        "¿te hallas listo para el fallo",
-        "del gran tribunal?"
+        "¿Te hallas listo?, ¿te hallas listo",
+        "para el fallo del gran tribunal?"
       ],
-      "text": "¿Te hallas listo?,\n¿te hallas listo para el fallo\ndel gran tribunal?",
+      "text": "¿Te hallas listo?, ¿te hallas listo\npara el fallo del gran tribunal?",
       "rawTimestamp": "01:46:00",
       "startMs": 106000,
       "endMs": 117000,

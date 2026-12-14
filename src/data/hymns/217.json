@@ -51,11 +51,11 @@
       "label": "Coro",
       "lines": [
         "Volveremos a cantar:",
-        "\"Él recibe al pecador\".",
+        "“Él recibe al pecador”.",
         "Claro hacedlo resonar:",
-        "\"Él recibe al pecador\"."
+        "“Él recibe al pecador”."
       ],
-      "text": "Volveremos a cantar:\n\"Él recibe al pecador\".\nClaro hacedlo resonar:\n\"Él recibe al pecador\".",
+      "text": "Volveremos a cantar:\n“Él recibe al pecador”.\nClaro hacedlo resonar:\n“Él recibe al pecador”.",
       "rawTimestamp": "00:38:00",
       "startMs": 38000,
       "endMs": 63000,
@@ -83,11 +83,11 @@
       "label": "Coro",
       "lines": [
         "Volveremos a cantar:",
-        "\"Él recibe al pecador\".",
+        "“Él recibe al pecador”.",
         "Claro hacedlo resonar:",
-        "\"Él recibe al pecador\"."
+        "“Él recibe al pecador”."
       ],
-      "text": "Volveremos a cantar:\n\"Él recibe al pecador\".\nClaro hacedlo resonar:\n\"Él recibe al pecador\".",
+      "text": "Volveremos a cantar:\n“Él recibe al pecador”.\nClaro hacedlo resonar:\n“Él recibe al pecador”.",
       "rawTimestamp": "01:21:00",
       "startMs": 81000,
       "endMs": 105000,
@@ -100,10 +100,10 @@
       "lines": [
         "Recibirte prometió,",
         "date prisa en acudir;",
-        "necesitas como yo",
-        "vida que él te hará vivir."
+        "necesitas como yo vida",
+        "que él te hará vivir."
       ],
-      "text": "Recibirte prometió,\ndate prisa en acudir;\nnecesitas como yo\nvida que él te hará vivir.",
+      "text": "Recibirte prometió,\ndate prisa en acudir;\nnecesitas como yo vida\nque él te hará vivir.",
       "rawTimestamp": "01:45:00",
       "startMs": 105000,
       "endMs": 124000,
@@ -115,11 +115,11 @@
       "label": "Coro",
       "lines": [
         "Volveremos a cantar:",
-        "\"Él recibe al pecador\".",
+        "“Él recibe al pecador”.",
         "Claro hacedlo resonar:",
-        "\"Él recibe al pecador\"."
+        "“Él recibe al pecador”."
       ],
-      "text": "Volveremos a cantar:\n\"Él recibe al pecador\".\nClaro hacedlo resonar:\n\"Él recibe al pecador\".",
+      "text": "Volveremos a cantar:\n“Él recibe al pecador”.\nClaro hacedlo resonar:\n“Él recibe al pecador”.",
       "rawTimestamp": "02:04:00",
       "startMs": 124000,
       "endMs": 164310,

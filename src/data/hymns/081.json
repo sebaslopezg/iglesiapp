@@ -36,10 +36,9 @@
       "lines": [
         "Noche de paz, noche de amor.",
         "Todo duerme en derredor.",
-        "Entre los astros que esparcen",
-        "su luz,"
+        "Entre los astros que esparcen su luz,"
       ],
-      "text": "Noche de paz, noche de amor.\nTodo duerme en derredor.\nEntre los astros que esparcen\nsu luz,",
+      "text": "Noche de paz, noche de amor.\nTodo duerme en derredor.\nEntre los astros que esparcen su luz,",
       "rawTimestamp": "00:11:00",
       "startMs": 11000,
       "endMs": 30000,
@@ -80,12 +79,11 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "gracias y glorias en gran",
-        "plenitud,",
+        "gracias y glorias en gran plenitud,",
         "por nuestro buen Redentor,",
         "por nuestro buen Redentor."
       ],
-      "text": "gracias y glorias en gran\nplenitud,\npor nuestro buen Redentor,\npor nuestro buen Redentor.",
+      "text": "gracias y glorias en gran plenitud,\npor nuestro buen Redentor,\npor nuestro buen Redentor.",
       "rawTimestamp": "01:09:00",
       "startMs": 69000,
       "endMs": 88000,

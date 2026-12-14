@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Cuando en la lucha me falte",
-        "poder,",
+        "Cuando en la lucha me falte poder,",
         "alguien sabrá, alguien sabrá."
       ],
-      "text": "Cuando en la lucha me falte\npoder,\nalguien sabrá, alguien sabrá.",
+      "text": "Cuando en la lucha me falte poder,\nalguien sabrá, alguien sabrá.",
       "rawTimestamp": "00:12:00",
       "startMs": 12000,
       "endMs": 29000,
@@ -49,11 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "¿Quién a mis ayes fin puede",
-        "poner?",
-        "Alguien sabrá: es Cristo."
+        "¿Quién a mis ayes fin puede poner?",
+        "alguien sabrá: es Cristo."
       ],
-      "text": "¿Quién a mis ayes fin puede\nponer?\nAlguien sabrá: es Cristo.",
+      "text": "¿Quién a mis ayes fin puede poner?\nalguien sabrá: es Cristo.",
       "rawTimestamp": "00:29:00",
       "startMs": 29000,
       "endMs": 44000,
@@ -65,12 +63,11 @@
       "label": "Estrofa 3",
       "lines": [
         "Alguien sabrá, alguien sabrá;",
-        "cuando me oprima y me tiente",
-        "Satán,",
+        "cuando me oprima y me tiente Satán,",
         "Cristo me guardará siempre;",
         "alguien sabrá, es Cristo."
       ],
-      "text": "Alguien sabrá, alguien sabrá;\ncuando me oprima y me tiente\nSatán,\nCristo me guardará siempre;\nalguien sabrá, es Cristo.",
+      "text": "Alguien sabrá, alguien sabrá;\ncuando me oprima y me tiente Satán,\nCristo me guardará siempre;\nalguien sabrá, es Cristo.",
       "rawTimestamp": "00:44:00",
       "startMs": 44000,
       "endMs": 75000,
@@ -83,11 +80,10 @@
       "lines": [
         "Olas de pruebas no las temeré;",
         "alguien sabrá, alguien sabrá;",
-        "pues cuando mi alma en las",
-        "sombras esté,",
+        "pues cuando mi alma en las sombras esté,",
         "alguien sabrá: es Cristo."
       ],
-      "text": "Olas de pruebas no las temeré;\nalguien sabrá, alguien sabrá;\npues cuando mi alma en las\nsombras esté,\nalguien sabrá: es Cristo.",
+      "text": "Olas de pruebas no las temeré;\nalguien sabrá, alguien sabrá;\npues cuando mi alma en las sombras esté,\nalguien sabrá: es Cristo.",
       "rawTimestamp": "01:15:00",
       "startMs": 75000,
       "endMs": 106000,
@@ -99,12 +95,11 @@
       "label": "Estrofa 5",
       "lines": [
         "Alguien sabrá, alguien sabrá;",
-        "cuando me oprima y me tiente",
-        "Satán,",
+        "cuando me oprima y me tiente Satán,",
         "Cristo me guardará siempre;",
         "alguien sabrá, es Cristo."
       ],
-      "text": "Alguien sabrá, alguien sabrá;\ncuando me oprima y me tiente\nSatán,\nCristo me guardará siempre;\nalguien sabrá, es Cristo.",
+      "text": "Alguien sabrá, alguien sabrá;\ncuando me oprima y me tiente Satán,\nCristo me guardará siempre;\nalguien sabrá, es Cristo.",
       "rawTimestamp": "01:46:00",
       "startMs": 106000,
       "endMs": 137000,
@@ -132,12 +127,11 @@
       "label": "Estrofa 7",
       "lines": [
         "Alguien sabrá, alguien sabrá;",
-        "cuando me oprima y me tiente",
-        "Satán,",
+        "cuando me oprima y me tiente Satán,",
         "Cristo me guardará siempre;",
         "alguien sabrá, es Cristo."
       ],
-      "text": "Alguien sabrá, alguien sabrá;\ncuando me oprima y me tiente\nSatán,\nCristo me guardará siempre;\nalguien sabrá, es Cristo.",
+      "text": "Alguien sabrá, alguien sabrá;\ncuando me oprima y me tiente Satán,\nCristo me guardará siempre;\nalguien sabrá, es Cristo.",
       "rawTimestamp": "02:49:00",
       "startMs": 169000,
       "endMs": 207098,

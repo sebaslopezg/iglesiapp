@@ -34,12 +34,12 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Tuyo soy, Jesús, pues oítu voz",
+        "Tuyo soy, Jesús, pues oí tu voz",
         "que en amor llamome a mí;",
         "mas anhelo en alas de fe subir,",
         "y más cerca estar de ti."
       ],
-      "text": "Tuyo soy, Jesús, pues oítu voz\nque en amor llamome a mí;\nmas anhelo en alas de fe subir,\ny más cerca estar de ti.",
+      "text": "Tuyo soy, Jesús, pues oí tu voz\nque en amor llamome a mí;\nmas anhelo en alas de fe subir,\ny más cerca estar de ti.",
       "rawTimestamp": "00:10:00",
       "startMs": 10000,
       "endMs": 32000,
@@ -52,11 +52,10 @@
       "lines": [
         "Aún más cerca, cerca de tu cruz,",
         "llévame, oh Salvador;",
-        "aún más cerca, cerca, cerca",
-        "de la luz",
-        "viva yo, joh buen Pastor!"
+        "aún más cerca, cerca, cerca de la luz",
+        "viva yo, ¡oh buen Pastor!"
       ],
-      "text": "Aún más cerca, cerca de tu cruz,\nllévame, oh Salvador;\naún más cerca, cerca, cerca\nde la luz\nviva yo, joh buen Pastor!",
+      "text": "Aún más cerca, cerca de tu cruz,\nllévame, oh Salvador;\naún más cerca, cerca, cerca de la luz\nviva yo, ¡oh buen Pastor!",
       "rawTimestamp": "00:32:00",
       "startMs": 32000,
       "endMs": 57000,
@@ -85,11 +84,10 @@
       "lines": [
         "Aún más cerca, cerca de tu cruz,",
         "llévame, oh Salvador;",
-        "aún más cerca, cerca, cerca",
-        "de la luz",
-        "viva yo, joh buen Pastor!"
+        "aún más cerca, cerca, cerca de la luz",
+        "viva yo, ¡oh buen Pastor!"
       ],
-      "text": "Aún más cerca, cerca de tu cruz,\nllévame, oh Salvador;\naún más cerca, cerca, cerca\nde la luz\nviva yo, joh buen Pastor!",
+      "text": "Aún más cerca, cerca de tu cruz,\nllévame, oh Salvador;\naún más cerca, cerca, cerca de la luz\nviva yo, ¡oh buen Pastor!",
       "rawTimestamp": "01:20:00",
       "startMs": 80000,
       "endMs": 105000,
@@ -100,12 +98,12 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "iOh, cuán pura y santa delicia es",
+        "¡Oh, cuán pura y santa delicia es",
         "de tu comunión gozar;",
         "conversar contigo y tu dulce voz",
         "cada día escuchar!"
       ],
-      "text": "iOh, cuán pura y santa delicia es\nde tu comunión gozar;\nconversar contigo y tu dulce voz\ncada día escuchar!",
+      "text": "¡Oh, cuán pura y santa delicia es\nde tu comunión gozar;\nconversar contigo y tu dulce voz\ncada día escuchar!",
       "rawTimestamp": "01:45:00",
       "startMs": 105000,
       "endMs": 127000,
@@ -118,11 +116,10 @@
       "lines": [
         "Aún más cerca, cerca de tu cruz,",
         "llévame, oh Salvador;",
-        "aún más cerca, cerca, cerca",
-        "de la luz",
-        "viva yo, joh buen Pastor!"
+        "aún más cerca, cerca, cerca de la luz",
+        "viva yo, ¡oh buen Pastor!"
       ],
-      "text": "Aún más cerca, cerca de tu cruz,\nllévame, oh Salvador;\naún más cerca, cerca, cerca\nde la luz\nviva yo, joh buen Pastor!",
+      "text": "Aún más cerca, cerca de tu cruz,\nllévame, oh Salvador;\naún más cerca, cerca, cerca de la luz\nviva yo, ¡oh buen Pastor!",
       "rawTimestamp": "02:07:00",
       "startMs": 127000,
       "endMs": 152000,
@@ -151,11 +148,10 @@
       "lines": [
         "Aún más cerca, cerca de tu cruz,",
         "llévame, oh Salvador;",
-        "aún más cerca, cerca, cerca",
-        "de la luz",
-        "viva yo, joh buen Pastor!"
+        "aún más cerca, cerca, cerca de la luz",
+        "viva yo, ¡oh buen Pastor!"
       ],
-      "text": "Aún más cerca, cerca de tu cruz,\nllévame, oh Salvador;\naún más cerca, cerca, cerca\nde la luz\nviva yo, joh buen Pastor!",
+      "text": "Aún más cerca, cerca de tu cruz,\nllévame, oh Salvador;\naún más cerca, cerca, cerca de la luz\nviva yo, ¡oh buen Pastor!",
       "rawTimestamp": "02:55:00",
       "startMs": 175000,
       "endMs": 206419,

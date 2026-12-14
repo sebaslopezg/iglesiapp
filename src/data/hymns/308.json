@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Día tan grande no puedo olvidar,",
-        "día de gloria sin par;",
-        "cuando en tinieblas al",
-        "verme andar,"
+        "Día tan grande no puedo olvidar, día de gloria sin par;",
+        "cuando en tinieblas al verme andar,"
       ],
-      "text": "Día tan grande no puedo olvidar,\ndía de gloria sin par;\ncuando en tinieblas al\nverme andar,",
+      "text": "Día tan grande no puedo olvidar, día de gloria sin par;\ncuando en tinieblas al verme andar,",
       "rawTimestamp": "00:08:00",
       "startMs": 8000,
       "endMs": 24000,
@@ -51,11 +49,9 @@
       "label": "Estrofa 1",
       "lines": [
         "vino a salvarme el Señor.",
-        "Gran compasión tuvo",
-        "Cristo de mí,",
-        "gozo y paz me otorgó;"
+        "Gran compasión tuvo Cristo de mí, gozo y paz me otorgó;"
       ],
-      "text": "vino a salvarme el Señor.\nGran compasión tuvo\nCristo de mí,\ngozo y paz me otorgó;",
+      "text": "vino a salvarme el Señor.\nGran compasión tuvo Cristo de mí, gozo y paz me otorgó;",
       "rawTimestamp": "00:24:00",
       "startMs": 24000,
       "endMs": 38000,
@@ -66,11 +62,9 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "sombras quitó, aliviando",
-        "mi carga,",
-        "la noche en día cambió."
+        "sombras quitó, aliviando mi carga, la noche en día cambió."
       ],
-      "text": "sombras quitó, aliviando\nmi carga,\nla noche en día cambió.",
+      "text": "sombras quitó, aliviando mi carga, la noche en día cambió.",
       "rawTimestamp": "00:38:00",
       "startMs": 38000,
       "endMs": 48000,
@@ -81,12 +75,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Dios descendió y de gloria me",
-        "llenó,",
-        "cuando Jesús por gracia me",
-        "salvó;"
+        "Dios descendió y de gloria me llenó,",
+        "cuando Jesús por gracia me salvó;"
       ],
-      "text": "Dios descendió y de gloria me\nllenó,\ncuando Jesús por gracia me\nsalvó;",
+      "text": "Dios descendió y de gloria me llenó,\ncuando Jesús por gracia me salvó;",
       "rawTimestamp": "00:48:00",
       "startMs": 48000,
       "endMs": 68000,
@@ -97,12 +89,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "fui ciego, me hizo ver y mi",
-        "noche iluminó.",
-        "Dios descendió y de gloria",
-        "me llenó."
+        "fui ciego, me hizo ver y mi noche iluminó.",
+        "Dios descendió y de gloria me llenó."
       ],
-      "text": "fui ciego, me hizo ver y mi\nnoche iluminó.\nDios descendió y de gloria\nme llenó.",
+      "text": "fui ciego, me hizo ver y mi noche iluminó.\nDios descendió y de gloria me llenó.",
       "rawTimestamp": "01:08:00",
       "startMs": 68000,
       "endMs": 89000,
@@ -113,12 +103,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Del Santo Espíritu yo renací",
-        "en la familia de Dios.",
-        "Justificado por Cristo el Señor,",
-        "gozo la gran redención."
+        "Del Santo Espíritu yo renací en la familia de Dios.",
+        "Justificado por Cristo el Señor, gozo la gran redención."
       ],
-      "text": "Del Santo Espíritu yo renací\nen la familia de Dios.\nJustificado por Cristo el Señor,\ngozo la gran redención.",
+      "text": "Del Santo Espíritu yo renací en la familia de Dios.\nJustificado por Cristo el Señor, gozo la gran redención.",
       "rawTimestamp": "01:29:00",
       "startMs": 89000,
       "endMs": 109000,
@@ -129,12 +117,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Cristo pagó con su sangre por mí,",
-        "indigno y vil pecador;",
-        "me entregó su regalo de gracia",
-        "y así él mi vida salvó."
+        "Cristo pagó con su sangre por mí, indigno y vil pecador;",
+        "me entregó su regalo de gracia y así él mi vida salvó."
       ],
-      "text": "Cristo pagó con su sangre por mí,\nindigno y vil pecador;\nme entregó su regalo de gracia\ny así él mi vida salvó.",
+      "text": "Cristo pagó con su sangre por mí, indigno y vil pecador;\nme entregó su regalo de gracia y así él mi vida salvó.",
       "rawTimestamp": "01:49:00",
       "startMs": 109000,
       "endMs": 130000,
@@ -145,12 +131,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Dios descendió y de gloria me",
-        "llenó,",
-        "cuando Jesús por gracia me",
-        "salvó;"
+        "Dios descendió y de gloria me llenó,",
+        "cuando Jesús por gracia me salvó;"
       ],
-      "text": "Dios descendió y de gloria me\nllenó,\ncuando Jesús por gracia me\nsalvó;",
+      "text": "Dios descendió y de gloria me llenó,\ncuando Jesús por gracia me salvó;",
       "rawTimestamp": "02:10:00",
       "startMs": 130000,
       "endMs": 149000,
@@ -161,12 +145,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "fui ciego, me hizo ver y mi",
-        "noche iluminó.",
-        "Dios descendió y de gloria",
-        "me llenó."
+        "fui ciego, me hizo ver y mi noche iluminó.",
+        "Dios descendió y de gloria me llenó."
       ],
-      "text": "fui ciego, me hizo ver y mi\nnoche iluminó.\nDios descendió y de gloria\nme llenó.",
+      "text": "fui ciego, me hizo ver y mi noche iluminó.\nDios descendió y de gloria me llenó.",
       "rawTimestamp": "02:29:00",
       "startMs": 149000,
       "endMs": 170000,
@@ -177,11 +159,9 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Tengo esperanza de gloria",
-        "eternal,",
-        "me regocijo en Jesús;"
+        "Tengo esperanza de gloria eternal, me regocijo en Jesús;"
       ],
-      "text": "Tengo esperanza de gloria\neternal,\nme regocijo en Jesús;",
+      "text": "Tengo esperanza de gloria eternal, me regocijo en Jesús;",
       "rawTimestamp": "02:50:00",
       "startMs": 170000,
       "endMs": 180000,
@@ -192,12 +172,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "me ha preparado un bello lugar,",
-        "en la mansión celestial.",
-        "Siempre recuerdo con fe",
-        "y gratitud,"
+        "me ha preparado un bello lugar, en la mansión celestial.",
+        "Siempre recuerdo con fe y gratitud,"
       ],
-      "text": "me ha preparado un bello lugar,\nen la mansión celestial.\nSiempre recuerdo con fe\ny gratitud,",
+      "text": "me ha preparado un bello lugar, en la mansión celestial.\nSiempre recuerdo con fe y gratitud,",
       "rawTimestamp": "03:00:00",
       "startMs": 180000,
       "endMs": 196000,
@@ -209,11 +187,9 @@
       "label": "Estrofa 4",
       "lines": [
         "al contemplarlo en la cruz,",
-        "que sus heridas me dieron",
-        "la vida,",
-        "iAlabo al bendito Jesús!"
+        "que sus heridas me dieron la vida, ¡Alabo al bendito Jesús."
       ],
-      "text": "al contemplarlo en la cruz,\nque sus heridas me dieron\nla vida,\niAlabo al bendito Jesús!",
+      "text": "al contemplarlo en la cruz,\nque sus heridas me dieron la vida, ¡Alabo al bendito Jesús.",
       "rawTimestamp": "03:16:00",
       "startMs": 196000,
       "endMs": 210000,
@@ -224,12 +200,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Dios descendió y de gloria me",
-        "llenó,",
-        "cuando Jesús por gracia me",
-        "salvó;"
+        "Dios descendió y de gloria me llenó,",
+        "cuando Jesús por gracia me salvó;"
       ],
-      "text": "Dios descendió y de gloria me\nllenó,\ncuando Jesús por gracia me\nsalvó;",
+      "text": "Dios descendió y de gloria me llenó,\ncuando Jesús por gracia me salvó;",
       "rawTimestamp": "03:30:00",
       "startMs": 210000,
       "endMs": 228000,
@@ -240,12 +214,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "fui ciego, me hizo ver y mi",
-        "noche iluminó.",
-        "Dios descendió y de gloria",
-        "me llenó."
+        "fui ciego, me hizo ver y mi noche iluminó.",
+        "Dios descendió y de gloria me llenó."
       ],
-      "text": "fui ciego, me hizo ver y mi\nnoche iluminó.\nDios descendió y de gloria\nme llenó.",
+      "text": "fui ciego, me hizo ver y mi noche iluminó.\nDios descendió y de gloria me llenó.",
       "rawTimestamp": "03:48:00",
       "startMs": 228000,
       "endMs": 255347,

@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "No te olvides nunca del día del",
-        "Señor,",
-        "de toda la semana, sin duda,",
-        "es el mejor."
+        "No te olvides nunca del día del Señor,",
+        "de toda la semana, sin duda, es el mejor."
       ],
-      "text": "No te olvides nunca del día del\nSeñor,\nde toda la semana, sin duda,\nes el mejor.",
+      "text": "No te olvides nunca del día del Señor,\nde toda la semana, sin duda, es el mejor.",
       "rawTimestamp": "00:07:00",
       "startMs": 7000,
       "endMs": 27000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Nos da reposo santo, nos colma",
-        "de solaz,",
-        "alumbra nuestra vida llenándola",
-        "de paz."
+        "Nos da reposo santo, nos colma de solaz,",
+        "alumbra nuestra vida llenándola de paz."
       ],
-      "text": "Nos da reposo santo, nos colma\nde solaz,\nalumbra nuestra vida llenándola\nde paz.",
+      "text": "Nos da reposo santo, nos colma de solaz,\nalumbra nuestra vida llenándola de paz.",
       "rawTimestamp": "00:27:00",
       "startMs": 27000,
       "endMs": 46000,
@@ -66,12 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Santo sábado de paz, oh,",
-        "bienvenido seas.",
-        "Tú eres sello de amor, de Dios",
-        "gran bendición."
+        "Santo sábado de paz, oh, bienvenido seas.",
+        "Tú eres sello de amor, de Dios gran bendición."
       ],
-      "text": "Santo sábado de paz, oh,\nbienvenido seas.\nTú eres sello de amor, de Dios\ngran bendición.",
+      "text": "Santo sábado de paz, oh, bienvenido seas.\nTú eres sello de amor, de Dios gran bendición.",
       "rawTimestamp": "00:46:00",
       "startMs": 46000,
       "endMs": 65000,
@@ -82,12 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Guarda el día santo, adora al",
-        "Señor",
-        "que dice a sus hijos: \"La senda",
-        "al cielo soy\"."
+        "Guarda el día santo, adora al Señor",
+        "que dice a sus hijos: “La senda al cielo soy”."
       ],
-      "text": "Guarda el día santo, adora al\nSeñor\nque dice a sus hijos: \"La senda\nal cielo soy\".",
+      "text": "Guarda el día santo, adora al Señor\nque dice a sus hijos: “La senda al cielo soy”.",
       "rawTimestamp": "01:05:00",
       "startMs": 65000,
       "endMs": 84000,
@@ -98,12 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "Si humildes hoy seguimos a",
-        "nuestro Salvador,",
-        "la fuente de agua eterna",
-        "daranos con amor."
+        "Si humildes hoy seguimos a nuestro Salvador,",
+        "la fuente de agua eterna daranos con amor."
       ],
-      "text": "Si humildes hoy seguimos a\nnuestro Salvador,\nla fuente de agua eterna\ndaranos con amor.",
+      "text": "Si humildes hoy seguimos a nuestro Salvador,\nla fuente de agua eterna daranos con amor.",
       "rawTimestamp": "01:24:00",
       "startMs": 84000,
       "endMs": 102000,
@@ -114,12 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "Santo sábado de paz, oh,",
-        "bienvenido seas.",
-        "Tú eres sello de amor, de Dios",
-        "gran bendición."
+        "Santo sábado de paz, oh, bienvenido seas.",
+        "Tú eres sello de amor, de Dios gran bendición."
       ],
-      "text": "Santo sábado de paz, oh,\nbienvenido seas.\nTú eres sello de amor, de Dios\ngran bendición.",
+      "text": "Santo sábado de paz, oh, bienvenido seas.\nTú eres sello de amor, de Dios gran bendición.",
       "rawTimestamp": "01:42:00",
       "startMs": 102000,
       "endMs": 121000,
@@ -130,12 +118,10 @@
       "kind": "stanza",
       "label": "Estrofa 7",
       "lines": [
-        "Santas son tus horas y llenas",
-        "de solaz;",
-        "en ellas alabamos con gozo",
-        "a Jesús."
+        "Santas son tus horas y llenas de solaz;",
+        "en ellas alabamos con gozo a Jesús."
       ],
-      "text": "Santas son tus horas y llenas\nde solaz;\nen ellas alabamos con gozo\na Jesús.",
+      "text": "Santas son tus horas y llenas de solaz;\nen ellas alabamos con gozo a Jesús.",
       "rawTimestamp": "02:01:00",
       "startMs": 121000,
       "endMs": 140000,
@@ -146,12 +132,10 @@
       "kind": "stanza",
       "label": "Estrofa 8",
       "lines": [
-        "iOh Salvador amante, cuán",
-        "bueno eres tú!",
-        "Con tu presencia llenas mi vida",
-        "de tu luz."
+        "¡Oh Salvador amante, cuán bueno eres tú!",
+        "Con tu presencia llenas mi vida de tu luz."
       ],
-      "text": "iOh Salvador amante, cuán\nbueno eres tú!\nCon tu presencia llenas mi vida\nde tu luz.",
+      "text": "¡Oh Salvador amante, cuán bueno eres tú!\nCon tu presencia llenas mi vida de tu luz.",
       "rawTimestamp": "02:20:00",
       "startMs": 140000,
       "endMs": 159000,
@@ -162,12 +146,10 @@
       "kind": "stanza",
       "label": "Estrofa 9",
       "lines": [
-        "Santo sábado de paz, oh,",
-        "bienvenido seas.",
-        "Tú eres sello de amor, de Dios",
-        "gran bendición."
+        "Santo sábado de paz, oh, bienvenido seas.",
+        "Tú eres sello de amor, de Dios gran bendición."
       ],
-      "text": "Santo sábado de paz, oh,\nbienvenido seas.\nTú eres sello de amor, de Dios\ngran bendición.",
+      "text": "Santo sábado de paz, oh, bienvenido seas.\nTú eres sello de amor, de Dios gran bendición.",
       "rawTimestamp": "02:39:00",
       "startMs": 159000,
       "endMs": 184032,

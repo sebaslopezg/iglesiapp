@@ -50,11 +50,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "En este mundo, el hombre ha",
-        "olvidado",
+        "En este mundo, el hombre ha olvidado",
         "reconocer tu amor y tu poder."
       ],
-      "text": "En este mundo, el hombre ha\nolvidado\nreconocer tu amor y tu poder.",
+      "text": "En este mundo, el hombre ha olvidado\nreconocer tu amor y tu poder.",
       "rawTimestamp": "00:46:00",
       "startMs": 46000,
       "endMs": 65000,
@@ -65,12 +64,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Pero al guardar el sábado",
-        "sagrado",
-        "tu pueblo te honra al guardar",
-        "tu Ley."
+        "Pero al guardar el Sábado sagrado",
+        "tu pueblo te honra al guardar tu Ley."
       ],
-      "text": "Pero al guardar el sábado\nsagrado\ntu pueblo te honra al guardar\ntu Ley.",
+      "text": "Pero al guardar el Sábado sagrado\ntu pueblo te honra al guardar tu Ley.",
       "rawTimestamp": "01:05:00",
       "startMs": 65000,
       "endMs": 85000,
@@ -81,12 +78,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Dios compasivo, tierno y",
-        "poderoso,",
-        "quiero morar en tu eterno",
-        "hogar;"
+        "Dios compasivo, tierno y poderoso,",
+        "quiero morar en tu eterno hogar;"
       ],
-      "text": "Dios compasivo, tierno y\npoderoso,\nquiero morar en tu eterno\nhogar;",
+      "text": "Dios compasivo, tierno y poderoso,\nquiero morar en tu eterno hogar;",
       "rawTimestamp": "01:25:00",
       "startMs": 85000,
       "endMs": 104000,
@@ -97,12 +92,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "y cuando llegue el sábado,",
-        "gozoso,",
-        "con los salvados te podré",
-        "cantar."
+        "y cuando llegue el sábado, gozoso,",
+        "con los salvados te podré cantar."
       ],
-      "text": "y cuando llegue el sábado,\ngozoso,\ncon los salvados te podré\ncantar.",
+      "text": "y cuando llegue el sábado, gozoso,\ncon los salvados te podré cantar.",
       "rawTimestamp": "01:44:00",
       "startMs": 104000,
       "endMs": 129724,

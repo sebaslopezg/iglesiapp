@@ -66,12 +66,12 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Su pueblo somos: salvará",
+        "Su pueblo somos, salvará",
         "a los que busquen al Señor;",
         "ninguno de ellos dejará;",
-        "él los ampara con su amor."
+        "Él los ampara con su amor."
       ],
-      "text": "Su pueblo somos: salvará\na los que busquen al Señor;\nninguno de ellos dejará;\nél los ampara con su amor.",
+      "text": "Su pueblo somos, salvará\na los que busquen al Señor;\nninguno de ellos dejará;\nÉl los ampara con su amor.",
       "rawTimestamp": "01:38:00",
       "startMs": 98000,
       "endMs": 144170,

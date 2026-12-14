@@ -36,10 +36,9 @@
       "lines": [
         "Queda, Señor, en este corazón;",
         "dame tu paz y lléname de amor;",
-        "que tu influencia permanezca",
-        "en mí;"
+        "que tu influencia permanezca en mí;"
       ],
-      "text": "Queda, Señor, en este corazón;\ndame tu paz y lléname de amor;\nque tu influencia permanezca\nen mí;",
+      "text": "Queda, Señor, en este corazón;\ndame tu paz y lléname de amor;\nque tu influencia permanezca en mí;",
       "rawTimestamp": "00:19:00",
       "startMs": 19000,
       "endMs": 43000,
@@ -50,10 +49,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "viva por siempre con tu",
-        "bendición. Amén."
+        "viva por siempre con tu bendición.",
+        "Amén."
       ],
-      "text": "viva por siempre con tu\nbendición. Amén.",
+      "text": "viva por siempre con tu bendición.\nAmén.",
       "rawTimestamp": "00:43:00",
       "startMs": 43000,
       "endMs": 83790,

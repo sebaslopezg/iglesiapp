@@ -34,10 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Jesús me guía. iCuánta paz",
+        "Jesús me guía. ¡Cuánta paz",
         "he hallado en dicho tan veraz!"
       ],
-      "text": "Jesús me guía. iCuánta paz\nhe hallado en dicho tan veraz!",
+      "text": "Jesús me guía. ¡Cuánta paz\nhe hallado en dicho tan veraz!",
       "rawTimestamp": "00:27:00",
       "startMs": 27000,
       "endMs": 40000,
@@ -80,10 +80,9 @@
       "lines": [
         "Ayer tinieblas y vaivén;",
         "mañana un florido Edén.",
-        "Bonanza en torno o",
-        "tempestad,"
+        "Bonanza en torno o tempestad,"
       ],
-      "text": "Ayer tinieblas y vaivén;\nmañana un florido Edén.\nBonanza en torno o\ntempestad,",
+      "text": "Ayer tinieblas y vaivén;\nmañana un florido Edén.\nBonanza en torno o tempestad,",
       "rawTimestamp": "01:19:00",
       "startMs": 79000,
       "endMs": 99000,
@@ -94,10 +93,9 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "me ampara siempre su",
-        "bondad."
+        "me ampara siempre su bondad."
       ],
-      "text": "me ampara siempre su\nbondad.",
+      "text": "me ampara siempre su bondad.",
       "rawTimestamp": "01:39:00",
       "startMs": 99000,
       "endMs": 106000,

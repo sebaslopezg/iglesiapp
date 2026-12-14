@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Dulce comunión",
-        "la que gozo ya",
-        "en los brazos de mi",
-        "Salvador."
+        "Dulce comunión la que gozo ya",
+        "en los brazos de mi Salvador."
       ],
-      "text": "Dulce comunión\nla que gozo ya\nen los brazos de mi\nSalvador.",
+      "text": "Dulce comunión la que gozo ya\nen los brazos de mi Salvador.",
       "rawTimestamp": "00:09:00",
       "startMs": 9000,
       "endMs": 21000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "iQué gran bendición",
-        "en su paz me da!",
-        "iOh!, yo siento en mí su",
-        "tierno amor."
+        "¡Qué gran bendición en su paz me da!",
+        "¡Oh!, yo siento en mí su tierno amor."
       ],
-      "text": "iQué gran bendición\nen su paz me da!\niOh!, yo siento en mí su\ntierno amor.",
+      "text": "¡Qué gran bendición en su paz me da!\n¡Oh!, yo siento en mí su tierno amor.",
       "rawTimestamp": "00:21:00",
       "startMs": 21000,
       "endMs": 32000,
@@ -82,12 +78,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "iCuán dulce es vivir,",
-        "cuán dulce es gozar",
-        "en los brazos de mi",
-        "Salvador!"
+        "¡Cuán dulce es vivir, cuán dulce es gozar",
+        "en los brazos de mi Salvador!"
       ],
-      "text": "iCuán dulce es vivir,\ncuán dulce es gozar\nen los brazos de mi\nSalvador!",
+      "text": "¡Cuán dulce es vivir, cuán dulce es gozar\nen los brazos de mi Salvador!",
       "rawTimestamp": "00:54:00",
       "startMs": 54000,
       "endMs": 65000,
@@ -98,12 +92,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "Quiero estar con él",
-        "en su eterno hogar,",
-        "siendo objeto de su",
-        "tierno amor."
+        "Quiero estar con él en su eterno hogar,",
+        "siendo objeto de su tierno amor."
       ],
-      "text": "Quiero estar con él\nen su eterno hogar,\nsiendo objeto de su\ntierno amor.",
+      "text": "Quiero estar con él en su eterno hogar,\nsiendo objeto de su tierno amor.",
       "rawTimestamp": "01:05:00",
       "startMs": 65000,
       "endMs": 76000,
@@ -130,12 +122,10 @@
       "kind": "stanza",
       "label": "Estrofa 7",
       "lines": [
-        "No habré de temer",
-        "ni aun desconfiar,",
-        "en los brazos de mi",
-        "Salvador."
+        "No habré de temer ni aun desconfiar,",
+        "en los brazos de mi Salvador."
       ],
-      "text": "No habré de temer\nni aun desconfiar,\nen los brazos de mi\nSalvador.",
+      "text": "No habré de temer ni aun desconfiar,\nen los brazos de mi Salvador.",
       "rawTimestamp": "01:38:00",
       "startMs": 98000,
       "endMs": 109000,
@@ -146,11 +136,10 @@
       "kind": "stanza",
       "label": "Estrofa 8",
       "lines": [
-        "En él puedo yo",
-        "bien seguro estar",
+        "En él puedo yo bien seguro estar",
         "de los lazos del vil tentador."
       ],
-      "text": "En él puedo yo\nbien seguro estar\nde los lazos del vil tentador.",
+      "text": "En él puedo yo bien seguro estar\nde los lazos del vil tentador.",
       "rawTimestamp": "01:49:00",
       "startMs": 109000,
       "endMs": 120000,

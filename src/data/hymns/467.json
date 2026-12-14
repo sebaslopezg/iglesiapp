@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Siempre el Salvador",
-        "conmigo!",
+        "¡Siempre el Salvador conmigo!",
         "Nada soy sin su poder."
       ],
-      "text": "Siempre el Salvador\nconmigo!\nNada soy sin su poder.",
+      "text": "¡Siempre el Salvador conmigo!\nNada soy sin su poder.",
       "rawTimestamp": "00:18:00",
       "startMs": 18000,
       "endMs": 27000,
@@ -79,11 +78,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Siempre el Salvador",
-        "conmigo!",
+        "¡Siempre el Salvador conmigo!",
         "Puédeme la fe faltar."
       ],
-      "text": "Siempre el Salvador\nconmigo!\nPuédeme la fe faltar.",
+      "text": "¡Siempre el Salvador conmigo!\nPuédeme la fe faltar.",
       "rawTimestamp": "00:55:00",
       "startMs": 55000,
       "endMs": 63000,
@@ -124,11 +122,10 @@
       "kind": "stanza",
       "label": "Estrofa 7",
       "lines": [
-        "Siempre el Salvador",
-        "conmigo!",
+        "¡Siempre el Salvador conmigo!",
         "Ilumíneme su faz"
       ],
-      "text": "Siempre el Salvador\nconmigo!\nIlumíneme su faz",
+      "text": "¡Siempre el Salvador conmigo!\nIlumíneme su faz",
       "rawTimestamp": "01:31:00",
       "startMs": 91000,
       "endMs": 99000,
@@ -169,13 +166,12 @@
       "kind": "stanza",
       "label": "Estrofa 9",
       "lines": [
-        "Siempre el Salvador",
-        "conmigo!",
+        "¡Siempre el Salvador conmigo!",
         "Sus consejos me guiarán",
         "hasta que esté en la orilla",
         "anhelada del Jordán."
       ],
-      "text": "Siempre el Salvador\nconmigo!\nSus consejos me guiarán\nhasta que esté en la orilla\nanhelada del Jordán.",
+      "text": "¡Siempre el Salvador conmigo!\nSus consejos me guiarán\nhasta que esté en la orilla\nanhelada del Jordán.",
       "rawTimestamp": "02:07:00",
       "startMs": 127000,
       "endMs": 143000,

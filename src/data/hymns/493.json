@@ -48,11 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Me rindo entero a ti, te doy mi",
-        "corazón, para poder vivir",
-        "contigo, Dios."
+        "Me rindo entero a ti, te doy mi corazón,",
+        "para poder vivir contigo, Dios."
       ],
-      "text": "Me rindo entero a ti, te doy mi\ncorazón, para poder vivir\ncontigo, Dios.",
+      "text": "Me rindo entero a ti, te doy mi corazón,\npara poder vivir contigo, Dios.",
       "rawTimestamp": "00:27:00",
       "startMs": 27000,
       "endMs": 46000,
@@ -77,11 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "al pobre, ayudar; a enfermos,",
-        "consolar,",
+        "al pobre, ayudar; a enfermos, consolar,",
         "y almas alcanzar contigo, Dios."
       ],
-      "text": "al pobre, ayudar; a enfermos,\nconsolar,\ny almas alcanzar contigo, Dios.",
+      "text": "al pobre, ayudar; a enfermos, consolar,\ny almas alcanzar contigo, Dios.",
       "rawTimestamp": "01:05:00",
       "startMs": 65000,
       "endMs": 83000,
@@ -106,11 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 13",
       "lines": [
-        "donde la humanidad gozosa",
-        "cantará",
+        "donde la humanidad gozosa cantará",
         "y siempre morará contigo, Dios."
       ],
-      "text": "donde la humanidad gozosa\ncantará\ny siempre morará contigo, Dios.",
+      "text": "donde la humanidad gozosa cantará\ny siempre morará contigo, Dios.",
       "rawTimestamp": "01:43:00",
       "startMs": 103000,
       "endMs": 127947,

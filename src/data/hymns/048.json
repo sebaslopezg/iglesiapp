@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Oh Dios, si he ofendido un",
-        "corazón,",
+        "Oh Dios, si he ofendido un corazón,",
         "si he sido causa de su perdición,"
       ],
-      "text": "Oh Dios, si he ofendido un\ncorazón,\nsi he sido causa de su perdición,",
+      "text": "Oh Dios, si he ofendido un corazón,\nsi he sido causa de su perdición,",
       "rawTimestamp": "00:14:00",
       "startMs": 14000,
       "endMs": 27000,
@@ -49,11 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "si he andado hoy sin",
-        "discreción",
+        "si he andado hoy sin discreción",
         "te imploro perdón."
       ],
-      "text": "si he andado hoy sin\ndiscreción\nte imploro perdón.",
+      "text": "si he andado hoy sin discreción\nte imploro perdón.",
       "rawTimestamp": "00:27:00",
       "startMs": 27000,
       "endMs": 40000,
@@ -64,12 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Si he proferido voces de",
-        "maldad,",
-        "faltando en demostrar la",
-        "caridad,"
+        "Si he proferido voces de maldad,",
+        "faltando en demostrar la caridad,"
       ],
-      "text": "Si he proferido voces de\nmaldad,\nfaltando en demostrar la\ncaridad,",
+      "text": "Si he proferido voces de maldad,\nfaltando en demostrar la caridad,",
       "rawTimestamp": "00:40:00",
       "startMs": 40000,
       "endMs": 53000,
@@ -80,11 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "oh santo Dios, buscándote en",
-        "verdad",
+        "oh santo Dios, buscándote en verdad",
         "te imploro perdón."
       ],
-      "text": "oh santo Dios, buscándote en\nverdad\nte imploro perdón.",
+      "text": "oh santo Dios, buscándote en verdad\nte imploro perdón.",
       "rawTimestamp": "00:53:00",
       "startMs": 53000,
       "endMs": 66000,
@@ -95,11 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Si he sido perezoso en",
-        "trabajar,",
+        "Si he sido perezoso en trabajar,",
         "dejando mi deber sin realizar"
       ],
-      "text": "Si he sido perezoso en\ntrabajar,\ndejando mi deber sin realizar",
+      "text": "Si he sido perezoso en trabajar,\ndejando mi deber sin realizar",
       "rawTimestamp": "01:06:00",
       "startMs": 66000,
       "endMs": 80000,
@@ -110,11 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "en vez de hacer tu celestial",
-        "mandar,",
+        "en vez de hacer tu celestial mandar,",
         "te imploro perdón."
       ],
-      "text": "en vez de hacer tu celestial\nmandar,\nte imploro perdón.",
+      "text": "en vez de hacer tu celestial mandar,\nte imploro perdón.",
       "rawTimestamp": "01:20:00",
       "startMs": 80000,
       "endMs": 93000,
@@ -126,10 +119,9 @@
       "label": "Estrofa 4",
       "lines": [
         "Tú, del contrito, fiel perdonador,",
-        "que atiendes al clamor del",
-        "pecador,"
+        "que atiendes al clamor del pecador,"
       ],
-      "text": "Tú, del contrito, fiel perdonador,\nque atiendes al clamor del\npecador,",
+      "text": "Tú, del contrito, fiel perdonador,\nque atiendes al clamor del pecador,",
       "rawTimestamp": "01:33:00",
       "startMs": 93000,
       "endMs": 106000,
@@ -140,11 +132,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "perdóname y guárdame en tu",
-        "amor,",
+        "perdóname y guárdame en tu amor,",
         "por Cristo. Amén."
       ],
-      "text": "perdóname y guárdame en tu\namor,\npor Cristo. Amén.",
+      "text": "perdóname y guárdame en tu amor,\npor Cristo. Amén.",
       "rawTimestamp": "01:46:00",
       "startMs": 106000,
       "endMs": 125858,

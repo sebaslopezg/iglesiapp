@@ -2,7 +2,7 @@
   "schemaVersion": "2.0.0",
   "number": 91,
   "paddedNumber": "091",
-  "title": "¿Que niño es este?",
+  "title": "¿Qué niño es este?",
   "bibleReference": "Juan 1:14",
   "syncStatus": "ok",
   "audio": {
@@ -21,9 +21,9 @@
       "kind": "cover",
       "label": "Portada",
       "lines": [
-        "¿Que niño es este?"
+        "¿Qué niño es este?"
       ],
-      "text": "¿Que niño es este?",
+      "text": "¿Qué niño es este?",
       "rawTimestamp": "00:00:00",
       "startMs": 0,
       "endMs": 10000,
@@ -36,11 +36,10 @@
       "lines": [
         "¿Qué niño es este",
         "que yace en el regazo de María?",
-        "¿A quién los ángeles cantan",
-        "mientras en vela están los",
-        "pastores?"
+        "¿A quien los ángeles cantan",
+        "mientras en vela están los pastores?"
       ],
-      "text": "¿Qué niño es este\nque yace en el regazo de María?\n¿A quién los ángeles cantan\nmientras en vela están los\npastores?",
+      "text": "¿Qué niño es este\nque yace en el regazo de María?\n¿A quien los ángeles cantan\nmientras en vela están los pastores?",
       "rawTimestamp": "00:10:00",
       "startMs": 10000,
       "endMs": 33000,
@@ -51,12 +50,11 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Él es Jesús, el Rey,",
+        "El es Jesús, el Rey,",
         "a quien cantaron los ángeles.",
-        "Dad, dad alabanza y honra",
-        "al niño de María."
+        "Dad, dad alabanza y honra al niño de María."
       ],
-      "text": "Él es Jesús, el Rey,\na quien cantaron los ángeles.\nDad, dad alabanza y honra\nal niño de María.",
+      "text": "El es Jesús, el Rey,\na quien cantaron los ángeles.\nDad, dad alabanza y honra al niño de María.",
       "rawTimestamp": "00:33:00",
       "startMs": 33000,
       "endMs": 57000,
@@ -70,10 +68,9 @@
         "¿Por qué en pesebre humilde está",
         "donde yacen bueyes y asnos?",
         "Es por amor que el Verbo",
-        "se hizo hombre y vivió entre",
-        "nosotros."
+        "se hizo hombre y vivió entre nosotros."
       ],
-      "text": "¿Por qué en pesebre humilde está\ndonde yacen bueyes y asnos?\nEs por amor que el Verbo\nse hizo hombre y vivió entre\nnosotros.",
+      "text": "¿Por qué en pesebre humilde está\ndonde yacen bueyes y asnos?\nEs por amor que el Verbo\nse hizo hombre y vivió entre nosotros.",
       "rawTimestamp": "00:57:00",
       "startMs": 57000,
       "endMs": 80000,
@@ -84,12 +81,11 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Él es Jesús, el Rey,",
+        "El es Jesús, el Rey,",
         "a quien cantaron los ángeles.",
-        "Dad, dad alabanza y honra",
-        "al niño de María."
+        "Dad, dad alabanza y honra al niño de María."
       ],
-      "text": "Él es Jesús, el Rey,\na quien cantaron los ángeles.\nDad, dad alabanza y honra\nal niño de María.",
+      "text": "El es Jesús, el Rey,\na quien cantaron los ángeles.\nDad, dad alabanza y honra al niño de María.",
       "rawTimestamp": "01:20:00",
       "startMs": 80000,
       "endMs": 103000,
@@ -116,12 +112,11 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Él es Jesús, el Rey,",
+        "El es Jesús, el Rey,",
         "a quien cantaron los ángeles.",
-        "Dad, dad alabanza y honra",
-        "al niño de María."
+        "Dad, dad alabanza y honra al niño de María."
       ],
-      "text": "Él es Jesús, el Rey,\na quien cantaron los ángeles.\nDad, dad alabanza y honra\nal niño de María.",
+      "text": "El es Jesús, el Rey,\na quien cantaron los ángeles.\nDad, dad alabanza y honra al niño de María.",
       "rawTimestamp": "02:06:00",
       "startMs": 126000,
       "endMs": 153103,

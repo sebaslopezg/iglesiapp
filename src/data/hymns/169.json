@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Cuando suene la trompeta en el",
-        "día del Señor,",
-        "su esplendor y eterna claridad",
-        "veré;"
+        "Cuando suene la trompeta en el día del Señor,",
+        "su esplendor y eterna claridad veré;"
       ],
-      "text": "Cuando suene la trompeta en el\ndía del Señor,\nsu esplendor y eterna claridad\nveré;",
+      "text": "Cuando suene la trompeta en el día del Señor,\nsu esplendor y eterna claridad veré;",
       "rawTimestamp": "00:29:00",
       "startMs": 29000,
       "endMs": 40000,
@@ -50,11 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "cuando lleguen los salvados",
-        "ante el magno Redentor,",
+        "cuando lleguen los salvados ante el magno Redentor,",
         "y se pase lista, yo responderé."
       ],
-      "text": "cuando lleguen los salvados\nante el magno Redentor,\ny se pase lista, yo responderé.",
+      "text": "cuando lleguen los salvados ante el magno Redentor,\ny se pase lista, yo responderé.",
       "rawTimestamp": "00:40:00",
       "startMs": 40000,
       "endMs": 51000,
@@ -68,10 +65,9 @@
         "Cuando allá se pase lista,",
         "cuando allá se pase lista,",
         "cuando allá se pase lista",
-        "y mi nombre llamen, yo",
-        "responderé."
+        "y mi nombre llamen, yo responderé."
       ],
-      "text": "Cuando allá se pase lista,\ncuando allá se pase lista,\ncuando allá se pase lista\ny mi nombre llamen, yo\nresponderé.",
+      "text": "Cuando allá se pase lista,\ncuando allá se pase lista,\ncuando allá se pase lista\ny mi nombre llamen, yo responderé.",
       "rawTimestamp": "00:51:00",
       "startMs": 51000,
       "endMs": 76000,
@@ -82,11 +78,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Resucitarán gloriosos los que",
-        "duermen en Jesús,",
+        "Resucitarán gloriosos los que duermen en Jesús,",
         "las delicias celestiales a gozar;"
       ],
-      "text": "Resucitarán gloriosos los que\nduermen en Jesús,\nlas delicias celestiales a gozar;",
+      "text": "Resucitarán gloriosos los que duermen en Jesús,\nlas delicias celestiales a gozar;",
       "rawTimestamp": "01:16:00",
       "startMs": 76000,
       "endMs": 88000,
@@ -97,12 +92,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "y triunfantes entrarán en las",
-        "mansiones de la luz;",
-        "para mí también habrá un dulce",
-        "hogar."
+        "y triunfantes entrarán en las mansiones de la luz;",
+        "para mí también habrá un dulce hogar."
       ],
-      "text": "y triunfantes entrarán en las\nmansiones de la luz;\npara mí también habrá un dulce\nhogar.",
+      "text": "y triunfantes entrarán en las mansiones de la luz;\npara mí también habrá un dulce hogar.",
       "rawTimestamp": "01:28:00",
       "startMs": 88000,
       "endMs": 98000,
@@ -116,10 +109,9 @@
         "Cuando allá se pase lista,",
         "cuando allá se pase lista,",
         "cuando allá se pase lista",
-        "y mi nombre llamen, yo",
-        "responderé."
+        "y mi nombre llamen, yo responderé."
       ],
-      "text": "Cuando allá se pase lista,\ncuando allá se pase lista,\ncuando allá se pase lista\ny mi nombre llamen, yo\nresponderé.",
+      "text": "Cuando allá se pase lista,\ncuando allá se pase lista,\ncuando allá se pase lista\ny mi nombre llamen, yo responderé.",
       "rawTimestamp": "01:38:00",
       "startMs": 98000,
       "endMs": 128000,
@@ -130,12 +122,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Trabajemos, pues, por Cristo,",
-        "pregonando su amor,",
-        "mientras dure nuestra vida",
-        "terrenal;"
+        "Trabajemos, pues, por Cristo, pregonando su amor,",
+        "mientras dure nuestra vida terrenal;"
       ],
-      "text": "Trabajemos, pues, por Cristo,\npregonando su amor,\nmientras dure nuestra vida\nterrenal;",
+      "text": "Trabajemos, pues, por Cristo, pregonando su amor,\nmientras dure nuestra vida terrenal;",
       "rawTimestamp": "02:08:00",
       "startMs": 128000,
       "endMs": 141000,
@@ -146,11 +136,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "y al fin de la jornada, con los",
-        "santos del Señor",
+        "y al fin de la jornada, con los santos del Señor",
         "entraremos en la patria celestial."
       ],
-      "text": "y al fin de la jornada, con los\nsantos del Señor\nentraremos en la patria celestial.",
+      "text": "y al fin de la jornada, con los santos del Señor\nentraremos en la patria celestial.",
       "rawTimestamp": "02:21:00",
       "startMs": 141000,
       "endMs": 152000,
@@ -164,10 +153,9 @@
         "Cuando allá se pase lista,",
         "cuando allá se pase lista,",
         "cuando allá se pase lista",
-        "y mi nombre llamen, yo",
-        "responderé."
+        "y mi nombre llamen, yo responderé."
       ],
-      "text": "Cuando allá se pase lista,\ncuando allá se pase lista,\ncuando allá se pase lista\ny mi nombre llamen, yo\nresponderé.",
+      "text": "Cuando allá se pase lista,\ncuando allá se pase lista,\ncuando allá se pase lista\ny mi nombre llamen, yo responderé.",
       "rawTimestamp": "02:32:00",
       "startMs": 152000,
       "endMs": 182047,

@@ -35,10 +35,9 @@
       "label": "Estrofa 1",
       "lines": [
         "Maravillosa su gracia es,",
-        "gracia que excede",
-        "nuestro pecar."
+        "gracia que excede nuestro pecar."
       ],
-      "text": "Maravillosa su gracia es,\ngracia que excede\nnuestro pecar.",
+      "text": "Maravillosa su gracia es,\ngracia que excede nuestro pecar.",
       "rawTimestamp": "00:11:00",
       "startMs": 11000,
       "endMs": 25000,
@@ -63,12 +62,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Gracia, gracia, gracia que",
-        "limpia y da perdón.",
-        "Gracia, gracia, gracia más",
-        "grande que mi pecar."
+        "Gracia, gracia, gracia que limpia y da perdón.",
+        "Gracia, gracia, gracia más grande que mi pecar."
       ],
-      "text": "Gracia, gracia, gracia que\nlimpia y da perdón.\nGracia, gracia, gracia más\ngrande que mi pecar.",
+      "text": "Gracia, gracia, gracia que limpia y da perdón.\nGracia, gracia, gracia más grande que mi pecar.",
       "rawTimestamp": "00:38:00",
       "startMs": 38000,
       "endMs": 65000,
@@ -79,12 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Grande es mi culpa, es como",
-        "el mar",
-        "que me amenaza con",
-        "perdición."
+        "Grande es mi culpa, es como el mar",
+        "que me amenaza con perdición."
       ],
-      "text": "Grande es mi culpa, es como\nel mar\nque me amenaza con\nperdición.",
+      "text": "Grande es mi culpa, es como el mar\nque me amenaza con perdición.",
       "rawTimestamp": "01:05:00",
       "startMs": 65000,
       "endMs": 78000,
@@ -109,12 +104,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Gracia, gracia, gracia que",
-        "limpia y da perdón.",
-        "Gracia, gracia, gracia más",
-        "grande que mi pecar."
+        "Gracia, gracia, gracia que limpia y da perdón.",
+        "Gracia, gracia, gracia más grande que mi pecar."
       ],
-      "text": "Gracia, gracia, gracia que\nlimpia y da perdón.\nGracia, gracia, gracia más\ngrande que mi pecar.",
+      "text": "Gracia, gracia, gracia que limpia y da perdón.\nGracia, gracia, gracia más grande que mi pecar.",
       "rawTimestamp": "01:31:00",
       "startMs": 91000,
       "endMs": 118000,
@@ -126,10 +119,9 @@
       "label": "Estrofa 4",
       "lines": [
         "Gracia infinita y eternal,",
-        "siempre gratuita para el",
-        "que cree."
+        "siempre gratuita para el que cree."
       ],
-      "text": "Gracia infinita y eternal,\nsiempre gratuita para el\nque cree.",
+      "text": "Gracia infinita y eternal,\nsiempre gratuita para el que cree.",
       "rawTimestamp": "01:58:00",
       "startMs": 118000,
       "endMs": 131000,
@@ -140,10 +132,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "Tú, que anhelas ver atu Dios,",
+        "Tú, que anhelas ver a tu Dios,",
         "su gracia ahora ¿recibirás?"
       ],
-      "text": "Tú, que anhelas ver atu Dios,\nsu gracia ahora ¿recibirás?",
+      "text": "Tú, que anhelas ver a tu Dios,\nsu gracia ahora ¿recibirás?",
       "rawTimestamp": "02:11:00",
       "startMs": 131000,
       "endMs": 145000,
@@ -154,12 +146,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Gracia, gracia, gracia que limpia",
-        "y da perdón.",
-        "Gracia, gracia, gracia más grande",
-        "que mi pecar."
+        "Gracia, gracia, gracia que limpia y da perdón.",
+        "Gracia, gracia, gracia más grande que mi pecar."
       ],
-      "text": "Gracia, gracia, gracia que limpia\ny da perdón.\nGracia, gracia, gracia más grande\nque mi pecar.",
+      "text": "Gracia, gracia, gracia que limpia y da perdón.\nGracia, gracia, gracia más grande que mi pecar.",
       "rawTimestamp": "02:25:00",
       "startMs": 145000,
       "endMs": 175934,

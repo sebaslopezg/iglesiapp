@@ -34,12 +34,12 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "A los pies de)esucristo,",
-        "iqué palabras me habla a ml-",
-        "Sitio tan feliz, precioso,",
+        "A los pies de Jesucristo,",
+        "¡qué palabras me habla a mí!",
+        "¡Sitio tan feliz, precioso,",
         "cada día encuentro aquí!"
       ],
-      "text": "A los pies de)esucristo,\niqué palabras me habla a ml-\nSitio tan feliz, precioso,\ncada día encuentro aquí!",
+      "text": "A los pies de Jesucristo,\n¡qué palabras me habla a mí!\n¡Sitio tan feliz, precioso,\ncada día encuentro aquí!",
       "rawTimestamp": "00:12:00",
       "startMs": 12000,
       "endMs": 38000,
@@ -67,12 +67,11 @@
       "label": "Estrofa 3",
       "lines": [
         "A los pies de Jesucristo,",
-        "icuánto bien se puede",
-        "hallar!",
-        "Dejo aquími mal, mis penas,",
+        "¡cuánto bien se puede hallar!",
+        "Dejo aquí mi mal, mis penas,",
         "y hallo grato descansar."
       ],
-      "text": "A los pies de Jesucristo,\nicuánto bien se puede\nhallar!\nDejo aquími mal, mis penas,\ny hallo grato descansar.",
+      "text": "A los pies de Jesucristo,\n¡cuánto bien se puede hallar!\nDejo aquí mi mal, mis penas,\ny hallo grato descansar.",
       "rawTimestamp": "01:04:00",
       "startMs": 64000,
       "endMs": 91000,
@@ -83,13 +82,12 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "A los pies de Cristo,",
-        "humilde,",
+        "A los pies de Cristo, humilde,",
         "lloro y gozo al orar,",
         "y anhelo gracia diaria",
         "de su plenitud sacar."
       ],
-      "text": "A los pies de Cristo,\nhumilde,\nlloro y gozo al orar,\ny anhelo gracia diaria\nde su plenitud sacar.",
+      "text": "A los pies de Cristo, humilde,\nlloro y gozo al orar,\ny anhelo gracia diaria\nde su plenitud sacar.",
       "rawTimestamp": "01:31:00",
       "startMs": 91000,
       "endMs": 117000,
@@ -100,12 +98,12 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "iOh, Señor bendito, dame",
+        "¡Oh, Señor bendito, dame",
         "tu divina y santa paz!",
         "Mira con amor a tu hijo,",
         "vea yo tu dulce faz."
       ],
-      "text": "iOh, Señor bendito, dame\ntu divina y santa paz!\nMira con amor a tu hijo,\nvea yo tu dulce faz.",
+      "text": "¡Oh, Señor bendito, dame\ntu divina y santa paz!\nMira con amor a tu hijo,\nvea yo tu dulce faz.",
       "rawTimestamp": "01:57:00",
       "startMs": 117000,
       "endMs": 144000,

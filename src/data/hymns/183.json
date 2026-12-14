@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Si las pruebas de esta vida debilitan",
-        "ya tu fe,",
-        "y en tu mente surgen dudas de que",
-        "venga otra vez,"
+        "Si las pruebas de esta vida debilitan ya tu fe,",
+        "y en tu mente surgen dudas de que venga otra vez."
       ],
-      "text": "Si las pruebas de esta vida debilitan\nya tu fe,\ny en tu mente surgen dudas de que\nvenga otra vez,",
+      "text": "Si las pruebas de esta vida debilitan ya tu fe,\ny en tu mente surgen dudas de que venga otra vez.",
       "rawTimestamp": "00:13:00",
       "startMs": 13000,
       "endMs": 36000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "mira hoy hacia el Calvario, a la cruz",
-        "donde sufrí,",
-        "¿Qué más prueba quieres que esta:",
-        "Te amé hasta morir?"
+        "Mira hoy hacia el Calvario, a la cruz donde sufrí,",
+        "¿Qué más prueba quieres que esta: Te amé hasta morir?"
       ],
-      "text": "mira hoy hacia el Calvario, a la cruz\ndonde sufrí,\n¿Qué más prueba quieres que esta:\nTe amé hasta morir?",
+      "text": "Mira hoy hacia el Calvario, a la cruz donde sufrí,\n¿Qué más prueba quieres que esta: Te amé hasta morir?",
       "rawTimestamp": "00:36:00",
       "startMs": 36000,
       "endMs": 59000,
@@ -66,12 +62,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Aunque pienses que demoro y",
-        "sientas que me atraso,",
-        "un día prometívolver y pronto lo",
-        "cumpliré."
+        "Aunque pienses que demoro y sientas que me atraso,",
+        "un día prometí volver y pronto lo cumpliré."
       ],
-      "text": "Aunque pienses que demoro y\nsientas que me atraso,\nun día prometívolver y pronto lo\ncumpliré.",
+      "text": "Aunque pienses que demoro y sientas que me atraso,\nun día prometí volver y pronto lo cumpliré.",
       "rawTimestamp": "00:59:00",
       "startMs": 59000,
       "endMs": 82000,
@@ -82,12 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Aunque pienses que demoro y",
-        "sientas que me atraso,",
-        "yo no me olvidé de ti, vendré otra",
-        "vez."
+        "Aunque pienses que demoro y sientas que me atraso,",
+        "yo no me olvidé de ti, vendré otra vez."
       ],
-      "text": "Aunque pienses que demoro y\nsientas que me atraso,\nyo no me olvidé de ti, vendré otra\nvez.",
+      "text": "Aunque pienses que demoro y sientas que me atraso,\nyo no me olvidé de ti, vendré otra vez.",
       "rawTimestamp": "01:22:00",
       "startMs": 82000,
       "endMs": 107000,
@@ -98,12 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "¿Te parece que podría olvidarme",
-        "de cumplir,",
-        "si en la historia de este mundo rojas",
-        "huellas ya dejé?"
+        "¿Te parece que podría olvidarme de cumplir,",
+        "si en la historia de este mundo rojas huellas ya dejé?"
       ],
-      "text": "¿Te parece que podría olvidarme\nde cumplir,\nsi en la historia de este mundo rojas\nhuellas ya dejé?",
+      "text": "¿Te parece que podría olvidarme de cumplir,\nsi en la historia de este mundo rojas huellas ya dejé?",
       "rawTimestamp": "01:47:00",
       "startMs": 107000,
       "endMs": 131000,
@@ -114,12 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Si una madre se olvidara de su hijo",
-        "alguna vez,",
-        "aun así jamás pensaría olvidarme",
-        "yo de ti."
+        "Si una madre se olvidara de su hijo alguna vez,",
+        "aun así jamás pensaría olvidarme yo de ti."
       ],
-      "text": "Si una madre se olvidara de su hijo\nalguna vez,\naun así jamás pensaría olvidarme\nyo de ti.",
+      "text": "Si una madre se olvidara de su hijo alguna vez,\naun así jamás pensaría olvidarme yo de ti.",
       "rawTimestamp": "02:11:00",
       "startMs": 131000,
       "endMs": 154000,
@@ -130,12 +118,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Aunque pienses que demoro y",
-        "sientas que me atraso,",
-        "un día prometívolver y pronto lo",
-        "cumpliré."
+        "Aunque pienses que demoro y sientas que me atraso,",
+        "un día prometí volver y pronto lo cumpliré."
       ],
-      "text": "Aunque pienses que demoro y\nsientas que me atraso,\nun día prometívolver y pronto lo\ncumpliré.",
+      "text": "Aunque pienses que demoro y sientas que me atraso,\nun día prometí volver y pronto lo cumpliré.",
       "rawTimestamp": "02:34:00",
       "startMs": 154000,
       "endMs": 176000,
@@ -146,12 +132,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "Aunque pienses que demoro y",
-        "sientas que me atraso,",
-        "yo no me olvidé de ti, vendré otra",
-        "vez."
+        "Aunque pienses que demoro y sientas que me atraso,",
+        "yo no me olvidé de ti, vendré otra vez."
       ],
-      "text": "Aunque pienses que demoro y\nsientas que me atraso,\nyo no me olvidé de ti, vendré otra\nvez.",
+      "text": "Aunque pienses que demoro y sientas que me atraso,\nyo no me olvidé de ti, vendré otra vez.",
       "rawTimestamp": "02:56:00",
       "startMs": 176000,
       "endMs": 209319,

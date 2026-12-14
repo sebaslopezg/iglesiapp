@@ -35,10 +35,9 @@
       "label": "Estrofa 1",
       "lines": [
         "Nos reunimos en tu santuario,",
-        "donde santos ángeles te rinden",
-        "su loor."
+        "donde santos ángeles te rinden su loor."
       ],
-      "text": "Nos reunimos en tu santuario,\ndonde santos ángeles te rinden\nsu loor.",
+      "text": "Nos reunimos en tu santuario,\ndonde santos ángeles te rinden su loor.",
       "rawTimestamp": "00:08:00",
       "startMs": 8000,
       "endMs": 30000,
@@ -50,10 +49,9 @@
       "label": "Estrofa 2",
       "lines": [
         "Vamos a adorar tu gran nombre;",
-        "en la santidad de tu presencia te",
-        "alabo, Señor."
+        "en la santidad de tu presencia te alabo, Señor."
       ],
-      "text": "Vamos a adorar tu gran nombre;\nen la santidad de tu presencia te\nalabo, Señor.",
+      "text": "Vamos a adorar tu gran nombre;\nen la santidad de tu presencia te alabo, Señor.",
       "rawTimestamp": "00:30:00",
       "startMs": 30000,
       "endMs": 59716,

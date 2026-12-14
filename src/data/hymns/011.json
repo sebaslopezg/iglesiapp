@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Alma, bendice al Señor, Rey",
-        "potente de gloria;",
-        "de sus mercedes esté viva en ti la",
-        "memoria."
+        "Alma, bendice al Señor, Rey potente de gloria;",
+        "de sus mercedes esté viva en ti la memoria."
       ],
-      "text": "Alma, bendice al Señor, Rey\npotente de gloria;\nde sus mercedes esté viva en ti la\nmemoria.",
+      "text": "Alma, bendice al Señor, Rey potente de gloria;\nde sus mercedes esté viva en ti la memoria.",
       "rawTimestamp": "00:15:00",
       "startMs": 15000,
       "endMs": 37000,
@@ -50,11 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "iOh, despertad! Y con salterio",
-        "entonad",
+        "¡Oh, despertad! y con salterio entonad",
         "himnos de honor y victoria."
       ],
-      "text": "iOh, despertad! Y con salterio\nentonad\nhimnos de honor y victoria.",
+      "text": "¡Oh, despertad! y con salterio entonad\nhimnos de honor y victoria.",
       "rawTimestamp": "00:37:00",
       "startMs": 37000,
       "endMs": 54000,
@@ -65,12 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Alma, bendice al Señor que a los",
-        "cielos gobierna,",
-        "yte conduce paciente con mano",
-        "paterna;"
+        "Alma, bendice al Señor que a los cielos gobierna,",
+        "y te conduce paciente con mano paterna;"
       ],
-      "text": "Alma, bendice al Señor que a los\ncielos gobierna,\nyte conduce paciente con mano\npaterna;",
+      "text": "Alma, bendice al Señor que a los cielos gobierna,\ny te conduce paciente con mano paterna;",
       "rawTimestamp": "00:54:00",
       "startMs": 54000,
       "endMs": 75000,
@@ -95,12 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Alma, bendice al Señor, de tu vida",
-        "es la fuente",
-        "que te creó, y en salud te sostiene",
-        "clemente;"
+        "Alma, bendice al Señor, de tu vida es la fuente",
+        "que te creó, y en salud te sostiene clemente;"
       ],
-      "text": "Alma, bendice al Señor, de tu vida\nes la fuente\nque te creó, y en salud te sostiene\nclemente;",
+      "text": "Alma, bendice al Señor, de tu vida es la fuente\nque te creó, y en salud te sostiene clemente;",
       "rawTimestamp": "01:32:00",
       "startMs": 92000,
       "endMs": 113000,
@@ -111,11 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "tu defensor en todo trance y",
-        "dolor;",
+        "tu defensor en todo trance y dolor;",
         "su diestra es omnipotente."
       ],
-      "text": "tu defensor en todo trance y\ndolor;\nsu diestra es omnipotente.",
+      "text": "tu defensor en todo trance y dolor;\nsu diestra es omnipotente.",
       "rawTimestamp": "01:53:00",
       "startMs": 113000,
       "endMs": 139076,

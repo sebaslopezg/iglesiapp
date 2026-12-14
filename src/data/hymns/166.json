@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Siervos de Dios, la trompeta",
-        "tocad:",
-        "iCristo muy pronto vendrá!"
+        "Siervos de Dios, la trompeta tocad:",
+        "¡Cristo muy pronto vendrá!"
       ],
-      "text": "Siervos de Dios, la trompeta\ntocad:\niCristo muy pronto vendrá!",
+      "text": "Siervos de Dios, la trompeta tocad:\n¡Cristo muy pronto vendrá!",
       "rawTimestamp": "00:09:00",
       "startMs": 9000,
       "endMs": 20000,
@@ -49,11 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "A todo el mundo las nuevas",
-        "llevad:",
-        "iCristo muy pronto vendrá!"
+        "A todo el mundo las nuevas llevad:",
+        "¡Cristo muy pronto vendrá!"
       ],
-      "text": "A todo el mundo las nuevas\nllevad:\niCristo muy pronto vendrá!",
+      "text": "A todo el mundo las nuevas llevad:\n¡Cristo muy pronto vendrá!",
       "rawTimestamp": "00:20:00",
       "startMs": 20000,
       "endMs": 33000,
@@ -64,10 +62,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iPronto vendrá! iPronto vendrá!",
-        "iCristo muy pronto vendrá!"
+        "¡Pronto vendrá! ¡Pronto vendrá!",
+        "¡Cristo muy pronto vendrá!"
       ],
-      "text": "iPronto vendrá! iPronto vendrá!\niCristo muy pronto vendrá!",
+      "text": "¡Pronto vendrá! ¡Pronto vendrá!\n¡Cristo muy pronto vendrá!",
       "rawTimestamp": "00:33:00",
       "startMs": 33000,
       "endMs": 45000,
@@ -78,11 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 12",
       "lines": [
-        "Fieles de Cristo, doquier",
-        "anunciad:",
-        "iCristo muy pronto vendrá!"
+        "Fieles de Cristo, doquier anunciad:",
+        "¡Cristo muy pronto vendrá!"
       ],
-      "text": "Fieles de Cristo, doquier\nanunciad:\niCristo muy pronto vendrá!",
+      "text": "Fieles de Cristo, doquier anunciad:\n¡Cristo muy pronto vendrá!",
       "rawTimestamp": "00:45:00",
       "startMs": 45000,
       "endMs": 56000,
@@ -93,11 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 13",
       "lines": [
-        "Siempre alegres, contentos,",
-        "cantad:",
-        "iCristo muy pronto vendrá!"
+        "Siempre alegres, contentos, cantad:",
+        "¡Cristo muy pronto vendrá!"
       ],
-      "text": "Siempre alegres, contentos,\ncantad:\niCristo muy pronto vendrá!",
+      "text": "Siempre alegres, contentos, cantad:\n¡Cristo muy pronto vendrá!",
       "rawTimestamp": "00:56:00",
       "startMs": 56000,
       "endMs": 69000,
@@ -108,10 +104,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iPronto vendrá! iPronto vendrá!",
-        "iCristo muy pronto vendrá!"
+        "¡Pronto vendrá! ¡Pronto vendrá!",
+        "¡Cristo muy pronto vendrá!"
       ],
-      "text": "iPronto vendrá! iPronto vendrá!\niCristo muy pronto vendrá!",
+      "text": "¡Pronto vendrá! ¡Pronto vendrá!\n¡Cristo muy pronto vendrá!",
       "rawTimestamp": "01:09:00",
       "startMs": 69000,
       "endMs": 81000,
@@ -123,12 +119,11 @@
       "label": "Estrofa 13",
       "lines": [
         "Montes y valles, canción entonad:",
-        "iCristo muy pronto vendrá!",
-        "Ondas del mar vuestras voces",
-        "alzad:",
-        "iCristo muy pronto vendrá!"
+        "¡Cristo muy pronto vendrá!",
+        "Ondas del mar vuestras voces alzad:",
+        "¡Cristo muy pronto vendrá!"
       ],
-      "text": "Montes y valles, canción entonad:\niCristo muy pronto vendrá!\nOndas del mar vuestras voces\nalzad:\niCristo muy pronto vendrá!",
+      "text": "Montes y valles, canción entonad:\n¡Cristo muy pronto vendrá!\nOndas del mar vuestras voces alzad:\n¡Cristo muy pronto vendrá!",
       "rawTimestamp": "01:21:00",
       "startMs": 81000,
       "endMs": 105000,
@@ -139,10 +134,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iPronto vendrá! iPronto vendrá!",
-        "iCristo muy pronto vendrá!"
+        "¡Pronto vendrá! ¡Pronto vendrá!",
+        "¡Cristo muy pronto vendrá!"
       ],
-      "text": "iPronto vendrá! iPronto vendrá!\niCristo muy pronto vendrá!",
+      "text": "¡Pronto vendrá! ¡Pronto vendrá!\n¡Cristo muy pronto vendrá!",
       "rawTimestamp": "01:45:00",
       "startMs": 105000,
       "endMs": 121495,

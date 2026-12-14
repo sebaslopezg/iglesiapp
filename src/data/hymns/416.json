@@ -34,11 +34,11 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "iOh!, tenga yo la ardiente fe",
+        "¡Oh!, tenga yo la ardiente fe",
         "que ante enemigos mil",
         "no temblará ni aun cuando esté,"
       ],
-      "text": "iOh!, tenga yo la ardiente fe\nque ante enemigos mil\nno temblará ni aun cuando esté,",
+      "text": "¡Oh!, tenga yo la ardiente fe\nque ante enemigos mil\nno temblará ni aun cuando esté,",
       "rawTimestamp": "00:07:00",
       "startMs": 7000,
       "endMs": 24000,

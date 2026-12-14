@@ -50,12 +50,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iVe adelante, Señor, supremo",
-        "Rey!",
-        "En gloria sublime y santa",
-        "majestad."
+        "¡Ve adelante, Señor, supremo Rey!",
+        "En gloria sublime y santa majestad."
       ],
-      "text": "iVe adelante, Señor, supremo\nRey!\nEn gloria sublime y santa\nmajestad.",
+      "text": "¡Ve adelante, Señor, supremo Rey!\nEn gloria sublime y santa majestad.",
       "rawTimestamp": "00:38:00",
       "startMs": 38000,
       "endMs": 58000,
@@ -66,11 +64,11 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "iVe adelante, a la victoria, ve!,",
+        "¡Ve adelante, a la victoria, ve!,",
         "que cielo y tierra tuyos son,",
         "Señor, supremo Rey."
       ],
-      "text": "iVe adelante, a la victoria, ve!,\nque cielo y tierra tuyos son,\nSeñor, supremo Rey.",
+      "text": "¡Ve adelante, a la victoria, ve!,\nque cielo y tierra tuyos son,\nSeñor, supremo Rey.",
       "rawTimestamp": "00:58:00",
       "startMs": 58000,
       "endMs": 78000,
@@ -97,12 +95,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iVe adelante, Señor, supremo",
-        "Rey!",
-        "En gloria sublime y santa",
-        "majestad."
+        "¡Ve adelante, Señor, supremo Rey!",
+        "En gloria sublime y santa majestad."
       ],
-      "text": "iVe adelante, Señor, supremo\nRey!\nEn gloria sublime y santa\nmajestad.",
+      "text": "¡Ve adelante, Señor, supremo Rey!\nEn gloria sublime y santa majestad.",
       "rawTimestamp": "01:37:00",
       "startMs": 97000,
       "endMs": 117000,
@@ -113,11 +109,11 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "iVe adelante, a la victoria, ve!,",
+        "¡Ve adelante, a la victoria, ve!,",
         "que cielo y tierra tuyos son,",
         "Señor, supremo Rey."
       ],
-      "text": "iVe adelante, a la victoria, ve!,\nque cielo y tierra tuyos son,\nSeñor, supremo Rey.",
+      "text": "¡Ve adelante, a la victoria, ve!,\nque cielo y tierra tuyos son,\nSeñor, supremo Rey.",
       "rawTimestamp": "01:57:00",
       "startMs": 117000,
       "endMs": 137000,
@@ -144,12 +140,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iVe adelante, Señor, supremo",
-        "Rey!",
-        "En gloria sublime y santa",
-        "majestad."
+        "¡Ve adelante, Señor, supremo Rey!",
+        "En gloria sublime y santa majestad."
       ],
-      "text": "iVe adelante, Señor, supremo\nRey!\nEn gloria sublime y santa\nmajestad.",
+      "text": "¡Ve adelante, Señor, supremo Rey!\nEn gloria sublime y santa majestad.",
       "rawTimestamp": "02:37:00",
       "startMs": 157000,
       "endMs": 176000,
@@ -160,11 +154,11 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "iVe adelante, a la victoria, ve!,",
+        "¡Ve adelante, a la victoria, ve!,",
         "que cielo y tierra tuyos son,",
         "Señor, supremo Rey."
       ],
-      "text": "iVe adelante, a la victoria, ve!,\nque cielo y tierra tuyos son,\nSeñor, supremo Rey.",
+      "text": "¡Ve adelante, a la victoria, ve!,\nque cielo y tierra tuyos son,\nSeñor, supremo Rey.",
       "rawTimestamp": "02:56:00",
       "startMs": 176000,
       "endMs": 202605,

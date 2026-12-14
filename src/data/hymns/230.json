@@ -34,12 +34,11 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Abre tu corazón, abre",
-        "tu corazón.",
+        "Abre tu corazón, abre tu corazón.",
         "Jesús entrará, y él te salvará",
         "si abres tu corazón."
       ],
-      "text": "Abre tu corazón, abre\ntu corazón.\nJesús entrará, y él te salvará\nsi abres tu corazón.",
+      "text": "Abre tu corazón, abre tu corazón.\nJesús entrará, y él te salvará\nsi abres tu corazón.",
       "rawTimestamp": "00:14:00",
       "startMs": 14000,
       "endMs": 43000,
@@ -50,13 +49,11 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Abro mi corazón, abro",
-        "mi corazón.",
-        "Ven, entra, Jesús; dame",
-        "gozo y luz,",
+        "Abro mi corazón, abro mi corazón.",
+        "Ven, entra, Jesús; dame gozo y luz,",
         "te abro mi corazón."
       ],
-      "text": "Abro mi corazón, abro\nmi corazón.\nVen, entra, Jesús; dame\ngozo y luz,\nte abro mi corazón.",
+      "text": "Abro mi corazón, abro mi corazón.\nVen, entra, Jesús; dame gozo y luz,\nte abro mi corazón.",
       "rawTimestamp": "00:43:00",
       "startMs": 43000,
       "endMs": 61685,

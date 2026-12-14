@@ -49,10 +49,9 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "\"Ven a mí, y sed jamás",
-        "tendrás\"."
+        "“Ven a mí, y sed jamás tendrás”."
       ],
-      "text": "\"Ven a mí, y sed jamás\ntendrás\".",
+      "text": "“Ven a mí, y sed jamás tendrás”.",
       "rawTimestamp": "00:27:00",
       "startMs": 27000,
       "endMs": 32000,
@@ -65,10 +64,9 @@
       "lines": [
         "Cristo, llena mi frágil copa,",
         "ven y calma mi agobiante sed.",
-        "Oh, Maestro, dame tu divino",
-        "pan"
+        "Oh, Maestro, dame tu divino pan"
       ],
-      "text": "Cristo, llena mi frágil copa,\nven y calma mi agobiante sed.\nOh, Maestro, dame tu divino\npan",
+      "text": "Cristo, llena mi frágil copa,\nven y calma mi agobiante sed.\nOh, Maestro, dame tu divino pan",
       "rawTimestamp": "00:32:00",
       "startMs": 32000,
       "endMs": 48000,
@@ -79,10 +77,9 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "como dádiva de tu gran",
-        "merced."
+        "como dádiva de tu gran merced."
       ],
-      "text": "como dádiva de tu gran\nmerced.",
+      "text": "como dádiva de tu gran merced.",
       "rawTimestamp": "00:48:00",
       "startMs": 48000,
       "endMs": 54000,
@@ -93,11 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Hay millones en el mundo",
-        "enfermo",
+        "Hay millones en el mundo enfermo",
         "que buscan goces sin valor,"
       ],
-      "text": "Hay millones en el mundo\nenfermo\nque buscan goces sin valor,",
+      "text": "Hay millones en el mundo enfermo\nque buscan goces sin valor,",
       "rawTimestamp": "00:54:00",
       "startMs": 54000,
       "endMs": 65000,
@@ -109,10 +105,9 @@
       "label": "Estrofa 4",
       "lines": [
         "muy lejos del tesoro eterno",
-        "que encuentro en Cristo,",
-        "mi Señor."
+        "que encuentro en Cristo, mi Señor."
       ],
-      "text": "muy lejos del tesoro eterno\nque encuentro en Cristo,\nmi Señor.",
+      "text": "muy lejos del tesoro eterno\nque encuentro en Cristo, mi Señor.",
       "rawTimestamp": "01:05:00",
       "startMs": 65000,
       "endMs": 75000,
@@ -125,10 +120,9 @@
       "lines": [
         "Cristo, llena mi frágil copa,",
         "ven y calma mi agobiante sed.",
-        "Oh, Maestro, dame tu divino",
-        "pan"
+        "Oh, Maestro, dame tu divino pan"
       ],
-      "text": "Cristo, llena mi frágil copa,\nven y calma mi agobiante sed.\nOh, Maestro, dame tu divino\npan",
+      "text": "Cristo, llena mi frágil copa,\nven y calma mi agobiante sed.\nOh, Maestro, dame tu divino pan",
       "rawTimestamp": "01:15:00",
       "startMs": 75000,
       "endMs": 91000,
@@ -139,10 +133,9 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "como dádiva de tu gran",
-        "merced."
+        "como dádiva de tu gran merced."
       ],
-      "text": "como dádiva de tu gran\nmerced.",
+      "text": "como dádiva de tu gran merced.",
       "rawTimestamp": "01:31:00",
       "startMs": 91000,
       "endMs": 97000,
@@ -153,11 +146,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "Si las cosas vanas que brinda el",
-        "mundo",
+        "Si las cosas vanas que brinda el mundo",
         "tu hambre dejan sin saciar,"
       ],
-      "text": "Si las cosas vanas que brinda el\nmundo\ntu hambre dejan sin saciar,",
+      "text": "Si las cosas vanas que brinda el mundo\ntu hambre dejan sin saciar,",
       "rawTimestamp": "01:37:00",
       "startMs": 97000,
       "endMs": 107000,
@@ -168,11 +160,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "acude al pozo más",
-        "profundo,",
+        "acude al pozo más profundo,",
         "fuente viva de salud sin par."
       ],
-      "text": "acude al pozo más\nprofundo,\nfuente viva de salud sin par.",
+      "text": "acude al pozo más profundo,\nfuente viva de salud sin par.",
       "rawTimestamp": "01:47:00",
       "startMs": 107000,
       "endMs": 117000,
@@ -185,10 +176,9 @@
       "lines": [
         "Cristo, llena mi frágil copa,",
         "ven y calma mi agobiante sed.",
-        "Oh, Maestro, dame tu divino",
-        "pan"
+        "Oh, Maestro, dame tu divino pan"
       ],
-      "text": "Cristo, llena mi frágil copa,\nven y calma mi agobiante sed.\nOh, Maestro, dame tu divino\npan",
+      "text": "Cristo, llena mi frágil copa,\nven y calma mi agobiante sed.\nOh, Maestro, dame tu divino pan",
       "rawTimestamp": "01:57:00",
       "startMs": 117000,
       "endMs": 133000,
@@ -199,10 +189,9 @@
       "kind": "stanza",
       "label": "Estrofa 7",
       "lines": [
-        "como dádiva de tu gran",
-        "merced."
+        "como dádiva de tu gran merced."
       ],
-      "text": "como dádiva de tu gran\nmerced.",
+      "text": "como dádiva de tu gran merced.",
       "rawTimestamp": "02:13:00",
       "startMs": 133000,
       "endMs": 144901,

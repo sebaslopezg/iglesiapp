@@ -35,10 +35,9 @@
       "label": "Estrofa 1",
       "lines": [
         "Señor, reposamos en tu santo día,",
-        "cumpliendo el mandato legado",
-        "por ti."
+        "cumpliendo el mandato legado por ti."
       ],
-      "text": "Señor, reposamos en tu santo día,\ncumpliendo el mandato legado\npor ti.",
+      "text": "Señor, reposamos en tu santo día,\ncumpliendo el mandato legado por ti.",
       "rawTimestamp": "00:18:00",
       "startMs": 18000,
       "endMs": 39000,
@@ -49,12 +48,11 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Reposo buscamos, Dios nuestro,",
-        "en tu seno;",
+        "Reposo buscamos, Dios nuestro, en tu seno;",
         "que así ordenaste en el Sinaí,",
         "que así ordenaste en el Sinaí."
       ],
-      "text": "Reposo buscamos, Dios nuestro,\nen tu seno;\nque así ordenaste en el Sinaí,\nque así ordenaste en el Sinaí.",
+      "text": "Reposo buscamos, Dios nuestro, en tu seno;\nque así ordenaste en el Sinaí,\nque así ordenaste en el Sinaí.",
       "rawTimestamp": "00:39:00",
       "startMs": 39000,
       "endMs": 68000,
@@ -65,13 +63,11 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Tus hijos se acercan, oh Dios, atu",
-        "trono",
+        "Tus hijos se acercan, oh Dios, a tu trono",
         "en santa, ferviente, sincera oración,",
-        "pidiéndote escuches su humilde",
-        "plegaria,"
+        "pidiéndote escuches su humilde plegaria,"
       ],
-      "text": "Tus hijos se acercan, oh Dios, atu\ntrono\nen santa, ferviente, sincera oración,\npidiéndote escuches su humilde\nplegaria,",
+      "text": "Tus hijos se acercan, oh Dios, a tu trono\nen santa, ferviente, sincera oración,\npidiéndote escuches su humilde plegaria,",
       "rawTimestamp": "01:08:00",
       "startMs": 68000,
       "endMs": 98000,
@@ -82,12 +78,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "y gocen por siempre de tu",
-        "protección,",
-        "y gocen por siempre de tu",
-        "protección."
+        "y gocen por siempre de tu protección,",
+        "y gocen por siempre de tu protección."
       ],
-      "text": "y gocen por siempre de tu\nprotección,\ny gocen por siempre de tu\nprotección.",
+      "text": "y gocen por siempre de tu protección,\ny gocen por siempre de tu protección.",
       "rawTimestamp": "01:38:00",
       "startMs": 98000,
       "endMs": 118000,
@@ -98,12 +92,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Alienta a tus hijos, que obtengan",
-        "victoria,",
-        "que puedan fielmente tus leyes",
-        "cumplir;"
+        "Alienta a tus hijos, que obtengan victoria,",
+        "que puedan fielmente tus leyes cumplir;"
       ],
-      "text": "Alienta a tus hijos, que obtengan\nvictoria,\nque puedan fielmente tus leyes\ncumplir;",
+      "text": "Alienta a tus hijos, que obtengan victoria,\nque puedan fielmente tus leyes cumplir;",
       "rawTimestamp": "01:58:00",
       "startMs": 118000,
       "endMs": 138000,
@@ -114,14 +106,11 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "y cuando vinieres, Señor, en tu",
-        "gloria,",
-        "que puedan por siempre contigo",
-        "vivir,",
-        "que puedan por siempre contigo",
-        "vivir."
+        "y cuando vinieres, Señor, en tu gloria,",
+        "que puedan por siempre contigo vivir,",
+        "que puedan por siempre contigo vivir."
       ],
-      "text": "y cuando vinieres, Señor, en tu\ngloria,\nque puedan por siempre contigo\nvivir,\nque puedan por siempre contigo\nvivir.",
+      "text": "y cuando vinieres, Señor, en tu gloria,\nque puedan por siempre contigo vivir,\nque puedan por siempre contigo vivir.",
       "rawTimestamp": "02:18:00",
       "startMs": 138000,
       "endMs": 173766,

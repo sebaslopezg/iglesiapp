@@ -34,12 +34,12 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Yo te seguiré, joh Cristo!,",
+        "Yo te seguiré, ¡Oh Cristo!,",
         "dondequiera que estés;",
         "donde tú me guíes, sigo;",
         "sí, Señor, te seguiré."
       ],
-      "text": "Yo te seguiré, joh Cristo!,\ndondequiera que estés;\ndonde tú me guíes, sigo;\nsí, Señor, te seguiré.",
+      "text": "Yo te seguiré, ¡Oh Cristo!,\ndondequiera que estés;\ndonde tú me guíes, sigo;\nsí, Señor, te seguiré.",
       "rawTimestamp": "00:09:00",
       "startMs": 9000,
       "endMs": 29000,
@@ -50,12 +50,12 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Yo te seguiré, joh Cristo!",
+        "Yo te seguiré, ¡oh Cristo!",
         "Tú moriste para mí.",
         "Aunque todos te negaren,",
         "yo, Señor, te seguiré."
       ],
-      "text": "Yo te seguiré, joh Cristo!\nTú moriste para mí.\nAunque todos te negaren,\nyo, Señor, te seguiré.",
+      "text": "Yo te seguiré, ¡oh Cristo!\nTú moriste para mí.\nAunque todos te negaren,\nyo, Señor, te seguiré.",
       "rawTimestamp": "00:29:00",
       "startMs": 29000,
       "endMs": 50000,
@@ -82,12 +82,12 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Yo te seguiré, joh Cristo!",
+        "Yo te seguiré, ¡oh Cristo!",
         "Tú moriste para mí.",
         "Aunque todos te negaren,",
         "yo, Señor, te seguiré."
       ],
-      "text": "Yo te seguiré, joh Cristo!\nTú moriste para mí.\nAunque todos te negaren,\nyo, Señor, te seguiré.",
+      "text": "Yo te seguiré, ¡oh Cristo!\nTú moriste para mí.\nAunque todos te negaren,\nyo, Señor, te seguiré.",
       "rawTimestamp": "01:10:00",
       "startMs": 70000,
       "endMs": 90000,
@@ -114,12 +114,12 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Yo te seguiré, joh Cristo!",
+        "Yo te seguiré, ¡oh Cristo!",
         "Tú moriste para mí.",
         "Aunque todos te negaren,",
         "yo, Señor, te seguiré."
       ],
-      "text": "Yo te seguiré, joh Cristo!\nTú moriste para mí.\nAunque todos te negaren,\nyo, Señor, te seguiré.",
+      "text": "Yo te seguiré, ¡oh Cristo!\nTú moriste para mí.\nAunque todos te negaren,\nyo, Señor, te seguiré.",
       "rawTimestamp": "01:51:00",
       "startMs": 111000,
       "endMs": 131000,
@@ -146,12 +146,12 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Yo te seguiré, joh Cristo!",
+        "Yo te seguiré, ¡oh Cristo!",
         "Tú moriste para mí.",
         "Aunque todos te negaren,",
         "yo, Señor, te seguiré."
       ],
-      "text": "Yo te seguiré, joh Cristo!\nTú moriste para mí.\nAunque todos te negaren,\nyo, Señor, te seguiré.",
+      "text": "Yo te seguiré, ¡oh Cristo!\nTú moriste para mí.\nAunque todos te negaren,\nyo, Señor, te seguiré.",
       "rawTimestamp": "02:32:00",
       "startMs": 152000,
       "endMs": 178965,

@@ -2,7 +2,7 @@
   "schemaVersion": "2.0.0",
   "number": 128,
   "paddedNumber": "128",
-  "title": "¡Tu nombre es dulce, buen Jesus!",
+  "title": "¡Tu nombre es dulce, buen Jesús!",
   "bibleReference": "Mateo 1:23",
   "syncStatus": "ok",
   "audio": {
@@ -21,9 +21,9 @@
       "kind": "cover",
       "label": "Portada",
       "lines": [
-        "¡Tu nombre es dulce, buen Jesus!"
+        "¡Tu nombre es dulce, buen Jesús!"
       ],
-      "text": "¡Tu nombre es dulce, buen Jesus!",
+      "text": "¡Tu nombre es dulce, buen Jesús!",
       "rawTimestamp": "00:00:00",
       "startMs": 0,
       "endMs": 8000,
@@ -34,13 +34,12 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "iTu nombre es dulce, buen",
-        "Jesús!",
-        "iOh cuánta paz, consuelo y luz",
+        "¡Tu nombre es dulce, buen Jesús!",
+        "¡Oh cuánta paz, consuelo y luz",
         "dimana de tu santa cruz!,",
         "mi luz, mi esperanza."
       ],
-      "text": "iTu nombre es dulce, buen\nJesús!\niOh cuánta paz, consuelo y luz\ndimana de tu santa cruz!,\nmi luz, mi esperanza.",
+      "text": "¡Tu nombre es dulce, buen Jesús!\n¡Oh cuánta paz, consuelo y luz\ndimana de tu santa cruz!,\nmi luz, mi esperanza.",
       "rawTimestamp": "00:08:00",
       "startMs": 8000,
       "endMs": 28000,
@@ -51,12 +50,12 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iDulce nombre: Emanuel!",
-        "iDulce nombre, siempre fiel!",
-        "iDulce nombre: gloria a él",
+        "¡Dulce nombre: Emanuel!",
+        "¡Dulce nombre, siempre fiel!",
+        "¡Dulce nombre: gloria a él",
         "los santos todos canten!"
       ],
-      "text": "iDulce nombre: Emanuel!\niDulce nombre, siempre fiel!\niDulce nombre: gloria a él\nlos santos todos canten!",
+      "text": "¡Dulce nombre: Emanuel!\n¡Dulce nombre, siempre fiel!\n¡Dulce nombre: gloria a él\nlos santos todos canten!",
       "rawTimestamp": "00:28:00",
       "startMs": 28000,
       "endMs": 47000,
@@ -83,12 +82,12 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iDulce nombre: Emanuel!",
-        "iDulce nombre, siempre fiel!",
-        "iDulce nombre: gloria a él",
+        "¡Dulce nombre: Emanuel!",
+        "¡Dulce nombre, siempre fiel!",
+        "¡Dulce nombre: gloria a él",
         "los santos todos canten!"
       ],
-      "text": "iDulce nombre: Emanuel!\niDulce nombre, siempre fiel!\niDulce nombre: gloria a él\nlos santos todos canten!",
+      "text": "¡Dulce nombre: Emanuel!\n¡Dulce nombre, siempre fiel!\n¡Dulce nombre: gloria a él\nlos santos todos canten!",
       "rawTimestamp": "01:07:00",
       "startMs": 67000,
       "endMs": 86000,
@@ -115,12 +114,12 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iDulce nombre: Emanuel!",
-        "iDulce nombre, siempre fiel!",
-        "iDulce nombre: gloria a él",
+        "¡Dulce nombre: Emanuel!",
+        "¡Dulce nombre, siempre fiel!",
+        "¡Dulce nombre: gloria a él",
         "los santos todos canten!"
       ],
-      "text": "iDulce nombre: Emanuel!\niDulce nombre, siempre fiel!\niDulce nombre: gloria a él\nlos santos todos canten!",
+      "text": "¡Dulce nombre: Emanuel!\n¡Dulce nombre, siempre fiel!\n¡Dulce nombre: gloria a él\nlos santos todos canten!",
       "rawTimestamp": "01:45:00",
       "startMs": 105000,
       "endMs": 125000,
@@ -148,12 +147,12 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iDulce nombre: Emanuel!",
-        "iDulce nombre, siempre fiel!",
-        "iDulce nombre: gloria a él",
+        "¡Dulce nombre: Emanuel!",
+        "¡Dulce nombre, siempre fiel!",
+        "¡Dulce nombre: gloria a él",
         "los santos todos canten!"
       ],
-      "text": "iDulce nombre: Emanuel!\niDulce nombre, siempre fiel!\niDulce nombre: gloria a él\nlos santos todos canten!",
+      "text": "¡Dulce nombre: Emanuel!\n¡Dulce nombre, siempre fiel!\n¡Dulce nombre: gloria a él\nlos santos todos canten!",
       "rawTimestamp": "02:24:00",
       "startMs": 144000,
       "endMs": 167601,

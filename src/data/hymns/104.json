@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "La tumba le encerró.",
-        "iCristo bendito!",
-        "El alba allí esperó",
-        "Cristo el Señor."
+        "La tumba le encerró. ¡Cristo bendito!",
+        "El alba allí esperó Cristo el Señor."
       ],
-      "text": "La tumba le encerró.\niCristo bendito!\nEl alba allí esperó\nCristo el Señor.",
+      "text": "La tumba le encerró. ¡Cristo bendito!\nEl alba allí esperó Cristo el Señor.",
       "rawTimestamp": "00:15:00",
       "startMs": 15000,
       "endMs": 33000,
@@ -65,12 +63,11 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "vive para siempre nuestro",
-        "Salvador.",
-        "iGloria a Dios! iGloriaa Dios!",
+        "vive para siempre nuestro Salvador.",
+        "¡Gloria a Dios! ¡Gloria a Dios!",
         "El Señor resucitó."
       ],
-      "text": "vive para siempre nuestro\nSalvador.\niGloria a Dios! iGloriaa Dios!\nEl Señor resucitó.",
+      "text": "vive para siempre nuestro Salvador.\n¡Gloria a Dios! ¡Gloria a Dios!\nEl Señor resucitó.",
       "rawTimestamp": "00:47:00",
       "startMs": 47000,
       "endMs": 64000,
@@ -81,11 +78,10 @@
       "kind": "stanza",
       "label": "Estrofa 12",
       "lines": [
-        "De guardas escapó. iCristo",
-        "bendito!",
+        "De guardas escapó. ¡Cristo bendito!",
         "El sello destruyó Cristo el Señor."
       ],
-      "text": "De guardas escapó. iCristo\nbendito!\nEl sello destruyó Cristo el Señor.",
+      "text": "De guardas escapó. ¡Cristo bendito!\nEl sello destruyó Cristo el Señor.",
       "rawTimestamp": "01:04:00",
       "startMs": 64000,
       "endMs": 82000,
@@ -111,12 +107,11 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "vive para siempre nuestro",
-        "Salvador.",
-        "iGloria a Dios! iGloriaa Dios!",
+        "vive para siempre nuestro Salvador.",
+        "¡Gloria a Dios! ¡Gloria a Dios!",
         "El Señor resucitó."
       ],
-      "text": "vive para siempre nuestro\nSalvador.\niGloria a Dios! iGloriaa Dios!\nEl Señor resucitó.",
+      "text": "vive para siempre nuestro Salvador.\n¡Gloria a Dios! ¡Gloria a Dios!\nEl Señor resucitó.",
       "rawTimestamp": "01:36:00",
       "startMs": 96000,
       "endMs": 113000,
@@ -127,11 +122,10 @@
       "kind": "stanza",
       "label": "Estrofa 13",
       "lines": [
-        "La muerte dominó. iCristo",
-        "bendito!",
-        "Y su poder venció Cristo el Señor."
+        "La muerte dominó. ¡Cristo bendito!",
+        "y su poder venció Cristo el Señor."
       ],
-      "text": "La muerte dominó. iCristo\nbendito!\nY su poder venció Cristo el Señor.",
+      "text": "La muerte dominó. ¡Cristo bendito!\ny su poder venció Cristo el Señor.",
       "rawTimestamp": "01:53:00",
       "startMs": 113000,
       "endMs": 131000,
@@ -157,12 +151,11 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "vive para siempre nuestro",
-        "Salvador.",
-        "iGloria a Dios! iGloriaa Dios!",
+        "vive para siempre nuestro Salvador.",
+        "¡Gloria a Dios! ¡Gloria a Dios!",
         "El Señor resucitó."
       ],
-      "text": "vive para siempre nuestro\nSalvador.\niGloria a Dios! iGloriaa Dios!\nEl Señor resucitó.",
+      "text": "vive para siempre nuestro Salvador.\n¡Gloria a Dios! ¡Gloria a Dios!\nEl Señor resucitó.",
       "rawTimestamp": "02:25:00",
       "startMs": 145000,
       "endMs": 166295,

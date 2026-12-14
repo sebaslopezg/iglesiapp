@@ -34,12 +34,12 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Promesa dulce: \"Yo vendré,",
-        "y a los que sufren salvaré\".",
-        "Responde mi alma: \"Presto ven;",
-        "ansioso esperaré\"."
+        "Promesa dulce: “Yo vendré,",
+        "y a los que sufren salvaré”.",
+        "Responde mi alma: “Presto ven;",
+        "ansioso esperaré”."
       ],
-      "text": "Promesa dulce: \"Yo vendré,\ny a los que sufren salvaré\".\nResponde mi alma: \"Presto ven;\nansioso esperaré\".",
+      "text": "Promesa dulce: “Yo vendré,\ny a los que sufren salvaré”.\nResponde mi alma: “Presto ven;\nansioso esperaré”.",
       "rawTimestamp": "00:19:00",
       "startMs": 19000,
       "endMs": 41000,
@@ -50,12 +50,12 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iVen, Señor, mi Redentor!",
-        "iVen, Señor, mi Redentor!",
-        "Responde mi alma: \" i Presto ven,",
-        "Señor, mi Redentor!\""
+        "¡Ven, Señor, mi Redentor!",
+        "¡Ven, Señor, mi Redentor!",
+        "Responde mi alma:",
+        "“¡Presto ven, Señor, mi Redentor!”"
       ],
-      "text": "iVen, Señor, mi Redentor!\niVen, Señor, mi Redentor!\nResponde mi alma: \" i Presto ven,\nSeñor, mi Redentor!\"",
+      "text": "¡Ven, Señor, mi Redentor!\n¡Ven, Señor, mi Redentor!\nResponde mi alma:\n“¡Presto ven, Señor, mi Redentor!”",
       "rawTimestamp": "00:41:00",
       "startMs": 41000,
       "endMs": 62000,
@@ -82,12 +82,12 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iVen, Señor, mi Redentor!",
-        "iVen, Señor, mi Redentor!",
-        "Responde mi alma: \" i Presto ven,",
-        "Señor, mi Redentor!\""
+        "¡Ven, Señor, mi Redentor!",
+        "¡Ven, Señor, mi Redentor!",
+        "Responde mi alma:",
+        "“¡Presto ven, Señor, mi Redentor!”"
       ],
-      "text": "iVen, Señor, mi Redentor!\niVen, Señor, mi Redentor!\nResponde mi alma: \" i Presto ven,\nSeñor, mi Redentor!\"",
+      "text": "¡Ven, Señor, mi Redentor!\n¡Ven, Señor, mi Redentor!\nResponde mi alma:\n“¡Presto ven, Señor, mi Redentor!”",
       "rawTimestamp": "01:23:00",
       "startMs": 83000,
       "endMs": 104000,
@@ -101,9 +101,9 @@
         "Desciende entonces la ciudad,",
         "los malos levantados son",
         "a oír el fallo de su Juez:",
-        "\"Eterna perdición\"."
+        "“Eterna perdición”."
       ],
-      "text": "Desciende entonces la ciudad,\nlos malos levantados son\na oír el fallo de su Juez:\n\"Eterna perdición\".",
+      "text": "Desciende entonces la ciudad,\nlos malos levantados son\na oír el fallo de su Juez:\n“Eterna perdición”.",
       "rawTimestamp": "01:44:00",
       "startMs": 104000,
       "endMs": 125000,
@@ -114,12 +114,12 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iVen, Señor, mi Redentor!",
-        "iVen, Señor, mi Redentor!",
-        "Responde mi alma: \" i Presto ven,",
-        "Señor, mi Redentor!\""
+        "¡Ven, Señor, mi Redentor!",
+        "¡Ven, Señor, mi Redentor!",
+        "Responde mi alma:",
+        "“¡Presto ven, Señor, mi Redentor!”"
       ],
-      "text": "iVen, Señor, mi Redentor!\niVen, Señor, mi Redentor!\nResponde mi alma: \" i Presto ven,\nSeñor, mi Redentor!\"",
+      "text": "¡Ven, Señor, mi Redentor!\n¡Ven, Señor, mi Redentor!\nResponde mi alma:\n“¡Presto ven, Señor, mi Redentor!”",
       "rawTimestamp": "02:05:00",
       "startMs": 125000,
       "endMs": 146000,
@@ -146,12 +146,12 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iVen, Señor, mi Redentor!",
-        "iVen, Señor, mi Redentor!",
-        "Responde mi alma: \" i Presto ven,",
-        "Señor, mi Redentor!\""
+        "¡Ven, Señor, mi Redentor!",
+        "¡Ven, Señor, mi Redentor!",
+        "Responde mi alma:",
+        "“¡Presto ven, Señor, mi Redentor!”"
       ],
-      "text": "iVen, Señor, mi Redentor!\niVen, Señor, mi Redentor!\nResponde mi alma: \" i Presto ven,\nSeñor, mi Redentor!\"",
+      "text": "¡Ven, Señor, mi Redentor!\n¡Ven, Señor, mi Redentor!\nResponde mi alma:\n“¡Presto ven, Señor, mi Redentor!”",
       "rawTimestamp": "02:47:00",
       "startMs": 167000,
       "endMs": 195343,

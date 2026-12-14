@@ -34,13 +34,13 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "iOh! iMaestro y Salvador!,",
+        "¡Oh! ¡Maestro y Salvador!,",
         "no me dejes desmayar;",
         "en tu gracia y en tu amor",
         "solo fío sin cesar,",
         "solo fío sin cesar."
       ],
-      "text": "iOh! iMaestro y Salvador!,\nno me dejes desmayar;\nen tu gracia y en tu amor\nsolo fío sin cesar,\nsolo fío sin cesar.",
+      "text": "¡Oh! ¡Maestro y Salvador!,\nno me dejes desmayar;\nen tu gracia y en tu amor\nsolo fío sin cesar,\nsolo fío sin cesar.",
       "rawTimestamp": "00:17:00",
       "startMs": 17000,
       "endMs": 45000,
@@ -69,10 +69,9 @@
       "label": "Estrofa 3",
       "lines": [
         "Dime tú lo que he de ser,",
-        "las palabras que he de",
-        "hablar,"
+        "las palabras que he de hablar,"
       ],
-      "text": "Dime tú lo que he de ser,\nlas palabras que he de\nhablar,",
+      "text": "Dime tú lo que he de ser,\nlas palabras que he de hablar,",
       "rawTimestamp": "01:12:00",
       "startMs": 72000,
       "endMs": 82000,

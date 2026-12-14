@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 11",
       "lines": [
-        "Despliegue el cristiano su santa",
-        "bandera",
-        "ymuéstrela ufano al mundo falaz;"
+        "Despliegue el cristiano su santa bandera",
+        "y muéstrela ufano al mundo falaz;"
       ],
-      "text": "Despliegue el cristiano su santa\nbandera\nymuéstrela ufano al mundo falaz;",
+      "text": "Despliegue el cristiano su santa bandera\ny muéstrela ufano al mundo falaz;",
       "rawTimestamp": "00:08:00",
       "startMs": 8000,
       "endMs": 20000,
@@ -49,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 11",
       "lines": [
-        "soldados valientes, el triunfo os",
-        "espera,",
-        "seguid vuestra lucha constante y",
-        "tenaz."
+        "soldados valientes, el triunfo os espera,",
+        "seguid vuestra lucha constante y tenaz."
       ],
-      "text": "soldados valientes, el triunfo os\nespera,\nseguid vuestra lucha constante y\ntenaz.",
+      "text": "soldados valientes, el triunfo os espera,\nseguid vuestra lucha constante y tenaz.",
       "rawTimestamp": "00:20:00",
       "startMs": 20000,
       "endMs": 32000,
@@ -65,12 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 12",
       "lines": [
-        "Despliegue el cristiano su santa",
-        "bandera",
-        "y luzca en el frente de audaz",
-        "torreón;"
+        "Despliegue el cristiano su santa bandera",
+        "y luzca en el frente de audaz torreón;"
       ],
-      "text": "Despliegue el cristiano su santa\nbandera\ny luzca en el frente de audaz\ntorreón;",
+      "text": "Despliegue el cristiano su santa bandera\ny luzca en el frente de audaz torreón;",
       "rawTimestamp": "00:32:00",
       "startMs": 32000,
       "endMs": 43000,
@@ -81,12 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 12",
       "lines": [
-        "el monte y el valle, la hermosa",
-        "pradera",
-        "contemplen ondeando su gran",
-        "pabellón."
+        "el monte y el valle, la hermosa pradera",
+        "contemplen ondeando su gran pabellón."
       ],
-      "text": "el monte y el valle, la hermosa\npradera\ncontemplen ondeando su gran\npabellón.",
+      "text": "el monte y el valle, la hermosa pradera\ncontemplen ondeando su gran pabellón.",
       "rawTimestamp": "00:43:00",
       "startMs": 43000,
       "endMs": 54000,
@@ -97,12 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 13",
       "lines": [
-        "Despliegue el cristiano su santa",
-        "bandera,",
-        "predique a los pueblos el Libro",
-        "inmortal;"
+        "Despliegue el cristiano su santa bandera,",
+        "predique a los pueblos el Libro inmortal;"
       ],
-      "text": "Despliegue el cristiano su santa\nbandera,\npredique a los pueblos el Libro\ninmortal;",
+      "text": "Despliegue el cristiano su santa bandera,\npredique a los pueblos el Libro inmortal;",
       "rawTimestamp": "00:54:00",
       "startMs": 54000,
       "endMs": 66000,
@@ -113,11 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 13",
       "lines": [
-        "presente a los hombres la luz",
-        "verdadera",
-        "que vierte ese claro, luci ente fanal."
+        "presente a los hombres la luz verdadera",
+        "que vierte ese claro, luciente fanal."
       ],
-      "text": "presente a los hombres la luz\nverdadera\nque vierte ese claro, luci ente fanal.",
+      "text": "presente a los hombres la luz verdadera\nque vierte ese claro, luciente fanal.",
       "rawTimestamp": "01:06:00",
       "startMs": 66000,
       "endMs": 78000,
@@ -128,12 +118,10 @@
       "kind": "stanza",
       "label": "Estrofa 14",
       "lines": [
-        "Despliegue el cristiano su santa",
-        "bandera",
-        "y muéstrese bravo, batiéndose",
-        "fiel;"
+        "Despliegue el cristiano su santa bandera",
+        "y muéstrese bravo, batiéndose fiel;"
       ],
-      "text": "Despliegue el cristiano su santa\nbandera\ny muéstrese bravo, batiéndose\nfiel;",
+      "text": "Despliegue el cristiano su santa bandera\ny muéstrese bravo, batiéndose fiel;",
       "rawTimestamp": "01:18:00",
       "startMs": 78000,
       "endMs": 89000,
@@ -145,10 +133,9 @@
       "label": "Estrofa 14",
       "lines": [
         "ni montes ni fosos serán su barrera,",
-        "pues lucha a su lado el divino",
-        "Emanuel."
+        "pues lucha a su lado el divino Emanuel."
       ],
-      "text": "ni montes ni fosos serán su barrera,\npues lucha a su lado el divino\nEmanuel.",
+      "text": "ni montes ni fosos serán su barrera,\npues lucha a su lado el divino Emanuel.",
       "rawTimestamp": "01:29:00",
       "startMs": 89000,
       "endMs": 112457,

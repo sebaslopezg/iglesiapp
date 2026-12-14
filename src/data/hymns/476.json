@@ -34,12 +34,12 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "\"¿Muy lejos el hogar está?\"",
+        "“¿Muy lejos el hogar está?”,",
         "con ansia al guarda pregunté.",
-        "\"Muy pronto el día llegará",
-        "de contemplar al Rey\","
+        "“Muy pronto el día llegará",
+        "de contemplar al Rey”,"
       ],
-      "text": "\"¿Muy lejos el hogar está?\"\ncon ansia al guarda pregunté.\n\"Muy pronto el día llegará\nde contemplar al Rey\",",
+      "text": "“¿Muy lejos el hogar está?”,\ncon ansia al guarda pregunté.\n“Muy pronto el día llegará\nde contemplar al Rey”,",
       "rawTimestamp": "00:21:00",
       "startMs": 21000,
       "endMs": 44000,
@@ -50,12 +50,11 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "me contestó; \"no llores más,",
+        "me contestó; “no llores más,",
         "cercano está del viaje el fin;",
-        "alegre entonces entrarás",
-        "al celestial festín\"."
+        "alegre entonces entrarás al celestial festín”."
       ],
-      "text": "me contestó; \"no llores más,\ncercano está del viaje el fin;\nalegre entonces entrarás\nal celestial festín\".",
+      "text": "me contestó; “no llores más,\ncercano está del viaje el fin;\nalegre entonces entrarás al celestial festín”.",
       "rawTimestamp": "00:44:00",
       "startMs": 44000,
       "endMs": 67000,
@@ -84,10 +83,9 @@
       "lines": [
         "Consuélate, no llores más;",
         "el Redentor enjugará",
-        "del siervo fiel las lágrimas;",
-        "descanso le dará."
+        "del siervo fiel las lágrimas; descanso le dará."
       ],
-      "text": "Consuélate, no llores más;\nel Redentor enjugará\ndel siervo fiel las lágrimas;\ndescanso le dará.",
+      "text": "Consuélate, no llores más;\nel Redentor enjugará\ndel siervo fiel las lágrimas; descanso le dará.",
       "rawTimestamp": "01:30:00",
       "startMs": 90000,
       "endMs": 113000,
@@ -99,10 +97,9 @@
       "label": "Estrofa 13",
       "lines": [
         "Jesús en breve volverá,",
-        "iqué pensamiento",
-        "alentador!"
+        "¡qué pensamiento alentador!"
       ],
-      "text": "Jesús en breve volverá,\niqué pensamiento\nalentador!",
+      "text": "Jesús en breve volverá,\n¡qué pensamiento alentador!",
       "rawTimestamp": "01:53:00",
       "startMs": 113000,
       "endMs": 125000,
@@ -129,10 +126,9 @@
       "kind": "stanza",
       "label": "Estrofa 14",
       "lines": [
-        "un paraíso se abrirá",
-        "al pueblo del Señor."
+        "un paraíso se abrirá al pueblo del Señor."
       ],
-      "text": "un paraíso se abrirá\nal pueblo del Señor.",
+      "text": "un paraíso se abrirá al pueblo del Señor.",
       "rawTimestamp": "02:27:00",
       "startMs": 147000,
       "endMs": 165930,

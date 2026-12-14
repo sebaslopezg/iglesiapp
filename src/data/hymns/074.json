@@ -34,13 +34,11 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Que cada ser vivo, cual rico",
-        "presente,",
+        "Que cada ser vivo, cual rico presente,",
         "entone su canto al gran Creador.",
-        "Él hizo el universo, es Dios",
-        "omnipotente,"
+        "Él hizo el universo, es Dios omnipotente,"
       ],
-      "text": "Que cada ser vivo, cual rico\npresente,\nentone su canto al gran Creador.\nÉl hizo el universo, es Dios\nomnipotente,",
+      "text": "Que cada ser vivo, cual rico presente,\nentone su canto al gran Creador.\nÉl hizo el universo, es Dios omnipotente,",
       "rawTimestamp": "00:13:00",
       "startMs": 13000,
       "endMs": 34000,
@@ -51,12 +49,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "que a todos sustenta con gracia y",
-        "amor.",
-        "Su nube protege del sol del",
-        "desierto,"
+        "que a todos sustenta con gracia y amor.",
+        "Su nube protege del sol del desierto,"
       ],
-      "text": "que a todos sustenta con gracia y\namor.\nSu nube protege del sol del\ndesierto,",
+      "text": "que a todos sustenta con gracia y amor.\nSu nube protege del sol del desierto,",
       "rawTimestamp": "00:34:00",
       "startMs": 34000,
       "endMs": 48000,
@@ -67,13 +63,11 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "columna es de fuego que imparte",
-        "gran luz.",
+        "columna es de fuego que imparte gran luz.",
         "Y para el peregrino el fin es ya cierto:",
-        "quien guía a su pueblo es Cristo",
-        "Jesús."
+        "quien guía a su pueblo es Cristo Jesús."
       ],
-      "text": "columna es de fuego que imparte\ngran luz.\nY para el peregrino el fin es ya cierto:\nquien guía a su pueblo es Cristo\nJesús.",
+      "text": "columna es de fuego que imparte gran luz.\nY para el peregrino el fin es ya cierto:\nquien guía a su pueblo es Cristo Jesús.",
       "rawTimestamp": "00:48:00",
       "startMs": 48000,
       "endMs": 69000,
@@ -84,13 +78,11 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Sus leyes gobiernan planetas",
-        "y estrel las",
-        "a los que en el espacio su rumbo",
-        "marcó.",
+        "Sus leyes gobiernan planetas y estrellas",
+        "a los que en el espacio su rumbo marcó.",
         "Colinas y montes, arroyos y ríos,"
       ],
-      "text": "Sus leyes gobiernan planetas\ny estrel las\na los que en el espacio su rumbo\nmarcó.\nColinas y montes, arroyos y ríos,",
+      "text": "Sus leyes gobiernan planetas y estrellas\na los que en el espacio su rumbo marcó.\nColinas y montes, arroyos y ríos,",
       "rawTimestamp": "01:09:00",
       "startMs": 69000,
       "endMs": 90000,
@@ -101,12 +93,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "los mares y lagos proclaman a",
-        "Dios.",
-        "Alcemos las voces con gran",
-        "regocijo,"
+        "los mares y lagos proclaman a Dios.",
+        "Alcemos las voces con gran regocijo,"
       ],
-      "text": "los mares y lagos proclaman a\nDios.\nAlcemos las voces con gran\nregocijo,",
+      "text": "los mares y lagos proclaman a Dios.\nAlcemos las voces con gran regocijo,",
       "rawTimestamp": "01:30:00",
       "startMs": 90000,
       "endMs": 104000,
@@ -117,13 +107,11 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "cantemos un himno a nuestro",
-        "Hacedor.",
-        "Se acerca aquel día feliz en que",
-        "todos",
+        "cantemos un himno a nuestro Hacedor.",
+        "Se acerca aquel día feliz en que todos",
         "loores daremos al gran Creador."
       ],
-      "text": "cantemos un himno a nuestro\nHacedor.\nSe acerca aquel día feliz en que\ntodos\nloores daremos al gran Creador.",
+      "text": "cantemos un himno a nuestro Hacedor.\nSe acerca aquel día feliz en que todos\nloores daremos al gran Creador.",
       "rawTimestamp": "01:44:00",
       "startMs": 104000,
       "endMs": 129619,

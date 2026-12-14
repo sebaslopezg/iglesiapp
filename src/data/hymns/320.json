@@ -37,9 +37,9 @@
         "Cuán grato es con amigos vernos",
         "en tiempo tan veloz;",
         "mas siempre llega el día triste",
-        "en que se dice \"adiós\"."
+        "en que se dice “adiós”."
       ],
-      "text": "Cuán grato es con amigos vernos\nen tiempo tan veloz;\nmas siempre llega el día triste\nen que se dice \"adiós\".",
+      "text": "Cuán grato es con amigos vernos\nen tiempo tan veloz;\nmas siempre llega el día triste\nen que se dice “adiós”.",
       "rawTimestamp": "00:07:00",
       "startMs": 7000,
       "endMs": 27000,
@@ -50,12 +50,12 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Jamás se dice \"adiós\" allá,",
-        "jamás se dice \"adiós\";",
+        "Jamás se dice “adiós” allá,",
+        "jamás se dice “adiós”;",
         "en el país de gozo y paz",
-        "jamás se dice \"adiós\"."
+        "jamás se dice “adiós”."
       ],
-      "text": "Jamás se dice \"adiós\" allá,\njamás se dice \"adiós\";\nen el país de gozo y paz\njamás se dice \"adiós\".",
+      "text": "Jamás se dice “adiós” allá,\njamás se dice “adiós”;\nen el país de gozo y paz\njamás se dice “adiós”.",
       "rawTimestamp": "00:27:00",
       "startMs": 27000,
       "endMs": 47000,
@@ -82,12 +82,12 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Jamás se dice \"adiós\" allá,",
-        "jamás se dice \"adiós\";",
+        "Jamás se dice “adiós” allá,",
+        "jamás se dice “adiós”;",
         "en el país de gozo y paz",
-        "jamás se dice \"adiós\"."
+        "jamás se dice “adiós”."
       ],
-      "text": "Jamás se dice \"adiós\" allá,\njamás se dice \"adiós\";\nen el país de gozo y paz\njamás se dice \"adiós\".",
+      "text": "Jamás se dice “adiós” allá,\njamás se dice “adiós”;\nen el país de gozo y paz\njamás se dice “adiós”.",
       "rawTimestamp": "01:07:00",
       "startMs": 67000,
       "endMs": 87000,
@@ -114,12 +114,12 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "Jamás se dice \"adiós\" allá,",
-        "jamás se dice \"adiós\";",
+        "Jamás se dice “adiós” allá,",
+        "jamás se dice “adiós”;",
         "en el país de gozo y paz",
-        "jamás se dice \"adiós\"."
+        "jamás se dice “adiós”."
       ],
-      "text": "Jamás se dice \"adiós\" allá,\njamás se dice \"adiós\";\nen el país de gozo y paz\njamás se dice \"adiós\".",
+      "text": "Jamás se dice “adiós” allá,\njamás se dice “adiós”;\nen el país de gozo y paz\njamás se dice “adiós”.",
       "rawTimestamp": "01:46:00",
       "startMs": 106000,
       "endMs": 133172,

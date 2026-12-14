@@ -50,10 +50,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iOh! ven, te invito, Cristo,",
+        "¡Oh! ven, te invito, Cristo,",
         "a morar en mi corazón."
       ],
-      "text": "iOh! ven, te invito, Cristo,\na morar en mi corazón.",
+      "text": "¡Oh! ven, te invito, Cristo,\na morar en mi corazón.",
       "rawTimestamp": "00:39:00",
       "startMs": 39000,
       "endMs": 52000,
@@ -80,10 +80,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iOh! ven, te invito, Cristo,",
+        "¡Oh! ven, te invito, Cristo,",
         "a morar en mi corazón."
       ],
-      "text": "iOh! ven, te invito, Cristo,\na morar en mi corazón.",
+      "text": "¡Oh! ven, te invito, Cristo,\na morar en mi corazón.",
       "rawTimestamp": "01:16:00",
       "startMs": 76000,
       "endMs": 89000,
@@ -94,13 +94,12 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "En las cuevas duermen las zorras",
-        "bien",
+        "En las cuevas duermen las zorras bien",
         "y las aves al nido van.",
         "Pero tú no hallaste do reposar,",
         "aunque eras el Creador."
       ],
-      "text": "En las cuevas duermen las zorras\nbien\ny las aves al nido van.\nPero tú no hallaste do reposar,\naunque eras el Creador.",
+      "text": "En las cuevas duermen las zorras bien\ny las aves al nido van.\nPero tú no hallaste do reposar,\naunque eras el Creador.",
       "rawTimestamp": "01:29:00",
       "startMs": 89000,
       "endMs": 113000,
@@ -111,10 +110,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iOh! ven, te invito, Cristo,",
+        "¡Oh! ven, te invito, Cristo,",
         "a morar en mi corazón."
       ],
-      "text": "iOh! ven, te invito, Cristo,\na morar en mi corazón.",
+      "text": "¡Oh! ven, te invito, Cristo,\na morar en mi corazón.",
       "rawTimestamp": "01:53:00",
       "startMs": 113000,
       "endMs": 128000,
@@ -141,10 +140,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iQué gozo tendré aquel día",
+        "¡Qué gozo tendré aquel día",
         "cuando vuelvas, Jesús, por mí!"
       ],
-      "text": "iQué gozo tendré aquel día\ncuando vuelvas, Jesús, por mí!",
+      "text": "¡Qué gozo tendré aquel día\ncuando vuelvas, Jesús, por mí!",
       "rawTimestamp": "02:33:00",
       "startMs": 153000,
       "endMs": 177502,

@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Todo es bello en el hogar cuando",
-        "hay amor;",
-        "nada allí podrá dañar cuando",
-        "hay amor."
+        "Todo es bello en el hogar cuando hay amor;",
+        "nada allí podrá dañar cuando hay amor."
       ],
-      "text": "Todo es bello en el hogar cuando\nhay amor;\nnada allí podrá dañar cuando\nhay amor.",
+      "text": "Todo es bello en el hogar cuando hay amor;\nnada allí podrá dañar cuando hay amor.",
       "rawTimestamp": "00:08:00",
       "startMs": 8000,
       "endMs": 27000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Paz y gozo se hallarán, fuerzas se",
-        "restaurarán",
-        "y el Señor será el Guardián cuando",
-        "hay amor."
+        "Paz y gozo se hallarán, fuerzas se restaurarán",
+        "y el Señor será el Guardián cuando hay amor."
       ],
-      "text": "Paz y gozo se hallarán, fuerzas se\nrestaurarán\ny el Señor será el Guardián cuando\nhay amor.",
+      "text": "Paz y gozo se hallarán, fuerzas se restaurarán\ny el Señor será el Guardián cuando hay amor.",
       "rawTimestamp": "00:27:00",
       "startMs": 27000,
       "endMs": 45000,
@@ -67,10 +63,10 @@
       "label": "Coro",
       "lines": [
         "Con amor, con amor,",
-        "todo es bello en derredor cuando",
-        "hay amor."
+        "todo es bello en derredor",
+        "cuando hay amor."
       ],
-      "text": "Con amor, con amor,\ntodo es bello en derredor cuando\nhay amor.",
+      "text": "Con amor, con amor,\ntodo es bello en derredor\ncuando hay amor.",
       "rawTimestamp": "00:45:00",
       "startMs": 45000,
       "endMs": 63000,
@@ -81,12 +77,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Hasta en chozas hay placer cuando",
-        "hay amor;",
-        "odio y mal no puede haber cuando",
-        "hay amor."
+        "Hasta en chozas hay placer cuando hay amor;",
+        "odio y mal no puede haber cuando hay amor."
       ],
-      "text": "Hasta en chozas hay placer cuando\nhay amor;\nodio y mal no puede haber cuando\nhay amor.",
+      "text": "Hasta en chozas hay placer cuando hay amor;\nodio y mal no puede haber cuando hay amor.",
       "rawTimestamp": "01:03:00",
       "startMs": 63000,
       "endMs": 82000,
@@ -97,12 +91,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Cada rosa en el jardín, los claveles y",
-        "el jazmín",
-        "a mis males ponen fin cuando hay",
-        "amor."
+        "Cada rosa en el jardín, los claveles y el jazmín",
+        "a mis males ponen fin cuando hay amor."
       ],
-      "text": "Cada rosa en el jardín, los claveles y\nel jazmín\na mis males ponen fin cuando hay\namor.",
+      "text": "Cada rosa en el jardín, los claveles y el jazmín\na mis males ponen fin cuando hay amor.",
       "rawTimestamp": "01:22:00",
       "startMs": 82000,
       "endMs": 100000,
@@ -114,10 +106,10 @@
       "label": "Coro",
       "lines": [
         "Con amor, con amor,",
-        "todo es bello en derredor cuando",
-        "hay amor."
+        "todo es bello en derredor",
+        "cuando hay amor."
       ],
-      "text": "Con amor, con amor,\ntodo es bello en derredor cuando\nhay amor.",
+      "text": "Con amor, con amor,\ntodo es bello en derredor\ncuando hay amor.",
       "rawTimestamp": "01:40:00",
       "startMs": 100000,
       "endMs": 119000,
@@ -128,12 +120,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "Tiene el labio su canción cuando",
-        "hay amor;",
-        "llega el cielo al corazón cuando",
-        "hay amor."
+        "Tiene el labio su canción cuando hay amor;",
+        "llega el cielo al corazón cuando hay amor."
       ],
-      "text": "Tiene el labio su canción cuando\nhay amor;\nllega el cielo al corazón cuando\nhay amor.",
+      "text": "Tiene el labio su canción cuando hay amor;\nllega el cielo al corazón cuando hay amor.",
       "rawTimestamp": "01:59:00",
       "startMs": 119000,
       "endMs": 137000,
@@ -144,12 +134,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "El riacho al murmurar y las aves al",
-        "cantar",
-        "nos inspiran sin cesar cuando hay",
-        "amor."
+        "El riacho al murmurar y las aves al cantar",
+        "nos inspiran sin cesar cuando hay amor."
       ],
-      "text": "El riacho al murmurar y las aves al\ncantar\nnos inspiran sin cesar cuando hay\namor.",
+      "text": "El riacho al murmurar y las aves al cantar\nnos inspiran sin cesar cuando hay amor.",
       "rawTimestamp": "02:17:00",
       "startMs": 137000,
       "endMs": 155000,
@@ -161,10 +149,10 @@
       "label": "Coro",
       "lines": [
         "Con amor, con amor,",
-        "todo es bello en derredor cuando",
-        "hay amor."
+        "todo es bello en derredor",
+        "cuando hay amor."
       ],
-      "text": "Con amor, con amor,\ntodo es bello en derredor cuando\nhay amor.",
+      "text": "Con amor, con amor,\ntodo es bello en derredor\ncuando hay amor.",
       "rawTimestamp": "02:35:00",
       "startMs": 155000,
       "endMs": 174000,
@@ -175,12 +163,10 @@
       "kind": "stanza",
       "label": "Estrofa 7",
       "lines": [
-        "Mi Jesús, te ruego hoy más de ese",
-        "amor.",
-        "Ya que tuyo siempre soy, dame ese",
-        "amor."
+        "Mi Jesús, te ruego hoy más de ese amor.",
+        "Ya que tuyo siempre soy, dame ese amor."
       ],
-      "text": "Mi Jesús, te ruego hoy más de ese\namor.\nYa que tuyo siempre soy, dame ese\namor.",
+      "text": "Mi Jesús, te ruego hoy más de ese amor.\nYa que tuyo siempre soy, dame ese amor.",
       "rawTimestamp": "02:54:00",
       "startMs": 174000,
       "endMs": 192000,
@@ -191,12 +177,10 @@
       "kind": "stanza",
       "label": "Estrofa 8",
       "lines": [
-        "Los que tienes en tu grey siempre",
-        "andan en tu Ley",
-        "yte honran como Rey portu",
-        "gran amor."
+        "Los que tienes en tu grey siempre andan en tu Ley",
+        "y te honran como Rey por tu gran amor."
       ],
-      "text": "Los que tienes en tu grey siempre\nandan en tu Ley\nyte honran como Rey portu\ngran amor.",
+      "text": "Los que tienes en tu grey siempre andan en tu Ley\ny te honran como Rey por tu gran amor.",
       "rawTimestamp": "03:12:00",
       "startMs": 192000,
       "endMs": 211000,
@@ -208,10 +192,10 @@
       "label": "Coro",
       "lines": [
         "Con amor, con amor,",
-        "todo es bello en derredor cuando",
-        "hay amor."
+        "todo es bello en derredor",
+        "cuando hay amor."
       ],
-      "text": "Con amor, con amor,\ntodo es bello en derredor cuando\nhay amor.",
+      "text": "Con amor, con amor,\ntodo es bello en derredor\ncuando hay amor.",
       "rawTimestamp": "03:31:00",
       "startMs": 211000,
       "endMs": 235833,

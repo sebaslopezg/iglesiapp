@@ -80,10 +80,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "iOh, calma el borrascoso mar!",
+        "¡Oh, calma el borrascoso mar!",
         "Jesús, contigo quiero andar."
       ],
-      "text": "iOh, calma el borrascoso mar!\nJesús, contigo quiero andar.",
+      "text": "¡Oh, calma el borrascoso mar!\nJesús, contigo quiero andar.",
       "rawTimestamp": "01:29:00",
       "startMs": 89000,
       "endMs": 103000,
@@ -94,12 +94,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Mi mano ten, pues; de hoy en",
-        "más,",
-        "del mundo el mal dejando",
-        "atrás,"
+        "Mi mano ten, pues; de hoy en más,",
+        "del mundo el mal dejando atrás,"
       ],
-      "text": "Mi mano ten, pues; de hoy en\nmás,\ndel mundo el mal dejando\natrás,",
+      "text": "Mi mano ten, pues; de hoy en más,\ndel mundo el mal dejando atrás,",
       "rawTimestamp": "01:43:00",
       "startMs": 103000,
       "endMs": 117000,

@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "iQué feliz! iQué feliz! La familia de",
-        "Dios.",
+        "¡Qué feliz! ¡Qué feliz! La familia de Dios.",
         "Todos somos hermanos en el Señor."
       ],
-      "text": "iQué feliz! iQué feliz! La familia de\nDios.\nTodos somos hermanos en el Señor.",
+      "text": "¡Qué feliz! ¡Qué feliz! La familia de Dios.\nTodos somos hermanos en el Señor.",
       "rawTimestamp": "00:08:00",
       "startMs": 8000,
       "endMs": 27000,
@@ -63,12 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "iSoy feliz porque estoy en la iglesia",
-        "de Dios!",
-        "Me limpió con su sangre mi",
-        "Salvador."
+        "¡Soy feliz porque estoy en la iglesia de Dios!",
+        "Me limpió con su sangre mi Salvador."
       ],
-      "text": "iSoy feliz porque estoy en la iglesia\nde Dios!\nMe limpió con su sangre mi\nSalvador.",
+      "text": "¡Soy feliz porque estoy en la iglesia de Dios!\nMe limpió con su sangre mi Salvador.",
       "rawTimestamp": "00:45:00",
       "startMs": 45000,
       "endMs": 65000,

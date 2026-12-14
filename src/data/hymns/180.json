@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Sí, lo veremos cuando venga en",
-        "gloria.",
+        "Sí, lo veremos cuando venga en gloria.",
         "Sí, lo veremos al Rey y Señor."
       ],
-      "text": "Sí, lo veremos cuando venga en\ngloria.\nSí, lo veremos al Rey y Señor.",
+      "text": "Sí, lo veremos cuando venga en gloria.\nSí, lo veremos al Rey y Señor.",
       "rawTimestamp": "00:10:00",
       "startMs": 10000,
       "endMs": 25000,
@@ -49,11 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Ángeles y hombres le darán la",
-        "gloria;",
+        "Ángeles y hombres le darán la gloria;",
         "alzando voces, hosannas cantarán."
       ],
-      "text": "Ángeles y hombres le darán la\ngloria;\nalzando voces, hosannas cantarán.",
+      "text": "Ángeles y hombres le darán la gloria;\nalzando voces, hosannas cantarán.",
       "rawTimestamp": "00:25:00",
       "startMs": 25000,
       "endMs": 40000,
@@ -64,11 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Sí, lo veremos la mañana",
-        "hermosa.",
+        "Sí, lo veremos la mañana hermosa.",
         "Sí, lo veremos en todo esplendor."
       ],
-      "text": "Sí, lo veremos la mañana\nhermosa.\nSí, lo veremos en todo esplendor.",
+      "text": "Sí, lo veremos la mañana hermosa.\nSí, lo veremos en todo esplendor.",
       "rawTimestamp": "00:40:00",
       "startMs": 40000,
       "endMs": 54000,
@@ -79,11 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Huestes triunfantes de los",
-        "redimidos",
+        "Huestes triunfantes de los redimidos",
         "entonaremos hosannas a Jesús."
       ],
-      "text": "Huestes triunfantes de los\nredimidos\nentonaremos hosannas a Jesús.",
+      "text": "Huestes triunfantes de los redimidos\nentonaremos hosannas a Jesús.",
       "rawTimestamp": "00:54:00",
       "startMs": 54000,
       "endMs": 69000,
@@ -109,11 +105,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "nuestra alabanza: iHosanna al",
-        "Señor!",
-        "iHosanna al Señor!"
+        "nuestra alabanza:",
+        "¡Hosanna al Señor! ¡Hosanna al Señor!"
       ],
-      "text": "nuestra alabanza: iHosanna al\nSeñor!\niHosanna al Señor!",
+      "text": "nuestra alabanza:\n¡Hosanna al Señor! ¡Hosanna al Señor!",
       "rawTimestamp": "01:31:00",
       "startMs": 91000,
       "endMs": 109897,

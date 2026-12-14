@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Hay lugar en la amplia viña",
-        "para todo labrador;",
-        "ven y ayuda en la campiña",
-        "del amante Salvador."
+        "Hay lugar en la amplia viña para todo labrador;",
+        "ven y ayuda en la campiña del amante Salvador."
       ],
-      "text": "Hay lugar en la amplia viña\npara todo labrador;\nven y ayuda en la campiña\ndel amante Salvador.",
+      "text": "Hay lugar en la amplia viña para todo labrador;\nven y ayuda en la campiña del amante Salvador.",
       "rawTimestamp": "00:19:00",
       "startMs": 19000,
       "endMs": 39000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Hoy esperan muchas almas",
-        "la salud espiritual;",
-        "diles que Jesús las llama",
-        "a su reino celestial."
+        "Hoy esperan muchas almas la salud espiritual;",
+        "diles que Jesús las llama a su reino celestial."
       ],
-      "text": "Hoy esperan muchas almas\nla salud espiritual;\ndiles que Jesús las llama\na su reino celestial.",
+      "text": "Hoy esperan muchas almas la salud espiritual;\ndiles que Jesús las llama a su reino celestial.",
       "rawTimestamp": "00:39:00",
       "startMs": 39000,
       "endMs": 60000,
@@ -66,12 +62,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Un lugar propicio quiero",
-        "donde pueda trabajar;",
-        "aunque humilde, yo prefiero",
-        "ir de Cristo a predicar;"
+        "Un lugar propicio quiero donde pueda trabajar;",
+        "aunque humilde, yo prefiero ir de Cristo a predicar;"
       ],
-      "text": "Un lugar propicio quiero\ndonde pueda trabajar;\naunque humilde, yo prefiero\nir de Cristo a predicar;",
+      "text": "Un lugar propicio quiero donde pueda trabajar;\naunque humilde, yo prefiero ir de Cristo a predicar;",
       "rawTimestamp": "01:00:00",
       "startMs": 60000,
       "endMs": 80000,
@@ -84,10 +78,9 @@
       "lines": [
         "dar la luz de Cristo al mundo",
         "que se encuentra en perdición,",
-        "ha de ser celo profundo",
-        "que domine el corazón."
+        "ha de ser celo profundo que domine el corazón."
       ],
-      "text": "dar la luz de Cristo al mundo\nque se encuentra en perdición,\nha de ser celo profundo\nque domine el corazón.",
+      "text": "dar la luz de Cristo al mundo\nque se encuentra en perdición,\nha de ser celo profundo que domine el corazón.",
       "rawTimestamp": "01:20:00",
       "startMs": 80000,
       "endMs": 101000,
@@ -98,12 +91,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Quiero ser un buen maestro",
-        "como fuera el Redentor;",
-        "dar la Biblia al mundo entero,",
-        "donde encuentre salvación."
+        "Quiero ser un buen maestro como fuera el Redentor;",
+        "dar la Biblia al mundo entero, donde encuentre salvación."
       ],
-      "text": "Quiero ser un buen maestro\ncomo fuera el Redentor;\ndar la Biblia al mundo entero,\ndonde encuentre salvación.",
+      "text": "Quiero ser un buen maestro como fuera el Redentor;\ndar la Biblia al mundo entero, donde encuentre salvación.",
       "rawTimestamp": "01:41:00",
       "startMs": 101000,
       "endMs": 122000,
@@ -114,12 +105,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "A los que le han conocido",
-        "Jesucristo invita hoy",
-        "a salvar a los perdidos",
-        "por los cuales él murió."
+        "A los que le han conocido Jesucristo invita hoy",
+        "a salvar a los perdidos por los cuales él murió."
       ],
-      "text": "A los que le han conocido\nJesucristo invita hoy\na salvar a los perdidos\npor los cuales él murió.",
+      "text": "A los que le han conocido Jesucristo invita hoy\na salvar a los perdidos por los cuales él murió.",
       "rawTimestamp": "02:02:00",
       "startMs": 122000,
       "endMs": 142000,
@@ -130,12 +119,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Un lugar propicio quiero",
-        "donde pueda trabajar;",
-        "aunque humilde, yo prefiero",
-        "ir de Cristo a predicar;"
+        "Un lugar propicio quiero donde pueda trabajar;",
+        "aunque humilde, yo prefiero ir de Cristo a predicar;"
       ],
-      "text": "Un lugar propicio quiero\ndonde pueda trabajar;\naunque humilde, yo prefiero\nir de Cristo a predicar;",
+      "text": "Un lugar propicio quiero donde pueda trabajar;\naunque humilde, yo prefiero ir de Cristo a predicar;",
       "rawTimestamp": "02:22:00",
       "startMs": 142000,
       "endMs": 162000,
@@ -148,10 +135,9 @@
       "lines": [
         "dar la luz de Cristo al mundo",
         "que se encuentra en perdición,",
-        "ha de ser celo profundo",
-        "que domine el corazón."
+        "ha de ser celo profundo que domine el corazón."
       ],
-      "text": "dar la luz de Cristo al mundo\nque se encuentra en perdición,\nha de ser celo profundo\nque domine el corazón.",
+      "text": "dar la luz de Cristo al mundo\nque se encuentra en perdición,\nha de ser celo profundo que domine el corazón.",
       "rawTimestamp": "02:42:00",
       "startMs": 162000,
       "endMs": 183000,
@@ -162,12 +148,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "Con las huestes celestiales",
-        "ante el trono de Jesús",
-        "han de unirse los mortales",
-        "redimidos por la cruz."
+        "Con las huestes celestiales ante el trono de Jesús",
+        "han de unirse los mortales redimidos por la cruz."
       ],
-      "text": "Con las huestes celestiales\nante el trono de Jesús\nhan de unirse los mortales\nredimidos por la cruz.",
+      "text": "Con las huestes celestiales ante el trono de Jesús\nhan de unirse los mortales redimidos por la cruz.",
       "rawTimestamp": "03:03:00",
       "startMs": 183000,
       "endMs": 204000,
@@ -178,12 +162,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "Y con gozo allá en la gloria",
-        "cantaremos la canción",
-        "de los triunfos y victorias",
-        "que nos dieron redención."
+        "Y con gozo allá en la gloria cantaremos la canción",
+        "de los triunfos y victorias que nos dieron redención."
       ],
-      "text": "Y con gozo allá en la gloria\ncantaremos la canción\nde los triunfos y victorias\nque nos dieron redención.",
+      "text": "Y con gozo allá en la gloria cantaremos la canción\nde los triunfos y victorias que nos dieron redención.",
       "rawTimestamp": "03:24:00",
       "startMs": 204000,
       "endMs": 225000,
@@ -194,12 +176,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Un lugar propicio quiero",
-        "donde pueda trabajar;",
-        "aunque humilde, yo prefiero",
-        "ir de Cristo a predicar;"
+        "Un lugar propicio quiero donde pueda trabajar;",
+        "aunque humilde, yo prefiero ir de Cristo a predicar;"
       ],
-      "text": "Un lugar propicio quiero\ndonde pueda trabajar;\naunque humilde, yo prefiero\nir de Cristo a predicar;",
+      "text": "Un lugar propicio quiero donde pueda trabajar;\naunque humilde, yo prefiero ir de Cristo a predicar;",
       "rawTimestamp": "03:45:00",
       "startMs": 225000,
       "endMs": 245000,
@@ -212,10 +192,9 @@
       "lines": [
         "dar la luz de Cristo al mundo",
         "que se encuentra en perdición,",
-        "ha de ser celo profundo",
-        "que domine el corazón."
+        "ha de ser celo profundo que domine el corazón."
       ],
-      "text": "dar la luz de Cristo al mundo\nque se encuentra en perdición,\nha de ser celo profundo\nque domine el corazón.",
+      "text": "dar la luz de Cristo al mundo\nque se encuentra en perdición,\nha de ser celo profundo que domine el corazón.",
       "rawTimestamp": "04:05:00",
       "startMs": 245000,
       "endMs": 272561,

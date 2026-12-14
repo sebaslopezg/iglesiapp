@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Hoy nos toca trabajar,",
-        "hay batallas que ganar,",
-        "y nos pide el Capitán:",
-        "voluntad, voluntad."
+        "Hoy nos toca trabajar, hay batallas que ganar,",
+        "y nos pide el Capitán: voluntad, voluntad."
       ],
-      "text": "Hoy nos toca trabajar,\nhay batallas que ganar,\ny nos pide el Capitán:\nvoluntad, voluntad.",
+      "text": "Hoy nos toca trabajar, hay batallas que ganar,\ny nos pide el Capitán: voluntad, voluntad.",
       "rawTimestamp": "00:17:00",
       "startMs": 17000,
       "endMs": 37000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Al sonido del clarín,",
-        "presurosos acudid,",
-        "jóvenes, el Señor",
-        "llama hoy."
+        "Al sonido del clarín, presurosos acudid,",
+        "jóvenes, el Señor llama hoy."
       ],
-      "text": "Al sonido del clarín,\npresurosos acudid,\njóvenes, el Señor\nllama hoy.",
+      "text": "Al sonido del clarín, presurosos acudid,\njóvenes, el Señor llama hoy.",
       "rawTimestamp": "00:37:00",
       "startMs": 37000,
       "endMs": 56000,
@@ -66,11 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "firmesavanzad Pitan cristo es nuestro ca",
-        "Almas h",
-        "ay que rescatar"
+        "Cristo es nuestro Capitán, firmes avanzad.",
+        "Almas hay que rescatar;"
       ],
-      "text": "firmesavanzad Pitan cristo es nuestro ca\nAlmas h\nay que rescatar",
+      "text": "Cristo es nuestro Capitán, firmes avanzad.\nAlmas hay que rescatar;",
       "rawTimestamp": "00:56:00",
       "startMs": 56000,
       "endMs": 71000,
@@ -82,10 +77,9 @@
       "label": "Estrofa 3",
       "lines": [
         "id sin vacilar,",
-        "jóvenes, el Señor",
-        "llama hoy."
+        "jóvenes, el Señor llama hoy."
       ],
-      "text": "id sin vacilar,\njóvenes, el Señor\nllama hoy.",
+      "text": "id sin vacilar,\njóvenes, el Señor llama hoy.",
       "rawTimestamp": "01:11:00",
       "startMs": 71000,
       "endMs": 85000,
@@ -96,12 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Los soldados de Satán",
-        "derrotados quedarán.",
-        "Cerca el triunfo vemos ya.",
-        "iVoluntad, voluntad!"
+        "Los soldados de Satán derrotados quedarán.",
+        "Cerca el triunfo vemos ya. ¡Voluntad, voluntad!"
       ],
-      "text": "Los soldados de Satán\nderrotados quedarán.\nCerca el triunfo vemos ya.\niVoluntad, voluntad!",
+      "text": "Los soldados de Satán derrotados quedarán.\nCerca el triunfo vemos ya. ¡Voluntad, voluntad!",
       "rawTimestamp": "01:25:00",
       "startMs": 85000,
       "endMs": 105000,
@@ -112,12 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "La armadura hoy vestid,",
-        "adelante proseguid,",
-        "jóvenes, el Señor",
-        "llama hoy."
+        "La armadura hoy vestid, adelante proseguid,",
+        "jóvenes, el Señor llama hoy."
       ],
-      "text": "La armadura hoy vestid,\nadelante proseguid,\njóvenes, el Señor\nllama hoy.",
+      "text": "La armadura hoy vestid, adelante proseguid,\njóvenes, el Señor llama hoy.",
       "rawTimestamp": "01:45:00",
       "startMs": 105000,
       "endMs": 124000,
@@ -128,11 +118,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "firmesavanzad Pitan cristo es nuestro ca",
-        "Almas h",
-        "ay que rescatar"
+        "Cristo es nuestro Capitán, firmes avanzad.",
+        "Almas hay que rescatar;"
       ],
-      "text": "firmesavanzad Pitan cristo es nuestro ca\nAlmas h\nay que rescatar",
+      "text": "Cristo es nuestro Capitán, firmes avanzad.\nAlmas hay que rescatar;",
       "rawTimestamp": "02:04:00",
       "startMs": 124000,
       "endMs": 139000,
@@ -144,10 +133,9 @@
       "label": "Estrofa 6",
       "lines": [
         "id sin vacilar,",
-        "jóvenes, el Señor",
-        "llama hoy."
+        "jóvenes, el Señor llama hoy."
       ],
-      "text": "id sin vacilar,\njóvenes, el Señor\nllama hoy.",
+      "text": "id sin vacilar,\njóvenes, el Señor llama hoy.",
       "rawTimestamp": "02:19:00",
       "startMs": 139000,
       "endMs": 153000,
@@ -158,12 +146,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "La victoria es nuestra ya,",
-        "Satanás vencido está.",
-        "A ninguno ha de faltar",
-        "voluntad, voluntad."
+        "La victoria es nuestra ya, Satanás vencido está.",
+        "A ninguno ha de faltar voluntad, voluntad."
       ],
-      "text": "La victoria es nuestra ya,\nSatanás vencido está.\nA ninguno ha de faltar\nvoluntad, voluntad.",
+      "text": "La victoria es nuestra ya, Satanás vencido está.\nA ninguno ha de faltar voluntad, voluntad.",
       "rawTimestamp": "02:33:00",
       "startMs": 153000,
       "endMs": 173000,
@@ -174,12 +160,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Si este triunfo obtenéis,",
-        "el laurel alcanzaréis,",
-        "jóvenes, el Señor",
-        "llama hoy."
+        "Si este triunfo obtenéis, el laurel alcanzaréis,",
+        "jóvenes, el Señor llama hoy."
       ],
-      "text": "Si este triunfo obtenéis,\nel laurel alcanzaréis,\njóvenes, el Señor\nllama hoy.",
+      "text": "Si este triunfo obtenéis, el laurel alcanzaréis,\njóvenes, el Señor llama hoy.",
       "rawTimestamp": "02:53:00",
       "startMs": 173000,
       "endMs": 191000,
@@ -190,11 +174,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "firmesavanzad Pitan cristo es nuestro ca",
-        "Almas h",
-        "ay que rescatar"
+        "Cristo es nuestro Capitán, firmes avanzad.",
+        "Almas hay que rescatar;"
       ],
-      "text": "firmesavanzad Pitan cristo es nuestro ca\nAlmas h\nay que rescatar",
+      "text": "Cristo es nuestro Capitán, firmes avanzad.\nAlmas hay que rescatar;",
       "rawTimestamp": "03:11:00",
       "startMs": 191000,
       "endMs": 207000,
@@ -206,10 +189,9 @@
       "label": "Estrofa 5",
       "lines": [
         "id sin vacilar,",
-        "jóvenes, el Señor",
-        "llama hoy."
+        "jóvenes, el Señor llama hoy."
       ],
-      "text": "id sin vacilar,\njóvenes, el Señor\nllama hoy.",
+      "text": "id sin vacilar,\njóvenes, el Señor llama hoy.",
       "rawTimestamp": "03:27:00",
       "startMs": 207000,
       "endMs": 225410,

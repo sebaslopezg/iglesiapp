@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Levántate, cristiano, levántate",
-        "ytrabaja;",
-        "no dejes que tu vida se pase",
-        "en la inacción."
+        "Levántate, cristiano, levántate y trabaja;",
+        "no dejes que tu vida se pase en la inacción."
       ],
-      "text": "Levántate, cristiano, levántate\nytrabaja;\nno dejes que tu vida se pase\nen la inacción.",
+      "text": "Levántate, cristiano, levántate y trabaja;\nno dejes que tu vida se pase en la inacción.",
       "rawTimestamp": "00:24:00",
       "startMs": 24000,
       "endMs": 41000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "El que en el ocio vive a su",
-        "Hacedor ultraja,",
-        "no lleva sus deberes, ni cumple",
-        "su misión."
+        "El que en el ocio vive a su Hacedor ultraja,",
+        "no lleva sus deberes, ni cumple su misión."
       ],
-      "text": "El que en el ocio vive a su\nHacedor ultraja,\nno lleva sus deberes, ni cumple\nsu misión.",
+      "text": "El que en el ocio vive a su Hacedor ultraja,\nno lleva sus deberes, ni cumple su misión.",
       "rawTimestamp": "00:41:00",
       "startMs": 41000,
       "endMs": 58000,
@@ -66,12 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Si quieres que la vida te ofrezca",
-        "mil encantos,",
-        "si quieres que la dicha te inspire",
-        "paz y amor,"
+        "Si quieres que la vida te ofrezca mil encantos,",
+        "si quieres que la dicha te inspire paz y amor,"
       ],
-      "text": "Si quieres que la vida te ofrezca\nmil encantos,\nsi quieres que la dicha te inspire\npaz y amor,",
+      "text": "Si quieres que la vida te ofrezca mil encantos,\nsi quieres que la dicha te inspire paz y amor,",
       "rawTimestamp": "00:58:00",
       "startMs": 58000,
       "endMs": 74000,
@@ -82,12 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "trabaja con ahínco, sin miedo",
-        "ni quebrantos;",
-        "y un cielo de ventura verás",
-        "en tu redor."
+        "trabaja con ahínco, sin miedo ni quebrantos;",
+        "y un cielo de ventura verás en tu redor."
       ],
-      "text": "trabaja con ahínco, sin miedo\nni quebrantos;\ny un cielo de ventura verás\nen tu redor.",
+      "text": "trabaja con ahínco, sin miedo ni quebrantos;\ny un cielo de ventura verás en tu redor.",
       "rawTimestamp": "01:14:00",
       "startMs": 74000,
       "endMs": 90000,
@@ -98,12 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Trabaja por el mundo, trabaja",
-        "por el Cielo,",
-        "sembrando buenas obras,",
-        "sembrando bendición."
+        "Trabaja por el mundo, trabaja por el Cielo,",
+        "sembrando buenas obras, sembrando bendición."
       ],
-      "text": "Trabaja por el mundo, trabaja\npor el Cielo,\nsembrando buenas obras,\nsembrando bendición.",
+      "text": "Trabaja por el mundo, trabaja por el Cielo,\nsembrando buenas obras, sembrando bendición.",
       "rawTimestamp": "01:30:00",
       "startMs": 90000,
       "endMs": 106000,
@@ -114,12 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "Virtud es el trabajo, alivio yfiel",
-        "consuelo;",
-        "y solo en él se encuentra la paz",
-        "del corazón."
+        "Virtud es el trabajo, alivio y fiel consuelo;",
+        "y solo en él se encuentra la paz del corazón."
       ],
-      "text": "Virtud es el trabajo, alivio yfiel\nconsuelo;\ny solo en él se encuentra la paz\ndel corazón.",
+      "text": "Virtud es el trabajo, alivio y fiel consuelo;\ny solo en él se encuentra la paz del corazón.",
       "rawTimestamp": "01:46:00",
       "startMs": 106000,
       "endMs": 128470,

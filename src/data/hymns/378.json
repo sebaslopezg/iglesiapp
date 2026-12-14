@@ -34,12 +34,11 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "iOh, qué amigo nos es",
-        "Cristo!",
+        "¡Oh, qué amigo nos es Cristo!",
         "Él sintió nuestra aflicción",
         "y nos manda que llevemos"
       ],
-      "text": "iOh, qué amigo nos es\nCristo!\nÉl sintió nuestra aflicción\ny nos manda que llevemos",
+      "text": "¡Oh, qué amigo nos es Cristo!\nÉl sintió nuestra aflicción\ny nos manda que llevemos",
       "rawTimestamp": "00:10:00",
       "startMs": 10000,
       "endMs": 30000,
@@ -51,10 +50,10 @@
       "label": "Estrofa 1",
       "lines": [
         "todo a Dios en oración.",
-        "¿Vive el hombre desprovist",
+        "¿Vive el hombre desprovisto",
         "de consuelo y protección?"
       ],
-      "text": "todo a Dios en oración.\n¿Vive el hombre desprovist\nde consuelo y protección?",
+      "text": "todo a Dios en oración.\n¿Vive el hombre desprovisto\nde consuelo y protección?",
       "rawTimestamp": "00:30:00",
       "startMs": 30000,
       "endMs": 49000,

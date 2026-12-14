@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Después, Señor, de haber tenido",
-        "aquí",
+        "Después, Señor, de haber tenido aquí",
         "de tu Palabra la bendita luz,"
       ],
-      "text": "Después, Señor, de haber tenido\naquí\nde tu Palabra la bendita luz,",
+      "text": "Después, Señor, de haber tenido aquí\nde tu Palabra la bendita luz,",
       "rawTimestamp": "00:08:00",
       "startMs": 8000,
       "endMs": 26000,
@@ -49,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "a nuestro hogar condúcenos",
-        "y allí",
-        "de todos cuida, buen Pastor,",
-        "Jesús."
+        "a nuestro hogar condúcenos y allí",
+        "de todos cuida, buen Pastor, Jesús."
       ],
-      "text": "a nuestro hogar condúcenos\ny allí\nde todos cuida, buen Pastor,\nJesús.",
+      "text": "a nuestro hogar condúcenos y allí\nde todos cuida, buen Pastor, Jesús.",
       "rawTimestamp": "00:26:00",
       "startMs": 26000,
       "endMs": 46000,
@@ -65,11 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "En nuestras mentes grabe con",
-        "poder",
+        "En nuestras mentes grabe con poder",
         "tu fiel Palabra cada exhortación;"
       ],
-      "text": "En nuestras mentes grabe con\npoder\ntu fiel Palabra cada exhortación;",
+      "text": "En nuestras mentes grabe con poder\ntu fiel Palabra cada exhortación;",
       "rawTimestamp": "00:46:00",
       "startMs": 46000,
       "endMs": 64000,
@@ -80,12 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "y que tu Ley, pudiendo",
-        "comprender,",
-        "contigo estemos en mayor",
-        "unión."
+        "y que tu Ley, pudiendo comprender,",
+        "contigo estemos en mayor unión."
       ],
-      "text": "y que tu Ley, pudiendo\ncomprender,\ncontigo estemos en mayor\nunión.",
+      "text": "y que tu Ley, pudiendo comprender,\ncontigo estemos en mayor unión.",
       "rawTimestamp": "01:04:00",
       "startMs": 64000,
       "endMs": 83000,
@@ -111,11 +105,10 @@
       "label": "Estrofa 3",
       "lines": [
         "y en mi glorioso despertar",
-        "que en ti",
-        "de paz eterna pueda disfrutar.",
+        "que en ti de paz eterna pueda disfrutar.",
         "Amén."
       ],
-      "text": "y en mi glorioso despertar\nque en ti\nde paz eterna pueda disfrutar.\nAmén.",
+      "text": "y en mi glorioso despertar\nque en ti de paz eterna pueda disfrutar.\nAmén.",
       "rawTimestamp": "01:41:00",
       "startMs": 101000,
       "endMs": 134478,

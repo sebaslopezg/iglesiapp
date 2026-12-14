@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Mi Dios me ama,",
-        "él me ha salvado;",
-        "mi Dios me ama,",
-        "él me ama a mí."
+        "Mi Dios me ama, él me ha salvado;",
+        "mi Dios me ama, él me ama a mí."
       ],
-      "text": "Mi Dios me ama,\nél me ha salvado;\nmi Dios me ama,\nél me ama a mí.",
+      "text": "Mi Dios me ama, él me ha salvado;\nmi Dios me ama, él me ama a mí.",
       "rawTimestamp": "00:09:00",
       "startMs": 9000,
       "endMs": 21000,
@@ -66,12 +64,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Cautivo estuve",
-        "en el pecado;",
-        "cautivo estuve,",
-        "sin Salvador."
+        "Cautivo estuve en el pecado;",
+        "cautivo estuve, sin Salvador."
       ],
-      "text": "Cautivo estuve\nen el pecado;\ncautivo estuve,\nsin Salvador.",
+      "text": "Cautivo estuve en el pecado;\ncautivo estuve, sin Salvador.",
       "rawTimestamp": "00:32:00",
       "startMs": 32000,
       "endMs": 44000,
@@ -98,12 +94,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Envió a Cristo",
-        "para librarme;",
-        "envió a Cristo",
-        "y me libró."
+        "Envió a Cristo para librarme;",
+        "envió a Cristo y me libró."
       ],
-      "text": "Envió a Cristo\npara librarme;\nenvió a Cristo\ny me libró.",
+      "text": "Envió a Cristo para librarme;\nenvió a Cristo y me libró.",
       "rawTimestamp": "00:55:00",
       "startMs": 55000,
       "endMs": 66000,
@@ -130,12 +124,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Me ha invitado",
-        "por su Palabra;",
-        "me ha invitado",
-        "con tierno amor."
+        "Me ha invitado por su Palabra;",
+        "me ha invitado con tierno amor."
       ],
-      "text": "Me ha invitado\npor su Palabra;\nme ha invitado\ncon tierno amor.",
+      "text": "Me ha invitado por su Palabra;\nme ha invitado con tierno amor.",
       "rawTimestamp": "01:18:00",
       "startMs": 78000,
       "endMs": 89000,

@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Sed puros y santos,",
-        "mirad al Señor,",
-        "permaneced fieles,",
-        "orad sin cesar;"
+        "Sed puros y santos, mirad al Señor,",
+        "permaneced fieles, orad sin cesar;"
       ],
-      "text": "Sed puros y santos,\nmirad al Señor,\npermaneced fieles,\norad sin cesar;",
+      "text": "Sed puros y santos, mirad al Señor,\npermaneced fieles, orad sin cesar;",
       "rawTimestamp": "00:08:00",
       "startMs": 8000,
       "endMs": 28000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "y que la Palabra del buen",
-        "Salvador",
-        "os lleve en la vida a",
-        "servir y amar."
+        "y que la Palabra del buen Salvador",
+        "os lleve en la vida a servir y amar."
       ],
-      "text": "y que la Palabra del buen\nSalvador\nos lleve en la vida a\nservir y amar.",
+      "text": "y que la Palabra del buen Salvador\nos lleve en la vida a servir y amar.",
       "rawTimestamp": "00:28:00",
       "startMs": 28000,
       "endMs": 47000,
@@ -66,12 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Sed puros y santos, Dios",
-        "nos juzgará;",
-        "orad en secreto: respuesta",
-        "vendrá."
+        "Sed puros y santos, Dios nos juzgará;",
+        "orad en secreto: respuesta vendrá."
       ],
-      "text": "Sed puros y santos, Dios\nnos juzgará;\norad en secreto: respuesta\nvendrá.",
+      "text": "Sed puros y santos, Dios nos juzgará;\norad en secreto: respuesta vendrá.",
       "rawTimestamp": "00:47:00",
       "startMs": 47000,
       "endMs": 68000,
@@ -82,12 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Su Espíritu Santo",
-        "revela a Jesús,",
-        "y su semejanza en",
-        "nos él pondrá."
+        "Su Espíritu Santo revela a Jesús,",
+        "y su semejanza en nos él pondrá."
       ],
-      "text": "Su Espíritu Santo\nrevela a Jesús,\ny su semejanza en\nnos él pondrá.",
+      "text": "Su Espíritu Santo revela a Jesús,\ny su semejanza en nos él pondrá.",
       "rawTimestamp": "01:08:00",
       "startMs": 68000,
       "endMs": 87000,
@@ -98,12 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Sed puros y santos, Cristo",
-        "nos guiará;",
-        "seguid su camino, en él",
-        "confiad;"
+        "Sed puros y santos, Cristo nos guiará;",
+        "seguid su camino, en él confiad;"
       ],
-      "text": "Sed puros y santos, Cristo\nnos guiará;\nseguid su camino, en él\nconfiad;",
+      "text": "Sed puros y santos, Cristo nos guiará;\nseguid su camino, en él confiad;",
       "rawTimestamp": "01:27:00",
       "startMs": 87000,
       "endMs": 107000,
@@ -114,12 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "en paz o en zozobra,",
-        "la calma dará",
-        "quien nos ha salvado",
-        "de nuestra maldad."
+        "en paz o en zozobra, la calma dará",
+        "quien nos ha salvado de nuestra maldad."
       ],
-      "text": "en paz o en zozobra,\nla calma dará\nquien nos ha salvado\nde nuestra maldad.",
+      "text": "en paz o en zozobra, la calma dará\nquien nos ha salvado de nuestra maldad.",
       "rawTimestamp": "01:47:00",
       "startMs": 107000,
       "endMs": 133276,

@@ -2,7 +2,7 @@
   "schemaVersion": "2.0.0",
   "number": 92,
   "paddedNumber": "092",
-  "title": "Ángeles cantando estan",
+  "title": "Ángeles cantando están",
   "bibleReference": "Lucas 2:13-17",
   "syncStatus": "ok",
   "audio": {
@@ -21,9 +21,9 @@
       "kind": "cover",
       "label": "Portada",
       "lines": [
-        "Ángeles cantando estan"
+        "Ángeles cantando están"
       ],
-      "text": "Ángeles cantando estan",
+      "text": "Ángeles cantando están",
       "rawTimestamp": "00:00:00",
       "startMs": 0,
       "endMs": 15000,
@@ -51,9 +51,9 @@
       "label": "Coro",
       "lines": [
         "Gloria, in excelsis Deo,",
-        "Gloria, in excelsis Deo-"
+        "Gloria, in excelsis Deo."
       ],
-      "text": "Gloria, in excelsis Deo,\nGloria, in excelsis Deo-",
+      "text": "Gloria, in excelsis Deo,\nGloria, in excelsis Deo.",
       "rawTimestamp": "00:35:00",
       "startMs": 35000,
       "endMs": 68000,
@@ -81,9 +81,9 @@
       "label": "Coro",
       "lines": [
         "Gloria, in excelsis Deo,",
-        "Gloria, in excelsis Deo-"
+        "Gloria, in excelsis Deo."
       ],
-      "text": "Gloria, in excelsis Deo,\nGloria, in excelsis Deo-",
+      "text": "Gloria, in excelsis Deo,\nGloria, in excelsis Deo.",
       "rawTimestamp": "01:27:00",
       "startMs": 87000,
       "endMs": 122514,

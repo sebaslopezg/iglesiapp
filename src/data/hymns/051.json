@@ -51,13 +51,12 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Santo, santo, santo,",
-        "Señor Jehová!",
+        "¡Santo, santo, santo, Señor Jehová!",
         "Cielo y tierra de tu amor",
         "llenos hoy están, Señor,",
-        "iloorati!"
+        "¡loor a ti!"
       ],
-      "text": "Santo, santo, santo,\nSeñor Jehová!\nCielo y tierra de tu amor\nllenos hoy están, Señor,\niloorati!",
+      "text": "¡Santo, santo, santo, Señor Jehová!\nCielo y tierra de tu amor\nllenos hoy están, Señor,\n¡loor a ti!",
       "rawTimestamp": "00:44:00",
       "startMs": 44000,
       "endMs": 71000,
@@ -68,13 +67,13 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "iOh Señor!, tu protección",
+        "¡Oh Señor!, tu protección",
         "dale ahora al corazón;",
         "dale aquella dulce paz",
         "que a los tuyos siempre das",
         "con plenitud."
       ],
-      "text": "iOh Señor!, tu protección\ndale ahora al corazón;\ndale aquella dulce paz\nque a los tuyos siempre das\ncon plenitud.",
+      "text": "¡Oh Señor!, tu protección\ndale ahora al corazón;\ndale aquella dulce paz\nque a los tuyos siempre das\ncon plenitud.",
       "rawTimestamp": "01:11:00",
       "startMs": 71000,
       "endMs": 99000,
@@ -85,13 +84,12 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Santo, santo, santo,",
-        "Señor Jehová!",
+        "¡Santo, santo, santo, Señor Jehová!",
         "Cielo y tierra de tu amor",
         "llenos hoy están, Señor,",
-        "iloorati!"
+        "¡loor a ti!"
       ],
-      "text": "Santo, santo, santo,\nSeñor Jehová!\nCielo y tierra de tu amor\nllenos hoy están, Señor,\niloorati!",
+      "text": "¡Santo, santo, santo, Señor Jehová!\nCielo y tierra de tu amor\nllenos hoy están, Señor,\n¡loor a ti!",
       "rawTimestamp": "01:39:00",
       "startMs": 99000,
       "endMs": 127000,
@@ -102,13 +100,13 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "iOh Señor!, que al descansar",
+        "¡Oh Señor!, que al descansar",
         "pueda en ti seguro estar,",
         "y mañana, mi deber",
         "pueda alegre y fiel hacer",
         "en tu loor."
       ],
-      "text": "iOh Señor!, que al descansar\npueda en ti seguro estar,\ny mañana, mi deber\npueda alegre y fiel hacer\nen tu loor.",
+      "text": "¡Oh Señor!, que al descansar\npueda en ti seguro estar,\ny mañana, mi deber\npueda alegre y fiel hacer\nen tu loor.",
       "rawTimestamp": "02:07:00",
       "startMs": 127000,
       "endMs": 155000,
@@ -119,13 +117,12 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Santo, santo, santo,",
-        "Señor Jehová!",
+        "¡Santo, santo, santo, Señor Jehová!",
         "Cielo y tierra de tu amor",
         "llenos hoy están, Señor,",
-        "iloorati!"
+        "¡loor a ti!"
       ],
-      "text": "Santo, santo, santo,\nSeñor Jehová!\nCielo y tierra de tu amor\nllenos hoy están, Señor,\niloorati!",
+      "text": "¡Santo, santo, santo, Señor Jehová!\nCielo y tierra de tu amor\nllenos hoy están, Señor,\n¡loor a ti!",
       "rawTimestamp": "02:35:00",
       "startMs": 155000,
       "endMs": 189832,

@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Por la excelsa majestad",
-        "de los cielos, tierray mar;",
+        "Por la excelsa majestad de los cielos, tierra y mar;",
         "por las alas de tu amor"
       ],
-      "text": "Por la excelsa majestad\nde los cielos, tierray mar;\npor las alas de tu amor",
+      "text": "Por la excelsa majestad de los cielos, tierra y mar;\npor las alas de tu amor",
       "rawTimestamp": "00:09:00",
       "startMs": 9000,
       "endMs": 25000,
@@ -50,10 +49,9 @@
       "label": "Estrofa 1",
       "lines": [
         "que nos cubren sin cesar;",
-        "te ofrecemos, oh Señor,",
-        "alabanzas con fervor."
+        "te ofrecemos, oh Señor, alabanzas con fervor."
       ],
-      "text": "que nos cubren sin cesar;\nte ofrecemos, oh Señor,\nalabanzas con fervor.",
+      "text": "que nos cubren sin cesar;\nte ofrecemos, oh Señor, alabanzas con fervor.",
       "rawTimestamp": "00:25:00",
       "startMs": 25000,
       "endMs": 41000,
@@ -64,11 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Por la calma nocturnal,",
-        "porlatibia uzdel sol,",
+        "Por la calma nocturnal, por la tibia luz del sol,",
         "por el amplio cielo azul,"
       ],
-      "text": "Por la calma nocturnal,\nporlatibia uzdel sol,\npor el amplio cielo azul,",
+      "text": "Por la calma nocturnal, por la tibia luz del sol,\npor el amplio cielo azul,",
       "rawTimestamp": "00:41:00",
       "startMs": 41000,
       "endMs": 57000,
@@ -79,11 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "por el árbol,' por la flor;",
-        "te ofrecemos, oh Señor,",
-        "alabanzas con fervor."
+        "por el árbol, por la flor;",
+        "te ofrecemos, oh Señor, alabanzas con fervor."
       ],
-      "text": "por el árbol,' por la flor;\nte ofrecemos, oh Señor,\nalabanzas con fervor.",
+      "text": "por el árbol, por la flor;\nte ofrecemos, oh Señor, alabanzas con fervor.",
       "rawTimestamp": "00:57:00",
       "startMs": 57000,
       "endMs": 73000,
@@ -94,11 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Por los lazos del amor",
-        "que en familia y amistad",
-        "nos acercan hacia ti"
+        "Por los lazos del amor que en familia y amistad",
+        "nos acercan hacia ti,"
       ],
-      "text": "Por los lazos del amor\nque en familia y amistad\nnos acercan hacia ti",
+      "text": "Por los lazos del amor que en familia y amistad\nnos acercan hacia ti,",
       "rawTimestamp": "01:13:00",
       "startMs": 73000,
       "endMs": 88000,
@@ -110,10 +105,9 @@
       "label": "Estrofa 3",
       "lines": [
         "nuestro Amigo siempre fiel;",
-        "te ofrecemos, oh Señor,",
-        "alabanzas con fervor."
+        "te ofrecemos, oh Señor, alabanzas con fervor."
       ],
-      "text": "nuestro Amigo siempre fiel;\nte ofrecemos, oh Señor,\nalabanzas con fervor.",
+      "text": "nuestro Amigo siempre fiel;\nte ofrecemos, oh Señor, alabanzas con fervor.",
       "rawTimestamp": "01:28:00",
       "startMs": 88000,
       "endMs": 104000,
@@ -124,11 +118,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Por las dádivas sin par",
-        "que en Cristo tu noscdas:",
-        "en los cielos, gozo y uz,"
+        "Por las dádivas sin par que en Cristo tú nos das:",
+        "en los cielos, gozo y luz,"
       ],
-      "text": "Por las dádivas sin par\nque en Cristo tu noscdas:\nen los cielos, gozo y uz,",
+      "text": "Por las dádivas sin par que en Cristo tú nos das:\nen los cielos, gozo y luz,",
       "rawTimestamp": "01:44:00",
       "startMs": 104000,
       "endMs": 120000,
@@ -140,10 +133,9 @@
       "label": "Estrofa 4",
       "lines": [
         "en la tierra, vida y paz;",
-        "te ofrecemos, oh Señor,",
-        "alabanzas con fervor."
+        "te ofrecemos, oh Señor, alabanzas con fervor."
       ],
-      "text": "en la tierra, vida y paz;\nte ofrecemos, oh Señor,\nalabanzas con fervor.",
+      "text": "en la tierra, vida y paz;\nte ofrecemos, oh Señor, alabanzas con fervor.",
       "rawTimestamp": "02:00:00",
       "startMs": 120000,
       "endMs": 143856,

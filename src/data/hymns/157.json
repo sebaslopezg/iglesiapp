@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "iMajestad! iGloria a su Majestad!",
-        "Dad a Cristo gloria regia, honra",
-        "y honor."
+        "¡Majestad! ¡Gloria a su Majestad!",
+        "Dad a Cristo gloria regia, honra y honor."
       ],
-      "text": "iMajestad! iGloria a su Majestad!\nDad a Cristo gloria regia, honra\ny honor.",
+      "text": "¡Majestad! ¡Gloria a su Majestad!\nDad a Cristo gloria regia, honra y honor.",
       "rawTimestamp": "00:07:00",
       "startMs": 7000,
       "endMs": 28000,
@@ -50,10 +49,9 @@
       "label": "Estrofa 2",
       "lines": [
         "Majestad y autoridad real",
-        "son del Señor, nuestro gran Rey,",
-        "Cristo Jesús."
+        "son del Señor, nuestro gran Rey, Cristo Jesús."
       ],
-      "text": "Majestad y autoridad real\nson del Señor, nuestro gran Rey,\nCristo Jesús.",
+      "text": "Majestad y autoridad real\nson del Señor, nuestro gran Rey, Cristo Jesús.",
       "rawTimestamp": "00:28:00",
       "startMs": 28000,
       "endMs": 47000,
@@ -64,11 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Exaltad, magnificad su santo",
-        "nombre;",
+        "Exaltad, magnificad su santo nombre;",
         "alabad, glorificad a Cristo el Rey."
       ],
-      "text": "Exaltad, magnificad su santo\nnombre;\nalabad, glorificad a Cristo el Rey.",
+      "text": "Exaltad, magnificad su santo nombre;\nalabad, glorificad a Cristo el Rey.",
       "rawTimestamp": "00:47:00",
       "startMs": 47000,
       "endMs": 67000,
@@ -79,10 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "iMajestad! iGloria a su Majestad!",
+        "¡Majestad! ¡Gloria a su Majestad!",
         "Pues él murió, resucitó y es el Rey."
       ],
-      "text": "iMajestad! iGloria a su Majestad!\nPues él murió, resucitó y es el Rey.",
+      "text": "¡Majestad! ¡Gloria a su Majestad!\nPues él murió, resucitó y es el Rey.",
       "rawTimestamp": "01:07:00",
       "startMs": 67000,
       "endMs": 95451,

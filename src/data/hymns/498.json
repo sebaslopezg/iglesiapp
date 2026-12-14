@@ -98,9 +98,10 @@
       "lines": [
         "Verdadero amor",
         "es ayudar a los desamparados;",
-        "¿amarás? ¿Qué harás?"
+        "¿amarás?",
+        "¿Qué harás?"
       ],
-      "text": "Verdadero amor\nes ayudar a los desamparados;\n¿amarás? ¿Qué harás?",
+      "text": "Verdadero amor\nes ayudar a los desamparados;\n¿amarás?\n¿Qué harás?",
       "rawTimestamp": "01:18:00",
       "startMs": 78000,
       "endMs": 101877,

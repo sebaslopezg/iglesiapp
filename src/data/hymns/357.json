@@ -64,11 +64,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Tú eres la llama que me",
-        "alumbra",
+        "Tú eres la llama que me alumbra",
         "y hace brillar todo mi ser."
       ],
-      "text": "Tú eres la llama que me\nalumbra\ny hace brillar todo mi ser.",
+      "text": "Tú eres la llama que me alumbra\ny hace brillar todo mi ser.",
       "rawTimestamp": "01:01:00",
       "startMs": 61000,
       "endMs": 79000,
@@ -81,10 +80,10 @@
       "lines": [
         "Jesús, tú eres melodía,",
         "la voz, el canto y la emoción.",
-        "Tú eres la fuerza que me inspi a,",
-        "el canto aunque haya afliccióh.\""
+        "Tú eres la fuerza que me inspira,",
+        "el canto aunque haya aflicción."
       ],
-      "text": "Jesús, tú eres melodía,\nla voz, el canto y la emoción.\nTú eres la fuerza que me inspi a,\nel canto aunque haya afliccióh.\"",
+      "text": "Jesús, tú eres melodía,\nla voz, el canto y la emoción.\nTú eres la fuerza que me inspira,\nel canto aunque haya aflicción.",
       "rawTimestamp": "01:19:00",
       "startMs": 79000,
       "endMs": 109000,
@@ -128,11 +127,11 @@
       "label": "Estrofa 4",
       "lines": [
         "Jesús, mi Salvador querido,",
-        "ati dedico mi vivir.",
+        "a ti dedico mi vivir.",
         "Tú eres siempre mi sustento,",
         "Jesús, tú eres todo en mí."
       ],
-      "text": "Jesús, mi Salvador querido,\nati dedico mi vivir.\nTú eres siempre mi sustento,\nJesús, tú eres todo en mí.",
+      "text": "Jesús, mi Salvador querido,\na ti dedico mi vivir.\nTú eres siempre mi sustento,\nJesús, tú eres todo en mí.",
       "rawTimestamp": "02:47:00",
       "startMs": 167000,
       "endMs": 205792,

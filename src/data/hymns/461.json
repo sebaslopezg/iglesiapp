@@ -49,10 +49,9 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "junto a ti, mi Jesús, quiero",
-        "andar."
+        "junto a ti, mi Jesús, quiero andar."
       ],
-      "text": "junto a ti, mi Jesús, quiero\nandar.",
+      "text": "junto a ti, mi Jesús, quiero andar.",
       "rawTimestamp": "00:43:00",
       "startMs": 43000,
       "endMs": 50000,
@@ -78,10 +77,9 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "guíame para andar en tu",
-        "amor."
+        "guíame para andar en tu amor."
       ],
-      "text": "guíame para andar en tu\namor.",
+      "text": "guíame para andar en tu amor.",
       "rawTimestamp": "01:08:00",
       "startMs": 68000,
       "endMs": 74000,
@@ -123,10 +121,9 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "guíame para andar en tu",
-        "amor."
+        "guíame para andar en tu amor."
       ],
-      "text": "guíame para andar en tu\namor.",
+      "text": "guíame para andar en tu amor.",
       "rawTimestamp": "01:57:00",
       "startMs": 117000,
       "endMs": 124000,
@@ -140,9 +137,9 @@
         "Junto a ti, mi Salvador,",
         "para siempre quiero estar.",
         "Oh, condúceme al final,",
-        "atu dulce hogar celestial."
+        "a tu dulce hogar celestial."
       ],
-      "text": "Junto a ti, mi Salvador,\npara siempre quiero estar.\nOh, condúceme al final,\natu dulce hogar celestial.",
+      "text": "Junto a ti, mi Salvador,\npara siempre quiero estar.\nOh, condúceme al final,\na tu dulce hogar celestial.",
       "rawTimestamp": "02:04:00",
       "startMs": 124000,
       "endMs": 148000,
@@ -168,10 +165,9 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "guíame para andar en tu",
-        "amor."
+        "guíame para andar en tu amor."
       ],
-      "text": "guíame para andar en tu\namor.",
+      "text": "guíame para andar en tu amor.",
       "rawTimestamp": "02:46:00",
       "startMs": 166000,
       "endMs": 180845,

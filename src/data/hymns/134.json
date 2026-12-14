@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Cual mirra fragante que exhala",
-        "su olor",
+        "Cual mirra fragante que exhala su olor",
         "y ricos perfumes esparce en redor,"
       ],
-      "text": "Cual mirra fragante que exhala\nsu olor\ny ricos perfumes esparce en redor,",
+      "text": "Cual mirra fragante que exhala su olor\ny ricos perfumes esparce en redor,",
       "rawTimestamp": "00:11:00",
       "startMs": 11000,
       "endMs": 30000,
@@ -49,11 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "tu nombre, joh Amado!, a mi",
-        "corazón",
+        "tu nombre, ¡oh Amado!, a mi corazón",
         "lo llena de gozo, transpórtalo a Sion."
       ],
-      "text": "tu nombre, joh Amado!, a mi\ncorazón\nlo llena de gozo, transpórtalo a Sion.",
+      "text": "tu nombre, ¡oh Amado!, a mi corazón\nlo llena de gozo, transpórtalo a Sion.",
       "rawTimestamp": "00:30:00",
       "startMs": 30000,
       "endMs": 51000,
@@ -80,11 +78,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Cual voz amigable que al triste",
-        "viador",
+        "Cual voz amigable que al triste viador",
         "en bosque perdido le inspira valor,"
       ],
-      "text": "Cual voz amigable que al triste\nviador\nen bosque perdido le inspira valor,",
+      "text": "Cual voz amigable que al triste viador\nen bosque perdido le inspira valor,",
       "rawTimestamp": "01:11:00",
       "startMs": 71000,
       "endMs": 90000,
@@ -95,12 +92,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "tu nombre me anima y me hace",
-        "saber",
-        "que ofreces, piadoso, rescate",
-        "a mi ser."
+        "tu nombre me anima y me hace saber",
+        "que ofreces, piadoso, rescate a mi ser."
       ],
-      "text": "tu nombre me anima y me hace\nsaber\nque ofreces, piadoso, rescate\na mi ser.",
+      "text": "tu nombre me anima y me hace saber\nque ofreces, piadoso, rescate a mi ser.",
       "rawTimestamp": "01:30:00",
       "startMs": 90000,
       "endMs": 110000,
@@ -127,11 +122,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Cual luz que, brillando del alto",
-        "fanal,",
+        "Cual luz que, brillando del alto fanal,",
         "al nauta en la noche señala el canal,"
       ],
-      "text": "Cual luz que, brillando del alto\nfanal,\nal nauta en la noche señala el canal,",
+      "text": "Cual luz que, brillando del alto fanal,\nal nauta en la noche señala el canal,",
       "rawTimestamp": "02:09:00",
       "startMs": 129000,
       "endMs": 148000,
@@ -142,11 +136,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "tu nombre, esparciendo benéfica",
-        "luz,",
+        "tu nombre, esparciendo benéfica luz,",
         "al cielo me lleva, bendito Jesús."
       ],
-      "text": "tu nombre, esparciendo benéfica\nluz,\nal cielo me lleva, bendito Jesús.",
+      "text": "tu nombre, esparciendo benéfica luz,\nal cielo me lleva, bendito Jesús.",
       "rawTimestamp": "02:28:00",
       "startMs": 148000,
       "endMs": 169000,

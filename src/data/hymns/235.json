@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Si no puedes luchar, si no sientes",
-        "hoy paz,",
-        "si en tu vida no encuentras",
-        "sentido,"
+        "Si no puedes luchar, si no sientes hoy paz,",
+        "si en tu vida no encuentras sentido,"
       ],
-      "text": "Si no puedes luchar, si no sientes\nhoy paz,\nsi en tu vida no encuentras\nsentido,",
+      "text": "Si no puedes luchar, si no sientes hoy paz,\nsi en tu vida no encuentras sentido,",
       "rawTimestamp": "00:13:00",
       "startMs": 13000,
       "endMs": 27000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "si todo lo que haces te parece",
-        "sin motivo,",
-        "si no ves una razón para",
-        "existir."
+        "si todo lo que haces te parece sin motivo,",
+        "si no ves una razón para existir."
       ],
-      "text": "si todo lo que haces te parece\nsin motivo,\nsi no ves una razón para\nexistir.",
+      "text": "si todo lo que haces te parece sin motivo,\nsi no ves una razón para existir.",
       "rawTimestamp": "00:27:00",
       "startMs": 27000,
       "endMs": 40000,
@@ -66,12 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Alguien hay que te ve, te conoce",
-        "muy bien,",
-        "alguien puede llenar",
-        "tu vacío:"
+        "Alguien hay que te ve, te conoce muy bien,",
+        "alguien puede llenar tu vacío:"
       ],
-      "text": "Alguien hay que te ve, te conoce\nmuy bien,\nalguien puede llenar\ntu vacío:",
+      "text": "Alguien hay que te ve, te conoce muy bien,\nalguien puede llenar tu vacío:",
       "rawTimestamp": "00:40:00",
       "startMs": 40000,
       "endMs": 55000,
@@ -98,12 +92,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "nada hay, nada existe,",
-        "nada llenará tu ser,",
-        "como Jesús, tu Amigo y",
-        "Salvador."
+        "nada hay, nada existe, nada llenará tu ser,",
+        "como Jesús, tu Amigo y Salvador."
       ],
-      "text": "nada hay, nada existe,\nnada llenará tu ser,\ncomo Jesús, tu Amigo y\nSalvador.",
+      "text": "nada hay, nada existe, nada llenará tu ser,\ncomo Jesús, tu Amigo y Salvador.",
       "rawTimestamp": "01:21:00",
       "startMs": 81000,
       "endMs": 95000,
@@ -114,12 +106,11 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Hoy yo puedo confiar, y mi vida",
-        "entregar,",
+        "Hoy yo puedo confiar, y mi vida entregar,",
         "hoy yo puedo hallar el camino;",
         "es Jesús, quien a salvarme vino;"
       ],
-      "text": "Hoy yo puedo confiar, y mi vida\nentregar,\nhoy yo puedo hallar el camino;\nes Jesús, quien a salvarme vino;",
+      "text": "Hoy yo puedo confiar, y mi vida entregar,\nhoy yo puedo hallar el camino;\nes Jesús, quien a salvarme vino;",
       "rawTimestamp": "01:35:00",
       "startMs": 95000,
       "endMs": 116000,
@@ -130,12 +121,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "es Jesús a quien hoy podré",
-        "sentir.",
-        "En Jesús encontré la razón",
-        "de creer,"
+        "es Jesús a quien hoy podré sentir.",
+        "En Jesús encontré la razón de creer,"
       ],
-      "text": "es Jesús a quien hoy podré\nsentir.\nEn Jesús encontré la razón\nde creer,",
+      "text": "es Jesús a quien hoy podré sentir.\nEn Jesús encontré la razón de creer,",
       "rawTimestamp": "01:56:00",
       "startMs": 116000,
       "endMs": 130000,
@@ -147,12 +136,11 @@
       "label": "Estrofa 2",
       "lines": [
         "la razón de vivir y ser feliz;",
-        "nada hay, nada existe, nada",
-        "llenará tu ser,",
+        "nada hay, nada existe, nada llenará tu ser,",
         "como Jesús, tu Amigo y Salvador.",
         "Mi buen Jesús, te doy mi corazón."
       ],
-      "text": "la razón de vivir y ser feliz;\nnada hay, nada existe, nada\nllenará tu ser,\ncomo Jesús, tu Amigo y Salvador.\nMi buen Jesús, te doy mi corazón.",
+      "text": "la razón de vivir y ser feliz;\nnada hay, nada existe, nada llenará tu ser,\ncomo Jesús, tu Amigo y Salvador.\nMi buen Jesús, te doy mi corazón.",
       "rawTimestamp": "02:10:00",
       "startMs": 130000,
       "endMs": 168751,

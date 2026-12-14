@@ -50,11 +50,10 @@
       "label": "Estrofa 2",
       "lines": [
         "Eres la Roca de poder,",
-        "el Manantial para mi",
-        "sed;",
+        "el Manantial para mi sed;",
         "contigo venceré."
       ],
-      "text": "Eres la Roca de poder,\nel Manantial para mi\nsed;\ncontigo venceré.",
+      "text": "Eres la Roca de poder,\nel Manantial para mi sed;\ncontigo venceré.",
       "rawTimestamp": "00:29:00",
       "startMs": 29000,
       "endMs": 44000,

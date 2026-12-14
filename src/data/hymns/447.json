@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Más santidad dame, más odio",
-        "al mal,",
-        "más calma en las penas,",
-        "más alto ideal;"
+        "Más santidad dame, más odio al mal,",
+        "más calma en las penas, más alto ideal;"
       ],
-      "text": "Más santidad dame, más odio\nal mal,\nmás calma en las penas,\nmás alto ideal;",
+      "text": "Más santidad dame, más odio al mal,\nmás calma en las penas, más alto ideal;",
       "rawTimestamp": "00:07:00",
       "startMs": 7000,
       "endMs": 25000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "más fe en el Maestro, más",
-        "consagración,",
-        "más celo en servirle, más",
-        "fe en la oración."
+        "más fe en el Maestro, más consagración,",
+        "más celo en servirle, más fe en la oración."
       ],
-      "text": "más fe en el Maestro, más\nconsagración,\nmás celo en servirle, más\nfe en la oración.",
+      "text": "más fe en el Maestro, más consagración,\nmás celo en servirle, más fe en la oración.",
       "rawTimestamp": "00:25:00",
       "startMs": 25000,
       "endMs": 43000,
@@ -66,11 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Más prudente hazme, más sabio",
-        "más firme en su causa, más",
-        "fuerte y más fiel;"
+        "Más prudente hazme, más sabio en él,",
+        "más firme en su causa, más fuerte y más fiel;"
       ],
-      "text": "Más prudente hazme, más sabio\nmás firme en su causa, más\nfuerte y más fiel;",
+      "text": "Más prudente hazme, más sabio en él,\nmás firme en su causa, más fuerte y más fiel;",
       "rawTimestamp": "00:43:00",
       "startMs": 43000,
       "endMs": 60000,
@@ -81,12 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "más recto en la vida, más triste al",
-        "pecar,",
-        "más humilde hijo, más",
-        "pronto en amar."
+        "más recto en la vida, más triste al pecar,",
+        "más humilde hijo, más pronto en amar."
       ],
-      "text": "más recto en la vida, más triste al\npecar,\nmás humilde hijo, más\npronto en amar.",
+      "text": "más recto en la vida, más triste al pecar,\nmás humilde hijo, más pronto en amar.",
       "rawTimestamp": "01:00:00",
       "startMs": 60000,
       "endMs": 78000,
@@ -97,12 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Más pureza dame, más fuerza en",
-        "Jesús;",
-        "más de su dominio, más",
-        "paz en la cruz;"
+        "Más pureza dame, más fuerza en Jesús;",
+        "más de su dominio, más paz en la cruz;"
       ],
-      "text": "Más pureza dame, más fuerza en\nJesús;\nmás de su dominio, más\npaz en la cruz;",
+      "text": "Más pureza dame, más fuerza en Jesús;\nmás de su dominio, más paz en la cruz;",
       "rawTimestamp": "01:18:00",
       "startMs": 78000,
       "endMs": 95000,
@@ -113,12 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "más rica esperanza, más obras",
-        "aquí,",
-        "más ansia del cielo,",
-        "más gozo allí."
+        "más rica esperanza, más obras aquí,",
+        "más ansia del cielo, más gozo allí."
       ],
-      "text": "más rica esperanza, más obras\naquí,\nmás ansia del cielo,\nmás gozo allí.",
+      "text": "más rica esperanza, más obras aquí,\nmás ansia del cielo, más gozo allí.",
       "rawTimestamp": "01:35:00",
       "startMs": 95000,
       "endMs": 118883,

@@ -49,11 +49,11 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "dicen: \"Este es nuestro Dios,",
+        "dicen: “Este es nuestro Dios,",
         "lo hemos esperado siempre,",
-        "él es quien nos salvará\"."
+        "él es quien nos salvará”."
       ],
-      "text": "dicen: \"Este es nuestro Dios,\nlo hemos esperado siempre,\nél es quien nos salvará\".",
+      "text": "dicen: “Este es nuestro Dios,\nlo hemos esperado siempre,\nél es quien nos salvará”.",
       "rawTimestamp": "00:30:00",
       "startMs": 30000,
       "endMs": 48000,
@@ -79,11 +79,11 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "no los pueden retener-",
+        "no los pueden retener.",
         "Pecadores descuidados,",
-        "¿qué destino encontrarán?"
+        "¿qué destino encontrarán?”."
       ],
-      "text": "no los pueden retener-\nPecadores descuidados,\n¿qué destino encontrarán?",
+      "text": "no los pueden retener.\nPecadores descuidados,\n¿qué destino encontrarán?”.",
       "rawTimestamp": "01:06:00",
       "startMs": 66000,
       "endMs": 88000,
@@ -110,10 +110,10 @@
       "label": "Estrofa 3",
       "lines": [
         "y les da coronación:",
-        "\"Bien, buen siervo; fiel serviste;",
-        "entra al gozo del Señor\"."
+        "“Bien, buen siervo; fiel serviste;",
+        "entra al gozo del Señor”.”."
       ],
-      "text": "y les da coronación:\n\"Bien, buen siervo; fiel serviste;\nentra al gozo del Señor\".",
+      "text": "y les da coronación:\n“Bien, buen siervo; fiel serviste;\nentra al gozo del Señor”.”.",
       "rawTimestamp": "01:46:00",
       "startMs": 106000,
       "endMs": 134896,

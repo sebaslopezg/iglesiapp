@@ -49,10 +49,9 @@
       "label": "Estrofa 2",
       "lines": [
         "En horas de llanto, de luto y dolor,",
-        "consuelo y gozo me infunde el",
-        "Señor."
+        "consuelo y gozo me infunde el Señor."
       ],
-      "text": "En horas de llanto, de luto y dolor,\nconsuelo y gozo me infunde el\nSeñor.",
+      "text": "En horas de llanto, de luto y dolor,\nconsuelo y gozo me infunde el Señor.",
       "rawTimestamp": "00:22:00",
       "startMs": 22000,
       "endMs": 33000,
@@ -66,9 +65,9 @@
         "Jesús es mi luz, mi todo, mi bien;",
         "de día y de noche él es mi sostén.",
         "Jesús es mi luz, mi todo, mi bien;",
-        "de día y de noche él es mi sosté"
+        "de día y de noche él es mi sostén."
       ],
-      "text": "Jesús es mi luz, mi todo, mi bien;\nde día y de noche él es mi sostén.\nJesús es mi luz, mi todo, mi bien;\nde día y de noche él es mi sosté",
+      "text": "Jesús es mi luz, mi todo, mi bien;\nde día y de noche él es mi sostén.\nJesús es mi luz, mi todo, mi bien;\nde día y de noche él es mi sostén.",
       "rawTimestamp": "00:33:00",
       "startMs": 33000,
       "endMs": 56000,
@@ -82,10 +81,9 @@
         "Jesús es mi luz; si en males estoy,",
         "al Padre benigno seguro yo voy.",
         "Allí está Cristo, mi fiel Mediador;",
-        "sus méritos siempre pondrá a mi",
-        "favor."
+        "sus méritos siempre pondrá a mi favor."
       ],
-      "text": "Jesús es mi luz; si en males estoy,\nal Padre benigno seguro yo voy.\nAllí está Cristo, mi fiel Mediador;\nsus méritos siempre pondrá a mi\nfavor.",
+      "text": "Jesús es mi luz; si en males estoy,\nal Padre benigno seguro yo voy.\nAllí está Cristo, mi fiel Mediador;\nsus méritos siempre pondrá a mi favor.",
       "rawTimestamp": "00:56:00",
       "startMs": 56000,
       "endMs": 79000,
@@ -99,9 +97,9 @@
         "Jesús es mi luz, mi todo, mi bien;",
         "de día y de noche él es mi sostén.",
         "Jesús es mi luz, mi todo, mi bien;",
-        "de día y de noche él es mi sosté"
+        "de día y de noche él es mi sostén."
       ],
-      "text": "Jesús es mi luz, mi todo, mi bien;\nde día y de noche él es mi sostén.\nJesús es mi luz, mi todo, mi bien;\nde día y de noche él es mi sosté",
+      "text": "Jesús es mi luz, mi todo, mi bien;\nde día y de noche él es mi sostén.\nJesús es mi luz, mi todo, mi bien;\nde día y de noche él es mi sostén.",
       "rawTimestamp": "01:19:00",
       "startMs": 79000,
       "endMs": 102000,
@@ -112,12 +110,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "Jesús es mi luz, mi amparo y",
-        "broquel;",
-        "victoria obtendré; me mantiene",
-        "muy fiel."
+        "Jesús es mi luz, mi amparo y broquel;",
+        "victoria obtendré; me mantiene muy fiel."
       ],
-      "text": "Jesús es mi luz, mi amparo y\nbroquel;\nvictoria obtendré; me mantiene\nmuy fiel.",
+      "text": "Jesús es mi luz, mi amparo y broquel;\nvictoria obtendré; me mantiene muy fiel.",
       "rawTimestamp": "01:42:00",
       "startMs": 102000,
       "endMs": 114000,
@@ -129,10 +125,9 @@
       "label": "Estrofa 7",
       "lines": [
         "Si débil estoy en mi ayuda vendrá;",
-        "su brazo potente mi andar",
-        "sostendrá."
+        "su brazo potente mi andar sostendrá."
       ],
-      "text": "Si débil estoy en mi ayuda vendrá;\nsu brazo potente mi andar\nsostendrá.",
+      "text": "Si débil estoy en mi ayuda vendrá;\nsu brazo potente mi andar sostendrá.",
       "rawTimestamp": "01:54:00",
       "startMs": 114000,
       "endMs": 125000,
@@ -146,9 +141,9 @@
         "Jesús es mi luz, mi todo, mi bien;",
         "de día y de noche él es mi sostén.",
         "Jesús es mi luz, mi todo, mi bien;",
-        "de día y de noche él es mi sosté"
+        "de día y de noche él es mi sostén."
       ],
-      "text": "Jesús es mi luz, mi todo, mi bien;\nde día y de noche él es mi sostén.\nJesús es mi luz, mi todo, mi bien;\nde día y de noche él es mi sosté",
+      "text": "Jesús es mi luz, mi todo, mi bien;\nde día y de noche él es mi sostén.\nJesús es mi luz, mi todo, mi bien;\nde día y de noche él es mi sostén.",
       "rawTimestamp": "02:05:00",
       "startMs": 125000,
       "endMs": 148000,
@@ -160,10 +155,9 @@
       "label": "Estrofa 9",
       "lines": [
         "Jesús es mi luz, mi todo, mi bien;",
-        "le doy alma y cuerpo y mi mente",
-        "también."
+        "le doy alma y cuerpo y mi mente también."
       ],
-      "text": "Jesús es mi luz, mi todo, mi bien;\nle doy alma y cuerpo y mi mente\ntambién.",
+      "text": "Jesús es mi luz, mi todo, mi bien;\nle doy alma y cuerpo y mi mente también.",
       "rawTimestamp": "02:28:00",
       "startMs": 148000,
       "endMs": 160000,
@@ -175,10 +169,9 @@
       "label": "Estrofa 10",
       "lines": [
         "Entono al Cordero alegre loor;",
-        "con todos sus santos le rindo",
-        "honor."
+        "con todos sus santos le rindo honor."
       ],
-      "text": "Entono al Cordero alegre loor;\ncon todos sus santos le rindo\nhonor.",
+      "text": "Entono al Cordero alegre loor;\ncon todos sus santos le rindo honor.",
       "rawTimestamp": "02:40:00",
       "startMs": 160000,
       "endMs": 171000,
@@ -192,9 +185,9 @@
         "Jesús es mi luz, mi todo, mi bien;",
         "de día y de noche él es mi sostén.",
         "Jesús es mi luz, mi todo, mi bien;",
-        "de día y de noche él es mi sosté"
+        "de día y de noche él es mi sostén."
       ],
-      "text": "Jesús es mi luz, mi todo, mi bien;\nde día y de noche él es mi sostén.\nJesús es mi luz, mi todo, mi bien;\nde día y de noche él es mi sosté",
+      "text": "Jesús es mi luz, mi todo, mi bien;\nde día y de noche él es mi sostén.\nJesús es mi luz, mi todo, mi bien;\nde día y de noche él es mi sostén.",
       "rawTimestamp": "02:51:00",
       "startMs": 171000,
       "endMs": 200620,

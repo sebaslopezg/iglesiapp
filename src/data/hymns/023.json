@@ -34,12 +34,12 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Silencio! Silencio!",
+        "¡Silencio! ¡Silencio!",
         "en este lugar;",
-        "isilencio! silencio",
+        "¡silencio! silencio",
         "habéis de guardar."
       ],
-      "text": "Silencio! Silencio!\nen este lugar;\nisilencio! silencio\nhabéis de guardar.",
+      "text": "¡Silencio! ¡Silencio!\nen este lugar;\n¡silencio! silencio\nhabéis de guardar.",
       "rawTimestamp": "00:10:00",
       "startMs": 10000,
       "endMs": 34000,
@@ -66,12 +66,12 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Silencio! Silencio!",
+        "¡Silencio! ¡Silencio!",
         "Es tiempo de orar,",
         "la gracia divina",
         "podréis disfrutar."
       ],
-      "text": "Silencio! Silencio!\nEs tiempo de orar,\nla gracia divina\npodréis disfrutar.",
+      "text": "¡Silencio! ¡Silencio!\nEs tiempo de orar,\nla gracia divina\npodréis disfrutar.",
       "rawTimestamp": "00:59:00",
       "startMs": 59000,
       "endMs": 83000,
@@ -98,12 +98,12 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Silencio! Silencio!",
+        "¡Silencio! ¡Silencio!",
         "su amor recordad.",
         "A Dios, pues, postrados,",
         "honor tributad."
       ],
-      "text": "Silencio! Silencio!\nsu amor recordad.\nA Dios, pues, postrados,\nhonor tributad.",
+      "text": "¡Silencio! ¡Silencio!\nsu amor recordad.\nA Dios, pues, postrados,\nhonor tributad.",
       "rawTimestamp": "01:47:00",
       "startMs": 107000,
       "endMs": 131000,

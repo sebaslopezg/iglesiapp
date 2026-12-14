@@ -34,13 +34,12 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Hay nombres que me encanta",
-        "escuchar,",
+        "Hay nombres que me encanta escuchar,",
         "mas no hay otro como el de Jesús;",
         "nombre sin igual, nombre celestial;",
         "Jesús, el más precioso nombre."
       ],
-      "text": "Hay nombres que me encanta\nescuchar,\nmas no hay otro como el de Jesús;\nnombre sin igual, nombre celestial;\nJesús, el más precioso nombre.",
+      "text": "Hay nombres que me encanta escuchar,\nmas no hay otro como el de Jesús;\nnombre sin igual, nombre celestial;\nJesús, el más precioso nombre.",
       "rawTimestamp": "00:13:00",
       "startMs": 13000,
       "endMs": 43000,
@@ -68,12 +67,11 @@
       "label": "Estrofa 12",
       "lines": [
         "No hay en tierra o cielo nombre igual",
-        "al que ofrezcamos todo nuestro",
-        "honor,",
+        "al que ofrezcamos todo nuestro honor,",
         "como el nombre fiel de mi Salvador;",
         "Jesús, el más precioso nombre."
       ],
-      "text": "No hay en tierra o cielo nombre igual\nal que ofrezcamos todo nuestro\nhonor,\ncomo el nombre fiel de mi Salvador;\nJesús, el más precioso nombre.",
+      "text": "No hay en tierra o cielo nombre igual\nal que ofrezcamos todo nuestro honor,\ncomo el nombre fiel de mi Salvador;\nJesús, el más precioso nombre.",
       "rawTimestamp": "01:12:00",
       "startMs": 72000,
       "endMs": 102000,

@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Quiero escuchar de aquel grande",
-        "amor",
-        "que en el Calvario Dios nos",
-        "mostró;"
+        "Quiero escuchar de aquel grande amor",
+        "que en el Calvario Dios nos mostró;"
       ],
-      "text": "Quiero escuchar de aquel grande\namor\nque en el Calvario Dios nos\nmostró;",
+      "text": "Quiero escuchar de aquel grande amor\nque en el Calvario Dios nos mostró;",
       "rawTimestamp": "00:11:00",
       "startMs": 11000,
       "endMs": 23000,
@@ -50,11 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "quiero escuchar del buen",
-        "Salvador,",
-        "iháblame más de Cristo!"
+        "quiero escuchar del buen Salvador,",
+        "¡háblame más de Cristo!"
       ],
-      "text": "quiero escuchar del buen\nSalvador,\niháblame más de Cristo!",
+      "text": "quiero escuchar del buen Salvador,\n¡háblame más de Cristo!",
       "rawTimestamp": "00:23:00",
       "startMs": 23000,
       "endMs": 35000,
@@ -68,9 +65,9 @@
         "Quiero escuchar la historia fiel",
         "de mi Jesús, mi Salvador;",
         "quiero vivir tan solo por él,",
-        "iháblame más de Cristo!"
+        "¡háblame más de Cristo!"
       ],
-      "text": "Quiero escuchar la historia fiel\nde mi Jesús, mi Salvador;\nquiero vivir tan solo por él,\niháblame más de Cristo!",
+      "text": "Quiero escuchar la historia fiel\nde mi Jesús, mi Salvador;\nquiero vivir tan solo por él,\n¡háblame más de Cristo!",
       "rawTimestamp": "00:35:00",
       "startMs": 35000,
       "endMs": 60000,
@@ -84,9 +81,9 @@
         "Cuando me asalte la tentación",
         "y aviesas redes tienda a mi pie;",
         "quiero tener en él protección,",
-        "i háblame más de Cristo!"
+        "¡háblame más de Cristo!"
       ],
-      "text": "Cuando me asalte la tentación\ny aviesas redes tienda a mi pie;\nquiero tener en él protección,\ni háblame más de Cristo!",
+      "text": "Cuando me asalte la tentación\ny aviesas redes tienda a mi pie;\nquiero tener en él protección,\n¡háblame más de Cristo!",
       "rawTimestamp": "01:00:00",
       "startMs": 60000,
       "endMs": 84000,
@@ -100,9 +97,9 @@
         "Quiero escuchar la historia fiel",
         "de mi Jesús, mi Salvador;",
         "quiero vivir tan solo por él,",
-        "iháblame más de Cristo!"
+        "¡háblame más de Cristo!"
       ],
-      "text": "Quiero escuchar la historia fiel\nde mi Jesús, mi Salvador;\nquiero vivir tan solo por él,\niháblame más de Cristo!",
+      "text": "Quiero escuchar la historia fiel\nde mi Jesús, mi Salvador;\nquiero vivir tan solo por él,\n¡háblame más de Cristo!",
       "rawTimestamp": "01:24:00",
       "startMs": 84000,
       "endMs": 109000,
@@ -128,9 +125,9 @@
       "label": "Estrofa 5",
       "lines": [
         "quiero saber que ayuda tendré,",
-        "iháblame más de Cristo!"
+        "¡háblame más de Cristo!"
       ],
-      "text": "quiero saber que ayuda tendré,\niháblame más de Cristo!",
+      "text": "quiero saber que ayuda tendré,\n¡háblame más de Cristo!",
       "rawTimestamp": "02:01:00",
       "startMs": 121000,
       "endMs": 133000,
@@ -144,9 +141,9 @@
         "Quiero escuchar la historia fiel",
         "de mi Jesús, mi Salvador;",
         "quiero vivir tan solo por él,",
-        "iháblame más de Cristo!"
+        "¡háblame más de Cristo!"
       ],
-      "text": "Quiero escuchar la historia fiel\nde mi Jesús, mi Salvador;\nquiero vivir tan solo por él,\niháblame más de Cristo!",
+      "text": "Quiero escuchar la historia fiel\nde mi Jesús, mi Salvador;\nquiero vivir tan solo por él,\n¡háblame más de Cristo!",
       "rawTimestamp": "02:13:00",
       "startMs": 133000,
       "endMs": 164101,

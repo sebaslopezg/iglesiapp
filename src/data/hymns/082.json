@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Ya repican las campanas",
-        "alabando al Señor.",
-        "Nuestros cantos elevemos",
-        "cual las aves al Señor."
+        "Ya repican las campanas alabando al Señor.",
+        "Nuestros cantos elevemos cual las aves al Señor."
       ],
-      "text": "Ya repican las campanas\nalabando al Señor.\nNuestros cantos elevemos\ncual las aves al Señor.",
+      "text": "Ya repican las campanas alabando al Señor.\nNuestros cantos elevemos cual las aves al Señor.",
       "rawTimestamp": "00:06:00",
       "startMs": 6000,
       "endMs": 20000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Es la estación festiva",
-        "de la reunión familiar.",
-        "Nuestras voces jubilosas",
-        "den la gloria al cantar."
+        "Es la estación festiva de la reunión familiar.",
+        "Nuestras voces jubilosas den la gloria al cantar."
       ],
-      "text": "Es la estación festiva\nde la reunión familiar.\nNuestras voces jubilosas\nden la gloria al cantar.",
+      "text": "Es la estación festiva de la reunión familiar.\nNuestras voces jubilosas den la gloria al cantar.",
       "rawTimestamp": "00:20:00",
       "startMs": 20000,
       "endMs": 35000,
@@ -66,12 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "No existe otro sitio",
-        "más querido que el hogar.",
-        "Nuestras preocupaciones",
-        "allí suelen disipar."
+        "No existe otro sitio más querido que el hogar.",
+        "Nuestras preocupaciones allí suelen disipar."
       ],
-      "text": "No existe otro sitio\nmás querido que el hogar.\nNuestras preocupaciones\nallí suelen disipar.",
+      "text": "No existe otro sitio más querido que el hogar.\nNuestras preocupaciones allí suelen disipar.",
       "rawTimestamp": "00:35:00",
       "startMs": 35000,
       "endMs": 49000,
@@ -82,12 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Jesucristo, nuestro hermano,",
-        "nos reúne con amor.",
-        "Fue al hijo de María",
-        "que alabaron con fervor."
+        "Jesucristo, nuestro hermano, nos reúne con amor.",
+        "Fue al hijo de María que alabaron con fervor."
       ],
-      "text": "Jesucristo, nuestro hermano,\nnos reúne con amor.\nFue al hijo de María\nque alabaron con fervor.",
+      "text": "Jesucristo, nuestro hermano, nos reúne con amor.\nFue al hijo de María que alabaron con fervor.",
       "rawTimestamp": "00:49:00",
       "startMs": 49000,
       "endMs": 65000,
@@ -98,12 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Es la época dichosa",
-        "y de gran felicidad.",
-        "Haya paz entre los hombres",
-        "y la buena voluntad."
+        "Es la época dichosa y de gran felicidad.",
+        "Haya paz entre los hombres y la buena voluntad."
       ],
-      "text": "Es la época dichosa\ny de gran felicidad.\nHaya paz entre los hombres\ny la buena voluntad.",
+      "text": "Es la época dichosa y de gran felicidad.\nHaya paz entre los hombres y la buena voluntad.",
       "rawTimestamp": "01:05:00",
       "startMs": 65000,
       "endMs": 79000,
@@ -114,12 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Compartamos bendiciones,",
-        "nuestro pan y nuestro amor.",
-        "Brille Cristo en nuestras vidas,",
-        "alabemos al Señor."
+        "Compartamos bendiciones, nuestro pan y nuestro amor.",
+        "Brille Cristo en nuestras vidas, alabemos al Señor."
       ],
-      "text": "Compartamos bendiciones,\nnuestro pan y nuestro amor.\nBrille Cristo en nuestras vidas,\nalabemos al Señor.",
+      "text": "Compartamos bendiciones, nuestro pan y nuestro amor.\nBrille Cristo en nuestras vidas, alabemos al Señor.",
       "rawTimestamp": "01:19:00",
       "startMs": 79000,
       "endMs": 99370,

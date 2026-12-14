@@ -49,11 +49,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "tu verdad me conduce a la",
-        "libertad.",
+        "tu verdad me conduce a la libertad.",
         "Brilla en mí, brilla en mí."
       ],
-      "text": "tu verdad me conduce a la\nlibertad.\nBrilla en mí, brilla en mí.",
+      "text": "tu verdad me conduce a la libertad.\nBrilla en mí, brilla en mí.",
       "rawTimestamp": "00:25:00",
       "startMs": 25000,
       "endMs": 39000,
@@ -64,11 +63,11 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "i Brilla, Jesús!",
+        "¡Brilla, Jesús!",
         "Danos hoy la luz que da tu gloria,",
         "pues tu calor trae paz y amor."
       ],
-      "text": "i Brilla, Jesús!\nDanos hoy la luz que da tu gloria,\npues tu calor trae paz y amor.",
+      "text": "¡Brilla, Jesús!\nDanos hoy la luz que da tu gloria,\npues tu calor trae paz y amor.",
       "rawTimestamp": "00:39:00",
       "startMs": 39000,
       "endMs": 60000,
@@ -81,9 +80,9 @@
       "lines": [
         "Ven como el Sol",
         "de justicia y misericordia.",
-        "iBrilla, Jesús! Danos hoy tu luz."
+        "¡Brilla, Jesús! Danos hoy tu luz."
       ],
-      "text": "Ven como el Sol\nde justicia y misericordia.\niBrilla, Jesús! Danos hoy tu luz.",
+      "text": "Ven como el Sol\nde justicia y misericordia.\n¡Brilla, Jesús! Danos hoy tu luz.",
       "rawTimestamp": "01:00:00",
       "startMs": 60000,
       "endMs": 81000,
@@ -123,11 +122,11 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "i Brilla, Jesús!",
+        "¡Brilla, Jesús!",
         "Danos hoy la luz que da tu gloria,",
         "pues tu calor trae paz y amor."
       ],
-      "text": "i Brilla, Jesús!\nDanos hoy la luz que da tu gloria,\npues tu calor trae paz y amor.",
+      "text": "¡Brilla, Jesús!\nDanos hoy la luz que da tu gloria,\npues tu calor trae paz y amor.",
       "rawTimestamp": "01:52:00",
       "startMs": 112000,
       "endMs": 132000,
@@ -140,9 +139,9 @@
       "lines": [
         "Ven como el Sol",
         "de justicia y misericordia.",
-        "iBrilla, Jesús! Danos hoy tu luz."
+        "¡Brilla, Jesús! Danos hoy tu luz."
       ],
-      "text": "Ven como el Sol\nde justicia y misericordia.\niBrilla, Jesús! Danos hoy tu luz.",
+      "text": "Ven como el Sol\nde justicia y misericordia.\n¡Brilla, Jesús! Danos hoy tu luz.",
       "rawTimestamp": "02:12:00",
       "startMs": 132000,
       "endMs": 160757,

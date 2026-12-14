@@ -121,12 +121,11 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "A otras almas salva,",
-        "joh Dios!",
+        "A otras almas salva, ¡oh Dios!",
         "Despiértalas, Señor;",
         "escucha nuestra petición,"
       ],
-      "text": "A otras almas salva,\njoh Dios!\nDespiértalas, Señor;\nescucha nuestra petición,",
+      "text": "A otras almas salva, ¡oh Dios!\nDespiértalas, Señor;\nescucha nuestra petición,",
       "rawTimestamp": "01:44:00",
       "startMs": 104000,
       "endMs": 118000,

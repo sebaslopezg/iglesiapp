@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Él puede, él puede, yo sé que",
-        "él puede;",
-        "yo sé que Cristo puede salvarme",
-        "del mal."
+        "Él puede, él puede, yo sé que él puede;",
+        "yo sé que Cristo puede salvarme del mal."
       ],
-      "text": "Él puede, él puede, yo sé que\nél puede;\nyo sé que Cristo puede salvarme\ndel mal.",
+      "text": "Él puede, él puede, yo sé que él puede;\nyo sé que Cristo puede salvarme del mal.",
       "rawTimestamp": "00:09:00",
       "startMs": 9000,
       "endMs": 20000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Él puede, él puede, yo sé que él",
-        "puede;",
-        "yo sé que Cristo puede salvarme",
-        "del mal."
+        "Él puede, él puede, yo sé que él puede;",
+        "yo sé que Cristo puede salvarme del mal."
       ],
-      "text": "Él puede, él puede, yo sé que él\npuede;\nyo sé que Cristo puede salvarme\ndel mal.",
+      "text": "Él puede, él puede, yo sé que él puede;\nyo sé que Cristo puede salvarme del mal.",
       "rawTimestamp": "00:20:00",
       "startMs": 20000,
       "endMs": 30000,
@@ -66,12 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Sanó al quebrantado, al muerto",
-        "levantó;",
-        "él hizo al cojo caminar, y al ciego",
-        "vista dio."
+        "Sanó al quebrantado, al muerto levantó;",
+        "él hizo al cojo caminar, y al ciego vista dio."
       ],
-      "text": "Sanó al quebrantado, al muerto\nlevantó;\nél hizo al cojo caminar, y al ciego\nvista dio.",
+      "text": "Sanó al quebrantado, al muerto levantó;\nél hizo al cojo caminar, y al ciego vista dio.",
       "rawTimestamp": "00:30:00",
       "startMs": 30000,
       "endMs": 42000,
@@ -82,12 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Él puede, él puede, yo sé que él",
-        "puede;",
-        "yo sé que Cristo puede salvarme",
-        "del mal."
+        "Él puede, él puede, yo sé que él puede;",
+        "yo sé que Cristo puede salvarme del mal."
       ],
-      "text": "Él puede, él puede, yo sé que él\npuede;\nyo sé que Cristo puede salvarme\ndel mal.",
+      "text": "Él puede, él puede, yo sé que él puede;\nyo sé que Cristo puede salvarme del mal.",
       "rawTimestamp": "00:42:00",
       "startMs": 42000,
       "endMs": 58984,

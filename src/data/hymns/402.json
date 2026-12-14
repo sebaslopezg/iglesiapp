@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "iOh!, salvo en la Roca más alta",
-        "que yo,",
+        "¡Oh!, salvo en la Roca más alta que yo,",
         "la Roca de vida que Cristo abrió,"
       ],
-      "text": "iOh!, salvo en la Roca más alta\nque yo,\nla Roca de vida que Cristo abrió,",
+      "text": "¡Oh!, salvo en la Roca más alta que yo,\nla Roca de vida que Cristo abrió,",
       "rawTimestamp": "00:15:00",
       "startMs": 15000,
       "endMs": 33000,
@@ -49,11 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "brindando a su pueblo las aguas",
-        "de paz.",
-        "Oh, Roca divina, serás mi solaz."
+        "brindando a su pueblo las aguas de paz,",
+        "oh, Roca divina, serás mi solaz."
       ],
-      "text": "brindando a su pueblo las aguas\nde paz.\nOh, Roca divina, serás mi solaz.",
+      "text": "brindando a su pueblo las aguas de paz,\noh, Roca divina, serás mi solaz.",
       "rawTimestamp": "00:33:00",
       "startMs": 33000,
       "endMs": 51000,
@@ -65,10 +63,10 @@
       "label": "Estrofa 2",
       "lines": [
         "Salvo en ti, salvo en ti,",
-        "iOh, Roca bendita,",
+        "¡oh, Roca bendita,",
         "me escondo en ti!"
       ],
-      "text": "Salvo en ti, salvo en ti,\niOh, Roca bendita,\nme escondo en ti!",
+      "text": "Salvo en ti, salvo en ti,\n¡oh, Roca bendita,\nme escondo en ti!",
       "rawTimestamp": "00:51:00",
       "startMs": 51000,
       "endMs": 69000,
@@ -79,12 +77,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Si vienen conflictos, tumultos,",
-        "dolor:",
-        "a Cristo, mi Roca, yo voy sin",
-        "temor;"
+        "Si vienen conflictos, tumultos, dolor:",
+        "a Cristo, mi Roca, yo voy sin temor;"
       ],
-      "text": "Si vienen conflictos, tumultos,\ndolor:\na Cristo, mi Roca, yo voy sin\ntemor;",
+      "text": "Si vienen conflictos, tumultos, dolor:\na Cristo, mi Roca, yo voy sin temor;",
       "rawTimestamp": "01:09:00",
       "startMs": 69000,
       "endMs": 86000,
@@ -95,10 +91,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "recibo consuelo, consejos y luz:",
+        "recibo consuelo, consejos y luz;",
         "la Roca divina es mi amante Jesús."
       ],
-      "text": "recibo consuelo, consejos y luz:\nla Roca divina es mi amante Jesús.",
+      "text": "recibo consuelo, consejos y luz;\nla Roca divina es mi amante Jesús.",
       "rawTimestamp": "01:26:00",
       "startMs": 86000,
       "endMs": 105000,
@@ -110,10 +106,10 @@
       "label": "Estrofa 4",
       "lines": [
         "Salvo en ti, salvo en ti,",
-        "iOh, Roca bendita,",
+        "¡oh, Roca bendita,",
         "me escondo en ti!"
       ],
-      "text": "Salvo en ti, salvo en ti,\niOh, Roca bendita,\nme escondo en ti!",
+      "text": "Salvo en ti, salvo en ti,\n¡oh, Roca bendita,\nme escondo en ti!",
       "rawTimestamp": "01:45:00",
       "startMs": 105000,
       "endMs": 123000,
@@ -124,11 +120,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "Y cuando mi vida se acerque",
-        "asufin",
-        "y oiga porfe el divino clarín,"
+        "Y cuando mi vida se acerque a su fin",
+        "y oiga por fe el divino clarín,"
       ],
-      "text": "Y cuando mi vida se acerque\nasufin\ny oiga porfe el divino clarín,",
+      "text": "Y cuando mi vida se acerque a su fin\ny oiga por fe el divino clarín,",
       "rawTimestamp": "02:03:00",
       "startMs": 123000,
       "endMs": 142000,
@@ -139,11 +134,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "tus límpidas aguas trayendo",
-        "virtud,",
+        "tus límpidas aguas trayendo virtud,",
         "oh, Roca divina, serán mi salud."
       ],
-      "text": "tus límpidas aguas trayendo\nvirtud,\noh, Roca divina, serán mi salud.",
+      "text": "tus límpidas aguas trayendo virtud,\noh, Roca divina, serán mi salud.",
       "rawTimestamp": "02:22:00",
       "startMs": 142000,
       "endMs": 161000,
@@ -155,10 +149,10 @@
       "label": "Estrofa 6",
       "lines": [
         "Salvo en ti, salvo en ti,",
-        "iOh, Roca bendita,",
+        "¡oh, Roca bendita,",
         "me escondo en ti!"
       ],
-      "text": "Salvo en ti, salvo en ti,\niOh, Roca bendita,\nme escondo en ti!",
+      "text": "Salvo en ti, salvo en ti,\n¡oh, Roca bendita,\nme escondo en ti!",
       "rawTimestamp": "02:41:00",
       "startMs": 161000,
       "endMs": 180000,
@@ -170,10 +164,9 @@
       "label": "Estrofa 7",
       "lines": [
         "El lóbrego valle no temo cruzar,",
-        "pues tú me guiarás y me harás",
-        "descansar;"
+        "pues tú me guiarás y me harás descansar;"
       ],
-      "text": "El lóbrego valle no temo cruzar,\npues tú me guiarás y me harás\ndescansar;",
+      "text": "El lóbrego valle no temo cruzar,\npues tú me guiarás y me harás descansar;",
       "rawTimestamp": "03:00:00",
       "startMs": 180000,
       "endMs": 199000,
@@ -184,12 +177,10 @@
       "kind": "stanza",
       "label": "Estrofa 7",
       "lines": [
-        "seguro en tu guarda, con paz",
-        "dormiré:",
-        "Jesús, el Eterno, es mi Roca,",
-        "mi Rey."
+        "seguro en tu guarda, con paz dormiré:",
+        "Jesús, el Eterno, es mi Roca, mi Rey."
       ],
-      "text": "seguro en tu guarda, con paz\ndormiré:\nJesús, el Eterno, es mi Roca,\nmi Rey.",
+      "text": "seguro en tu guarda, con paz dormiré:\nJesús, el Eterno, es mi Roca, mi Rey.",
       "rawTimestamp": "03:19:00",
       "startMs": 199000,
       "endMs": 217000,
@@ -201,10 +192,10 @@
       "label": "Estrofa 8",
       "lines": [
         "Salvo en ti, salvo en ti,",
-        "iOh, Roca bendita,",
+        "¡oh, Roca bendita,",
         "me escondo en ti!"
       ],
-      "text": "Salvo en ti, salvo en ti,\niOh, Roca bendita,\nme escondo en ti!",
+      "text": "Salvo en ti, salvo en ti,\n¡oh, Roca bendita,\nme escondo en ti!",
       "rawTimestamp": "03:37:00",
       "startMs": 217000,
       "endMs": 259213,

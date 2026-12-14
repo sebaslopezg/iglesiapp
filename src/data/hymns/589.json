@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Perfecto amor del Cielo",
-        "descendiendo,",
-        "porti, Señor, enviado",
-        "a este hogar;"
+        "Perfecto amor del Cielo descendiendo,",
+        "por ti, Señor, enviado a este hogar;"
       ],
-      "text": "Perfecto amor del Cielo\ndescendiendo,\nporti, Señor, enviado\na este hogar;",
+      "text": "Perfecto amor del Cielo descendiendo,\npor ti, Señor, enviado a este hogar;",
       "rawTimestamp": "00:11:00",
       "startMs": 11000,
       "endMs": 33000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "por este don tan noble",
-        "y venturoso",
-        "las gracias hoy",
-        "venímoste a dar."
+        "por este don tan noble y venturoso",
+        "las gracias hoy venímoste a dar."
       ],
-      "text": "por este don tan noble\ny venturoso\nlas gracias hoy\nvenímoste a dar.",
+      "text": "por este don tan noble y venturoso\nlas gracias hoy venímoste a dar.",
       "rawTimestamp": "00:33:00",
       "startMs": 33000,
       "endMs": 55000,
@@ -66,12 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Perfecto amor, joh Dios!,",
-        "tu don gratuito",
-        "sea abundante, y de este",
-        "hogar solaz;"
+        "Perfecto amor, ¡oh Dios!, tu don gratuito",
+        "sea abundante, y de este hogar solaz;"
       ],
-      "text": "Perfecto amor, joh Dios!,\ntu don gratuito\nsea abundante, y de este\nhogar solaz;",
+      "text": "Perfecto amor, ¡oh Dios!, tu don gratuito\nsea abundante, y de este hogar solaz;",
       "rawTimestamp": "00:55:00",
       "startMs": 55000,
       "endMs": 78000,
@@ -82,12 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "sagrado amor que sea",
-        "para siempre",
-        "fuente de gozo,",
-        "esperanza y paz."
+        "sagrado amor que sea para siempre",
+        "fuente de gozo, esperanza y paz."
       ],
-      "text": "sagrado amor que sea\npara siempre\nfuente de gozo,\nesperanza y paz.",
+      "text": "sagrado amor que sea para siempre\nfuente de gozo, esperanza y paz.",
       "rawTimestamp": "01:18:00",
       "startMs": 78000,
       "endMs": 101000,
@@ -98,12 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Perfecto amor, ¿qué más",
-        "desea el alma,",
-        "de bendiciones",
-        "rebosando ya?"
+        "Perfecto amor, ¿qué más desea el alma,",
+        "de bendiciones rebosando ya?"
       ],
-      "text": "Perfecto amor, ¿qué más\ndesea el alma,\nde bendiciones\nrebosando ya?",
+      "text": "Perfecto amor, ¿qué más desea el alma,\nde bendiciones rebosando ya?",
       "rawTimestamp": "01:41:00",
       "startMs": 101000,
       "endMs": 123000,
@@ -114,12 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Amor que ensalce, de",
-        "tu amor la gloria,",
-        "y que perdure por",
-        "la eternidad."
+        "Amor que ensalce, de tu amor la gloria,",
+        "y que perdure por la eternidad."
       ],
-      "text": "Amor que ensalce, de\ntu amor la gloria,\ny que perdure por\nla eternidad.",
+      "text": "Amor que ensalce, de tu amor la gloria,\ny que perdure por la eternidad.",
       "rawTimestamp": "02:03:00",
       "startMs": 123000,
       "endMs": 152947,

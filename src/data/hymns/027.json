@@ -34,12 +34,11 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "iOh Pastor divino!, escucha",
+        "¡Oh Pastor divino!, escucha",
         "a los que en este buen lugar,",
-        "como ovejas, congregados",
-        "te venimos a buscar."
+        "como ovejas, congregados te venimos a buscar."
       ],
-      "text": "iOh Pastor divino!, escucha\na los que en este buen lugar,\ncomo ovejas, congregados\nte venimos a buscar.",
+      "text": "¡Oh Pastor divino!, escucha\na los que en este buen lugar,\ncomo ovejas, congregados te venimos a buscar.",
       "rawTimestamp": "00:09:00",
       "startMs": 9000,
       "endMs": 29000,
@@ -50,10 +49,9 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Ven, oh Cristo; ven, oh Cristo,",
-        "tu rebaño a apacentar."
+        "Ven, oh Cristo; ven, oh Cristo, tu rebaño a apacentar."
       ],
-      "text": "Ven, oh Cristo; ven, oh Cristo,\ntu rebaño a apacentar.",
+      "text": "Ven, oh Cristo; ven, oh Cristo, tu rebaño a apacentar.",
       "rawTimestamp": "00:29:00",
       "startMs": 29000,
       "endMs": 39000,
@@ -66,10 +64,9 @@
       "lines": [
         "Al perdido en el pecado,",
         "su peligro harás sentir;",
-        "llama al pobre seducido,",
-        "déjale tu voz oír."
+        "llama al pobre seducido, déjale tu voz oír."
       ],
-      "text": "Al perdido en el pecado,\nsu peligro harás sentir;\nllama al pobre seducido,\ndéjale tu voz oír.",
+      "text": "Al perdido en el pecado,\nsu peligro harás sentir;\nllama al pobre seducido, déjale tu voz oír.",
       "rawTimestamp": "00:39:00",
       "startMs": 39000,
       "endMs": 60000,
@@ -80,10 +77,9 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Al enfermo, al enfermo,",
-        "pronto dígnate acudir."
+        "Al enfermo, al enfermo, pronto dígnate acudir."
       ],
-      "text": "Al enfermo, al enfermo,\npronto dígnate acudir.",
+      "text": "Al enfermo, al enfermo, pronto dígnate acudir.",
       "rawTimestamp": "01:00:00",
       "startMs": 60000,
       "endMs": 72000,
@@ -96,10 +92,9 @@
       "lines": [
         "Guía al triste y fatigado",
         "al aprisco del Señor;",
-        "cría al tierno corderito",
-        "a tu lado, buen Pastor,"
+        "cría al tierno corderito a tu lado, buen Pastor,"
       ],
-      "text": "Guía al triste y fatigado\nal aprisco del Señor;\ncría al tierno corderito\na tu lado, buen Pastor,",
+      "text": "Guía al triste y fatigado\nal aprisco del Señor;\ncría al tierno corderito a tu lado, buen Pastor,",
       "rawTimestamp": "01:12:00",
       "startMs": 72000,
       "endMs": 91000,
@@ -110,10 +105,9 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "con los pastos, con los pastos",
-        "de celeste y dulce amor."
+        "con los pastos, con los pastos de celeste y dulce amor."
       ],
-      "text": "con los pastos, con los pastos\nde celeste y dulce amor.",
+      "text": "con los pastos, con los pastos de celeste y dulce amor.",
       "rawTimestamp": "01:31:00",
       "startMs": 91000,
       "endMs": 102000,
@@ -124,12 +118,11 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "iOh Jesús!, escucha el ruego",
+        "¡Oh Jesús!, escucha el ruego",
         "y esta humilde petición.",
-        "Ven a henchir a tu rebaño",
-        "de sincera devoción."
+        "Ven a henchir a tu rebaño de sincera devoción."
       ],
-      "text": "iOh Jesús!, escucha el ruego\ny esta humilde petición.\nVen a henchir a tu rebaño\nde sincera devoción.",
+      "text": "¡Oh Jesús!, escucha el ruego\ny esta humilde petición.\nVen a henchir a tu rebaño de sincera devoción.",
       "rawTimestamp": "01:42:00",
       "startMs": 102000,
       "endMs": 122000,
@@ -140,10 +133,9 @@
       "kind": "stanza",
       "label": "Estrofa 7",
       "lines": [
-        "Cantaremos, cantaremos",
-        "tu benigna protección."
+        "Cantaremos, cantaremos tu benigna protección."
       ],
-      "text": "Cantaremos, cantaremos\ntu benigna protección.",
+      "text": "Cantaremos, cantaremos tu benigna protección.",
       "rawTimestamp": "02:02:00",
       "startMs": 122000,
       "endMs": 138083,

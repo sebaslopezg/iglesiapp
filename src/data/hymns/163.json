@@ -50,12 +50,12 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "iVedle ya, ved al Señor!",
+        "¡Vedle ya, ved al Señor!",
         "tráelos de la tumba triste,",
         "de inmortalidad los viste.",
-        "iSí, vendrá! iOh, sí, vendrá!"
+        "¡Sí, vendrá! ¡Oh, sí, vendrá!"
       ],
-      "text": "iVedle ya, ved al Señor!\ntráelos de la tumba triste,\nde inmortalidad los viste.\niSí, vendrá! iOh, sí, vendrá!",
+      "text": "¡Vedle ya, ved al Señor!\ntráelos de la tumba triste,\nde inmortalidad los viste.\n¡Sí, vendrá! ¡Oh, sí, vendrá!",
       "rawTimestamp": "00:24:00",
       "startMs": 24000,
       "endMs": 49000,
@@ -68,10 +68,10 @@
       "lines": [
         "El que en Gólgota muriendo",
         "dio su vida bendiciendo,",
-        "vi ene ya resplandeciente,",
+        "viene ya resplandeciente,",
         "en las nubes, imponente."
       ],
-      "text": "El que en Gólgota muriendo\ndio su vida bendiciendo,\nvi ene ya resplandeciente,\nen las nubes, imponente.",
+      "text": "El que en Gólgota muriendo\ndio su vida bendiciendo,\nviene ya resplandeciente,\nen las nubes, imponente.",
       "rawTimestamp": "00:49:00",
       "startMs": 49000,
       "endMs": 66000,
@@ -82,12 +82,12 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "iVedle ya, ved al Señor!",
+        "¡Vedle ya, ved al Señor!",
         "Vedle ya venir en gloria,",
         "coronado de victoria.",
-        "iSí, vendrá! iOh, sí, vendrá!"
+        "¡Sí, vendrá! ¡Oh, sí, vendrá!"
       ],
-      "text": "iVedle ya, ved al Señor!\nVedle ya venir en gloria,\ncoronado de victoria.\niSí, vendrá! iOh, sí, vendrá!",
+      "text": "¡Vedle ya, ved al Señor!\nVedle ya venir en gloria,\ncoronado de victoria.\n¡Sí, vendrá! ¡Oh, sí, vendrá!",
       "rawTimestamp": "01:06:00",
       "startMs": 66000,
       "endMs": 91000,
@@ -114,12 +114,12 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "iVedle ya, ved al Señor!",
+        "¡Vedle ya, ved al Señor!",
         "Síguenle ángeles gloriosos,",
         "escuadrones majestuosos.",
-        "iSí, vendrá! iOh, sí, vendrá!"
+        "¡Sí, vendrá! ¡Oh, sí, vendrá!"
       ],
-      "text": "iVedle ya, ved al Señor!\nSíguenle ángeles gloriosos,\nescuadrones majestuosos.\niSí, vendrá! iOh, sí, vendrá!",
+      "text": "¡Vedle ya, ved al Señor!\nSíguenle ángeles gloriosos,\nescuadrones majestuosos.\n¡Sí, vendrá! ¡Oh, sí, vendrá!",
       "rawTimestamp": "01:48:00",
       "startMs": 108000,
       "endMs": 134000,
@@ -130,12 +130,12 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "iAy! de aquel que no haya ido",
+        "¡Ay! de aquel que no haya ido",
         "a Jesús ni recibido",
         "ropa santa, regalada,",
         "para bodas adornada."
       ],
-      "text": "iAy! de aquel que no haya ido\na Jesús ni recibido\nropa santa, regalada,\npara bodas adornada.",
+      "text": "¡Ay! de aquel que no haya ido\na Jesús ni recibido\nropa santa, regalada,\npara bodas adornada.",
       "rawTimestamp": "02:14:00",
       "startMs": 134000,
       "endMs": 151000,
@@ -146,12 +146,12 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "iVedle ya, ved al Señor!",
-        "iAl encuentro del Esposo!",
+        "¡Vedle ya, ved al Señor!",
+        "¡Al encuentro del Esposo!",
         "Es el día más dichoso.",
-        "iSí, vendrá! iOh, sí, vendrá!"
+        "¡Sí, vendrá! ¡Oh, sí, vendrá!"
       ],
-      "text": "iVedle ya, ved al Señor!\niAl encuentro del Esposo!\nEs el día más dichoso.\niSí, vendrá! iOh, sí, vendrá!",
+      "text": "¡Vedle ya, ved al Señor!\n¡Al encuentro del Esposo!\nEs el día más dichoso.\n¡Sí, vendrá! ¡Oh, sí, vendrá!",
       "rawTimestamp": "02:31:00",
       "startMs": 151000,
       "endMs": 182831,

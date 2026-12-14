@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Puedes hoy con Cristo a solas",
-        "conversar,",
+        "Puedes hoy con Cristo a solas conversar,",
         "él te espera con sincero amor;"
       ],
-      "text": "Puedes hoy con Cristo a solas\nconversar,\nél te espera con sincero amor;",
+      "text": "Puedes hoy con Cristo a solas conversar,\nél te espera con sincero amor;",
       "rawTimestamp": "00:12:00",
       "startMs": 12000,
       "endMs": 26000,
@@ -49,11 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "todas tus lágrimas puede",
-        "consolar.",
+        "todas tus lágrimas puede consolar.",
         "Entrégate en oración."
       ],
-      "text": "todas tus lágrimas puede\nconsolar.\nEntrégate en oración.",
+      "text": "todas tus lágrimas puede consolar.\nEntrégate en oración.",
       "rawTimestamp": "00:26:00",
       "startMs": 26000,
       "endMs": 49293,

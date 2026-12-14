@@ -35,10 +35,9 @@
       "label": "Estrofa 1",
       "lines": [
         "Cristo, nombre dulce para mí;",
-        "Cristo, escuchas siempre mi",
-        "oración."
+        "Cristo, escuchas siempre mi oración."
       ],
-      "text": "Cristo, nombre dulce para mí;\nCristo, escuchas siempre mi\noración.",
+      "text": "Cristo, nombre dulce para mí;\nCristo, escuchas siempre mi oración.",
       "rawTimestamp": "00:25:00",
       "startMs": 25000,
       "endMs": 37000,
@@ -50,10 +49,9 @@
       "label": "Estrofa 2",
       "lines": [
         "Oh, Cristo, tú me levantas si caí;",
-        "es muy dulce tu nombre, mi",
-        "Jesús."
+        "es muy dulce tu nombre, mi Jesús."
       ],
-      "text": "Oh, Cristo, tú me levantas si caí;\nes muy dulce tu nombre, mi\nJesús.",
+      "text": "Oh, Cristo, tú me levantas si caí;\nes muy dulce tu nombre, mi Jesús.",
       "rawTimestamp": "00:37:00",
       "startMs": 37000,
       "endMs": 52000,
@@ -65,11 +63,10 @@
       "label": "Estrofa 3",
       "lines": [
         "Cristo, alabarte es mi placer,",
-        "Cristo, primero y último eres tú.",
-        "Oh, Cristo, por mí moriste en la",
-        "cruz;"
+        "Cristo, primero y último eres tú,",
+        "oh, Cristo, por mí moriste en la cruz;"
       ],
-      "text": "Cristo, alabarte es mi placer,\nCristo, primero y último eres tú.\nOh, Cristo, por mí moriste en la\ncruz;",
+      "text": "Cristo, alabarte es mi placer,\nCristo, primero y último eres tú,\noh, Cristo, por mí moriste en la cruz;",
       "rawTimestamp": "00:52:00",
       "startMs": 52000,
       "endMs": 70000,
@@ -80,10 +77,9 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "es muy dulce tu nombre, mi",
-        "Jesús."
+        "es muy dulce tu nombre, mi Jesús."
       ],
-      "text": "es muy dulce tu nombre, mi\nJesús.",
+      "text": "es muy dulce tu nombre, mi Jesús.",
       "rawTimestamp": "01:10:00",
       "startMs": 70000,
       "endMs": 79000,
@@ -96,10 +92,9 @@
       "lines": [
         "Cristo, eres Rey que volverá;",
         "Cristo, necesitamos tu amor.",
-        "Oh, Cristo, a ti cantamos con",
-        "fervor;"
+        "Oh, Cristo, a ti cantamos con fervor;"
       ],
-      "text": "Cristo, eres Rey que volverá;\nCristo, necesitamos tu amor.\nOh, Cristo, a ti cantamos con\nfervor;",
+      "text": "Cristo, eres Rey que volverá;\nCristo, necesitamos tu amor.\nOh, Cristo, a ti cantamos con fervor;",
       "rawTimestamp": "01:19:00",
       "startMs": 79000,
       "endMs": 98000,
@@ -110,10 +105,9 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "es muy dulce tu nombre, mi",
-        "Jesús."
+        "es muy dulce tu nombre, mi Jesús."
       ],
-      "text": "es muy dulce tu nombre, mi\nJesús.",
+      "text": "es muy dulce tu nombre, mi Jesús.",
       "rawTimestamp": "01:38:00",
       "startMs": 98000,
       "endMs": 112614,

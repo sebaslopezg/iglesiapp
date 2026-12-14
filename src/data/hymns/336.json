@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Del bello país he leído,",
-        "y su hermosa ciudad capital,",
-        "cuyas calles gloriosas son de oro,",
-        "y de jaspe es su muro eternal;"
+        "Del bello país he leído, y su hermosa ciudad capital,",
+        "cuyas calles gloriosas son de oro, y de jaspe es su muro eternal;"
       ],
-      "text": "Del bello país he leído,\ny su hermosa ciudad capital,\ncuyas calles gloriosas son de oro,\ny de jaspe es su muro eternal;",
+      "text": "Del bello país he leído, y su hermosa ciudad capital,\ncuyas calles gloriosas son de oro, y de jaspe es su muro eternal;",
       "rawTimestamp": "00:10:00",
       "startMs": 10000,
       "endMs": 31000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "por el río las aguas de vida",
-        "fluyen con perennal claridad;",
-        "mas en cuanto a toda su gloria",
-        "no se ha dicho aún la mitad."
+        "por el río las aguas de vida fluyen con perennal claridad;",
+        "mas en cuanto a toda su gloria no se ha dicho aún la mitad."
       ],
-      "text": "por el río las aguas de vida\nfluyen con perennal claridad;\nmas en cuanto a toda su gloria\nno se ha dicho aún la mitad.",
+      "text": "por el río las aguas de vida fluyen con perennal claridad;\nmas en cuanto a toda su gloria no se ha dicho aún la mitad.",
       "rawTimestamp": "00:31:00",
       "startMs": 31000,
       "endMs": 53000,
@@ -82,12 +78,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Leí de aquellas mansiones",
-        "que el Maestro fue a preparar,",
-        "do los santos que aquí fueron",
-        "fieles"
+        "Leí de aquellas mansiones que el Maestro fue a preparar,",
+        "do los santos que aquí fueron fieles"
       ],
-      "text": "Leí de aquellas mansiones\nque el Maestro fue a preparar,\ndo los santos que aquí fueron\nfieles",
+      "text": "Leí de aquellas mansiones que el Maestro fue a preparar,\ndo los santos que aquí fueron fieles",
       "rawTimestamp": "01:15:00",
       "startMs": 75000,
       "endMs": 92000,
@@ -99,11 +93,9 @@
       "label": "Estrofa 3",
       "lines": [
         "van por siempre jamás a gozar;",
-        "no habrá muerte, dolor, ni",
-        "pecado,",
-        "sino reina la inmortalidad;"
+        "no habrá muerte, dolor, ni pecado, sino reina la inmortalidad;"
       ],
-      "text": "van por siempre jamás a gozar;\nno habrá muerte, dolor, ni\npecado,\nsino reina la inmortalidad;",
+      "text": "van por siempre jamás a gozar;\nno habrá muerte, dolor, ni pecado, sino reina la inmortalidad;",
       "rawTimestamp": "01:32:00",
       "startMs": 92000,
       "endMs": 108000,
@@ -114,11 +106,9 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "mas en cuanto a su excelsa",
-        "grandeza",
-        "no se ha dicho aún la mitad."
+        "mas en cuanto a su excelsa grandeza no se ha dicho aún la mitad."
       ],
-      "text": "mas en cuanto a su excelsa\ngrandeza\nno se ha dicho aún la mitad.",
+      "text": "mas en cuanto a su excelsa grandeza no se ha dicho aún la mitad.",
       "rawTimestamp": "01:48:00",
       "startMs": 108000,
       "endMs": 118000,
@@ -145,12 +135,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "Leí de Jesús el benigno,",
-        "que al más vil pecador limpiará;",
-        "cómo paz y perdón le confiere",
-        "al que humilde buscándolos va."
+        "Leí de Jesús el benigno, que al más vil pecador limpiará;",
+        "cómo paz y perdón le confiere al que humilde buscándolos va."
       ],
-      "text": "Leí de Jesús el benigno,\nque al más vil pecador limpiará;\ncómo paz y perdón le confiere\nal que humilde buscándolos va.",
+      "text": "Leí de Jesús el benigno, que al más vil pecador limpiará;\ncómo paz y perdón le confiere al que humilde buscándolos va.",
       "rawTimestamp": "02:20:00",
       "startMs": 140000,
       "endMs": 162000,
@@ -161,13 +149,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "He leído que él nos protege,",
-        "que se apiada de nuestra",
-        "orfandad;",
-        "mas de tanta bondad pregonada",
-        "no se ha dicho aún la mitad."
+        "He leído que él nos protege, que se apiada de nuestra orfandad;",
+        "mas de tanta bondad pregonada no se ha dicho aún la mitad."
       ],
-      "text": "He leído que él nos protege,\nque se apiada de nuestra\norfandad;\nmas de tanta bondad pregonada\nno se ha dicho aún la mitad.",
+      "text": "He leído que él nos protege, que se apiada de nuestra orfandad;\nmas de tanta bondad pregonada no se ha dicho aún la mitad.",
       "rawTimestamp": "02:42:00",
       "startMs": 162000,
       "endMs": 184000,

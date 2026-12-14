@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Te quiero, te quiero, te quiero,",
-        "Señor;",
-        "te quiero, Dios mío, mi fiel",
-        "Salvador:"
+        "Te quiero, te quiero, te quiero, Señor;",
+        "te quiero, Dios mío, mi fiel Salvador:"
       ],
-      "text": "Te quiero, te quiero, te quiero,\nSeñor;\nte quiero, Dios mío, mi fiel\nSalvador:",
+      "text": "Te quiero, te quiero, te quiero, Señor;\nte quiero, Dios mío, mi fiel Salvador:",
       "rawTimestamp": "00:10:00",
       "startMs": 10000,
       "endMs": 30000,
@@ -51,10 +49,9 @@
       "label": "Estrofa 1",
       "lines": [
         "a ti y a tu iglesia, tu casa, tu altar;",
-        "mas cuánto, mis obras te lo han de",
-        "mostrar."
+        "mas cuánto, mis obras te lo han de mostrar."
       ],
-      "text": "a ti y a tu iglesia, tu casa, tu altar;\nmas cuánto, mis obras te lo han de\nmostrar.",
+      "text": "a ti y a tu iglesia, tu casa, tu altar;\nmas cuánto, mis obras te lo han de mostrar.",
       "rawTimestamp": "00:30:00",
       "startMs": 30000,
       "endMs": 51000,
@@ -65,12 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Placer indecible, profundo,",
-        "eternal;",
-        "me encuentro en la cumbre de",
-        "gozo inmortal;"
+        "Placer indecible, profundo, eternal;",
+        "me encuentro en la cumbre de gozo inmortal;"
       ],
-      "text": "Placer indecible, profundo,\neternal;\nme encuentro en la cumbre de\ngozo inmortal;",
+      "text": "Placer indecible, profundo, eternal;\nme encuentro en la cumbre de gozo inmortal;",
       "rawTimestamp": "00:51:00",
       "startMs": 51000,
       "endMs": 71000,
@@ -81,11 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "contemplo, arrobado, su gloria sin",
-        "par,",
+        "contemplo, arrobado, su gloria sin par,",
         "y anhelo a Cristo y al cielo volar."
       ],
-      "text": "contemplo, arrobado, su gloria sin\npar,\ny anhelo a Cristo y al cielo volar.",
+      "text": "contemplo, arrobado, su gloria sin par,\ny anhelo a Cristo y al cielo volar.",
       "rawTimestamp": "01:11:00",
       "startMs": 71000,
       "endMs": 91000,
@@ -96,11 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Concédeme, oh Cristo, tu fuerza y",
-        "virtud,",
+        "Concédeme, oh Cristo, tu fuerza y virtud,",
         "tu gozo, tu vida, reposo y salud."
       ],
-      "text": "Concédeme, oh Cristo, tu fuerza y\nvirtud,\ntu gozo, tu vida, reposo y salud.",
+      "text": "Concédeme, oh Cristo, tu fuerza y virtud,\ntu gozo, tu vida, reposo y salud.",
       "rawTimestamp": "01:31:00",
       "startMs": 91000,
       "endMs": 112000,
@@ -111,12 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Tu gracia, de mi alma es la",
-        "inspiración;",
-        "tu amor y tu nombre, mi santa",
-        "canción."
+        "Tu gracia, de mi alma es la inspiración;",
+        "tu amor y tu nombre, mi santa canción."
       ],
-      "text": "Tu gracia, de mi alma es la\ninspiración;\ntu amor y tu nombre, mi santa\ncanción.",
+      "text": "Tu gracia, de mi alma es la inspiración;\ntu amor y tu nombre, mi santa canción.",
       "rawTimestamp": "01:52:00",
       "startMs": 112000,
       "endMs": 132000,
@@ -127,12 +118,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "Oh Cristo, ¿a quién como tú puedo",
-        "hallar?",
-        "Tu voz me consuela, me ayuda a",
-        "cantar."
+        "Oh Cristo, ¿a quién como tú puedo hallar?",
+        "Tu voz me consuela, me ayuda a cantar."
       ],
-      "text": "Oh Cristo, ¿a quién como tú puedo\nhallar?\nTu voz me consuela, me ayuda a\ncantar.",
+      "text": "Oh Cristo, ¿a quién como tú puedo hallar?\nTu voz me consuela, me ayuda a cantar.",
       "rawTimestamp": "02:12:00",
       "startMs": 132000,
       "endMs": 152000,
@@ -143,12 +132,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "Tú ligas a mi alma con cuerdas de",
-        "amor.",
-        "Te cantan mis labios con todo",
-        "fervor."
+        "Tú ligas a mi alma con cuerdas de amor.",
+        "Te cantan mis labios con todo fervor."
       ],
-      "text": "Tú ligas a mi alma con cuerdas de\namor.\nTe cantan mis labios con todo\nfervor.",
+      "text": "Tú ligas a mi alma con cuerdas de amor.\nTe cantan mis labios con todo fervor.",
       "rawTimestamp": "02:32:00",
       "startMs": 152000,
       "endMs": 178599,

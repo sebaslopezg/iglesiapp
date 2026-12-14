@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Señor, mi Dios, al contemplar los",
-        "cielos",
+        "Señor, mi Dios, al contemplar los cielos",
         "y astros mil girando en derredor,"
       ],
-      "text": "Señor, mi Dios, al contemplar los\ncielos\ny astros mil girando en derredor,",
+      "text": "Señor, mi Dios, al contemplar los cielos\ny astros mil girando en derredor,",
       "rawTimestamp": "00:13:00",
       "startMs": 13000,
       "endMs": 26000,
@@ -50,10 +49,9 @@
       "label": "Estrofa 1",
       "lines": [
         "y al oírte en retumbantes truenos,",
-        "y al contemplar el sol en su",
-        "esplendor,"
+        "y al contemplar el sol en su esplendor,"
       ],
-      "text": "y al oírte en retumbantes truenos,\ny al contemplar el sol en su\nesplendor,",
+      "text": "y al oírte en retumbantes truenos,\ny al contemplar el sol en su esplendor,",
       "rawTimestamp": "00:26:00",
       "startMs": 26000,
       "endMs": 38000,
@@ -64,11 +62,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Te amo y proclamo por tu gran",
-        "poder:",
-        "cuán grande eres, joh Jehová!"
+        "Te amo y proclamo por tu gran poder:",
+        "cuán grande eres, ¡oh Jehová!"
       ],
-      "text": "Te amo y proclamo por tu gran\npoder:\ncuán grande eres, joh Jehová!",
+      "text": "Te amo y proclamo por tu gran poder:\ncuán grande eres, ¡oh Jehová!",
       "rawTimestamp": "00:38:00",
       "startMs": 38000,
       "endMs": 50000,
@@ -79,12 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Te exalto a ti con toda mi alma",
-        "y ser:",
-        "i Grande eres tú!",
-        "- iGrande eres tú!"
+        "Te exalto a ti con toda mi alma y ser:",
+        "¡grande eres tú! ¡grande eres tú!"
       ],
-      "text": "Te exalto a ti con toda mi alma\ny ser:\ni Grande eres tú!\n- iGrande eres tú!",
+      "text": "Te exalto a ti con toda mi alma y ser:\n¡grande eres tú! ¡grande eres tú!",
       "rawTimestamp": "00:50:00",
       "startMs": 50000,
       "endMs": 65000,
@@ -111,11 +106,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Te amo y proclamo por tu gran",
-        "poder:",
-        "cuán grande eres, joh Jehová!"
+        "Te amo y proclamo por tu gran poder:",
+        "cuán grande eres, ¡oh Jehová!"
       ],
-      "text": "Te amo y proclamo por tu gran\npoder:\ncuán grande eres, joh Jehová!",
+      "text": "Te amo y proclamo por tu gran poder:\ncuán grande eres, ¡oh Jehová!",
       "rawTimestamp": "01:29:00",
       "startMs": 89000,
       "endMs": 101000,
@@ -126,12 +120,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Te exalto a ti con toda mi alma",
-        "y ser:",
-        "i Grande eres tú!",
-        "- iGrande eres tú!"
+        "Te exalto a ti con toda mi alma y ser:",
+        "¡grande eres tú! ¡grande eres tú!"
       ],
-      "text": "Te exalto a ti con toda mi alma\ny ser:\ni Grande eres tú!\n- iGrande eres tú!",
+      "text": "Te exalto a ti con toda mi alma y ser:\n¡grande eres tú! ¡grande eres tú!",
       "rawTimestamp": "01:41:00",
       "startMs": 101000,
       "endMs": 115000,
@@ -142,12 +134,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "Y cuando pienso en ti, Señor",
-        "querido,",
-        "quien por mis culpas en penosa",
-        "cruz"
+        "Y cuando pienso en ti, Señor querido,",
+        "quien por mis culpas en penosa cruz"
       ],
-      "text": "Y cuando pienso en ti, Señor\nquerido,\nquien por mis culpas en penosa\ncruz",
+      "text": "Y cuando pienso en ti, Señor querido,\nquien por mis culpas en penosa cruz",
       "rawTimestamp": "01:55:00",
       "startMs": 115000,
       "endMs": 128000,
@@ -158,12 +148,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "dolor sufriste que hombre no ha",
-        "sufrido,",
-        "icuánto te quiero, amado y buen",
-        "Jesús!"
+        "dolor sufriste que hombre no ha sufrido,",
+        "¡cuánto te quiero, amado y buen Jesús!"
       ],
-      "text": "dolor sufriste que hombre no ha\nsufrido,\nicuánto te quiero, amado y buen\nJesús!",
+      "text": "dolor sufriste que hombre no ha sufrido,\n¡cuánto te quiero, amado y buen Jesús!",
       "rawTimestamp": "02:08:00",
       "startMs": 128000,
       "endMs": 140000,
@@ -174,11 +162,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Te amo y proclamo por tu gran",
-        "poder:",
-        "cuán grande eres, joh Jehová!"
+        "Te amo y proclamo por tu gran poder:",
+        "cuán grande eres, ¡oh Jehová!"
       ],
-      "text": "Te amo y proclamo por tu gran\npoder:\ncuán grande eres, joh Jehová!",
+      "text": "Te amo y proclamo por tu gran poder:\ncuán grande eres, ¡oh Jehová!",
       "rawTimestamp": "02:20:00",
       "startMs": 140000,
       "endMs": 152000,
@@ -189,12 +176,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "Te exalto a ti con toda mi alma",
-        "y ser:",
-        "i Grande eres tú!",
-        "- iGrande eres tú!"
+        "Te exalto a ti con toda mi alma y ser:",
+        "¡grande eres tú! ¡grande eres tú!"
       ],
-      "text": "Te exalto a ti con toda mi alma\ny ser:\ni Grande eres tú!\n- iGrande eres tú!",
+      "text": "Te exalto a ti con toda mi alma y ser:\n¡grande eres tú! ¡grande eres tú!",
       "rawTimestamp": "02:32:00",
       "startMs": 152000,
       "endMs": 166000,
@@ -205,13 +190,12 @@
       "kind": "stanza",
       "label": "Estrofa 7",
       "lines": [
-        "Y cuando vengas en brillante",
-        "gloria",
+        "Y cuando vengas en brillante gloria",
         "me llevarás con gozo a mi hogar.",
         "Te alabaré por darme la victoria;",
         "tu gran poder y gloria he de cantar."
       ],
-      "text": "Y cuando vengas en brillante\ngloria\nme llevarás con gozo a mi hogar.\nTe alabaré por darme la victoria;\ntu gran poder y gloria he de cantar.",
+      "text": "Y cuando vengas en brillante gloria\nme llevarás con gozo a mi hogar.\nTe alabaré por darme la victoria;\ntu gran poder y gloria he de cantar.",
       "rawTimestamp": "02:46:00",
       "startMs": 166000,
       "endMs": 191000,
@@ -222,11 +206,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Te amo y proclamo por tu gran",
-        "poder:",
-        "cuán grande eres, joh Jehová!"
+        "Te amo y proclamo por tu gran poder:",
+        "cuán grande eres, ¡oh Jehová!"
       ],
-      "text": "Te amo y proclamo por tu gran\npoder:\ncuán grande eres, joh Jehová!",
+      "text": "Te amo y proclamo por tu gran poder:\ncuán grande eres, ¡oh Jehová!",
       "rawTimestamp": "03:11:00",
       "startMs": 191000,
       "endMs": 203000,
@@ -237,12 +220,10 @@
       "kind": "stanza",
       "label": "Estrofa 8",
       "lines": [
-        "Te exalto a ti con toda mi alma",
-        "y ser:",
-        "i Grande eres tú!",
-        "- iGrande eres tú!"
+        "Te exalto a ti con toda mi alma y ser:",
+        "¡grande eres tú! ¡grande eres tú!"
       ],
-      "text": "Te exalto a ti con toda mi alma\ny ser:\ni Grande eres tú!\n- iGrande eres tú!",
+      "text": "Te exalto a ti con toda mi alma y ser:\n¡grande eres tú! ¡grande eres tú!",
       "rawTimestamp": "03:23:00",
       "startMs": 203000,
       "endMs": 224783,

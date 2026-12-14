@@ -98,12 +98,12 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "iCuánto gozo habrá con Cristo",
+        "¡Cuánto gozo habrá con Cristo",
         "cuando no haya más dolor,",
         "cuando cesen los peligros",
         "al abrigo de su amor!"
       ],
-      "text": "iCuánto gozo habrá con Cristo\ncuando no haya más dolor,\ncuando cesen los peligros\nal abrigo de su amor!",
+      "text": "¡Cuánto gozo habrá con Cristo\ncuando no haya más dolor,\ncuando cesen los peligros\nal abrigo de su amor!",
       "rawTimestamp": "02:17:00",
       "startMs": 137000,
       "endMs": 162000,
@@ -130,12 +130,12 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Cara a cara, jcuán glorioso",
+        "Cara a cara, ¡cuán glorioso",
         "ha de ser así vivir,",
         "ver el rostro de quien quiso",
         "nuestras almas redimir!"
       ],
-      "text": "Cara a cara, jcuán glorioso\nha de ser así vivir,\nver el rostro de quien quiso\nnuestras almas redimir!",
+      "text": "Cara a cara, ¡cuán glorioso\nha de ser así vivir,\nver el rostro de quien quiso\nnuestras almas redimir!",
       "rawTimestamp": "03:12:00",
       "startMs": 192000,
       "endMs": 218000,

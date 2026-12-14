@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Santa Biblia!, para mí",
-        "eres un tesoro aquí.",
-        "Tú contienes con verdad",
-        "la divina voluntad;"
+        "¡Santa Biblia!, para mí eres un tesoro aquí.",
+        "Tú contienes con verdad la divina voluntad;"
       ],
-      "text": "Santa Biblia!, para mí\neres un tesoro aquí.\nTú contienes con verdad\nla divina voluntad;",
+      "text": "¡Santa Biblia!, para mí eres un tesoro aquí.\nTú contienes con verdad la divina voluntad;",
       "rawTimestamp": "00:10:00",
       "startMs": 10000,
       "endMs": 30000,
@@ -50,10 +48,9 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "tú me dices lo que soy,",
-        "de quién vine y a quién voy."
+        "tú me dices lo que soy, de quién vine y a quién voy."
       ],
-      "text": "tú me dices lo que soy,\nde quién vine y a quién voy.",
+      "text": "tú me dices lo que soy, de quién vine y a quién voy.",
       "rawTimestamp": "00:30:00",
       "startMs": 30000,
       "endMs": 40000,
@@ -64,12 +61,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Tú reprendes mi dudar;",
-        "tú me exhortas sin cesar.",
-        "Eres faro que a mi pie",
-        "va guiando, por la fe,"
+        "Tú reprendes mi dudar; tú me exhortas sin cesar.",
+        "Eres faro que a mi pie va guiando, por la fe,"
       ],
-      "text": "Tú reprendes mi dudar;\ntú me exhortas sin cesar.\nEres faro que a mi pie\nva guiando, por la fe,",
+      "text": "Tú reprendes mi dudar; tú me exhortas sin cesar.\nEres faro que a mi pie va guiando, por la fe,",
       "rawTimestamp": "00:40:00",
       "startMs": 40000,
       "endMs": 60000,
@@ -80,10 +75,9 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "a las fuentes del amor",
-        "del benigno Salvador."
+        "a las fuentes del amor del benigno Salvador."
       ],
-      "text": "a las fuentes del amor\ndel benigno Salvador.",
+      "text": "a las fuentes del amor del benigno Salvador.",
       "rawTimestamp": "01:00:00",
       "startMs": 60000,
       "endMs": 70000,
@@ -94,12 +88,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Eres la infalible voz",
-        "del Espíritu de Dios,",
-        "que vigor al alma da",
-        "cuando en aflicción está."
+        "Eres la infalible voz del Espíritu de Dios,",
+        "que vigor al alma da cuando en aflicción está."
       ],
-      "text": "Eres la infalible voz\ndel Espíritu de Dios,\nque vigor al alma da\ncuando en aflicción está.",
+      "text": "Eres la infalible voz del Espíritu de Dios,\nque vigor al alma da cuando en aflicción está.",
       "rawTimestamp": "01:10:00",
       "startMs": 70000,
       "endMs": 90000,
@@ -110,10 +102,9 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Tú me enseñas a triunfar",
-        "de la muerte y el pecar."
+        "Tú me enseñas a triunfar de la muerte y el pecar."
       ],
-      "text": "Tú me enseñas a triunfar\nde la muerte y el pecar.",
+      "text": "Tú me enseñas a triunfar de la muerte y el pecar.",
       "rawTimestamp": "01:30:00",
       "startMs": 90000,
       "endMs": 101000,
@@ -124,12 +115,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "Por tu santa letra sé",
-        "que con Cristo reinaré.",
-        "Yo, que tan indigno soy,",
-        "portu luz al cielo voy."
+        "Por tu santa letra sé que con Cristo reinaré.",
+        "Yo, que tan indigno soy, por tu luz al cielo voy."
       ],
-      "text": "Por tu santa letra sé\nque con Cristo reinaré.\nYo, que tan indigno soy,\nportu luz al cielo voy.",
+      "text": "Por tu santa letra sé que con Cristo reinaré.\nYo, que tan indigno soy, por tu luz al cielo voy.",
       "rawTimestamp": "01:41:00",
       "startMs": 101000,
       "endMs": 120000,
@@ -140,10 +129,9 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "Santa Biblia!, para mí",
-        "eres un tesoro aquí."
+        "¡Santa Biblia!, para mí eres un tesoro aquí."
       ],
-      "text": "Santa Biblia!, para mí\neres un tesoro aquí.",
+      "text": "¡Santa Biblia!, para mí eres un tesoro aquí.",
       "rawTimestamp": "02:00:00",
       "startMs": 120000,
       "endMs": 136150,

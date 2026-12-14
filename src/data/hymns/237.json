@@ -48,11 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "No dejes que el mundo te aparte",
-        "de él,",
+        "No dejes que el mundo te aparte de él,",
         "¿cuál será tu decisión?"
       ],
-      "text": "No dejes que el mundo te aparte\nde él,\n¿cuál será tu decisión?",
+      "text": "No dejes que el mundo te aparte de él,\n¿cuál será tu decisión?",
       "rawTimestamp": "00:30:00",
       "startMs": 30000,
       "endMs": 46000,
@@ -63,11 +62,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Cada momento esperando",
-        "está,",
+        "Cada momento esperando está,",
         "y ahora te llama otra vez."
       ],
-      "text": "Cada momento esperando\nestá,\ny ahora te llama otra vez.",
+      "text": "Cada momento esperando está,\ny ahora te llama otra vez.",
       "rawTimestamp": "00:46:00",
       "startMs": 46000,
       "endMs": 61000,
@@ -78,11 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Si le abres la puerta de tu",
-        "corazón,",
+        "Si le abres la puerta de tu corazón,",
         "él será tu Salvador."
       ],
-      "text": "Si le abres la puerta de tu\ncorazón,\nél será tu Salvador.",
+      "text": "Si le abres la puerta de tu corazón,\nél será tu Salvador.",
       "rawTimestamp": "01:01:00",
       "startMs": 61000,
       "endMs": 78000,
@@ -93,11 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Si das este paso hacia Cristo",
-        "el Señor,",
+        "Si das este paso hacia Cristo el Señor,",
         "tierno te recibirá."
       ],
-      "text": "Si das este paso hacia Cristo\nel Señor,\ntierno te recibirá.",
+      "text": "Si das este paso hacia Cristo el Señor,\ntierno te recibirá.",
       "rawTimestamp": "01:18:00",
       "startMs": 78000,
       "endMs": 94000,
@@ -122,11 +118,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Cada momento esperando",
-        "está,",
+        "Cada momento esperando está,",
         "y ahora te llama otra vez."
       ],
-      "text": "Cada momento esperando\nestá,\ny ahora te llama otra vez.",
+      "text": "Cada momento esperando está,\ny ahora te llama otra vez.",
       "rawTimestamp": "01:51:00",
       "startMs": 111000,
       "endMs": 126000,
@@ -137,11 +132,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "Si le abres la puerta de tu",
-        "corazón,",
+        "Si le abres la puerta de tu corazón,",
         "él será tu Salvador."
       ],
-      "text": "Si le abres la puerta de tu\ncorazón,\nél será tu Salvador.",
+      "text": "Si le abres la puerta de tu corazón,\nél será tu Salvador.",
       "rawTimestamp": "02:06:00",
       "startMs": 126000,
       "endMs": 149864,

@@ -68,11 +68,10 @@
       "lines": [
         "Arrecifes hay que marcando van",
         "el sendero triste de muerte cruel,",
-        "donde vidas mil naufragando",
-        "están",
+        "donde vidas mil naufragando están",
         "sin tener un ancla ni timonel."
       ],
-      "text": "Arrecifes hay que marcando van\nel sendero triste de muerte cruel,\ndonde vidas mil naufragando\nestán\nsin tener un ancla ni timonel.",
+      "text": "Arrecifes hay que marcando van\nel sendero triste de muerte cruel,\ndonde vidas mil naufragando están\nsin tener un ancla ni timonel.",
       "rawTimestamp": "00:57:00",
       "startMs": 57000,
       "endMs": 81000,
@@ -99,12 +98,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "En las negras ondas de la",
-        "ansiedad,",
-        "cuando soplan vientos de",
-        "destrucción,"
+        "En las negras ondas de la ansiedad,",
+        "cuando soplan vientos de destrucción,"
       ],
-      "text": "En las negras ondas de la\nansiedad,\ncuando soplan vientos de\ndestrucción,",
+      "text": "En las negras ondas de la ansiedad,\ncuando soplan vientos de destrucción,",
       "rawTimestamp": "01:44:00",
       "startMs": 104000,
       "endMs": 116000,
@@ -115,11 +112,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "nuestra barca cruza la",
-        "inmensidad,",
-        "del Señor llevando la protección"
+        "nuestra barca cruza la inmensidad,",
+        "del Señor llevando la protección."
       ],
-      "text": "nuestra barca cruza la\ninmensidad,\ndel Señor llevando la protección",
+      "text": "nuestra barca cruza la inmensidad,\ndel Señor llevando la protección.",
       "rawTimestamp": "01:56:00",
       "startMs": 116000,
       "endMs": 128000,

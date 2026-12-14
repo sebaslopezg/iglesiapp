@@ -34,12 +34,12 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "iCuán bueno y agradable,",
+        "¡Cuán bueno y agradable,",
         "ver a hermanos juntos!",
-        "iCuán bueno y agradable,",
+        "¡Cuán bueno y agradable,",
         "ver a hermanos juntos!"
       ],
-      "text": "iCuán bueno y agradable,\nver a hermanos juntos!\niCuán bueno y agradable,\nver a hermanos juntos!",
+      "text": "¡Cuán bueno y agradable,\nver a hermanos juntos!\n¡Cuán bueno y agradable,\nver a hermanos juntos!",
       "rawTimestamp": "00:09:00",
       "startMs": 9000,
       "endMs": 32000,

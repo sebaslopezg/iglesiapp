@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Soy peregrino aquí;",
-        "no hallo do morar;",
-        "en áurea playa está",
-        "mi muy lejano hogar;"
+        "Soy peregrino aquí; no hallo do morar;",
+        "en áurea playa está mi muy lejano hogar;"
       ],
-      "text": "Soy peregrino aquí;\nno hallo do morar;\nen áurea playa está\nmi muy lejano hogar;",
+      "text": "Soy peregrino aquí; no hallo do morar;\nen áurea playa está mi muy lejano hogar;",
       "rawTimestamp": "00:11:00",
       "startMs": 11000,
       "endMs": 24000,
@@ -50,11 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "yo soy embajador",
-        "del reino allende el mar;",
+        "yo soy embajador del reino allende el mar;",
         "embajador soy de mi Rey."
       ],
-      "text": "yo soy embajador\ndel reino allende el mar;\nembajador soy de mi Rey.",
+      "text": "yo soy embajador del reino allende el mar;\nembajador soy de mi Rey.",
       "rawTimestamp": "00:24:00",
       "startMs": 24000,
       "endMs": 36000,
@@ -67,11 +64,10 @@
       "lines": [
         "Mensaje traigo que anunciar,",
         "que aun ángeles quisieran dar.",
-        "\"Reconciliaos hoy\",",
-        "es la divina voz,",
-        "\"reconciliaos hoy con Dios\""
+        "“Reconciliaos hoy”, es la divina voz,",
+        "“reconciliaos hoy con Dios”."
       ],
-      "text": "Mensaje traigo que anunciar,\nque aun ángeles quisieran dar.\n\"Reconciliaos hoy\",\nes la divina voz,\n\"reconciliaos hoy con Dios\"",
+      "text": "Mensaje traigo que anunciar,\nque aun ángeles quisieran dar.\n“Reconciliaos hoy”, es la divina voz,\n“reconciliaos hoy con Dios”.",
       "rawTimestamp": "00:36:00",
       "startMs": 36000,
       "endMs": 61000,
@@ -82,12 +78,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Mi Rey implora a los",
-        "de senda mundanal",
-        "que se arrepientan del",
-        "pecado tan fatal;"
+        "Mi Rey implora a los de senda mundanal",
+        "que se arrepientan del pecado tan fatal;"
       ],
-      "text": "Mi Rey implora a los\nde senda mundanal\nque se arrepientan del\npecado tan fatal;",
+      "text": "Mi Rey implora a los de senda mundanal\nque se arrepientan del pecado tan fatal;",
       "rawTimestamp": "01:01:00",
       "startMs": 61000,
       "endMs": 75000,
@@ -98,11 +92,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "que presten atención",
-        "al ruego celestial;",
+        "que presten atención al ruego celestial;",
         "embajador soy de mi Rey."
       ],
-      "text": "que presten atención\nal ruego celestial;\nembajador soy de mi Rey.",
+      "text": "que presten atención al ruego celestial;\nembajador soy de mi Rey.",
       "rawTimestamp": "01:15:00",
       "startMs": 75000,
       "endMs": 86000,
@@ -115,11 +108,10 @@
       "lines": [
         "Mensaje traigo que anunciar,",
         "que aun ángeles quisieran dar.",
-        "\"Reconciliaos hoy\",",
-        "es la divina voz,",
-        "\"reconciliaos hoy con Dios\""
+        "“Reconciliaos hoy”, es la divina voz,",
+        "“reconciliaos hoy con Dios”."
       ],
-      "text": "Mensaje traigo que anunciar,\nque aun ángeles quisieran dar.\n\"Reconciliaos hoy\",\nes la divina voz,\n\"reconciliaos hoy con Dios\"",
+      "text": "Mensaje traigo que anunciar,\nque aun ángeles quisieran dar.\n“Reconciliaos hoy”, es la divina voz,\n“reconciliaos hoy con Dios”.",
       "rawTimestamp": "01:26:00",
       "startMs": 86000,
       "endMs": 111000,
@@ -130,12 +122,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Más bello es mi hogar",
-        "que el valle de Sarón;",
-        "hay plena paz y amor",
-        "en toda su extensión;"
+        "Más bello es mi hogar que el valle de Sarón;",
+        "hay plena paz y amor en toda su extensión;"
       ],
-      "text": "Más bello es mi hogar\nque el valle de Sarón;\nhay plena paz y amor\nen toda su extensión;",
+      "text": "Más bello es mi hogar que el valle de Sarón;\nhay plena paz y amor en toda su extensión;",
       "rawTimestamp": "01:51:00",
       "startMs": 111000,
       "endMs": 125000,
@@ -146,11 +136,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "y porque allí tengáis",
-        "eterna posesión,",
+        "y porque allí tengáis eterna posesión,",
         "embajador soy de mi Rey."
       ],
-      "text": "y porque allí tengáis\neterna posesión,\nembajador soy de mi Rey.",
+      "text": "y porque allí tengáis eterna posesión,\nembajador soy de mi Rey.",
       "rawTimestamp": "02:05:00",
       "startMs": 125000,
       "endMs": 136000,
@@ -163,11 +152,10 @@
       "lines": [
         "Mensaje traigo que anunciar,",
         "que aun ángeles quisieran dar.",
-        "\"Reconciliaos hoy\",",
-        "es la divina voz,",
-        "\"reconciliaos hoy con Dios\""
+        "“Reconciliaos hoy”, es la divina voz,",
+        "“reconciliaos hoy con Dios”."
       ],
-      "text": "Mensaje traigo que anunciar,\nque aun ángeles quisieran dar.\n\"Reconciliaos hoy\",\nes la divina voz,\n\"reconciliaos hoy con Dios\"",
+      "text": "Mensaje traigo que anunciar,\nque aun ángeles quisieran dar.\n“Reconciliaos hoy”, es la divina voz,\n“reconciliaos hoy con Dios”.",
       "rawTimestamp": "02:16:00",
       "startMs": 136000,
       "endMs": 168124,

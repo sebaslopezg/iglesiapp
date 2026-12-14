@@ -35,12 +35,11 @@
       "label": "Estrofa 1",
       "lines": [
         "Todo lo que ha creado Dios",
-        "alce su voz para cantar:",
-        "Aleluya, aleluya.",
+        "alce su voz para cantar: Aleluya, aleluya.",
         "Dorado y brillante sol,",
         "y luna de plateada luz."
       ],
-      "text": "Todo lo que ha creado Dios\nalce su voz para cantar:\nAleluya, aleluya.\nDorado y brillante sol,\ny luna de plateada luz.",
+      "text": "Todo lo que ha creado Dios\nalce su voz para cantar: Aleluya, aleluya.\nDorado y brillante sol,\ny luna de plateada luz.",
       "rawTimestamp": "00:24:00",
       "startMs": 24000,
       "endMs": 48000,
@@ -66,12 +65,11 @@
       "label": "Estrofa 2",
       "lines": [
         "Ligera brisa o vendaval,",
-        "nube que cruza el cielo azul:",
-        "Alabadle, aleluya.",
+        "nube que cruza el cielo azul: Alabadle, aleluya.",
         "Rosado y bello amanecer,",
         "tranquilo y calmo anochecer."
       ],
-      "text": "Ligera brisa o vendaval,\nnube que cruza el cielo azul:\nAlabadle, aleluya.\nRosado y bello amanecer,\ntranquilo y calmo anochecer.",
+      "text": "Ligera brisa o vendaval,\nnube que cruza el cielo azul: Alabadle, aleluya.\nRosado y bello amanecer,\ntranquilo y calmo anochecer.",
       "rawTimestamp": "01:04:00",
       "startMs": 64000,
       "endMs": 88000,
@@ -97,12 +95,11 @@
       "label": "Estrofa 3",
       "lines": [
         "Rugiente y tempestuoso mar,",
-        "arroyo alegre al correr:",
-        "Alabadle, aleluya.",
+        "arroyo alegre al correr: Alabadle, aleluya.",
         "Oh, fuego ardiente, abrazador,",
         "que da calor a nuestro hogar."
       ],
-      "text": "Rugiente y tempestuoso mar,\narroyo alegre al correr:\nAlabadle, aleluya.\nOh, fuego ardiente, abrazador,\nque da calor a nuestro hogar.",
+      "text": "Rugiente y tempestuoso mar,\narroyo alegre al correr: Alabadle, aleluya.\nOh, fuego ardiente, abrazador,\nque da calor a nuestro hogar.",
       "rawTimestamp": "01:45:00",
       "startMs": 105000,
       "endMs": 129000,
@@ -128,12 +125,11 @@
       "label": "Estrofa 4",
       "lines": [
         "Todas las cosas, adorad",
-        "con humildad al Creador,",
-        "alabadle, aleluya.",
+        "con humildad al Creador, alabadle, aleluya.",
         "Todo lo que ha creado Dios",
         "alabe al soberano Rey."
       ],
-      "text": "Todas las cosas, adorad\ncon humildad al Creador,\nalabadle, aleluya.\nTodo lo que ha creado Dios\nalabe al soberano Rey.",
+      "text": "Todas las cosas, adorad\ncon humildad al Creador, alabadle, aleluya.\nTodo lo que ha creado Dios\nalabe al soberano Rey.",
       "rawTimestamp": "02:26:00",
       "startMs": 146000,
       "endMs": 170000,

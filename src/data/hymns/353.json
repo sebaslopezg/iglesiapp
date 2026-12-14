@@ -51,12 +51,11 @@
       "label": "Estrofa 2",
       "lines": [
         "Suenan melodías en mi ser.",
-        "Sí, suena un cantar, en tono",
-        "celestial.",
+        "Sí, suena un cantar, en tono celestial.",
         "Suenan melodías en mi ser.",
-        "en mi corazón."
+        "Sí, suenan en mi corazón."
       ],
-      "text": "Suenan melodías en mi ser.\nSí, suena un cantar, en tono\ncelestial.\nSuenan melodías en mi ser.\nen mi corazón.",
+      "text": "Suenan melodías en mi ser.\nSí, suena un cantar, en tono celestial.\nSuenan melodías en mi ser.\nSí, suenan en mi corazón.",
       "rawTimestamp": "00:27:00",
       "startMs": 27000,
       "endMs": 46000,
@@ -81,11 +80,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Pagó mis culpas y perdón",
-        "me dio,",
+        "Pagó mis culpas y perdón me dio,",
         "me llenó de gozo y luz."
       ],
-      "text": "Pagó mis culpas y perdón\nme dio,\nme llenó de gozo y luz.",
+      "text": "Pagó mis culpas y perdón me dio,\nme llenó de gozo y luz.",
       "rawTimestamp": "00:56:00",
       "startMs": 56000,
       "endMs": 66000,
@@ -97,12 +95,11 @@
       "label": "Estrofa 5",
       "lines": [
         "Suenan melodías en mi ser.",
-        "Sí, suena un cantar, en tono",
-        "celestial.",
+        "Sí, suena un cantar, en tono celestial.",
         "Suenan melodías en mi ser.",
-        "en mi corazón."
+        "Sí, suenan en mi corazón."
       ],
-      "text": "Suenan melodías en mi ser.\nSí, suena un cantar, en tono\ncelestial.\nSuenan melodías en mi ser.\nen mi corazón.",
+      "text": "Suenan melodías en mi ser.\nSí, suena un cantar, en tono celestial.\nSuenan melodías en mi ser.\nSí, suenan en mi corazón.",
       "rawTimestamp": "01:06:00",
       "startMs": 66000,
       "endMs": 85000,
@@ -130,12 +127,11 @@
       "label": "Estrofa 7",
       "lines": [
         "Suenan melodías en mi ser.",
-        "Sí, suena un cantar, en tono",
-        "celestial.",
+        "Sí, suena un cantar, en tono celestial.",
         "Suenan melodías en mi ser.",
-        "en mi corazón."
+        "Sí, suenan en mi corazón."
       ],
-      "text": "Suenan melodías en mi ser.\nSí, suena un cantar, en tono\ncelestial.\nSuenan melodías en mi ser.\nen mi corazón.",
+      "text": "Suenan melodías en mi ser.\nSí, suena un cantar, en tono celestial.\nSuenan melodías en mi ser.\nSí, suenan en mi corazón.",
       "rawTimestamp": "01:44:00",
       "startMs": 104000,
       "endMs": 130351,

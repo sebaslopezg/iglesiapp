@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Señor, yo te conozco!",
-        "La noche azul, serena,",
-        "me dice desde lejos:",
-        "\"Tu Dios se esconde allí\"."
+        "¡Señor, yo te conozco! La noche azul, serena,",
+        "me dice desde lejos: “Tu Dios se esconde allí”."
       ],
-      "text": "Señor, yo te conozco!\nLa noche azul, serena,\nme dice desde lejos:\n\"Tu Dios se esconde allí\".",
+      "text": "¡Señor, yo te conozco! La noche azul, serena,\nme dice desde lejos: “Tu Dios se esconde allí”.",
       "rawTimestamp": "00:09:00",
       "startMs": 9000,
       "endMs": 28000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Pero la noche oscura,",
-        "la de nublados llena,",
-        "me dice más pujante:",
-        "- \"Tu Dios se acerca a ti\"."
+        "Pero la noche oscura, la de nublados llena,",
+        "me dice más pujante: “Tu Dios se acerca a ti”."
       ],
-      "text": "Pero la noche oscura,\nla de nublados llena,\nme dice más pujante:\n- \"Tu Dios se acerca a ti\".",
+      "text": "Pero la noche oscura, la de nublados llena,\nme dice más pujante: “Tu Dios se acerca a ti”.",
       "rawTimestamp": "00:28:00",
       "startMs": 28000,
       "endMs": 47000,
@@ -66,12 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Te acercas, sí; conozco",
-        "las orlas de tu manto",
-        "en esa ardiente nube",
-        "con que ceñido estás;"
+        "Te acercas, sí; conozco las orlas de tu manto",
+        "en esa ardiente nube con que ceñido estás;"
       ],
-      "text": "Te acercas, sí; conozco\nlas orlas de tu manto\nen esa ardiente nube\ncon que ceñido estás;",
+      "text": "Te acercas, sí; conozco las orlas de tu manto\nen esa ardiente nube con que ceñido estás;",
       "rawTimestamp": "00:47:00",
       "startMs": 47000,
       "endMs": 67000,
@@ -82,12 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "el resplandor conozco",
-        "de tu semblante santo",
-        "cuando al cruzar el éter,",
-        "relampagueando vas."
+        "el resplandor conozco de tu semblante santo",
+        "cuando al cruzar el éter, relampagueando vas."
       ],
-      "text": "el resplandor conozco\nde tu semblante santo\ncuando al cruzar el éter,\nrelampagueando vas.",
+      "text": "el resplandor conozco de tu semblante santo\ncuando al cruzar el éter, relampagueando vas.",
       "rawTimestamp": "01:07:00",
       "startMs": 67000,
       "endMs": 87000,
@@ -98,12 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Conozco de tus pasos",
-        "las invisibles huellas",
-        "del repentino trueno",
-        "en el Crujiente son;"
+        "Conozco de tus pasos las invisibles huellas",
+        "del repentino trueno en el crujiente son;"
       ],
-      "text": "Conozco de tus pasos\nlas invisibles huellas\ndel repentino trueno\nen el Crujiente son;",
+      "text": "Conozco de tus pasos las invisibles huellas\ndel repentino trueno en el crujiente son;",
       "rawTimestamp": "01:27:00",
       "startMs": 87000,
       "endMs": 107000,
@@ -114,12 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "las chispas de tu carro",
-        "conozco en las centellas,",
-        "tu aliento en el rugido",
-        "del rápido aquilón."
+        "las chispas de tu carro conozco en las centellas,",
+        "tu aliento en el rugido del rápido aquilón."
       ],
-      "text": "las chispas de tu carro\nconozco en las centellas,\ntu aliento en el rugido\ndel rápido aquilón.",
+      "text": "las chispas de tu carro conozco en las centellas,\ntu aliento en el rugido del rápido aquilón.",
       "rawTimestamp": "01:47:00",
       "startMs": 107000,
       "endMs": 126000,
@@ -130,12 +118,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "iSeñor!, yo te conozco;",
-        "mi corazón te adora;",
-        "mi espíritu de hinojos",
-        "ante tus pies está;"
+        "¡Señor!, yo te conozco; mi corazón te adora;",
+        "mi espíritu de hinojos ante tus pies está;"
       ],
-      "text": "iSeñor!, yo te conozco;\nmi corazón te adora;\nmi espíritu de hinojos\nante tus pies está;",
+      "text": "¡Señor!, yo te conozco; mi corazón te adora;\nmi espíritu de hinojos ante tus pies está;",
       "rawTimestamp": "02:06:00",
       "startMs": 126000,
       "endMs": 146000,
@@ -146,12 +132,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "pero mi lengua calla,",
-        "porque mi mente ignora",
-        "los cánticos que llegan",
-        "al grande Jehová."
+        "pero mi lengua calla, porque mi mente ignora",
+        "los cánticos que llegan al grande Jehová."
       ],
-      "text": "pero mi lengua calla,\nporque mi mente ignora\nlos cánticos que llegan\nal grande Jehová.",
+      "text": "pero mi lengua calla, porque mi mente ignora\nlos cánticos que llegan al grande Jehová.",
       "rawTimestamp": "02:26:00",
       "startMs": 146000,
       "endMs": 172460,

@@ -35,10 +35,9 @@
       "label": "Estrofa 1",
       "lines": [
         "A solas al huerto yo voy",
-        "cuando duerme aún la",
-        "floresta;"
+        "cuando duerme aún la floresta;"
       ],
-      "text": "A solas al huerto yo voy\ncuando duerme aún la\nfloresta;",
+      "text": "A solas al huerto yo voy\ncuando duerme aún la floresta;",
       "rawTimestamp": "00:12:00",
       "startMs": 12000,
       "endMs": 24000,
@@ -49,11 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "y en quietud y paz con",
-        "Jesús estoy,",
+        "y en quietud y paz con Jesús estoy,",
         "oyendo absorto allí su voz."
       ],
-      "text": "y en quietud y paz con\nJesús estoy,\noyendo absorto allí su voz.",
+      "text": "y en quietud y paz con Jesús estoy,\noyendo absorto allí su voz.",
       "rawTimestamp": "00:24:00",
       "startMs": 24000,
       "endMs": 37000,
@@ -64,11 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Él conmigo está, puedo",
-        "oír su voz;",
+        "Él conmigo está, puedo oír su voz;",
         "y me dice que suyo soy;"
       ],
-      "text": "Él conmigo está, puedo\noír su voz;\ny me dice que suyo soy;",
+      "text": "Él conmigo está, puedo oír su voz;\ny me dice que suyo soy;",
       "rawTimestamp": "00:37:00",
       "startMs": 37000,
       "endMs": 49000,
@@ -79,11 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "y el encanto que hallo en",
-        "él allí,",
+        "y el encanto que hallo en él allí,",
         "con nadie podré tener."
       ],
-      "text": "y el encanto que hallo en\nél allí,\ncon nadie podré tener.",
+      "text": "y el encanto que hallo en él allí,\ncon nadie podré tener.",
       "rawTimestamp": "00:49:00",
       "startMs": 49000,
       "endMs": 61000,
@@ -94,12 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Tan dulce es la voz del",
-        "Señor,",
-        "que las aves guardan",
-        "silencio;"
+        "Tan dulce es la voz del Señor,",
+        "que las aves guardan silencio;"
       ],
-      "text": "Tan dulce es la voz del\nSeñor,\nque las aves guardan\nsilencio;",
+      "text": "Tan dulce es la voz del Señor,\nque las aves guardan silencio;",
       "rawTimestamp": "01:01:00",
       "startMs": 61000,
       "endMs": 72000,
@@ -110,11 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "y tan solo se oye esa voz",
-        "de amor,",
+        "y tan solo se oye esa voz de amor,",
         "que inmensa paz al alma da."
       ],
-      "text": "y tan solo se oye esa voz\nde amor,\nque inmensa paz al alma da.",
+      "text": "y tan solo se oye esa voz de amor,\nque inmensa paz al alma da.",
       "rawTimestamp": "01:12:00",
       "startMs": 72000,
       "endMs": 84000,
@@ -125,11 +118,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Él conmigo está, puedo",
-        "oír su voz;",
+        "Él conmigo está, puedo oír su voz;",
         "y me dice que suyo soy;"
       ],
-      "text": "Él conmigo está, puedo\noír su voz;\ny me dice que suyo soy;",
+      "text": "Él conmigo está, puedo oír su voz;\ny me dice que suyo soy;",
       "rawTimestamp": "01:24:00",
       "startMs": 84000,
       "endMs": 96000,
@@ -140,11 +132,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "y el encanto que hallo en",
-        "él allí,",
+        "y el encanto que hallo en él allí,",
         "con nadie podré tener."
       ],
-      "text": "y el encanto que hallo en\nél allí,\ncon nadie podré tener.",
+      "text": "y el encanto que hallo en él allí,\ncon nadie podré tener.",
       "rawTimestamp": "01:36:00",
       "startMs": 96000,
       "endMs": 110000,
@@ -156,10 +147,9 @@
       "label": "Estrofa 5",
       "lines": [
         "Con él encantado yo estoy,",
-        "aunque en torno lleguen la",
-        "sombras;"
+        "aunque en torno lleguen las sombras;"
       ],
-      "text": "Con él encantado yo estoy,\naunque en torno lleguen la\nsombras;",
+      "text": "Con él encantado yo estoy,\naunque en torno lleguen las sombras;",
       "rawTimestamp": "01:50:00",
       "startMs": 110000,
       "endMs": 123000,
@@ -170,11 +160,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "mas me ordena ir, y a",
-        "escuchar yo voy,",
+        "mas me ordena ir, y a escuchar yo voy,",
         "su voz doquier la pena esté."
       ],
-      "text": "mas me ordena ir, y a\nescuchar yo voy,\nsu voz doquier la pena esté.",
+      "text": "mas me ordena ir, y a escuchar yo voy,\nsu voz doquier la pena esté.",
       "rawTimestamp": "02:03:00",
       "startMs": 123000,
       "endMs": 137000,
@@ -185,11 +174,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "Él conmigo está, puedo",
-        "oír su voz;",
+        "Él conmigo está, puedo oír su voz;",
         "y me dice que suyo soy;"
       ],
-      "text": "Él conmigo está, puedo\noír su voz;\ny me dice que suyo soy;",
+      "text": "Él conmigo está, puedo oír su voz;\ny me dice que suyo soy;",
       "rawTimestamp": "02:17:00",
       "startMs": 137000,
       "endMs": 149000,
@@ -200,11 +188,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "y el encanto que hallo en",
-        "él allí,",
+        "y el encanto que hallo en él allí,",
         "con nadie podré tener."
       ],
-      "text": "y el encanto que hallo en\nél allí,\ncon nadie podré tener.",
+      "text": "y el encanto que hallo en él allí,\ncon nadie podré tener.",
       "rawTimestamp": "02:29:00",
       "startMs": 149000,
       "endMs": 194978,

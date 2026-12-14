@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "iAlabadle, fiel salvador",
-        "compasivo!",
-        "iCanta, oh tierra, canta su magno",
-        "amor!"
+        "¡Alabadle, fiel salvador compasivo!",
+        "¡Canta, oh tierra, canta su magno amor!"
       ],
-      "text": "iAlabadle, fiel salvador\ncompasivo!\niCanta, oh tierra, canta su magno\namor!",
+      "text": "¡Alabadle, fiel salvador compasivo!\n¡Canta, oh tierra, canta su magno amor!",
       "rawTimestamp": "00:16:00",
       "startMs": 16000,
       "endMs": 32000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Saludadle, ángeles santos en",
-        "gloria,",
-        "tributad al nombre de Cristo",
-        "honor!"
+        "¡Saludadle, ángeles santos en gloria,",
+        "tributad al nombre de Cristo honor!"
       ],
-      "text": "Saludadle, ángeles santos en\ngloria,\ntributad al nombre de Cristo\nhonor!",
+      "text": "¡Saludadle, ángeles santos en gloria,\ntributad al nombre de Cristo honor!",
       "rawTimestamp": "00:32:00",
       "startMs": 32000,
       "endMs": 47000,
@@ -66,12 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "En sus brazos él llevará a sus",
-        "hijos;",
-        "guardarálos siempre cual fiel",
-        "pastor."
+        "En sus brazos él llevará a sus hijos;",
+        "guardarálos siempre cual fiel pastor."
       ],
-      "text": "En sus brazos él llevará a sus\nhijos;\nguardarálos siempre cual fiel\npastor.",
+      "text": "En sus brazos él llevará a sus hijos;\nguardarálos siempre cual fiel pastor.",
       "rawTimestamp": "00:47:00",
       "startMs": 47000,
       "endMs": 62000,
@@ -82,12 +76,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "i Entonad canción a su excelsa",
-        "grandeza;",
-        "ensalzadle en himnos de santo",
-        "amor!"
+        "¡Entonad canción a su excelsa grandeza;",
+        "ensalzadle en himnos de santo amor!"
       ],
-      "text": "i Entonad canción a su excelsa\ngrandeza;\nensalzadle en himnos de santo\namor!",
+      "text": "¡Entonad canción a su excelsa grandeza;\nensalzadle en himnos de santo amor!",
       "rawTimestamp": "01:02:00",
       "startMs": 62000,
       "endMs": 78000,
@@ -98,12 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "iAlabadle, fiel Salvador",
-        "compasivo!,",
-        "quien por nuestras faltas su vida",
-        "dio."
+        "¡Alabadle, fiel Salvador compasivo!,",
+        "quien por nuestras faltas su vida dio."
       ],
-      "text": "iAlabadle, fiel Salvador\ncompasivo!,\nquien por nuestras faltas su vida\ndio.",
+      "text": "¡Alabadle, fiel Salvador compasivo!,\nquien por nuestras faltas su vida dio.",
       "rawTimestamp": "01:18:00",
       "startMs": 78000,
       "endMs": 94000,
@@ -114,11 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "i Roca eterna, nuestra inmortal",
-        "Esperanza,",
+        "¡Roca eterna, nuestra inmortal Esperanza,",
         "Rey del cielo que en la cruz murió!"
       ],
-      "text": "i Roca eterna, nuestra inmortal\nEsperanza,\nRey del cielo que en la cruz murió!",
+      "text": "¡Roca eterna, nuestra inmortal Esperanza,\nRey del cielo que en la cruz murió!",
       "rawTimestamp": "01:34:00",
       "startMs": 94000,
       "endMs": 109000,
@@ -129,12 +118,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "i Dadle gloria; nuestros pesares",
-        "lleva!",
-        "iAlabad tan ancho y profundo",
-        "amor!"
+        "¡Dadle gloria; nuestros pesares lleva!",
+        "¡Alabad tan ancho y profundo amor!"
       ],
-      "text": "i Dadle gloria; nuestros pesares\nlleva!\niAlabad tan ancho y profundo\namor!",
+      "text": "¡Dadle gloria; nuestros pesares lleva!\n¡Alabad tan ancho y profundo amor!",
       "rawTimestamp": "01:49:00",
       "startMs": 109000,
       "endMs": 124000,
@@ -145,12 +132,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "i Entonad canción a su excelsa",
-        "grandeza;",
-        "ensalzadle en himnos de santo",
-        "amor!"
+        "¡Entonad canción a su excelsa grandeza;",
+        "ensalzadle en himnos de santo amor!"
       ],
-      "text": "i Entonad canción a su excelsa\ngrandeza;\nensalzadle en himnos de santo\namor!",
+      "text": "¡Entonad canción a su excelsa grandeza;\nensalzadle en himnos de santo amor!",
       "rawTimestamp": "02:04:00",
       "startMs": 124000,
       "endMs": 140000,
@@ -161,12 +146,11 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "iAlabadle, fiel Salvador compasivo,",
+        "¡Alabadle, fiel Salvador compasivo,",
         "querubines que obedecéis su Ley!",
-        "Cristo en gloria reina por siglos de",
-        "siglos;"
+        "Cristo en gloria reina por siglos de siglos;"
       ],
-      "text": "iAlabadle, fiel Salvador compasivo,\nquerubines que obedecéis su Ley!\nCristo en gloria reina por siglos de\nsiglos;",
+      "text": "¡Alabadle, fiel Salvador compasivo,\nquerubines que obedecéis su Ley!\nCristo en gloria reina por siglos de siglos;",
       "rawTimestamp": "02:20:00",
       "startMs": 140000,
       "endMs": 164000,
@@ -178,11 +162,10 @@
       "label": "Estrofa 3",
       "lines": [
         "nuestro Abogado, Profeta y Rey.",
-        "Cristo viene, grande en poder y",
-        "gloria.",
-        "iViene, sí, del mundo ya vencedor!"
+        "Cristo viene, grande en poder y gloria.",
+        "¡Viene, sí, del mundo ya vencedor!"
       ],
-      "text": "nuestro Abogado, Profeta y Rey.\nCristo viene, grande en poder y\ngloria.\niViene, sí, del mundo ya vencedor!",
+      "text": "nuestro Abogado, Profeta y Rey.\nCristo viene, grande en poder y gloria.\n¡Viene, sí, del mundo ya vencedor!",
       "rawTimestamp": "02:44:00",
       "startMs": 164000,
       "endMs": 187000,
@@ -193,12 +176,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "i Entonad canción a su excelsa",
-        "grandeza;",
-        "ensalzadle en himnos de santo",
-        "amor!"
+        "¡Entonad canción a su excelsa grandeza;",
+        "ensalzadle en himnos de santo amor!"
       ],
-      "text": "i Entonad canción a su excelsa\ngrandeza;\nensalzadle en himnos de santo\namor!",
+      "text": "¡Entonad canción a su excelsa grandeza;\nensalzadle en himnos de santo amor!",
       "rawTimestamp": "03:07:00",
       "startMs": 187000,
       "endMs": 209632,

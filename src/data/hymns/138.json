@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "De mi amante Salvador",
-        "cantaré el inmenso amor;",
-        "gloriareme en el favor",
-        "de Jesús."
+        "De mi amante Salvador cantaré el inmenso amor;",
+        "gloriareme en el favor de Jesús."
       ],
-      "text": "De mi amante Salvador\ncantaré el inmenso amor;\ngloriareme en el favor\nde Jesús.",
+      "text": "De mi amante Salvador cantaré el inmenso amor;\ngloriareme en el favor de Jesús.",
       "rawTimestamp": "00:11:00",
       "startMs": 11000,
       "endMs": 22000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "De tinieblas me llamó,",
-        "de cadenas me libró,",
-        "de la muerte me salvó,",
-        "mi Jesús."
+        "De tinieblas me llamó, de cadenas me libró,",
+        "de la muerte me salvó, mi Jesús."
       ],
-      "text": "De tinieblas me llamó,\nde cadenas me libró,\nde la muerte me salvó,\nmi Jesús.",
+      "text": "De tinieblas me llamó, de cadenas me libró,\nde la muerte me salvó, mi Jesús.",
       "rawTimestamp": "00:22:00",
       "startMs": 22000,
       "endMs": 34000,
@@ -66,11 +62,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iMi Jesús! Jesús!",
-        "iCuán precioso es el nombre",
-        "deJesús!"
+        "¡Mi Jesús! ¡Mi Jesús!",
+        "¡Cuán precioso es el nombre de Jesús!"
       ],
-      "text": "iMi Jesús! Jesús!\niCuán precioso es el nombre\ndeJesús!",
+      "text": "¡Mi Jesús! ¡Mi Jesús!\n¡Cuán precioso es el nombre de Jesús!",
       "rawTimestamp": "00:34:00",
       "startMs": 34000,
       "endMs": 45000,
@@ -83,10 +78,9 @@
       "lines": [
         "Con su sangre me limpió,",
         "de su gozo me llenó,",
-        "de su vida me dotó,",
-        "mi Jesús."
+        "de su vida me dotó, mi Jesús."
       ],
-      "text": "Con su sangre me limpió,\nde su gozo me llenó,\nde su vida me dotó,\nmi Jesús.",
+      "text": "Con su sangre me limpió,\nde su gozo me llenó,\nde su vida me dotó, mi Jesús.",
       "rawTimestamp": "00:45:00",
       "startMs": 45000,
       "endMs": 57000,
@@ -97,12 +91,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "iOh, qué triste condición",
-        "de mi impío corazón!",
-        "Lo salvó de perdición mi",
-        "Jesús."
+        "¡Oh, qué triste condición de mi impío corazón!",
+        "Lo salvó de perdición mi Jesús."
       ],
-      "text": "iOh, qué triste condición\nde mi impío corazón!\nLo salvó de perdición mi\nJesús.",
+      "text": "¡Oh, qué triste condición de mi impío corazón!\nLo salvó de perdición mi Jesús.",
       "rawTimestamp": "00:57:00",
       "startMs": 57000,
       "endMs": 69000,
@@ -113,12 +105,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "Mi pecado perdonó,",
-        "de la ruina me salvó,",
-        "de la angustia me sacó",
-        "mi Jesús."
+        "Mi pecado perdonó, de la ruina me salvó,",
+        "de la angustia me sacó mi Jesús."
       ],
-      "text": "Mi pecado perdonó,\nde la ruina me salvó,\nde la angustia me sacó\nmi Jesús.",
+      "text": "Mi pecado perdonó, de la ruina me salvó,\nde la angustia me sacó mi Jesús.",
       "rawTimestamp": "01:09:00",
       "startMs": 69000,
       "endMs": 81000,
@@ -129,11 +119,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iMi Jesús! Jesús!",
-        "iCuán precioso es el nombre",
-        "deJesús!"
+        "¡Mi Jesús! ¡Mi Jesús!",
+        "¡Cuán precioso es el nombre de Jesús!"
       ],
-      "text": "iMi Jesús! Jesús!\niCuán precioso es el nombre\ndeJesús!",
+      "text": "¡Mi Jesús! ¡Mi Jesús!\n¡Cuán precioso es el nombre de Jesús!",
       "rawTimestamp": "01:21:00",
       "startMs": 81000,
       "endMs": 91000,
@@ -146,10 +135,9 @@
       "lines": [
         "Con su sangre me limpió,",
         "de su gozo me llenó,",
-        "de su vida me dotó,",
-        "mi Jesús."
+        "de su vida me dotó, mi Jesús."
       ],
-      "text": "Con su sangre me limpió,\nde su gozo me llenó,\nde su vida me dotó,\nmi Jesús.",
+      "text": "Con su sangre me limpió,\nde su gozo me llenó,\nde su vida me dotó, mi Jesús.",
       "rawTimestamp": "01:31:00",
       "startMs": 91000,
       "endMs": 104000,
@@ -160,12 +148,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Por el mundo al vagar,",
-        "solitario, sin hogar,",
-        "ignoraba el amor",
-        "de Jesús."
+        "Por el mundo al vagar, solitario, sin hogar,",
+        "ignoraba el amor de Jesús."
       ],
-      "text": "Por el mundo al vagar,\nsolitario, sin hogar,\nignoraba el amor\nde Jesús.",
+      "text": "Por el mundo al vagar, solitario, sin hogar,\nignoraba el amor de Jesús.",
       "rawTimestamp": "01:44:00",
       "startMs": 104000,
       "endMs": 116000,
@@ -176,12 +162,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Mas las lágrimas de ayer",
-        "han pasado, y hoy placer",
-        "ya comienzo a tener",
-        "en Jesús."
+        "Mas las lágrimas de ayer han pasado, y hoy placer",
+        "ya comienzo a tener en Jesús."
       ],
-      "text": "Mas las lágrimas de ayer\nhan pasado, y hoy placer\nya comienzo a tener\nen Jesús.",
+      "text": "Mas las lágrimas de ayer han pasado, y hoy placer\nya comienzo a tener en Jesús.",
       "rawTimestamp": "01:56:00",
       "startMs": 116000,
       "endMs": 127000,
@@ -192,11 +176,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iMi Jesús! Jesús!",
-        "iCuán precioso es el nombre",
-        "deJesús!"
+        "¡Mi Jesús! ¡Mi Jesús!",
+        "¡Cuán precioso es el nombre de Jesús!"
       ],
-      "text": "iMi Jesús! Jesús!\niCuán precioso es el nombre\ndeJesús!",
+      "text": "¡Mi Jesús! ¡Mi Jesús!\n¡Cuán precioso es el nombre de Jesús!",
       "rawTimestamp": "02:07:00",
       "startMs": 127000,
       "endMs": 138000,
@@ -209,10 +192,9 @@
       "lines": [
         "Con su sangre me limpió,",
         "de su gozo me llenó,",
-        "de su vida me dotó,",
-        "mi Jesús."
+        "de su vida me dotó, mi Jesús."
       ],
-      "text": "Con su sangre me limpió,\nde su gozo me llenó,\nde su vida me dotó,\nmi Jesús.",
+      "text": "Con su sangre me limpió,\nde su gozo me llenó,\nde su vida me dotó, mi Jesús.",
       "rawTimestamp": "02:18:00",
       "startMs": 138000,
       "endMs": 151000,
@@ -223,12 +205,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "De lo falso a la verdad,",
-        "de lo impuro a santidad,",
-        "ya me trajo la bondad",
-        "de Jesús."
+        "De lo falso a la verdad, de lo impuro a santidad,",
+        "ya me trajo la bondad de Jesús."
       ],
-      "text": "De lo falso a la verdad,\nde lo impuro a santidad,\nya me trajo la bondad\nde Jesús.",
+      "text": "De lo falso a la verdad, de lo impuro a santidad,\nya me trajo la bondad de Jesús.",
       "rawTimestamp": "02:31:00",
       "startMs": 151000,
       "endMs": 163000,
@@ -239,12 +219,10 @@
       "kind": "stanza",
       "label": "Estrofa 7",
       "lines": [
-        "Y hecho fuerte en la virtud",
-        "de su perennal salud,",
-        "himnos doy de gratitud",
-        "a Jesús."
+        "Y hecho fuerte en la virtud de su perennal salud,",
+        "himnos doy de gratitud a Jesús."
       ],
-      "text": "Y hecho fuerte en la virtud\nde su perennal salud,\nhimnos doy de gratitud\na Jesús.",
+      "text": "Y hecho fuerte en la virtud de su perennal salud,\nhimnos doy de gratitud a Jesús.",
       "rawTimestamp": "02:43:00",
       "startMs": 163000,
       "endMs": 174000,
@@ -255,11 +233,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iMi Jesús! Jesús!",
-        "iCuán precioso es el nombre",
-        "deJesús!"
+        "¡Mi Jesús! ¡Mi Jesús!",
+        "¡Cuán precioso es el nombre de Jesús!"
       ],
-      "text": "iMi Jesús! Jesús!\niCuán precioso es el nombre\ndeJesús!",
+      "text": "¡Mi Jesús! ¡Mi Jesús!\n¡Cuán precioso es el nombre de Jesús!",
       "rawTimestamp": "02:54:00",
       "startMs": 174000,
       "endMs": 185000,
@@ -272,10 +249,9 @@
       "lines": [
         "Con su sangre me limpió,",
         "de su gozo me llenó,",
-        "de su vida me dotó,",
-        "mi Jesús."
+        "de su vida me dotó, mi Jesús."
       ],
-      "text": "Con su sangre me limpió,\nde su gozo me llenó,\nde su vida me dotó,\nmi Jesús.",
+      "text": "Con su sangre me limpió,\nde su gozo me llenó,\nde su vida me dotó, mi Jesús.",
       "rawTimestamp": "03:05:00",
       "startMs": 185000,
       "endMs": 205740,

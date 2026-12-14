@@ -36,11 +36,10 @@
       "lines": [
         "Cuán gloriosa será la mañana",
         "cuando venga Jesús el Salvador;",
-        "cuando todos, unidos como",
-        "hermanos,",
+        "cuando todos, unidos como hermanos,",
         "bienvenida daremos al Señor."
       ],
-      "text": "Cuán gloriosa será la mañana\ncuando venga Jesús el Salvador;\ncuando todos, unidos como\nhermanos,\nbienvenida daremos al Señor.",
+      "text": "Cuán gloriosa será la mañana\ncuando venga Jesús el Salvador;\ncuando todos, unidos como hermanos,\nbienvenida daremos al Señor.",
       "rawTimestamp": "00:12:00",
       "startMs": 12000,
       "endMs": 32000,
@@ -51,12 +50,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "No habrá necesidad de la luz",
-        "el resplandor;",
-        "ni el sol dará su luz, ni tampoco",
-        "su calor."
+        "No habrá necesidad de la luz el resplandor;",
+        "ni el sol dará su luz, ni tampoco su calor."
       ],
-      "text": "No habrá necesidad de la luz\nel resplandor;\nni el sol dará su luz, ni tampoco\nsu calor.",
+      "text": "No habrá necesidad de la luz el resplandor;\nni el sol dará su luz, ni tampoco su calor.",
       "rawTimestamp": "00:32:00",
       "startMs": 32000,
       "endMs": 43000,
@@ -67,13 +64,11 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Allí llanto no habrá, ni tristeza,",
-        "ni dolor;",
-        "porque entonces Jesús, el Rey",
-        "del cielo,",
+        "Allí llanto no habrá, ni tristeza, ni dolor;",
+        "porque entonces Jesús, el Rey del cielo,",
         "para siempre será el Consolador."
       ],
-      "text": "Allí llanto no habrá, ni tristeza,\nni dolor;\nporque entonces Jesús, el Rey\ndel cielo,\npara siempre será el Consolador.",
+      "text": "Allí llanto no habrá, ni tristeza, ni dolor;\nporque entonces Jesús, el Rey del cielo,\npara siempre será el Consolador.",
       "rawTimestamp": "00:43:00",
       "startMs": 43000,
       "endMs": 58000,
@@ -85,12 +80,11 @@
       "label": "Estrofa 4",
       "lines": [
         "Esperamos la mañana gloriosa",
-        "para dar la bienvenida al Dios de",
-        "amor.",
+        "para dar la bienvenida al Dios de amor.",
         "Donde todo será color de rosa,",
         "en la santa presencia del Señor."
       ],
-      "text": "Esperamos la mañana gloriosa\npara dar la bienvenida al Dios de\namor.\nDonde todo será color de rosa,\nen la santa presencia del Señor.",
+      "text": "Esperamos la mañana gloriosa\npara dar la bienvenida al Dios de amor.\nDonde todo será color de rosa,\nen la santa presencia del Señor.",
       "rawTimestamp": "00:58:00",
       "startMs": 58000,
       "endMs": 79000,
@@ -101,12 +95,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "No habrá necesidad de la luz",
-        "el resplandor;",
-        "ni el sol dará su luz, ni tampoco",
-        "su calor."
+        "No habrá necesidad de la luz el resplandor;",
+        "ni el sol dará su luz, ni tampoco su calor."
       ],
-      "text": "No habrá necesidad de la luz\nel resplandor;\nni el sol dará su luz, ni tampoco\nsu calor.",
+      "text": "No habrá necesidad de la luz el resplandor;\nni el sol dará su luz, ni tampoco su calor.",
       "rawTimestamp": "01:19:00",
       "startMs": 79000,
       "endMs": 89000,
@@ -117,13 +109,11 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "Allí llanto no habrá, ni tristeza,",
-        "ni dolor;",
-        "porque entonces Jesús, el Rey",
-        "del cielo,",
+        "Allí llanto no habrá, ni tristeza, ni dolor;",
+        "porque entonces Jesús, el Rey del cielo,",
         "para siempre será el Consolador."
       ],
-      "text": "Allí llanto no habrá, ni tristeza,\nni dolor;\nporque entonces Jesús, el Rey\ndel cielo,\npara siempre será el Consolador.",
+      "text": "Allí llanto no habrá, ni tristeza, ni dolor;\nporque entonces Jesús, el Rey del cielo,\npara siempre será el Consolador.",
       "rawTimestamp": "01:29:00",
       "startMs": 89000,
       "endMs": 109061,

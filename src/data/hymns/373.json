@@ -50,12 +50,12 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "iOh, Salvador bendito,",
+        "¡Oh, Salvador bendito,",
         "mi canto elevo a ti;",
         "cual tú no tengo amigo",
         "que me ame tanto aquí!"
       ],
-      "text": "iOh, Salvador bendito,\nmi canto elevo a ti;\ncual tú no tengo amigo\nque me ame tanto aquí!",
+      "text": "¡Oh, Salvador bendito,\nmi canto elevo a ti;\ncual tú no tengo amigo\nque me ame tanto aquí!",
       "rawTimestamp": "00:36:00",
       "startMs": 36000,
       "endMs": 56000,
@@ -68,11 +68,10 @@
       "lines": [
         "En todos mis afanes",
         "alivio y luz me das;",
-        "aunque ande en negras",
-        "sombras",
+        "aunque ande en negras sombras",
         "no dudaré jamás."
       ],
-      "text": "En todos mis afanes\nalivio y luz me das;\naunque ande en negras\nsombras\nno dudaré jamás.",
+      "text": "En todos mis afanes\nalivio y luz me das;\naunque ande en negras sombras\nno dudaré jamás.",
       "rawTimestamp": "00:56:00",
       "startMs": 56000,
       "endMs": 76000,
@@ -83,12 +82,12 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "iOh, Salvador bendito,",
+        "¡Oh, Salvador bendito,",
         "mi canto elevo a ti;",
         "cual tú no tengo amigo",
         "que me ame tanto aquí!"
       ],
-      "text": "iOh, Salvador bendito,\nmi canto elevo a ti;\ncual tú no tengo amigo\nque me ame tanto aquí!",
+      "text": "¡Oh, Salvador bendito,\nmi canto elevo a ti;\ncual tú no tengo amigo\nque me ame tanto aquí!",
       "rawTimestamp": "01:16:00",
       "startMs": 76000,
       "endMs": 97000,
@@ -101,11 +100,10 @@
       "lines": [
         "Jesús, en ti confío,",
         "amigo y guía fiel;",
-        "te quiero más que al",
-        "mundo",
+        "te quiero más que al mundo",
         "y cuanto se halla en él."
       ],
-      "text": "Jesús, en ti confío,\namigo y guía fiel;\nte quiero más que al\nmundo\ny cuanto se halla en él.",
+      "text": "Jesús, en ti confío,\namigo y guía fiel;\nte quiero más que al mundo\ny cuanto se halla en él.",
       "rawTimestamp": "01:37:00",
       "startMs": 97000,
       "endMs": 117000,
@@ -116,12 +114,12 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "iOh, Salvador bendito,",
+        "¡Oh, Salvador bendito,",
         "mi canto elevo a ti;",
         "cual tú no tengo amigo",
         "que me ame tanto aquí!"
       ],
-      "text": "iOh, Salvador bendito,\nmi canto elevo a ti;\ncual tú no tengo amigo\nque me ame tanto aquí!",
+      "text": "¡Oh, Salvador bendito,\nmi canto elevo a ti;\ncual tú no tengo amigo\nque me ame tanto aquí!",
       "rawTimestamp": "01:57:00",
       "startMs": 117000,
       "endMs": 138000,
@@ -148,12 +146,12 @@
       "kind": "stanza",
       "label": "Estrofa 8",
       "lines": [
-        "iOh, Salvador bendito,",
+        "¡Oh, Salvador bendito,",
         "mi canto elevo a ti;",
         "cual tú no tengo amigo",
         "que me ame tanto aquí!"
       ],
-      "text": "iOh, Salvador bendito,\nmi canto elevo a ti;\ncual tú no tengo amigo\nque me ame tanto aquí!",
+      "text": "¡Oh, Salvador bendito,\nmi canto elevo a ti;\ncual tú no tengo amigo\nque me ame tanto aquí!",
       "rawTimestamp": "02:38:00",
       "startMs": 158000,
       "endMs": 185495,

@@ -2,7 +2,7 @@
   "schemaVersion": "2.0.0",
   "number": 113,
   "paddedNumber": "113",
-  "title": "Amor que no me dejaáas",
+  "title": "Amor que no me dejarás",
   "bibleReference": "Jeremías 31:3",
   "syncStatus": "ok",
   "audio": {
@@ -21,9 +21,9 @@
       "kind": "cover",
       "label": "Portada",
       "lines": [
-        "Amor que no me dejaáas"
+        "Amor que no me dejarás"
       ],
-      "text": "Amor que no me dejaáas",
+      "text": "Amor que no me dejarás",
       "rawTimestamp": "00:00:00",
       "startMs": 0,
       "endMs": 11000,
@@ -51,13 +51,13 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "iOh Luz que en mi sendero vas!,",
+        "¡Oh Luz que en mi sendero vas!,",
         "mi antorcha débil rindo a ti;",
         "su luz apaga el corazón,",
         "seguro de encontrar en ti",
         "más bello resplandor."
       ],
-      "text": "iOh Luz que en mi sendero vas!,\nmi antorcha débil rindo a ti;\nsu luz apaga el corazón,\nseguro de encontrar en ti\nmás bello resplandor.",
+      "text": "¡Oh Luz que en mi sendero vas!,\nmi antorcha débil rindo a ti;\nsu luz apaga el corazón,\nseguro de encontrar en ti\nmás bello resplandor.",
       "rawTimestamp": "00:42:00",
       "startMs": 42000,
       "endMs": 75000,
@@ -68,13 +68,13 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "iOh tú el Gozo!, que pormí",
+        "¡Oh tú el Gozo!, que por mí",
         "sufriste aquí mortal dolor;",
         "tras la tormenta el arco vi,",
         "y la mañana, yo lo sé,",
         "sin lágrimas será."
       ],
-      "text": "iOh tú el Gozo!, que pormí\nsufriste aquí mortal dolor;\ntras la tormenta el arco vi,\ny la mañana, yo lo sé,\nsin lágrimas será.",
+      "text": "¡Oh tú el Gozo!, que por mí\nsufriste aquí mortal dolor;\ntras la tormenta el arco vi,\ny la mañana, yo lo sé,\nsin lágrimas será.",
       "rawTimestamp": "01:15:00",
       "startMs": 75000,
       "endMs": 106000,
@@ -85,13 +85,13 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "iOh Cruz que miro sin cesar!,",
+        "¡Oh Cruz que miro sin cesar!,",
         "mi orgullo, gloria y vanidad,",
         "al polvo dejo por hallar",
         "la vida que en su sangre dio",
         "Jesús, mi Salvador."
       ],
-      "text": "iOh Cruz que miro sin cesar!,\nmi orgullo, gloria y vanidad,\nal polvo dejo por hallar\nla vida que en su sangre dio\nJesús, mi Salvador.",
+      "text": "¡Oh Cruz que miro sin cesar!,\nmi orgullo, gloria y vanidad,\nal polvo dejo por hallar\nla vida que en su sangre dio\nJesús, mi Salvador.",
       "rawTimestamp": "01:46:00",
       "startMs": 106000,
       "endMs": 145580,

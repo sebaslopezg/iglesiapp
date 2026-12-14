@@ -34,14 +34,12 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Días hay, lo sé, en que triste",
-        "te sientes",
+        "Días hay, lo sé, en que triste te sientes",
         "y sin esperanza estás.",
-        "Pero existe un Dios que promete",
-        "ayudarte,",
+        "Pero existe un Dios que promete ayudarte,",
         "y fuerzas tu alma tendrá."
       ],
-      "text": "Días hay, lo sé, en que triste\nte sientes\ny sin esperanza estás.\nPero existe un Dios que promete\nayudarte,\ny fuerzas tu alma tendrá.",
+      "text": "Días hay, lo sé, en que triste te sientes\ny sin esperanza estás.\nPero existe un Dios que promete ayudarte,\ny fuerzas tu alma tendrá.",
       "rawTimestamp": "00:06:00",
       "startMs": 6000,
       "endMs": 35000,
@@ -55,9 +53,9 @@
         "Nunca te rindas, Cristo ya viene,",
         "y su rostro pronto verás.",
         "Nunca te rindas, Cristo ya viene;",
-        "nos llevará asu hogar."
+        "nos llevará a su hogar."
       ],
-      "text": "Nunca te rindas, Cristo ya viene,\ny su rostro pronto verás.\nNunca te rindas, Cristo ya viene;\nnos llevará asu hogar.",
+      "text": "Nunca te rindas, Cristo ya viene,\ny su rostro pronto verás.\nNunca te rindas, Cristo ya viene;\nnos llevará a su hogar.",
       "rawTimestamp": "00:35:00",
       "startMs": 35000,
       "endMs": 67000,
@@ -68,11 +66,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Este mundo cruel no será para",
-        "siempre,",
+        "Este mundo cruel no será para siempre,",
         "el mal pronto terminará;"
       ],
-      "text": "Este mundo cruel no será para\nsiempre,\nel mal pronto terminará;",
+      "text": "Este mundo cruel no será para siempre,\nel mal pronto terminará;",
       "rawTimestamp": "01:07:00",
       "startMs": 67000,
       "endMs": 82000,
@@ -83,11 +80,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "y mi fe en Jesús cada día es más",
-        "fuerte,",
+        "y mi fe en Jesús cada día es más fuerte,",
         "pues sé que Jesús volverá."
       ],
-      "text": "y mi fe en Jesús cada día es más\nfuerte,\npues sé que Jesús volverá.",
+      "text": "y mi fe en Jesús cada día es más fuerte,\npues sé que Jesús volverá.",
       "rawTimestamp": "01:22:00",
       "startMs": 82000,
       "endMs": 97000,
@@ -101,9 +97,9 @@
         "Nunca te rindas, Cristo ya viene,",
         "y su rostro pronto verás.",
         "Nunca te rindas, Cristo ya viene;",
-        "nos llevará asu hogar."
+        "nos llevará a su hogar."
       ],
-      "text": "Nunca te rindas, Cristo ya viene,\ny su rostro pronto verás.\nNunca te rindas, Cristo ya viene;\nnos llevará asu hogar.",
+      "text": "Nunca te rindas, Cristo ya viene,\ny su rostro pronto verás.\nNunca te rindas, Cristo ya viene;\nnos llevará a su hogar.",
       "rawTimestamp": "01:37:00",
       "startMs": 97000,
       "endMs": 134374,

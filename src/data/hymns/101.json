@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Cabeza sacrosanta, herida",
-        "en mi favor;",
-        "espinas la rodean que",
-        "aumentan su dolor."
+        "Cabeza sacrosanta, herida en mi favor;",
+        "espinas la rodean que aumentan su dolor."
       ],
-      "text": "Cabeza sacrosanta, herida\nen mi favor;\nespinas la rodean que\naumentan su dolor.",
+      "text": "Cabeza sacrosanta, herida en mi favor;\nespinas la rodean que aumentan su dolor.",
       "rawTimestamp": "00:09:00",
       "startMs": 9000,
       "endMs": 33000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Glorioso amor refleja y",
-        "dulce salvación,",
-        "aun cuando la desprecien,",
-        "le doy mi devoción."
+        "Glorioso amor refleja y dulce salvación,",
+        "aun cuando la desprecien, le doy mi devoción."
       ],
-      "text": "Glorioso amor refleja y\ndulce salvación,\naun cuando la desprecien,\nle doy mi devoción.",
+      "text": "Glorioso amor refleja y dulce salvación,\naun cuando la desprecien, le doy mi devoción.",
       "rawTimestamp": "00:33:00",
       "startMs": 33000,
       "endMs": 56000,
@@ -66,12 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Tu grande sufrimiento da",
-        "vida al transgresor.",
-        "Mi culpa fue terrible,",
-        "mas te agobió a ti."
+        "Tu grande sufrimiento da vida al transgresor.",
+        "Mi culpa fue terrible, mas te agobió a ti."
       ],
-      "text": "Tu grande sufrimiento da\nvida al transgresor.\nMi culpa fue terrible,\nmas te agobió a ti.",
+      "text": "Tu grande sufrimiento da vida al transgresor.\nMi culpa fue terrible, mas te agobió a ti.",
       "rawTimestamp": "00:56:00",
       "startMs": 56000,
       "endMs": 80000,
@@ -82,12 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Ante tus pies me rindo,",
-        "amado Salvador.",
-        "pidiendo, arrepentido,",
-        "me des tu gracia hoy."
+        "Ante tus pies me rindo, amado Salvador.",
+        "Pidiendo, arrepentido, me des tu gracia hoy."
       ],
-      "text": "Ante tus pies me rindo,\namado Salvador.\npidiendo, arrepentido,\nme des tu gracia hoy.",
+      "text": "Ante tus pies me rindo, amado Salvador.\nPidiendo, arrepentido, me des tu gracia hoy.",
       "rawTimestamp": "01:20:00",
       "startMs": 80000,
       "endMs": 104000,
@@ -98,12 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "iOh!, ¿cómo agradecerte,",
-        "querido y buen Jesús,",
-        "por toda tu angustia,",
-        "portu dolor sin fin?"
+        "¡Oh!, ¿cómo agradecerte, querido y buen Jesús,",
+        "por toda tu angustia, por tu dolor si fin?"
       ],
-      "text": "iOh!, ¿cómo agradecerte,\nquerido y buen Jesús,\npor toda tu angustia,\nportu dolor sin fin?",
+      "text": "¡Oh!, ¿cómo agradecerte, querido y buen Jesús,\npor toda tu angustia, por tu dolor si fin?",
       "rawTimestamp": "01:44:00",
       "startMs": 104000,
       "endMs": 128000,
@@ -114,12 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "Hazme un fiel hijo tuyo,",
-        "sostenme, mi Señor.",
-        "Que nunca te abandone,",
-        "precioso Redentor."
+        "Hazme un fiel hijo tuyo, sostenme, mi Señor.",
+        "Que nunca te abandone, precioso Redentor."
       ],
-      "text": "Hazme un fiel hijo tuyo,\nsostenme, mi Señor.\nQue nunca te abandone,\nprecioso Redentor.",
+      "text": "Hazme un fiel hijo tuyo, sostenme, mi Señor.\nQue nunca te abandone, precioso Redentor.",
       "rawTimestamp": "02:08:00",
       "startMs": 128000,
       "endMs": 157936,

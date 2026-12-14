@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Cuando aquí los afanes de mi vida",
-        "cesen ya",
+        "Cuando aquí los afanes de mi vida cesen ya",
         "y amanezca bella aurora celestial,"
       ],
-      "text": "Cuando aquí los afanes de mi vida\ncesen ya\ny amanezca bella aurora celestial,",
+      "text": "Cuando aquí los afanes de mi vida cesen ya\ny amanezca bella aurora celestial,",
       "rawTimestamp": "00:12:00",
       "startMs": 12000,
       "endMs": 25000,
@@ -49,11 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "en las playas eternas mi llegada",
-        "esperará",
+        "en las playas eternas mi llegada esperará",
         "el Señor con bienvenida paternal."
       ],
-      "text": "en las playas eternas mi llegada\nesperará\nel Señor con bienvenida paternal.",
+      "text": "en las playas eternas mi llegada esperará\nel Señor con bienvenida paternal.",
       "rawTimestamp": "00:25:00",
       "startMs": 25000,
       "endMs": 38000,
@@ -80,12 +78,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "iOh!, qué gozo supremo cuando",
-        "pueda ver su faz",
-        "y en eterna vida estar con mi",
-        "Señor;"
+        "¡Oh!, qué gozo supremo cuando pueda ver su faz",
+        "y en eterna vida estar con mi Señor;"
       ],
-      "text": "iOh!, qué gozo supremo cuando\npueda ver su faz\ny en eterna vida estar con mi\nSeñor;",
+      "text": "¡Oh!, qué gozo supremo cuando pueda ver su faz\ny en eterna vida estar con mi Señor;",
       "rawTimestamp": "01:05:00",
       "startMs": 65000,
       "endMs": 78000,
@@ -96,12 +92,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "de su lado ya nunca me podrán",
-        "quitar jamás",
-        "los halagos de mi artero",
-        "tentador."
+        "de su lado ya nunca me podrán quitar jamás",
+        "los halagos de mi artero tentador."
       ],
-      "text": "de su lado ya nunca me podrán\nquitar jamás\nlos halagos de mi artero\ntentador.",
+      "text": "de su lado ya nunca me podrán quitar jamás\nlos halagos de mi artero tentador.",
       "rawTimestamp": "01:18:00",
       "startMs": 78000,
       "endMs": 92000,
@@ -128,12 +122,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "He de ver a los míos que en la",
-        "tierra ya perdí",
-        "cuando en brazos de la muerte",
-        "los dejé;"
+        "He de ver a los míos que en la tierra ya perdí",
+        "cuando en brazos de la muerte los dejé;"
       ],
-      "text": "He de ver a los míos que en la\ntierra ya perdí\ncuando en brazos de la muerte\nlos dejé;",
+      "text": "He de ver a los míos que en la tierra ya perdí\ncuando en brazos de la muerte los dejé;",
       "rawTimestamp": "01:58:00",
       "startMs": 118000,
       "endMs": 131000,
@@ -144,11 +136,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "y aunque de ellos entonces con",
-        "dolor me despedí,",
+        "y aunque de ellos entonces con dolor me despedí,",
         "junto al trono de Jesús los hallaré."
       ],
-      "text": "y aunque de ellos entonces con\ndolor me despedí,\njunto al trono de Jesús los hallaré.",
+      "text": "y aunque de ellos entonces con dolor me despedí,\njunto al trono de Jesús los hallaré.",
       "rawTimestamp": "02:11:00",
       "startMs": 131000,
       "endMs": 144000,
@@ -175,12 +166,10 @@
       "kind": "stanza",
       "label": "Estrofa 7",
       "lines": [
-        "Al entrar por las puertas,",
-        "en la célica ciudad,",
-        "me uniré con los que allá",
-        "triunfantes van;"
+        "Al entrar por las puertas, en la célica ciudad,",
+        "me uniré con los que allá triunfantes van;"
       ],
-      "text": "Al entrar por las puertas,\nen la célica ciudad,\nme uniré con los que allá\ntriunfantes van;",
+      "text": "Al entrar por las puertas, en la célica ciudad,\nme uniré con los que allá triunfantes van;",
       "rawTimestamp": "02:51:00",
       "startMs": 171000,
       "endMs": 184000,
@@ -191,11 +180,10 @@
       "kind": "stanza",
       "label": "Estrofa 7",
       "lines": [
-        "y del himno que alabe de mi Dios",
-        "la majestad,",
+        "y del himno que alabe de mi Dios la majestad,",
         "los acentos por los siglos sonarán."
       ],
-      "text": "y del himno que alabe de mi Dios\nla majestad,\nlos acentos por los siglos sonarán.",
+      "text": "y del himno que alabe de mi Dios la majestad,\nlos acentos por los siglos sonarán.",
       "rawTimestamp": "03:04:00",
       "startMs": 184000,
       "endMs": 197000,

@@ -37,9 +37,9 @@
         "Al Calvario, solo, Jesús ascendió",
         "llevando pesada cruz,",
         "y al morir en ella al mortal dejó",
-        "un fanal de gloriosa luz."
+        "un fanal de gloriosa luz,"
       ],
-      "text": "Al Calvario, solo, Jesús ascendió\nllevando pesada cruz,\ny al morir en ella al mortal dejó\nun fanal de gloriosa luz.",
+      "text": "Al Calvario, solo, Jesús ascendió\nllevando pesada cruz,\ny al morir en ella al mortal dejó\nun fanal de gloriosa luz,",
       "rawTimestamp": "00:25:00",
       "startMs": 25000,
       "endMs": 50000,
@@ -52,10 +52,10 @@
       "lines": [
         "La cruz solo me guiará,",
         "la cruz solo me guiará;",
-        "a mi hogar de paz y etemo amor,",
-        "la cruz solo me guiará."
+        "a mi hogar de paz y eterno amor,",
+        "la cruz solo me guiará,"
       ],
-      "text": "La cruz solo me guiará,\nla cruz solo me guiará;\na mi hogar de paz y etemo amor,\nla cruz solo me guiará.",
+      "text": "La cruz solo me guiará,\nla cruz solo me guiará;\na mi hogar de paz y eterno amor,\nla cruz solo me guiará,",
       "rawTimestamp": "00:50:00",
       "startMs": 50000,
       "endMs": 76000,
@@ -66,11 +66,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "En la cruztan solo el alma",
-        "hallará",
+        "En la cruz tan solo el alma hallará",
         "la fuente de inspiración;"
       ],
-      "text": "En la cruztan solo el alma\nhallará\nla fuente de inspiración;",
+      "text": "En la cruz tan solo el alma hallará\nla fuente de inspiración;",
       "rawTimestamp": "01:16:00",
       "startMs": 76000,
       "endMs": 89000,
@@ -81,12 +80,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "nada grande y digno en",
-        "el mundo habrá",
-        "que en la cruz no halle",
-        "aprobación."
+        "nada grande y digno en el mundo habrá",
+        "que en la cruz no halle aprobación."
       ],
-      "text": "nada grande y digno en\nel mundo habrá\nque en la cruz no halle\naprobación.",
+      "text": "nada grande y digno en el mundo habrá\nque en la cruz no halle aprobación.",
       "rawTimestamp": "01:29:00",
       "startMs": 89000,
       "endMs": 100000,
@@ -99,10 +96,10 @@
       "lines": [
         "La cruz solo me guiará,",
         "la cruz solo me guiará;",
-        "a mi hogar de paz y etemo amor,",
-        "la cruz solo me guiará."
+        "a mi hogar de paz y eterno amor,",
+        "la cruz solo me guiará,"
       ],
-      "text": "La cruz solo me guiará,\nla cruz solo me guiará;\na mi hogar de paz y etemo amor,\nla cruz solo me guiará.",
+      "text": "La cruz solo me guiará,\nla cruz solo me guiará;\na mi hogar de paz y eterno amor,\nla cruz solo me guiará,",
       "rawTimestamp": "01:40:00",
       "startMs": 100000,
       "endMs": 127000,
@@ -113,11 +110,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Yo por ella voy a mi hogar",
-        "celestial,",
+        "Yo por ella voy a mi hogar celestial,",
         "el rumbo marcando está;"
       ],
-      "text": "Yo por ella voy a mi hogar\ncelestial,\nel rumbo marcando está;",
+      "text": "Yo por ella voy a mi hogar celestial,\nel rumbo marcando está;",
       "rawTimestamp": "02:07:00",
       "startMs": 127000,
       "endMs": 139000,
@@ -129,10 +125,9 @@
       "label": "Estrofa 3",
       "lines": [
         "en mi oscura vida será el fanal",
-        "ya su luz mi alma siempre",
-        "irá."
+        "y a su luz mi alma siempre irá."
       ],
-      "text": "en mi oscura vida será el fanal\nya su luz mi alma siempre\nirá.",
+      "text": "en mi oscura vida será el fanal\ny a su luz mi alma siempre irá.",
       "rawTimestamp": "02:19:00",
       "startMs": 139000,
       "endMs": 151000,
@@ -145,10 +140,10 @@
       "lines": [
         "La cruz solo me guiará,",
         "la cruz solo me guiará;",
-        "a mi hogar de paz y etemo amor,",
-        "la cruz solo me guiará."
+        "a mi hogar de paz y eterno amor,",
+        "la cruz solo me guiará,"
       ],
-      "text": "La cruz solo me guiará,\nla cruz solo me guiará;\na mi hogar de paz y etemo amor,\nla cruz solo me guiará.",
+      "text": "La cruz solo me guiará,\nla cruz solo me guiará;\na mi hogar de paz y eterno amor,\nla cruz solo me guiará,",
       "rawTimestamp": "02:31:00",
       "startMs": 151000,
       "endMs": 185913,

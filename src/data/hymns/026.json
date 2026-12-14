@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Aquí reunidos en tu santo",
-        "nombre",
-        "rogamos nos des tu divino",
-        "perdón."
+        "Aquí reunidos en tu santo nombre",
+        "rogamos nos des tu divino perdón."
       ],
-      "text": "Aquí reunidos en tu santo\nnombre\nrogamos nos des tu divino\nperdón.",
+      "text": "Aquí reunidos en tu santo nombre\nrogamos nos des tu divino perdón.",
       "rawTimestamp": "00:07:00",
       "startMs": 7000,
       "endMs": 24000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Perdido, afligido se siente el",
-        "hombre,",
-        "mas gracias, oh Jesús, por la",
-        "salvación."
+        "Perdido, afligido se siente el hombre,",
+        "mas gracias, oh Jesús, por la salvación."
       ],
-      "text": "Perdido, afligido se siente el\nhombre,\nmas gracias, oh Jesús, por la\nsalvación.",
+      "text": "Perdido, afligido se siente el hombre,\nmas gracias, oh Jesús, por la salvación.",
       "rawTimestamp": "00:24:00",
       "startMs": 24000,
       "endMs": 40000,
@@ -66,12 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Es Cristo Jesús nuestro eterno",
-        "amparo.",
-        "Ordena y mantiene su reino",
-        "de amor."
+        "Es Cristo Jesús nuestro eterno amparo.",
+        "Ordena y mantiene su reino de amor."
       ],
-      "text": "Es Cristo Jesús nuestro eterno\namparo.\nOrdena y mantiene su reino\nde amor.",
+      "text": "Es Cristo Jesús nuestro eterno amparo.\nOrdena y mantiene su reino de amor.",
       "rawTimestamp": "00:40:00",
       "startMs": 40000,
       "endMs": 56000,
@@ -82,12 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Nos muestra el camino con",
-        "célico faro,",
-        "nos guarda y nos protege.",
-        "iGloria al Señor!"
+        "Nos muestra el camino con célico faro,",
+        "nos guarda y nos protege. ¡Gloria al Señor!"
       ],
-      "text": "Nos muestra el camino con\ncélico faro,\nnos guarda y nos protege.\niGloria al Señor!",
+      "text": "Nos muestra el camino con célico faro,\nnos guarda y nos protege. ¡Gloria al Señor!",
       "rawTimestamp": "00:56:00",
       "startMs": 56000,
       "endMs": 73000,
@@ -99,10 +91,9 @@
       "label": "Estrofa 5",
       "lines": [
         "Con voces alegres te glorificamos.",
-        "iOh, Cristo, sé tú nuestro gran",
-        "Protector!"
+        "¡Oh, Cristo, sé tú nuestro gran Protector!"
       ],
-      "text": "Con voces alegres te glorificamos.\niOh, Cristo, sé tú nuestro gran\nProtector!",
+      "text": "Con voces alegres te glorificamos.\n¡Oh, Cristo, sé tú nuestro gran Protector!",
       "rawTimestamp": "01:13:00",
       "startMs": 73000,
       "endMs": 88000,
@@ -113,12 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "Contigo en las luchas victorias",
-        "ganamos.",
-        "iTu nombre sea honrado, oh",
-        "Salvador!"
+        "Contigo en las luchas victorias ganamos.",
+        "¡Tu nombre sea honrado, oh Salvador!"
       ],
-      "text": "Contigo en las luchas victorias\nganamos.\niTu nombre sea honrado, oh\nSalvador!",
+      "text": "Contigo en las luchas victorias ganamos.\n¡Tu nombre sea honrado, oh Salvador!",
       "rawTimestamp": "01:28:00",
       "startMs": 88000,
       "endMs": 111621,

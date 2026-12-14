@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Ama a tus prójimos, piensa en sus",
-        "almas,",
+        "Ama a tus prójimos, piensa en sus almas,",
         "diles la historia de Cristo, el Señor;"
       ],
-      "text": "Ama a tus prójimos, piensa en sus\nalmas,\ndiles la historia de Cristo, el Señor;",
+      "text": "Ama a tus prójimos, piensa en sus almas,\ndiles la historia de Cristo, el Señor;",
       "rawTimestamp": "00:11:00",
       "startMs": 11000,
       "endMs": 24000,
@@ -63,12 +62,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Salva al incrédulo,",
-        "mira el peligro;",
-        "Dios le perdonará,",
-        "Dios le amará."
+        "Salva al incrédulo, mira el peligro;",
+        "Dios le perdonará, Dios le amará."
       ],
-      "text": "Salva al incrédulo,\nmira el peligro;\nDios le perdonará,\nDios le amará.",
+      "text": "Salva al incrédulo, mira el peligro;\nDios le perdonará, Dios le amará.",
       "rawTimestamp": "00:37:00",
       "startMs": 37000,
       "endMs": 50000,
@@ -79,11 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Aunque le digan \"No\", Dios los",
-        "espera",
+        "Aunque le digan “No”, Dios los espera",
         "y con amor les ofrece salud."
       ],
-      "text": "Aunque le digan \"No\", Dios los\nespera\ny con amor les ofrece salud.",
+      "text": "Aunque le digan “No”, Dios los espera\ny con amor les ofrece salud.",
       "rawTimestamp": "00:50:00",
       "startMs": 50000,
       "endMs": 64000,
@@ -94,11 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Si claman al Señor, él los",
-        "perdona",
+        "Si claman al Señor, él los perdona",
         "y los protege con solicitud."
       ],
-      "text": "Si claman al Señor, él los\nperdona\ny los protege con solicitud.",
+      "text": "Si claman al Señor, él los perdona\ny los protege con solicitud.",
       "rawTimestamp": "01:04:00",
       "startMs": 64000,
       "endMs": 76000,
@@ -109,12 +104,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Salva al incrédulo,",
-        "mira el peligro;",
-        "Dios le perdonará,",
-        "Dios le amará."
+        "Salva al incrédulo, mira el peligro;",
+        "Dios le perdonará, Dios le amará."
       ],
-      "text": "Salva al incrédulo,\nmira el peligro;\nDios le perdonará,\nDios le amará.",
+      "text": "Salva al incrédulo, mira el peligro;\nDios le perdonará, Dios le amará.",
       "rawTimestamp": "01:16:00",
       "startMs": 76000,
       "endMs": 90000,
@@ -141,12 +134,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Salva al incrédulo,",
-        "mira el peligro;",
-        "Dios le perdonará,",
-        "Dios le amará."
+        "Salva al incrédulo, mira el peligro;",
+        "Dios le perdonará, Dios le amará."
       ],
-      "text": "Salva al incrédulo,\nmira el peligro;\nDios le perdonará,\nDios le amará.",
+      "text": "Salva al incrédulo, mira el peligro;\nDios le perdonará, Dios le amará.",
       "rawTimestamp": "01:56:00",
       "startMs": 116000,
       "endMs": 129000,
@@ -157,13 +148,12 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "Salva a tus prójimos; Cristo te",
-        "ayuda;",
+        "Salva a tus prójimos; Cristo te ayuda;",
         "fuerza de Dios será tuya en verdad.",
         "Él te bendecirá en tus esfuerzos;",
-        "con él disfrutarás la eternidad"
+        "con él disfrutarás la eternidad."
       ],
-      "text": "Salva a tus prójimos; Cristo te\nayuda;\nfuerza de Dios será tuya en verdad.\nÉl te bendecirá en tus esfuerzos;\ncon él disfrutarás la eternidad",
+      "text": "Salva a tus prójimos; Cristo te ayuda;\nfuerza de Dios será tuya en verdad.\nÉl te bendecirá en tus esfuerzos;\ncon él disfrutarás la eternidad.",
       "rawTimestamp": "02:09:00",
       "startMs": 129000,
       "endMs": 155000,
@@ -174,12 +164,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Salva al incrédulo,",
-        "mira el peligro;",
-        "Dios le perdonará,",
-        "Dios le amará."
+        "Salva al incrédulo, mira el peligro;",
+        "Dios le perdonará, Dios le amará."
       ],
-      "text": "Salva al incrédulo,\nmira el peligro;\nDios le perdonará,\nDios le amará.",
+      "text": "Salva al incrédulo, mira el peligro;\nDios le perdonará, Dios le amará.",
       "rawTimestamp": "02:35:00",
       "startMs": 155000,
       "endMs": 172042,

@@ -35,11 +35,11 @@
       "label": "Estrofa 1",
       "lines": [
         "Cristo, Rey omnipotente,",
-        "vi ctorioso ascendió;",
+        "victorioso ascendió;",
         "con sus manos extendidas",
         "impartiendo bendición."
       ],
-      "text": "Cristo, Rey omnipotente,\nvi ctorioso ascendió;\ncon sus manos extendidas\nimpartiendo bendición.",
+      "text": "Cristo, Rey omnipotente,\nvictorioso ascendió;\ncon sus manos extendidas\nimpartiendo bendición.",
       "rawTimestamp": "00:08:00",
       "startMs": 8000,
       "endMs": 29000,
@@ -65,12 +65,12 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Vio Daniel la hora delJuicio",
+        "Vio Daniel la hora del Juicio",
         "y los libros del Señor.",
         "En su trono Dios espera",
         "que descienda el Redentor."
       ],
-      "text": "Vio Daniel la hora delJuicio\ny los libros del Señor.\nEn su trono Dios espera\nque descienda el Redentor.",
+      "text": "Vio Daniel la hora del Juicio\ny los libros del Señor.\nEn su trono Dios espera\nque descienda el Redentor.",
       "rawTimestamp": "00:44:00",
       "startMs": 44000,
       "endMs": 64000,
@@ -98,11 +98,10 @@
       "lines": [
         "Cúmplese lo revelado,",
         "la trompeta suena ya.",
-        "Buenos, malos, se",
-        "deslumbran",
+        "Buenos, malos, se deslumbran",
         "al mirar su majestad."
       ],
-      "text": "Cúmplese lo revelado,\nla trompeta suena ya.\nBuenos, malos, se\ndeslumbran\nal mirar su majestad.",
+      "text": "Cúmplese lo revelado,\nla trompeta suena ya.\nBuenos, malos, se deslumbran\nal mirar su majestad.",
       "rawTimestamp": "01:20:00",
       "startMs": 80000,
       "endMs": 100000,

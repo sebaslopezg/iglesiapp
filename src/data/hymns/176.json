@@ -50,12 +50,12 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Hoy escucha el coro, oye las",
-        "trompetas.",
-        "Hoy escucha el coro que anuncia",
-        "al Señor."
+        "Hoy escucha el coro,",
+        "oye las trompetas.",
+        "Hoy escucha el coro",
+        "que anuncia al Señor."
       ],
-      "text": "Hoy escucha el coro, oye las\ntrompetas.\nHoy escucha el coro que anuncia\nal Señor.",
+      "text": "Hoy escucha el coro,\noye las trompetas.\nHoy escucha el coro\nque anuncia al Señor.",
       "rawTimestamp": "00:28:00",
       "startMs": 28000,
       "endMs": 42000,
@@ -82,12 +82,12 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Hoy escucha el coro, oye las",
-        "trompetas.",
-        "Hoy escucha el coro que anuncia",
-        "al Señor."
+        "Hoy escucha el coro,",
+        "oye las trompetas.",
+        "Hoy escucha el coro",
+        "que anuncia al Señor."
       ],
-      "text": "Hoy escucha el coro, oye las\ntrompetas.\nHoy escucha el coro que anuncia\nal Señor.",
+      "text": "Hoy escucha el coro,\noye las trompetas.\nHoy escucha el coro\nque anuncia al Señor.",
       "rawTimestamp": "00:56:00",
       "startMs": 56000,
       "endMs": 71000,
@@ -100,10 +100,10 @@
       "lines": [
         "Es Gabriel el que proclama",
         "y nosotros cantaremos:",
-        "\"Los pesares terminaron\".",
+        "“Los pesares terminaron”.",
         "Falta poco ya."
       ],
-      "text": "Es Gabriel el que proclama\ny nosotros cantaremos:\n\"Los pesares terminaron\".\nFalta poco ya.",
+      "text": "Es Gabriel el que proclama\ny nosotros cantaremos:\n“Los pesares terminaron”.\nFalta poco ya.",
       "rawTimestamp": "01:11:00",
       "startMs": 71000,
       "endMs": 85000,
@@ -114,12 +114,12 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Hoy escucha el coro, oye las",
-        "trompetas.",
-        "Hoy escucha el coro que anuncia",
-        "al Señor."
+        "Hoy escucha el coro,",
+        "oye las trompetas.",
+        "Hoy escucha el coro",
+        "que anuncia al Señor."
       ],
-      "text": "Hoy escucha el coro, oye las\ntrompetas.\nHoy escucha el coro que anuncia\nal Señor.",
+      "text": "Hoy escucha el coro,\noye las trompetas.\nHoy escucha el coro\nque anuncia al Señor.",
       "rawTimestamp": "01:25:00",
       "startMs": 85000,
       "endMs": 104777,

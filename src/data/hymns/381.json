@@ -35,11 +35,11 @@
       "label": "Estrofa 1",
       "lines": [
         "De mañana, veo su faz;",
-        "en la tarde, me da solaz;",
+        "en la tarde, me da solaz",
         "siendo oscuro, su voz da luz;",
-        "por doquiera yo voy con Jesú"
+        "por doquiera yo voy con Jesús."
       ],
-      "text": "De mañana, veo su faz;\nen la tarde, me da solaz;\nsiendo oscuro, su voz da luz;\npor doquiera yo voy con Jesú",
+      "text": "De mañana, veo su faz;\nen la tarde, me da solaz\nsiendo oscuro, su voz da luz;\npor doquiera yo voy con Jesús.",
       "rawTimestamp": "00:11:00",
       "startMs": 11000,
       "endMs": 47464,

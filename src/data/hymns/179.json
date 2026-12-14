@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "iCristo viene! Aquel día se acerca,",
-        "bien lo sé.",
-        "Renovemos la esperanza y",
-        "afirmemos nuestra fe."
+        "¡Cristo viene! Aquel día se acerca, bien lo sé.",
+        "Renovemos la esperanza y afirmemos nuestra fe."
       ],
-      "text": "iCristo viene! Aquel día se acerca,\nbien lo sé.\nRenovemos la esperanza y\nafirmemos nuestra fe.",
+      "text": "¡Cristo viene! Aquel día se acerca, bien lo sé.\nRenovemos la esperanza y afirmemos nuestra fe.",
       "rawTimestamp": "00:15:00",
       "startMs": 15000,
       "endMs": 37000,
@@ -50,11 +48,11 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "iCristo viene! iCristo viene!",
-        "iVen, oh Príncipe de paz! iVen,",
-        "oh Príncipe de paz!"
+        "¡Cristo viene! ¡Cristo viene!",
+        "¡Ven, oh Príncipe de paz!",
+        "¡Ven, oh Príncipe de paz!"
       ],
-      "text": "iCristo viene! iCristo viene!\niVen, oh Príncipe de paz! iVen,\noh Príncipe de paz!",
+      "text": "¡Cristo viene! ¡Cristo viene!\n¡Ven, oh Príncipe de paz!\n¡Ven, oh Príncipe de paz!",
       "rawTimestamp": "00:37:00",
       "startMs": 37000,
       "endMs": 54000,
@@ -65,12 +63,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "De una cruz, dolor y angustia",
-        "nuestra tierra puede hablar.",
-        "Pero mirará tu gloria, cuando",
-        "vuelvas a reinar."
+        "De una cruz, dolor y angustia nuestra tierra puede hablar.",
+        "Pero mirará tu gloria, cuando vuelvas a reinar."
       ],
-      "text": "De una cruz, dolor y angustia\nnuestra tierra puede hablar.\nPero mirará tu gloria, cuando\nvuelvas a reinar.",
+      "text": "De una cruz, dolor y angustia nuestra tierra puede hablar.\nPero mirará tu gloria, cuando vuelvas a reinar.",
       "rawTimestamp": "00:54:00",
       "startMs": 54000,
       "endMs": 76000,
@@ -81,11 +77,11 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "iCristo viene! iCristo viene!",
-        "iVen, eterno Rey de luz! iVen,",
-        "eterno Rey de luz!"
+        "¡Cristo viene! ¡Cristo viene!",
+        "¡Ven, eterno Rey de luz!",
+        "¡Ven, eterno Rey de luz!"
       ],
-      "text": "iCristo viene! iCristo viene!\niVen, eterno Rey de luz! iVen,\neterno Rey de luz!",
+      "text": "¡Cristo viene! ¡Cristo viene!\n¡Ven, eterno Rey de luz!\n¡Ven, eterno Rey de luz!",
       "rawTimestamp": "01:16:00",
       "startMs": 76000,
       "endMs": 92000,
@@ -96,12 +92,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "La bendita esperanza vibra en",
-        "nuestro corazón.",
-        "Compartamos nuestro gozo,",
-        "entonemos la canción:"
+        "La bendita esperanza vibra en nuestro corazón.",
+        "Compartamos nuestro gozo, entonemos la canción:"
       ],
-      "text": "La bendita esperanza vibra en\nnuestro corazón.\nCompartamos nuestro gozo,\nentonemos la canción:",
+      "text": "La bendita esperanza vibra en nuestro corazón.\nCompartamos nuestro gozo, entonemos la canción:",
       "rawTimestamp": "01:32:00",
       "startMs": 92000,
       "endMs": 114000,
@@ -112,11 +106,11 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "iCristo viene! iCristo viene!",
-        "iVen muy pronto, mi Jesús! iVen",
-        "muy pronto, mi Jesús!"
+        "¡Cristo viene! ¡Cristo viene!",
+        "¡Ven muy pronto, mi Jesús!",
+        "¡Ven muy pronto, mi Jesús!"
       ],
-      "text": "iCristo viene! iCristo viene!\niVen muy pronto, mi Jesús! iVen\nmuy pronto, mi Jesús!",
+      "text": "¡Cristo viene! ¡Cristo viene!\n¡Ven muy pronto, mi Jesús!\n¡Ven muy pronto, mi Jesús!",
       "rawTimestamp": "01:54:00",
       "startMs": 114000,
       "endMs": 136150,

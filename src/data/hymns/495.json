@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Amar a alguien con más intenso",
-        "amor,",
+        "Amar a alguien con más intenso amor,",
         "y hoy guiar al que errante va;"
       ],
-      "text": "Amar a alguien con más intenso\namor,\ny hoy guiar al que errante va;",
+      "text": "Amar a alguien con más intenso amor,\ny hoy guiar al que errante va;",
       "rawTimestamp": "00:28:00",
       "startMs": 28000,
       "endMs": 44000,
@@ -49,11 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "orar con noble pensamiento a",
-        "Dios",
+        "orar con noble pensamiento a Dios",
         "y un dulce sonreír,"
       ],
-      "text": "orar con noble pensamiento a\nDios\ny un dulce sonreír,",
+      "text": "orar con noble pensamiento a Dios\ny un dulce sonreír,",
       "rawTimestamp": "00:44:00",
       "startMs": 44000,
       "endMs": 55000,
@@ -78,12 +76,11 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Buscar verdad cual ciego busca",
-        "luz;",
+        "Buscar verdad cual ciego busca luz;",
         "hacer mejor desde el amanecer;",
         "cuidar mi corazón para Jesús;"
       ],
-      "text": "Buscar verdad cual ciego busca\nluz;\nhacer mejor desde el amanecer;\ncuidar mi corazón para Jesús;",
+      "text": "Buscar verdad cual ciego busca luz;\nhacer mejor desde el amanecer;\ncuidar mi corazón para Jesús;",
       "rawTimestamp": "01:07:00",
       "startMs": 67000,
       "endMs": 89000,
@@ -95,10 +92,10 @@
       "label": "Estrofa 2",
       "lines": [
         "y a su divina voz,",
-        "si (lama, responder,",
+        "si llama, responder,",
         "es mi deber."
       ],
-      "text": "y a su divina voz,\nsi (lama, responder,\nes mi deber.",
+      "text": "y a su divina voz,\nsi llama, responder,\nes mi deber.",
       "rawTimestamp": "01:29:00",
       "startMs": 89000,
       "endMs": 106000,
@@ -110,11 +107,10 @@
       "label": "Estrofa 3",
       "lines": [
         "Luego, al comparecer ante él allí,",
-        "cuando acabada aquí mi obra",
-        "esté,",
+        "cuando acabada aquí mi obra esté,",
         "le rendiré homenaje a sus pies,"
       ],
-      "text": "Luego, al comparecer ante él allí,\ncuando acabada aquí mi obra\nesté,\nle rendiré homenaje a sus pies,",
+      "text": "Luego, al comparecer ante él allí,\ncuando acabada aquí mi obra esté,\nle rendiré homenaje a sus pies,",
       "rawTimestamp": "01:46:00",
       "startMs": 106000,
       "endMs": 128000,

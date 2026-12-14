@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Condúceme, Maestro, por tu",
-        "bondad,",
+        "Condúceme, Maestro, por tu bondad,",
         "y así jamás me falte seguridad;"
       ],
-      "text": "Condúceme, Maestro, por tu\nbondad,\ny así jamás me falte seguridad;",
+      "text": "Condúceme, Maestro, por tu bondad,\ny así jamás me falte seguridad;",
       "rawTimestamp": "00:12:00",
       "startMs": 12000,
       "endMs": 33000,
@@ -49,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "no puedo un solo paso sin ti",
-        "andar;",
-        "oh, mi Jesús, sé siempre mi",
-        "Luminar."
+        "no puedo un solo paso sin ti andar;",
+        "oh, mi Jesús, sé siempre mi Luminar."
       ],
-      "text": "no puedo un solo paso sin ti\nandar;\noh, mi Jesús, sé siempre mi\nLuminar.",
+      "text": "no puedo un solo paso sin ti andar;\noh, mi Jesús, sé siempre mi Luminar.",
       "rawTimestamp": "00:33:00",
       "startMs": 33000,
       "endMs": 54000,
@@ -79,12 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "que halle en ti reposo allá en la",
-        "cruz,",
-        "que siempre me halle cerca de ti,",
-        "Jesús."
+        "que halle en ti reposo allá en la cruz,",
+        "que siempre me halle cerca de ti, Jesús."
       ],
-      "text": "que halle en ti reposo allá en la\ncruz,\nque siempre me halle cerca de ti,\nJesús.",
+      "text": "que halle en ti reposo allá en la cruz,\nque siempre me halle cerca de ti, Jesús.",
       "rawTimestamp": "01:14:00",
       "startMs": 74000,
       "endMs": 96000,
@@ -95,12 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Y cuando fuerte azote la",
-        "tempestad,",
-        "y al alma desanime la",
-        "adversidad,"
+        "Y cuando fuerte azote la tempestad,",
+        "y al alma desanime la adversidad,"
       ],
-      "text": "Y cuando fuerte azote la\ntempestad,\ny al alma desanime la\nadversidad,",
+      "text": "Y cuando fuerte azote la tempestad,\ny al alma desanime la adversidad,",
       "rawTimestamp": "01:36:00",
       "startMs": 96000,
       "endMs": 116000,
@@ -111,11 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "condúceme, Maestro, portu",
-        "bondad,",
+        "condúceme, Maestro, por tu bondad,",
         "y así jamás me falte seguridad."
       ],
-      "text": "condúceme, Maestro, portu\nbondad,\ny así jamás me falte seguridad.",
+      "text": "condúceme, Maestro, por tu bondad,\ny así jamás me falte seguridad.",
       "rawTimestamp": "01:56:00",
       "startMs": 116000,
       "endMs": 143177,

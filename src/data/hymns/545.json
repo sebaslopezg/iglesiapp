@@ -50,12 +50,12 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Santo sábado de paz,",
+        "¡Santo sábado de paz,",
         "bendecido del Señor!",
         "Siempre el sábado será",
         "monumento de su amor."
       ],
-      "text": "Santo sábado de paz,\nbendecido del Señor!\nSiempre el sábado será\nmonumento de su amor.",
+      "text": "¡Santo sábado de paz,\nbendecido del Señor!\nSiempre el sábado será\nmonumento de su amor.",
       "rawTimestamp": "00:32:00",
       "startMs": 32000,
       "endMs": 55000,
@@ -67,11 +67,11 @@
       "label": "Estrofa 3",
       "lines": [
         "Gran congoja hallará",
-        "quien del mundo siga en pos-",
+        "quien del mundo siga en pos.",
         "El perfecto gozo está",
         "en la paz que ofrece Dios."
       ],
-      "text": "Gran congoja hallará\nquien del mundo siga en pos-\nEl perfecto gozo está\nen la paz que ofrece Dios.",
+      "text": "Gran congoja hallará\nquien del mundo siga en pos.\nEl perfecto gozo está\nen la paz que ofrece Dios.",
       "rawTimestamp": "00:55:00",
       "startMs": 55000,
       "endMs": 79000,
@@ -82,12 +82,12 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Santo sábado de paz,",
+        "¡Santo sábado de paz,",
         "bendecido del Señor!",
         "Siempre el sábado será",
         "monumento de su amor."
       ],
-      "text": "Santo sábado de paz,\nbendecido del Señor!\nSiempre el sábado será\nmonumento de su amor.",
+      "text": "¡Santo sábado de paz,\nbendecido del Señor!\nSiempre el sábado será\nmonumento de su amor.",
       "rawTimestamp": "01:19:00",
       "startMs": 79000,
       "endMs": 102000,
@@ -114,12 +114,12 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "Santo sábado de paz,",
+        "¡Santo sábado de paz,",
         "bendecido del Señor!",
         "Siempre el sábado será",
         "monumento de su amor."
       ],
-      "text": "Santo sábado de paz,\nbendecido del Señor!\nSiempre el sábado será\nmonumento de su amor.",
+      "text": "¡Santo sábado de paz,\nbendecido del Señor!\nSiempre el sábado será\nmonumento de su amor.",
       "rawTimestamp": "02:06:00",
       "startMs": 126000,
       "endMs": 154723,

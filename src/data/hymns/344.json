@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Entonad un himno que alegre el",
-        "corazón,",
-        "vamos pronto a nuestro eterno",
-        "hogar;"
+        "Entonad un himno que alegre el corazón,",
+        "vamos pronto a nuestro eterno hogar;"
       ],
-      "text": "Entonad un himno que alegre el\ncorazón,\nvamos pronto a nuestro eterno\nhogar;",
+      "text": "Entonad un himno que alegre el corazón,\nvamos pronto a nuestro eterno hogar;",
       "rawTimestamp": "00:11:00",
       "startMs": 11000,
       "endMs": 23000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "porque pasará esta noche de",
-        "aflicción,",
-        "vamos pronto a nuestro eterno",
-        "hogar."
+        "porque pasará esta noche de aflicción,",
+        "vamos pronto a nuestro eterno hogar."
       ],
-      "text": "porque pasará esta noche de\naflicción,\nvamos pronto a nuestro eterno\nhogar.",
+      "text": "porque pasará esta noche de aflicción,\nvamos pronto a nuestro eterno hogar.",
       "rawTimestamp": "00:23:00",
       "startMs": 23000,
       "endMs": 34000,
@@ -68,12 +64,10 @@
       "lines": [
         "Vamos pronto, sí, vamos pronto, sí,",
         "a cruzar el fiero mar;",
-        "tras la tempestad, nos veremos",
-        "más allá;",
-        "vamos pronto a nuestro eterno",
-        "hogar."
+        "tras la tempestad, nos veremos más alla;",
+        "vamos pronto a nuestro eterno hogar."
       ],
-      "text": "Vamos pronto, sí, vamos pronto, sí,\na cruzar el fiero mar;\ntras la tempestad, nos veremos\nmás allá;\nvamos pronto a nuestro eterno\nhogar.",
+      "text": "Vamos pronto, sí, vamos pronto, sí,\na cruzar el fiero mar;\ntras la tempestad, nos veremos más alla;\nvamos pronto a nuestro eterno hogar.",
       "rawTimestamp": "00:34:00",
       "startMs": 34000,
       "endMs": 59000,
@@ -84,12 +78,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Cuanto pida Dios el fiel siervo",
-        "cumplirá,",
-        "vamos pronto a nuestro eterno",
-        "hogar;"
+        "Cuanto pida Dios el fiel siervo cumplirá,",
+        "vamos pronto a nuestro eterno hogar;"
       ],
-      "text": "Cuanto pida Dios el fiel siervo\ncumplirá,\nvamos pronto a nuestro eterno\nhogar;",
+      "text": "Cuanto pida Dios el fiel siervo cumplirá,\nvamos pronto a nuestro eterno hogar;",
       "rawTimestamp": "00:59:00",
       "startMs": 59000,
       "endMs": 71000,
@@ -100,12 +92,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "y su Espíritu nuevas fuerzas",
-        "nos dará,",
-        "vamos pronto a nuestro eterno",
-        "hogar."
+        "y su Espíritu nuevas fuerzas nos dará,",
+        "vamos pronto a nuestro eterno hogar."
       ],
-      "text": "y su Espíritu nuevas fuerzas\nnos dará,\nvamos pronto a nuestro eterno\nhogar.",
+      "text": "y su Espíritu nuevas fuerzas nos dará,\nvamos pronto a nuestro eterno hogar.",
       "rawTimestamp": "01:11:00",
       "startMs": 71000,
       "endMs": 83000,
@@ -118,12 +108,10 @@
       "lines": [
         "Vamos pronto, sí, vamos pronto, sí,",
         "a cruzar el fiero mar;",
-        "tras la tempestad, nos veremos",
-        "más allá;",
-        "vamos pronto a nuestro eterno",
-        "hogar."
+        "tras la tempestad, nos veremos más alla;",
+        "vamos pronto a nuestro eterno hogar."
       ],
-      "text": "Vamos pronto, sí, vamos pronto, sí,\na cruzar el fiero mar;\ntras la tempestad, nos veremos\nmás allá;\nvamos pronto a nuestro eterno\nhogar.",
+      "text": "Vamos pronto, sí, vamos pronto, sí,\na cruzar el fiero mar;\ntras la tempestad, nos veremos más alla;\nvamos pronto a nuestro eterno hogar.",
       "rawTimestamp": "01:23:00",
       "startMs": 83000,
       "endMs": 108000,
@@ -134,12 +122,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "Id a encaminar a los extraviados",
-        "pies,",
-        "vamos pronto a nuestro eterno",
-        "hogar;"
+        "Id a encaminar a los extraviados pies,",
+        "vamos pronto a nuestro eterno hogar;"
       ],
-      "text": "Id a encaminar a los extraviados\npies,\nvamos pronto a nuestro eterno\nhogar;",
+      "text": "Id a encaminar a los extraviados pies,\nvamos pronto a nuestro eterno hogar;",
       "rawTimestamp": "01:48:00",
       "startMs": 108000,
       "endMs": 120000,
@@ -150,12 +136,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "el amor de Cristo enseñad con",
-        "sencillez,",
-        "vamos pronto a nuestro eterno",
-        "hogar."
+        "el amor de Cristo enseñad con sencillez,",
+        "vamos pronto a nuestro eterno hogar."
       ],
-      "text": "el amor de Cristo enseñad con\nsencillez,\nvamos pronto a nuestro eterno\nhogar.",
+      "text": "el amor de Cristo enseñad con sencillez,\nvamos pronto a nuestro eterno hogar.",
       "rawTimestamp": "02:00:00",
       "startMs": 120000,
       "endMs": 132000,
@@ -168,12 +152,10 @@
       "lines": [
         "Vamos pronto, sí, vamos pronto, sí,",
         "a cruzar el fiero mar;",
-        "tras la tempestad, nos veremos",
-        "más allá;",
-        "vamos pronto a nuestro eterno",
-        "hogar."
+        "tras la tempestad, nos veremos más alla;",
+        "vamos pronto a nuestro eterno hogar."
       ],
-      "text": "Vamos pronto, sí, vamos pronto, sí,\na cruzar el fiero mar;\ntras la tempestad, nos veremos\nmás allá;\nvamos pronto a nuestro eterno\nhogar.",
+      "text": "Vamos pronto, sí, vamos pronto, sí,\na cruzar el fiero mar;\ntras la tempestad, nos veremos más alla;\nvamos pronto a nuestro eterno hogar.",
       "rawTimestamp": "02:12:00",
       "startMs": 132000,
       "endMs": 156000,
@@ -185,10 +167,9 @@
       "label": "Estrofa 7",
       "lines": [
         "Hay perfecta paz y reposo más allá,",
-        "vamos pronto a nuestro eterno",
-        "hogar;"
+        "vamos pronto a nuestro eterno hogar;"
       ],
-      "text": "Hay perfecta paz y reposo más allá,\nvamos pronto a nuestro eterno\nhogar;",
+      "text": "Hay perfecta paz y reposo más allá,\nvamos pronto a nuestro eterno hogar;",
       "rawTimestamp": "02:36:00",
       "startMs": 156000,
       "endMs": 168000,
@@ -199,12 +180,10 @@
       "kind": "stanza",
       "label": "Estrofa 7",
       "lines": [
-        "en la Tierra Nueva ya lágrimas no",
-        "habrá,",
-        "vamos pronto a nuestro eterno",
-        "hogar."
+        "en la Tierra Nueva ya lágrimas no habrá,",
+        "vamos pronto a nuestro eterno hogar."
       ],
-      "text": "en la Tierra Nueva ya lágrimas no\nhabrá,\nvamos pronto a nuestro eterno\nhogar.",
+      "text": "en la Tierra Nueva ya lágrimas no habrá,\nvamos pronto a nuestro eterno hogar.",
       "rawTimestamp": "02:48:00",
       "startMs": 168000,
       "endMs": 180000,
@@ -217,12 +196,10 @@
       "lines": [
         "Vamos pronto, sí, vamos pronto, sí,",
         "a cruzar el fiero mar;",
-        "tras la tempestad, nos veremos",
-        "más allá;",
-        "vamos pronto a nuestro eterno",
-        "hogar."
+        "tras la tempestad, nos veremos más alla;",
+        "vamos pronto a nuestro eterno hogar."
       ],
-      "text": "Vamos pronto, sí, vamos pronto, sí,\na cruzar el fiero mar;\ntras la tempestad, nos veremos\nmás allá;\nvamos pronto a nuestro eterno\nhogar.",
+      "text": "Vamos pronto, sí, vamos pronto, sí,\na cruzar el fiero mar;\ntras la tempestad, nos veremos más alla;\nvamos pronto a nuestro eterno hogar.",
       "rawTimestamp": "03:00:00",
       "startMs": 180000,
       "endMs": 211200,

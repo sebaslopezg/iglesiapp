@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Traían en silencio",
-        "presentes al Señor;",
-        "su amor humilde y puro",
-        "les daba gran valor;"
+        "Traían en silencio presentes al Señor;",
+        "su amor humilde y puro les daba gran valor;"
       ],
-      "text": "Traían en silencio\npresentes al Señor;\nsu amor humilde y puro\nles daba gran valor;",
+      "text": "Traían en silencio presentes al Señor;\nsu amor humilde y puro les daba gran valor;",
       "rawTimestamp": "00:16:00",
       "startMs": 16000,
       "endMs": 34000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "palabras de consuelo",
-        "y hechos de bondad;",
-        "Jesúslos recibía",
-        "porsu sinceridad."
+        "palabras de consuelo y hechos de bondad,",
+        "Jesús los recibía por su sinceridad."
       ],
-      "text": "palabras de consuelo\ny hechos de bondad;\nJesúslos recibía\nporsu sinceridad.",
+      "text": "palabras de consuelo y hechos de bondad,\nJesús los recibía por su sinceridad.",
       "rawTimestamp": "00:34:00",
       "startMs": 34000,
       "endMs": 52000,
@@ -66,11 +62,12 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "¿Quisieras daraffis!o",
-        "elmás precioso don?",
-        "mi-Maes!ro,"
+        "¿Quisieras dar a Cristo",
+        "el más precioso don?",
+        "Di: “Cristo, mi Maestro,",
+        "te doy mi corazón”."
       ],
-      "text": "¿Quisieras daraffis!o\nelmás precioso don?\nmi-Maes!ro,",
+      "text": "¿Quisieras dar a Cristo\nel más precioso don?\nDi: “Cristo, mi Maestro,\nte doy mi corazón”.",
       "rawTimestamp": "00:52:00",
       "startMs": 52000,
       "endMs": 70000,
@@ -81,12 +78,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Aparte de los otros",
-        "un pobre viador",
-        "miraba cómo daban",
-        "tributos al Señor."
+        "Aparte de los otros un pobre viador",
+        "miraba cómo daban tributos al Señor."
       ],
-      "text": "Aparte de los otros\nun pobre viador\nmiraba cómo daban\ntributos al Señor.",
+      "text": "Aparte de los otros un pobre viador\nmiraba cómo daban tributos al Señor.",
       "rawTimestamp": "01:10:00",
       "startMs": 70000,
       "endMs": 88000,
@@ -97,11 +92,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Él nada poseía;",
-        "sentíagran amor;",
-        "cuánto"
+        "Él nada poseía; sentía gran amor,",
+        "¡Y cuánto anhelaba dar algo de valor!"
       ],
-      "text": "Él nada poseía;\nsentíagran amor;\ncuánto",
+      "text": "Él nada poseía; sentía gran amor,\n¡Y cuánto anhelaba dar algo de valor!",
       "rawTimestamp": "01:28:00",
       "startMs": 88000,
       "endMs": 106000,
@@ -112,11 +106,12 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "¿Quisieras daraffis!o",
-        "elmás precioso don?",
-        "mi-Maes!ro,"
+        "¿Quisieras dar a Cristo",
+        "el más precioso don?",
+        "Di: “Cristo, mi Maestro,",
+        "te doy mi corazón”."
       ],
-      "text": "¿Quisieras daraffis!o\nelmás precioso don?\nmi-Maes!ro,",
+      "text": "¿Quisieras dar a Cristo\nel más precioso don?\nDi: “Cristo, mi Maestro,\nte doy mi corazón”.",
       "rawTimestamp": "01:46:00",
       "startMs": 106000,
       "endMs": 124000,
@@ -127,12 +122,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "\"Señor\"', clamó ell ombre,",
-        "\"aceptatú midon, y",
-        "acepttlo quetengo:",
-        "mitnste corazóntl:"
+        "“Señor”, clamó el hombre, “acepta tú mi don,",
+        "acepta lo que tengo: mi triste corazón”."
       ],
-      "text": "\"Señor\"', clamó ell ombre,\n\"aceptatú midon, y\nacepttlo quetengo:\nmitnste corazóntl:",
+      "text": "“Señor”, clamó el hombre, “acepta tú mi don,\nacepta lo que tengo: mi triste corazón”.",
       "rawTimestamp": "02:04:00",
       "startMs": 124000,
       "endMs": 142000,
@@ -143,11 +136,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "Le dijoel buen",
-        "al pobre viador",
-        "es este el"
+        "Le dijo el buen Maestro al pobre viador:",
+        "“De todos los presentes es este el mejor”."
       ],
-      "text": "Le dijoel buen\nal pobre viador\nes este el",
+      "text": "Le dijo el buen Maestro al pobre viador:\n“De todos los presentes es este el mejor”.",
       "rawTimestamp": "02:22:00",
       "startMs": 142000,
       "endMs": 160000,
@@ -158,11 +150,12 @@
       "kind": "stanza",
       "label": "Estrofa 7",
       "lines": [
-        "¿Quisieras daraffis!o",
-        "elmás precioso don?",
-        "mi-Maes!ro,"
+        "¿Quisieras dar a Cristo",
+        "el más precioso don?",
+        "Di: “Cristo, mi Maestro,",
+        "te doy mi corazón”."
       ],
-      "text": "¿Quisieras daraffis!o\nelmás precioso don?\nmi-Maes!ro,",
+      "text": "¿Quisieras dar a Cristo\nel más precioso don?\nDi: “Cristo, mi Maestro,\nte doy mi corazón”.",
       "rawTimestamp": "02:40:00",
       "startMs": 160000,
       "endMs": 184137,

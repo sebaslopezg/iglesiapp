@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Ama el Pastor sus ovejas",
-        "con un amor paternal;",
-        "ama el Pastor su rebaño",
-        "con un amor sin igual."
+        "Ama el Pastor sus ovejas con un amor paternal;",
+        "ama el Pastor su rebaño con un amor sin igual."
       ],
-      "text": "Ama el Pastor sus ovejas\ncon un amor paternal;\nama el Pastor su rebaño\ncon un amor sin igual.",
+      "text": "Ama el Pastor sus ovejas con un amor paternal;\nama el Pastor su rebaño con un amor sin igual.",
       "rawTimestamp": "00:22:00",
       "startMs": 22000,
       "endMs": 45000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Ama el Pastor a las otras",
-        "que descarriadas están,",
-        "y conmovido las busca",
-        "por dondequiera que van."
+        "Ama el Pastor a las otras que descarriadas están,",
+        "y conmovido las busca por dondequiera que van."
       ],
-      "text": "Ama el Pastor a las otras\nque descarriadas están,\ny conmovido las busca\npor dondequiera que van.",
+      "text": "Ama el Pastor a las otras que descarriadas están,\ny conmovido las busca por dondequiera que van.",
       "rawTimestamp": "00:45:00",
       "startMs": 45000,
       "endMs": 68000,
@@ -82,12 +78,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Ama el Pastor sus corderos;",
-        "ama muy tierno el Pastor",
-        "a los que errantes, heridos,",
-        "se oye gemir de dolor."
+        "Ama el Pastor sus corderos; ama muy tierno el Pastor",
+        "a los que errantes, heridos, se oye gemir de dolor."
       ],
-      "text": "Ama el Pastor sus corderos;\nama muy tierno el Pastor\na los que errantes, heridos,\nse oye gemir de dolor.",
+      "text": "Ama el Pastor sus corderos; ama muy tierno el Pastor\na los que errantes, heridos, se oye gemir de dolor.",
       "rawTimestamp": "01:32:00",
       "startMs": 92000,
       "endMs": 115000,
@@ -98,12 +92,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Ved al Pastor conmovido",
-        "por los collados buscar,",
-        "y los corderos en hombros",
-        "vedlo llevando al hogar."
+        "Ved al Pastor conmovido por los collados buscar,",
+        "y los corderos en hombros vedlo llevando al hogar."
       ],
-      "text": "Ved al Pastor conmovido\npor los collados buscar,\ny los corderos en hombros\nvedlo llevando al hogar.",
+      "text": "Ved al Pastor conmovido por los collados buscar,\ny los corderos en hombros vedlo llevando al hogar.",
       "rawTimestamp": "01:55:00",
       "startMs": 115000,
       "endMs": 138000,
@@ -130,12 +122,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "Son delicados tus pastos,",
-        "tranquilas tus aguas son;",
-        "henos aquí, joh Maestro!,",
-        "Danos hoy tu bendición."
+        "Son delicados tus pastos, tranquilas tus aguas son;",
+        "henos aquí, ¡oh Maestro!, Danos hoy tu bendición."
       ],
-      "text": "Son delicados tus pastos,\ntranquilas tus aguas son;\nhenos aquí, joh Maestro!,\nDanos hoy tu bendición.",
+      "text": "Son delicados tus pastos, tranquilas tus aguas son;\nhenos aquí, ¡oh Maestro!, Danos hoy tu bendición.",
       "rawTimestamp": "02:42:00",
       "startMs": 162000,
       "endMs": 186000,
@@ -146,12 +136,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "Haz que seamos fervientes,",
-        "llénanos de santo amor",
-        "por las ovejas perdidas",
-        "de tu redil, buen Pastor."
+        "Haz que seamos fervientes, llénanos de santo amor",
+        "por las ovejas perdidas de tu redil, buen Pastor."
       ],
-      "text": "Haz que seamos fervientes,\nllénanos de santo amor\npor las ovejas perdidas\nde tu redil, buen Pastor.",
+      "text": "Haz que seamos fervientes, llénanos de santo amor\npor las ovejas perdidas de tu redil, buen Pastor.",
       "rawTimestamp": "03:06:00",
       "startMs": 186000,
       "endMs": 210000,

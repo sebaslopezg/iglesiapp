@@ -35,11 +35,11 @@
       "label": "Estrofa 1",
       "lines": [
         "Dios nos ha dado promesa:",
-        "luvias de gracia enviaré,",
+        "“Lluvias de gracia enviaré,",
         "dones que os den fortaleza,",
-        "gran bendición os daré\"."
+        "gran bendición os daré”."
       ],
-      "text": "Dios nos ha dado promesa:\nluvias de gracia enviaré,\ndones que os den fortaleza,\ngran bendición os daré\".",
+      "text": "Dios nos ha dado promesa:\n“Lluvias de gracia enviaré,\ndones que os den fortaleza,\ngran bendición os daré”.",
       "rawTimestamp": "00:13:00",
       "startMs": 13000,
       "endMs": 31000,
@@ -52,10 +52,10 @@
       "lines": [
         "Lluvias de gracia,",
         "lluvias pedimos, Señor;",
-        "k.mándanos lluvias copiosas,",
+        "mándanos lluvias copiosas,",
         "lluvias del Consolador."
       ],
-      "text": "Lluvias de gracia,\nlluvias pedimos, Señor;\nk.mándanos lluvias copiosas,\nlluvias del Consolador.",
+      "text": "Lluvias de gracia,\nlluvias pedimos, Señor;\nmándanos lluvias copiosas,\nlluvias del Consolador.",
       "rawTimestamp": "00:31:00",
       "startMs": 31000,
       "endMs": 49000,
@@ -84,10 +84,10 @@
       "lines": [
         "Lluvias de gracia,",
         "lluvias pedimos, Señor;",
-        "k.mándanos lluvias copiosas,",
+        "mándanos lluvias copiosas,",
         "lluvias del Consolador."
       ],
-      "text": "Lluvias de gracia,\nlluvias pedimos, Señor;\nk.mándanos lluvias copiosas,\nlluvias del Consolador.",
+      "text": "Lluvias de gracia,\nlluvias pedimos, Señor;\nmándanos lluvias copiosas,\nlluvias del Consolador.",
       "rawTimestamp": "01:07:00",
       "startMs": 67000,
       "endMs": 85000,
@@ -99,11 +99,11 @@
       "label": "Estrofa 13",
       "lines": [
         "Dios nuestro, a todo creyente",
-        "uestra tu amor y poder;",
+        "muestra tu amor y poder;",
         "tú eres de gracia la fuente,",
         "llenas de paz nuestro ser."
       ],
-      "text": "Dios nuestro, a todo creyente\nuestra tu amor y poder;\ntú eres de gracia la fuente,\nllenas de paz nuestro ser.",
+      "text": "Dios nuestro, a todo creyente\nmuestra tu amor y poder;\ntú eres de gracia la fuente,\nllenas de paz nuestro ser.",
       "rawTimestamp": "01:25:00",
       "startMs": 85000,
       "endMs": 103000,
@@ -116,10 +116,10 @@
       "lines": [
         "Lluvias de gracia,",
         "lluvias pedimos, Señor;",
-        "k.mándanos lluvias copiosas,",
+        "mándanos lluvias copiosas,",
         "lluvias del Consolador."
       ],
-      "text": "Lluvias de gracia,\nlluvias pedimos, Señor;\nk.mándanos lluvias copiosas,\nlluvias del Consolador.",
+      "text": "Lluvias de gracia,\nlluvias pedimos, Señor;\nmándanos lluvias copiosas,\nlluvias del Consolador.",
       "rawTimestamp": "01:43:00",
       "startMs": 103000,
       "endMs": 122000,
@@ -133,9 +133,9 @@
         "Obra en tus siervos piadosos",
         "celo, virtud y valor;",
         "del tentador victoriosos",
-        "salgan contigo,"
+        "salgan contigo, Señor."
       ],
-      "text": "Obra en tus siervos piadosos\ncelo, virtud y valor;\ndel tentador victoriosos\nsalgan contigo,",
+      "text": "Obra en tus siervos piadosos\ncelo, virtud y valor;\ndel tentador victoriosos\nsalgan contigo, Señor.",
       "rawTimestamp": "02:02:00",
       "startMs": 122000,
       "endMs": 140000,

@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 11",
       "lines": [
-        "Hijo del reino, ¿por qué estás",
-        "durmiendo,",
-        "cuando a la vista se halla",
-        "tu hogar?"
+        "Hijo del reino, ¿por qué estás durmiendo,",
+        "cuando a la vista se halla tu hogar?"
       ],
-      "text": "Hijo del reino, ¿por qué estás\ndurmiendo,\ncuando a la vista se halla\ntu hogar?",
+      "text": "Hijo del reino, ¿por qué estás durmiendo,\ncuando a la vista se halla tu hogar?",
       "rawTimestamp": "00:12:00",
       "startMs": 12000,
       "endMs": 24000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 12",
       "lines": [
-        "Presto levántate, ciñe",
-        "tus armas;",
-        "en el conflicto tendrás",
-        "que luchar."
+        "Presto levántate, ciñe tus armas;",
+        "en el conflicto tendrás que luchar."
       ],
-      "text": "Presto levántate, ciñe\ntus armas;\nen el conflicto tendrás\nque luchar.",
+      "text": "Presto levántate, ciñe tus armas;\nen el conflicto tendrás que luchar.",
       "rawTimestamp": "00:24:00",
       "startMs": 24000,
       "endMs": 37000,
@@ -66,11 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 13",
       "lines": [
-        "Hijo del reino, ¿por qué",
-        "tardas tanto,",
-        "cuando delante el premio"
+        "Hijo del reino, ¿por qué tardas tanto,",
+        "cuando delante el premio se ve?"
       ],
-      "text": "Hijo del reino, ¿por qué\ntardas tanto,\ncuando delante el premio",
+      "text": "Hijo del reino, ¿por qué tardas tanto,\ncuando delante el premio se ve?",
       "rawTimestamp": "00:37:00",
       "startMs": 37000,
       "endMs": 49000,
@@ -81,12 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 14",
       "lines": [
-        "Álzate, vístete, Cristo",
-        "se acerca;",
-        "sal a su encuentro,",
-        "recibe atu Rey."
+        "Álzate, vístete, Cristo se acerca;",
+        "sal a su encuentro, recibe a tu Rey."
       ],
-      "text": "Álzate, vístete, Cristo\nse acerca;\nsal a su encuentro,\nrecibe atu Rey.",
+      "text": "Álzate, vístete, Cristo se acerca;\nsal a su encuentro, recibe a tu Rey.",
       "rawTimestamp": "00:49:00",
       "startMs": 49000,
       "endMs": 61000,
@@ -97,12 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 13",
       "lines": [
-        "No sigas más tras placeres",
-        "mundanos:",
-        "ves que su encanto",
-        "pasando se va;"
+        "No sigas más tras placeres mundanos:",
+        "ves que su encanto pasando se va;"
       ],
-      "text": "No sigas más tras placeres\nmundanos:\nves que su encanto\npasando se va;",
+      "text": "No sigas más tras placeres mundanos:\nves que su encanto pasando se va;",
       "rawTimestamp": "01:01:00",
       "startMs": 61000,
       "endMs": 73000,
@@ -113,12 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 13",
       "lines": [
-        "rompe los lazos con",
-        "que estás atado;",
-        "a Cristo acude, que",
-        "te amparará."
+        "rompe los lazos con que estás atado;",
+        "a Cristo acude, que te amparará."
       ],
-      "text": "rompe los lazos con\nque estás atado;\na Cristo acude, que\nte amparará.",
+      "text": "rompe los lazos con que estás atado;\na Cristo acude, que te amparará.",
       "rawTimestamp": "01:13:00",
       "startMs": 73000,
       "endMs": 85000,
@@ -131,11 +120,10 @@
       "lines": [
         "Fija tu vista constante en el Cielo;",
         "pasa la noche de tribulación;",
-        "sobre las cúspides ya rompe el alba;,",
-        "ihijo del reino, prorrumpe en",
-        "canción!"
+        "sobre las cúspides ya rompe el alba;",
+        "¡hijo del reino, prorrumpe en canción!"
       ],
-      "text": "Fija tu vista constante en el Cielo;\npasa la noche de tribulación;\nsobre las cúspides ya rompe el alba;,\nihijo del reino, prorrumpe en\ncanción!",
+      "text": "Fija tu vista constante en el Cielo;\npasa la noche de tribulación;\nsobre las cúspides ya rompe el alba;\n¡hijo del reino, prorrumpe en canción!",
       "rawTimestamp": "01:25:00",
       "startMs": 85000,
       "endMs": 119719,

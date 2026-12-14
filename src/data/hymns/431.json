@@ -2,7 +2,7 @@
   "schemaVersion": "2.0.0",
   "number": 431,
   "paddedNumber": "431",
-  "title": "A el mis problemas le doy",
+  "title": "A él mis problemas le doy",
   "bibleReference": "1 Pedro 5:7",
   "syncStatus": "ok",
   "audio": {
@@ -21,9 +21,9 @@
       "kind": "cover",
       "label": "Portada",
       "lines": [
-        "A el mis problemas le doy"
+        "A él mis problemas le doy"
       ],
-      "text": "A el mis problemas le doy",
+      "text": "A él mis problemas le doy",
       "rawTimestamp": "00:00:00",
       "startMs": 0,
       "endMs": 20000,
@@ -49,12 +49,11 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "y cada vez que yo no sé qué debo",
-        "hacer,",
+        "y cada vez que yo no sé qué debo hacer,",
         "yo le doy mis problemas a él.",
         "A él mis problemas le doy;"
       ],
-      "text": "y cada vez que yo no sé qué debo\nhacer,\nyo le doy mis problemas a él.\nA él mis problemas le doy;",
+      "text": "y cada vez que yo no sé qué debo hacer,\nyo le doy mis problemas a él.\nA él mis problemas le doy;",
       "rawTimestamp": "00:41:00",
       "startMs": 41000,
       "endMs": 69000,
@@ -67,10 +66,9 @@
       "lines": [
         "le traigo mis tristezas,",
         "las pongo a sus pies;",
-        "y cada vez que yo no sé qué debo",
-        "hacer,"
+        "y cada vez que yo no sé qué debo hacer,"
       ],
-      "text": "le traigo mis tristezas,\nlas pongo a sus pies;\ny cada vez que yo no sé qué debo\nhacer,",
+      "text": "le traigo mis tristezas,\nlas pongo a sus pies;\ny cada vez que yo no sé qué debo hacer,",
       "rawTimestamp": "01:09:00",
       "startMs": 69000,
       "endMs": 90000,

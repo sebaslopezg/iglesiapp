@@ -50,12 +50,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Con Jesús por doquier,",
-        "sin temor iré;",
-        "si Jesús me guía,",
-        "nada temeré."
+        "Con Jesús por doquier, sin temor iré;",
+        "si Jesús me guía, nada temeré."
       ],
-      "text": "Con Jesús por doquier,\nsin temor iré;\nsi Jesús me guía,\nnada temeré.",
+      "text": "Con Jesús por doquier, sin temor iré;\nsi Jesús me guía, nada temeré.",
       "rawTimestamp": "00:29:00",
       "startMs": 29000,
       "endMs": 42000,
@@ -66,12 +64,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Con Jesús por guía adondequiera",
-        "voy.",
-        "Caminando en pos de él seguro",
-        "estoy."
+        "Con Jesús por guía adondequiera voy.",
+        "Caminando en pos de él seguro estoy."
       ],
-      "text": "Con Jesús por guía adondequiera\nvoy.\nCaminando en pos de él seguro\nestoy.",
+      "text": "Con Jesús por guía adondequiera voy.\nCaminando en pos de él seguro estoy.",
       "rawTimestamp": "00:42:00",
       "startMs": 42000,
       "endMs": 54000,
@@ -82,11 +78,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Y aunque padre y madre",
-        "puédenme faltar,",
+        "y aunque padre y madre puédenme faltar,",
         "Jesucristo nunca me abandonará."
       ],
-      "text": "Y aunque padre y madre\npuédenme faltar,\nJesucristo nunca me abandonará.",
+      "text": "y aunque padre y madre puédenme faltar,\nJesucristo nunca me abandonará.",
       "rawTimestamp": "00:54:00",
       "startMs": 54000,
       "endMs": 66000,
@@ -97,12 +92,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "Con Jesús por doquier,",
-        "sin temor iré;",
-        "si Jesús me guía,",
-        "nada temeré."
+        "Con Jesús por doquier, sin temor iré;",
+        "si Jesús me guía, nada temeré."
       ],
-      "text": "Con Jesús por doquier,\nsin temor iré;\nsi Jesús me guía,\nnada temeré.",
+      "text": "Con Jesús por doquier, sin temor iré;\nsi Jesús me guía, nada temeré.",
       "rawTimestamp": "01:06:00",
       "startMs": 66000,
       "endMs": 78000,
@@ -113,12 +106,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "Dondequiera pueda estar,",
-        "en tierra y mar,",
-        "quiero ser su fiel testigo",
-        "sin cesar."
+        "Dondequiera pueda estar, en tierra y mar,",
+        "quiero ser su fiel testigo sin cesar."
       ],
-      "text": "Dondequiera pueda estar,\nen tierra y mar,\nquiero ser su fiel testigo\nsin cesar.",
+      "text": "Dondequiera pueda estar, en tierra y mar,\nquiero ser su fiel testigo sin cesar.",
       "rawTimestamp": "01:18:00",
       "startMs": 78000,
       "endMs": 91000,
@@ -143,12 +134,10 @@
       "kind": "stanza",
       "label": "Estrofa 8",
       "lines": [
-        "Con Jesús por doquier,",
-        "sin temor iré;",
-        "si Jesús me guía,",
-        "nada temeré."
+        "Con Jesús por doquier, sin temor iré;",
+        "si Jesús me guía, nada temeré."
       ],
-      "text": "Con Jesús por doquier,\nsin temor iré;\nsi Jesús me guía,\nnada temeré.",
+      "text": "Con Jesús por doquier, sin temor iré;\nsi Jesús me guía, nada temeré.",
       "rawTimestamp": "01:42:00",
       "startMs": 102000,
       "endMs": 115000,
@@ -159,12 +148,10 @@
       "kind": "stanza",
       "label": "Estrofa 9",
       "lines": [
-        "Dondequiera afrontaré la noche",
-        "atroz,",
-        "porque siempre oigo su benigna",
-        "voz;"
+        "Dondequiera afrontaré la noche atroz,",
+        "porque siempre oigo su benigna voz;"
       ],
-      "text": "Dondequiera afrontaré la noche\natroz,\nporque siempre oigo su benigna\nvoz;",
+      "text": "Dondequiera afrontaré la noche atroz,\nporque siempre oigo su benigna voz;",
       "rawTimestamp": "01:55:00",
       "startMs": 115000,
       "endMs": 128000,
@@ -189,12 +176,10 @@
       "kind": "stanza",
       "label": "Estrofa 11",
       "lines": [
-        "Con Jesús por doquier,",
-        "sin temor iré;",
-        "si Jesús me guía,",
-        "nada temeré."
+        "Con Jesús por doquier, sin temor iré;",
+        "si Jesús me guía, nada temeré."
       ],
-      "text": "Con Jesús por doquier,\nsin temor iré;\nsi Jesús me guía,\nnada temeré.",
+      "text": "Con Jesús por doquier, sin temor iré;\nsi Jesús me guía, nada temeré.",
       "rawTimestamp": "02:20:00",
       "startMs": 140000,
       "endMs": 157727,

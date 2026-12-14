@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "En Cristo hallo amigo y amante",
-        "Salvador;",
-        "contaré, pues, cuantpba hecho",
-        "él por mí."
+        "En Cristo hallo amigo y amante Salvador;",
+        "contaré, pues, cuanto ha hecho él por mí."
       ],
-      "text": "En Cristo hallo amigo y amante\nSalvador;\ncontaré, pues, cuantpba hecho\nél por mí.",
+      "text": "En Cristo hallo amigo y amante Salvador;\ncontaré, pues, cuanto ha hecho él por mí.",
       "rawTimestamp": "00:13:00",
       "startMs": 13000,
       "endMs": 25000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Hallándome perdido e indigno",
-        "pecador,",
-        "rescatome y hoy me guarda",
-        "para sí."
+        "Hallándome perdido e indigno pecador,",
+        "rescatome y hoy me guarda para sí."
       ],
-      "text": "Hallándome perdido e indigno\npecador,\nrescatome y hoy me guarda\npara sí.",
+      "text": "Hallándome perdido e indigno pecador,\nrescatome y hoy me guarda para sí.",
       "rawTimestamp": "00:25:00",
       "startMs": 25000,
       "endMs": 36000,
@@ -66,12 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Me salva del pecado, me guarda",
-        "de Satán,",
-        "promete estar conmigo siempre",
-        "aquí;"
+        "Me salva del pecado, me guarda de Satán,",
+        "promete estar conmigo siempre aquí;"
       ],
-      "text": "Me salva del pecado, me guarda\nde Satán,\npromete estar conmigo siempre\naquí;",
+      "text": "Me salva del pecado, me guarda de Satán,\npromete estar conmigo siempre aquí;",
       "rawTimestamp": "00:36:00",
       "startMs": 36000,
       "endMs": 47000,
@@ -82,12 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "consuela mi tristeza, me quita",
-        "todo afán;",
-        "grandes cosas Cristowa hecho",
-        "ya por mí."
+        "consuela mi tristeza, me quita todo afán;",
+        "grandes cosas Cristo ha hecho ya por mí."
       ],
-      "text": "consuela mi tristeza, me quita\ntodo afán;\ngrandes cosas Cristowa hecho\nya por mí.",
+      "text": "consuela mi tristeza, me quita todo afán;\ngrandes cosas Cristo ha hecho ya por mí.",
       "rawTimestamp": "00:47:00",
       "startMs": 47000,
       "endMs": 58000,
@@ -98,12 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Jesús jamás me falta, jamás",
-        "me dejará;",
-        "es mi fuerte y podereso",
-        "protector."
+        "Jesús jamás me falta, jamás me dejará;",
+        "es mi fuerte y poderoso protector."
       ],
-      "text": "Jesús jamás me falta, jamás\nme dejará;\nes mi fuerte y podereso\nprotector.",
+      "text": "Jesús jamás me falta, jamás me dejará;\nes mi fuerte y poderoso protector.",
       "rawTimestamp": "00:58:00",
       "startMs": 58000,
       "endMs": 70000,
@@ -114,12 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "Del mundo hoy me aparto,",
-        "de toda vanidad,",
-        "para consagrar la vida",
-        "a mi Señor."
+        "Del mundo hoy me aparto, de toda vanidad,",
+        "para consagrar la vida a mi Señor."
       ],
-      "text": "Del mundo hoy me aparto,\nde toda vanidad,\npara consagrar la vida\na mi Señor.",
+      "text": "Del mundo hoy me aparto, de toda vanidad,\npara consagrar la vida a mi Señor.",
       "rawTimestamp": "01:10:00",
       "startMs": 70000,
       "endMs": 81000,
@@ -130,12 +118,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "Si el mundo me persigue,",
-        "si sufro tentación,",
-        "confiando en él podré",
-        "vencer aquí;"
+        "Si el mundo me persigue, si sufro tentación,",
+        "confiando en él podré vencer aquí;"
       ],
-      "text": "Si el mundo me persigue,\nsi sufro tentación,\nconfiando en él podré\nvencer aquí;",
+      "text": "Si el mundo me persigue, si sufro tentación,\nconfiando en él podré vencer aquí;",
       "rawTimestamp": "01:21:00",
       "startMs": 81000,
       "endMs": 92000,
@@ -146,12 +132,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "segura es la victoria, y elevo",
-        "mi canción:",
-        "grandes cosas Cristqba hecho",
-        "ya por mí."
+        "segura es la victoria, y elevo mi canción:",
+        "grandes cosas Cristo ha hecho ya por mí."
       ],
-      "text": "segura es la victoria, y elevo\nmi canción:\ngrandes cosas Cristqba hecho\nya por mí.",
+      "text": "segura es la victoria, y elevo mi canción:\ngrandes cosas Cristo ha hecho ya por mí.",
       "rawTimestamp": "01:32:00",
       "startMs": 92000,
       "endMs": 110000,
@@ -162,12 +146,10 @@
       "kind": "stanza",
       "label": "Estrofa 7",
       "lines": [
-        "Bien sé que Cristo en gloria muy",
-        "pronto volverá,",
-        "y entretanto me preppra un bello",
-        "hogar."
+        "Bien sé que Cristo en gloria muy pronto volverá,",
+        "y entretanto me prepara un bello hogar."
       ],
-      "text": "Bien sé que Cristo en gloria muy\npronto volverá,\ny entretanto me preppra un bello\nhogar.",
+      "text": "Bien sé que Cristo en gloria muy pronto volverá,\ny entretanto me prepara un bello hogar.",
       "rawTimestamp": "01:50:00",
       "startMs": 110000,
       "endMs": 122000,
@@ -178,13 +160,11 @@
       "kind": "stanza",
       "label": "Estrofa 8",
       "lines": [
-        "En la casa de mi Padre, mansión",
-        "de luz y paz,",
-        "el creyente fiel con é ha de morar",
-        "Y entrado en su gloria, pesar no",
-        "sentiré,"
+        "En la casa de mi Padre, mansión de luz y paz,",
+        "el creyente fiel con él ha de morar.",
+        "Y entrado en su gloria, pesar no sentiré,"
       ],
-      "text": "En la casa de mi Padre, mansión\nde luz y paz,\nel creyente fiel con é ha de morar\nY entrado en su gloria, pesar no\nsentiré,",
+      "text": "En la casa de mi Padre, mansión de luz y paz,\nel creyente fiel con él ha de morar.\nY entrado en su gloria, pesar no sentiré,",
       "rawTimestamp": "02:02:00",
       "startMs": 122000,
       "endMs": 139000,
@@ -195,14 +175,11 @@
       "kind": "stanza",
       "label": "Estrofa 8",
       "lines": [
-        "pues contemplaré su rostro",
-        "siempre allí;",
-        "con los santos redimidos gozoso",
-        "cantaré:",
-        "grandes cosas Cristo ha hecho ya",
-        "por mí."
+        "pues contemplaré su rostro siempre allí;",
+        "con los santos redimidos gozoso cantaré:",
+        "grandes cosas Cristo ha hecho ya por mí."
       ],
-      "text": "pues contemplaré su rostro\nsiempre allí;\ncon los santos redimidos gozoso\ncantaré:\ngrandes cosas Cristo ha hecho ya\npor mí.",
+      "text": "pues contemplaré su rostro siempre allí;\ncon los santos redimidos gozoso cantaré:\ngrandes cosas Cristo ha hecho ya por mí.",
       "rawTimestamp": "02:19:00",
       "startMs": 139000,
       "endMs": 162429,

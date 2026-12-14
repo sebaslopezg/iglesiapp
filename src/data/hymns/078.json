@@ -34,14 +34,14 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "iAl mundo paz, nació Jesús,",
+        "¡Al mundo paz, nació Jesús,",
         "nació ya nuestro Rey!",
         "El corazón ya tiene luz,",
         "y paz su santa grey,",
         "y paz su santa grey,",
         "y paz, y paz, su santa grey."
       ],
-      "text": "iAl mundo paz, nació Jesús,\nnació ya nuestro Rey!\nEl corazón ya tiene luz,\ny paz su santa grey,\ny paz su santa grey,\ny paz, y paz, su santa grey.",
+      "text": "¡Al mundo paz, nació Jesús,\nnació ya nuestro Rey!\nEl corazón ya tiene luz,\ny paz su santa grey,\ny paz su santa grey,\ny paz, y paz, su santa grey.",
       "rawTimestamp": "00:10:00",
       "startMs": 10000,
       "endMs": 38000,
@@ -52,14 +52,14 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "iAl mundo paz; el Salvador,",
+        "¡Al mundo paz; el Salvador,",
         "supremo reinará!",
         "Ya es feliz el pecador:",
         "Jesús perdón le da,",
         "Jesús perdón le da,",
         "Jesús, Jesús perdón le da."
       ],
-      "text": "iAl mundo paz; el Salvador,\nsupremo reinará!\nYa es feliz el pecador:\nJesús perdón le da,\nJesús perdón le da,\nJesús, Jesús perdón le da.",
+      "text": "¡Al mundo paz; el Salvador,\nsupremo reinará!\nYa es feliz el pecador:\nJesús perdón le da,\nJesús perdón le da,\nJesús, Jesús perdón le da.",
       "rawTimestamp": "00:38:00",
       "startMs": 38000,
       "endMs": 66000,

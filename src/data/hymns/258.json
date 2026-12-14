@@ -34,10 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Tú dejaste tu trono y corona por",
+        "Tú dejaste tu trono y corona por mí",
         "al venir a Belén a nacer;"
       ],
-      "text": "Tú dejaste tu trono y corona por\nal venir a Belén a nacer;",
+      "text": "Tú dejaste tu trono y corona por mí\nal venir a Belén a nacer;",
       "rawTimestamp": "00:11:00",
       "startMs": 11000,
       "endMs": 24000,
@@ -48,11 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "mas a ti no fue dado el entrar en",
-        "mesón,",
+        "mas a ti no fue dado el entrar en mesón,",
         "y en pesebre te hicieron yacer."
       ],
-      "text": "mas a ti no fue dado el entrar en\nmesón,\ny en pesebre te hicieron yacer.",
+      "text": "mas a ti no fue dado el entrar en mesón,\ny en pesebre te hicieron yacer.",
       "rawTimestamp": "00:24:00",
       "startMs": 24000,
       "endMs": 38000,
@@ -79,11 +78,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "En el cielo las huestes gloriosas",
-        "te dan",
+        "En el cielo las huestes gloriosas te dan",
         "alabanza y seráfico honor,"
       ],
-      "text": "En el cielo las huestes gloriosas\nte dan\nalabanza y seráfico honor,",
+      "text": "En el cielo las huestes gloriosas te dan\nalabanza y seráfico honor,",
       "rawTimestamp": "01:04:00",
       "startMs": 64000,
       "endMs": 78000,
@@ -94,12 +92,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "mas humilde viniste a la tierra",
-        "a sufrir",
-        "por salvar al más vil",
-        "pecador."
+        "mas humilde viniste a la tierra a sufrir",
+        "por salvar al más vil pecador."
       ],
-      "text": "mas humilde viniste a la tierra\na sufrir\npor salvar al más vil\npecador.",
+      "text": "mas humilde viniste a la tierra a sufrir\npor salvar al más vil pecador.",
       "rawTimestamp": "01:18:00",
       "startMs": 78000,
       "endMs": 90000,
@@ -126,11 +122,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Tú viniste, Señor, con tu gran",
-        "bendición,",
+        "Tú viniste, Señor, con tu gran bendición,",
         "para dar libertad y salud;"
       ],
-      "text": "Tú viniste, Señor, con tu gran\nbendición,\npara dar libertad y salud;",
+      "text": "Tú viniste, Señor, con tu gran bendición,\npara dar libertad y salud;",
       "rawTimestamp": "01:57:00",
       "startMs": 117000,
       "endMs": 131000,
@@ -141,12 +136,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "mas con saña furiosa te hicieron",
-        "morir",
-        "aunque vieron tu amor",
-        "yvirtud."
+        "mas con saña furiosa te hicieron morir",
+        "aunque vieron tu amor y virtud."
       ],
-      "text": "mas con saña furiosa te hicieron\nmorir\naunque vieron tu amor\nyvirtud.",
+      "text": "mas con saña furiosa te hicieron morir\naunque vieron tu amor y virtud.",
       "rawTimestamp": "02:11:00",
       "startMs": 131000,
       "endMs": 144000,
@@ -173,11 +166,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Alabanzas sublimes los cielos",
-        "darán",
+        "Alabanzas sublimes los cielos darán",
         "cuando vengas glorioso de allí,"
       ],
-      "text": "Alabanzas sublimes los cielos\ndarán\ncuando vengas glorioso de allí,",
+      "text": "Alabanzas sublimes los cielos darán\ncuando vengas glorioso de allí,",
       "rawTimestamp": "02:51:00",
       "startMs": 171000,
       "endMs": 185000,
@@ -188,11 +180,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "y tu voz entre nubes dirá:",
-        "\"Ven a mí,",
-        "que a mi lado hay lugar para ti\"."
+        "y tu voz entre nubes dirá: “Ven a mí,",
+        "que a mi lado hay lugar para ti”."
       ],
-      "text": "y tu voz entre nubes dirá:\n\"Ven a mí,\nque a mi lado hay lugar para ti\".",
+      "text": "y tu voz entre nubes dirá: “Ven a mí,\nque a mi lado hay lugar para ti”.",
       "rawTimestamp": "03:05:00",
       "startMs": 185000,
       "endMs": 198000,

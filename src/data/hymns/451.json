@@ -49,12 +49,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "siempre me abrigue ese Puerto",
-        "de paz,",
-        "siempre me abrigue ese",
-        "Puerto de paz."
+        "siempre me abrigue ese Puerto de paz,",
+        "siempre me abrigue ese Puerto de paz."
       ],
-      "text": "siempre me abrigue ese Puerto\nde paz,\nsiempre me abrigue ese\nPuerto de paz.",
+      "text": "siempre me abrigue ese Puerto de paz,\nsiempre me abrigue ese Puerto de paz.",
       "rawTimestamp": "00:58:00",
       "startMs": 58000,
       "endMs": 82000,
@@ -80,12 +78,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "porque en tu sangre lo limpies,",
-        "Jesús.",
-        "porque en tu sangre lo",
-        "limpies, Jesús."
+        "porque en tu sangre lo limpies, Jesús,",
+        "porque en tu sangre lo limpies, Jesús."
       ],
-      "text": "porque en tu sangre lo limpies,\nJesús.\nporque en tu sangre lo\nlimpies, Jesús.",
+      "text": "porque en tu sangre lo limpies, Jesús,\nporque en tu sangre lo limpies, Jesús.",
       "rawTimestamp": "01:56:00",
       "startMs": 116000,
       "endMs": 140000,
@@ -98,10 +94,9 @@
       "lines": [
         "Cerca, más cerca: tuyo seré;",
         "dejo con gozo el pecado falaz,",
-        "todo su orgullo, pompa",
-        "Y Placer;"
+        "todo su orgullo, pompa y placer;"
       ],
-      "text": "Cerca, más cerca: tuyo seré;\ndejo con gozo el pecado falaz,\ntodo su orgullo, pompa\nY Placer;",
+      "text": "Cerca, más cerca: tuyo seré;\ndejo con gozo el pecado falaz,\ntodo su orgullo, pompa y placer;",
       "rawTimestamp": "02:20:00",
       "startMs": 140000,
       "endMs": 175000,
@@ -112,12 +107,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Cristo inmolado es mi eterno",
-        "solaz,",
-        "Cristo inmolado es mi eterno",
-        "solaz."
+        "Cristo inmolado es mi eterno solaz,",
+        "Cristo inmolado es mi eterno solaz."
       ],
-      "text": "Cristo inmolado es mi eterno\nsolaz,\nCristo inmolado es mi eterno\nsolaz.",
+      "text": "Cristo inmolado es mi eterno solaz,\nCristo inmolado es mi eterno solaz.",
       "rawTimestamp": "02:55:00",
       "startMs": 175000,
       "endMs": 199000,
@@ -129,11 +122,10 @@
       "label": "Estrofa 5",
       "lines": [
         "Cerca, más cerca hasta el fin,",
-        "hasta que ancle en el Puerto",
-        "de amor,",
+        "hasta que ancle en el Puerto de amor,",
         "do por los siglos viva feliz,"
       ],
-      "text": "Cerca, más cerca hasta el fin,\nhasta que ancle en el Puerto\nde amor,\ndo por los siglos viva feliz,",
+      "text": "Cerca, más cerca hasta el fin,\nhasta que ancle en el Puerto de amor,\ndo por los siglos viva feliz,",
       "rawTimestamp": "03:19:00",
       "startMs": 199000,
       "endMs": 234000,

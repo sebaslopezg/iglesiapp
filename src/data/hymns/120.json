@@ -34,12 +34,12 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "iCuánto me alegra que nuestro Señor",
+        "¡Cuánto me alegra que nuestro Señor",
         "diera su vida por el pecador!",
         "Hizo sin par maravillas aquí,",
         "y la más grande es que me ama a mí."
       ],
-      "text": "iCuánto me alegra que nuestro Señor\ndiera su vida por el pecador!\nHizo sin par maravillas aquí,\ny la más grande es que me ama a mí.",
+      "text": "¡Cuánto me alegra que nuestro Señor\ndiera su vida por el pecador!\nHizo sin par maravillas aquí,\ny la más grande es que me ama a mí.",
       "rawTimestamp": "00:19:00",
       "startMs": 19000,
       "endMs": 38000,
@@ -50,12 +50,12 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iQué maravilla! Me ama Jesús,",
+        "¡Qué maravilla! Me ama Jesús,",
         "me ama Jesús, me ama Jesús.",
-        "iQué maravilla! Me ama Jesús;",
-        "sí, me ama aun a mí."
+        "¡Qué maravilla! Me ama Jesús;",
+        "sí, me ama aún a mí."
       ],
-      "text": "iQué maravilla! Me ama Jesús,\nme ama Jesús, me ama Jesús.\niQué maravilla! Me ama Jesús;\nsí, me ama aun a mí.",
+      "text": "¡Qué maravilla! Me ama Jesús,\nme ama Jesús, me ama Jesús.\n¡Qué maravilla! Me ama Jesús;\nsí, me ama aún a mí.",
       "rawTimestamp": "00:38:00",
       "startMs": 38000,
       "endMs": 58000,
@@ -82,12 +82,12 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iQué maravilla! Me ama Jesús,",
+        "¡Qué maravilla! Me ama Jesús,",
         "me ama Jesús, me ama Jesús.",
-        "iQué maravilla! Me ama Jesús;",
-        "sí, me ama aun a mí."
+        "¡Qué maravilla! Me ama Jesús;",
+        "sí, me ama aún a mí."
       ],
-      "text": "iQué maravilla! Me ama Jesús,\nme ama Jesús, me ama Jesús.\niQué maravilla! Me ama Jesús;\nsí, me ama aun a mí.",
+      "text": "¡Qué maravilla! Me ama Jesús,\nme ama Jesús, me ama Jesús.\n¡Qué maravilla! Me ama Jesús;\nsí, me ama aún a mí.",
       "rawTimestamp": "01:17:00",
       "startMs": 77000,
       "endMs": 96000,
@@ -101,9 +101,9 @@
         "Cuando en el cielo ver pueda a Jesús,",
         "ya revestido de gloriosa luz,",
         "entonaré mi himno eterno allí:",
-        "\"iQué maravilla! iJesús me ama a mí!\""
+        "“¡Qué maravilla! ¡Jesús me ama a mí!”"
       ],
-      "text": "Cuando en el cielo ver pueda a Jesús,\nya revestido de gloriosa luz,\nentonaré mi himno eterno allí:\n\"iQué maravilla! iJesús me ama a mí!\"",
+      "text": "Cuando en el cielo ver pueda a Jesús,\nya revestido de gloriosa luz,\nentonaré mi himno eterno allí:\n“¡Qué maravilla! ¡Jesús me ama a mí!”",
       "rawTimestamp": "01:36:00",
       "startMs": 96000,
       "endMs": 116000,
@@ -114,12 +114,12 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iQué maravilla! Me ama Jesús,",
+        "¡Qué maravilla! Me ama Jesús,",
         "me ama Jesús, me ama Jesús.",
-        "iQué maravilla! Me ama Jesús;",
-        "sí, me ama aun a mí."
+        "¡Qué maravilla! Me ama Jesús;",
+        "sí, me ama aún a mí."
       ],
-      "text": "iQué maravilla! Me ama Jesús,\nme ama Jesús, me ama Jesús.\niQué maravilla! Me ama Jesús;\nsí, me ama aun a mí.",
+      "text": "¡Qué maravilla! Me ama Jesús,\nme ama Jesús, me ama Jesús.\n¡Qué maravilla! Me ama Jesús;\nsí, me ama aún a mí.",
       "rawTimestamp": "01:56:00",
       "startMs": 116000,
       "endMs": 141400,

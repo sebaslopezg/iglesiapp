@@ -34,11 +34,11 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Santo! Santo! Santo!",
+        "¡Santo! ¡Santo! ¡Santo!",
         "Tu gloria llena cielo y tierra.",
-        "iHosanna, hosanna, gloria a Dios!"
+        "¡Hosanna, hosanna, gloria a Dios!"
       ],
-      "text": "Santo! Santo! Santo!\nTu gloria llena cielo y tierra.\niHosanna, hosanna, gloria a Dios!",
+      "text": "¡Santo! ¡Santo! ¡Santo!\nTu gloria llena cielo y tierra.\n¡Hosanna, hosanna, gloria a Dios!",
       "rawTimestamp": "00:17:00",
       "startMs": 17000,
       "endMs": 53000,
@@ -51,10 +51,10 @@
       "lines": [
         "Te bendecimos, te adoramos,",
         "glorificamos tu nombre, oh Dios.",
-        "iOh, Rey del cielo, oye clemente",
+        "¡Oh, Rey del cielo, oye clemente",
         "nuestra ferviente y humilde voz!"
       ],
-      "text": "Te bendecimos, te adoramos,\nglorificamos tu nombre, oh Dios.\niOh, Rey del cielo, oye clemente\nnuestra ferviente y humilde voz!",
+      "text": "Te bendecimos, te adoramos,\nglorificamos tu nombre, oh Dios.\n¡Oh, Rey del cielo, oye clemente\nnuestra ferviente y humilde voz!",
       "rawTimestamp": "00:53:00",
       "startMs": 53000,
       "endMs": 77000,
@@ -65,11 +65,11 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Santo! Santo! Santo!",
+        "¡Santo! ¡Santo! ¡Santo!",
         "Tu gloria llena cielo y tierra.",
-        "iHosanna, hosanna, gloria a Dios!"
+        "¡Hosanna, hosanna, gloria a Dios!"
       ],
-      "text": "Santo! Santo! Santo!\nTu gloria llena cielo y tierra.\niHosanna, hosanna, gloria a Dios!",
+      "text": "¡Santo! ¡Santo! ¡Santo!\nTu gloria llena cielo y tierra.\n¡Hosanna, hosanna, gloria a Dios!",
       "rawTimestamp": "01:17:00",
       "startMs": 77000,
       "endMs": 112000,
@@ -96,11 +96,11 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Santo! Santo! Santo!",
+        "¡Santo! ¡Santo! ¡Santo!",
         "Tu gloria llena cielo y tierra.",
-        "iHosanna, hosanna, gloria a Dios!"
+        "¡Hosanna, hosanna, gloria a Dios!"
       ],
-      "text": "Santo! Santo! Santo!\nTu gloria llena cielo y tierra.\niHosanna, hosanna, gloria a Dios!",
+      "text": "¡Santo! ¡Santo! ¡Santo!\nTu gloria llena cielo y tierra.\n¡Hosanna, hosanna, gloria a Dios!",
       "rawTimestamp": "02:17:00",
       "startMs": 137000,
       "endMs": 173000,
@@ -114,9 +114,9 @@
         "Dignos seamos de bendecirte,",
         "limpias las almas de todo mal.",
         "Cielos y tierra cantan tu nombre,",
-        "-joh Dios, oh Padre, Rey celestial!"
+        "¡oh Dios, oh Padre, Rey celestial!"
       ],
-      "text": "Dignos seamos de bendecirte,\nlimpias las almas de todo mal.\nCielos y tierra cantan tu nombre,\n-joh Dios, oh Padre, Rey celestial!",
+      "text": "Dignos seamos de bendecirte,\nlimpias las almas de todo mal.\nCielos y tierra cantan tu nombre,\n¡oh Dios, oh Padre, Rey celestial!",
       "rawTimestamp": "02:53:00",
       "startMs": 173000,
       "endMs": 201508,

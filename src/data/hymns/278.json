@@ -2,7 +2,7 @@
   "schemaVersion": "2.0.0",
   "number": 278,
   "paddedNumber": "278",
-  "title": "¿Puede el mundo ver a Jesús en mi?",
+  "title": "¿Puede el mundo ver a Jesús en mí?",
   "bibleReference": "2 Corintios 3:2, 3",
   "syncStatus": "ok",
   "audio": {
@@ -21,9 +21,9 @@
       "kind": "cover",
       "label": "Portada",
       "lines": [
-        "¿Puede el mundo ver a Jesús en mi?"
+        "¿Puede el mundo ver a Jesús en mí?"
       ],
-      "text": "¿Puede el mundo ver a Jesús en mi?",
+      "text": "¿Puede el mundo ver a Jesús en mí?",
       "rawTimestamp": "00:00:00",
       "startMs": 0,
       "endMs": 9000,
@@ -48,11 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "hasta el punto que en mí se pueda",
-        "ver",
+        "hasta el punto que en mí se pueda ver",
         "un reflejo de su luz?"
       ],
-      "text": "hasta el punto que en mí se pueda\nver\nun reflejo de su luz?",
+      "text": "hasta el punto que en mí se pueda ver\nun reflejo de su luz?",
       "rawTimestamp": "00:20:00",
       "startMs": 20000,
       "endMs": 30000,
@@ -63,10 +62,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "¿Puede el mundo ver a Jesús en",
-        "¿Puede el mundo ver a Jesús en"
+        "¿Puede el mundo ver a Jesús en mí?",
+        "¿Puede el mundo ver a Jesús en mí?"
       ],
-      "text": "¿Puede el mundo ver a Jesús en\n¿Puede el mundo ver a Jesús en",
+      "text": "¿Puede el mundo ver a Jesús en mí?\n¿Puede el mundo ver a Jesús en mí?",
       "rawTimestamp": "00:30:00",
       "startMs": 30000,
       "endMs": 41000,
@@ -77,11 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "¿Me comporto como él? Sus",
-        "pisadas ¿sigo aquí?",
-        "¿Puede el mundo ver a Jesús en"
+        "¿Me comporto como él? Sus pisadas ¿sigo aquí?",
+        "¿Puede el mundo ver a Jesús en mí?"
       ],
-      "text": "¿Me comporto como él? Sus\npisadas ¿sigo aquí?\n¿Puede el mundo ver a Jesús en",
+      "text": "¿Me comporto como él? Sus pisadas ¿sigo aquí?\n¿Puede el mundo ver a Jesús en mí?",
       "rawTimestamp": "00:41:00",
       "startMs": 41000,
       "endMs": 52000,
@@ -108,10 +106,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "¿Puede el mundo ver a Jesús en",
-        "¿Puede el mundo ver a Jesús en"
+        "¿Puede el mundo ver a Jesús en mí?",
+        "¿Puede el mundo ver a Jesús en mí?"
       ],
-      "text": "¿Puede el mundo ver a Jesús en\n¿Puede el mundo ver a Jesús en",
+      "text": "¿Puede el mundo ver a Jesús en mí?\n¿Puede el mundo ver a Jesús en mí?",
       "rawTimestamp": "01:13:00",
       "startMs": 73000,
       "endMs": 83000,
@@ -122,11 +120,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "¿Me comporto como él? Sus",
-        "pisadas ¿sigo aquí?",
-        "¿Puede el mundo ver a Jesús en"
+        "¿Me comporto como él? Sus pisadas ¿sigo aquí?",
+        "¿Puede el mundo ver a Jesús en mí?"
       ],
-      "text": "¿Me comporto como él? Sus\npisadas ¿sigo aquí?\n¿Puede el mundo ver a Jesús en",
+      "text": "¿Me comporto como él? Sus pisadas ¿sigo aquí?\n¿Puede el mundo ver a Jesús en mí?",
       "rawTimestamp": "01:23:00",
       "startMs": 83000,
       "endMs": 95000,
@@ -153,10 +150,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "¿Puede el mundo ver a Jesús en",
-        "¿Puede el mundo ver a Jesús en"
+        "¿Puede el mundo ver a Jesús en mí?",
+        "¿Puede el mundo ver a Jesús en mí?"
       ],
-      "text": "¿Puede el mundo ver a Jesús en\n¿Puede el mundo ver a Jesús en",
+      "text": "¿Puede el mundo ver a Jesús en mí?\n¿Puede el mundo ver a Jesús en mí?",
       "rawTimestamp": "01:56:00",
       "startMs": 116000,
       "endMs": 126000,
@@ -167,11 +164,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "¿Me comporto como él? Sus",
-        "pisadas ¿sigo aquí?",
-        "¿Puede el mundo ver a Jesús en"
+        "¿Me comporto como él? Sus pisadas ¿sigo aquí?",
+        "¿Puede el mundo ver a Jesús en mí?"
       ],
-      "text": "¿Me comporto como él? Sus\npisadas ¿sigo aquí?\n¿Puede el mundo ver a Jesús en",
+      "text": "¿Me comporto como él? Sus pisadas ¿sigo aquí?\n¿Puede el mundo ver a Jesús en mí?",
       "rawTimestamp": "02:06:00",
       "startMs": 126000,
       "endMs": 142498,

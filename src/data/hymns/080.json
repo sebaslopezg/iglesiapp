@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Venid, pastorcillos,",
-        "venid a adorar",
-        "al Rey de los cielos",
-        "nacido en Judá;"
+        "Venid, pastorcillos, venid a adorar",
+        "al Rey de los cielos nacido en Judá;"
       ],
-      "text": "Venid, pastorcillos,\nvenid a adorar\nal Rey de los cielos\nnacido en Judá;",
+      "text": "Venid, pastorcillos, venid a adorar\nal Rey de los cielos nacido en Judá;",
       "rawTimestamp": "00:07:00",
       "startMs": 7000,
       "endMs": 21000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "sin ricas ofrendas",
-        "podemos llegar,",
-        "que el Niño prefiere",
-        "la fe y la bondad."
+        "sin ricas ofrendas podemos llegar,",
+        "que el Niño prefiere la fe y la bondad."
       ],
-      "text": "sin ricas ofrendas\npodemos llegar,\nque el Niño prefiere\nla fe y la bondad.",
+      "text": "sin ricas ofrendas podemos llegar,\nque el Niño prefiere la fe y la bondad.",
       "rawTimestamp": "00:21:00",
       "startMs": 21000,
       "endMs": 36000,
@@ -66,12 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Un rústico techo",
-        "abrigo le da,",
-        "por cuna un pesebre,",
-        "portemplo un portal;"
+        "Un rústico techo abrigo le da,",
+        "por cuna un pesebre, por templo un portal;"
       ],
-      "text": "Un rústico techo\nabrigo le da,\npor cuna un pesebre,\nportemplo un portal;",
+      "text": "Un rústico techo abrigo le da,\npor cuna un pesebre, por templo un portal;",
       "rawTimestamp": "00:36:00",
       "startMs": 36000,
       "endMs": 50000,
@@ -82,12 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "en lecho de pajas",
-        "incógnito está",
-        "quien quiso a los astros",
-        "su gloria prestar."
+        "en lecho de pajas incógnito está",
+        "quien quiso a los astros su gloria prestar."
       ],
-      "text": "en lecho de pajas\nincógnito está\nquien quiso a los astros\nsu gloria prestar.",
+      "text": "en lecho de pajas incógnito está\nquien quiso a los astros su gloria prestar.",
       "rawTimestamp": "00:50:00",
       "startMs": 50000,
       "endMs": 65000,
@@ -98,12 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Hermoso lucero",
-        "le vino a anunciar,",
-        "y magos de oriente",
-        "buscándole van;"
+        "Hermoso lucero le vino a anunciar,",
+        "y magos de oriente buscándole van;"
       ],
-      "text": "Hermoso lucero\nle vino a anunciar,\ny magos de oriente\nbuscándole van;",
+      "text": "Hermoso lucero le vino a anunciar,\ny magos de oriente buscándole van;",
       "rawTimestamp": "01:05:00",
       "startMs": 65000,
       "endMs": 79000,
@@ -114,12 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "delante se postran",
-        "del Rey de Judá;",
-        "de incienso, oro y mirra,",
-        "tributo le dan."
+        "delante se postran del Rey de Judá;",
+        "de incienso, oro y mirra, tributo le dan."
       ],
-      "text": "delante se postran\ndel Rey de Judá;\nde incienso, oro y mirra,\ntributo le dan.",
+      "text": "delante se postran del Rey de Judá;\nde incienso, oro y mirra, tributo le dan.",
       "rawTimestamp": "01:19:00",
       "startMs": 79000,
       "endMs": 100623,

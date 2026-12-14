@@ -66,12 +66,12 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "iQué! ¿Nunca más adiós?",
-        "No, inunca más adiós!",
-        "iQué! ¿Nunca más adiós?",
-        "No, inunca más adiós!"
+        "¡Qué! ¿Nunca más adiós?",
+        "No, ¡nunca más adiós!",
+        "¡Qué! ¿Nunca más adiós?",
+        "No, ¡nunca más adiós!"
       ],
-      "text": "iQué! ¿Nunca más adiós?\nNo, inunca más adiós!\niQué! ¿Nunca más adiós?\nNo, inunca más adiós!",
+      "text": "¡Qué! ¿Nunca más adiós?\nNo, ¡nunca más adiós!\n¡Qué! ¿Nunca más adiós?\nNo, ¡nunca más adiós!",
       "rawTimestamp": "01:09:00",
       "startMs": 69000,
       "endMs": 84000,
@@ -82,11 +82,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Reinaremos siempre allí",
-        "con él",
+        "Reinaremos siempre allí con él",
         "y nunca habrá separación."
       ],
-      "text": "Reinaremos siempre allí\ncon él\ny nunca habrá separación.",
+      "text": "Reinaremos siempre allí con él\ny nunca habrá separación.",
       "rawTimestamp": "01:24:00",
       "startMs": 84000,
       "endMs": 99000,
@@ -129,12 +128,12 @@
       "kind": "stanza",
       "label": "Estrofa 7",
       "lines": [
-        "iQué! ¿Nunca más adiós?",
-        "No, inunca más adiós!",
-        "iQué! ¿Nunca más adiós?",
-        "No, inunca más adiós!"
+        "¡Qué! ¿Nunca más adiós?",
+        "No, ¡nunca más adiós!",
+        "¡Qué! ¿Nunca más adiós?",
+        "No, ¡nunca más adiós!"
       ],
-      "text": "iQué! ¿Nunca más adiós?\nNo, inunca más adiós!\niQué! ¿Nunca más adiós?\nNo, inunca más adiós!",
+      "text": "¡Qué! ¿Nunca más adiós?\nNo, ¡nunca más adiós!\n¡Qué! ¿Nunca más adiós?\nNo, ¡nunca más adiós!",
       "rawTimestamp": "02:35:00",
       "startMs": 155000,
       "endMs": 170000,
@@ -145,11 +144,10 @@
       "kind": "stanza",
       "label": "Estrofa 8",
       "lines": [
-        "Reinaremos siempre allí",
-        "con él",
+        "Reinaremos siempre allí con él",
         "y nunca habrá separación."
       ],
-      "text": "Reinaremos siempre allí\ncon él\ny nunca habrá separación.",
+      "text": "Reinaremos siempre allí con él\ny nunca habrá separación.",
       "rawTimestamp": "02:50:00",
       "startMs": 170000,
       "endMs": 184000,
@@ -192,12 +190,12 @@
       "kind": "stanza",
       "label": "Estrofa 11",
       "lines": [
-        "iQué! ¿Nunca más adiós?",
-        "No, inunca más adiós!",
-        "iQué! ¿Nunca más adiós?",
-        "No, inunca más adiós!"
+        "¡Qué! ¿Nunca más adiós?",
+        "No, ¡nunca más adiós!",
+        "¡Qué! ¿Nunca más adiós?",
+        "No, ¡nunca más adiós!"
       ],
-      "text": "iQué! ¿Nunca más adiós?\nNo, inunca más adiós!\niQué! ¿Nunca más adiós?\nNo, inunca más adiós!",
+      "text": "¡Qué! ¿Nunca más adiós?\nNo, ¡nunca más adiós!\n¡Qué! ¿Nunca más adiós?\nNo, ¡nunca más adiós!",
       "rawTimestamp": "04:01:00",
       "startMs": 241000,
       "endMs": 255000,
@@ -208,11 +206,10 @@
       "kind": "stanza",
       "label": "Estrofa 12",
       "lines": [
-        "Reinaremos siempre allí",
-        "con él",
+        "Reinaremos siempre allí con él",
         "y nunca habrá separación."
       ],
-      "text": "Reinaremos siempre allí\ncon él\ny nunca habrá separación.",
+      "text": "Reinaremos siempre allí con él\ny nunca habrá separación.",
       "rawTimestamp": "04:15:00",
       "startMs": 255000,
       "endMs": 275905,

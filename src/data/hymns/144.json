@@ -34,12 +34,12 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "i Mi Salvador, Jesucristo!",
+        "¡Mi Salvador, Jesucristo!",
         "¿Quién hay igual a ti?",
-        "i Mi Salvador, Jesucristo!",
+        "¡Mi Salvador, Jesucristo!",
         "Más que todo eres para mí."
       ],
-      "text": "i Mi Salvador, Jesucristo!\n¿Quién hay igual a ti?\ni Mi Salvador, Jesucristo!\nMás que todo eres para mí.",
+      "text": "¡Mi Salvador, Jesucristo!\n¿Quién hay igual a ti?\n¡Mi Salvador, Jesucristo!\nMás que todo eres para mí.",
       "rawTimestamp": "00:24:00",
       "startMs": 24000,
       "endMs": 51000,
@@ -50,12 +50,12 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "i Mi Salvador, Jesucristo!",
-        "iCuánto te amo yo!",
+        "¡Mi Salvador, Jesucristo!",
+        "¡Cuánto te amo yo!",
         "Todo a ti consagro,",
         "Cristo Jesús, Señor."
       ],
-      "text": "i Mi Salvador, Jesucristo!\niCuánto te amo yo!\nTodo a ti consagro,\nCristo Jesús, Señor.",
+      "text": "¡Mi Salvador, Jesucristo!\n¡Cuánto te amo yo!\nTodo a ti consagro,\nCristo Jesús, Señor.",
       "rawTimestamp": "00:51:00",
       "startMs": 51000,
       "endMs": 63566,

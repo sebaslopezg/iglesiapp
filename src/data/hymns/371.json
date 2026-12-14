@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Gracias te doy por darme",
-        "esperanza",
+        "Gracias te doy por darme esperanza",
         "que muy pronto volverás."
       ],
-      "text": "Gracias te doy por darme\nesperanza\nque muy pronto volverás.",
+      "text": "Gracias te doy por darme esperanza\nque muy pronto volverás.",
       "rawTimestamp": "00:11:00",
       "startMs": 11000,
       "endMs": 25000,
@@ -63,12 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Jesús te ama, Jesús en la cruz",
-        "lo demostró.",
-        "Jesús hoy te invita: Dame",
-        "tu corazón."
+        "Jesús te ama, Jesús en la cruz lo demostró.",
+        "Jesús hoy te invita: Dame tu corazón."
       ],
-      "text": "Jesús te ama, Jesús en la cruz\nlo demostró.\nJesús hoy te invita: Dame\ntu corazón.",
+      "text": "Jesús te ama, Jesús en la cruz lo demostró.\nJesús hoy te invita: Dame tu corazón.",
       "rawTimestamp": "00:38:00",
       "startMs": 38000,
       "endMs": 65000,
@@ -79,11 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Gracias te doy por darte",
-        "alabanza",
-        "y feliz poder cantar"
+        "Gracias te doy por darte alabanza",
+        "y feliz poder cantar."
       ],
-      "text": "Gracias te doy por darte\nalabanza\ny feliz poder cantar",
+      "text": "Gracias te doy por darte alabanza\ny feliz poder cantar.",
       "rawTimestamp": "01:05:00",
       "startMs": 65000,
       "endMs": 79000,
@@ -94,11 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "Gracias te doy por la",
-        "vida eterna",
+        "Gracias te doy por la vida eterna",
         "que en breve he de gozar."
       ],
-      "text": "Gracias te doy por la\nvida eterna\nque en breve he de gozar.",
+      "text": "Gracias te doy por la vida eterna\nque en breve he de gozar.",
       "rawTimestamp": "01:19:00",
       "startMs": 79000,
       "endMs": 92000,
@@ -109,12 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "Jesús te ama, Jesús en la cruz",
-        "lo demostró.",
-        "Jesús hoy te invita: Dame",
-        "tu corazón."
+        "Jesús te ama, Jesús en la cruz lo demostró.",
+        "Jesús hoy te invita: Dame tu corazón."
       ],
-      "text": "Jesús te ama, Jesús en la cruz\nlo demostró.\nJesús hoy te invita: Dame\ntu corazón.",
+      "text": "Jesús te ama, Jesús en la cruz lo demostró.\nJesús hoy te invita: Dame tu corazón.",
       "rawTimestamp": "01:32:00",
       "startMs": 92000,
       "endMs": 126067,

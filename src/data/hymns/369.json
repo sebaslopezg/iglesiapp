@@ -34,12 +34,11 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Gracias por tus bendiciones,",
-        "Señor;",
-        "te alabamos portodo buen don;",
+        "Gracias por tus bendiciones, Señor;",
+        "te alabamos por todo buen don;",
         "gozo llena nuestra alma hoy."
       ],
-      "text": "Gracias por tus bendiciones,\nSeñor;\nte alabamos portodo buen don;\ngozo llena nuestra alma hoy.",
+      "text": "Gracias por tus bendiciones, Señor;\nte alabamos por todo buen don;\ngozo llena nuestra alma hoy.",
       "rawTimestamp": "00:08:00",
       "startMs": 8000,
       "endMs": 57103,

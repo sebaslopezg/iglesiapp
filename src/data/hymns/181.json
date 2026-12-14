@@ -53,11 +53,11 @@
       "lines": [
         "cuando la humanidad",
         "jubilosa cantará:",
-        "iAleluya! iCristo es Rey!",
+        "¡Aleluya! ¡Cristo es Rey!",
         "Una esperanza arde en nuestro ser,",
         "la del retorno del Señor."
       ],
-      "text": "cuando la humanidad\njubilosa cantará:\niAleluya! iCristo es Rey!\nUna esperanza arde en nuestro ser,\nla del retorno del Señor.",
+      "text": "cuando la humanidad\njubilosa cantará:\n¡Aleluya! ¡Cristo es Rey!\nUna esperanza arde en nuestro ser,\nla del retorno del Señor.",
       "rawTimestamp": "01:04:00",
       "startMs": 64000,
       "endMs": 97000,
@@ -70,10 +70,9 @@
       "lines": [
         "Cristo nos une, él es nuestro Rey;",
         "Cristo nos une en su amor.",
-        "Amor por los que en este mundo",
-        "están"
+        "Amor por los que en este mundo están"
       ],
-      "text": "Cristo nos une, él es nuestro Rey;\nCristo nos une en su amor.\nAmor por los que en este mundo\nestán",
+      "text": "Cristo nos une, él es nuestro Rey;\nCristo nos une en su amor.\nAmor por los que en este mundo están",
       "rawTimestamp": "01:37:00",
       "startMs": 97000,
       "endMs": 124000,
@@ -100,11 +99,11 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "iAleluya! iCristo es Rey!",
+        "¡Aleluya! ¡Cristo es Rey!",
         "Una esperanza y una misma fe",
         "nos une a todos en su amor."
       ],
-      "text": "iAleluya! iCristo es Rey!\nUna esperanza y una misma fe\nnos une a todos en su amor.",
+      "text": "¡Aleluya! ¡Cristo es Rey!\nUna esperanza y una misma fe\nnos une a todos en su amor.",
       "rawTimestamp": "02:27:00",
       "startMs": 147000,
       "endMs": 177345,

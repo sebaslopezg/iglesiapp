@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Hay jardín memorable",
-        "y hermoso,",
+        "Hay jardín memorable y hermoso,",
         "do las rosas exhalan su olor;"
       ],
-      "text": "Hay jardín memorable\ny hermoso,\ndo las rosas exhalan su olor;",
+      "text": "Hay jardín memorable y hermoso,\ndo las rosas exhalan su olor;",
       "rawTimestamp": "00:21:00",
       "startMs": 21000,
       "endMs": 35000,
@@ -50,10 +49,9 @@
       "label": "Estrofa 1",
       "lines": [
         "allí Cristo en santo reposo",
-        "levantó su plegaria de",
-        "amor."
+        "levantó su plegaria de amor."
       ],
-      "text": "allí Cristo en santo reposo\nlevantó su plegaria de\namor.",
+      "text": "allí Cristo en santo reposo\nlevantó su plegaria de amor.",
       "rawTimestamp": "00:35:00",
       "startMs": 35000,
       "endMs": 49000,
@@ -64,12 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Oh, qué bello jardín, el",
-        "jardín de oración",
-        "donde el alma se encuentra",
-        "con Dios."
+        "Oh, qué bello jardín, el jardín de oración",
+        "donde el alma se encuentra con Dios."
       ],
-      "text": "Oh, qué bello jardín, el\njardín de oración\ndonde el alma se encuentra\ncon Dios.",
+      "text": "Oh, qué bello jardín, el jardín de oración\ndonde el alma se encuentra con Dios.",
       "rawTimestamp": "00:49:00",
       "startMs": 49000,
       "endMs": 63000,
@@ -80,11 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Allí miro al Señor y escucho",
-        "su voz,",
+        "Allí miro al Señor y escucho su voz,",
         "en la hora de la oración."
       ],
-      "text": "Allí miro al Señor y escucho\nsu voz,\nen la hora de la oración.",
+      "text": "Allí miro al Señor y escucho su voz,\nen la hora de la oración.",
       "rawTimestamp": "01:03:00",
       "startMs": 63000,
       "endMs": 77000,
@@ -95,12 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Un vergel de eternal",
-        "primavera",
-        "porque Dios allí da",
-        "bendición."
+        "Un vergel de eternal primavera",
+        "porque Dios allí da bendición."
       ],
-      "text": "Un vergel de eternal\nprimavera\nporque Dios allí da\nbendición.",
+      "text": "Un vergel de eternal primavera\nporque Dios allí da bendición.",
       "rawTimestamp": "01:17:00",
       "startMs": 77000,
       "endMs": 91000,
@@ -111,12 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "Es el sitio do Cristo me",
-        "espera,",
-        "el bendito rincón de",
-        "oración."
+        "Es el sitio do Cristo me espera,",
+        "el bendito rincón de oración."
       ],
-      "text": "Es el sitio do Cristo me\nespera,\nel bendito rincón de\noración.",
+      "text": "Es el sitio do Cristo me espera,\nel bendito rincón de oración.",
       "rawTimestamp": "01:31:00",
       "startMs": 91000,
       "endMs": 104000,
@@ -127,12 +118,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "Oh, qué bello jardín, el",
-        "jardín de oración",
-        "donde el alma se encuentra",
-        "con Dios."
+        "Oh, qué bello jardín, el jardín de oración",
+        "donde el alma se encuentra con Dios."
       ],
-      "text": "Oh, qué bello jardín, el\njardín de oración\ndonde el alma se encuentra\ncon Dios.",
+      "text": "Oh, qué bello jardín, el jardín de oración\ndonde el alma se encuentra con Dios.",
       "rawTimestamp": "01:44:00",
       "startMs": 104000,
       "endMs": 118000,
@@ -143,11 +132,10 @@
       "kind": "stanza",
       "label": "Estrofa 7",
       "lines": [
-        "Allí miro al Señor y escucho",
-        "su voz,",
+        "Allí miro al Señor y escucho su voz,",
         "en la hora de la oración."
       ],
-      "text": "Allí miro al Señor y escucho\nsu voz,\nen la hora de la oración.",
+      "text": "Allí miro al Señor y escucho su voz,\nen la hora de la oración.",
       "rawTimestamp": "01:58:00",
       "startMs": 118000,
       "endMs": 132000,
@@ -158,11 +146,10 @@
       "kind": "stanza",
       "label": "Estrofa 8",
       "lines": [
-        "Hay un huerto do Cristo me",
-        "ofrece",
+        "Hay un huerto do Cristo me ofrece",
         "mis penurias y cargas quitar."
       ],
-      "text": "Hay un huerto do Cristo me\nofrece\nmis penurias y cargas quitar.",
+      "text": "Hay un huerto do Cristo me ofrece\nmis penurias y cargas quitar.",
       "rawTimestamp": "02:12:00",
       "startMs": 132000,
       "endMs": 146000,
@@ -173,11 +160,10 @@
       "kind": "stanza",
       "label": "Estrofa 9",
       "lines": [
-        "Allí el gozo del cielo",
-        "florece",
+        "Allí el gozo del cielo florece",
         "y mi copa se ve rebosar."
       ],
-      "text": "Allí el gozo del cielo\nflorece\ny mi copa se ve rebosar.",
+      "text": "Allí el gozo del cielo florece\ny mi copa se ve rebosar.",
       "rawTimestamp": "02:26:00",
       "startMs": 146000,
       "endMs": 160000,
@@ -188,12 +174,10 @@
       "kind": "stanza",
       "label": "Estrofa 10",
       "lines": [
-        "Oh, qué bello jardín, el",
-        "jardín de oración",
-        "donde el alma se encuentr",
-        "con Dios."
+        "Oh, qué bello jardín, el jardín de oración",
+        "donde el alma se encuentra con Dios."
       ],
-      "text": "Oh, qué bello jardín, el\njardín de oración\ndonde el alma se encuentr\ncon Dios.",
+      "text": "Oh, qué bello jardín, el jardín de oración\ndonde el alma se encuentra con Dios.",
       "rawTimestamp": "02:40:00",
       "startMs": 160000,
       "endMs": 173000,
@@ -204,11 +188,10 @@
       "kind": "stanza",
       "label": "Estrofa 11",
       "lines": [
-        "Allí miro al Señor y escucho",
-        "su voz,",
+        "Allí miro al Señor y escucho su voz,",
         "en la hora de la oración."
       ],
-      "text": "Allí miro al Señor y escucho\nsu voz,\nen la hora de la oración.",
+      "text": "Allí miro al Señor y escucho su voz,\nen la hora de la oración.",
       "rawTimestamp": "02:53:00",
       "startMs": 173000,
       "endMs": 187000,
@@ -219,12 +202,10 @@
       "kind": "stanza",
       "label": "Estrofa 12",
       "lines": [
-        "Es el sitio do Cristo",
-        "te invita",
-        "a implorar su bondad",
-        "y perdón."
+        "Es el sitio do Cristo te invita",
+        "a implorar su bondad y perdón."
       ],
-      "text": "Es el sitio do Cristo\nte invita\na implorar su bondad\ny perdón.",
+      "text": "Es el sitio do Cristo te invita\na implorar su bondad y perdón.",
       "rawTimestamp": "03:07:00",
       "startMs": 187000,
       "endMs": 201000,
@@ -235,11 +216,10 @@
       "kind": "stanza",
       "label": "Estrofa 13",
       "lines": [
-        "Es allí donde el alma",
-        "contrita",
+        "Es allí donde el alma contrita",
         "se recoge con fe y devoción."
       ],
-      "text": "Es allí donde el alma\ncontrita\nse recoge con fe y devoción.",
+      "text": "Es allí donde el alma contrita\nse recoge con fe y devoción.",
       "rawTimestamp": "03:21:00",
       "startMs": 201000,
       "endMs": 215000,
@@ -250,12 +230,10 @@
       "kind": "stanza",
       "label": "Estrofa 14",
       "lines": [
-        "Oh, qué bello jardín, el",
-        "jardín de oración",
-        "donde el alma se encuentr",
-        "con Dios."
+        "Oh, qué bello jardín, el jardín de oración",
+        "donde el alma se encuentra con Dios."
       ],
-      "text": "Oh, qué bello jardín, el\njardín de oración\ndonde el alma se encuentr\ncon Dios.",
+      "text": "Oh, qué bello jardín, el jardín de oración\ndonde el alma se encuentra con Dios.",
       "rawTimestamp": "03:35:00",
       "startMs": 215000,
       "endMs": 229000,
@@ -266,11 +244,10 @@
       "kind": "stanza",
       "label": "Estrofa 15",
       "lines": [
-        "Allí miro al Señor y escucho",
-        "su voz,",
+        "Allí miro al Señor y escucho su voz,",
         "en la hora de la oración."
       ],
-      "text": "Allí miro al Señor y escucho\nsu voz,\nen la hora de la oración.",
+      "text": "Allí miro al Señor y escucho su voz,\nen la hora de la oración.",
       "rawTimestamp": "03:49:00",
       "startMs": 229000,
       "endMs": 249704,

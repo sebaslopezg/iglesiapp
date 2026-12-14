@@ -50,11 +50,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Por eso lo amo, por eso lo",
-        "espero,",
+        "Por eso lo amo, por eso lo espero,",
         "por eso me entrego a mi Señor."
       ],
-      "text": "Por eso lo amo, por eso lo\nespero,\npor eso me entrego a mi Señor.",
+      "text": "Por eso lo amo, por eso lo espero,\npor eso me entrego a mi Señor.",
       "rawTimestamp": "00:22:00",
       "startMs": 22000,
       "endMs": 37000,
@@ -81,11 +80,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Por eso lo amo, por eso lo",
-        "espero,",
+        "Por eso lo amo, por eso lo espero,",
         "por eso me entrego a mi Señor."
       ],
-      "text": "Por eso lo amo, por eso lo\nespero,\npor eso me entrego a mi Señor.",
+      "text": "Por eso lo amo, por eso lo espero,\npor eso me entrego a mi Señor.",
       "rawTimestamp": "00:53:00",
       "startMs": 53000,
       "endMs": 71601,

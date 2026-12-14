@@ -34,13 +34,11 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Mirad qué amor nos ha dado el",
-        "Padre",
+        "Mirad qué amor nos ha dado el Padre",
         "al hacernos hijos de Dios;",
-        "mirad qué amor nos ha dado el",
-        "Padre"
+        "mirad qué amor nos ha dado el Padre"
       ],
-      "text": "Mirad qué amor nos ha dado el\nPadre\nal hacernos hijos de Dios;\nmirad qué amor nos ha dado el\nPadre",
+      "text": "Mirad qué amor nos ha dado el Padre\nal hacernos hijos de Dios;\nmirad qué amor nos ha dado el Padre",
       "rawTimestamp": "00:05:00",
       "startMs": 5000,
       "endMs": 17000,
@@ -66,14 +64,12 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Mirad qué amor nos ha dado el",
-        "Padre",
+        "Mirad qué amor nos ha dado el Padre",
         "al hacernos hijos de Dios;",
-        "mirad qué amor nos ha dado el",
-        "Padre",
+        "mirad qué amor nos ha dado el Padre",
         "al hacernos hijos de Dios."
       ],
-      "text": "Mirad qué amor nos ha dado el\nPadre\nal hacernos hijos de Dios;\nmirad qué amor nos ha dado el\nPadre\nal hacernos hijos de Dios.",
+      "text": "Mirad qué amor nos ha dado el Padre\nal hacernos hijos de Dios;\nmirad qué amor nos ha dado el Padre\nal hacernos hijos de Dios.",
       "rawTimestamp": "00:35:00",
       "startMs": 35000,
       "endMs": 54125,

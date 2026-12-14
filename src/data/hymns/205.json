@@ -34,12 +34,12 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Dadme (a Biblia, reluciente estrella,",
+        "Dadme la Biblia, reluciente estrella,",
         "norte del nauta en tormentoso mar;",
         "nunca el nublado esconderá su brillo,",
         "pues las tinieblas puede disipar."
       ],
-      "text": "Dadme (a Biblia, reluciente estrella,\nnorte del nauta en tormentoso mar;\nnunca el nublado esconderá su brillo,\npues las tinieblas puede disipar.",
+      "text": "Dadme la Biblia, reluciente estrella,\nnorte del nauta en tormentoso mar;\nnunca el nublado esconderá su brillo,\npues las tinieblas puede disipar.",
       "rawTimestamp": "00:09:00",
       "startMs": 9000,
       "endMs": 31000,
@@ -66,13 +66,12 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Dadme (a Biblia, en mi desaliento,",
+        "Dadme la Biblia, en mi desaliento,",
         "cuando el pecado cáuseme temor;",
         "dadme los fieles dichos del Maestro;",
-        "siempre me encuentre junto al",
-        "Salvador."
+        "siempre me encuentre junto al Salvador."
       ],
-      "text": "Dadme (a Biblia, en mi desaliento,\ncuando el pecado cáuseme temor;\ndadme los fieles dichos del Maestro;\nsiempre me encuentre junto al\nSalvador.",
+      "text": "Dadme la Biblia, en mi desaliento,\ncuando el pecado cáuseme temor;\ndadme los fieles dichos del Maestro;\nsiempre me encuentre junto al Salvador.",
       "rawTimestamp": "00:52:00",
       "startMs": 52000,
       "endMs": 74000,
@@ -99,13 +98,12 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Dadme la Biblia, antorcha a mis",
-        "pisadas",
+        "Dadme la Biblia, antorcha a mis pisadas",
         "en la insegura senda terrenal;",
         "única luz constante en las tinieblas;",
-        "prenda de paz y amparo celesti"
+        "prenda de paz y amparo celestial."
       ],
-      "text": "Dadme la Biblia, antorcha a mis\npisadas\nen la insegura senda terrenal;\núnica luz constante en las tinieblas;\nprenda de paz y amparo celesti",
+      "text": "Dadme la Biblia, antorcha a mis pisadas\nen la insegura senda terrenal;\núnica luz constante en las tinieblas;\nprenda de paz y amparo celestial.",
       "rawTimestamp": "01:35:00",
       "startMs": 95000,
       "endMs": 116000,
@@ -134,11 +132,10 @@
       "lines": [
         "Dadme la Biblia, luz de vida eterna;",
         "junto al sepulcro su esplendor alzad;",
-        "sobre el Jordán destáquense las",
-        "puertas",
+        "sobre el Jordán destáquense las puertas",
         "fúlgidas de la célica ciudad."
       ],
-      "text": "Dadme la Biblia, luz de vida eterna;\njunto al sepulcro su esplendor alzad;\nsobre el Jordán destáquense las\npuertas\nfúlgidas de la célica ciudad.",
+      "text": "Dadme la Biblia, luz de vida eterna;\njunto al sepulcro su esplendor alzad;\nsobre el Jordán destáquense las puertas\nfúlgidas de la célica ciudad.",
       "rawTimestamp": "02:18:00",
       "startMs": 138000,
       "endMs": 159000,

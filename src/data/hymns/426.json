@@ -48,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "no importa mi suerte, seguro",
-        "estaré,",
-        "pues mi alma está en paz con",
-        "mi Dios."
+        "no importa mi suerte, seguro estaré,",
+        "pues mi alma está en paz con mi Dios."
       ],
-      "text": "no importa mi suerte, seguro\nestaré,\npues mi alma está en paz con\nmi Dios.",
+      "text": "no importa mi suerte, seguro estaré,\npues mi alma está en paz con mi Dios.",
       "rawTimestamp": "00:40:00",
       "startMs": 40000,
       "endMs": 60000,
@@ -65,10 +63,9 @@
       "label": "Estrofa 2",
       "lines": [
         "Tengo paz con mi Dios;",
-        "tengo paz, tengo paz con mi",
-        "Dios."
+        "tengo paz, tengo paz con mi Dios."
       ],
-      "text": "Tengo paz con mi Dios;\ntengo paz, tengo paz con mi\nDios.",
+      "text": "Tengo paz con mi Dios;\ntengo paz, tengo paz con mi Dios.",
       "rawTimestamp": "01:00:00",
       "startMs": 60000,
       "endMs": 82000,
@@ -79,11 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Mi mal ha ocultado su rostro de",
-        "mí;",
+        "Mi mal ha ocultado su rostro de mí;",
         "mas Cristo clavolo en la cruz;"
       ],
-      "text": "Mi mal ha ocultado su rostro de\nmí;\nmas Cristo clavolo en la cruz;",
+      "text": "Mi mal ha ocultado su rostro de mí;\nmas Cristo clavolo en la cruz;",
       "rawTimestamp": "01:22:00",
       "startMs": 82000,
       "endMs": 101000,
@@ -94,12 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "perdón alcancé, su amor me",
-        "salvó.",
-        "iGloria a Dios, hoy mi alma está",
-        "en paz!"
+        "perdón alcancé, su amor me salvó.",
+        "¡Gloria a Dios, hoy mi alma está en paz!"
       ],
-      "text": "perdón alcancé, su amor me\nsalvó.\niGloria a Dios, hoy mi alma está\nen paz!",
+      "text": "perdón alcancé, su amor me salvó.\n¡Gloria a Dios, hoy mi alma está en paz!",
       "rawTimestamp": "01:41:00",
       "startMs": 101000,
       "endMs": 121000,
@@ -111,10 +105,9 @@
       "label": "Estrofa 4",
       "lines": [
         "Tengo paz con mi Dios;",
-        "tengo paz, tengo paz con mi",
-        "Dios."
+        "tengo paz, tengo paz con mi Dios."
       ],
-      "text": "Tengo paz con mi Dios;\ntengo paz, tengo paz con mi\nDios.",
+      "text": "Tengo paz con mi Dios;\ntengo paz, tengo paz con mi Dios.",
       "rawTimestamp": "02:01:00",
       "startMs": 121000,
       "endMs": 143000,
@@ -127,10 +120,9 @@
       "lines": [
         "Señor, apresura el día final;",
         "las nubes partirse veré.",
-        "Vendrá el Señor, la trompeta",
-        "oiré."
+        "Vendrá el Señor, la trompeta oiré."
       ],
-      "text": "Señor, apresura el día final;\nlas nubes partirse veré.\nVendrá el Señor, la trompeta\noiré.",
+      "text": "Señor, apresura el día final;\nlas nubes partirse veré.\nVendrá el Señor, la trompeta oiré.",
       "rawTimestamp": "02:23:00",
       "startMs": 143000,
       "endMs": 173000,
@@ -141,10 +133,9 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "iGloria a Dios, hoy mi alma está",
-        "en paz!"
+        "¡Gloria a Dios, hoy mi alma está en paz!"
       ],
-      "text": "iGloria a Dios, hoy mi alma está\nen paz!",
+      "text": "¡Gloria a Dios, hoy mi alma está en paz!",
       "rawTimestamp": "02:53:00",
       "startMs": 173000,
       "endMs": 182000,
@@ -156,10 +147,9 @@
       "label": "Estrofa 7",
       "lines": [
         "Tengo paz con mi Dios;",
-        "tengo paz, tengo paz con mi",
-        "Dios."
+        "tengo paz, tengo paz con mi Dios."
       ],
-      "text": "Tengo paz con mi Dios;\ntengo paz, tengo paz con mi\nDios.",
+      "text": "Tengo paz con mi Dios;\ntengo paz, tengo paz con mi Dios.",
       "rawTimestamp": "03:02:00",
       "startMs": 182000,
       "endMs": 228832,

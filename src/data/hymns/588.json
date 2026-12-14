@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Ven, alma que lloras, ven al",
-        "Salvador;",
+        "Ven, alma que lloras, ven al Salvador;",
         "en tus tristes horas dile tu dolor."
       ],
-      "text": "Ven, alma que lloras, ven al\nSalvador;\nen tus tristes horas dile tu dolor.",
+      "text": "Ven, alma que lloras, ven al Salvador;\nen tus tristes horas dile tu dolor.",
       "rawTimestamp": "00:10:00",
       "startMs": 10000,
       "endMs": 34000,
@@ -63,11 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Penas y tristezas, di las al Señor;",
-        "crueles desventuras, lágrimas y",
-        "error;"
+        "Penas y tristezas, dilas al Señor;",
+        "crueles desventuras, lágrimas y error;"
       ],
-      "text": "Penas y tristezas, di las al Señor;\ncrueles desventuras, lágrimas y\nerror;",
+      "text": "Penas y tristezas, dilas al Señor;\ncrueles desventuras, lágrimas y error;",
       "rawTimestamp": "00:58:00",
       "startMs": 58000,
       "endMs": 82000,
@@ -79,10 +77,9 @@
       "label": "Estrofa 2",
       "lines": [
         "en su tierno seno tú descansarás;",
-        "ven, Cristo es bueno, y no llores",
-        "más."
+        "ven, Cristo es bueno, y no llores más."
       ],
-      "text": "en su tierno seno tú descansarás;\nven, Cristo es bueno, y no llores\nmás.",
+      "text": "en su tierno seno tú descansarás;\nven, Cristo es bueno, y no llores más.",
       "rawTimestamp": "01:22:00",
       "startMs": 82000,
       "endMs": 106000,
@@ -93,11 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Guía al extraviado, muéstrale tu",
-        "luz.",
+        "Guía al extraviado, muéstrale tu luz.",
         "Lleva al angustiado al manso Jesús."
       ],
-      "text": "Guía al extraviado, muéstrale tu\nluz.\nLleva al angustiado al manso Jesús.",
+      "text": "Guía al extraviado, muéstrale tu luz.\nLleva al angustiado al manso Jesús.",
       "rawTimestamp": "01:46:00",
       "startMs": 106000,
       "endMs": 130000,

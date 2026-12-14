@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "iOh!, cuánto necesita obreros el",
-        "Señor,",
-        "que vayan presurosos al campo de",
-        "labor."
+        "¡Oh!, cuánto necesita obreros el Señor,",
+        "que vayan presurosos al campo de labor."
       ],
-      "text": "iOh!, cuánto necesita obreros el\nSeñor,\nque vayan presurosos al campo de\nlabor.",
+      "text": "¡Oh!, cuánto necesita obreros el Señor,\nque vayan presurosos al campo de labor.",
       "rawTimestamp": "00:09:00",
       "startMs": 9000,
       "endMs": 23000,
@@ -80,12 +78,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Ahora, en la batalla, ven, cíñeme,",
-        "Señor;",
-        "tu célica armadura dé aliento, fe y",
-        "valor."
+        "Ahora, en la batalla, ven, cíñeme, Señor;",
+        "tu célica armadura dé aliento, fe y valor."
       ],
-      "text": "Ahora, en la batalla, ven, cíñeme,\nSeñor;\ntu célica armadura dé aliento, fe y\nvalor.",
+      "text": "Ahora, en la batalla, ven, cíñeme, Señor;\ntu célica armadura dé aliento, fe y valor.",
       "rawTimestamp": "00:59:00",
       "startMs": 59000,
       "endMs": 72000,
@@ -96,11 +92,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Para vencer las huestes del fiero",
-        "tentador,",
+        "Para vencer las huestes del fiero tentador,",
         "conmigo cuenta tú, Señor."
       ],
-      "text": "Para vencer las huestes del fiero\ntentador,\nconmigo cuenta tú, Señor.",
+      "text": "Para vencer las huestes del fiero tentador,\nconmigo cuenta tú, Señor.",
       "rawTimestamp": "01:12:00",
       "startMs": 72000,
       "endMs": 84000,
@@ -127,12 +122,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "La carga que soporta la pobre",
-        "humanidad,",
-        "con todos mis esfuerzos yo debo",
-        "aliviar;"
+        "La carga que soporta la pobre humanidad,",
+        "con todos mis esfuerzos yo debo aliviar;"
       ],
-      "text": "La carga que soporta la pobre\nhumanidad,\ncon todos mis esfuerzos yo debo\naliviar;",
+      "text": "La carga que soporta la pobre humanidad,\ncon todos mis esfuerzos yo debo aliviar;",
       "rawTimestamp": "01:48:00",
       "startMs": 108000,
       "endMs": 121000,
@@ -143,11 +136,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "para salvar las almas, doquier me",
-        "toque estar,",
+        "para salvar las almas, doquier me toque estar,",
         "conmigo cuenta tú, Señor."
       ],
-      "text": "para salvar las almas, doquier me\ntoque estar,\nconmigo cuenta tú, Señor.",
+      "text": "para salvar las almas, doquier me toque estar,\nconmigo cuenta tú, Señor.",
       "rawTimestamp": "02:01:00",
       "startMs": 121000,
       "endMs": 133000,

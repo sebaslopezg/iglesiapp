@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "¿Cómo agradecer",
-        "lo que hiciste en mi favor?",
-        "Aunque indigno soy,",
-        "me salvaste por tu gran amor."
+        "¿Cómo agradecer lo que hiciste en mi favor?",
+        "Aunque indigno soy, me salvaste por tu gran amor."
       ],
-      "text": "¿Cómo agradecer\nlo que hiciste en mi favor?\nAunque indigno soy,\nme salvaste por tu gran amor.",
+      "text": "¿Cómo agradecer lo que hiciste en mi favor?\nAunque indigno soy, me salvaste por tu gran amor.",
       "rawTimestamp": "00:08:00",
       "startMs": 8000,
       "endMs": 37000,
@@ -50,11 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Las voces de un millón",
-        "de seres",
+        "Las voces de un millón de seres",
         "no alcanzan para agradecer;"
       ],
-      "text": "Las voces de un millón\nde seres\nno alcanzan para agradecer;",
+      "text": "Las voces de un millón de seres\nno alcanzan para agradecer;",
       "rawTimestamp": "00:37:00",
       "startMs": 37000,
       "endMs": 50000,
@@ -83,9 +80,9 @@
         "A Dios sea gloria,",
         "a Dios sea gloria,",
         "a Dios sea gloria,",
-        "itanto hizo por mí!"
+        "¡tanto hizo por mí!"
       ],
-      "text": "A Dios sea gloria,\na Dios sea gloria,\na Dios sea gloria,\nitanto hizo por mí!",
+      "text": "A Dios sea gloria,\na Dios sea gloria,\na Dios sea gloria,\n¡tanto hizo por mí!",
       "rawTimestamp": "01:05:00",
       "startMs": 65000,
       "endMs": 92000,
@@ -99,9 +96,9 @@
         "Me salvó con su sangre,",
         "me libró del pecado;",
         "a Dios sea gloria,",
-        "itanto hizo por mí!"
+        "¡tanto hizo por mí!"
       ],
-      "text": "Me salvó con su sangre,\nme libró del pecado;\na Dios sea gloria,\nitanto hizo por mí!",
+      "text": "Me salvó con su sangre,\nme libró del pecado;\na Dios sea gloria,\n¡tanto hizo por mí!",
       "rawTimestamp": "01:32:00",
       "startMs": 92000,
       "endMs": 119000,
@@ -131,9 +128,9 @@
         "Me salvó con su sangre,",
         "me libró del pecado;",
         "a Dios sea gloria",
-        "itanto hizo por mí!"
+        "¡tanto hizo por mí!"
       ],
-      "text": "Me salvó con su sangre,\nme libró del pecado;\na Dios sea gloria\nitanto hizo por mí!",
+      "text": "Me salvó con su sangre,\nme libró del pecado;\na Dios sea gloria\n¡tanto hizo por mí!",
       "rawTimestamp": "02:28:00",
       "startMs": 148000,
       "endMs": 182935,

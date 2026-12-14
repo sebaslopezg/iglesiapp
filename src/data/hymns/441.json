@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Jesús, te necesito,",
-        "pues soy tan pobre yvil;",
-        "recorro, peregrino,",
-        "un mundo muy hosti l."
+        "Jesús, te necesito, pues soy tan pobre y vil;",
+        "recorro, peregrino, un mundo muy hostil."
       ],
-      "text": "Jesús, te necesito,\npues soy tan pobre yvil;\nrecorro, peregrino,\nun mundo muy hosti l.",
+      "text": "Jesús, te necesito, pues soy tan pobre y vil;\nrecorro, peregrino, un mundo muy hostil.",
       "rawTimestamp": "00:47:00",
       "startMs": 47000,
       "endMs": 71000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Tu amor será mi apoyo;",
-        "me anima ver tu faz;",
-        "en medio del peligro",
-        "descanso en tu paz."
+        "Tu amor será mi apoyo; me anima ver tu faz;",
+        "en medio del peligro descanso en tu paz."
       ],
-      "text": "Tu amor será mi apoyo;\nme anima ver tu faz;\nen medio del peligro\ndescanso en tu paz.",
+      "text": "Tu amor será mi apoyo; me anima ver tu faz;\nen medio del peligro descanso en tu paz.",
       "rawTimestamp": "01:11:00",
       "startMs": 71000,
       "endMs": 95000,
@@ -66,12 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Jesús, te necesito,",
-        "anhelo ati servir;",
-        "amargas aflicciones",
-        "tú puedes compartir."
+        "Jesús, te necesito, anhelo a ti servir;",
+        "amargas aflicciones tú puedes compartir."
       ],
-      "text": "Jesús, te necesito,\nanhelo ati servir;\namargas aflicciones\ntú puedes compartir.",
+      "text": "Jesús, te necesito, anhelo a ti servir;\namargas aflicciones tú puedes compartir.",
       "rawTimestamp": "01:35:00",
       "startMs": 95000,
       "endMs": 118000,
@@ -82,12 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Tu Espíritu me ayuda",
-        "en cada tentación,",
-        "me da en cada prueba",
-        "consuelo y salvación."
+        "Tu Espíritu me ayuda en cada tentación,",
+        "me da en cada prueba consuelo y salvación."
       ],
-      "text": "Tu Espíritu me ayuda\nen cada tentación,\nme da en cada prueba\nconsuelo y salvación.",
+      "text": "Tu Espíritu me ayuda en cada tentación,\nme da en cada prueba consuelo y salvación.",
       "rawTimestamp": "01:58:00",
       "startMs": 118000,
       "endMs": 141000,
@@ -98,12 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "Jesús, te necesito;",
-        "muy pronto te veré,",
-        "y en calles celestiales",
-        "contigo andaré."
+        "Jesús, te necesito; muy pronto te veré,",
+        "y en calles celestiales contigo andaré."
       ],
-      "text": "Jesús, te necesito;\nmuy pronto te veré,\ny en calles celestiales\ncontigo andaré.",
+      "text": "Jesús, te necesito; muy pronto te veré,\ny en calles celestiales contigo andaré.",
       "rawTimestamp": "02:21:00",
       "startMs": 141000,
       "endMs": 164000,
@@ -114,12 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "Y con los redimidos",
-        "elevaré mi voz",
-        "cantándote loores,",
-        "mi Salvador, mi Dios."
+        "Y con los redimidos elevaré mi voz",
+        "cantándote loores, mi Salvador, mi Dios."
       ],
-      "text": "Y con los redimidos\nelevaré mi voz\ncantándote loores,\nmi Salvador, mi Dios.",
+      "text": "Y con los redimidos elevaré mi voz\ncantándote loores, mi Salvador, mi Dios.",
       "rawTimestamp": "02:44:00",
       "startMs": 164000,
       "endMs": 208823,

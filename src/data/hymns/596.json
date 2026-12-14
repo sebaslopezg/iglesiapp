@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "El hogar es lugar donde",
-        "encontramos",
+        "El hogar es lugar donde encontramos",
         "un refugio de paz y aceptación."
       ],
-      "text": "El hogar es lugar donde\nencontramos\nun refugio de paz y aceptación.",
+      "text": "El hogar es lugar donde encontramos\nun refugio de paz y aceptación.",
       "rawTimestamp": "00:08:00",
       "startMs": 8000,
       "endMs": 21000,
@@ -49,11 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Aunque no compartamos",
-        "opiniones,",
+        "Aunque no compartamos opiniones,",
         "nos reunimos allí pues hay amor."
       ],
-      "text": "Aunque no compartamos\nopiniones,\nnos reunimos allí pues hay amor.",
+      "text": "Aunque no compartamos opiniones,\nnos reunimos allí pues hay amor.",
       "rawTimestamp": "00:21:00",
       "startMs": 21000,
       "endMs": 32000,
@@ -81,10 +79,9 @@
       "label": "Estrofa 3",
       "lines": [
         "Compartimos sonrisas y alegría,",
-        "nuestros sueños se vuelven",
-        "realidad."
+        "nuestros sueños se vuelven realidad."
       ],
-      "text": "Compartimos sonrisas y alegría,\nnuestros sueños se vuelven\nrealidad.",
+      "text": "Compartimos sonrisas y alegría,\nnuestros sueños se vuelven realidad.",
       "rawTimestamp": "00:56:00",
       "startMs": 56000,
       "endMs": 69000,
@@ -95,11 +92,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Las palabras de aprecio nunca",
-        "faltan",
+        "Las palabras de aprecio nunca faltan",
         "si Jesús es el centro del hogar."
       ],
-      "text": "Las palabras de aprecio nunca\nfaltan\nsi Jesús es el centro del hogar.",
+      "text": "Las palabras de aprecio nunca faltan\nsi Jesús es el centro del hogar.",
       "rawTimestamp": "01:09:00",
       "startMs": 69000,
       "endMs": 81000,

@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Dios al pródigo llama que venga",
-        "sin tardar.",
-        "Oye pues su voz que hoy te",
-        "llama a ti."
+        "Dios al pródigo llama que venga sin tardar.",
+        "Oye pues su voz que hoy te llama a ti."
       ],
-      "text": "Dios al pródigo llama que venga\nsin tardar.\nOye pues su voz que hoy te\nllama a ti.",
+      "text": "Dios al pródigo llama que venga sin tardar.\nOye pues su voz que hoy te llama a ti.",
       "rawTimestamp": "00:12:00",
       "startMs": 12000,
       "endMs": 26000,
@@ -50,11 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Aunque lejos vagabas del paternal",
-        "hogar,",
+        "Aunque lejos vagabas del paternal hogar,",
         "amoroso llámate aún."
       ],
-      "text": "Aunque lejos vagabas del paternal\nhogar,\namoroso llámate aún.",
+      "text": "Aunque lejos vagabas del paternal hogar,\namoroso llámate aún.",
       "rawTimestamp": "00:26:00",
       "startMs": 26000,
       "endMs": 40000,
@@ -81,12 +78,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Tierno, amante, paciente,",
-        "tu Padre implora aún.",
-        "Oye pues su voz que hoy",
-        "te llama a ti."
+        "Tierno, amante, paciente, tu Padre implora aún.",
+        "Oye pues su voz que hoy te llama a ti."
       ],
-      "text": "Tierno, amante, paciente,\ntu Padre implora aún.\nOye pues su voz que hoy\nte llama a ti.",
+      "text": "Tierno, amante, paciente, tu Padre implora aún.\nOye pues su voz que hoy te llama a ti.",
       "rawTimestamp": "01:07:00",
       "startMs": 67000,
       "endMs": 82000,
@@ -97,11 +92,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Vuelve mientras abogue",
-        "porti el Espíritu;",
+        "Vuelve mientras abogue por ti el Espíritu;",
         "amoroso llámate aún."
       ],
-      "text": "Vuelve mientras abogue\nporti el Espíritu;\namoroso llámate aún.",
+      "text": "Vuelve mientras abogue por ti el Espíritu;\namoroso llámate aún.",
       "rawTimestamp": "01:22:00",
       "startMs": 82000,
       "endMs": 95000,
@@ -128,12 +122,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "Ven, recibe el abrazo del Padre",
-        "celestial.",
-        "Oye pues su voz que hoy te",
-        "llama a ti."
+        "Ven, recibe el abrazo del Padre celestial.",
+        "Oye pues su voz que hoy te llama a ti."
       ],
-      "text": "Ven, recibe el abrazo del Padre\ncelestial.\nOye pues su voz que hoy te\nllama a ti.",
+      "text": "Ven, recibe el abrazo del Padre celestial.\nOye pues su voz que hoy te llama a ti.",
       "rawTimestamp": "02:03:00",
       "startMs": 123000,
       "endMs": 137000,
@@ -144,11 +136,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "Entra alegre al banquete que brinda,",
-        "sin igual;",
+        "Entra alegre al banquete que brinda, sin igual;",
         "amoroso llámate aún."
       ],
-      "text": "Entra alegre al banquete que brinda,\nsin igual;\namoroso llámate aún.",
+      "text": "Entra alegre al banquete que brinda, sin igual;\namoroso llámate aún.",
       "rawTimestamp": "02:17:00",
       "startMs": 137000,
       "endMs": 150000,

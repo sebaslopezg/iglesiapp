@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "De la mano, Señor, guíame",
-        "cual pastor,",
+        "De la mano, Señor, guíame cual pastor,",
         "pues cansado me siento del mal;"
       ],
-      "text": "De la mano, Señor, guíame\ncual pastor,\npues cansado me siento del mal;",
+      "text": "De la mano, Señor, guíame cual pastor,\npues cansado me siento del mal;",
       "rawTimestamp": "00:22:00",
       "startMs": 22000,
       "endMs": 45000,
@@ -49,11 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "en la noche sin luz, ven a mí, buen",
-        "Jesús,",
+        "en la noche sin luz, ven a mí, buen Jesús,",
         "guíame al hogar celestial."
       ],
-      "text": "en la noche sin luz, ven a mí, buen\nJesús,\nguíame al hogar celestial.",
+      "text": "en la noche sin luz, ven a mí, buen Jesús,\nguíame al hogar celestial.",
       "rawTimestamp": "00:45:00",
       "startMs": 45000,
       "endMs": 68000,
@@ -64,11 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Cuando vague sin paz, sé Jesús mi",
-        "solaz;",
+        "Cuando vague sin paz, sé Jesús mi solaz;",
         "y al sentir que mi vida se va,"
       ],
-      "text": "Cuando vague sin paz, sé Jesús mi\nsolaz;\ny al sentir que mi vida se va,",
+      "text": "Cuando vague sin paz, sé Jesús mi solaz;\ny al sentir que mi vida se va,",
       "rawTimestamp": "01:08:00",
       "startMs": 68000,
       "endMs": 91000,
@@ -79,11 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "oye tú mi clamor, y sostenme",
-        "Señor;",
+        "oye tú mi clamor, y sostenme Señor;",
         "guíame al hogar celestial."
       ],
-      "text": "oye tú mi clamor, y sostenme\nSeñor;\nguíame al hogar celestial.",
+      "text": "oye tú mi clamor, y sostenme Señor;\nguíame al hogar celestial.",
       "rawTimestamp": "01:31:00",
       "startMs": 91000,
       "endMs": 119196,

@@ -34,12 +34,12 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Si Dios está, ifeliz hogar!",
+        "Si Dios está, ¡feliz hogar!",
         "Su gran amor nos da.",
         "Un solo anhelo allí habrá:",
         "la dicha celestial."
       ],
-      "text": "Si Dios está, ifeliz hogar!\nSu gran amor nos da.\nUn solo anhelo allí habrá:\nla dicha celestial.",
+      "text": "Si Dios está, ¡feliz hogar!\nSu gran amor nos da.\nUn solo anhelo allí habrá:\nla dicha celestial.",
       "rawTimestamp": "00:14:00",
       "startMs": 14000,
       "endMs": 46000,
@@ -50,12 +50,12 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Si Cristo está, ifeliz hogar!",
+        "Si Cristo está, ¡feliz hogar!",
         "Los niños cantarán",
         "y los adultos hablarán",
         "del Nombre sin igual."
       ],
-      "text": "Si Cristo está, ifeliz hogar!\nLos niños cantarán\ny los adultos hablarán\ndel Nombre sin igual.",
+      "text": "Si Cristo está, ¡feliz hogar!\nLos niños cantarán\ny los adultos hablarán\ndel Nombre sin igual.",
       "rawTimestamp": "00:46:00",
       "startMs": 46000,
       "endMs": 79000,

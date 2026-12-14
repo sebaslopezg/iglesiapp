@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Anhelo ser limpio y completo,",
-        "Jesús;",
-        "que mores en mi alma en tu fúlgida",
-        "luz."
+        "Anhelo ser limpio y completo, Jesús;",
+        "que mores en mi alma en tu fúlgida luz."
       ],
-      "text": "Anhelo ser limpio y completo,\nJesús;\nque mores en mi alma en tu fúlgida\nluz.",
+      "text": "Anhelo ser limpio y completo, Jesús;\nque mores en mi alma en tu fúlgida luz.",
       "rawTimestamp": "00:14:00",
       "startMs": 14000,
       "endMs": 29000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Mis ídolos rompe, los que antes",
-        "amé.",
-        "iOh!, lávame y blanco cual nieve",
-        "seré."
+        "Mis ídolos rompe, los que antes amé.",
+        "¡Oh!, lávame y blanco cual nieve seré."
       ],
-      "text": "Mis ídolos rompe, los que antes\namé.\niOh!, lávame y blanco cual nieve\nseré.",
+      "text": "Mis ídolos rompe, los que antes amé.\n¡Oh!, lávame y blanco cual nieve seré.",
       "rawTimestamp": "00:29:00",
       "startMs": 29000,
       "endMs": 44000,
@@ -67,10 +63,9 @@
       "label": "Coro",
       "lines": [
         "Que solo así ser limpio podré.",
-        "iOh!, lávame tú, y cual nieve",
-        "seré."
+        "¡Oh!, lávame tú, y cual nieve seré."
       ],
-      "text": "Que solo así ser limpio podré.\niOh!, lávame tú, y cual nieve\nseré.",
+      "text": "Que solo así ser limpio podré.\n¡Oh!, lávame tú, y cual nieve seré.",
       "rawTimestamp": "00:44:00",
       "startMs": 44000,
       "endMs": 59000,
@@ -81,11 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "iOh, mírame desde tu trono de",
-        "amor!",
+        "¡Oh, mírame desde tu trono de amor!",
         "Haz mi sacrificio completo, Señor."
       ],
-      "text": "iOh, mírame desde tu trono de\namor!\nHaz mi sacrificio completo, Señor.",
+      "text": "¡Oh, mírame desde tu trono de amor!\nHaz mi sacrificio completo, Señor.",
       "rawTimestamp": "00:59:00",
       "startMs": 59000,
       "endMs": 75000,
@@ -96,12 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Te quiero rendir cuanto soy,",
-        "cuanto sé.",
-        "Pues lávame y blanco cual nieve",
-        "seré."
+        "Te quiero rendir cuanto soy, cuanto sé.",
+        "Pues lávame y blanco cual nieve seré."
       ],
-      "text": "Te quiero rendir cuanto soy,\ncuanto sé.\nPues lávame y blanco cual nieve\nseré.",
+      "text": "Te quiero rendir cuanto soy, cuanto sé.\nPues lávame y blanco cual nieve seré.",
       "rawTimestamp": "01:15:00",
       "startMs": 75000,
       "endMs": 90000,
@@ -113,10 +105,9 @@
       "label": "Coro",
       "lines": [
         "Que solo así ser limpio podré.",
-        "iOh!, lávame tú, y cual nieve",
-        "seré."
+        "¡Oh!, lávame tú, y cual nieve seré."
       ],
-      "text": "Que solo así ser limpio podré.\niOh!, lávame tú, y cual nieve\nseré.",
+      "text": "Que solo así ser limpio podré.\n¡Oh!, lávame tú, y cual nieve seré.",
       "rawTimestamp": "01:30:00",
       "startMs": 90000,
       "endMs": 105000,
@@ -127,11 +118,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "Jesús, te suplico, postrado a tus",
-        "pies,",
+        "Jesús, te suplico, postrado a tus pies,",
         "tu propia, perfecta justicia me des."
       ],
-      "text": "Jesús, te suplico, postrado a tus\npies,\ntu propia, perfecta justicia me des.",
+      "text": "Jesús, te suplico, postrado a tus pies,\ntu propia, perfecta justicia me des.",
       "rawTimestamp": "01:45:00",
       "startMs": 105000,
       "endMs": 121000,
@@ -142,11 +132,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "Tu sangre expiatoria, la veo porfe.",
-        "iOh!, lávame y blanco cual nieve",
-        "seré."
+        "Tu sangre expiatoria, la veo por fe.",
+        "¡Oh!, lávame y blanco cual nieve seré."
       ],
-      "text": "Tu sangre expiatoria, la veo porfe.\niOh!, lávame y blanco cual nieve\nseré.",
+      "text": "Tu sangre expiatoria, la veo por fe.\n¡Oh!, lávame y blanco cual nieve seré.",
       "rawTimestamp": "02:01:00",
       "startMs": 121000,
       "endMs": 136000,
@@ -158,10 +147,9 @@
       "label": "Coro",
       "lines": [
         "Que solo así ser limpio podré.",
-        "iOh!, lávame tú, y cual nieve",
-        "seré."
+        "¡Oh!, lávame tú, y cual nieve seré."
       ],
-      "text": "Que solo así ser limpio podré.\niOh!, lávame tú, y cual nieve\nseré.",
+      "text": "Que solo así ser limpio podré.\n¡Oh!, lávame tú, y cual nieve seré.",
       "rawTimestamp": "02:16:00",
       "startMs": 136000,
       "endMs": 152000,
@@ -173,10 +161,9 @@
       "label": "Estrofa 7",
       "lines": [
         "Ve cómo paciente te espero aquí.",
-        "Un corazón nuevo pon dentro",
-        "de mí."
+        "Un corazón nuevo pon dentro de mí."
       ],
-      "text": "Ve cómo paciente te espero aquí.\nUn corazón nuevo pon dentro\nde mí.",
+      "text": "Ve cómo paciente te espero aquí.\nUn corazón nuevo pon dentro de mí.",
       "rawTimestamp": "02:32:00",
       "startMs": 152000,
       "endMs": 167000,
@@ -188,10 +175,9 @@
       "label": "Estrofa 8",
       "lines": [
         "Jamás rechazaste al que a ti fue.",
-        "Pues lávame y blanco cual nieve",
-        "seré."
+        "Pues lávame y blanco cual nieve seré."
       ],
-      "text": "Jamás rechazaste al que a ti fue.\nPues lávame y blanco cual nieve\nseré.",
+      "text": "Jamás rechazaste al que a ti fue.\nPues lávame y blanco cual nieve seré.",
       "rawTimestamp": "02:47:00",
       "startMs": 167000,
       "endMs": 182000,
@@ -203,10 +189,9 @@
       "label": "Coro",
       "lines": [
         "Que solo así ser limpio podré.",
-        "iOh!, lávame tú, y cual nieve",
-        "seré."
+        "¡Oh!, lávame tú, y cual nieve seré."
       ],
-      "text": "Que solo así ser limpio podré.\niOh!, lávame tú, y cual nieve\nseré.",
+      "text": "Que solo así ser limpio podré.\n¡Oh!, lávame tú, y cual nieve seré.",
       "rawTimestamp": "03:02:00",
       "startMs": 182000,
       "endMs": 203076,

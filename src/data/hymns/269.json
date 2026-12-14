@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Prefiero a mi Cristo al vano",
-        "oropel;",
-        "prefiero su gracia a riquezas sin",
-        "fin."
+        "Prefiero a mi Cristo al vano oropel;",
+        "prefiero su gracia a riquezas sin fin."
       ],
-      "text": "Prefiero a mi Cristo al vano\noropel;\nprefiero su gracia a riquezas sin\nfin.",
+      "text": "Prefiero a mi Cristo al vano oropel;\nprefiero su gracia a riquezas sin fin.",
       "rawTimestamp": "00:19:00",
       "startMs": 19000,
       "endMs": 39000,
@@ -64,11 +62,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Antes que ser rey de cualquier",
-        "nación",
+        "Antes que ser rey de cualquier nación",
         "y en pecado gobernar,"
       ],
-      "text": "Antes que ser rey de cualquier\nnación\ny en pecado gobernar,",
+      "text": "Antes que ser rey de cualquier nación\ny en pecado gobernar,",
       "rawTimestamp": "00:57:00",
       "startMs": 57000,
       "endMs": 75000,
@@ -80,9 +77,9 @@
       "label": "Coro",
       "lines": [
         "prefiero a mi Cristo, sublime don",
-        "cual el mundo no ha de dar-"
+        "cual el mundo no ha de dar."
       ],
-      "text": "prefiero a mi Cristo, sublime don\ncual el mundo no ha de dar-",
+      "text": "prefiero a mi Cristo, sublime don\ncual el mundo no ha de dar.",
       "rawTimestamp": "01:15:00",
       "startMs": 75000,
       "endMs": 94000,
@@ -93,12 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "No quiero el aplauso del mundo",
-        "falaz;",
-        "prefiero en las filas de Cristo",
-        "servir."
+        "No quiero el aplauso del mundo falaz;",
+        "prefiero en las filas de Cristo servir."
       ],
-      "text": "No quiero el aplauso del mundo\nfalaz;\nprefiero en las filas de Cristo\nservir.",
+      "text": "No quiero el aplauso del mundo falaz;\nprefiero en las filas de Cristo servir.",
       "rawTimestamp": "01:34:00",
       "startMs": 94000,
       "endMs": 113000,
@@ -109,12 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "La fama del mundo es liviana y",
-        "fugaz;",
-        "prefiero por siempre a Jesús",
-        "seguir."
+        "La fama del mundo es liviana y fugaz;",
+        "prefiero por siempre a Jesús seguir."
       ],
-      "text": "La fama del mundo es liviana y\nfugaz;\nprefiero por siempre a Jesús\nseguir.",
+      "text": "La fama del mundo es liviana y fugaz;\nprefiero por siempre a Jesús seguir.",
       "rawTimestamp": "01:53:00",
       "startMs": 113000,
       "endMs": 131000,
@@ -125,11 +118,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Antes que ser rey de cualquier",
-        "nación",
+        "Antes que ser rey de cualquier nación",
         "y en pecado gobernar,"
       ],
-      "text": "Antes que ser rey de cualquier\nnación\ny en pecado gobernar,",
+      "text": "Antes que ser rey de cualquier nación\ny en pecado gobernar,",
       "rawTimestamp": "02:11:00",
       "startMs": 131000,
       "endMs": 150000,
@@ -141,9 +133,9 @@
       "label": "Coro",
       "lines": [
         "prefiero a mi Cristo, sublime don",
-        "cual el mundo no ha de dar-"
+        "cual el mundo no ha de dar."
       ],
-      "text": "prefiero a mi Cristo, sublime don\ncual el mundo no ha de dar-",
+      "text": "prefiero a mi Cristo, sublime don\ncual el mundo no ha de dar.",
       "rawTimestamp": "02:30:00",
       "startMs": 150000,
       "endMs": 168000,
@@ -154,12 +146,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Más bello que el lirio en su níveo",
-        "blancor,",
-        "mi Cristo es más dulce aún que la",
-        "miel."
+        "Más bello que el lirio en su níveo blancor,",
+        "mi Cristo es más dulce aún que la miel."
       ],
-      "text": "Más bello que el lirio en su níveo\nblancor,\nmi Cristo es más dulce aún que la\nmiel.",
+      "text": "Más bello que el lirio en su níveo blancor,\nmi Cristo es más dulce aún que la miel.",
       "rawTimestamp": "02:48:00",
       "startMs": 168000,
       "endMs": 187000,
@@ -171,10 +161,9 @@
       "label": "Estrofa 5",
       "lines": [
         "Su paz a mi alma dará el Señor;",
-        "yo quiero que Cristo me",
-        "conserve fiel."
+        "yo quiero que Cristo me conserve fiel."
       ],
-      "text": "Su paz a mi alma dará el Señor;\nyo quiero que Cristo me\nconserve fiel.",
+      "text": "Su paz a mi alma dará el Señor;\nyo quiero que Cristo me conserve fiel.",
       "rawTimestamp": "03:07:00",
       "startMs": 187000,
       "endMs": 206000,
@@ -185,11 +174,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Antes que ser rey de cualquier",
-        "nación",
+        "Antes que ser rey de cualquier nación",
         "y en pecado gobernar,"
       ],
-      "text": "Antes que ser rey de cualquier\nnación\ny en pecado gobernar,",
+      "text": "Antes que ser rey de cualquier nación\ny en pecado gobernar,",
       "rawTimestamp": "03:26:00",
       "startMs": 206000,
       "endMs": 224000,
@@ -201,9 +189,9 @@
       "label": "Coro",
       "lines": [
         "prefiero a mi Cristo, sublime don",
-        "cual el mundo no ha de dar-"
+        "cual el mundo no ha de dar."
       ],
-      "text": "prefiero a mi Cristo, sublime don\ncual el mundo no ha de dar-",
+      "text": "prefiero a mi Cristo, sublime don\ncual el mundo no ha de dar.",
       "rawTimestamp": "03:44:00",
       "startMs": 224000,
       "endMs": 249182,

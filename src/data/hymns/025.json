@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Siento la presencia del Señor que",
-        "está aquí,",
+        "Siento la presencia del Señor que está aquí,",
         "su poder y su gracia, su amor."
       ],
-      "text": "Siento la presencia del Señor que\nestá aquí,\nsu poder y su gracia, su amor.",
+      "text": "Siento la presencia del Señor que está aquí,\nsu poder y su gracia, su amor.",
       "rawTimestamp": "00:12:00",
       "startMs": 12000,
       "endMs": 27000,
@@ -49,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Puedo ver en cada rostro su",
-        "belleza irradiar.",
-        "Siento la presencia del Señor que",
-        "está aquí."
+        "Puedo ver en cada rostro su belleza irradiar.",
+        "Siento la presencia del Señor que está aquí."
       ],
-      "text": "Puedo ver en cada rostro su\nbelleza irradiar.\nSiento la presencia del Señor que\nestá aquí.",
+      "text": "Puedo ver en cada rostro su belleza irradiar.\nSiento la presencia del Señor que está aquí.",
       "rawTimestamp": "00:27:00",
       "startMs": 27000,
       "endMs": 54805,

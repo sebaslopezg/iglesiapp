@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Los sabios dan su ciencia,",
-        "los ricos plenitud,",
+        "Los sabios dan su ciencia, los ricos plenitud,",
         "algunos dan sus fuerzas y otros su salud."
       ],
-      "text": "Los sabios dan su ciencia,\nlos ricos plenitud,\nalgunos dan sus fuerzas y otros su salud.",
+      "text": "Los sabios dan su ciencia, los ricos plenitud,\nalgunos dan sus fuerzas y otros su salud.",
       "rawTimestamp": "00:09:00",
       "startMs": 9000,
       "endMs": 30000,
@@ -49,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Nosotros notenemosxi ueza",
-        "ni!poder;",
-        "deseamosofrendarle;¿qué",
-        "vamos atraer?\""
+        "Nosotros no tenemos riquezas ni poder;",
+        "deseamos ofrendarle, ¿qué vamos a traer?"
       ],
-      "text": "Nosotros notenemosxi ueza\nni!poder;\ndeseamosofrendarle;¿qué\nvamos atraer?\"",
+      "text": "Nosotros no tenemos riquezas ni poder;\ndeseamos ofrendarle, ¿qué vamos a traer?",
       "rawTimestamp": "00:30:00",
       "startMs": 30000,
       "endMs": 51000,
@@ -79,12 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Son estos los tesoros que",
-        "damos al Señor,",
-        "sus hijos más humildes con",
-        "todo nuestro amor."
+        "Son estos los tesoros que damos al Señor,",
+        "sus hijos más humildes con todo nuestro amor."
       ],
-      "text": "Son estos los tesoros que\ndamos al Señor,\nsus hijos más humildes con\ntodo nuestro amor.",
+      "text": "Son estos los tesoros que damos al Señor,\nsus hijos más humildes con todo nuestro amor.",
       "rawTimestamp": "01:12:00",
       "startMs": 72000,
       "endMs": 93000,
@@ -95,12 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Y todos los deberes que nos",
-        "confiaron hoy",
-        "haremos con esfuerzo para",
-        "agradar a Dios."
+        "Y todos los deberes que nos confiaron hoy",
+        "haremos con esfuerzo para agradar a Dios."
       ],
-      "text": "Y todos los deberes que nos\nconfiaron hoy\nharemos con esfuerzo para\nagradar a Dios.",
+      "text": "Y todos los deberes que nos confiaron hoy\nharemos con esfuerzo para agradar a Dios.",
       "rawTimestamp": "01:33:00",
       "startMs": 93000,
       "endMs": 114000,
@@ -111,12 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Así los tesoros quedamo",
-        "algran Rey",
-        "grandes! pequeños de",
-        "su preciosagrey; t"
+        "Así son los tesoros que damos al gran Rey",
+        "los grandes y pequeños de su preciosa grey."
       ],
-      "text": "Así los tesoros quedamo\nalgran Rey\ngrandes! pequeños de\nsu preciosagrey; t",
+      "text": "Así son los tesoros que damos al gran Rey\nlos grandes y pequeños de su preciosa grey.",
       "rawTimestamp": "01:54:00",
       "startMs": 114000,
       "endMs": 142759,

@@ -36,10 +36,10 @@
       "lines": [
         "A Jesucristo ven sin tardar,",
         "que entre nosotros hoy él está;",
-        "yte convida con dulce afán,",
-        "tierno diciendo: \"Ven\"."
+        "y te convida con dulce afán,",
+        "tierno diciendo: “Ven”."
       ],
-      "text": "A Jesucristo ven sin tardar,\nque entre nosotros hoy él está;\nyte convida con dulce afán,\ntierno diciendo: \"Ven\".",
+      "text": "A Jesucristo ven sin tardar,\nque entre nosotros hoy él está;\ny te convida con dulce afán,\ntierno diciendo: “Ven”.",
       "rawTimestamp": "00:09:00",
       "startMs": 9000,
       "endMs": 30000,
@@ -50,12 +50,12 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iOh, cuán grata nuestra reunión,",
+        "¡Oh, cuán grata nuestra reunión,",
         "cuando allá, Señor, en tu mansión,",
         "contigo estemos en comunión",
         "gozando eterno bien!"
       ],
-      "text": "iOh, cuán grata nuestra reunión,\ncuando allá, Señor, en tu mansión,\ncontigo estemos en comunión\ngozando eterno bien!",
+      "text": "¡Oh, cuán grata nuestra reunión,\ncuando allá, Señor, en tu mansión,\ncontigo estemos en comunión\ngozando eterno bien!",
       "rawTimestamp": "00:30:00",
       "startMs": 30000,
       "endMs": 52000,
@@ -69,9 +69,9 @@
         "Piensa que él solo puede colmar",
         "tu triste pecho de gozo y paz;",
         "y porque anhela tu bienestar,",
-        "vuelve a decirte: \"Ven\"."
+        "vuelve a decirte: “Ven”."
       ],
-      "text": "Piensa que él solo puede colmar\ntu triste pecho de gozo y paz;\ny porque anhela tu bienestar,\nvuelve a decirte: \"Ven\".",
+      "text": "Piensa que él solo puede colmar\ntu triste pecho de gozo y paz;\ny porque anhela tu bienestar,\nvuelve a decirte: “Ven”.",
       "rawTimestamp": "00:52:00",
       "startMs": 52000,
       "endMs": 73000,
@@ -82,12 +82,12 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iOh, cuán grata nuestra reunión,",
+        "¡Oh, cuán grata nuestra reunión,",
         "cuando allá, Señor, en tu mansión,",
         "contigo estemos en comunión",
         "gozando eterno bien!"
       ],
-      "text": "iOh, cuán grata nuestra reunión,\ncuando allá, Señor, en tu mansión,\ncontigo estemos en comunión\ngozando eterno bien!",
+      "text": "¡Oh, cuán grata nuestra reunión,\ncuando allá, Señor, en tu mansión,\ncontigo estemos en comunión\ngozando eterno bien!",
       "rawTimestamp": "01:13:00",
       "startMs": 73000,
       "endMs": 95000,
@@ -114,12 +114,12 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iOh, cuán grata nuestra reunión,",
+        "¡Oh, cuán grata nuestra reunión,",
         "cuando allá, Señor, en tu mansión,",
         "contigo estemos en comunión",
         "gozando eterno bien!"
       ],
-      "text": "iOh, cuán grata nuestra reunión,\ncuando allá, Señor, en tu mansión,\ncontigo estemos en comunión\ngozando eterno bien!",
+      "text": "¡Oh, cuán grata nuestra reunión,\ncuando allá, Señor, en tu mansión,\ncontigo estemos en comunión\ngozando eterno bien!",
       "rawTimestamp": "01:56:00",
       "startMs": 116000,
       "endMs": 142027,

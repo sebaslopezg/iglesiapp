@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "¿Será al albor, cuando el día",
-        "despierta",
-        "y el sol cada sombra nocturna",
-        "ahuyenta?"
+        "¿Será al albor, cuando el día despierta",
+        "y el sol cada sombra nocturna ahuyenta?"
       ],
-      "text": "¿Será al albor, cuando el día\ndespierta\ny el sol cada sombra nocturna\nahuyenta?",
+      "text": "¿Será al albor, cuando el día despierta\ny el sol cada sombra nocturna ahuyenta?",
       "rawTimestamp": "00:14:00",
       "startMs": 14000,
       "endMs": 32000,
@@ -50,11 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "¿Será al albor cuando en toda",
-        "su gloria",
+        "¿Será al albor cuando en toda su gloria",
         "volverá a la tierra Jesús?"
       ],
-      "text": "¿Será al albor cuando en toda\nsu gloria\nvolverá a la tierra Jesús?",
+      "text": "¿Será al albor cuando en toda su gloria\nvolverá a la tierra Jesús?",
       "rawTimestamp": "00:32:00",
       "startMs": 32000,
       "endMs": 46000,
@@ -67,11 +64,10 @@
       "lines": [
         "¿Cuánto aún faltará, Señor,",
         "hasta que cante así:",
-        "\"Cristo vuelve, jaleluya! jaleluya!",
-        "Amén.",
-        "iAleluya! Amén\"?"
+        "“Cristo vuelve, ¡aleluya! ¡aleluya! Amén.",
+        "¡Aleluya! Amén”?"
       ],
-      "text": "¿Cuánto aún faltará, Señor,\nhasta que cante así:\n\"Cristo vuelve, jaleluya! jaleluya!\nAmén.\niAleluya! Amén\"?",
+      "text": "¿Cuánto aún faltará, Señor,\nhasta que cante así:\n“Cristo vuelve, ¡aleluya! ¡aleluya! Amén.\n¡Aleluya! Amén”?",
       "rawTimestamp": "00:46:00",
       "startMs": 46000,
       "endMs": 71000,
@@ -82,12 +78,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Trompeta triunfal todos pronto",
-        "oiremos;",
-        "su escolta de ángeles santos",
-        "veremos;"
+        "Trompeta triunfal todos pronto oiremos;",
+        "su escolta de ángeles santos veremos;"
       ],
-      "text": "Trompeta triunfal todos pronto\noiremos;\nsu escolta de ángeles santos\nveremos;",
+      "text": "Trompeta triunfal todos pronto oiremos;\nsu escolta de ángeles santos veremos;",
       "rawTimestamp": "01:11:00",
       "startMs": 71000,
       "endMs": 89000,
@@ -98,11 +92,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "su sien coronada de luz",
-        "miraremos",
+        "su sien coronada de luz miraremos",
         "cuando venga en gloria Jesús."
       ],
-      "text": "su sien coronada de luz\nmiraremos\ncuando venga en gloria Jesús.",
+      "text": "su sien coronada de luz miraremos\ncuando venga en gloria Jesús.",
       "rawTimestamp": "01:29:00",
       "startMs": 89000,
       "endMs": 104000,
@@ -115,11 +108,10 @@
       "lines": [
         "¿Cuánto aún faltará, Señor,",
         "hasta que cante así:",
-        "\"Cristo vuelve, jaleluya! jaleluya!",
-        "Amén.",
-        "iAleluya! Amén\"?"
+        "“Cristo vuelve, ¡aleluya! ¡aleluya! Amén.",
+        "¡Aleluya! Amén”?"
       ],
-      "text": "¿Cuánto aún faltará, Señor,\nhasta que cante así:\n\"Cristo vuelve, jaleluya! jaleluya!\nAmén.\niAleluya! Amén\"?",
+      "text": "¿Cuánto aún faltará, Señor,\nhasta que cante así:\n“Cristo vuelve, ¡aleluya! ¡aleluya! Amén.\n¡Aleluya! Amén”?",
       "rawTimestamp": "01:44:00",
       "startMs": 104000,
       "endMs": 128000,
@@ -130,12 +122,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "iQué gozo habrá cuando acabe la",
-        "muerte!",
-        "Vivir sin dolor tocaranos en",
-        "suerte;"
+        "¡Qué gozo habrá cuando acabe la muerte!",
+        "Vivir sin dolor tocaranos en suerte;"
       ],
-      "text": "iQué gozo habrá cuando acabe la\nmuerte!\nVivir sin dolor tocaranos en\nsuerte;",
+      "text": "¡Qué gozo habrá cuando acabe la muerte!\nVivir sin dolor tocaranos en suerte;",
       "rawTimestamp": "02:08:00",
       "startMs": 128000,
       "endMs": 146000,
@@ -146,11 +136,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "las penas y el mal quitará el Dios",
-        "fuerte",
+        "las penas y el mal quitará el Dios fuerte",
         "cuando venga en gloria Jesús."
       ],
-      "text": "las penas y el mal quitará el Dios\nfuerte\ncuando venga en gloria Jesús.",
+      "text": "las penas y el mal quitará el Dios fuerte\ncuando venga en gloria Jesús.",
       "rawTimestamp": "02:26:00",
       "startMs": 146000,
       "endMs": 161000,
@@ -163,11 +152,10 @@
       "lines": [
         "¿Cuánto aún faltará, Señor,",
         "hasta que cante así:",
-        "\"Cristo vuelve, jaleluya! jaleluya!",
-        "Amén.",
-        "iAleluya! Amén\"?"
+        "“Cristo vuelve, ¡aleluya! ¡aleluya! Amén.",
+        "¡Aleluya! Amén”?"
       ],
-      "text": "¿Cuánto aún faltará, Señor,\nhasta que cante así:\n\"Cristo vuelve, jaleluya! jaleluya!\nAmén.\niAleluya! Amén\"?",
+      "text": "¿Cuánto aún faltará, Señor,\nhasta que cante así:\n“Cristo vuelve, ¡aleluya! ¡aleluya! Amén.\n¡Aleluya! Amén”?",
       "rawTimestamp": "02:41:00",
       "startMs": 161000,
       "endMs": 192627,

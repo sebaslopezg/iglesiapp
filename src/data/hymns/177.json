@@ -34,12 +34,12 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Ved al ángel que proclama buenas",
-        "nuevas por doquier.",
-        "Con potente voz anuncia: respetad",
-        "y honrad a Dios,"
+        "Ved al ángel que proclama",
+        "buenas nuevas por doquier.",
+        "Con potente voz anuncia:",
+        "respetad y honrad a Dios,"
       ],
-      "text": "Ved al ángel que proclama buenas\nnuevas por doquier.\nCon potente voz anuncia: respetad\ny honrad a Dios,",
+      "text": "Ved al ángel que proclama\nbuenas nuevas por doquier.\nCon potente voz anuncia:\nrespetad y honrad a Dios,",
       "rawTimestamp": "00:06:00",
       "startMs": 6000,
       "endMs": 25000,
@@ -51,10 +51,9 @@
       "label": "Estrofa 1",
       "lines": [
         "pues la hora de su juicio ya llegó;",
-        "y adorad al que hizo cielo, tierra",
-        "y mar."
+        "y adorad al que hizo cielo, tierra y mar."
       ],
-      "text": "pues la hora de su juicio ya llegó;\ny adorad al que hizo cielo, tierra\ny mar.",
+      "text": "pues la hora de su juicio ya llegó;\ny adorad al que hizo cielo, tierra y mar.",
       "rawTimestamp": "00:25:00",
       "startMs": 25000,
       "endMs": 39000,
@@ -67,10 +66,10 @@
       "lines": [
         "Otro ángel sigue presto",
         "pregonando en alta voz:",
-        "Ha caído Babilonia pues al mundo",
-        "engañó."
+        "Ha caído Babilonia",
+        "pues al mundo engañó."
       ],
-      "text": "Otro ángel sigue presto\npregonando en alta voz:\nHa caído Babilonia pues al mundo\nengañó.",
+      "text": "Otro ángel sigue presto\npregonando en alta voz:\nHa caído Babilonia\npues al mundo engañó.",
       "rawTimestamp": "00:39:00",
       "startMs": 39000,
       "endMs": 58000,
@@ -95,12 +94,12 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "El tercer mensaje llega con",
-        "solemne admonición:",
-        "El que adore a la bestia o reciba su",
-        "señal,"
+        "El tercer mensaje llega",
+        "con solemne admonición:",
+        "El que adore a la bestia",
+        "o reciba su señal,"
       ],
-      "text": "El tercer mensaje llega con\nsolemne admonición:\nEl que adore a la bestia o reciba su\nseñal,",
+      "text": "El tercer mensaje llega\ncon solemne admonición:\nEl que adore a la bestia\no reciba su señal,",
       "rawTimestamp": "01:12:00",
       "startMs": 72000,
       "endMs": 91000,
@@ -112,10 +111,9 @@
       "label": "Estrofa 3",
       "lines": [
         "el castigo ha de recibir al fin,",
-        "pues la gracia no podrá cubrirlo",
-        "más."
+        "pues la gracia no podrá cubrirlo más."
       ],
-      "text": "el castigo ha de recibir al fin,\npues la gracia no podrá cubrirlo\nmás.",
+      "text": "el castigo ha de recibir al fin,\npues la gracia no podrá cubrirlo más.",
       "rawTimestamp": "01:31:00",
       "startMs": 91000,
       "endMs": 105000,
@@ -126,12 +124,12 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Aquí están los que esperan con",
-        "paciencia a Jesús.",
-        "Los que guardan sin reservas del",
-        "Señor la Ley de amor."
+        "Aquí están los que esperan",
+        "con paciencia a Jesús.",
+        "Los que guardan sin reservas",
+        "del Señor la Ley de amor."
       ],
-      "text": "Aquí están los que esperan con\npaciencia a Jesús.\nLos que guardan sin reservas del\nSeñor la Ley de amor.",
+      "text": "Aquí están los que esperan\ncon paciencia a Jesús.\nLos que guardan sin reservas\ndel Señor la Ley de amor.",
       "rawTimestamp": "01:45:00",
       "startMs": 105000,
       "endMs": 124000,

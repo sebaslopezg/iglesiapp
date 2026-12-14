@@ -37,9 +37,9 @@
         "Cuando estés cansado y abatido,",
         "dilo a Cristo, dilo a Cristo;",
         "angustiado por el gozo huido,",
-        "dilo a Cristo, el Señor."
+        "dilo a Cristo, el Señor,"
       ],
-      "text": "Cuando estés cansado y abatido,\ndilo a Cristo, dilo a Cristo;\nangustiado por el gozo huido,\ndilo a Cristo, el Señor.",
+      "text": "Cuando estés cansado y abatido,\ndilo a Cristo, dilo a Cristo;\nangustiado por el gozo huido,\ndilo a Cristo, el Señor,",
       "rawTimestamp": "00:09:00",
       "startMs": 9000,
       "endMs": 29000,
@@ -52,11 +52,10 @@
       "lines": [
         "Dilo a Cristo, dilo a Cristo,",
         "él es tu amigo mejor;",
-        "otro no hay como él amante",
-        "hermano;",
-        "dilo a Cristo, el Señor."
+        "otro no hay como él amante hermano;",
+        "dilo a Cristo, el Señor,"
       ],
-      "text": "Dilo a Cristo, dilo a Cristo,\nél es tu amigo mejor;\notro no hay como él amante\nhermano;\ndilo a Cristo, el Señor.",
+      "text": "Dilo a Cristo, dilo a Cristo,\nél es tu amigo mejor;\notro no hay como él amante hermano;\ndilo a Cristo, el Señor,",
       "rawTimestamp": "00:29:00",
       "startMs": 29000,
       "endMs": 49000,
@@ -85,11 +84,10 @@
       "lines": [
         "Dilo a Cristo, dilo a Cristo,",
         "él es tu amigo mejor;",
-        "otro no hay como él amante",
-        "hermano;",
-        "dilo a Cristo, el Señor."
+        "otro no hay como él amante hermano;",
+        "dilo a Cristo, el Señor,"
       ],
-      "text": "Dilo a Cristo, dilo a Cristo,\nél es tu amigo mejor;\notro no hay como él amante\nhermano;\ndilo a Cristo, el Señor.",
+      "text": "Dilo a Cristo, dilo a Cristo,\nél es tu amigo mejor;\notro no hay como él amante hermano;\ndilo a Cristo, el Señor,",
       "rawTimestamp": "01:10:00",
       "startMs": 70000,
       "endMs": 90000,
@@ -118,11 +116,10 @@
       "lines": [
         "Dilo a Cristo, dilo a Cristo,",
         "él es tu amigo mejor;",
-        "otro no hay como él amante",
-        "hermano;",
-        "dilo a Cristo, el Señor."
+        "otro no hay como él amante hermano;",
+        "dilo a Cristo, el Señor,"
       ],
-      "text": "Dilo a Cristo, dilo a Cristo,\nél es tu amigo mejor;\notro no hay como él amante\nhermano;\ndilo a Cristo, el Señor.",
+      "text": "Dilo a Cristo, dilo a Cristo,\nél es tu amigo mejor;\notro no hay como él amante hermano;\ndilo a Cristo, el Señor,",
       "rawTimestamp": "01:50:00",
       "startMs": 110000,
       "endMs": 130000,
@@ -133,13 +130,12 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "¿Te perturba el contemplar la",
-        "muerte?",
+        "¿Te perturba el contemplar la muerte?",
         "Dilo a Cristo, dilo a Cristo.",
         "¿En el reino anhelas pronto verte?",
         "Dilo a Cristo, el Señor."
       ],
-      "text": "¿Te perturba el contemplar la\nmuerte?\nDilo a Cristo, dilo a Cristo.\n¿En el reino anhelas pronto verte?\nDilo a Cristo, el Señor.",
+      "text": "¿Te perturba el contemplar la muerte?\nDilo a Cristo, dilo a Cristo.\n¿En el reino anhelas pronto verte?\nDilo a Cristo, el Señor.",
       "rawTimestamp": "02:10:00",
       "startMs": 130000,
       "endMs": 151000,
@@ -152,11 +148,10 @@
       "lines": [
         "Dilo a Cristo, dilo a Cristo,",
         "él es tu amigo mejor;",
-        "otro no hay como él amante",
-        "hermano;",
-        "dilo a Cristo, el Señor."
+        "otro no hay como él amante hermano;",
+        "dilo a Cristo, el Señor,"
       ],
-      "text": "Dilo a Cristo, dilo a Cristo,\nél es tu amigo mejor;\notro no hay como él amante\nhermano;\ndilo a Cristo, el Señor.",
+      "text": "Dilo a Cristo, dilo a Cristo,\nél es tu amigo mejor;\notro no hay como él amante hermano;\ndilo a Cristo, el Señor,",
       "rawTimestamp": "02:31:00",
       "startMs": 151000,
       "endMs": 176352,

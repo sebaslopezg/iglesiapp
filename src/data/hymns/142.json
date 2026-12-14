@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Venid, cantad, de gozo en",
-        "plenitud,",
+        "Venid, cantad, de gozo en plenitud,",
         "y dad loor al que su sangre dio;"
       ],
-      "text": "Venid, cantad, de gozo en\nplenitud,\ny dad loor al que su sangre dio;",
+      "text": "Venid, cantad, de gozo en plenitud,\ny dad loor al que su sangre dio;",
       "rawTimestamp": "00:15:00",
       "startMs": 15000,
       "endMs": 33000,
@@ -79,10 +78,9 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "precioso Salvador el que por nos",
-        "murió."
+        "precioso Salvador el que por nos murió."
       ],
-      "text": "precioso Salvador el que por nos\nmurió.",
+      "text": "precioso Salvador el que por nos murió.",
       "rawTimestamp": "01:15:00",
       "startMs": 75000,
       "endMs": 85000,
@@ -93,12 +91,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "El Dios de amor, que vino acá a",
-        "sufrir",
-        "llevando en sí por nos la",
-        "maldición,"
+        "El Dios de amor, que vino acá a sufrir",
+        "llevando en sí por nos la maldición,"
       ],
-      "text": "El Dios de amor, que vino acá a\nsufrir\nllevando en sí por nos la\nmaldición,",
+      "text": "El Dios de amor, que vino acá a sufrir\nllevando en sí por nos la maldición,",
       "rawTimestamp": "01:25:00",
       "startMs": 85000,
       "endMs": 102000,
@@ -139,10 +135,9 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "precioso Salvador el que por nos",
-        "murió."
+        "precioso Salvador el que por nos murió."
       ],
-      "text": "precioso Salvador el que por nos\nmurió.",
+      "text": "precioso Salvador el que por nos murió.",
       "rawTimestamp": "02:24:00",
       "startMs": 144000,
       "endMs": 153000,
@@ -153,11 +148,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Honor y gloria en todo su",
-        "esplendor",
+        "Honor y gloria en todo su esplendor",
         "serán el fin de quien siga a Jesús."
       ],
-      "text": "Honor y gloria en todo su\nesplendor\nserán el fin de quien siga a Jesús.",
+      "text": "Honor y gloria en todo su esplendor\nserán el fin de quien siga a Jesús.",
       "rawTimestamp": "02:33:00",
       "startMs": 153000,
       "endMs": 170000,
@@ -198,10 +192,9 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "precioso Salvador el que por nos",
-        "murió."
+        "precioso Salvador el que por nos murió."
       ],
-      "text": "precioso Salvador el que por nos\nmurió.",
+      "text": "precioso Salvador el que por nos murió.",
       "rawTimestamp": "03:32:00",
       "startMs": 212000,
       "endMs": 241894,

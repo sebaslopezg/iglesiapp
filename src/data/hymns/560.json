@@ -36,10 +36,10 @@
       "lines": [
         "Cristo está buscando obreros hoy",
         "que quieran ir con él.",
-        "¿Quién dirá: \"Señor, contigo voy,",
-        "yo quiero serte fiel\"?"
+        "¿Quién dirá: “Señor, contigo voy,",
+        "yo quiero serte fiel”?"
       ],
-      "text": "Cristo está buscando obreros hoy\nque quieran ir con él.\n¿Quién dirá: \"Señor, contigo voy,\nyo quiero serte fiel\"?",
+      "text": "Cristo está buscando obreros hoy\nque quieran ir con él.\n¿Quién dirá: “Señor, contigo voy,\nyo quiero serte fiel”?",
       "rawTimestamp": "00:10:00",
       "startMs": 10000,
       "endMs": 34000,
@@ -50,12 +50,12 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "joh Señor!, es mucha tu labor,",
+        "¡Oh Señor!, es mucha tu labor,",
         "y obreros faltan ya;",
         "danos luz, ardiente fe y valor,",
         "y obreros siempre habrá."
       ],
-      "text": "joh Señor!, es mucha tu labor,\ny obreros faltan ya;\ndanos luz, ardiente fe y valor,\ny obreros siempre habrá.",
+      "text": "¡Oh Señor!, es mucha tu labor,\ny obreros faltan ya;\ndanos luz, ardiente fe y valor,\ny obreros siempre habrá.",
       "rawTimestamp": "00:34:00",
       "startMs": 34000,
       "endMs": 59000,
@@ -68,10 +68,10 @@
       "lines": [
         "Cristo quiere mensajeros hoy",
         "que anuncien su verdad.",
-        "¿Quién dirá: \"Señor, yo listo estoy,",
-        "haré tu voluntad\"?"
+        "¿Quién dirá: “Señor, yo listo estoy,",
+        "haré tu voluntad”?"
       ],
-      "text": "Cristo quiere mensajeros hoy\nque anuncien su verdad.\n¿Quién dirá: \"Señor, yo listo estoy,\nharé tu voluntad\"?",
+      "text": "Cristo quiere mensajeros hoy\nque anuncien su verdad.\n¿Quién dirá: “Señor, yo listo estoy,\nharé tu voluntad”?",
       "rawTimestamp": "00:59:00",
       "startMs": 59000,
       "endMs": 82000,
@@ -82,12 +82,12 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "joh Señor!, es mucha tu labor,",
+        "¡Oh Señor!, es mucha tu labor,",
         "y obreros faltan ya;",
         "danos luz, ardiente fe y valor,",
         "y obreros siempre habrá."
       ],
-      "text": "joh Señor!, es mucha tu labor,\ny obreros faltan ya;\ndanos luz, ardiente fe y valor,\ny obreros siempre habrá.",
+      "text": "¡Oh Señor!, es mucha tu labor,\ny obreros faltan ya;\ndanos luz, ardiente fe y valor,\ny obreros siempre habrá.",
       "rawTimestamp": "01:22:00",
       "startMs": 82000,
       "endMs": 107000,
@@ -114,12 +114,12 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iOh Señor!, es mucha tu labor,",
+        "¡Oh Señor!, es mucha tu labor,",
         "y obreros faltan ya;",
         "danos luz, ardiente fe y valor,",
         "y obreros siempre habrá."
       ],
-      "text": "iOh Señor!, es mucha tu labor,\ny obreros faltan ya;\ndanos luz, ardiente fe y valor,\ny obreros siempre habrá.",
+      "text": "¡Oh Señor!, es mucha tu labor,\ny obreros faltan ya;\ndanos luz, ardiente fe y valor,\ny obreros siempre habrá.",
       "rawTimestamp": "02:11:00",
       "startMs": 131000,
       "endMs": 155000,
@@ -130,13 +130,12 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "¿Vives ya salvado por)esús?",
+        "¿Vives ya salvado por Jesús?",
         "¿Su amor conoces ya?",
-        "iHabla, pues, anuncia que en la",
-        "luz",
+        "¡Habla, pues, anuncia que en la luz",
         "de Cristo vives ya!"
       ],
-      "text": "¿Vives ya salvado por)esús?\n¿Su amor conoces ya?\niHabla, pues, anuncia que en la\nluz\nde Cristo vives ya!",
+      "text": "¿Vives ya salvado por Jesús?\n¿Su amor conoces ya?\n¡Habla, pues, anuncia que en la luz\nde Cristo vives ya!",
       "rawTimestamp": "02:35:00",
       "startMs": 155000,
       "endMs": 178000,
@@ -147,12 +146,12 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "iOh Señor!, es mucha tu labor,",
+        "¡Oh Señor!, es mucha tu labor,",
         "y obreros faltan ya;",
         "danos luz, ardiente fe y valor,",
         "y obreros siempre habrá."
       ],
-      "text": "iOh Señor!, es mucha tu labor,\ny obreros faltan ya;\ndanos luz, ardiente fe y valor,\ny obreros siempre habrá.",
+      "text": "¡Oh Señor!, es mucha tu labor,\ny obreros faltan ya;\ndanos luz, ardiente fe y valor,\ny obreros siempre habrá.",
       "rawTimestamp": "02:58:00",
       "startMs": 178000,
       "endMs": 207778,

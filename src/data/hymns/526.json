@@ -37,9 +37,9 @@
         "Oh, mi patria, te prometo hoy",
         "humilde lealtad;",
         "un servicio pleno y total",
-        "brindado pov amor;"
+        "brindado por amor;"
       ],
-      "text": "Oh, mi patria, te prometo hoy\nhumilde lealtad;\nun servicio pleno y total\nbrindado pov amor;",
+      "text": "Oh, mi patria, te prometo hoy\nhumilde lealtad;\nun servicio pleno y total\nbrindado por amor;",
       "rawTimestamp": "00:21:00",
       "startMs": 21000,
       "endMs": 43000,
@@ -82,12 +82,12 @@
       "kind": "stanza",
       "label": "Estrofa 12",
       "lines": [
-        "Sé que hay otra patria, celestial,",
+        "Sé que hay otra Patria, celestial,",
         "de eterno gozo y paz.",
         "Incontables son sus ángeles,",
         "sublime es su Rey."
       ],
-      "text": "Sé que hay otra patria, celestial,\nde eterno gozo y paz.\nIncontables son sus ángeles,\nsublime es su Rey.",
+      "text": "Sé que hay otra Patria, celestial,\nde eterno gozo y paz.\nIncontables son sus ángeles,\nsublime es su Rey.",
       "rawTimestamp": "01:26:00",
       "startMs": 86000,
       "endMs": 108000,
@@ -98,12 +98,11 @@
       "kind": "stanza",
       "label": "Estrofa 13",
       "lines": [
-        "Solo entrarán en ella",
-        "los de puro corazón,",
+        "Solo entrarán en ella los de puro corazón,",
         "los que pacificadores son",
         "y sirven por amor."
       ],
-      "text": "Solo entrarán en ella\nlos de puro corazón,\nlos que pacificadores son\ny sirven por amor.",
+      "text": "Solo entrarán en ella los de puro corazón,\nlos que pacificadores son\ny sirven por amor.",
       "rawTimestamp": "01:48:00",
       "startMs": 108000,
       "endMs": 129000,

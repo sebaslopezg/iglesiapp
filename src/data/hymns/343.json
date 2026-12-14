@@ -35,11 +35,10 @@
       "label": "Estrofa 1",
       "lines": [
         "Quiero llegar a ser parte del cielo",
-        "y estar preparado aquel día",
-        "glorioso,",
+        "y estar preparado aquel día glorioso,",
         "cantando con los salvados"
       ],
-      "text": "Quiero llegar a ser parte del cielo\ny estar preparado aquel día\nglorioso,\ncantando con los salvados",
+      "text": "Quiero llegar a ser parte del cielo\ny estar preparado aquel día glorioso,\ncantando con los salvados",
       "rawTimestamp": "00:11:00",
       "startMs": 11000,
       "endMs": 40000,
@@ -51,11 +50,10 @@
       "label": "Estrofa 1",
       "lines": [
         "y extenderle los brazos a mi Señor.",
-        "Yo quiero estar cuando aparezca",
-        "en las nubes",
+        "Yo quiero estar cuando aparezca en las nubes",
         "y extenderle los brazos a mi Señor."
       ],
-      "text": "y extenderle los brazos a mi Señor.\nYo quiero estar cuando aparezca\nen las nubes\ny extenderle los brazos a mi Señor.",
+      "text": "y extenderle los brazos a mi Señor.\nYo quiero estar cuando aparezca en las nubes\ny extenderle los brazos a mi Señor.",
       "rawTimestamp": "00:40:00",
       "startMs": 40000,
       "endMs": 72000,
@@ -68,10 +66,10 @@
       "lines": [
         "No habrá más muerte ni dolor",
         "en el hogar celestial;",
-        "Cristo, con su amor, el llanto",
-        "borrará."
+        "Cristo, con su amor,",
+        "el llanto borrará."
       ],
-      "text": "No habrá más muerte ni dolor\nen el hogar celestial;\nCristo, con su amor, el llanto\nborrará.",
+      "text": "No habrá más muerte ni dolor\nen el hogar celestial;\nCristo, con su amor,\nel llanto borrará.",
       "rawTimestamp": "01:12:00",
       "startMs": 72000,
       "endMs": 102000,
@@ -83,9 +81,9 @@
       "label": "Estrofa 3",
       "lines": [
         "Cerca está el día del Señor.",
-        "iOh! iQué gozo será estar allí!"
+        "¡Oh! ¡Qué gozo será estar allí!"
       ],
-      "text": "Cerca está el día del Señor.\niOh! iQué gozo será estar allí!",
+      "text": "Cerca está el día del Señor.\n¡Oh! ¡Qué gozo será estar allí!",
       "rawTimestamp": "01:42:00",
       "startMs": 102000,
       "endMs": 122000,
@@ -97,11 +95,10 @@
       "label": "Estrofa 4",
       "lines": [
         "Quiero llegar a ser parte del cielo",
-        "y estar preparado aquel día",
-        "glorioso,",
+        "y estar preparado aquel día glorioso,",
         "cantando con los salvados"
       ],
-      "text": "Quiero llegar a ser parte del cielo\ny estar preparado aquel día\nglorioso,\ncantando con los salvados",
+      "text": "Quiero llegar a ser parte del cielo\ny estar preparado aquel día glorioso,\ncantando con los salvados",
       "rawTimestamp": "02:02:00",
       "startMs": 122000,
       "endMs": 150000,
@@ -113,11 +110,10 @@
       "label": "Estrofa 4",
       "lines": [
         "y extenderle los brazos a mi Señor.",
-        "Yo quiero estar cuando aparezca",
-        "en las nubes",
+        "Yo quiero estar cuando aparezca en las nubes",
         "y extenderle los brazos a mi Señor."
       ],
-      "text": "y extenderle los brazos a mi Señor.\nYo quiero estar cuando aparezca\nen las nubes\ny extenderle los brazos a mi Señor.",
+      "text": "y extenderle los brazos a mi Señor.\nYo quiero estar cuando aparezca en las nubes\ny extenderle los brazos a mi Señor.",
       "rawTimestamp": "02:30:00",
       "startMs": 150000,
       "endMs": 188734,

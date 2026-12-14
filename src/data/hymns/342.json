@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "He oído de una tierra hermosa y",
-        "soñada,",
-        "un lugar en donde la alegría es",
-        "total;"
+        "He oído de una tierra hermosa y soñada,",
+        "un lugar en donde la alegría es total;"
       ],
-      "text": "He oído de una tierra hermosa y\nsoñada,\nun lugar en donde la alegría es\ntotal;",
+      "text": "He oído de una tierra hermosa y soñada,\nun lugar en donde la alegría es total;",
       "rawTimestamp": "00:17:00",
       "startMs": 17000,
       "endMs": 34000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "con mis ojos la diviso no muy",
-        "distante,",
-        "mis oídos ya escuchando música",
-        "están."
+        "con mis ojos la diviso no muy distante,",
+        "mis oídos ya escuchando música están."
       ],
-      "text": "con mis ojos la diviso no muy\ndistante,\nmis oídos ya escuchando música\nestán.",
+      "text": "con mis ojos la diviso no muy distante,\nmis oídos ya escuchando música están.",
       "rawTimestamp": "00:34:00",
       "startMs": 34000,
       "endMs": 50000,
@@ -66,12 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Cansadora es la vida aquí",
-        "de este lado,",
-        "y mis brazos casi ya no pueden",
-        "remar;"
+        "Cansadora es la vida aquí de este lado,",
+        "y mis brazos casi ya no pueden remar;"
       ],
-      "text": "Cansadora es la vida aquí\nde este lado,\ny mis brazos casi ya no pueden\nremar;",
+      "text": "Cansadora es la vida aquí de este lado,\ny mis brazos casi ya no pueden remar;",
       "rawTimestamp": "00:50:00",
       "startMs": 50000,
       "endMs": 66000,
@@ -82,12 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "agotados y heri dos por",
-        "tantos días;",
-        "necesito encontrar el Puerto",
-        "de amor."
+        "agotados y heridos por tantos días;",
+        "necesito encontrar el Puerto de amor."
       ],
-      "text": "agotados y heri dos por\ntantos días;\nnecesito encontrar el Puerto\nde amor.",
+      "text": "agotados y heridos por tantos días;\nnecesito encontrar el Puerto de amor.",
       "rawTimestamp": "01:06:00",
       "startMs": 66000,
       "endMs": 82000,
@@ -98,11 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Después del río existe un lugar",
-        "para mí,",
+        "Después del río existe un lugar para mí,",
         "después del río existe paz."
       ],
-      "text": "Después del río existe un lugar\npara mí,\ndespués del río existe paz.",
+      "text": "Después del río existe un lugar para mí,\ndespués del río existe paz.",
       "rawTimestamp": "01:22:00",
       "startMs": 82000,
       "endMs": 98000,
@@ -113,11 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Después del río habrá felicidad",
-        "sin fin,",
+        "Después del río habrá felicidad sin fin,",
         "con mi Jesús voy a morar."
       ],
-      "text": "Después del río habrá felicidad\nsin fin,\ncon mi Jesús voy a morar.",
+      "text": "Después del río habrá felicidad sin fin,\ncon mi Jesús voy a morar.",
       "rawTimestamp": "01:38:00",
       "startMs": 98000,
       "endMs": 117000,
@@ -128,12 +118,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "He soñado con aquellas bellas",
-        "moradas,",
-        "que ninguno ha visto en este",
-        "mundo jamás;"
+        "He soñado con aquellas bellas moradas,",
+        "que ninguno ha visto en este mundo jamás;"
       ],
-      "text": "He soñado con aquellas bellas\nmoradas,\nque ninguno ha visto en este\nmundo jamás;",
+      "text": "He soñado con aquellas bellas moradas,\nque ninguno ha visto en este mundo jamás;",
       "rawTimestamp": "01:57:00",
       "startMs": 117000,
       "endMs": 135000,
@@ -144,12 +132,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "de belleza que no puede ser",
-        "comparada,",
-        "pues la gloria del Señor se",
-        "encuentra allí."
+        "de belleza que no puede ser comparada,",
+        "pues la gloria del Señor se encuentra allí."
       ],
-      "text": "de belleza que no puede ser\ncomparada,\npues la gloria del Señor se\nencuentra allí.",
+      "text": "de belleza que no puede ser comparada,\npues la gloria del Señor se encuentra allí.",
       "rawTimestamp": "02:15:00",
       "startMs": 135000,
       "endMs": 151000,
@@ -160,11 +146,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "Mucho más hermoso que el sol",
-        "al ponerse,",
+        "Mucho más hermoso que el sol al ponerse,",
         "o el reflejo del rocío en una flor,"
       ],
-      "text": "Mucho más hermoso que el sol\nal ponerse,\no el reflejo del rocío en una flor,",
+      "text": "Mucho más hermoso que el sol al ponerse,\no el reflejo del rocío en una flor,",
       "rawTimestamp": "02:31:00",
       "startMs": 151000,
       "endMs": 167000,
@@ -175,12 +160,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "es aquel encuentro para los",
-        "redimidos;",
-        "pues valió la pena aquí luchar",
-        "y vencer."
+        "es aquel encuentro para los redimidos;",
+        "pues valió la pena aquí luchar y vencer."
       ],
-      "text": "es aquel encuentro para los\nredimidos;\npues valió la pena aquí luchar\ny vencer.",
+      "text": "es aquel encuentro para los redimidos;\npues valió la pena aquí luchar y vencer.",
       "rawTimestamp": "02:47:00",
       "startMs": 167000,
       "endMs": 183000,
@@ -191,11 +174,10 @@
       "kind": "stanza",
       "label": "Estrofa 7",
       "lines": [
-        "Después del río existe un lugar",
-        "para mí,",
+        "Después del río existe un lugar para mí,",
         "después del río existe paz."
       ],
-      "text": "Después del río existe un lugar\npara mí,\ndespués del río existe paz.",
+      "text": "Después del río existe un lugar para mí,\ndespués del río existe paz.",
       "rawTimestamp": "03:03:00",
       "startMs": 183000,
       "endMs": 199000,
@@ -206,11 +188,10 @@
       "kind": "stanza",
       "label": "Estrofa 8",
       "lines": [
-        "Después del río habrá felicidad",
-        "sin fin,",
+        "Después del río habrá felicidad sin fin,",
         "con mi Jesús voy a morar."
       ],
-      "text": "Después del río habrá felicidad\nsin fin,\ncon mi Jesús voy a morar.",
+      "text": "Después del río habrá felicidad sin fin,\ncon mi Jesús voy a morar.",
       "rawTimestamp": "03:19:00",
       "startMs": 199000,
       "endMs": 224783,

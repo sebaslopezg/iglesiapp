@@ -36,10 +36,10 @@
       "lines": [
         "Vive, Santo Espíritu,",
         "en este pobre ser;",
-        "que tu fuego celestial",
+        "y que tu fuego celestial",
         "transforme mi existir."
       ],
-      "text": "Vive, Santo Espíritu,\nen este pobre ser;\nque tu fuego celestial\ntransforme mi existir.",
+      "text": "Vive, Santo Espíritu,\nen este pobre ser;\ny que tu fuego celestial\ntransforme mi existir.",
       "rawTimestamp": "00:10:00",
       "startMs": 10000,
       "endMs": 33000,
@@ -53,9 +53,9 @@
         "Vive en mí, vive en mí,",
         "Santo y fiel Consolador.",
         "Limpia del mal mi corazón;",
-        "llénalo siempre de tu amor.—"
+        "llénalo siempre de tu amor."
       ],
-      "text": "Vive en mí, vive en mí,\nSanto y fiel Consolador.\nLimpia del mal mi corazón;\nllénalo siempre de tu amor.—",
+      "text": "Vive en mí, vive en mí,\nSanto y fiel Consolador.\nLimpia del mal mi corazón;\nllénalo siempre de tu amor.",
       "rawTimestamp": "00:33:00",
       "startMs": 33000,
       "endMs": 57000,
@@ -67,11 +67,11 @@
       "label": "Estrofa 2",
       "lines": [
         "Habla, Santo Espíritu,",
-        "áblame con poder;",
-        "al escuchar tu dulce voz,",
-        "consagre ati mi ser."
+        "háblame con poder;",
+        "y al escuchar tu dulce voz,",
+        "consagre a ti mi ser."
       ],
-      "text": "Habla, Santo Espíritu,\náblame con poder;\nal escuchar tu dulce voz,\nconsagre ati mi ser.",
+      "text": "Habla, Santo Espíritu,\nháblame con poder;\ny al escuchar tu dulce voz,\nconsagre a ti mi ser.",
       "rawTimestamp": "00:57:00",
       "startMs": 57000,
       "endMs": 79000,
@@ -85,9 +85,9 @@
         "Vive en mí, vive en mí,",
         "Santo y fiel Consolador.",
         "Limpia del mal mi corazón;",
-        "llénalo siempre de tu amor.—"
+        "llénalo siempre de tu amor."
       ],
-      "text": "Vive en mí, vive en mí,\nSanto y fiel Consolador.\nLimpia del mal mi corazón;\nllénalo siempre de tu amor.—",
+      "text": "Vive en mí, vive en mí,\nSanto y fiel Consolador.\nLimpia del mal mi corazón;\nllénalo siempre de tu amor.",
       "rawTimestamp": "01:19:00",
       "startMs": 79000,
       "endMs": 104000,
@@ -117,9 +117,9 @@
         "Vive en mí, vive en mí,",
         "Santo y fiel Consolador.",
         "Limpia del mal mi corazón;",
-        "llénalo siempre de tu amor.—"
+        "llénalo siempre de tu amor."
       ],
-      "text": "Vive en mí, vive en mí,\nSanto y fiel Consolador.\nLimpia del mal mi corazón;\nllénalo siempre de tu amor.—",
+      "text": "Vive en mí, vive en mí,\nSanto y fiel Consolador.\nLimpia del mal mi corazón;\nllénalo siempre de tu amor.",
       "rawTimestamp": "02:06:00",
       "startMs": 126000,
       "endMs": 155507,

@@ -35,10 +35,9 @@
       "label": "Estrofa 1",
       "lines": [
         "Guía a ti, Señor, guía a ti",
-        "los hijos tiernos que me has",
-        "dado a mí."
+        "los hijos tiernos que me has dado a mí."
       ],
-      "text": "Guía a ti, Señor, guía a ti\nlos hijos tiernos que me has\ndado a mí.",
+      "text": "Guía a ti, Señor, guía a ti\nlos hijos tiernos que me has dado a mí.",
       "rawTimestamp": "00:15:00",
       "startMs": 15000,
       "endMs": 39000,
@@ -49,10 +48,9 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "iOh, portu grande amor, guíalos,",
-        "Dios, a ti!"
+        "¡Oh, por tu grande amor, guíalos, Dios, a ti!"
       ],
-      "text": "iOh, portu grande amor, guíalos,\nDios, a ti!",
+      "text": "¡Oh, por tu grande amor, guíalos, Dios, a ti!",
       "rawTimestamp": "00:39:00",
       "startMs": 39000,
       "endMs": 50000,
@@ -77,11 +75,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Cuando del mundo vean el",
-        "esplendor,",
+        "Cuando del mundo vean el esplendor,",
         "entonces guárdalos del tentador."
       ],
-      "text": "Cuando del mundo vean el\nesplendor,\nentonces guárdalos del tentador.",
+      "text": "Cuando del mundo vean el esplendor,\nentonces guárdalos del tentador.",
       "rawTimestamp": "01:01:00",
       "startMs": 61000,
       "endMs": 83000,
@@ -92,10 +89,9 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "De sus engaños iOh, guíalos, Dios,",
-        "a ti!"
+        "De sus engaños ¡oh, guíalos, Dios, a ti!"
       ],
-      "text": "De sus engaños iOh, guíalos, Dios,\na ti!",
+      "text": "De sus engaños ¡oh, guíalos, Dios, a ti!",
       "rawTimestamp": "01:23:00",
       "startMs": 83000,
       "endMs": 95000,
@@ -122,10 +118,9 @@
       "lines": [
         "Los niños a salvar vino Jesús,",
         "y anduvo sin pecar hasta la cruz.",
-        "Suplico portu amor: jguíalos, Dios,",
-        "a ti!"
+        "Suplico por tu amor: ¡guíalos, Dios, a ti!"
       ],
-      "text": "Los niños a salvar vino Jesús,\ny anduvo sin pecar hasta la cruz.\nSuplico portu amor: jguíalos, Dios,\na ti!",
+      "text": "Los niños a salvar vino Jesús,\ny anduvo sin pecar hasta la cruz.\nSuplico por tu amor: ¡guíalos, Dios, a ti!",
       "rawTimestamp": "01:45:00",
       "startMs": 105000,
       "endMs": 139000,
@@ -151,10 +146,9 @@
       "label": "Estrofa 6",
       "lines": [
         "Aunque me falte fe quiero creer",
-        "que este precioso don quieres",
-        "tener:"
+        "que este precioso don quieres tener:"
       ],
-      "text": "Aunque me falte fe quiero creer\nque este precioso don quieres\ntener:",
+      "text": "Aunque me falte fe quiero creer\nque este precioso don quieres tener:",
       "rawTimestamp": "02:29:00",
       "startMs": 149000,
       "endMs": 172000,
@@ -165,10 +159,9 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "tiernos de corazón, hoy los",
-        "devuelvo a ti."
+        "tiernos de corazón, hoy los devuelvo a ti."
       ],
-      "text": "tiernos de corazón, hoy los\ndevuelvo a ti.",
+      "text": "tiernos de corazón, hoy los devuelvo a ti.",
       "rawTimestamp": "02:52:00",
       "startMs": 172000,
       "endMs": 184000,

@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Load al Padre por su gracia",
-        "eterna;",
-        "quien tiernamente cuida de sus",
-        "hijos."
+        "Load al Padre por su gracia eterna;",
+        "quien tiernamente cuida de sus hijos."
       ],
-      "text": "Load al Padre por su gracia\neterna;\nquien tiernamente cuida de sus\nhijos.",
+      "text": "Load al Padre por su gracia eterna;\nquien tiernamente cuida de sus hijos.",
       "rawTimestamp": "00:05:00",
       "startMs": 5000,
       "endMs": 18000,
@@ -78,11 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Ancianos, jóvenes, padres, niños",
-        "alabad",
+        "Ancianos, jóvenes, padres, niños alabad",
         "a Cristo el Redentor."
       ],
-      "text": "Ancianos, jóvenes, padres, niños\nalabad\na Cristo el Redentor.",
+      "text": "Ancianos, jóvenes, padres, niños alabad\na Cristo el Redentor.",
       "rawTimestamp": "00:45:00",
       "startMs": 45000,
       "endMs": 58000,
@@ -94,10 +91,9 @@
       "label": "Estrofa 5",
       "lines": [
         "Load al Santo Espíritu divino,",
-        "que fue enviado para",
-        "bendecirnos."
+        "que fue enviado para bendecirnos."
       ],
-      "text": "Load al Santo Espíritu divino,\nque fue enviado para\nbendecirnos.",
+      "text": "Load al Santo Espíritu divino,\nque fue enviado para bendecirnos.",
       "rawTimestamp": "00:58:00",
       "startMs": 58000,
       "endMs": 71000,
@@ -108,11 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "Que tu presencia llene nuestras",
-        "vidas,",
+        "Que tu presencia llene nuestras vidas,",
         "Santo Consolador."
       ],
-      "text": "Que tu presencia llene nuestras\nvidas,\nSanto Consolador.",
+      "text": "Que tu presencia llene nuestras vidas,\nSanto Consolador.",
       "rawTimestamp": "01:11:00",
       "startMs": 71000,
       "endMs": 91480,

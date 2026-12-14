@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 11",
       "lines": [
-        "Contendamos siempre por",
-        "nuestra fe,",
-        "aunque ruja el mundo en",
-        "derredor;"
+        "Contendamos siempre por nuestra fe,",
+        "aunque ruja el mundo en derredor;"
       ],
-      "text": "Contendamos siempre por\nnuestra fe,\naunque ruja el mundo en\nderredor;",
+      "text": "Contendamos siempre por nuestra fe,\naunque ruja el mundo en derredor;",
       "rawTimestamp": "00:30:00",
       "startMs": 30000,
       "endMs": 42000,
@@ -50,11 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 11",
       "lines": [
-        "nunca el tentador nos podrá",
-        "vencer,",
+        "nunca el tentador nos podrá vencer,",
         "pues nos librará el Señor."
       ],
-      "text": "nunca el tentador nos podrá\nvencer,\npues nos librará el Señor.",
+      "text": "nunca el tentador nos podrá vencer,\npues nos librará el Señor.",
       "rawTimestamp": "00:42:00",
       "startMs": 42000,
       "endMs": 53000,
@@ -67,11 +64,10 @@
       "lines": [
         "Si vencemos aquí, reinaremos allí,",
         "en la gloria celestial;",
-        "si llevamos la cruz por amor de",
-        "Jesús,",
+        "si llevamos la cruz por amor de Jesús,",
         "la corona él nos dará."
       ],
-      "text": "Si vencemos aquí, reinaremos allí,\nen la gloria celestial;\nsi llevamos la cruz por amor de\nJesús,\nla corona él nos dará.",
+      "text": "Si vencemos aquí, reinaremos allí,\nen la gloria celestial;\nsi llevamos la cruz por amor de Jesús,\nla corona él nos dará.",
       "rawTimestamp": "00:53:00",
       "startMs": 53000,
       "endMs": 77000,
@@ -85,9 +81,9 @@
         "No seamos tibios de corazón,",
         "ni dejemos nunca el primer amor;",
         "mantengamos firme la profesión",
-        "de (a fe del Salvador."
+        "de la fe del Salvador."
       ],
-      "text": "No seamos tibios de corazón,\nni dejemos nunca el primer amor;\nmantengamos firme la profesión\nde (a fe del Salvador.",
+      "text": "No seamos tibios de corazón,\nni dejemos nunca el primer amor;\nmantengamos firme la profesión\nde la fe del Salvador.",
       "rawTimestamp": "01:17:00",
       "startMs": 77000,
       "endMs": 99000,
@@ -100,11 +96,10 @@
       "lines": [
         "Si vencemos aquí, reinaremos allí,",
         "en la gloria celestial;",
-        "si llevamos la cruz por amor de",
-        "Jesús,",
+        "si llevamos la cruz por amor de Jesús,",
         "la corona él nos dará."
       ],
-      "text": "Si vencemos aquí, reinaremos allí,\nen la gloria celestial;\nsi llevamos la cruz por amor de\nJesús,\nla corona él nos dará.",
+      "text": "Si vencemos aquí, reinaremos allí,\nen la gloria celestial;\nsi llevamos la cruz por amor de Jesús,\nla corona él nos dará.",
       "rawTimestamp": "01:39:00",
       "startMs": 99000,
       "endMs": 123000,
@@ -133,11 +128,10 @@
       "lines": [
         "Si vencemos aquí, reinaremos allí,",
         "en la gloria celestial;",
-        "si llevamos la cruz por amor de",
-        "Jesús,",
+        "si llevamos la cruz por amor de Jesús,",
         "la corona él nos dará."
       ],
-      "text": "Si vencemos aquí, reinaremos allí,\nen la gloria celestial;\nsi llevamos la cruz por amor de\nJesús,\nla corona él nos dará.",
+      "text": "Si vencemos aquí, reinaremos allí,\nen la gloria celestial;\nsi llevamos la cruz por amor de Jesús,\nla corona él nos dará.",
       "rawTimestamp": "02:25:00",
       "startMs": 145000,
       "endMs": 175360,

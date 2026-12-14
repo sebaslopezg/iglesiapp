@@ -34,14 +34,11 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Venid, fieles todos, a Belén",
-        "marchemos,",
-        "de gozo triunfantes, henchidos",
-        "de amor,",
-        "y al Rey de los cielos contemplar",
-        "podremos."
+        "Venid, fieles todos, a Belén marchemos,",
+        "de gozo triunfantes, henchidos de amor,",
+        "y al Rey de los cielos contemplar podremos."
       ],
-      "text": "Venid, fieles todos, a Belén\nmarchemos,\nde gozo triunfantes, henchidos\nde amor,\ny al Rey de los cielos contemplar\npodremos.",
+      "text": "Venid, fieles todos, a Belén marchemos,\nde gozo triunfantes, henchidos de amor,\ny al Rey de los cielos contemplar podremos.",
       "rawTimestamp": "00:19:00",
       "startMs": 19000,
       "endMs": 49000,
@@ -52,12 +49,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Venid, adoremos; venid,",
-        "adoremos;",
-        "venid, adoremos a Cristo, el",
-        "Señor."
+        "Venid, adoremos; venid, adoremos;",
+        "venid, adoremos a Cristo, el Señor."
       ],
-      "text": "Venid, adoremos; venid,\nadoremos;\nvenid, adoremos a Cristo, el\nSeñor.",
+      "text": "Venid, adoremos; venid, adoremos;\nvenid, adoremos a Cristo, el Señor.",
       "rawTimestamp": "00:49:00",
       "startMs": 49000,
       "endMs": 69000,
@@ -69,12 +64,10 @@
       "label": "Estrofa 2",
       "lines": [
         "En pobre pesebre yace reclinado,",
-        "al hombre ofreciendo eternal",
-        "salvación,",
-        "el santo Mesías, Verbo",
-        "humanado."
+        "al hombre ofreciendo eternal salvación,",
+        "el santo Mesías, Verbo humanado."
       ],
-      "text": "En pobre pesebre yace reclinado,\nal hombre ofreciendo eternal\nsalvación,\nel santo Mesías, Verbo\nhumanado.",
+      "text": "En pobre pesebre yace reclinado,\nal hombre ofreciendo eternal salvación,\nel santo Mesías, Verbo humanado.",
       "rawTimestamp": "01:09:00",
       "startMs": 69000,
       "endMs": 98000,
@@ -85,12 +78,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Venid, adoremos; venid,",
-        "adoremos;",
-        "venid, adoremos a Cristo, el",
-        "Señor."
+        "Venid, adoremos; venid, adoremos;",
+        "venid, adoremos a Cristo, el Señor."
       ],
-      "text": "Venid, adoremos; venid,\nadoremos;\nvenid, adoremos a Cristo, el\nSeñor.",
+      "text": "Venid, adoremos; venid, adoremos;\nvenid, adoremos a Cristo, el Señor.",
       "rawTimestamp": "01:38:00",
       "startMs": 98000,
       "endMs": 118000,
@@ -102,12 +93,10 @@
       "label": "Estrofa 3",
       "lines": [
         "Cantad jubilosas, célicas criaturas,",
-        "resuenen los cielos con vuestra",
-        "canción:",
-        "iAl Dios bondadoso, gloria en las",
-        "alturas!"
+        "resuenen los cielos con vuestra canción:",
+        "¡Al Dios bondadoso, gloria en las alturas!"
       ],
-      "text": "Cantad jubilosas, célicas criaturas,\nresuenen los cielos con vuestra\ncanción:\niAl Dios bondadoso, gloria en las\nalturas!",
+      "text": "Cantad jubilosas, célicas criaturas,\nresuenen los cielos con vuestra canción:\n¡Al Dios bondadoso, gloria en las alturas!",
       "rawTimestamp": "01:58:00",
       "startMs": 118000,
       "endMs": 147000,
@@ -118,12 +107,10 @@
       "kind": "chorus",
       "label": "Coro",
       "lines": [
-        "Venid, adoremos; venid,",
-        "adoremos;",
-        "venid, adoremos a Cristo, el",
-        "Señor."
+        "Venid, adoremos; venid, adoremos;",
+        "venid, adoremos a Cristo, el Señor."
       ],
-      "text": "Venid, adoremos; venid,\nadoremos;\nvenid, adoremos a Cristo, el\nSeñor.",
+      "text": "Venid, adoremos; venid, adoremos;\nvenid, adoremos a Cristo, el Señor.",
       "rawTimestamp": "02:27:00",
       "startMs": 147000,
       "endMs": 172199,

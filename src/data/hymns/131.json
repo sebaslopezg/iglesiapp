@@ -37,9 +37,9 @@
         "Bendito es el nombre de Jesús,",
         "a cuantos le confiesan con amor.",
         "Jesús es Rey por la eternidad,",
-        "iAleluya! iAleluya!"
+        "¡Aleluya! ¡Aleluya!"
       ],
-      "text": "Bendito es el nombre de Jesús,\na cuantos le confiesan con amor.\nJesús es Rey por la eternidad,\niAleluya! iAleluya!",
+      "text": "Bendito es el nombre de Jesús,\na cuantos le confiesan con amor.\nJesús es Rey por la eternidad,\n¡Aleluya! ¡Aleluya!",
       "rawTimestamp": "00:08:00",
       "startMs": 8000,
       "endMs": 46000,
@@ -53,9 +53,9 @@
         "Tú eres Señor, Castillo y Roca fiel;",
         "el Capitán que lucha contra el mal;",
         "bendita Luz en la oscuridad,",
-        "iAleluya! iAleluya!"
+        "¡Aleluya! ¡Aleluya!"
       ],
-      "text": "Tú eres Señor, Castillo y Roca fiel;\nel Capitán que lucha contra el mal;\nbendita Luz en la oscuridad,\niAleluya! iAleluya!",
+      "text": "Tú eres Señor, Castillo y Roca fiel;\nel Capitán que lucha contra el mal;\nbendita Luz en la oscuridad,\n¡Aleluya! ¡Aleluya!",
       "rawTimestamp": "00:46:00",
       "startMs": 46000,
       "endMs": 83000,
@@ -66,12 +66,12 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Que con valor peleen porJesús",
+        "Que con valor peleen por Jesús",
         "los santos que aman a su Salvador.",
         "Dios les dará, por gracia, galardón,",
-        "iAleluya! iAleluya!"
+        "¡Aleluya! ¡Aleluya!"
       ],
-      "text": "Que con valor peleen porJesús\nlos santos que aman a su Salvador.\nDios les dará, por gracia, galardón,\niAleluya! iAleluya!",
+      "text": "Que con valor peleen por Jesús\nlos santos que aman a su Salvador.\nDios les dará, por gracia, galardón,\n¡Aleluya! ¡Aleluya!",
       "rawTimestamp": "01:23:00",
       "startMs": 83000,
       "endMs": 121000,
@@ -85,9 +85,9 @@
         "De mar a mar y en la Santa Ciudad,",
         "el canto pronto habrá de resonar",
         "al Creador, bendito Redentor:",
-        "iAleluya! iAleluya!"
+        "¡Aleluya! ¡Aleluya!"
       ],
-      "text": "De mar a mar y en la Santa Ciudad,\nel canto pronto habrá de resonar\nal Creador, bendito Redentor:\niAleluya! iAleluya!",
+      "text": "De mar a mar y en la Santa Ciudad,\nel canto pronto habrá de resonar\nal Creador, bendito Redentor:\n¡Aleluya! ¡Aleluya!",
       "rawTimestamp": "02:01:00",
       "startMs": 121000,
       "endMs": 163526,

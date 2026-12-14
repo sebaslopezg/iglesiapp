@@ -36,11 +36,10 @@
       "lines": [
         "Puertas abiertas encontrarán,",
         "unos sí, otros no;",
-        "de alguien las glorias sin fin",
-        "serán.",
+        "de alguien las glorias sin fin serán.",
         "¿Y tú? ¿y yo? ¿Y tú? ¿y yo?"
       ],
-      "text": "Puertas abiertas encontrarán,\nunos sí, otros no;\nde alguien las glorias sin fin\nserán.\n¿Y tú? ¿y yo? ¿Y tú? ¿y yo?",
+      "text": "Puertas abiertas encontrarán,\nunos sí, otros no;\nde alguien las glorias sin fin serán.\n¿Y tú? ¿y yo? ¿Y tú? ¿y yo?",
       "rawTimestamp": "00:08:00",
       "startMs": 8000,
       "endMs": 26000,
@@ -101,10 +100,10 @@
       "lines": [
         "Puertas cerradas encontrarán,",
         "unos sí, otros no;",
-        "\"No te conozco\", escucharán.",
+        "“No te conozco”, escucharán.",
         "¿Y tú? ¿y yo? ¿Y tú? ¿y yo?"
       ],
-      "text": "Puertas cerradas encontrarán,\nunos sí, otros no;\n\"No te conozco\", escucharán.\n¿Y tú? ¿y yo? ¿Y tú? ¿y yo?",
+      "text": "Puertas cerradas encontrarán,\nunos sí, otros no;\n“No te conozco”, escucharán.\n¿Y tú? ¿y yo? ¿Y tú? ¿y yo?",
       "rawTimestamp": "01:22:00",
       "startMs": 82000,
       "endMs": 100000,

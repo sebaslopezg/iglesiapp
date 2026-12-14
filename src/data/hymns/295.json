@@ -34,13 +34,12 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Las manos, Padre, extiendo",
-        "a ti;",
+        "Las manos, Padre, extiendo a ti;",
         "mi fiel ayuda sé.",
         "Si tú no cuidas ya de mí,",
         "¿a quién y adónde iré?"
       ],
-      "text": "Las manos, Padre, extiendo\na ti;\nmi fiel ayuda sé.\nSi tú no cuidas ya de mí,\n¿a quién y adónde iré?",
+      "text": "Las manos, Padre, extiendo a ti;\nmi fiel ayuda sé.\nSi tú no cuidas ya de mí,\n¿a quién y adónde iré?",
       "rawTimestamp": "00:08:00",
       "startMs": 8000,
       "endMs": 28000,
@@ -69,10 +68,10 @@
       "lines": [
         "En tu Hijo amado creo yo,",
         "conozco tu poder.",
-        "iOh!, suple mi necesidad,",
+        "¡Oh!, suple mi necesidad,",
         "renueva tú mi ser."
       ],
-      "text": "En tu Hijo amado creo yo,\nconozco tu poder.\niOh!, suple mi necesidad,\nrenueva tú mi ser.",
+      "text": "En tu Hijo amado creo yo,\nconozco tu poder.\n¡Oh!, suple mi necesidad,\nrenueva tú mi ser.",
       "rawTimestamp": "00:48:00",
       "startMs": 48000,
       "endMs": 67000,
@@ -101,11 +100,10 @@
       "lines": [
         "Los ojos alzo a ti, Señor,",
         "Autor tú de la fe.",
-        "iOh!, dame el tan precioso",
-        "don,",
+        "¡Oh!, dame el tan precioso don,",
         "pues sin él yo moriré."
       ],
-      "text": "Los ojos alzo a ti, Señor,\nAutor tú de la fe.\niOh!, dame el tan precioso\ndon,\npues sin él yo moriré.",
+      "text": "Los ojos alzo a ti, Señor,\nAutor tú de la fe.\n¡Oh!, dame el tan precioso don,\npues sin él yo moriré.",
       "rawTimestamp": "01:27:00",
       "startMs": 87000,
       "endMs": 107000,

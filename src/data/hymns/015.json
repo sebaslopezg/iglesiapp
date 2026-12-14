@@ -34,12 +34,12 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Loámoste, joh Dios!,",
+        "Loámoste, ¡Oh Dios!,",
         "con alegre canción,",
         "porque en Cristo tu Hijo",
         "nos diste perdón."
       ],
-      "text": "Loámoste, joh Dios!,\ncon alegre canción,\nporque en Cristo tu Hijo\nnos diste perdón.",
+      "text": "Loámoste, ¡Oh Dios!,\ncon alegre canción,\nporque en Cristo tu Hijo\nnos diste perdón.",
       "rawTimestamp": "00:09:00",
       "startMs": 9000,
       "endMs": 23000,
@@ -50,12 +50,12 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "iAleluya! Te alabamos.",
-        "iCuán grande es tu amor!",
-        "iAleluya! Te adoramos,",
+        "¡Aleluya! Te alabamos.",
+        "¡Cuán grande es tu amor!",
+        "¡Aleluya! Te adoramos,",
         "bendito Señor."
       ],
-      "text": "iAleluya! Te alabamos.\niCuán grande es tu amor!\niAleluya! Te adoramos,\nbendito Señor.",
+      "text": "¡Aleluya! Te alabamos.\n¡Cuán grande es tu amor!\n¡Aleluya! Te adoramos,\nbendito Señor.",
       "rawTimestamp": "00:23:00",
       "startMs": 23000,
       "endMs": 39000,
@@ -66,11 +66,12 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "A ti, oh Señor",
+        "A ti, oh Señor,",
         "que tu trono de luz",
-        "perdón en la cruz Opor darnos"
+        "has dejado por darnos",
+        "perdón en la cruz."
       ],
-      "text": "A ti, oh Señor\nque tu trono de luz\nperdón en la cruz Opor darnos",
+      "text": "A ti, oh Señor,\nque tu trono de luz\nhas dejado por darnos\nperdón en la cruz.",
       "rawTimestamp": "00:39:00",
       "startMs": 39000,
       "endMs": 53000,
@@ -81,12 +82,12 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "iAleluya! Te alabamos.",
-        "iCuán grande es tu amor!",
-        "iAleluya! Te adoramos,",
+        "¡Aleluya! Te alabamos.",
+        "¡Cuán grande es tu amor!",
+        "¡Aleluya! Te adoramos,",
         "bendito Señor."
       ],
-      "text": "iAleluya! Te alabamos.\niCuán grande es tu amor!\niAleluya! Te adoramos,\nbendito Señor.",
+      "text": "¡Aleluya! Te alabamos.\n¡Cuán grande es tu amor!\n¡Aleluya! Te adoramos,\nbendito Señor.",
       "rawTimestamp": "00:53:00",
       "startMs": 53000,
       "endMs": 71000,
@@ -113,12 +114,12 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "iAleluya! Te alabamos.",
-        "iCuán grande es tu amor!",
-        "iAleluya! Te adoramos,",
+        "¡Aleluya! Te alabamos.",
+        "¡Cuán grande es tu amor!",
+        "¡Aleluya! Te adoramos,",
         "bendito Señor."
       ],
-      "text": "iAleluya! Te alabamos.\niCuán grande es tu amor!\niAleluya! Te adoramos,\nbendito Señor.",
+      "text": "¡Aleluya! Te alabamos.\n¡Cuán grande es tu amor!\n¡Aleluya! Te adoramos,\nbendito Señor.",
       "rawTimestamp": "01:26:00",
       "startMs": 86000,
       "endMs": 109009,

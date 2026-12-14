@@ -34,11 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Dad gloria al Cordero Rey,",
-        "suprema potestad;",
+        "Dad gloria al Cordero Rey, suprema potestad;",
         "de su divino amor la Ley"
       ],
-      "text": "Dad gloria al Cordero Rey,\nsuprema potestad;\nde su divino amor la Ley",
+      "text": "Dad gloria al Cordero Rey, suprema potestad;\nde su divino amor la Ley",
       "rawTimestamp": "00:09:00",
       "startMs": 9000,
       "endMs": 23000,
@@ -50,10 +49,9 @@
       "label": "Estrofa 1",
       "lines": [
         "postrados aceptad,",
-        "de su divino amor la Ley",
-        "postrados aceptad."
+        "de su divino amor la Ley postrados aceptad."
       ],
-      "text": "postrados aceptad,\nde su divino amor la Ley\npostrados aceptad.",
+      "text": "postrados aceptad,\nde su divino amor la Ley postrados aceptad.",
       "rawTimestamp": "00:23:00",
       "startMs": 23000,
       "endMs": 41000,
@@ -64,11 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Vosotros, hijos de Israel,",
-        "residuo de su grey,",
+        "Vosotros, hijos de Israel, residuo de su grey,",
         "loores dad a Emanuel"
       ],
-      "text": "Vosotros, hijos de Israel,\nresiduo de su grey,\nloores dad a Emanuel",
+      "text": "Vosotros, hijos de Israel, residuo de su grey,\nloores dad a Emanuel",
       "rawTimestamp": "00:41:00",
       "startMs": 41000,
       "endMs": 55000,
@@ -80,10 +77,9 @@
       "label": "Estrofa 2",
       "lines": [
         "y proclamadle Rey,",
-        "loores dad a Emanuel",
-        "y proclamadle Rey."
+        "loores dad a Emanuel y proclamadle Rey."
       ],
-      "text": "y proclamadle Rey,\nloores dad a Emanuel\ny proclamadle Rey.",
+      "text": "y proclamadle Rey,\nloores dad a Emanuel y proclamadle Rey.",
       "rawTimestamp": "00:55:00",
       "startMs": 55000,
       "endMs": 73000,
@@ -94,11 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Naciones todas, escuchad",
-        "y obedeced su Ley",
+        "Naciones todas, escuchad y obedeced su Ley",
         "de gracia, amor y santidad,"
       ],
-      "text": "Naciones todas, escuchad\ny obedeced su Ley\nde gracia, amor y santidad,",
+      "text": "Naciones todas, escuchad y obedeced su Ley\nde gracia, amor y santidad,",
       "rawTimestamp": "01:13:00",
       "startMs": 73000,
       "endMs": 87000,
@@ -110,10 +105,9 @@
       "label": "Estrofa 3",
       "lines": [
         "y proclamadle Rey,",
-        "de gracia, amor y santidad,",
-        "y proclamadle Rey."
+        "de gracia, amor y santidad, y proclamadle Rey."
       ],
-      "text": "y proclamadle Rey,\nde gracia, amor y santidad,\ny proclamadle Rey.",
+      "text": "y proclamadle Rey,\nde gracia, amor y santidad, y proclamadle Rey.",
       "rawTimestamp": "01:27:00",
       "startMs": 87000,
       "endMs": 105000,
@@ -124,12 +118,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Dios quiera que con los que",
-        "están",
-        "del trono en derredor,",
+        "Dios quiera que con los que están del trono en derredor,",
         "con cantos por la eternidad"
       ],
-      "text": "Dios quiera que con los que\nestán\ndel trono en derredor,\ncon cantos por la eternidad",
+      "text": "Dios quiera que con los que están del trono en derredor,\ncon cantos por la eternidad",
       "rawTimestamp": "01:45:00",
       "startMs": 105000,
       "endMs": 119000,
@@ -141,10 +133,9 @@
       "label": "Estrofa 4",
       "lines": [
         "a Cristo demos honor,",
-        "con cantos por la eternidad",
-        "a Cristo demos honor."
+        "con cantos por la eternidad a Cristo demos honor."
       ],
-      "text": "a Cristo demos honor,\ncon cantos por la eternidad\na Cristo demos honor.",
+      "text": "a Cristo demos honor,\ncon cantos por la eternidad a Cristo demos honor.",
       "rawTimestamp": "01:59:00",
       "startMs": 119000,
       "endMs": 142236,

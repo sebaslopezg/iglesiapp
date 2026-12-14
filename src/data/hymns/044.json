@@ -2,7 +2,7 @@
   "schemaVersion": "2.0.0",
   "number": 44,
   "paddedNumber": "044",
-  "title": "Despídenos con tu bendicion",
+  "title": "Despídenos con tu bendición",
   "bibleReference": "Números 6:24-26",
   "syncStatus": "ok",
   "audio": {
@@ -21,9 +21,9 @@
       "kind": "cover",
       "label": "Portada",
       "lines": [
-        "Despídenos con tu bendicion"
+        "Despídenos con tu bendición"
       ],
-      "text": "Despídenos con tu bendicion",
+      "text": "Despídenos con tu bendición",
       "rawTimestamp": "00:00:00",
       "startMs": 0,
       "endMs": 6000,

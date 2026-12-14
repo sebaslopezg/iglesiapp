@@ -34,10 +34,11 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Gloria sea alpadre",
-        "yalsanto Espiritu"
+        "Gloria sea al Padre",
+        "y al Hijo Dios",
+        "y al Santo Espíritu."
       ],
-      "text": "Gloria sea alpadre\nyalsanto Espiritu",
+      "text": "Gloria sea al Padre\ny al Hijo Dios\ny al Santo Espíritu.",
       "rawTimestamp": "00:09:00",
       "startMs": 9000,
       "endMs": 25000,
@@ -50,9 +51,9 @@
       "lines": [
         "Como eran al principio,",
         "son hoy y serán por siempre.",
-        "iGloria sin fin! Amén, amén."
+        "¡Gloria sin fin! Amén, amén."
       ],
-      "text": "Como eran al principio,\nson hoy y serán por siempre.\niGloria sin fin! Amén, amén.",
+      "text": "Como eran al principio,\nson hoy y serán por siempre.\n¡Gloria sin fin! Amén, amén.",
       "rawTimestamp": "00:25:00",
       "startMs": 25000,
       "endMs": 54178,

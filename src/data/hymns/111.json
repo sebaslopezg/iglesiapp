@@ -98,13 +98,12 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "¿Hay santo que haya",
-        "desamparado?",
+        "¿Hay santo que haya desamparado?",
         "Ni uno hay, ni uno hay.",
         "¿O pecador que haya rechazado?",
         "Ni uno hay, ni uno hay."
       ],
-      "text": "¿Hay santo que haya\ndesamparado?\nNi uno hay, ni uno hay.\n¿O pecador que haya rechazado?\nNi uno hay, ni uno hay.",
+      "text": "¿Hay santo que haya desamparado?\nNi uno hay, ni uno hay.\n¿O pecador que haya rechazado?\nNi uno hay, ni uno hay.",
       "rawTimestamp": "01:56:00",
       "startMs": 116000,
       "endMs": 138000,

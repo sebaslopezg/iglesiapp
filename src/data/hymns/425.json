@@ -36,9 +36,9 @@
       "lines": [
         "Día en día Cristo está conmigo,",
         "me consuela en medio del dolor.",
-        "Pues confiando en su poder"
+        "Pues confiando en su poder eterno,"
       ],
-      "text": "Día en día Cristo está conmigo,\nme consuela en medio del dolor.\nPues confiando en su poder",
+      "text": "Día en día Cristo está conmigo,\nme consuela en medio del dolor.\nPues confiando en su poder eterno,",
       "rawTimestamp": "00:13:00",
       "startMs": 13000,
       "endMs": 32000,
@@ -94,10 +94,9 @@
       "label": "Estrofa 3",
       "lines": [
         "a él entrego mi alma y corazón.",
-        "No hay medida del amor",
-        "supremo"
+        "No hay medida del amor supremo"
       ],
-      "text": "a él entrego mi alma y corazón.\nNo hay medida del amor\nsupremo",
+      "text": "a él entrego mi alma y corazón.\nNo hay medida del amor supremo",
       "rawTimestamp": "01:26:00",
       "startMs": 86000,
       "endMs": 99000,

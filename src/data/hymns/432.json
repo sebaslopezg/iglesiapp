@@ -34,13 +34,12 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Como el ciervo clama por las",
-        "aguas,",
+        "Como el ciervo clama por las aguas,",
         "mi alma anhela a Dios.",
         "Solo tú satisfaces mi ansiedad",
         "llenándome de paz."
       ],
-      "text": "Como el ciervo clama por las\naguas,\nmi alma anhela a Dios.\nSolo tú satisfaces mi ansiedad\nllenándome de paz.",
+      "text": "Como el ciervo clama por las aguas,\nmi alma anhela a Dios.\nSolo tú satisfaces mi ansiedad\nllenándome de paz.",
       "rawTimestamp": "00:25:00",
       "startMs": 25000,
       "endMs": 51000,
@@ -67,13 +66,12 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Cristo, tú eres mi amigo y mi",
-        "hermano,",
+        "Cristo, tú eres mi amigo y mi hermano,",
         "aunque eres Rey también.",
         "Yo te amo por sobre todo",
         "y te alabo, mi Señor."
       ],
-      "text": "Cristo, tú eres mi amigo y mi\nhermano,\naunque eres Rey también.\nYo te amo por sobre todo\ny te alabo, mi Señor.",
+      "text": "Cristo, tú eres mi amigo y mi hermano,\naunque eres Rey también.\nYo te amo por sobre todo\ny te alabo, mi Señor.",
       "rawTimestamp": "01:18:00",
       "startMs": 78000,
       "endMs": 104000,

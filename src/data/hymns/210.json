@@ -65,10 +65,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "iOh! alma abrumada del mal;",
-        "iOh! alma abrumada del mal."
+        "¡oh! alma abrumada del mal;",
+        "¡oh! alma abrumada del mal."
       ],
-      "text": "iOh! alma abrumada del mal;\niOh! alma abrumada del mal.",
+      "text": "¡oh! alma abrumada del mal;\n¡oh! alma abrumada del mal.",
       "rawTimestamp": "01:06:00",
       "startMs": 66000,
       "endMs": 82000,

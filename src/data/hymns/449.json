@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Cristo, mi piloto sé",
-        "en el tempestuoso mar.",
-        "Fieras ondas mi bajel",
-        "van a hacerlo zozobrar."
+        "Cristo, mi piloto sé en el tempestuoso mar.",
+        "Fieras ondas mi bajel van a hacerlo zozobrar."
       ],
-      "text": "Cristo, mi piloto sé\nen el tempestuoso mar.\nFieras ondas mi bajel\nvan a hacerlo zozobrar.",
+      "text": "Cristo, mi piloto sé en el tempestuoso mar.\nFieras ondas mi bajel van a hacerlo zozobrar.",
       "rawTimestamp": "00:09:00",
       "startMs": 9000,
       "endMs": 31000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Mas si tú conmigo vas,",
-        "pronto al puerto llegaré.",
-        "Carta y brújula hallo en ti.",
-        "iCristo, mi piloto sé!"
+        "Mas si tú conmigo vas, pronto al puerto llegaré.",
+        "Carta y brújula hallo en ti. ¡Cristo, mi piloto sé!"
       ],
-      "text": "Mas si tú conmigo vas,\npronto al puerto llegaré.\nCarta y brújula hallo en ti.\niCristo, mi piloto sé!",
+      "text": "Mas si tú conmigo vas, pronto al puerto llegaré.\nCarta y brújula hallo en ti. ¡Cristo, mi piloto sé!",
       "rawTimestamp": "00:31:00",
       "startMs": 31000,
       "endMs": 53000,
@@ -66,12 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Todo agita el huracán",
-        "con indómito furor;",
-        "mas los vientos cesarán",
-        "al mandato de tu voz."
+        "Todo agita el huracán con indómito furor;",
+        "mas los vientos cesarán al mandato de tu voz."
       ],
-      "text": "Todo agita el huracán\ncon indómito furor;\nmas los vientos cesarán\nal mandato de tu voz.",
+      "text": "Todo agita el huracán con indómito furor;\nmas los vientos cesarán al mandato de tu voz.",
       "rawTimestamp": "00:53:00",
       "startMs": 53000,
       "endMs": 74000,
@@ -82,12 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Y al decir que haya paz,",
-        "cederá sumiso el mar.",
-        "De las aguas, tú el Señor,",
-        "eres mi piloto fiel."
+        "Y al decir que haya paz, cederá sumiso el mar.",
+        "De las aguas, tú el Señor, eres mi piloto fiel."
       ],
-      "text": "Y al decir que haya paz,\ncederá sumiso el mar.\nDe las aguas, tú el Señor,\neres mi piloto fiel.",
+      "text": "Y al decir que haya paz, cederá sumiso el mar.\nDe las aguas, tú el Señor, eres mi piloto fiel.",
       "rawTimestamp": "01:14:00",
       "startMs": 74000,
       "endMs": 96000,
@@ -98,12 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "Cuando al fin cercano esté",
-        "de la playa celestial,",
-        "si el abismo ruge aún",
-        "entre el puerto y mi bajel,"
+        "Cuando al fin cercano esté de la playa celestial,",
+        "si el abismo ruge aún entre el puerto y mi bajel,"
       ],
-      "text": "Cuando al fin cercano esté\nde la playa celestial,\nsi el abismo ruge aún\nentre el puerto y mi bajel,",
+      "text": "Cuando al fin cercano esté de la playa celestial,\nsi el abismo ruge aún entre el puerto y mi bajel,",
       "rawTimestamp": "01:36:00",
       "startMs": 96000,
       "endMs": 118000,
@@ -114,12 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "en tu pecho al descansar",
-        "quiero oír tu voz decir:",
-        "\"Nada temas ya del mar,",
-        "tu piloto siempre soy\"."
+        "en tu pecho al descansar quiero oír tu voz decir:",
+        "“Nada temas ya del mar, tu piloto siempre soy”."
       ],
-      "text": "en tu pecho al descansar\nquiero oír tu voz decir:\n\"Nada temas ya del mar,\ntu piloto siempre soy\".",
+      "text": "en tu pecho al descansar quiero oír tu voz decir:\n“Nada temas ya del mar, tu piloto siempre soy”.",
       "rawTimestamp": "01:58:00",
       "startMs": 118000,
       "endMs": 144222,

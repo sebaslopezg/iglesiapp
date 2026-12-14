@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Pronto la noche viene,",
-        "tiempo es de trabajar;",
-        "los que lucháis por Cristo,",
-        "no hay que descansar,"
+        "Pronto la noche viene, tiempo es de trabajar;",
+        "los que lucháis por Cristo, no hay que descansar,"
       ],
-      "text": "Pronto la noche viene,\ntiempo es de trabajar;\nlos que lucháis por Cristo,\nno hay que descansar,",
+      "text": "Pronto la noche viene, tiempo es de trabajar;\nlos que lucháis por Cristo, no hay que descansar,",
       "rawTimestamp": "00:10:00",
       "startMs": 10000,
       "endMs": 32000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "cuando la vida es sueño,",
-        "gozo, vigor, salud,",
-        "y es la mañana hermosa",
-        "de la juventud."
+        "cuando la vida es sueño, gozo, vigor, salud,",
+        "y es la mañana hermosa de la juventud."
       ],
-      "text": "cuando la vida es sueño,\ngozo, vigor, salud,\ny es la mañana hermosa\nde la juventud.",
+      "text": "cuando la vida es sueño, gozo, vigor, salud,\ny es la mañana hermosa de la juventud.",
       "rawTimestamp": "00:32:00",
       "startMs": 32000,
       "endMs": 54000,
@@ -66,12 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Pronto la noche viene,",
-        "tiempo es de trabajar;",
-        "para salvar al mundo",
-        "hay que batallar,"
+        "Pronto la noche viene, tiempo es de trabajar;",
+        "para salvar al mundo hay que batallar,"
       ],
-      "text": "Pronto la noche viene,\ntiempo es de trabajar;\npara salvar al mundo\nhay que batallar,",
+      "text": "Pronto la noche viene, tiempo es de trabajar;\npara salvar al mundo hay que batallar,",
       "rawTimestamp": "00:54:00",
       "startMs": 54000,
       "endMs": 75000,
@@ -82,12 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "cuando la vida alcanza",
-        "toda su esplendidez,",
-        "cuando es el mediodía",
-        "de la madurez."
+        "cuando la vida alcanza toda su esplendidez,",
+        "cuando es el mediodía de la madurez."
       ],
-      "text": "cuando la vida alcanza\ntoda su esplendidez,\ncuando es el mediodía\nde la madurez.",
+      "text": "cuando la vida alcanza toda su esplendidez,\ncuando es el mediodía de la madurez.",
       "rawTimestamp": "01:15:00",
       "startMs": 75000,
       "endMs": 96000,
@@ -98,12 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Pronto la noche viene,",
-        "tiempo es de trabajar;",
-        "si el pecador perece,",
-        "idlo a rescatar,"
+        "Pronto la noche viene, tiempo es de trabajar;",
+        "si el pecador perece, idlo a rescatar,"
       ],
-      "text": "Pronto la noche viene,\ntiempo es de trabajar;\nsi el pecador perece,\nidlo a rescatar,",
+      "text": "Pronto la noche viene, tiempo es de trabajar;\nsi el pecador perece, idlo a rescatar,",
       "rawTimestamp": "01:36:00",
       "startMs": 96000,
       "endMs": 117000,
@@ -114,12 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "aun a la edad provecta,",
-        "débil y sin salud,",
-        "aun a la misma tarde",
-        "de la senectud."
+        "aun a la edad provecta, débil y sin salud,",
+        "aun a la misma tarde de la senectud."
       ],
-      "text": "aun a la edad provecta,\ndébil y sin salud,\naun a la misma tarde\nde la senectud.",
+      "text": "aun a la edad provecta, débil y sin salud,\naun a la misma tarde de la senectud.",
       "rawTimestamp": "01:57:00",
       "startMs": 117000,
       "endMs": 139000,
@@ -130,12 +118,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Pronto la noche viene,",
-        "ilistos a trabajar!;",
-        "ilistos!, que muchas almas",
-        "hay que rescatar."
+        "Pronto la noche viene, ¡listos a trabajar!;",
+        "¡listos!, que muchas almas hay que rescatar."
       ],
-      "text": "Pronto la noche viene,\nilistos a trabajar!;\nilistos!, que muchas almas\nhay que rescatar.",
+      "text": "Pronto la noche viene, ¡listos a trabajar!;\n¡listos!, que muchas almas hay que rescatar.",
       "rawTimestamp": "02:19:00",
       "startMs": 139000,
       "endMs": 160000,
@@ -146,12 +132,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "¿Quién de la vida el día",
-        "puede desperdiciar?",
-        "\"Viene la noche cuando",
-        "nadie puede obrar\"."
+        "¿Quién de la vida el día puede desperdiciar?",
+        "“Viene la noche cuando nadie puede obrar”."
       ],
-      "text": "¿Quién de la vida el día\npuede desperdiciar?\n\"Viene la noche cuando\nnadie puede obrar\".",
+      "text": "¿Quién de la vida el día puede desperdiciar?\n“Viene la noche cuando nadie puede obrar”.",
       "rawTimestamp": "02:40:00",
       "startMs": 160000,
       "endMs": 188996,

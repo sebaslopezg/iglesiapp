@@ -34,12 +34,10 @@
       "kind": "stanza",
       "label": "Estrofa 1",
       "lines": [
-        "Cariñoso Salvador,",
-        "huyo de la tempestad",
-        "a tu seno protector,",
-        "fiándome de tu bondad."
+        "Cariñoso Salvador, huyo de la tempestad",
+        "a tu seno protector, fiándome de tu bondad."
       ],
-      "text": "Cariñoso Salvador,\nhuyo de la tempestad\na tu seno protector,\nfiándome de tu bondad.",
+      "text": "Cariñoso Salvador, huyo de la tempestad\na tu seno protector, fiándome de tu bondad.",
       "rawTimestamp": "00:09:00",
       "startMs": 9000,
       "endMs": 29000,
@@ -50,12 +48,10 @@
       "kind": "stanza",
       "label": "Estrofa 2",
       "lines": [
-        "Sálvame, Señor Jesús,",
-        "de las olas, del turbión;",
-        "hasta el puerto de salud",
-        "guía tú mi embarcación."
+        "Sálvame, Señor Jesús, de las olas, del turbión;",
+        "hasta el puerto de salud guía tú mi embarcación."
       ],
-      "text": "Sálvame, Señor Jesús,\nde las olas, del turbión;\nhasta el puerto de salud\nguía tú mi embarcación.",
+      "text": "Sálvame, Señor Jesús, de las olas, del turbión;\nhasta el puerto de salud guía tú mi embarcación.",
       "rawTimestamp": "00:29:00",
       "startMs": 29000,
       "endMs": 52000,
@@ -66,12 +62,10 @@
       "kind": "stanza",
       "label": "Estrofa 3",
       "lines": [
-        "Otro asilo aquí no hay,",
-        "indefenso acudo a ti;",
-        "mi necesidad me trae,",
-        "porque mi peligro vi."
+        "Otro asilo aquí no hay, indefenso acudo a ti;",
+        "mi necesidad me trae, porque mi peligro vi."
       ],
-      "text": "Otro asilo aquí no hay,\nindefenso acudo a ti;\nmi necesidad me trae,\nporque mi peligro vi.",
+      "text": "Otro asilo aquí no hay, indefenso acudo a ti;\nmi necesidad me trae, porque mi peligro vi.",
       "rawTimestamp": "00:52:00",
       "startMs": 52000,
       "endMs": 72000,
@@ -82,12 +76,10 @@
       "kind": "stanza",
       "label": "Estrofa 4",
       "lines": [
-        "Solamente en ti, Señor,",
-        "hallo paz, consuelo y luz;",
-        "vengo lleno de temor",
-        "a los pies de mi Jesús."
+        "Solamente en ti, Señor, hallo paz, consuelo y luz;",
+        "vengo lleno de temor a los pies de mi Jesús."
       ],
-      "text": "Solamente en ti, Señor,\nhallo paz, consuelo y luz;\nvengo lleno de temor\na los pies de mi Jesús.",
+      "text": "Solamente en ti, Señor, hallo paz, consuelo y luz;\nvengo lleno de temor a los pies de mi Jesús.",
       "rawTimestamp": "01:12:00",
       "startMs": 72000,
       "endMs": 95000,
@@ -98,12 +90,10 @@
       "kind": "stanza",
       "label": "Estrofa 5",
       "lines": [
-        "Cristo, encuentro en ti poder,",
-        "y no necesito más;",
-        "me levantas, al caer;",
-        "débil, ánimo me das."
+        "Cristo, encuentro en ti poder, y no necesito más;",
+        "me levantas, al caer; débil, ánimo me das."
       ],
-      "text": "Cristo, encuentro en ti poder,\ny no necesito más;\nme levantas, al caer;\ndébil, ánimo me das.",
+      "text": "Cristo, encuentro en ti poder, y no necesito más;\nme levantas, al caer; débil, ánimo me das.",
       "rawTimestamp": "01:35:00",
       "startMs": 95000,
       "endMs": 115000,
@@ -114,12 +104,10 @@
       "kind": "stanza",
       "label": "Estrofa 6",
       "lines": [
-        "Al enfermo das salud,",
-        "vista das al que no ve.",
-        "Con amor y gratitud",
-        "tu bondad ensalzaré."
+        "Al enfermo das salud, vista das al que no ve.",
+        "Con amor y gratitud tu bondad ensalzaré."
       ],
-      "text": "Al enfermo das salud,\nvista das al que no ve.\nCon amor y gratitud\ntu bondad ensalzaré.",
+      "text": "Al enfermo das salud, vista das al que no ve.\nCon amor y gratitud tu bondad ensalzaré.",
       "rawTimestamp": "01:55:00",
       "startMs": 115000,
       "endMs": 143960,

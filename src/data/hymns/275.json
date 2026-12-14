@@ -2,7 +2,7 @@
   "schemaVersion": "2.0.0",
   "number": 275,
   "paddedNumber": "275",
-  "title": "Humilde oracion",
+  "title": "Humilde oración",
   "bibleReference": "Miqueas 6:8",
   "syncStatus": "ok",
   "audio": {
@@ -21,9 +21,9 @@
       "kind": "cover",
       "label": "Portada",
       "lines": [
-        "Humilde oracion"
+        "Humilde oración"
       ],
-      "text": "Humilde oracion",
+      "text": "Humilde oración",
       "rawTimestamp": "00:00:00",
       "startMs": 0,
       "endMs": 10000,
