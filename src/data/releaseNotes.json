@@ -1,5 +1,16 @@
 [
   {
+    "version": "0.6.0",
+    "date": "2026-12-18",
+    "title": "Novedades de IglesiApp 0.6.0",
+    "highlights": [
+      "Parada programada del himno en un momento exacto, con desvanecimiento de audio configurable antes de detener la reproducción.",
+      "Selector de tema en Himnario con búsqueda y aplicación inmediata, con transición suave entre temas sin pantalla negra.",
+      "Nuevas opciones para mostrar u ocultar el número y la estrofa en la portada y en las estrofas del himnario.",
+      "El encabezado de libro y capítulo se mantiene fijo al desplazarte en la Biblia."
+    ]
+  },
+  {
     "version": "0.5.0",
     "date": "2026-12-13",
     "title": "Novedades de IglesiApp 0.5.0",
