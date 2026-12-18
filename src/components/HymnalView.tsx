@@ -83,6 +83,7 @@ import {
   AddToPlaylistModal,
   FavoriteModal,
   ScheduledStopModal,
+  ScheduledStopTarget,
 } from "./HymnalActionModal";
 
 type SidebarTab = "all" | "favorites" | "playlists";
@@ -238,8 +239,23 @@ export function HymnalView({
     useState<HymnEntry | null>(null);
   const [playlistModalHymn, setPlaylistModalHymn] =
     useState<HymnEntry | null>(null);
-  const [stopAtSlideIndex, setStopAtSlideIndex] = useState<number | null>(null);
+  const [stopAtMs, setStopAtMs] = useState<number | null>(null);
+  const [stopFadeEnabled, setStopFadeEnabled] = useState<boolean>(true);
+  const [stopFadeDurationMs, setStopFadeDurationMs] = useState<number>(2000);
   const [isStopModalOpen, setIsStopModalOpen] = useState(false);
+
+  const cancelStopFade = useCallback(() => {
+    if (stopFadeRafRef.current !== null) {
+      window.cancelAnimationFrame(stopFadeRafRef.current);
+      stopFadeRafRef.current = null;
+    }
+    isStopFadeActiveRef.current = false;
+    const audio = audioRef.current;
+    if (audio) {
+      audio.volume = volumeRef.current;
+      audio.muted = isMutedRef.current;
+    }
+  }, []);
 
   const [trackMode, setTrackMode] = useState<AudioTrackMode>(() => {
     return localStorage.getItem(TRACK_MODE_STORAGE_KEY) === "instrumental"
@@ -260,6 +276,8 @@ export function HymnalView({
   const [isMuted, setIsMuted] = useState<boolean>(() => {
     return localStorage.getItem(MUTED_STORAGE_KEY) === "true";
   });
+  const volumeRef = useRef(volume);
+  const isMutedRef = useRef(isMuted);
 
   const [previewBaseImageUrl, setPreviewBaseImageUrl] = useState<string | null>(
     null
@@ -274,6 +292,8 @@ export function HymnalView({
   const pendingSeekMsRef = useRef<number | null>(null);
   const resumePlaybackOnLoadRef = useRef(false);
   const scheduledStopTriggeredRef = useRef(false);
+  const stopFadeRafRef = useRef<number | null>(null);
+  const isStopFadeActiveRef = useRef(false);
   const lastStopSignalRef = useRef(stopSignal);
   const thumbRefs = useRef<Record<number, HTMLButtonElement | null>>({});
   const playedPlaylistItemIdsRef = useRef<Set<string>>(new Set());
@@ -381,8 +401,26 @@ export function HymnalView({
   }, [isMuted]);
 
   useEffect(() => {
+    volumeRef.current = volume;
+  }, [volume]);
+
+  useEffect(() => {
+    isMutedRef.current = isMuted;
+  }, [isMuted]);
+
+  useEffect(() => {
+    return () => {
+      if (stopFadeRafRef.current !== null) {
+        window.cancelAnimationFrame(stopFadeRafRef.current);
+        stopFadeRafRef.current = null;
+      }
+    };
+  }, []);
+
+  useEffect(() => {
     const audio = audioRef.current;
     if (!audio) return;
+    if (isStopFadeActiveRef.current) return;
     audio.volume = volume;
     audio.muted = isMuted;
   }, [volume, isMuted]);
@@ -676,28 +714,10 @@ export function HymnalView({
       projectedHymnSlide?.hymn_number === selectedHymn.number
   );
 
-  const scheduledStopTargetSlide = useMemo(() => {
-    if (!selectedHymn || stopAtSlideIndex === null) return null;
-    return (
-      selectedHymn.slides.find((s) => s.index === stopAtSlideIndex) ??
-      selectedHymn.slides[stopAtSlideIndex - 1] ??
-      null
-    );
-  }, [selectedHymn, stopAtSlideIndex]);
-
-  const scheduledStopThresholdMs = useMemo(() => {
-    if (
-      !selectedHymn ||
-      stopAtSlideIndex === null ||
-      stopAtSlideIndex < 1 ||
-      stopAtSlideIndex >= selectedHymn.slides.length
-    ) {
-      return null;
-    }
-    const targetSlide = selectedHymn.slides[stopAtSlideIndex - 1];
-    const nextSlideAfterTarget = selectedHymn.slides[stopAtSlideIndex];
-    return targetSlide?.endMs ?? nextSlideAfterTarget?.startMs ?? null;
-  }, [selectedHymn, stopAtSlideIndex]);
+  const scheduledStopTarget = useMemo<ScheduledStopTarget | null>(() => {
+    if (stopAtMs === null) return null;
+    return { timeMs: stopAtMs, fadeEnabled: stopFadeEnabled, fadeDurationMs: stopFadeDurationMs };
+  }, [stopAtMs, stopFadeEnabled, stopFadeDurationMs]);
 
   useEffect(() => {
     if (!audioUrl) {
@@ -744,13 +764,30 @@ export function HymnalView({
     activeSlideIndexRef.current = activeSlideIndex;
   }, [activeSlideIndex]);
 
+  const resolveLegacySlideStopMs = useCallback(
+    (hymn: HymnEntry, legacyStopAtSlideIndex: number | null | undefined): number | null => {
+      if (legacyStopAtSlideIndex === null || legacyStopAtSlideIndex === undefined) return null;
+      if (legacyStopAtSlideIndex < 1 || legacyStopAtSlideIndex >= hymn.slides.length) return null;
+      const targetSlide = hymn.slides[legacyStopAtSlideIndex - 1];
+      const nextSlideAfterTarget = hymn.slides[legacyStopAtSlideIndex];
+      const resolved = targetSlide?.endMs ?? nextSlideAfterTarget?.startMs ?? null;
+      return typeof resolved === "number" && Number.isFinite(resolved) && resolved >= 0
+        ? Math.round(resolved)
+        : null;
+    },
+    []
+  );
+
   const loadHymnSelection = useCallback(
     (
       hymn: HymnEntry,
       options?: {
         trackMode?: AudioTrackMode;
         variantIndex?: number;
+        stopAtMs?: number | null;
         stopAtSlideIndex?: number | null;
+        stopFadeEnabled?: boolean;
+        stopFadeDurationMs?: number | null;
         autoPlay?: boolean;
         playlistContext?: ActivePlaylistContext | null;
         projectOnLoad?: boolean;
@@ -791,16 +828,19 @@ export function HymnalView({
         audio.pause();
         audio.currentTime = 0;
       }
+      cancelStopFade();
 
-      const rawStop = options?.stopAtSlideIndex ?? null;
-      const nextStopAtSlideIndex =
-        rawStop !== null && rawStop >= 1 && rawStop <= hymn.slides.length
-          ? rawStop
-          : null;
+      const rawStopAtMs = options?.stopAtMs ?? null;
+      const resolvedStopAtMs =
+        rawStopAtMs !== null && Number.isFinite(rawStopAtMs) && rawStopAtMs >= 0
+          ? Math.round(rawStopAtMs)
+          : resolveLegacySlideStopMs(hymn, options?.stopAtSlideIndex ?? null);
 
       pendingSeekMsRef.current = null;
       scheduledStopTriggeredRef.current = false;
-      setStopAtSlideIndex(nextStopAtSlideIndex);
+      setStopAtMs(resolvedStopAtMs);
+      setStopFadeEnabled(options?.stopFadeEnabled ?? true);
+      setStopFadeDurationMs(options?.stopFadeDurationMs ?? 2000);
       setCurrentMs(0);
       setAudioError(null);
       setActiveSlideIndex(0);
@@ -879,6 +919,8 @@ export function HymnalView({
       audioUrl,
       isFolderValidForTrack,
       isFolderConfiguredForTrack,
+      cancelStopFade,
+      resolveLegacySlideStopMs,
     ]
   );
 
@@ -887,7 +929,10 @@ export function HymnalView({
       loadHymnSelection(hymn, {
         playlistContext: null,
         variantIndex: -1,
+        stopAtMs: null,
         stopAtSlideIndex: null,
+        stopFadeEnabled: true,
+        stopFadeDurationMs: 2000,
         autoPlay: false,
       });
     },
@@ -899,7 +944,10 @@ export function HymnalView({
       loadHymnSelection(hymn, {
         trackMode: favorite.trackMode,
         variantIndex: favorite.variantIndex ?? -1,
+        stopAtMs: favorite.stopAtMs ?? null,
         stopAtSlideIndex: favorite.stopAtSlideIndex ?? null,
+        stopFadeEnabled: favorite.stopFadeEnabled ?? true,
+        stopFadeDurationMs: favorite.stopFadeDurationMs ?? 2000,
         playlistContext: null,
         autoPlay: false,
       });
@@ -931,7 +979,10 @@ export function HymnalView({
       loadHymnSelection(hymn, {
         trackMode: item.trackMode,
         variantIndex: item.variantIndex ?? -1,
+        stopAtMs: item.stopAtMs ?? null,
         stopAtSlideIndex: item.stopAtSlideIndex ?? null,
+        stopFadeEnabled: item.stopFadeEnabled ?? true,
+        stopFadeDurationMs: item.stopFadeDurationMs ?? 2000,
         autoPlay,
         playlistContext: { playlistId: playlist.id, itemIndex },
         projectOnLoad: shouldProject,
@@ -965,12 +1016,10 @@ export function HymnalView({
   const seekAudioToMs = useCallback(
     (targetMs: number) => {
       const clampedMs = Math.max(0, Math.round(targetMs));
-      if (
-        scheduledStopThresholdMs === null ||
-        clampedMs < scheduledStopThresholdMs
-      ) {
+      if (stopAtMs === null || clampedMs < stopAtMs) {
         scheduledStopTriggeredRef.current = false;
       }
+      cancelStopFade();
       setCurrentMs(clampedMs);
       const audio = audioRef.current;
       if (!audio) return;
@@ -985,7 +1034,7 @@ export function HymnalView({
         pendingSeekMsRef.current = clampedMs;
       }
     },
-    [scheduledStopThresholdMs]
+    [cancelStopFade, stopAtMs]
   );
 
   const handleSelectSlide = useCallback(
@@ -1072,7 +1121,10 @@ export function HymnalView({
     setAudioError(null);
 
     if (!audio.paused) {
+      cancelStopFade();
       audio.pause();
+      audio.volume = volumeRef.current;
+      audio.muted = isMutedRef.current;
       setIsPlaying(false);
       return;
     }
@@ -1102,6 +1154,7 @@ export function HymnalView({
     }
   }, [
     audioUrl,
+    cancelStopFade,
     hymnalConfig,
     canUseSlideImages,
     mediaRevision,
@@ -1111,10 +1164,13 @@ export function HymnalView({
   ]);
 
   const handleStopAudio = useCallback(() => {
+    cancelStopFade();
     const audio = audioRef.current;
     if (audio) {
       audio.pause();
       audio.currentTime = 0;
+      audio.volume = volumeRef.current;
+      audio.muted = isMutedRef.current;
     }
     pendingSeekMsRef.current = null;
     resumePlaybackOnLoadRef.current = false;
@@ -1127,7 +1183,7 @@ export function HymnalView({
       activeSlideIndexRef.current = 0;
       syncProjectorIfCurrentLive(selectedHymn, 0, true);
     }
-  }, [selectedHymn, isSyncedTiming, syncProjectorIfCurrentLive]);
+  }, [cancelStopFade, selectedHymn, isSyncedTiming, syncProjectorIfCurrentLive]);
 
   useEffect(() => {
     if (stopSignal === lastStopSignalRef.current) return;
@@ -1232,6 +1288,73 @@ export function HymnalView({
     ]
   );
 
+  const startScheduledStopFade = useCallback(
+    (triggerMs: number) => {
+      const audio = audioRef.current;
+      if (!audio) {
+        handleStopAudio();
+        return;
+      }
+      if (isStopFadeActiveRef.current) return;
+
+      if (!stopFadeEnabled || stopFadeDurationMs <= 0) {
+        cancelStopFade();
+        audio.pause();
+        audio.currentTime = 0;
+        pendingSeekMsRef.current = null;
+        resumePlaybackOnLoadRef.current = false;
+        scheduledStopTriggeredRef.current = true;
+        setCurrentMs(Math.max(0, Math.round(triggerMs)));
+        setIsPlaying(false);
+        handleAudioEnded(true);
+        return;
+      }
+
+      const startVolume = audio.muted ? 0 : Math.max(0, Math.min(1, audio.volume));
+      const fadeDuration = Math.max(100, Math.round(stopFadeDurationMs));
+      const startedAt = performance.now();
+      isStopFadeActiveRef.current = true;
+
+      const step = (now: number) => {
+        const currentAudio = audioRef.current;
+        if (!currentAudio) {
+          isStopFadeActiveRef.current = false;
+          stopFadeRafRef.current = null;
+          return;
+        }
+        const progress = Math.min(1, (now - startedAt) / fadeDuration);
+        const nextVolume = startVolume * (1 - progress);
+        currentAudio.volume = Math.max(0, Math.min(1, nextVolume));
+        if (currentAudio.paused) {
+          stopFadeRafRef.current = null;
+          isStopFadeActiveRef.current = false;
+          currentAudio.volume = volumeRef.current;
+          currentAudio.muted = isMutedRef.current;
+          return;
+        }
+        if (progress < 1) {
+          stopFadeRafRef.current = window.requestAnimationFrame(step);
+          return;
+        }
+        stopFadeRafRef.current = null;
+        isStopFadeActiveRef.current = false;
+        currentAudio.pause();
+        currentAudio.currentTime = 0;
+        currentAudio.volume = volumeRef.current;
+        currentAudio.muted = isMutedRef.current;
+        pendingSeekMsRef.current = null;
+        resumePlaybackOnLoadRef.current = false;
+        scheduledStopTriggeredRef.current = true;
+        setCurrentMs(Math.max(0, Math.round(triggerMs)));
+        setIsPlaying(false);
+        handleAudioEnded(true);
+      };
+
+      stopFadeRafRef.current = window.requestAnimationFrame(step);
+    },
+    [cancelStopFade, handleAudioEnded, handleStopAudio, stopFadeDurationMs, stopFadeEnabled]
+  );
+
   useEffect(() => {
     if (!selectedHymn || !isPlaying) return;
 
@@ -1244,26 +1367,16 @@ export function HymnalView({
         const ms = Math.round(audio.currentTime * 1000);
         let triggeredStop = false;
 
-        if (
-          stopAtSlideIndex !== null &&
-          stopAtSlideIndex >= 1 &&
-          stopAtSlideIndex < selectedHymn.slides.length &&
-          !scheduledStopTriggeredRef.current
-        ) {
-          const targetSlide = selectedHymn.slides[stopAtSlideIndex - 1];
-          const nextSlideAfterTarget = selectedHymn.slides[stopAtSlideIndex];
-          const stopThresholdMs =
-            targetSlide?.endMs ?? nextSlideAfterTarget?.startMs ?? null;
-          if (stopThresholdMs !== null && ms >= stopThresholdMs) {
+        if (stopAtMs !== null && !scheduledStopTriggeredRef.current) {
+          if (ms >= stopAtMs) {
             scheduledStopTriggeredRef.current = true;
             triggeredStop = true;
-            audio.pause();
-            setCurrentMs(stopThresholdMs);
-            handleAudioEnded(true);
+            setCurrentMs(stopAtMs);
+            startScheduledStopFade(stopAtMs);
           }
         }
 
-        if (!triggeredStop) {
+        if (!triggeredStop && !isStopFadeActiveRef.current) {
           if (isSyncedTiming) {
             const nextIdx = findActiveSlideIndex(selectedHymn.slides, ms);
             if (activeSlideIndexRef.current !== nextIdx) {
@@ -1276,6 +1389,9 @@ export function HymnalView({
             lastClockUpdate = now;
             setCurrentMs(ms);
           }
+        } else if (isStopFadeActiveRef.current && now - lastClockUpdate >= 50) {
+          lastClockUpdate = now;
+          setCurrentMs(ms);
         }
       }
       rafId = window.requestAnimationFrame(tick);
@@ -1286,10 +1402,10 @@ export function HymnalView({
   }, [
     isPlaying,
     selectedHymn,
-    stopAtSlideIndex,
+    stopAtMs,
     isSyncedTiming,
     syncProjectorIfCurrentLive,
-    handleAudioEnded,
+    startScheduledStopFade,
   ]);
 
   const handleSwitchTrackMode = useCallback(
@@ -1300,6 +1416,7 @@ export function HymnalView({
       const currentSecMs = audio
         ? Math.round(audio.currentTime * 1000)
         : currentMs;
+      cancelStopFade();
       if (audio) {
         audio.pause();
       }
@@ -1352,10 +1469,12 @@ export function HymnalView({
       selectedVariantIndex,
       isFolderValidForTrack,
       isFolderConfiguredForTrack,
+      cancelStopFade,
     ]
   );
 
   const handleChangeVariant = useCallback((nextIndex: number) => {
+    cancelStopFade();
     const audio = audioRef.current;
     if (audio) {
       audio.pause();
@@ -1369,13 +1488,16 @@ export function HymnalView({
     setAudioDurationMs(null);
     setAudioError(null);
     setSelectedVariantIndex(nextIndex);
-  }, []);
+  }, [cancelStopFade]);
 
-  const handleChangeScheduledStop = useCallback((nextStop: number | null) => {
+  const handleChangeScheduledStop = useCallback((nextTarget: ScheduledStopTarget | null) => {
+    cancelStopFade();
     scheduledStopTriggeredRef.current = false;
-    setStopAtSlideIndex(nextStop);
+    setStopAtMs(nextTarget?.timeMs ?? null);
+    setStopFadeEnabled(nextTarget?.fadeEnabled ?? true);
+    setStopFadeDurationMs(nextTarget?.fadeDurationMs ?? 2000);
     setIsStopModalOpen(false);
-  }, []);
+  }, [cancelStopFade]);
 
   const handleScrub = useCallback(
     (nextMs: number) => {
@@ -1404,7 +1526,7 @@ export function HymnalView({
       hymn: HymnEntry,
       mode: AudioTrackMode,
       variantIndex: number,
-      savedStopAtSlideIndex: number | null
+      savedStopTarget: ScheduledStopTarget | null
     ) => {
       setFavorites((prev) => {
         const existingIdx = prev.findIndex(
@@ -1414,7 +1536,10 @@ export function HymnalView({
           hymnNumber: hymn.number,
           trackMode: mode,
           variantIndex,
-          stopAtSlideIndex: savedStopAtSlideIndex,
+          stopAtSlideIndex: null,
+          stopAtMs: savedStopTarget?.timeMs ?? null,
+          stopFadeEnabled: savedStopTarget?.fadeEnabled ?? false,
+          stopFadeDurationMs: savedStopTarget?.fadeDurationMs ?? null,
           addedAt:
             existingIdx >= 0
               ? prev[existingIdx].addedAt
@@ -1463,14 +1588,17 @@ export function HymnalView({
       hymn: HymnEntry,
       mode: AudioTrackMode,
       variantIndex: number,
-      savedStopAtSlideIndex: number | null
+      savedStopTarget: ScheduledStopTarget | null
     ) => {
       const newItem: PlaylistHymnItem = {
         id: createClientId("plitem"),
         hymnNumber: hymn.number,
         trackMode: mode,
         variantIndex,
-        stopAtSlideIndex: savedStopAtSlideIndex,
+        stopAtSlideIndex: null,
+        stopAtMs: savedStopTarget?.timeMs ?? null,
+        stopFadeEnabled: savedStopTarget?.fadeEnabled ?? false,
+        stopFadeDurationMs: savedStopTarget?.fadeDurationMs ?? null,
       };
       setPlaylists((prev) =>
         prev.map((pl) =>
@@ -1488,7 +1616,7 @@ export function HymnalView({
       hymn: HymnEntry,
       mode: AudioTrackMode,
       variantIndex: number,
-      savedStopAtSlideIndex: number | null
+      savedStopTarget: ScheduledStopTarget | null
     ) => {
       const trimmed = playlistName.trim();
       if (!trimmed) return;
@@ -1497,7 +1625,10 @@ export function HymnalView({
         hymnNumber: hymn.number,
         trackMode: mode,
         variantIndex,
-        stopAtSlideIndex: savedStopAtSlideIndex,
+        stopAtSlideIndex: null,
+        stopAtMs: savedStopTarget?.timeMs ?? null,
+        stopFadeEnabled: savedStopTarget?.fadeEnabled ?? false,
+        stopFadeDurationMs: savedStopTarget?.fadeDurationMs ?? null,
       };
       const created: HymnPlaylist = {
         id: createClientId("pl"),
@@ -2155,12 +2286,21 @@ export function HymnalView({
                         favorite.variantIndex >= 0
                           ? hymn.audio.variants?.[favorite.variantIndex]?.label
                           : null;
-                      const favStopSlide =
-                        favorite.stopAtSlideIndex != null
-                          ? hymn.slides.find(
-                              (s) => s.index === favorite.stopAtSlideIndex
-                            ) ?? hymn.slides[favorite.stopAtSlideIndex - 1]
-                          : null;
+                      const favStopLabel =
+                        typeof favorite.stopAtMs === "number"
+                          ? formatTimeMs(favorite.stopAtMs)
+                          : (() => {
+                              const legacyMs = resolveLegacySlideStopMs(
+                                hymn,
+                                favorite.stopAtSlideIndex ?? null
+                              );
+                              if (legacyMs !== null) return formatTimeMs(legacyMs);
+                              if (favorite.stopAtSlideIndex == null) return null;
+                              const legacySlide =
+                                hymn.slides.find((s) => s.index === favorite.stopAtSlideIndex) ??
+                                hymn.slides[favorite.stopAtSlideIndex - 1];
+                              return legacySlide ? `Fin: ${legacySlide.label}` : `Hasta diap. ${favorite.stopAtSlideIndex}`;
+                            })();
 
                       return (
                         <div
@@ -2204,12 +2344,12 @@ export function HymnalView({
                                     {variantLabel}
                                   </span>
                                 )}
-                                {favorite.stopAtSlideIndex != null && (
+                                {favStopLabel && (
                                   <span className="inline-flex items-center gap-0.5 rounded bg-amber-100 px-1.5 py-0.5 font-medium text-amber-800 dark:bg-amber-950/80 dark:text-amber-300">
                                     <Timer className="h-2.5 w-2.5" />
-                                    {favStopSlide
-                                      ? `Fin: ${favStopSlide.label}`
-                                      : `Hasta diap. ${favorite.stopAtSlideIndex}`}
+                                    {favStopLabel.startsWith("Fin:") || favStopLabel.startsWith("Hasta")
+                                      ? favStopLabel
+                                      : `Parada: ${favStopLabel}`}
                                   </span>
                                 )}
                               </div>
@@ -2656,12 +2796,21 @@ export function HymnalView({
                         item.variantIndex >= 0
                           ? hymn.audio.variants?.[item.variantIndex]?.label
                           : null;
-                      const itemStopSlide =
-                        item.stopAtSlideIndex != null
-                          ? hymn.slides.find(
-                              (s) => s.index === item.stopAtSlideIndex
-                            ) ?? hymn.slides[item.stopAtSlideIndex - 1]
-                          : null;
+                      const itemStopLabel =
+                        typeof item.stopAtMs === "number"
+                          ? formatTimeMs(item.stopAtMs)
+                          : (() => {
+                              const legacyMs = resolveLegacySlideStopMs(
+                                hymn,
+                                item.stopAtSlideIndex ?? null
+                              );
+                              if (legacyMs !== null) return formatTimeMs(legacyMs);
+                              if (item.stopAtSlideIndex == null) return null;
+                              const legacySlide =
+                                hymn.slides.find((s) => s.index === item.stopAtSlideIndex) ??
+                                hymn.slides[item.stopAtSlideIndex - 1];
+                              return legacySlide ? `Fin: ${legacySlide.label}` : `Hasta diap. ${item.stopAtSlideIndex}`;
+                            })();
 
                       return (
                         <div
@@ -2726,12 +2875,12 @@ export function HymnalView({
                                     {variantLabel}
                                   </span>
                                 )}
-                                {item.stopAtSlideIndex != null && (
+                                {itemStopLabel && (
                                   <span className="inline-flex items-center gap-0.5 rounded bg-amber-100 px-1.5 py-0.2 font-medium text-amber-800 dark:bg-amber-950/80 dark:text-amber-300">
                                     <Timer className="h-2.5 w-2.5" />
-                                    {itemStopSlide
-                                      ? `Fin: ${itemStopSlide.label}`
-                                      : `Hasta diap. ${item.stopAtSlideIndex}`}
+                                    {itemStopLabel.startsWith("Fin:") || itemStopLabel.startsWith("Hasta")
+                                      ? itemStopLabel
+                                      : `Parada: ${itemStopLabel}`}
                                   </span>
                                 )}
                               </div>
@@ -3092,7 +3241,10 @@ export function HymnalView({
                 <div className="flex gap-2.5 overflow-x-auto pb-1">
                   {selectedHymn.slides.map((slide, idx) => {
                     const isCurrent = idx === activeSlideIndex;
-                    const isStopSlide = stopAtSlideIndex === slide.index;
+                    const isStopSlide =
+                      stopAtMs !== null &&
+                      slide.endMs !== null &&
+                      Math.abs(slide.endMs - stopAtMs) <= 150;
                     const excerpt =
                       slide.lines.length > 0
                         ? slide.lines.slice(0, 2).join("\n")
@@ -3116,7 +3268,7 @@ export function HymnalView({
                         }
                         title={
                           isStopSlide
-                            ? `Parada programada al finalizar ${slide.label}`
+                            ? `La parada programada coincide con el final de ${slide.label}`
                             : undefined
                         }
                         className={`group flex ${
@@ -3262,7 +3414,7 @@ export function HymnalView({
                 </div>
 
                 <div className="flex items-center gap-3 text-xs font-semibold tabular-nums text-slate-600 dark:text-slate-300">
-                  {scheduledStopTargetSlide && (
+                  {scheduledStopTarget && (
                     <button
                       type="button"
                       onClick={() => setIsStopModalOpen(true)}
@@ -3270,7 +3422,10 @@ export function HymnalView({
                       className="inline-flex items-center gap-1 rounded-lg border border-primary-200 bg-primary-50 px-2 py-0.5 text-[11px] font-semibold text-primary-700 transition-colors hover:bg-primary-100 dark:border-primary-800 dark:bg-primary-950/60 dark:text-primary-300 dark:hover:bg-primary-900/70"
                     >
                       <Timer className="h-3 w-3" />
-                      <span>Parada: {scheduledStopTargetSlide.label}</span>
+                      <span>
+                        Parada: {formatTimeMs(scheduledStopTarget.timeMs)}
+                        {scheduledStopTarget.fadeEnabled ? " (desvanecer)" : ""}
+                      </span>
                     </button>
                   )}
                   <span>
@@ -3298,22 +3453,18 @@ export function HymnalView({
                         />
                       );
                     })}
-                    {scheduledStopThresholdMs !== null &&
-                      scheduledStopThresholdMs > 0 && (
-                        <span
-                          style={{
-                            left: `${Math.min(
-                              100,
-                              Math.max(
-                                0,
-                                (scheduledStopThresholdMs / sliderMaxMs) * 100
-                              )
-                            )}%`,
-                          }}
-                          title={`Parada programada: ${formatTimeMs(scheduledStopThresholdMs)}`}
-                          className="absolute top-1/2 h-4 w-1 -translate-x-1/2 -translate-y-1/2 rounded-full bg-amber-500 ring-2 ring-amber-400/40 dark:bg-amber-400"
-                        />
-                      )}
+                    {scheduledStopTarget && scheduledStopTarget.timeMs > 0 && (
+                      <span
+                        style={{
+                          left: `${Math.min(
+                            100,
+                            Math.max(0, (scheduledStopTarget.timeMs / sliderMaxMs) * 100)
+                          )}%`,
+                        }}
+                        title={`Parada programada: ${formatTimeMs(scheduledStopTarget.timeMs)}`}
+                        className="absolute top-1/2 h-4 w-1 -translate-x-1/2 -translate-y-1/2 rounded-full bg-amber-500 ring-2 ring-amber-400/40 dark:bg-amber-400"
+                      />
+                    )}
                   </div>
                 )}
                 <input
@@ -3406,21 +3557,19 @@ export function HymnalView({
 
                   <button
                     type="button"
-                    disabled={selectedHymn.slides.length === 0}
+                    disabled={!selectedHymn}
                     onClick={() => setIsStopModalOpen(true)}
-                    aria-label="Programar parada en diapositiva"
-                    title="Programar parada en diapositiva"
+                    aria-label="Programar parada"
+                    title="Programar parada"
                     className={`relative inline-flex h-9 w-9 items-center justify-center rounded-xl border transition-colors disabled:opacity-40 ${
-                      stopAtSlideIndex !== null
+                      scheduledStopTarget
                         ? "border-primary-500 bg-primary-50 text-primary-700 ring-2 ring-primary-500/20 hover:bg-primary-100 dark:border-primary-400 dark:bg-primary-950/60 dark:text-primary-300 dark:hover:bg-primary-900/70"
                         : "border-slate-300 bg-slate-50 text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200 dark:hover:bg-slate-800"
                     }`}
                   >
                     <Timer className="h-4 w-4" />
-                    {stopAtSlideIndex !== null && (
-                      <span className="absolute -right-1.5 -top-1.5 flex h-4 min-w-[1rem] items-center justify-center rounded-full bg-primary-600 px-1 text-[10px] font-bold tabular-nums text-white shadow-xs dark:bg-primary-500">
-                        {stopAtSlideIndex}
-                      </span>
+                    {scheduledStopTarget && (
+                      <span className="absolute -right-1 -top-1 h-2.5 w-2.5 rounded-full bg-primary-600 ring-2 ring-white dark:bg-primary-400 dark:ring-slate-900" />
                     )}
                   </button>
                 </div>
@@ -3469,17 +3618,17 @@ export function HymnalView({
           }
           defaultTrackMode={trackMode}
           defaultVariantIndex={selectedVariantIndex}
-          currentStopAtSlideIndex={
+          currentStopTarget={
             favoriteModalHymn.number === selectedHymn?.number
-              ? stopAtSlideIndex
+              ? scheduledStopTarget
               : undefined
           }
-          onSave={(mode, variantIdx, savedStopAtSlideIndex) =>
+          onSave={(mode, variantIdx, savedStopTarget) =>
             handleSaveFavorite(
               favoriteModalHymn,
               mode,
               variantIdx,
-              savedStopAtSlideIndex
+              savedStopTarget
             )
           }
           onRemove={() => handleRemoveFavorite(favoriteModalHymn.number)}
@@ -3494,32 +3643,27 @@ export function HymnalView({
           defaultPlaylistId={openedPlaylistId}
           defaultTrackMode={trackMode}
           defaultVariantIndex={selectedVariantIndex}
-          currentStopAtSlideIndex={
+          currentStopTarget={
             playlistModalHymn.number === selectedHymn?.number
-              ? stopAtSlideIndex
+              ? scheduledStopTarget
               : undefined
           }
-          onAdd={(playlistId, mode, variantIdx, savedStopAtSlideIndex) =>
+          onAdd={(playlistId, mode, variantIdx, savedStopTarget) =>
             handleAddHymnToPlaylist(
               playlistId,
               playlistModalHymn,
               mode,
               variantIdx,
-              savedStopAtSlideIndex
+              savedStopTarget
             )
           }
-          onCreatePlaylistAndAdd={(
-            name,
-            mode,
-            variantIdx,
-            savedStopAtSlideIndex
-          ) =>
+          onCreatePlaylistAndAdd={(name, mode, variantIdx, savedStopTarget) =>
             handleCreatePlaylistAndAddHymn(
               name,
               playlistModalHymn,
               mode,
               variantIdx,
-              savedStopAtSlideIndex
+              savedStopTarget
             )
           }
           onClose={() => setPlaylistModalHymn(null)}
@@ -3529,8 +3673,10 @@ export function HymnalView({
       {isStopModalOpen && selectedHymn && (
         <ScheduledStopModal
           hymn={selectedHymn}
-          currentStopAtSlideIndex={stopAtSlideIndex}
-          onSelectStop={handleChangeScheduledStop}
+          currentTimeMs={currentMs}
+          totalDurationMs={totalDurationMs}
+          currentStopTarget={scheduledStopTarget}
+          onApply={handleChangeScheduledStop}
           onClose={() => setIsStopModalOpen(false)}
         />
       )}

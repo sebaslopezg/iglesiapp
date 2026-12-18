@@ -94,6 +94,9 @@ export interface FavoriteHymnItem {
   trackMode: AudioTrackMode;
   variantIndex?: number;
   stopAtSlideIndex?: number | null;
+  stopAtMs?: number | null;
+  stopFadeEnabled?: boolean;
+  stopFadeDurationMs?: number | null;
   addedAt: string;
 }
 
@@ -103,6 +106,9 @@ export interface PlaylistHymnItem {
   trackMode: AudioTrackMode;
   variantIndex?: number;
   stopAtSlideIndex?: number | null;
+  stopAtMs?: number | null;
+  stopFadeEnabled?: boolean;
+  stopFadeDurationMs?: number | null;
 }
 
 export interface HymnPlaylist {
@@ -1662,6 +1668,18 @@ function normalizeStopAtSlideIndex(value: unknown): number | null {
     : null;
 }
 
+function normalizeStopAtMs(value: unknown): number | null {
+  return typeof value === "number" && Number.isFinite(value) && value >= 0
+    ? Math.round(value)
+    : null;
+}
+
+function normalizeStopFadeDurationMs(value: unknown): number | null {
+  return typeof value === "number" && Number.isFinite(value) && value > 0
+    ? Math.round(value)
+    : null;
+}
+
 export function normalizeHymnalFavorites(raw: unknown): FavoriteHymnItem[] {
   if (!Array.isArray(raw)) return [];
   return raw
@@ -1678,6 +1696,11 @@ export function normalizeHymnalFavorites(raw: unknown): FavoriteHymnItem[] {
       variantIndex:
         typeof item.variantIndex === "number" ? item.variantIndex : -1,
       stopAtSlideIndex: normalizeStopAtSlideIndex(item.stopAtSlideIndex),
+      stopAtMs: normalizeStopAtMs((item as { stopAtMs?: unknown }).stopAtMs),
+      stopFadeEnabled: Boolean((item as { stopFadeEnabled?: unknown }).stopFadeEnabled),
+      stopFadeDurationMs: normalizeStopFadeDurationMs(
+        (item as { stopFadeDurationMs?: unknown }).stopFadeDurationMs
+      ),
       addedAt:
         typeof item.addedAt === "string"
           ? item.addedAt
@@ -1740,6 +1763,11 @@ export function normalizeHymnalPlaylists(raw: unknown): HymnPlaylist[] {
           variantIndex:
             typeof item.variantIndex === "number" ? item.variantIndex : -1,
           stopAtSlideIndex: normalizeStopAtSlideIndex(item.stopAtSlideIndex),
+          stopAtMs: normalizeStopAtMs((item as { stopAtMs?: unknown }).stopAtMs),
+          stopFadeEnabled: Boolean((item as { stopFadeEnabled?: unknown }).stopFadeEnabled),
+          stopFadeDurationMs: normalizeStopFadeDurationMs(
+            (item as { stopFadeDurationMs?: unknown }).stopFadeDurationMs
+          ),
         })),
     }));
 }

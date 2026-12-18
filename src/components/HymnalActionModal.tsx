@@ -1,6 +1,5 @@
-import { useEffect, useState } from "react";
+﻿import { useEffect, useMemo, useState } from "react";
 import {
-  Check,
   ListPlus,
   Plus,
   Star,
@@ -12,7 +11,6 @@ import {
   AudioTrackMode,
   FavoriteHymnItem,
   formatTimeMs,
-  hasReliableSlideTimings,
   HymnEntry,
   HymnPlaylist,
   SlideCue,
@@ -24,33 +22,72 @@ function getSlidePreviewText(slide: SlideCue): string {
   return raw.replace(/\s+/g, " ").trim();
 }
 
-function findStopTargetSlide(
-  hymn: HymnEntry,
-  stopAtSlideIndex: number | null | undefined
-): SlideCue | null {
-  if (stopAtSlideIndex === null || stopAtSlideIndex === undefined) {
-    return null;
+export interface ScheduledStopTarget {
+  timeMs: number;
+  fadeEnabled: boolean;
+  fadeDurationMs: number;
+}
+
+function parseTimeInputToMs(value: string): number | null {
+  const trimmed = value.trim();
+  if (!trimmed) return null;
+  const normalized = trimmed.replace(",", ".");
+  const parts = normalized.split(":");
+  if (parts.length === 1) {
+    if (!/^\d+(\.\d+)?$/.test(parts[0])) return null;
+    const seconds = Number(parts[0]);
+    if (!Number.isFinite(seconds) || seconds < 0) return null;
+    return Math.round(seconds * 1000);
   }
-  return (
-    hymn.slides.find((slide) => slide.index === stopAtSlideIndex) ??
-    hymn.slides[stopAtSlideIndex - 1] ??
-    null
-  );
+  if (parts.length === 2) {
+    if (!/^\d+$/.test(parts[0]) || !/^\d+(\.\d+)?$/.test(parts[1])) return null;
+    const minutes = Number(parts[0]);
+    const seconds = Number(parts[1]);
+    if (
+      !Number.isFinite(minutes) ||
+      !Number.isFinite(seconds) ||
+      minutes < 0 ||
+      seconds < 0 ||
+      seconds >= 60
+    ) {
+      return null;
+    }
+    return Math.round((minutes * 60 + seconds) * 1000);
+  }
+  return null;
+}
+
+function formatMsToTimeInput(ms: number): string {
+  const totalSeconds = Math.max(0, ms) / 1000;
+  const minutes = Math.floor(totalSeconds / 60);
+  const seconds = totalSeconds - minutes * 60;
+  const rounded = Math.round(seconds * 10) / 10;
+  const secIsInt = Math.abs(rounded - Math.round(rounded)) < 0.001;
+  const secText = secIsInt
+    ? String(Math.round(rounded)).padStart(2, "0")
+    : rounded.toFixed(1).padStart(4, "0");
+  return `${String(minutes).padStart(2, "0")}:${secText}`;
+}
+
+function clampStopMs(value: number, maxMs: number | null): number {
+  if (maxMs !== null && Number.isFinite(maxMs) && maxMs > 0) {
+    return Math.min(Math.max(0, Math.round(value)), Math.round(maxMs));
+  }
+  return Math.max(0, Math.round(value));
 }
 
 interface ScheduledStopPreferencePromptProps {
-  stopAtSlideIndex: number;
-  slideLabel: string;
+  stopTarget: ScheduledStopTarget;
   checked: boolean;
   onChange: (checked: boolean) => void;
 }
 
 function ScheduledStopPreferencePrompt({
-  stopAtSlideIndex,
-  slideLabel,
+  stopTarget,
   checked,
   onChange,
 }: ScheduledStopPreferencePromptProps) {
+  const timeLabel = formatTimeMs(stopTarget.timeMs);
   return (
     <div className="rounded-xl border border-primary-200 bg-primary-50/60 p-3.5 dark:border-primary-900/70 dark:bg-primary-950/40">
       <div className="flex items-start justify-between gap-3">
@@ -58,12 +95,11 @@ function ScheduledStopPreferencePrompt({
           <Timer className="mt-0.5 h-4 w-4 shrink-0 text-primary-600 dark:text-primary-400" />
           <div>
             <p className="text-xs font-semibold leading-snug text-slate-900 dark:text-slate-100">
-              ¿Quieres que este himno se detenga siempre al finalizar{" "}
-              {slideLabel} (diap. {stopAtSlideIndex})?
+              ¿Quieres que este himno se detenga siempre en {timeLabel}?
             </p>
             <p className="mt-1 text-[11px] font-medium text-slate-600 dark:text-slate-300">
               {checked
-                ? `Sí, se detendrá al finalizar ${slideLabel}.`
+                ? `Sí, se detendrá en ${timeLabel}${stopTarget.fadeEnabled ? " con desvanecimiento." : "."}`
                 : "No, se reproducirá el himno completo."}
             </p>
           </div>
@@ -72,7 +108,7 @@ function ScheduledStopPreferencePrompt({
           type="button"
           role="switch"
           aria-checked={checked}
-          aria-label={`Detener siempre al finalizar ${slideLabel}`}
+          aria-label={`Detener siempre en ${timeLabel}`}
           onClick={() => onChange(!checked)}
           className={`relative mt-0.5 inline-flex h-6 w-11 shrink-0 items-center rounded-full transition-colors ${
             checked
@@ -96,11 +132,11 @@ interface FavoriteModalProps {
   existingFavorite: FavoriteHymnItem | null;
   defaultTrackMode: AudioTrackMode;
   defaultVariantIndex: number;
-  currentStopAtSlideIndex?: number | null;
+  currentStopTarget?: ScheduledStopTarget | null;
   onSave: (
     trackMode: AudioTrackMode,
     variantIndex: number,
-    stopAtSlideIndex: number | null
+    stopTarget: ScheduledStopTarget | null
   ) => void;
   onRemove?: () => void;
   onClose: () => void;
@@ -111,7 +147,7 @@ export function FavoriteModal({
   existingFavorite,
   defaultTrackMode,
   defaultVariantIndex,
-  currentStopAtSlideIndex,
+  currentStopTarget,
   onSave,
   onRemove,
   onClose,
@@ -123,11 +159,20 @@ export function FavoriteModal({
     existingFavorite?.variantIndex ?? defaultVariantIndex
   );
 
-  const candidateStopIndex =
-    currentStopAtSlideIndex ?? existingFavorite?.stopAtSlideIndex ?? null;
-  const stopTargetSlide = findStopTargetSlide(hymn, candidateStopIndex);
+  const candidateStopTarget = useMemo<ScheduledStopTarget | null>(() => {
+    if (currentStopTarget) return currentStopTarget;
+    if (typeof existingFavorite?.stopAtMs === "number") {
+      return {
+        timeMs: existingFavorite.stopAtMs,
+        fadeEnabled: Boolean(existingFavorite.stopFadeEnabled),
+        fadeDurationMs: existingFavorite.stopFadeDurationMs ?? 2000,
+      };
+    }
+    return null;
+  }, [currentStopTarget, existingFavorite]);
+
   const [saveScheduledStop, setSaveScheduledStop] = useState<boolean>(() =>
-    Boolean(candidateStopIndex !== null && stopTargetSlide)
+    Boolean(candidateStopTarget)
   );
 
   useEffect(() => {
@@ -168,9 +213,7 @@ export function FavoriteModal({
                 id="favorite-modal-title"
                 className="text-base font-bold tracking-tight text-slate-900 dark:text-slate-100"
               >
-                {existingFavorite
-                  ? "Editar himno favorito"
-                  : "Añadir a favoritos"}
+                {existingFavorite ? "Editar himno favorito" : "Añadir a favoritos"}
               </h2>
               <p className="truncate text-xs text-slate-500 dark:text-slate-400">
                 #{hymn.paddedNumber} · {hymn.title}
@@ -250,10 +293,9 @@ export function FavoriteModal({
             </div>
           )}
 
-          {candidateStopIndex !== null && stopTargetSlide && (
+          {candidateStopTarget && (
             <ScheduledStopPreferencePrompt
-              stopAtSlideIndex={candidateStopIndex}
-              slideLabel={stopTargetSlide.label}
+              stopTarget={candidateStopTarget}
               checked={saveScheduledStop}
               onChange={setSaveScheduledStop}
             />
@@ -287,11 +329,7 @@ export function FavoriteModal({
                 onSave(
                   selectedMode,
                   selectedVariant,
-                  candidateStopIndex !== null &&
-                    stopTargetSlide &&
-                    saveScheduledStop
-                    ? candidateStopIndex
-                    : null
+                  candidateStopTarget && saveScheduledStop ? candidateStopTarget : null
                 )
               }
               className="rounded-xl bg-primary-600 px-4 py-2 text-xs font-semibold text-white shadow-xs transition-colors hover:bg-primary-700 dark:bg-primary-500 dark:hover:bg-primary-400"
@@ -311,18 +349,18 @@ interface AddToPlaylistModalProps {
   defaultPlaylistId?: string | null;
   defaultTrackMode: AudioTrackMode;
   defaultVariantIndex: number;
-  currentStopAtSlideIndex?: number | null;
+  currentStopTarget?: ScheduledStopTarget | null;
   onAdd: (
     playlistId: string,
     trackMode: AudioTrackMode,
     variantIndex: number,
-    stopAtSlideIndex: number | null
+    stopTarget: ScheduledStopTarget | null
   ) => void;
   onCreatePlaylistAndAdd: (
     playlistName: string,
     trackMode: AudioTrackMode,
     variantIndex: number,
-    stopAtSlideIndex: number | null
+    stopTarget: ScheduledStopTarget | null
   ) => void;
   onClose: () => void;
 }
@@ -333,7 +371,7 @@ export function AddToPlaylistModal({
   defaultPlaylistId,
   defaultTrackMode,
   defaultVariantIndex,
-  currentStopAtSlideIndex,
+  currentStopTarget,
   onAdd,
   onCreatePlaylistAndAdd,
   onClose,
@@ -350,10 +388,9 @@ export function AddToPlaylistModal({
   const [selectedVariant, setSelectedVariant] =
     useState<number>(defaultVariantIndex);
 
-  const candidateStopIndex = currentStopAtSlideIndex ?? null;
-  const stopTargetSlide = findStopTargetSlide(hymn, candidateStopIndex);
+  const candidateStopTarget = currentStopTarget ?? null;
   const [saveScheduledStop, setSaveScheduledStop] = useState<boolean>(() =>
-    Boolean(candidateStopIndex !== null && stopTargetSlide)
+    Boolean(candidateStopTarget)
   );
 
   useEffect(() => {
@@ -374,18 +411,11 @@ export function AddToPlaylistModal({
 
   function handleConfirm() {
     const resolvedStop =
-      candidateStopIndex !== null && stopTargetSlide && saveScheduledStop
-        ? candidateStopIndex
-        : null;
+      candidateStopTarget && saveScheduledStop ? candidateStopTarget : null;
     if (creatingNew) {
       const trimmed = newPlaylistName.trim();
       if (!trimmed) return;
-      onCreatePlaylistAndAdd(
-        trimmed,
-        selectedMode,
-        selectedVariant,
-        resolvedStop
-      );
+      onCreatePlaylistAndAdd(trimmed, selectedMode, selectedVariant, resolvedStop);
       return;
     }
     if (!selectedPlaylistId) return;
@@ -435,9 +465,7 @@ export function AddToPlaylistModal({
           <div>
             <div className="mb-1.5 flex items-center justify-between">
               <label
-                htmlFor={
-                  creatingNew ? "new-playlist-name-input" : "playlist-select"
-                }
+                htmlFor={creatingNew ? "new-playlist-name-input" : "playlist-select"}
                 className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400"
               >
                 {creatingNew ? "Nombre de la nueva lista" : "Seleccionar lista"}
@@ -546,10 +574,9 @@ export function AddToPlaylistModal({
             </div>
           )}
 
-          {candidateStopIndex !== null && stopTargetSlide && (
+          {candidateStopTarget && (
             <ScheduledStopPreferencePrompt
-              stopAtSlideIndex={candidateStopIndex}
-              slideLabel={stopTargetSlide.label}
+              stopTarget={candidateStopTarget}
               checked={saveScheduledStop}
               onChange={setSaveScheduledStop}
             />
@@ -580,17 +607,36 @@ export function AddToPlaylistModal({
 
 interface ScheduledStopModalProps {
   hymn: HymnEntry;
-  currentStopAtSlideIndex: number | null;
-  onSelectStop: (stopAtSlideIndex: number | null) => void;
+  currentTimeMs: number;
+  totalDurationMs: number | null;
+  currentStopTarget: ScheduledStopTarget | null;
+  onApply: (target: ScheduledStopTarget | null) => void;
   onClose: () => void;
 }
 
 export function ScheduledStopModal({
   hymn,
-  currentStopAtSlideIndex,
-  onSelectStop,
+  currentTimeMs,
+  totalDurationMs,
+  currentStopTarget,
+  onApply,
   onClose,
 }: ScheduledStopModalProps) {
+  const initialTimeMs = clampStopMs(
+    currentStopTarget?.timeMs ?? currentTimeMs,
+    totalDurationMs
+  );
+  const [timeInput, setTimeInput] = useState<string>(() =>
+    formatMsToTimeInput(initialTimeMs)
+  );
+  const [fadeEnabled, setFadeEnabled] = useState<boolean>(
+    currentStopTarget?.fadeEnabled ?? true
+  );
+  const [fadeDurationMs, setFadeDurationMs] = useState<number>(
+    currentStopTarget?.fadeDurationMs ?? 2000
+  );
+  const [inputError, setInputError] = useState<string | null>(null);
+
   useEffect(() => {
     function handleKeyDown(event: KeyboardEvent) {
       if (event.key === "Escape") {
@@ -603,7 +649,16 @@ export function ScheduledStopModal({
     return () => document.removeEventListener("keydown", handleKeyDown, true);
   }, [onClose]);
 
-  const hasReliableTimings = hasReliableSlideTimings(hymn);
+  const parsedMs = parseTimeInputToMs(timeInput);
+  const resolvedMs = parsedMs === null ? null : clampStopMs(parsedMs, totalDurationMs);
+
+  function handleApply() {
+    if (resolvedMs === null) {
+      setInputError("Ingresa un tiempo válido (mm:ss o segundos).");
+      return;
+    }
+    onApply({ timeMs: resolvedMs, fadeEnabled, fadeDurationMs });
+  }
 
   return (
     <div
@@ -627,7 +682,7 @@ export function ScheduledStopModal({
                 id="scheduled-stop-modal-title"
                 className="text-base font-bold tracking-tight text-slate-900 dark:text-slate-100"
               >
-                Programar parada en diapositiva
+                Programar parada
               </h2>
               <p className="truncate text-xs text-slate-500 dark:text-slate-400">
                 #{hymn.paddedNumber} · {hymn.title}
@@ -645,105 +700,180 @@ export function ScheduledStopModal({
         </div>
 
         <p className="mt-3 text-xs text-slate-500 dark:text-slate-400">
-          Elige la diapositiva al finalizar la cual se detendrá automáticamente
-          la reproducción del himno.
+          Elige el momento exacto en que se detendrá la reproducción. No depende de las diapositivas.
         </p>
 
-        {!hasReliableTimings && (
-          <div className="mt-3 rounded-xl border border-amber-200 bg-amber-50 px-3.5 py-2.5 text-xs font-medium text-amber-800 dark:border-amber-900/70 dark:bg-amber-950/50 dark:text-amber-300">
-            Este himno no tiene marcas de tiempo completas por diapositiva.
-            Las diapositivas sin tiempo de fin no se pueden programar.
-          </div>
-        )}
-
-        <div className="mt-4 space-y-2">
-          <button
-            type="button"
-            onClick={() => onSelectStop(null)}
-            className={`flex w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors ${
-              currentStopAtSlideIndex === null
-                ? "border-primary-500 bg-primary-50 text-primary-700 ring-2 ring-primary-500/20 dark:border-primary-400 dark:bg-primary-950/60 dark:text-primary-300"
-                : "border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-200 dark:hover:bg-slate-800"
-            }`}
-          >
-            <div>
-              <p className="text-xs font-semibold">
-                Sin parada programada (himno completo)
-              </p>
-              <p className="text-[11px] opacity-75">
-                Reproduce todas las estrofas hasta el final de la pista
-              </p>
+        <div className="mt-4 space-y-4">
+          <div>
+            <label
+              htmlFor="scheduled-stop-time"
+              className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400"
+            >
+              Momento de parada
+            </label>
+            <div className="flex items-center gap-2">
+              <input
+                id="scheduled-stop-time"
+                type="text"
+                value={timeInput}
+                onChange={(e) => {
+                  setTimeInput(e.target.value);
+                  setInputError(null);
+                }}
+                placeholder=""
+                className="w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm font-semibold tabular-nums text-slate-900 shadow-xs transition-colors focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary-500/30 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100 dark:focus:border-primary-400 dark:focus:bg-slate-900"
+              />
+              <button
+                type="button"
+                onClick={() => {
+                  setTimeInput(formatMsToTimeInput(clampStopMs(currentTimeMs, totalDurationMs)));
+                  setInputError(null);
+                }}
+                className="shrink-0 rounded-xl border border-slate-300 bg-slate-50 px-3 py-2.5 text-xs font-semibold text-slate-700 transition-colors hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200 dark:hover:bg-slate-800"
+              >
+                Usar tiempo actual
+              </button>
             </div>
-            {currentStopAtSlideIndex === null && (
-              <Check className="h-4 w-4 shrink-0" />
+            <div className="mt-1.5 flex items-center justify-between gap-2 text-[11px] text-slate-500 dark:text-slate-400">
+              <span>Formato: mm:ss o mm:ss.s</span>
+              <span className="tabular-nums">
+                Actual: {formatTimeMs(currentTimeMs)}
+                {totalDurationMs !== null ? ` / ${formatTimeMs(totalDurationMs)}` : ""}
+              </span>
+            </div>
+            {inputError && (
+              <p className="mt-1.5 text-xs font-medium text-rose-600 dark:text-rose-400">
+                {inputError}
+              </p>
             )}
-          </button>
+          </div>
 
-          <div className="max-h-72 space-y-1.5 overflow-y-auto pr-0.5">
-            {hymn.slides.map((slide, idx) => {
-              const nextSlide = hymn.slides[idx + 1] ?? null;
-              const isLastSlide = idx === hymn.slides.length - 1;
-              const resolvedEndMs = slide.endMs ?? nextSlide?.startMs ?? null;
-              const isDisabled = !isLastSlide && resolvedEndMs === null;
-              const isSelected = currentStopAtSlideIndex === slide.index;
-              const previewText = getSlidePreviewText(slide);
-
-              return (
-                <button
-                  key={slide.index}
-                  type="button"
-                  disabled={isDisabled}
-                  onClick={() => onSelectStop(slide.index)}
-                  className={`flex w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors disabled:cursor-not-allowed disabled:opacity-45 ${
-                    isSelected
-                      ? "border-primary-500 bg-primary-50 text-primary-800 ring-2 ring-primary-500/20 dark:border-primary-400 dark:bg-primary-950/60 dark:text-primary-200"
-                      : "border-slate-200 bg-white text-slate-700 hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-950/70 dark:text-slate-200 dark:hover:bg-slate-800/80"
+          <div className="rounded-xl border border-slate-200 bg-slate-50/80 p-3.5 dark:border-slate-800 dark:bg-slate-950/50">
+            <div className="flex items-start justify-between gap-3">
+              <div>
+                <p className="text-xs font-semibold text-slate-900 dark:text-slate-100">
+                  Desvanecer audio al detener
+                </p>
+                <p className="mt-1 text-[11px] text-slate-500 dark:text-slate-400">
+                  Baja el volumen suavemente antes de detener la reproducción.
+                </p>
+              </div>
+              <button
+                type="button"
+                role="switch"
+                aria-checked={fadeEnabled}
+                aria-label="Desvanecer audio al detener"
+                onClick={() => setFadeEnabled((v) => !v)}
+                className={`relative mt-0.5 inline-flex h-6 w-11 shrink-0 items-center rounded-full transition-colors ${
+                  fadeEnabled
+                    ? "bg-primary-600 hover:bg-primary-700 dark:bg-primary-500 dark:hover:bg-primary-400"
+                    : "bg-slate-300 hover:bg-slate-400 dark:bg-slate-700 dark:hover:bg-slate-600"
+                }`}
+              >
+                <span
+                  className={`inline-block h-4 w-4 transform rounded-full bg-white transition-transform ${
+                    fadeEnabled ? "translate-x-6" : "translate-x-1"
                   }`}
+                />
+              </button>
+            </div>
+            {fadeEnabled && (
+              <div className="mt-3">
+                <label
+                  htmlFor="scheduled-stop-fade-duration"
+                  className="mb-1.5 block text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400"
                 >
-                  <div className="min-w-0 flex-1">
-                    <div className="flex items-center gap-2">
-                      <span
-                        className={`rounded-md px-1.5 py-0.5 text-[11px] font-bold ${
-                          isSelected
-                            ? "bg-primary-600 text-white dark:bg-primary-500"
-                            : "bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300"
-                        }`}
-                      >
-                        {slide.label}
-                      </span>
-                      <span className="text-[11px] font-semibold tabular-nums text-slate-500 dark:text-slate-400">
-                        Diap. {slide.index}
-                      </span>
-                    </div>
-                    <p className="mt-1 truncate text-xs text-slate-600 dark:text-slate-300">
-                      {previewText || "Sin letra extraída"}
-                    </p>
-                  </div>
+                  Duración del desvanecimiento
+                </label>
+                <select
+                  id="scheduled-stop-fade-duration"
+                  value={String(fadeDurationMs)}
+                  onChange={(e) => setFadeDurationMs(Number(e.target.value))}
+                  className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm font-medium text-slate-900 shadow-xs transition-colors focus:border-primary-500 focus:outline-none focus:ring-2 focus:ring-primary-500/30 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:focus:border-primary-400"
+                >
+                  <option value="1000">1 segundo</option>
+                  <option value="1500">1.5 segundos</option>
+                  <option value="2000">2 segundos</option>
+                  <option value="3000">3 segundos</option>
+                </select>
+              </div>
+            )}
+          </div>
 
-                  <div className="flex shrink-0 items-center gap-2">
-                    <span className="text-xs font-semibold tabular-nums text-slate-500 dark:text-slate-400">
-                      {isDisabled
-                        ? "Sin tiempo"
-                        : `Fin ${formatTimeMs(slide.endMs ?? resolvedEndMs)}`}
-                    </span>
-                    {isSelected && (
-                      <Check className="h-4 w-4 text-primary-600 dark:text-primary-400" />
-                    )}
-                  </div>
+          <div>
+            <p className="mb-2 text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+              Atajos rápidos (opcional)
+            </p>
+            <div className="flex flex-wrap gap-2">
+              <button
+                type="button"
+                onClick={() => {
+                  setTimeInput(formatMsToTimeInput(clampStopMs(currentTimeMs, totalDurationMs)));
+                  setInputError(null);
+                }}
+                className="rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-[11px] font-semibold text-slate-700 transition-colors hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
+              >
+                Momento actual
+              </button>
+              {totalDurationMs !== null && totalDurationMs > 0 && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    setTimeInput(formatMsToTimeInput(Math.max(0, totalDurationMs - 2000)));
+                    setInputError(null);
+                  }}
+                  className="rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-[11px] font-semibold text-slate-700 transition-colors hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
+                >
+                  2 s antes del final
                 </button>
-              );
-            })}
+              )}
+              {hymn.slides
+                .filter((slide) => (slide.endMs ?? null) !== null)
+                .slice(0, 6)
+                .map((slide) => (
+                  <button
+                    key={slide.index}
+                    type="button"
+                    onClick={() => {
+                      const endMs = slide.endMs ?? null;
+                      if (endMs === null) return;
+                      setTimeInput(formatMsToTimeInput(clampStopMs(endMs, totalDurationMs)));
+                      setInputError(null);
+                    }}
+                    className="rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-[11px] font-semibold text-slate-700 transition-colors hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
+                    title={getSlidePreviewText(slide) || slide.label}
+                  >
+                    Fin {slide.label}
+                  </button>
+                ))}
+            </div>
           </div>
         </div>
 
-        <div className="mt-5 flex justify-end">
+        <div className="mt-5 flex items-center justify-between gap-2">
           <button
             type="button"
-            onClick={onClose}
-            className="rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2 text-xs font-semibold text-slate-700 transition-colors hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200 dark:hover:bg-slate-800"
+            onClick={() => onApply(null)}
+            className="rounded-xl border border-rose-200 bg-rose-50 px-3.5 py-2 text-xs font-semibold text-rose-700 transition-colors hover:bg-rose-100 dark:border-rose-900/60 dark:bg-rose-950/50 dark:text-rose-300 dark:hover:bg-rose-900/70"
           >
-            Cerrar
+            Quitar parada
           </button>
+          <div className="flex items-center gap-2">
+            <button
+              type="button"
+              onClick={onClose}
+              className="rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2 text-xs font-semibold text-slate-700 transition-colors hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200 dark:hover:bg-slate-800"
+            >
+              Cancelar
+            </button>
+            <button
+              type="button"
+              onClick={handleApply}
+              className="rounded-xl bg-primary-600 px-4 py-2 text-xs font-semibold text-white shadow-xs transition-colors hover:bg-primary-700 dark:bg-primary-500 dark:hover:bg-primary-400"
+            >
+              Guardar parada
+            </button>
+          </div>
         </div>
       </div>
     </div>
