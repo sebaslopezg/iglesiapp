@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { open } from "@tauri-apps/plugin-dialog";
 import {
   AlertTriangle,
@@ -33,6 +33,7 @@ import {
   VersionInfo,
 } from "../services/bibleService";
 import {
+  applyHymnalTheme,
   clearHymnalAudioFolder,
   createClientId,
   fetchHymnalAudioFolders,
@@ -41,10 +42,30 @@ import {
   HymnalMediaFolderType,
   HymnalProjectorStyle,
   HymnalTheme,
+  HymnInfoVisibility,
   normalizeHymnalProjectorStyle,
   readImageAsDataUrl,
   setHymnalAudioFolder,
 } from "../services/hymnalService";
+
+const STYLE_FADE_MS = 350;
+
+function projectorStyleKey(style: HymnalProjectorStyle): string {
+  return JSON.stringify({
+    backgroundColor: style.backgroundColor,
+    textColor: style.textColor,
+    fontFamily: style.fontFamily,
+    backgroundImage: style.backgroundImage ?? null,
+    backgroundVideo: style.backgroundVideo ?? null,
+    bgVideoLoop: style.bgVideoLoop,
+    bgVideoFade: style.bgVideoFade,
+    bgBlur: style.bgBlur,
+    bgBrightness: style.bgBrightness,
+    bgContrast: style.bgContrast,
+    bgSaturate: style.bgSaturate,
+    bgOverlayOpacity: style.bgOverlayOpacity,
+  });
+}
 import {
   fetchAvailableMonitors,
   MonitorInfo,
@@ -621,6 +642,77 @@ function SavedThemesSection({
   );
 }
 
+interface HymnVisibilityRowProps {
+  idPrefix: string;
+  title: string;
+  description: string;
+  visibility: HymnInfoVisibility;
+  onChange: (next: HymnInfoVisibility) => void;
+}
+
+function HymnVisibilityRow({
+  idPrefix,
+  title,
+  description,
+  visibility,
+  onChange,
+}: HymnVisibilityRowProps) {
+  const scopes: Array<{ key: keyof HymnInfoVisibility; label: string }> = [
+    { key: "cover", label: "Portada" },
+    { key: "stanzas", label: "Estrofas" },
+  ];
+
+  return (
+    <div className="space-y-2 border-t border-slate-200 pt-5 dark:border-slate-800">
+      <div>
+        <p className="text-sm font-semibold text-slate-900 dark:text-slate-100">
+          {title}
+        </p>
+        <p className="text-xs text-slate-500 dark:text-slate-400">
+          {description}
+        </p>
+      </div>
+      <div className="flex flex-wrap gap-2">
+        {scopes.map((scope) => {
+          const isEnabled = visibility[scope.key];
+          return (
+            <button
+              key={scope.key}
+              id={`${idPrefix}-${scope.key}`}
+              type="button"
+              role="switch"
+              aria-checked={isEnabled}
+              onClick={() =>
+                onChange({ ...visibility, [scope.key]: !isEnabled })
+              }
+              className={`inline-flex items-center gap-2 rounded-xl border px-3 py-1.5 text-xs font-semibold transition-colors ${
+                isEnabled
+                  ? "border-primary-600 bg-primary-50 text-primary-700 hover:bg-primary-100 dark:border-primary-500 dark:bg-primary-950/60 dark:text-primary-300 dark:hover:bg-primary-900/50"
+                  : "border-slate-300 bg-slate-50 text-slate-600 hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-300 dark:hover:bg-slate-800"
+              }`}
+            >
+              <span
+                className={`relative inline-flex h-4 w-7 shrink-0 items-center rounded-full transition-colors ${
+                  isEnabled
+                    ? "bg-primary-600 dark:bg-primary-500"
+                    : "bg-slate-300 dark:bg-slate-700"
+                }`}
+              >
+                <span
+                  className={`inline-block h-3 w-3 transform rounded-full bg-white transition-transform ${
+                    isEnabled ? "translate-x-3.5" : "translate-x-0.5"
+                  }`}
+                />
+              </span>
+              {scope.label}
+            </button>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
+
 export function SettingsPage({
   onBack,
   isDarkMode,
@@ -678,6 +770,13 @@ export function SettingsPage({
     type: "success" | "error";
     text: string;
   } | null>(null);
+  const [hymnalPreviewFadeFrom, setHymnalPreviewFadeFrom] =
+    useState<HymnalProjectorStyle | null>(null);
+  const [hymnalPreviewFadeOpacity, setHymnalPreviewFadeOpacity] = useState(0);
+  const hymnalPreviewFadeTimerRef = useRef<number | null>(null);
+  const hymnalPreviewFadeRafRef = useRef<number | null>(null);
+  const lastHymnalPreviewStyleKeyRef = useRef<string | null>(null);
+  const lastHymnalPreviewStyleRef = useRef<HymnalProjectorStyle | null>(null);
 
   useEffect(() => {
     if (initialSection) {
@@ -696,6 +795,54 @@ export function SettingsPage({
       active = false;
     };
   }, []);
+
+  useEffect(() => {
+    return () => {
+      if (hymnalPreviewFadeTimerRef.current !== null) {
+        window.clearTimeout(hymnalPreviewFadeTimerRef.current);
+      }
+      if (hymnalPreviewFadeRafRef.current !== null) {
+        cancelAnimationFrame(hymnalPreviewFadeRafRef.current);
+      }
+    };
+  }, []);
+
+  useEffect(() => {
+    const nextStyle = hymnalConfig.projectorStyle;
+    const nextKey = projectorStyleKey(nextStyle);
+    const prevKey = lastHymnalPreviewStyleKeyRef.current;
+    const prevStyle = lastHymnalPreviewStyleRef.current;
+
+    lastHymnalPreviewStyleKeyRef.current = nextKey;
+    lastHymnalPreviewStyleRef.current = nextStyle;
+
+    if (prevKey === null || prevStyle === null || prevKey === nextKey) return;
+
+    if (hymnalPreviewFadeTimerRef.current !== null) {
+      window.clearTimeout(hymnalPreviewFadeTimerRef.current);
+      hymnalPreviewFadeTimerRef.current = null;
+    }
+    if (hymnalPreviewFadeRafRef.current !== null) {
+      cancelAnimationFrame(hymnalPreviewFadeRafRef.current);
+      hymnalPreviewFadeRafRef.current = null;
+    }
+
+    setHymnalPreviewFadeFrom(prevStyle);
+    setHymnalPreviewFadeOpacity(1);
+
+    hymnalPreviewFadeRafRef.current = requestAnimationFrame(() => {
+      hymnalPreviewFadeRafRef.current = requestAnimationFrame(() => {
+        hymnalPreviewFadeRafRef.current = null;
+        setHymnalPreviewFadeOpacity(0);
+      });
+    });
+
+    hymnalPreviewFadeTimerRef.current = window.setTimeout(() => {
+      hymnalPreviewFadeTimerRef.current = null;
+      setHymnalPreviewFadeFrom(null);
+      setHymnalPreviewFadeOpacity(0);
+    }, STYLE_FADE_MS + 30);
+  }, [hymnalConfig.projectorStyle]);
 
   async function loadMonitors() {
     setLoadingMonitors(true);
@@ -994,11 +1141,7 @@ export function SettingsPage({
 
   function handleApplyHymnalTheme(theme: HymnalTheme) {
     setHymnalMediaError(null);
-    onChangeHymnalConfig({
-      ...hymnalConfig,
-      activeThemeId: theme.id,
-      projectorStyle: normalizeHymnalProjectorStyle(theme.style),
-    });
+    onChangeHymnalConfig(applyHymnalTheme(hymnalConfig, theme.id));
   }
 
   function handleDeleteSharedTheme(themeId: string) {
@@ -1071,6 +1214,23 @@ export function SettingsPage({
   const hasHymnalBgMedia = Boolean(
     hymnalBgVideoUrl || hymnalConfig.projectorStyle.backgroundImage
   );
+  const hymnalPreviewFadeStyle = hymnalPreviewFadeFrom;
+  const hymnalPreviewFadeBgVideoUrl = resolveBackgroundVideoUrl(
+    hymnalPreviewFadeStyle?.backgroundVideo
+  );
+  const hymnalPreviewFadeHasBgVideo = Boolean(
+    hymnalPreviewFadeStyle &&
+      hymnalPreviewFadeBgVideoUrl
+  );
+  const hymnalPreviewFadeHasBgImage = Boolean(
+    hymnalPreviewFadeStyle &&
+      !hymnalPreviewFadeHasBgVideo &&
+      hymnalPreviewFadeStyle.backgroundImage
+  );
+  const hymnalPreviewFadeFilter = hymnalPreviewFadeStyle
+    ? `blur(${hymnalPreviewFadeStyle.bgBlur}px) brightness(${hymnalPreviewFadeStyle.bgBrightness}%) contrast(${hymnalPreviewFadeStyle.bgContrast}%) saturate(${hymnalPreviewFadeStyle.bgSaturate}%)`
+    : "none";
+  const showHymnalPreviewFade = Boolean(hymnalPreviewFadeStyle);
 
   const navItems: { id: SettingsSection; label: string; icon: typeof Palette }[] =
     [
@@ -2142,77 +2302,31 @@ export function SettingsPage({
                   </button>
                 </div>
 
-                <div className="flex items-center justify-between gap-4 border-t border-slate-200 pt-5 dark:border-slate-800">
-                  <div>
-                    <p className="text-sm font-semibold text-slate-900 dark:text-slate-100">
-                      Mostrar número de himno
-                    </p>
-                    <p className="text-xs text-slate-500 dark:text-slate-400">
-                      Muestra la insignia # en la portada y el número del himno
-                      en el pie de cada diapositiva
-                    </p>
-                  </div>
-                  <button
-                    type="button"
-                    role="switch"
-                    aria-checked={hymnalConfig.showHymnNumber}
-                    onClick={() =>
-                      onChangeHymnalConfig({
-                        ...hymnalConfig,
-                        showHymnNumber: !hymnalConfig.showHymnNumber,
-                      })
-                    }
-                    className={`relative inline-flex h-6 w-11 shrink-0 items-center rounded-full transition-colors ${
-                      hymnalConfig.showHymnNumber
-                        ? "bg-primary-600 hover:bg-primary-700 dark:bg-primary-500 dark:hover:bg-primary-400"
-                        : "bg-slate-300 hover:bg-slate-400 dark:bg-slate-700 dark:hover:bg-slate-600"
-                    }`}
-                  >
-                    <span
-                      className={`inline-block h-4 w-4 transform rounded-full bg-white transition-transform ${
-                        hymnalConfig.showHymnNumber
-                          ? "translate-x-6"
-                          : "translate-x-1"
-                      }`}
-                    />
-                  </button>
-                </div>
+                <HymnVisibilityRow
+                  idPrefix="show-hymn-number"
+                  title="Mostrar número de himno"
+                  description="Elige si la insignia # aparece en la portada y si el número del himno aparece en el pie de las estrofas."
+                  visibility={hymnalConfig.showHymnNumber}
+                  onChange={(showHymnNumber) =>
+                    onChangeHymnalConfig({
+                      ...hymnalConfig,
+                      showHymnNumber,
+                    })
+                  }
+                />
 
-                <div className="flex items-center justify-between gap-4 border-t border-slate-200 pt-5 dark:border-slate-800">
-                  <div>
-                    <p className="text-sm font-semibold text-slate-900 dark:text-slate-100">
-                      Mostrar estrofa actual
-                    </p>
-                    <p className="text-xs text-slate-500 dark:text-slate-400">
-                      Muestra la etiqueta de la estrofa o coro actual en la
-                      tarjeta y en el pie de cada diapositiva
-                    </p>
-                  </div>
-                  <button
-                    type="button"
-                    role="switch"
-                    aria-checked={hymnalConfig.showCurrentStanza}
-                    onClick={() =>
-                      onChangeHymnalConfig({
-                        ...hymnalConfig,
-                        showCurrentStanza: !hymnalConfig.showCurrentStanza,
-                      })
-                    }
-                    className={`relative inline-flex h-6 w-11 shrink-0 items-center rounded-full transition-colors ${
-                      hymnalConfig.showCurrentStanza
-                        ? "bg-primary-600 hover:bg-primary-700 dark:bg-primary-500 dark:hover:bg-primary-400"
-                        : "bg-slate-300 hover:bg-slate-400 dark:bg-slate-700 dark:hover:bg-slate-600"
-                    }`}
-                  >
-                    <span
-                      className={`inline-block h-4 w-4 transform rounded-full bg-white transition-transform ${
-                        hymnalConfig.showCurrentStanza
-                          ? "translate-x-6"
-                          : "translate-x-1"
-                      }`}
-                    />
-                  </button>
-                </div>
+                <HymnVisibilityRow
+                  idPrefix="show-current-stanza"
+                  title="Mostrar estrofa actual"
+                  description="Elige si la etiqueta de la diapositiva aparece en la portada y en las estrofas."
+                  visibility={hymnalConfig.showCurrentStanza}
+                  onChange={(showCurrentStanza) =>
+                    onChangeHymnalConfig({
+                      ...hymnalConfig,
+                      showCurrentStanza,
+                    })
+                  }
+                />
 
                 <div className="flex items-center justify-between gap-4 border-t border-slate-200 pt-5 dark:border-slate-800">
                   <div>
@@ -2363,6 +2477,7 @@ export function SettingsPage({
                         hymnalConfig.projectorStyle.backgroundColor,
                       color: hymnalConfig.projectorStyle.textColor,
                       fontFamily: hymnalConfig.projectorStyle.fontFamily,
+                      transition: `background-color ${STYLE_FADE_MS}ms ease-in-out, color ${STYLE_FADE_MS}ms ease-in-out`,
                     }}
                     className="relative flex min-h-48 flex-col justify-between overflow-hidden rounded-2xl border border-slate-300 px-8 py-7 text-center dark:border-slate-700"
                   >
@@ -2402,6 +2517,55 @@ export function SettingsPage({
                       )
                     )}
 
+                    {showHymnalPreviewFade && hymnalPreviewFadeStyle && (
+                      <div
+                        aria-hidden="true"
+                        style={{
+                          opacity: hymnalPreviewFadeOpacity,
+                          transition: `opacity ${STYLE_FADE_MS}ms ease-in-out`,
+                          zIndex: 4,
+                        }}
+                        className="pointer-events-none absolute inset-0"
+                      >
+                        <div
+                          className="absolute inset-0"
+                          style={{ backgroundColor: hymnalPreviewFadeStyle.backgroundColor }}
+                        />
+                        {hymnalPreviewFadeHasBgVideo && hymnalPreviewFadeBgVideoUrl ? (
+                          <>
+                            <BackgroundVideoLayer
+                              src={hymnalPreviewFadeBgVideoUrl}
+                              loop={hymnalPreviewFadeStyle.bgVideoLoop}
+                              fade={false}
+                              filter={hymnalPreviewFadeFilter}
+                            />
+                            <div
+                              style={{
+                                backgroundColor: `rgba(0, 0, 0, ${hymnalPreviewFadeStyle.bgOverlayOpacity / 100})`,
+                                zIndex: 3,
+                              }}
+                              className="pointer-events-none absolute inset-0"
+                            />
+                          </>
+                        ) : hymnalPreviewFadeHasBgImage && hymnalPreviewFadeStyle.backgroundImage ? (
+                          <>
+                            <img
+                              src={hymnalPreviewFadeStyle.backgroundImage}
+                              alt=""
+                              style={{ filter: hymnalPreviewFadeFilter }}
+                              className="pointer-events-none absolute inset-0 h-full w-full scale-105 object-cover"
+                            />
+                            <div
+                              style={{
+                                backgroundColor: `rgba(0, 0, 0, ${hymnalPreviewFadeStyle.bgOverlayOpacity / 100})`,
+                              }}
+                              className="pointer-events-none absolute inset-0 z-[3]"
+                            />
+                          </>
+                        ) : null}
+                      </div>
+                    )}
+
                     {hymnalPreviewMode === "cover" ? (
                       <div
                         style={{
@@ -2411,7 +2575,12 @@ export function SettingsPage({
                         }}
                         className="relative z-10 my-auto flex flex-col items-center gap-2"
                       >
-                        {hymnalConfig.showHymnNumber && (
+                        {hymnalConfig.showCurrentStanza.cover && (
+                          <span className="rounded-lg border border-slate-400/50 px-2 py-0.5 text-[10px] font-bold tracking-wide opacity-85">
+                            Portada
+                          </span>
+                        )}
+                        {hymnalConfig.showHymnNumber.cover && (
                           <span
                             style={{
                               backgroundColor:
@@ -2447,9 +2616,9 @@ export function SettingsPage({
                           <p>obedecedle con placer.</p>
                         </div>
 
-                        {(hymnalConfig.showHymnNumber ||
+                        {(hymnalConfig.showHymnNumber.stanzas ||
                           hymnalConfig.showFooterTitle ||
-                          hymnalConfig.showCurrentStanza) && (
+                          hymnalConfig.showCurrentStanza.stanzas) && (
                           <p
                             style={{
                               textShadow: hasHymnalBgMedia
@@ -2459,11 +2628,13 @@ export function SettingsPage({
                             className="relative z-10 mt-4 text-xs font-bold tracking-wide opacity-85"
                           >
                             {[
-                              hymnalConfig.showHymnNumber ? "#001" : null,
+                              hymnalConfig.showHymnNumber.stanzas
+                                ? "#001"
+                                : null,
                               hymnalConfig.showFooterTitle
                                 ? "Cantad alegres al Señor"
                                 : null,
-                              hymnalConfig.showCurrentStanza
+                              hymnalConfig.showCurrentStanza.stanzas
                                 ? "Estrofa 1"
                                 : null,
                             ]

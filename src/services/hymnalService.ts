@@ -33,12 +33,17 @@ export interface HymnalTheme {
   style: HymnalProjectorStyle;
 }
 
+export interface HymnInfoVisibility {
+  cover: boolean;
+  stanzas: boolean;
+}
+
 export interface HymnalConfig {
   autoOpenProjectorOnPlay: boolean;
   closeProjectorOnHymnEnd: boolean;
   showFooterTitle: boolean;
-  showHymnNumber: boolean;
-  showCurrentStanza: boolean;
+  showHymnNumber: HymnInfoVisibility;
+  showCurrentStanza: HymnInfoVisibility;
   showSlideStrip: boolean;
   useSlideImages: boolean;
   slideFadeTransition: boolean;
@@ -66,8 +71,8 @@ export const DEFAULT_HYMNAL_CONFIG: HymnalConfig = {
   autoOpenProjectorOnPlay: false,
   closeProjectorOnHymnEnd: false,
   showFooterTitle: true,
-  showHymnNumber: true,
-  showCurrentStanza: true,
+  showHymnNumber: { cover: true, stanzas: true },
+  showCurrentStanza: { cover: true, stanzas: true },
   showSlideStrip: true,
   useSlideImages: false,
   slideFadeTransition: false,
@@ -1475,6 +1480,28 @@ export function normalizeHymnalProjectorStyle(
   };
 }
 
+function normalizeHymnInfoVisibility(
+  raw: unknown,
+  legacyValue: unknown
+): HymnInfoVisibility {
+  const fallback =
+    typeof legacyValue === "boolean"
+      ? legacyValue
+      : DEFAULT_HYMNAL_CONFIG.showHymnNumber.cover;
+
+  if (typeof raw === "boolean") {
+    return { cover: raw, stanzas: raw };
+  }
+  if (raw && typeof raw === "object") {
+    const source = raw as Partial<HymnInfoVisibility>;
+    return {
+      cover: typeof source.cover === "boolean" ? source.cover : fallback,
+      stanzas: typeof source.stanzas === "boolean" ? source.stanzas : fallback,
+    };
+  }
+  return { cover: fallback, stanzas: fallback };
+}
+
 export function normalizeHymnalConfig(raw: unknown): HymnalConfig {
   if (!raw || typeof raw !== "object") {
     return {
@@ -1521,14 +1548,14 @@ export function normalizeHymnalConfig(raw: unknown): HymnalConfig {
       typeof source.showFooterTitle === "boolean"
         ? source.showFooterTitle
         : DEFAULT_HYMNAL_CONFIG.showFooterTitle,
-    showHymnNumber:
-      typeof source.showHymnNumber === "boolean"
-        ? source.showHymnNumber
-        : legacyShowNumberAndStanza ?? DEFAULT_HYMNAL_CONFIG.showHymnNumber,
-    showCurrentStanza:
-      typeof source.showCurrentStanza === "boolean"
-        ? source.showCurrentStanza
-        : legacyShowNumberAndStanza ?? DEFAULT_HYMNAL_CONFIG.showCurrentStanza,
+    showHymnNumber: normalizeHymnInfoVisibility(
+      source.showHymnNumber,
+      legacyShowNumberAndStanza
+    ),
+    showCurrentStanza: normalizeHymnInfoVisibility(
+      source.showCurrentStanza,
+      legacyShowNumberAndStanza
+    ),
     showSlideStrip:
       typeof source.showSlideStrip === "boolean"
         ? source.showSlideStrip
@@ -1544,6 +1571,20 @@ export function normalizeHymnalConfig(raw: unknown): HymnalConfig {
     projectorStyle: normalizeHymnalProjectorStyle(source.projectorStyle),
     activeThemeId,
     savedThemes,
+  };
+}
+
+export function applyHymnalTheme(
+  config: HymnalConfig,
+  themeId: string
+): HymnalConfig {
+  const theme = config.savedThemes.find((item) => item.id === themeId);
+  if (!theme) return config;
+
+  return {
+    ...config,
+    activeThemeId: theme.id,
+    projectorStyle: normalizeHymnalProjectorStyle(theme.style),
   };
 }
 

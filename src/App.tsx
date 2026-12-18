@@ -40,6 +40,7 @@ import {
   PrimaryColorId,
 } from "./constants/themes";
 import {
+  applyHymnalTheme,
   DEFAULT_HYMNAL_CONFIG,
   ExportedHymnalConfigPayload,
   fetchHymnalAudioFolders,
@@ -429,6 +430,7 @@ export function App() {
   useEffect(() => {
     setProjectedContent((prev) => {
       if (!prev || prev.kind !== "hymn") return prev;
+      const isCover = prev.slide.kind === "cover";
       return {
         kind: "hymn",
         slide: {
@@ -437,8 +439,12 @@ export function App() {
           media_revision: hymnalAudioRefreshKey + 1,
           style: hymnalStyleToProjectorStyle(hymnalConfig.projectorStyle),
           show_footer_title: hymnalConfig.showFooterTitle,
-          show_hymn_number: hymnalConfig.showHymnNumber,
-          show_current_stanza: hymnalConfig.showCurrentStanza,
+          show_hymn_number: isCover
+            ? hymnalConfig.showHymnNumber.cover
+            : hymnalConfig.showHymnNumber.stanzas,
+          show_current_stanza: isCover
+            ? hymnalConfig.showCurrentStanza.cover
+            : hymnalConfig.showCurrentStanza.stanzas,
           slide_fade_transition: hymnalConfig.slideFadeTransition,
         },
       };
@@ -449,8 +455,10 @@ export function App() {
     hymnalAudioRefreshKey,
     hymnalConfig.projectorStyle,
     hymnalConfig.showFooterTitle,
-    hymnalConfig.showHymnNumber,
-    hymnalConfig.showCurrentStanza,
+    hymnalConfig.showHymnNumber.cover,
+    hymnalConfig.showHymnNumber.stanzas,
+    hymnalConfig.showCurrentStanza.cover,
+    hymnalConfig.showCurrentStanza.stanzas,
     hymnalConfig.slideFadeTransition,
   ]);
 
@@ -1099,6 +1107,9 @@ export function App() {
               audioFoldersRefreshKey={hymnalAudioRefreshKey}
               dataRefreshKey={hymnalDataRefreshKey}
               onOpenHymnalSettings={handleOpenHymnalSettings}
+              onSelectHymnalTheme={(themeId) =>
+                setHymnalConfig((prev) => applyHymnalTheme(prev, themeId))
+              }
               onProjectHymnSlide={handleProjectHymnSlide}
               onToggleProjectorEnabled={handleToggleProjectorEnabled}
               onToggleUseSlideImages={handleToggleUseSlideImages}

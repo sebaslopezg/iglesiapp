@@ -103,6 +103,7 @@ interface HymnalViewProps {
   audioFoldersRefreshKey?: number;
   dataRefreshKey?: number;
   onOpenHymnalSettings?: () => void;
+  onSelectHymnalTheme?: (themeId: string) => void;
   onProjectHymnSlide: (
     slide: ProjectedHymnSlide,
     options?: { openIfClosed?: boolean; preserveBlank?: boolean }
@@ -127,6 +128,7 @@ function buildProjectedSlidePayload(
 ): ProjectedHymnSlide | null {
   const slide = hymn.slides[slideIndex];
   if (!slide) return null;
+  const isCover = slide.kind === "cover";
   return {
     hymn_number: hymn.number,
     padded_number: hymn.paddedNumber,
@@ -143,8 +145,12 @@ function buildProjectedSlidePayload(
     media_revision: mediaRevision,
     style: hymnalStyleToProjectorStyle(hymnalConfig.projectorStyle),
     show_footer_title: hymnalConfig.showFooterTitle,
-    show_hymn_number: hymnalConfig.showHymnNumber,
-    show_current_stanza: hymnalConfig.showCurrentStanza,
+    show_hymn_number: isCover
+      ? hymnalConfig.showHymnNumber.cover
+      : hymnalConfig.showHymnNumber.stanzas,
+    show_current_stanza: isCover
+      ? hymnalConfig.showCurrentStanza.cover
+      : hymnalConfig.showCurrentStanza.stanzas,
     slide_fade_transition: hymnalConfig.slideFadeTransition,
   };
 }
@@ -179,6 +185,7 @@ export function HymnalView({
   audioFoldersRefreshKey,
   dataRefreshKey,
   onOpenHymnalSettings,
+  onSelectHymnalTheme,
   onProjectHymnSlide,
   onToggleProjectorEnabled,
   onToggleUseSlideImages,
@@ -2859,6 +2866,30 @@ export function HymnalView({
                     : "Favorito"}
                 </button>
 
+                <CustomSelect
+                  id="hymn-theme-select"
+                  size="sm"
+                  searchable
+                  value={hymnalConfig.activeThemeId ?? ""}
+                  options={hymnalConfig.savedThemes.map((theme) => ({
+                    value: theme.id,
+                    label: theme.name,
+                  }))}
+                  onChange={(themeId) => onSelectHymnalTheme?.(themeId)}
+                  disabled={
+                    !onSelectHymnalTheme || hymnalConfig.savedThemes.length === 0
+                  }
+                  placeholder={
+                    hymnalConfig.savedThemes.length === 0
+                      ? "Sin temas guardados"
+                      : "Seleccionar tema"
+                  }
+                  searchLabel="Buscar tema"
+                  emptyText="Sin temas guardados"
+                  ariaLabel="Tema del himnario"
+                  className="min-w-44"
+                />
+
                 <button
                   type="button"
                   onClick={() => setPlaylistModalHymn(selectedHymn)}
@@ -2884,8 +2915,9 @@ export function HymnalView({
               {activeSlide ? (
                 <div className="relative flex h-full w-full flex-col justify-between overflow-hidden rounded-2xl border border-slate-200 bg-white p-3 text-slate-900 shadow-sm dark:border-slate-800 dark:bg-slate-900 dark:text-slate-100 lg:p-5">
                   <div className="flex shrink-0 items-center justify-between gap-3">
-                    {(activeSlide.kind === "cover" ||
-                      hymnalConfig.showCurrentStanza) && (
+                    {(activeSlide.kind === "cover"
+                      ? hymnalConfig.showCurrentStanza.cover
+                      : hymnalConfig.showCurrentStanza.stanzas) && (
                       <span
                         className={`inline-flex items-center rounded-xl px-3 py-1 text-xs font-bold tracking-wide ${
                           activeSlide.kind === "cover"
@@ -2954,7 +2986,7 @@ export function HymnalView({
                         <div className="my-auto mx-auto w-full">
                           {activeSlide.kind === "cover" ? (
                             <div className="mx-auto flex max-w-3xl flex-col items-center">
-                              {hymnalConfig.showHymnNumber && (
+                              {hymnalConfig.showHymnNumber.cover && (
                                 <span className="inline-flex items-center rounded-xl bg-primary-100 px-3 py-0.5 text-xs font-bold tabular-nums text-primary-700 dark:bg-primary-950 dark:text-primary-300 lg:text-sm">
                                   #{selectedHymn.paddedNumber}
                                 </span>
@@ -3003,11 +3035,15 @@ export function HymnalView({
                                 <Music className="h-5 w-5" />
                               </div>
                               <p className="text-base font-bold text-slate-900 dark:text-slate-100">
-                                #{selectedHymn.paddedNumber} · {selectedHymn.title}
+                                {hymnalConfig.showHymnNumber.stanzas
+                                  ? `#${selectedHymn.paddedNumber} · ${selectedHymn.title}`
+                                  : selectedHymn.title}
                               </p>
-                              <p className="mt-1 text-xs font-semibold text-primary-600 dark:text-primary-400">
-                                {activeSlide.label}
-                              </p>
+                              {hymnalConfig.showCurrentStanza.stanzas && (
+                                <p className="mt-1 text-xs font-semibold text-primary-600 dark:text-primary-400">
+                                  {activeSlide.label}
+                                </p>
+                              )}
                               <p className="mt-2.5 rounded-xl border border-slate-200 bg-slate-50 px-4 py-2 text-xs leading-relaxed text-slate-500 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-400">
                                 La letra de este himno aún no ha sido extraída al
                                 catálogo digital. Puedes usar los tiempos
@@ -3019,15 +3055,15 @@ export function HymnalView({
                       </div>
 
                       {activeSlide.kind !== "cover" &&
-                        (hymnalConfig.showHymnNumber ||
+                        (hymnalConfig.showHymnNumber.stanzas ||
                           hymnalConfig.showFooterTitle ||
-                          hymnalConfig.showCurrentStanza) && (
+                          hymnalConfig.showCurrentStanza.stanzas) && (
                           <div className="flex shrink-0 items-center justify-between gap-3 border-t border-slate-100 pt-2 text-xs font-medium text-slate-500 dark:border-slate-800 dark:text-slate-400">
-                            {(hymnalConfig.showHymnNumber ||
+                            {(hymnalConfig.showHymnNumber.stanzas ||
                               hymnalConfig.showFooterTitle) && (
                               <span className="truncate">
                                 {[
-                                  hymnalConfig.showHymnNumber
+                                  hymnalConfig.showHymnNumber.stanzas
                                     ? `#${selectedHymn.paddedNumber}`
                                     : null,
                                   hymnalConfig.showFooterTitle
@@ -3038,7 +3074,7 @@ export function HymnalView({
                                   .join(" · ")}
                               </span>
                             )}
-                            {hymnalConfig.showCurrentStanza && (
+                            {hymnalConfig.showCurrentStanza.stanzas && (
                               <span className="ml-auto shrink-0">
                                 {activeSlide.label}
                               </span>

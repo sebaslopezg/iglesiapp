@@ -1150,24 +1150,26 @@ export function BibleViewer({
           </div>
         )}
 
-        <main className="flex-1 overflow-y-auto px-8 py-8">
+        <main className="flex-1 overflow-y-auto">
           <div className="mx-auto max-w-4xl">
             {searchResults ? (
               <div>
-                <div className="mb-5 flex items-center justify-between border-b border-slate-200 pb-3 dark:border-slate-800">
-                  <h2 className="text-lg font-bold text-slate-900 dark:text-slate-100">
-                    Resultados de búsqueda ({searchResults.length})
-                  </h2>
-                  <button
-                    type="button"
-                    onClick={() => setSearchResults(null)}
-                    className="inline-flex items-center gap-1 rounded-lg border border-slate-300 bg-slate-50 px-3 py-1.5 text-xs font-semibold text-slate-700 transition-colors hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200 dark:hover:bg-slate-800"
-                  >
-                    <X className="h-3.5 w-3.5" />
-                    Volver al capítulo
-                  </button>
+                <div className="sticky top-0 z-10 border-b border-slate-200 bg-slate-50/95 px-8 py-4 backdrop-blur dark:border-slate-800 dark:bg-slate-950/95">
+                  <div className="flex items-center justify-between gap-3">
+                    <h2 className="text-lg font-bold text-slate-900 dark:text-slate-100">
+                      Resultados de búsqueda ({searchResults.length})
+                    </h2>
+                    <button
+                      type="button"
+                      onClick={() => setSearchResults(null)}
+                      className="inline-flex items-center gap-1 rounded-lg border border-slate-300 bg-slate-50 px-3 py-1.5 text-xs font-semibold text-slate-700 transition-colors hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200 dark:hover:bg-slate-800"
+                    >
+                      <X className="h-3.5 w-3.5" />
+                      Volver al capítulo
+                    </button>
+                  </div>
                 </div>
-                <div className="space-y-2.5">
+                <div className="space-y-2.5 px-8 py-6">
                   {searchResults.map((row) => (
                     <button
                       key={`${row.book}-${row.chapter}-${row.verse}`}
@@ -1188,7 +1190,7 @@ export function BibleViewer({
               </div>
             ) : (
               <>
-                <div className="mb-6 flex items-center justify-between border-b border-slate-200 pb-4 dark:border-slate-800">
+                <div className="sticky top-0 z-10 border-b border-slate-200 bg-slate-50/95 px-8 py-4 backdrop-blur dark:border-slate-800 dark:bg-slate-950/95">
                   <div className="flex items-center gap-3">
                     <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary-100 text-primary-700 dark:bg-primary-950 dark:text-primary-300">
                       <BookOpen className="h-5 w-5" />
@@ -1206,7 +1208,8 @@ export function BibleViewer({
                   </div>
                 </div>
 
-                {loadingVerses ? (
+                <div className="px-8 py-6">
+                  {loadingVerses ? (
                   <div className="flex items-center justify-center py-12 text-sm text-slate-500 dark:text-slate-400">
                     <Loader2 className="mr-2 h-4 w-4 animate-spin" />
                     Cargando capítulo...
@@ -1286,8 +1289,9 @@ export function BibleViewer({
                         </div>
                       );
                     })}
-                  </div>
-                )}
+                    </div>
+                  )}
+                </div>
               </>
             )}
           </div>

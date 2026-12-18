@@ -5,6 +5,7 @@ import {
   fetchProjectorState,
   ProjectedHymnSlide,
   ProjectorState,
+  ProjectorStyle,
   resolveBackgroundVideoUrl,
 } from "../services/projectorService";
 import { ForwardedKeyEvent, MODIFIER_KEYS } from "../utils/shortcuts";
@@ -27,6 +28,24 @@ function buildHymnFooterText(
 }
 
 const SLIDE_FADE_MS = 350;
+const STYLE_FADE_MS = 350;
+
+function projectorStyleKey(style: ProjectorStyle): string {
+  return JSON.stringify({
+    background_color: style.background_color,
+    text_color: style.text_color,
+    font_family: style.font_family,
+    background_image: style.background_image ?? null,
+    background_video: style.background_video ?? null,
+    bg_video_loop: style.bg_video_loop ?? true,
+    bg_video_fade: style.bg_video_fade ?? true,
+    bg_blur: style.bg_blur,
+    bg_brightness: style.bg_brightness,
+    bg_contrast: style.bg_contrast,
+    bg_saturate: style.bg_saturate,
+    bg_overlay_opacity: style.bg_overlay_opacity,
+  });
+}
 
 const DEFAULT_STATE: ProjectorState = {
   verse: null,
@@ -62,11 +81,17 @@ export function ProjectorView() {
   const [baseImageUrl, setBaseImageUrl] = useState<string | null>(null);
   const [incomingImageUrl, setIncomingImageUrl] = useState<string | null>(null);
   const [incomingVisible, setIncomingVisible] = useState(false);
+  const [styleFadeFrom, setStyleFadeFrom] = useState<ProjectorStyle | null>(null);
+  const [styleFadeOpacity, setStyleFadeOpacity] = useState(0);
 
   const containerRef = useRef<HTMLDivElement | null>(null);
   const textRef = useRef<HTMLDivElement | null>(null);
   const imageFadeTimerRef = useRef<number | null>(null);
   const imageFadeRafRef = useRef<number | null>(null);
+  const styleFadeTimerRef = useRef<number | null>(null);
+  const styleFadeRafRef = useRef<number | null>(null);
+  const lastStyleKeyRef = useRef<string | null>(null);
+  const lastStyleRef = useRef<ProjectorStyle | null>(null);
 
   useEffect(() => {
     let disposed = false;
@@ -131,6 +156,12 @@ export function ProjectorView() {
       if (imageFadeRafRef.current !== null) {
         cancelAnimationFrame(imageFadeRafRef.current);
       }
+      if (styleFadeTimerRef.current !== null) {
+        window.clearTimeout(styleFadeTimerRef.current);
+      }
+      if (styleFadeRafRef.current !== null) {
+        cancelAnimationFrame(styleFadeRafRef.current);
+      }
     };
   }, []);
 
@@ -140,6 +171,47 @@ export function ProjectorView() {
   const showHymnNumber = hymnSlide?.show_hymn_number ?? true;
   const showCurrentStanza = hymnSlide?.show_current_stanza ?? true;
   const slideFadeTransition = hymnSlide?.slide_fade_transition ?? false;
+  const effectiveStyleKey = projectorStyleKey(effectiveStyle);
+
+  useEffect(() => {
+    const previousKey = lastStyleKeyRef.current;
+    const previousStyle = lastStyleRef.current;
+
+    lastStyleKeyRef.current = effectiveStyleKey;
+    lastStyleRef.current = effectiveStyle;
+
+    if (previousKey === null || previousStyle === null) {
+      return;
+    }
+    if (previousKey === effectiveStyleKey) {
+      return;
+    }
+
+    if (styleFadeTimerRef.current !== null) {
+      window.clearTimeout(styleFadeTimerRef.current);
+      styleFadeTimerRef.current = null;
+    }
+    if (styleFadeRafRef.current !== null) {
+      cancelAnimationFrame(styleFadeRafRef.current);
+      styleFadeRafRef.current = null;
+    }
+
+    setStyleFadeFrom(previousStyle);
+    setStyleFadeOpacity(1);
+
+    styleFadeRafRef.current = requestAnimationFrame(() => {
+      styleFadeRafRef.current = requestAnimationFrame(() => {
+        styleFadeRafRef.current = null;
+        setStyleFadeOpacity(0);
+      });
+    });
+
+    styleFadeTimerRef.current = window.setTimeout(() => {
+      styleFadeTimerRef.current = null;
+      setStyleFadeFrom(null);
+      setStyleFadeOpacity(0);
+    }, STYLE_FADE_MS + 30);
+  }, [effectiveStyleKey, effectiveStyle]);
 
   const showVerseReference = effectiveStyle.show_verse_reference ?? true;
   const showVerseVersion = effectiveStyle.show_verse_version ?? true;
@@ -295,6 +367,20 @@ export function ProjectorView() {
   const mediaFilter = `blur(${effectiveStyle.bg_blur}px) brightness(${effectiveStyle.bg_brightness}%) contrast(${effectiveStyle.bg_contrast}%) saturate(${effectiveStyle.bg_saturate}%)`;
   const textShadow = hasBgMedia ? "0 3px 18px rgba(0, 0, 0, 0.55)" : "none";
 
+  const fadingStyle = styleFadeFrom;
+  const fadingBgVideoUrl = resolveBackgroundVideoUrl(fadingStyle?.background_video);
+  const fadingHasBgVideo = Boolean(
+    fadingStyle && fadingBgVideoUrl && failedVideoUrl !== fadingBgVideoUrl
+  );
+  const fadingHasBgImage = Boolean(
+    fadingStyle && !fadingHasBgVideo && fadingStyle.background_image
+  );
+  const fadingHasBgMedia = fadingHasBgVideo || fadingHasBgImage;
+  const fadingMediaFilter = fadingStyle
+    ? `blur(${fadingStyle.bg_blur}px) brightness(${fadingStyle.bg_brightness}%) contrast(${fadingStyle.bg_contrast}%) saturate(${fadingStyle.bg_saturate}%)`
+    : "none";
+  const showStyleFade = Boolean(fadingStyle);
+
   const hymnLyricLines = hymnSlide
     ? hymnSlide.lines.length > 0
       ? hymnSlide.lines
@@ -354,8 +440,9 @@ export function ProjectorView() {
         backgroundColor: effectiveStyle.background_color,
         color: effectiveStyle.text_color,
         fontFamily: effectiveStyle.font_family,
+        transition: `background-color ${STYLE_FADE_MS}ms ease-in-out, color ${STYLE_FADE_MS}ms ease-in-out`,
       }}
-      className="relative flex h-screen w-screen select-none flex-col overflow-hidden px-[6vw] py-[6vh] transition-colors duration-200"
+      className="relative flex h-screen w-screen select-none flex-col overflow-hidden px-[6vw] py-[6vh]"
     >
       <style>{`@keyframes projectorSlideFadeIn { from { opacity: 0; } to { opacity: 1; } }`}</style>
 
@@ -426,6 +513,66 @@ export function ProjectorView() {
             className="pointer-events-none absolute inset-0"
           />
         </>
+      )}
+
+      {showStyleFade && fadingStyle && !showSlideImage && (
+        <div
+          aria-hidden="true"
+          style={{
+            opacity: styleFadeOpacity,
+            transition: `opacity ${STYLE_FADE_MS}ms ease-in-out`,
+            zIndex: 4,
+          }}
+          className="pointer-events-none absolute inset-0"
+        >
+          <div
+            className="absolute inset-0"
+            style={{ backgroundColor: fadingStyle.background_color }}
+          />
+
+          {fadingHasBgVideo && fadingBgVideoUrl && (
+            <>
+              <BackgroundVideoLayer
+                src={fadingBgVideoUrl}
+                loop={fadingStyle.bg_video_loop ?? true}
+                fade={false}
+                filter={fadingMediaFilter}
+                onError={() => setFailedVideoUrl(fadingBgVideoUrl)}
+              />
+              <div
+                style={{
+                  backgroundColor: `rgba(0, 0, 0, ${fadingStyle.bg_overlay_opacity / 100})`,
+                  zIndex: 3,
+                }}
+                className="pointer-events-none absolute inset-0"
+              />
+            </>
+          )}
+
+          {fadingHasBgImage && fadingStyle.background_image && (
+            <>
+              <img
+                src={fadingStyle.background_image}
+                alt=""
+                style={{ filter: fadingMediaFilter }}
+                className="pointer-events-none absolute inset-0 h-full w-full scale-105 object-cover"
+              />
+              <div
+                style={{
+                  backgroundColor: `rgba(0, 0, 0, ${fadingStyle.bg_overlay_opacity / 100})`,
+                }}
+                className="pointer-events-none absolute inset-0"
+              />
+            </>
+          )}
+
+          {!fadingHasBgMedia && (
+            <div
+              className="absolute inset-0"
+              style={{ backgroundColor: fadingStyle.background_color }}
+            />
+          )}
+        </div>
       )}
 
       {verseMetaPosition === "top" && verseMetaElement}
@@ -499,9 +646,11 @@ export function ProjectorView() {
             ) : (
               <div className="space-y-[0.3em]">
                 <p className="font-bold">{hymnSlide.title}</p>
-                <p style={{ fontSize: "0.55em" }} className="opacity-75">
-                  {hymnSlide.label}
-                </p>
+                {showCurrentStanza && (
+                  <p style={{ fontSize: "0.55em" }} className="opacity-75">
+                    {hymnSlide.label}
+                  </p>
+                )}
               </div>
             )}
           </div>

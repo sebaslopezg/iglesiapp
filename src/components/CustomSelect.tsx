@@ -29,6 +29,7 @@ export interface CustomSelectProps {
   size?: "sm" | "md";
   className?: string;
   ariaLabel?: string;
+  placeholder?: string;
 }
 
 function normalizeForSearch(input: string): string {
@@ -83,6 +84,7 @@ export function CustomSelect({
   size = "md",
   className = "",
   ariaLabel,
+  placeholder,
 }: CustomSelectProps) {
   const [isOpen, setIsOpen] = useState(false);
   const [searchQuery, setSearchQuery] = useState("");
@@ -343,7 +345,10 @@ export function CustomSelect({
 
   const chevronSizeClasses = size === "sm" ? "h-3.5 w-3.5" : "h-4 w-4";
 
-  const triggerDisplayText = selectedOption?.label ?? value;
+  const triggerDisplayText =
+    selectedOption?.label ??
+    (value.trim() ? value : (placeholder ?? ""));
+  const showPlaceholder = !selectedOption && !value.trim() && Boolean(placeholder);
 
   return (
     <div
@@ -380,7 +385,11 @@ export function CustomSelect({
             : "border-slate-300 bg-slate-50 text-slate-900 hover:border-slate-400 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100 dark:hover:border-slate-600"
         }`}
       >
-        <span className="min-w-0 flex-1 truncate">
+        <span
+          className={`min-w-0 flex-1 truncate ${
+            showPlaceholder ? "text-slate-400 dark:text-slate-500" : ""
+          }`}
+        >
           {triggerDisplayText || "\u00A0"}
         </span>
         <ChevronDown
