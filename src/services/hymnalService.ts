@@ -12,10 +12,14 @@ export type LyricSlideKind =
   | "bridge"
   | "ending";
 
+export type HymnTextAlign = "left" | "center" | "right" | "justify";
+
 export interface HymnalProjectorStyle {
   fontFamily: string;
   backgroundColor: string;
   textColor: string;
+  textAlign: HymnTextAlign;
+  alignCover: boolean;
   backgroundImage: string | null;
   backgroundVideo: string | null;
   bgVideoLoop: boolean;
@@ -56,6 +60,8 @@ export const DEFAULT_HYMNAL_PROJECTOR_STYLE: HymnalProjectorStyle = {
   fontFamily: PROJECTOR_FONT_OPTIONS[0].cssFamily,
   backgroundColor: "#000000",
   textColor: "#ffffff",
+  textAlign: "center",
+  alignCover: false,
   backgroundImage: null,
   backgroundVideo: null,
   bgVideoLoop: true,
@@ -1427,6 +1433,15 @@ function finiteNumberOr(value: unknown, fallback: number): number {
   return typeof value === "number" && Number.isFinite(value) ? value : fallback;
 }
 
+function normalizeHymnTextAlign(value: unknown): HymnTextAlign {
+  return value === "left" ||
+    value === "center" ||
+    value === "right" ||
+    value === "justify"
+    ? value
+    : DEFAULT_HYMNAL_PROJECTOR_STYLE.textAlign;
+}
+
 export function normalizeHymnalProjectorStyle(
   raw: unknown
 ): HymnalProjectorStyle {
@@ -1448,6 +1463,11 @@ export function normalizeHymnalProjectorStyle(
       typeof source.textColor === "string" && source.textColor.trim()
         ? source.textColor
         : DEFAULT_HYMNAL_PROJECTOR_STYLE.textColor,
+    textAlign: normalizeHymnTextAlign(source.textAlign),
+    alignCover:
+      typeof source.alignCover === "boolean"
+        ? source.alignCover
+        : DEFAULT_HYMNAL_PROJECTOR_STYLE.alignCover,
     backgroundImage:
       typeof source.backgroundImage === "string" &&
       source.backgroundImage.trim()

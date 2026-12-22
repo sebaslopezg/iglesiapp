@@ -171,6 +171,7 @@ export function ProjectorView() {
   const showHymnNumber = hymnSlide?.show_hymn_number ?? true;
   const showCurrentStanza = hymnSlide?.show_current_stanza ?? true;
   const slideFadeTransition = hymnSlide?.slide_fade_transition ?? false;
+  const hymnTextAlign = effectiveStyle.text_align ?? "center";
   const effectiveStyleKey = projectorStyleKey(effectiveStyle);
 
   useEffect(() => {
@@ -588,12 +589,19 @@ export function ProjectorView() {
             style={{
               fontSize: `${fittedFontSize}px`,
               lineHeight: 1.2,
+              textAlign: hymnTextAlign,
               textShadow,
               animation: slideFadeTransition
                 ? `projectorSlideFadeIn ${SLIDE_FADE_MS}ms ease-in-out`
                 : undefined,
             }}
-            className="flex w-full flex-col items-center justify-center gap-[0.35em] break-words text-center"
+            className={`flex w-full flex-col gap-[0.35em] break-words ${
+              hymnTextAlign === "left"
+                ? "items-start justify-center"
+                : hymnTextAlign === "right"
+                ? "items-end justify-center"
+                : "items-center justify-center"
+            }`}
           >
             {showHymnNumber && (
               <span
@@ -630,12 +638,13 @@ export function ProjectorView() {
             style={{
               fontSize: `${fittedFontSize}px`,
               lineHeight: 1.32,
+              textAlign: hymnTextAlign,
               textShadow,
               animation: slideFadeTransition
                 ? `projectorSlideFadeIn ${SLIDE_FADE_MS}ms ease-in-out`
                 : undefined,
             }}
-            className="w-full break-words text-center font-semibold tracking-tight"
+            className="w-full break-words font-semibold tracking-tight"
           >
             {hymnLyricLines.length > 0 ? (
               <div className="space-y-[0.22em]">

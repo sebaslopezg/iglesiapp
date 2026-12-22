@@ -437,7 +437,7 @@ export function App() {
           ...prev.slide,
           use_slide_image: hymnalConfig.useSlideImages && hymnalSlidesValid,
           media_revision: hymnalAudioRefreshKey + 1,
-          style: hymnalStyleToProjectorStyle(hymnalConfig.projectorStyle),
+          style: hymnalStyleToProjectorStyle(hymnalConfig.projectorStyle, isCover),
           show_footer_title: hymnalConfig.showFooterTitle,
           show_hymn_number: isCover
             ? hymnalConfig.showHymnNumber.cover

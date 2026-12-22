@@ -18,6 +18,7 @@ export interface ProjectorStyle {
   background_color: string;
   text_color: string;
   font_family: string;
+  text_align?: "left" | "center" | "right" | "justify";
   background_image: string | null;
   background_video?: string | null;
   bg_video_loop?: boolean;
@@ -34,12 +35,15 @@ export interface ProjectorStyle {
 }
 
 export function hymnalStyleToProjectorStyle(
-  style: HymnalProjectorStyle
+  style: HymnalProjectorStyle,
+  isCover = false
 ): ProjectorStyle {
   return {
     background_color: style.backgroundColor,
     text_color: style.textColor,
     font_family: style.fontFamily,
+    text_align:
+      isCover && !style.alignCover ? "center" : style.textAlign,
     background_image: style.backgroundImage,
     background_video: style.backgroundVideo,
     bg_video_loop: style.bgVideoLoop,

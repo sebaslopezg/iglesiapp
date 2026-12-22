@@ -19,9 +19,14 @@ import {
   RotateCcw,
   Save,
   Sun,
+  TextAlignCenter,
+  TextAlignEnd,
+  TextAlignJustify,
+  TextAlignStart,
   Trash2,
   Video,
   Wrench,
+  type LucideIcon,
 } from "lucide-react";
 import {
   PROJECTOR_BACKGROUND_PRESETS,
@@ -166,6 +171,7 @@ interface ProjectorStyleFieldsProps {
   onPickBackgroundVideo: () => Promise<void> | void;
   onClearBackgroundVideo: () => Promise<void> | void;
   mediaError?: string | null;
+  showTextAlign?: boolean;
 }
 
 function ProjectorStyleFields({
@@ -177,10 +183,22 @@ function ProjectorStyleFields({
   onPickBackgroundVideo,
   onClearBackgroundVideo,
   mediaError,
+  showTextAlign = false,
 }: ProjectorStyleFieldsProps) {
   const hasImage = Boolean(styleValue.backgroundImage);
   const hasVideo = Boolean(styleValue.backgroundVideo);
   const hasMedia = hasImage || hasVideo;
+  const textAlignOptions: {
+    value: HymnalProjectorStyle["textAlign"];
+    label: string;
+    Icon: LucideIcon;
+  }[] = [
+    { value: "left", label: "Izquierda", Icon: TextAlignStart },
+    { value: "center", label: "Centro", Icon: TextAlignCenter },
+    { value: "right", label: "Derecha", Icon: TextAlignEnd },
+    { value: "justify", label: "Justificado", Icon: TextAlignJustify },
+  ];
+  const alignCover = styleValue.alignCover;
 
   return (
     <div className="space-y-5">
@@ -202,6 +220,65 @@ function ProjectorStyleFields({
           ariaLabel="Tipo de letra"
         />
       </div>
+
+      {showTextAlign && (
+        <div>
+          <span className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+            Alineación del texto
+          </span>
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div className="flex items-center gap-1.5">
+              {textAlignOptions.map(({ value, label, Icon }) => {
+                const isSelected = styleValue.textAlign === value;
+                return (
+                  <button
+                    key={value}
+                    type="button"
+                    onClick={() => onChange({ textAlign: value })}
+                    title={label}
+                    aria-label={label}
+                    aria-pressed={isSelected}
+                    className={`inline-flex h-8 w-8 items-center justify-center rounded-lg border transition-colors ${
+                      isSelected
+                        ? "border-primary-500 bg-primary-50 text-primary-700 dark:border-primary-400 dark:bg-primary-950/60 dark:text-primary-300"
+                        : "border-slate-200 bg-slate-50 text-slate-600 hover:bg-slate-100 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-300 dark:hover:bg-slate-800"
+                    }`}
+                  >
+                    <Icon className="h-3.5 w-3.5" />
+                  </button>
+                );
+              })}
+            </div>
+
+            <div className="flex items-center gap-2">
+              <span
+                id={`${idPrefix}-align-cover-label`}
+                className="text-xs font-medium text-slate-600 dark:text-slate-300"
+              >
+                Alinear portada
+              </span>
+              <button
+                type="button"
+                role="switch"
+                aria-checked={alignCover}
+                aria-labelledby={`${idPrefix}-align-cover-label`}
+                onClick={() => onChange({ alignCover: !alignCover })}
+                className={`relative inline-flex h-6 w-11 shrink-0 items-center rounded-full transition-colors ${
+                  alignCover
+                    ? "bg-primary-600 hover:bg-primary-700 dark:bg-primary-500 dark:hover:bg-primary-400"
+                    : "bg-slate-300 hover:bg-slate-400 dark:bg-slate-700 dark:hover:bg-slate-600"
+                }`}
+              >
+                <span
+                  className={`inline-block h-4 w-4 transform rounded-full bg-white transition-transform ${
+                    alignCover ? "translate-x-6" : "translate-x-1"
+                  }`}
+                />
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
 
       <div>
         <span className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
@@ -1034,6 +1111,8 @@ export function SettingsPage({
       fontFamily: projectorConfig.fontFamily,
       backgroundColor: projectorConfig.backgroundColor,
       textColor: projectorConfig.textColor,
+      textAlign: "center",
+      alignCover: false,
       backgroundImage: projectorBackgroundImage,
       backgroundVideo: projectorConfig.backgroundVideo,
       bgVideoLoop: projectorConfig.bgVideoLoop,
@@ -1214,6 +1293,9 @@ export function SettingsPage({
   const hasHymnalBgMedia = Boolean(
     hymnalBgVideoUrl || hymnalConfig.projectorStyle.backgroundImage
   );
+  const hymnalCoverTextAlign = hymnalConfig.projectorStyle.alignCover
+    ? hymnalConfig.projectorStyle.textAlign
+    : "center";
   const hymnalPreviewFadeStyle = hymnalPreviewFadeFrom;
   const hymnalPreviewFadeBgVideoUrl = resolveBackgroundVideoUrl(
     hymnalPreviewFadeStyle?.backgroundVideo
@@ -1709,6 +1791,8 @@ export function SettingsPage({
                     fontFamily: projectorConfig.fontFamily,
                     backgroundColor: projectorConfig.backgroundColor,
                     textColor: projectorConfig.textColor,
+                    textAlign: "center",
+                    alignCover: false,
                     backgroundImage: projectorBackgroundImage,
                     backgroundVideo: projectorConfig.backgroundVideo,
                     bgVideoLoop: projectorConfig.bgVideoLoop,
@@ -2438,6 +2522,7 @@ export function SettingsPage({
                     handleUpdateHymnalStyle({ backgroundVideo: null });
                   }}
                   mediaError={hymnalMediaError}
+                  showTextAlign={true}
                 />
 
                 <div className="space-y-2">
@@ -2569,11 +2654,18 @@ export function SettingsPage({
                     {hymnalPreviewMode === "cover" ? (
                       <div
                         style={{
+                          textAlign: hymnalCoverTextAlign,
                           textShadow: hasHymnalBgMedia
                             ? "0 2px 12px rgba(0, 0, 0, 0.55)"
                             : "none",
                         }}
-                        className="relative z-10 my-auto flex flex-col items-center gap-2"
+                        className={`relative z-10 my-auto flex w-full flex-col gap-2 ${
+                          hymnalCoverTextAlign === "left"
+                            ? "items-start"
+                            : hymnalCoverTextAlign === "right"
+                            ? "items-end"
+                            : "items-center"
+                        }`}
                       >
                         {hymnalConfig.showCurrentStanza.cover && (
                           <span className="rounded-lg border border-slate-400/50 px-2 py-0.5 text-[10px] font-bold tracking-wide opacity-85">
@@ -2604,11 +2696,12 @@ export function SettingsPage({
                       <>
                         <div
                           style={{
+                            textAlign: hymnalConfig.projectorStyle.textAlign,
                             textShadow: hasHymnalBgMedia
                               ? "0 2px 12px rgba(0, 0, 0, 0.55)"
                               : "none",
                           }}
-                          className="relative z-10 my-auto space-y-1 text-base font-semibold leading-snug"
+                          className="relative z-10 my-auto w-full space-y-1 text-base font-semibold leading-snug"
                         >
                           <p>Cantad alegres al Señor,</p>
                           <p>mortales todos por doquier;</p>

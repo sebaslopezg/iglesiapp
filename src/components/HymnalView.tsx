@@ -144,7 +144,7 @@ function buildProjectedSlidePayload(
     image_file: slide.file,
     use_slide_image: useSlideImage,
     media_revision: mediaRevision,
-    style: hymnalStyleToProjectorStyle(hymnalConfig.projectorStyle),
+    style: hymnalStyleToProjectorStyle(hymnalConfig.projectorStyle, isCover),
     show_footer_title: hymnalConfig.showFooterTitle,
     show_hymn_number: isCover
       ? hymnalConfig.showHymnNumber.cover
@@ -523,6 +523,9 @@ export function HymnalView({
     : null;
 
   const activeSlide = selectedHymn?.slides[activeSlideIndex] ?? null;
+  const coverTextAlign = hymnalConfig.projectorStyle.alignCover
+    ? hymnalConfig.projectorStyle.textAlign
+    : "center";
 
   const activeAudioSelection = useMemo<{
     mode: AudioTrackMode;
@@ -3134,7 +3137,18 @@ export function HymnalView({
                       <div className="flex min-h-0 flex-1 flex-col overflow-y-auto px-2 py-2 text-center">
                         <div className="my-auto mx-auto w-full">
                           {activeSlide.kind === "cover" ? (
-                            <div className="mx-auto flex max-w-3xl flex-col items-center">
+                            <div
+                              style={{
+                                textAlign: coverTextAlign,
+                              }}
+                              className={`mx-auto flex w-full max-w-3xl flex-col ${
+                                coverTextAlign === "left"
+                                  ? "items-start"
+                                  : coverTextAlign === "right"
+                                  ? "items-end"
+                                  : "items-center"
+                              }`}
+                            >
                               {hymnalConfig.showHymnNumber.cover && (
                                 <span className="inline-flex items-center rounded-xl bg-primary-100 px-3 py-0.5 text-xs font-bold tabular-nums text-primary-700 dark:bg-primary-950 dark:text-primary-300 lg:text-sm">
                                   #{selectedHymn.paddedNumber}
@@ -3168,6 +3182,8 @@ export function HymnalView({
                               style={{
                                 fontSize: "clamp(1rem, 2.5vh, 1.75rem)",
                                 lineHeight: 1.3,
+                                textAlign:
+                                  hymnalConfig.projectorStyle.textAlign,
                               }}
                               className="mx-auto max-w-3xl space-y-1.5 font-semibold tracking-tight text-slate-900 dark:text-slate-100"
                             >

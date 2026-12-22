@@ -32,6 +32,8 @@ pub struct ProjectorStyle {
     pub background_color: String,
     pub text_color: String,
     pub font_family: String,
+    #[serde(default = "default_text_align")]
+    pub text_align: String,
     #[serde(default)]
     pub background_image: Option<String>,
     #[serde(default)]
@@ -68,6 +70,10 @@ fn default_meta_position() -> String {
     "bottom".to_string()
 }
 
+fn default_text_align() -> String {
+    "center".to_string()
+}
+
 fn default_hundred() -> f32 {
     100.0
 }
@@ -82,6 +88,7 @@ impl Default for ProjectorStyle {
             background_color: "#000000".to_string(),
             text_color: "#ffffff".to_string(),
             font_family: "Inter, 'Segoe UI', system-ui, sans-serif".to_string(),
+            text_align: "center".to_string(),
             background_image: None,
             background_video: None,
             bg_video_loop: true,
