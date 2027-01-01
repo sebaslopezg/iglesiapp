@@ -2,6 +2,7 @@ mod bible_db;
 mod books;
 mod hymnal;
 mod projector;
+mod remote_server;
 
 use bible_db::{CatalogEntry, RemoteLanguageGroup, VerseRow, VersionInfo};
 use books::BookMeta;
@@ -12,7 +13,7 @@ use std::sync::Mutex;
 use std::time::Duration;
 use tauri::{AppHandle, Manager, WindowEvent};
 
-fn resolve_db_path(app: &AppHandle) -> Result<PathBuf, String> {
+pub(crate) fn resolve_db_path(app: &AppHandle) -> Result<PathBuf, String> {
     let app_data_dir = app
         .path()
         .app_data_dir()
@@ -199,6 +200,7 @@ fn read_text_file(file_path: String) -> Result<String, String> {
 pub fn run() {
     tauri::Builder::default()
         .manage(ManagedProjectorState(Mutex::new(ProjectorState::default())))
+        .manage(remote_server::ManagedRemoteServerState::new())
         .setup(|app| {
             let hymnal_state = hymnal::init_hymnal_state(app.handle());
             app.manage(hymnal::ManagedHymnalState(Mutex::new(hymnal_state)));
@@ -230,6 +232,14 @@ pub fn run() {
                     if let Some(projector) = window.app_handle().get_webview_window("projector") {
                         let _ = projector.close();
                     }
+                    let app_handle = window.app_handle().clone();
+                    let runtime = app_handle
+                        .state::<remote_server::ManagedRemoteServerState>()
+                        .0
+                        .clone();
+                    tauri::async_runtime::spawn(async move {
+                        let _ = remote_server::shutdown_runtime(&app_handle, &runtime).await;
+                    });
                 }
             }
         })
@@ -261,7 +271,15 @@ pub fn run() {
             hymnal::clear_hymnal_audio_folder,
             hymnal::load_hymnal_settings,
             hymnal::save_hymnal_settings,
-            hymnal::read_image_as_data_url
+            hymnal::read_image_as_data_url,
+            remote_server::start_remote_server,
+            remote_server::stop_remote_server,
+            remote_server::get_remote_server_status,
+            remote_server::get_connected_clients,
+            remote_server::update_client_permissions,
+            remote_server::kick_remote_client,
+            remote_server::update_remote_live_state,
+            remote_server::set_remote_hymn_catalog
         ])
         .run(tauri::generate_context!())
         .expect("error while running tauri application");

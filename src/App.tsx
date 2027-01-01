@@ -14,9 +14,11 @@ import {
   Music,
   Settings,
   Sparkles,
+  Wifi,
   X,
 } from "lucide-react";
 import { BibleViewer, VerseSelectionSource } from "./components/BibleViewer";
+import { DevicesView } from "./components/DevicesView";
 import { HymnalView } from "./components/HymnalView";
 import {
   ProjectorConfig,
@@ -46,6 +48,7 @@ import {
   fetchHymnalAudioFolders,
   HymnalConfig,
   loadHymnalFavorites,
+  loadHymnalManifest,
   loadHymnalPlaylists,
   loadStoredHymnalConfig,
   normalizeHymnalConfig,
@@ -74,13 +77,30 @@ import {
   writeTextFile,
 } from "./services/projectorService";
 import {
+  ClientPermissions,
+  ConnectedClientInfo,
+  fetchConnectedClients,
+  fetchRemoteServerStatus,
+  kickRemoteClient,
+  RemoteBibleCommand,
+  RemoteBibleState,
+  RemoteHymnalCommand,
+  RemoteHymnState,
+  RemoteServerStatus,
+  setRemoteHymnCatalog,
+  startRemoteServer,
+  stopRemoteServer,
+  updateClientPermissions,
+  updateRemoteLiveState,
+} from "./services/remoteService";
+import {
   DEFAULT_SHORTCUTS_CONFIG,
   ForwardedKeyEvent,
   matchesShortcut,
   ShortcutsConfig,
 } from "./utils/shortcuts";
 
-type MainTab = "bible" | "hymnal";
+type MainTab = "bible" | "hymnal" | "devices";
 type ActiveView = MainTab | "settings";
 type ProjectedContent =
   | { kind: "verse"; verse: ProjectedVerse }
@@ -246,6 +266,33 @@ export function App() {
   const [hymnalSlidesValid, setHymnalSlidesValid] = useState(false);
   const [settingsSection, setSettingsSection] =
     useState<SettingsSection>("appearance");
+
+  const [remoteServerStatus, setRemoteServerStatus] =
+    useState<RemoteServerStatus>({
+      running: false,
+      port: 8765,
+      urls: [],
+      client_count: 0,
+    });
+  const [connectedClients, setConnectedClients] = useState<
+    ConnectedClientInfo[]
+  >([]);
+  const [remotePortInput, setRemotePortInput] = useState("8765");
+  const [remoteServerError, setRemoteServerError] = useState<string | null>(
+    null
+  );
+  const [remoteBusyAction, setRemoteBusyAction] = useState(false);
+  const [activeBibleRemoteState, setActiveBibleRemoteState] =
+    useState<RemoteBibleState | null>(null);
+  const [activeHymnRemoteState, setActiveHymnRemoteState] =
+    useState<RemoteHymnState | null>(null);
+  const [pendingBibleCommand, setPendingBibleCommand] = useState<
+    (RemoteBibleCommand & { requestId: number }) | null
+  >(null);
+  const [pendingHymnalCommand, setPendingHymnalCommand] = useState<
+    (RemoteHymnalCommand & { requestId: number }) | null
+  >(null);
+  const remoteCommandSeqRef = useRef(0);
 
   const anyModalOpen =
     isVersionModalOpen || isUpdateModalOpen || Boolean(whatsNewEntry);
@@ -439,6 +486,7 @@ export function App() {
           media_revision: hymnalAudioRefreshKey + 1,
           style: hymnalStyleToProjectorStyle(hymnalConfig.projectorStyle, isCover),
           show_footer_title: hymnalConfig.showFooterTitle,
+          footer_font_size: hymnalConfig.footerFontSize,
           show_hymn_number: isCover
             ? hymnalConfig.showHymnNumber.cover
             : hymnalConfig.showHymnNumber.stanzas,
@@ -455,6 +503,7 @@ export function App() {
     hymnalAudioRefreshKey,
     hymnalConfig.projectorStyle,
     hymnalConfig.showFooterTitle,
+    hymnalConfig.footerFontSize,
     hymnalConfig.showHymnNumber.cover,
     hymnalConfig.showHymnNumber.stanzas,
     hymnalConfig.showCurrentStanza.cover,
@@ -493,6 +542,180 @@ export function App() {
       is_blanked: false,
     }).catch(() => {});
   }, [projectedContent, buildProjectorStyle, projectorConfig.enabled]);
+
+  useEffect(() => {
+    if (!isTauri()) return;
+    let disposed = false;
+    const unlisteners: Array<() => void> = [];
+
+    fetchRemoteServerStatus()
+      .then((status) => {
+        if (disposed) return;
+        setRemoteServerStatus(status);
+        setRemotePortInput(String(status.port || 8765));
+        if (status.running) {
+          loadHymnalManifest()
+            .then((manifest) =>
+              setRemoteHymnCatalog(
+                manifest.hymns.map((h) => ({
+                  number: h.number,
+                  padded_number: h.paddedNumber,
+                  title: h.title,
+                }))
+              )
+            )
+            .catch(() => {});
+        }
+      })
+      .catch(() => {});
+
+    fetchConnectedClients()
+      .then((list) => {
+        if (!disposed) setConnectedClients(list);
+      })
+      .catch(() => {});
+
+    listen<ConnectedClientInfo[]>("remote:clients-changed", (event) => {
+      setConnectedClients(event.payload);
+    }).then((fn) => {
+      if (disposed) fn();
+      else unlisteners.push(fn);
+    });
+
+    listen<RemoteServerStatus>("remote:server-status-changed", (event) => {
+      setRemoteServerStatus(event.payload);
+    }).then((fn) => {
+      if (disposed) fn();
+      else unlisteners.push(fn);
+    });
+
+    listen<RemoteBibleCommand>("remote:bible-command", (event) => {
+      remoteCommandSeqRef.current += 1;
+      setPendingBibleCommand({
+        ...event.payload,
+        requestId: remoteCommandSeqRef.current,
+      });
+    }).then((fn) => {
+      if (disposed) fn();
+      else unlisteners.push(fn);
+    });
+
+    listen<RemoteHymnalCommand>("remote:hymnal-command", (event) => {
+      setHasVisitedHymnal(true);
+      remoteCommandSeqRef.current += 1;
+      setPendingHymnalCommand({
+        ...event.payload,
+        requestId: remoteCommandSeqRef.current,
+      });
+    }).then((fn) => {
+      if (disposed) fn();
+      else unlisteners.push(fn);
+    });
+
+    return () => {
+      disposed = true;
+      for (const fn of unlisteners) fn();
+    };
+  }, []);
+
+  useEffect(() => {
+    if (!remoteServerStatus.running) return;
+    const activeMode: "bible" | "hymnal" | "none" =
+      projectedContent?.kind === "hymn"
+        ? "hymnal"
+        : projectedContent?.kind === "verse"
+          ? "bible"
+          : lastMainTab === "hymnal"
+            ? "hymnal"
+            : lastMainTab === "bible"
+              ? "bible"
+              : "none";
+
+    updateRemoteLiveState({
+      active_mode: activeMode,
+      bible: activeBibleRemoteState,
+      hymnal: activeHymnRemoteState,
+    }).catch(() => {});
+  }, [
+    remoteServerStatus.running,
+    projectedContent?.kind,
+    lastMainTab,
+    activeBibleRemoteState,
+    activeHymnRemoteState,
+  ]);
+
+  async function handleStartRemoteServer() {
+    setRemoteServerError(null);
+    const parsedPort = Number(remotePortInput);
+    if (!Number.isInteger(parsedPort) || parsedPort < 1024 || parsedPort > 65535) {
+      setRemoteServerError("El puerto debe ser un número entero entre 1024 y 65535.");
+      return;
+    }
+
+    setRemoteBusyAction(true);
+    try {
+      const status = await startRemoteServer(parsedPort);
+      setRemoteServerStatus(status);
+      loadHymnalManifest()
+        .then((manifest) =>
+          setRemoteHymnCatalog(
+            manifest.hymns.map((h) => ({
+              number: h.number,
+              padded_number: h.paddedNumber,
+              title: h.title,
+            }))
+          )
+        )
+        .catch(() => {});
+    } catch (err) {
+      setRemoteServerError(
+        err instanceof Error ? err.message : String(err)
+      );
+    } finally {
+      setRemoteBusyAction(false);
+    }
+  }
+
+  async function handleStopRemoteServer() {
+    setRemoteServerError(null);
+    setRemoteBusyAction(true);
+    try {
+      const status = await stopRemoteServer();
+      setRemoteServerStatus(status);
+      setConnectedClients([]);
+    } catch (err) {
+      setRemoteServerError(
+        err instanceof Error ? err.message : String(err)
+      );
+    } finally {
+      setRemoteBusyAction(false);
+    }
+  }
+
+  async function handleUpdateClientPermissions(
+    clientId: string,
+    permissions: ClientPermissions
+  ) {
+    try {
+      const updated = await updateClientPermissions(clientId, permissions);
+      setConnectedClients(updated);
+    } catch (err) {
+      setRemoteServerError(
+        err instanceof Error ? err.message : String(err)
+      );
+    }
+  }
+
+  async function handleKickRemoteClient(clientId: string) {
+    try {
+      const updated = await kickRemoteClient(clientId);
+      setConnectedClients(updated);
+    } catch (err) {
+      setRemoteServerError(
+        err instanceof Error ? err.message : String(err)
+      );
+    }
+  }
 
   function handleSelectMainTab(tab: MainTab) {
     if (tab === "hymnal") {
@@ -990,6 +1213,36 @@ export function App() {
             <Music className="h-3.5 w-3.5" />
             Himnario
           </button>
+          <button
+            type="button"
+            onClick={() => handleSelectMainTab("devices")}
+            className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold transition-colors ${
+              activeView === "devices"
+                ? "bg-primary-600 text-white shadow-xs hover:bg-primary-700 dark:bg-primary-500 dark:hover:bg-primary-400"
+                : "text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-slate-100"
+            }`}
+          >
+            <Wifi className="h-3.5 w-3.5" />
+            Dispositivos
+            {remoteServerStatus.running && (
+              <span
+                className={`h-1.5 w-1.5 rounded-full ${
+                  activeView === "devices" ? "bg-emerald-300" : "bg-emerald-500"
+                }`}
+              />
+            )}
+            {connectedClients.length > 0 && (
+              <span
+                className={`ml-0.5 inline-flex min-w-4 items-center justify-center rounded-full px-1 text-[10px] font-bold leading-4 ${
+                  activeView === "devices"
+                    ? "bg-white/25 text-white"
+                    : "bg-primary-100 text-primary-700 dark:bg-primary-900/70 dark:text-primary-200"
+                }`}
+              >
+                {connectedClients.length}
+              </span>
+            )}
+          </button>
         </div>
 
         <div className="flex items-center gap-2">
@@ -1080,16 +1333,19 @@ export function App() {
       </header>
 
       <div className="flex-1 overflow-hidden">
-        {activeView === "bible" && (
+        <div className={activeView === "bible" ? "h-full" : "hidden"}>
           <BibleViewer
+            isActive={activeView === "bible"}
             versionsRefreshKey={versionsRefreshKey}
             defaultBibleVersionId={defaultBibleVersionId}
             onOpenVersionManager={() => setIsVersionModalOpen(true)}
             onSelectVerse={handleSelectVerse}
             shortcutsConfig={shortcutsConfig}
             shortcutsDisabled={shortcutsDisabled}
+            remoteCommand={pendingBibleCommand}
+            onActiveBibleStateChange={setActiveBibleRemoteState}
           />
-        )}
+        </div>
         {(activeView === "hymnal" || hasVisitedHymnal) && (
           <div className={activeView === "hymnal" ? "h-full" : "hidden"}>
             <HymnalView
@@ -1115,8 +1371,24 @@ export function App() {
               onToggleUseSlideImages={handleToggleUseSlideImages}
               onPlaybackStateChange={setIsHymnPlaying}
               onModalOpenChange={setIsHymnalModalOpen}
+              remoteCommand={pendingHymnalCommand}
+              onActiveHymnStateChange={setActiveHymnRemoteState}
             />
           </div>
+        )}
+        {activeView === "devices" && (
+          <DevicesView
+            serverStatus={remoteServerStatus}
+            clients={connectedClients}
+            portInput={remotePortInput}
+            serverError={remoteServerError}
+            busyAction={remoteBusyAction}
+            onChangePortInput={setRemotePortInput}
+            onStartServer={handleStartRemoteServer}
+            onStopServer={handleStopRemoteServer}
+            onUpdatePermissions={handleUpdateClientPermissions}
+            onKickClient={handleKickRemoteClient}
+          />
         )}
         {activeView === "settings" && (
           <SettingsPage

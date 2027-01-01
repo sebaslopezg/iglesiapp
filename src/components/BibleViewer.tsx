@@ -34,6 +34,10 @@ import {
   VersionInfo,
 } from "../services/bibleService";
 import { ProjectedVerse } from "../services/projectorService";
+import type {
+  RemoteBibleCommand,
+  RemoteBibleState,
+} from "../services/remoteService";
 import { parseBibleReference } from "../utils/referenceParser";
 import {
   isEditableTarget,
@@ -45,12 +49,15 @@ import { CustomSelect, CustomSelectOption } from "./CustomSelect";
 export type VerseSelectionSource = "click" | "navigate";
 
 interface BibleViewerProps {
+  isActive?: boolean;
   versionsRefreshKey: number;
   defaultBibleVersionId: string;
   onOpenVersionManager: () => void;
   onSelectVerse: (verse: ProjectedVerse, source: VerseSelectionSource) => void;
   shortcutsConfig: ShortcutsConfig;
   shortcutsDisabled: boolean;
+  remoteCommand?: (RemoteBibleCommand & { requestId: number }) | null;
+  onActiveBibleStateChange?: (state: RemoteBibleState | null) => void;
 }
 
 interface SavedVerseItem {
@@ -158,13 +165,17 @@ function formatReferenceLabel(
 }
 
 export function BibleViewer({
+  isActive = true,
   versionsRefreshKey,
   defaultBibleVersionId,
   onOpenVersionManager,
   onSelectVerse,
   shortcutsConfig,
   shortcutsDisabled,
+  remoteCommand,
+  onActiveBibleStateChange,
 }: BibleViewerProps) {
+  const lastRemoteRequestIdRef = useRef<number | null>(null);
   const [initialPosition] = useState<LastBiblePosition | null>(() =>
     readLastPosition()
   );
@@ -569,7 +580,139 @@ export function BibleViewer({
   );
 
   useEffect(() => {
-    if (shortcutsDisabled || !versionId) return;
+    if (!onActiveBibleStateChange) return;
+    if (!versionId || !highlightedRange || verses.length === 0) {
+      onActiveBibleStateChange(null);
+      return;
+    }
+    const matchingVerses = verses.filter(
+      (v) =>
+        v.book === bookNumber &&
+        v.chapter === chapterNumber &&
+        v.verse >= highlightedRange.start &&
+        v.verse <= highlightedRange.end
+    );
+    if (matchingVerses.length === 0) return;
+
+    const bookName = bookNameMap.get(bookNumber) ?? `Libro ${bookNumber}`;
+    onActiveBibleStateChange({
+      version_id: versionId,
+      book: bookNumber,
+      book_name: bookName,
+      chapter: chapterNumber,
+      verse_start: highlightedRange.start,
+      verse_end: highlightedRange.end,
+      reference: formatReferenceLabel(
+        bookName,
+        chapterNumber,
+        highlightedRange.start,
+        highlightedRange.end
+      ),
+      text: matchingVerses.map((v) => v.text).join(" "),
+    });
+  }, [
+    onActiveBibleStateChange,
+    versionId,
+    bookNumber,
+    chapterNumber,
+    highlightedRange,
+    verses,
+    bookNameMap,
+  ]);
+
+  useEffect(() => {
+    if (!remoteCommand) return;
+    if (lastRemoteRequestIdRef.current === remoteCommand.requestId) return;
+    lastRemoteRequestIdRef.current = remoteCommand.requestId;
+
+    if (remoteCommand.action === "navigate_verse") {
+      void navigateVerse(remoteCommand.direction);
+      return;
+    }
+
+    const targetVersion =
+      remoteCommand.version_id &&
+      versions.some((v) => v.id === remoteCommand.version_id)
+        ? remoteCommand.version_id
+        : versionId;
+    if (!targetVersion) return;
+
+    const targetBook = remoteCommand.book;
+    const targetChapter = remoteCommand.chapter;
+    const targetVerseStart = remoteCommand.verse;
+    const targetVerseEnd = Math.max(
+      targetVerseStart,
+      remoteCommand.verse_end ?? targetVerseStart
+    );
+
+    let active = true;
+    fetchChapterVerses(targetVersion, targetBook, targetChapter)
+      .then((rows) => {
+        if (!active || rows.length === 0) return;
+        if (targetVersion !== versionId) {
+          setVersionId(targetVersion);
+        }
+        setBookNumber(targetBook);
+        setChapterNumber(targetChapter);
+        setVerses(rows);
+        setSearchResults(null);
+        setSearchError(null);
+        setHighlightedRange({ start: targetVerseStart, end: targetVerseEnd });
+
+        const selectedRows = rows.filter(
+          (v) => v.verse >= targetVerseStart && v.verse <= targetVerseEnd
+        );
+        const fallbackRow = selectedRows[0] ?? rows[0];
+        if (!fallbackRow) return;
+
+        const bookName = bookNameMap.get(targetBook) ?? `Libro ${targetBook}`;
+        const rangeStart = selectedRows.length > 0 ? targetVerseStart : fallbackRow.verse;
+        const rangeEnd = selectedRows.length > 0 ? targetVerseEnd : fallbackRow.verse;
+        const combinedText =
+          selectedRows.length > 0
+            ? selectedRows.map((v) => v.text).join(" ")
+            : fallbackRow.text;
+
+        addHistoryEntry({
+          versionId: targetVersion,
+          bookNumber: targetBook,
+          bookName,
+          chapter: targetChapter,
+          verseStart: rangeStart,
+          verseEnd: rangeEnd,
+          previewText: combinedText,
+        });
+        onSelectVerse(
+          {
+            reference: formatReferenceLabel(
+              bookName,
+              targetChapter,
+              rangeStart,
+              rangeEnd
+            ),
+            version_id: targetVersion,
+            text: combinedText,
+          },
+          "navigate"
+        );
+      })
+      .catch(() => {});
+
+    return () => {
+      active = false;
+    };
+  }, [
+    remoteCommand,
+    versions,
+    versionId,
+    bookNameMap,
+    navigateVerse,
+    addHistoryEntry,
+    onSelectVerse,
+  ]);
+
+  useEffect(() => {
+    if (!isActive || shortcutsDisabled || !versionId) return;
 
     function handleGlobalKeyDown(event: globalThis.KeyboardEvent) {
       if (shortcutsConfig.presenterEnabled) {

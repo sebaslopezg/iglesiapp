@@ -46,6 +46,7 @@ export interface HymnalConfig {
   autoOpenProjectorOnPlay: boolean;
   closeProjectorOnHymnEnd: boolean;
   showFooterTitle: boolean;
+  footerFontSize: number;
   showHymnNumber: HymnInfoVisibility;
   showCurrentStanza: HymnInfoVisibility;
   showSlideStrip: boolean;
@@ -77,6 +78,7 @@ export const DEFAULT_HYMNAL_CONFIG: HymnalConfig = {
   autoOpenProjectorOnPlay: false,
   closeProjectorOnHymnEnd: false,
   showFooterTitle: true,
+  footerFontSize: 100,
   showHymnNumber: { cover: true, stanzas: true },
   showCurrentStanza: { cover: true, stanzas: true },
   showSlideStrip: true,
@@ -1574,6 +1576,11 @@ export function normalizeHymnalConfig(raw: unknown): HymnalConfig {
       typeof source.showFooterTitle === "boolean"
         ? source.showFooterTitle
         : DEFAULT_HYMNAL_CONFIG.showFooterTitle,
+    footerFontSize:
+      typeof source.footerFontSize === "number" &&
+      Number.isFinite(source.footerFontSize)
+        ? Math.min(200, Math.max(60, Math.round(source.footerFontSize)))
+        : DEFAULT_HYMNAL_CONFIG.footerFontSize,
     showHymnNumber: normalizeHymnInfoVisibility(
       source.showHymnNumber,
       legacyShowNumberAndStanza

@@ -168,6 +168,7 @@ export function ProjectorView() {
   const hymnSlide = state.hymn_slide ?? null;
   const effectiveStyle = hymnSlide?.style ?? state.style;
   const showFooterTitle = hymnSlide?.show_footer_title ?? true;
+  const footerFontSize = hymnSlide?.footer_font_size ?? 100;
   const showHymnNumber = hymnSlide?.show_hymn_number ?? true;
   const showCurrentStanza = hymnSlide?.show_current_stanza ?? true;
   const slideFadeTransition = hymnSlide?.slide_fade_transition ?? false;
@@ -350,6 +351,7 @@ export function ProjectorView() {
     state.hymn_slide,
     effectiveStyle.font_family,
     showFooterTitle,
+    footerFontSize,
     showHymnNumber,
     showCurrentStanza,
     showVerseReference,
@@ -684,7 +686,7 @@ export function ProjectorView() {
         <footer className="relative z-10 mt-6 shrink-0 text-center">
           <p
             style={{
-              fontSize: "clamp(18px, 2.2vw, 38px)",
+              fontSize: `calc(clamp(18px, 2.2vw, 38px) * ${footerFontSize / 100})`,
               textShadow: hasBgMedia
                 ? "0 2px 12px rgba(0, 0, 0, 0.55)"
                 : "none",

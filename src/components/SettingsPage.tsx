@@ -15,6 +15,7 @@ import {
   Moon,
   Music,
   Palette,
+  Pencil,
   RefreshCw,
   RotateCcw,
   Save,
@@ -26,6 +27,7 @@ import {
   Trash2,
   Video,
   Wrench,
+  X,
   type LucideIcon,
 } from "lucide-react";
 import {
@@ -583,9 +585,15 @@ interface SavedThemesSectionProps {
   inputId: string;
   themes: HymnalTheme[];
   activeThemeId: string | null | undefined;
+  editingThemeId: string | null;
+  editingName: string;
+  onChangeEditingName: (value: string) => void;
   draftName: string;
   onChangeDraftName: (value: string) => void;
   onApplyTheme: (theme: HymnalTheme) => void;
+  onStartEditTheme: (theme: HymnalTheme) => void;
+  onSaveEditTheme: () => void;
+  onCancelEditTheme: () => void;
   onSaveTheme: () => void;
   onDeleteTheme: (themeId: string) => void;
 }
@@ -594,12 +602,21 @@ function SavedThemesSection({
   inputId,
   themes,
   activeThemeId,
+  editingThemeId,
+  editingName,
+  onChangeEditingName,
   draftName,
   onChangeDraftName,
   onApplyTheme,
+  onStartEditTheme,
+  onSaveEditTheme,
+  onCancelEditTheme,
   onSaveTheme,
   onDeleteTheme,
 }: SavedThemesSectionProps) {
+  const editingTheme =
+    themes.find((theme) => theme.id === editingThemeId) ?? null;
+
   return (
     <div className="space-y-3 rounded-xl border border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950">
       <div className="flex items-center justify-between gap-2">
@@ -611,6 +628,70 @@ function SavedThemesSection({
         </span>
       </div>
 
+      {themes.length > 0 && (
+        <p className="text-[11px] text-slate-500 dark:text-slate-400">
+          Haz clic en un tema para aplicarlo o en el lápiz para editar su
+          nombre y estilo.
+        </p>
+      )}
+
+      {editingTheme && (
+        <div className="space-y-2.5 rounded-xl border border-primary-300 bg-primary-50 p-3.5 dark:border-primary-800 dark:bg-primary-950/50">
+          <div className="flex items-center justify-between gap-2">
+            <span className="flex items-center gap-1.5 text-xs font-semibold text-primary-800 dark:text-primary-200">
+              <Pencil className="h-3.5 w-3.5" />
+              Editando tema
+            </span>
+            <button
+              type="button"
+              onClick={onCancelEditTheme}
+              className="inline-flex items-center gap-1 rounded-lg px-2 py-1 text-[11px] font-semibold text-slate-600 transition-colors hover:bg-white/70 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-slate-900/60 dark:hover:text-slate-100"
+            >
+              <X className="h-3 w-3" />
+              Cancelar
+            </button>
+          </div>
+
+          <div className="flex flex-col gap-2 sm:flex-row">
+            <label className="min-w-0 flex-1">
+              <span className="sr-only">Nombre del tema</span>
+              <input
+                type="text"
+                aria-label="Nombre del tema"
+                value={editingName}
+                onChange={(e) => onChangeEditingName(e.target.value)}
+                onKeyDown={(e) => {
+                  if (e.key === "Enter") {
+                    e.preventDefault();
+                    onSaveEditTheme();
+                  }
+                  if (e.key === "Escape") {
+                    e.preventDefault();
+                    onCancelEditTheme();
+                  }
+                }}
+                placeholder=""
+                className="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 shadow-xs transition-colors focus:border-primary-500 focus:outline-none focus:ring-2 focus:ring-primary-500/30 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:focus:border-primary-400"
+              />
+            </label>
+            <button
+              type="button"
+              disabled={!editingName.trim()}
+              onClick={onSaveEditTheme}
+              className="inline-flex shrink-0 items-center justify-center gap-1.5 rounded-xl bg-primary-600 px-4 py-2 text-xs font-semibold text-white shadow-xs transition-colors hover:bg-primary-700 disabled:opacity-40 dark:bg-primary-500 dark:hover:bg-primary-400"
+            >
+              <Check className="h-3.5 w-3.5" />
+              Guardar cambios
+            </button>
+          </div>
+
+          <p className="text-[11px] text-primary-800/80 dark:text-primary-200/80">
+            Ajusta los colores, la letra o el fondo más abajo y guarda para
+            actualizar este tema.
+          </p>
+        </div>
+      )}
+
       {themes.length === 0 ? (
         <p className="rounded-xl border border-dashed border-slate-300 bg-white px-3.5 py-3 text-xs text-slate-500 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-400">
           Aún no tienes temas guardados. Ajusta los colores, letra o fondo abajo
@@ -620,13 +701,16 @@ function SavedThemesSection({
         <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
           {themes.map((theme) => {
             const isActiveTheme = activeThemeId === theme.id;
+            const isEditingTheme = editingThemeId === theme.id;
             return (
               <div
                 key={theme.id}
                 className={`flex items-center gap-2 rounded-xl border px-3 py-2 transition-colors ${
-                  isActiveTheme
-                    ? "border-primary-500 bg-primary-50 text-primary-800 dark:border-primary-400 dark:bg-primary-950/60 dark:text-primary-200"
-                    : "border-slate-200 bg-white text-slate-700 hover:bg-slate-100 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800/80"
+                  isEditingTheme
+                    ? "border-primary-500 bg-primary-50 text-primary-800 ring-2 ring-primary-500/20 dark:border-primary-400 dark:bg-primary-950/60 dark:text-primary-200"
+                    : isActiveTheme
+                      ? "border-primary-500 bg-primary-50 text-primary-800 dark:border-primary-400 dark:bg-primary-950/60 dark:text-primary-200"
+                      : "border-slate-200 bg-white text-slate-700 hover:bg-slate-100 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800/80"
                 }`}
               >
                 <button
@@ -661,15 +745,33 @@ function SavedThemesSection({
                       {theme.name}
                     </span>
                     <span className="block text-[10px] opacity-75">
-                      {isActiveTheme ? "Tema activo" : "Clic para aplicar"}
+                      {isEditingTheme
+                        ? "En edición"
+                        : isActiveTheme
+                          ? "Tema activo"
+                          : "Clic para aplicar"}
                     </span>
                   </span>
                 </button>
 
                 <button
                   type="button"
+                  onClick={() => onStartEditTheme(theme)}
+                  aria-label={`Editar tema ${theme.name}`}
+                  title="Editar tema"
+                  className={`rounded-lg p-1.5 transition-colors ${
+                    isEditingTheme
+                      ? "bg-primary-100 text-primary-700 dark:bg-primary-900/60 dark:text-primary-300"
+                      : "text-slate-400 hover:bg-primary-100 hover:text-primary-600 dark:hover:bg-primary-950 dark:hover:text-primary-400"
+                  }`}
+                >
+                  <Pencil className="h-3.5 w-3.5" />
+                </button>
+
+                <button
+                  type="button"
                   onClick={() => onDeleteTheme(theme.id)}
-                  aria-label="Eliminar tema"
+                  aria-label={`Eliminar tema ${theme.name}`}
                   title="Eliminar tema"
                   className="rounded-lg p-1.5 text-slate-400 transition-colors hover:bg-rose-100 hover:text-rose-600 dark:hover:bg-rose-950 dark:hover:text-rose-400"
                 >
@@ -681,40 +783,42 @@ function SavedThemesSection({
         </div>
       )}
 
-      <div className="border-t border-slate-200 pt-3 dark:border-slate-800">
-        <label
-          htmlFor={inputId}
-          className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400"
-        >
-          Guardar configuración actual como tema
-        </label>
-        <div className="flex flex-wrap gap-2">
-          <input
-            id={inputId}
-            type="text"
-            aria-label="Nombre del tema"
-            value={draftName}
-            onChange={(e) => onChangeDraftName(e.target.value)}
-            onKeyDown={(e) => {
-              if (e.key === "Enter") {
-                e.preventDefault();
-                onSaveTheme();
-              }
-            }}
-            placeholder=""
-            className="min-w-0 flex-1 rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 shadow-xs transition-colors focus:border-primary-500 focus:outline-none focus:ring-2 focus:ring-primary-500/30 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:focus:border-primary-400"
-          />
-          <button
-            type="button"
-            disabled={!draftName.trim()}
-            onClick={onSaveTheme}
-            className="inline-flex shrink-0 items-center gap-1.5 rounded-xl bg-primary-600 px-4 py-2 text-xs font-semibold text-white shadow-xs transition-colors hover:bg-primary-700 disabled:opacity-40 dark:bg-primary-500 dark:hover:bg-primary-400"
+      {!editingTheme && (
+        <div className="border-t border-slate-200 pt-3 dark:border-slate-800">
+          <label
+            htmlFor={inputId}
+            className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400"
           >
-            <Save className="h-3.5 w-3.5" />
-            Guardar tema
-          </button>
+            Guardar configuración actual como tema nuevo
+          </label>
+          <div className="flex flex-wrap gap-2">
+            <input
+              id={inputId}
+              type="text"
+              aria-label="Nombre del tema"
+              value={draftName}
+              onChange={(e) => onChangeDraftName(e.target.value)}
+              onKeyDown={(e) => {
+                if (e.key === "Enter") {
+                  e.preventDefault();
+                  onSaveTheme();
+                }
+              }}
+              placeholder=""
+              className="min-w-0 flex-1 rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 shadow-xs transition-colors focus:border-primary-500 focus:outline-none focus:ring-2 focus:ring-primary-500/30 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:focus:border-primary-400"
+            />
+            <button
+              type="button"
+              disabled={!draftName.trim()}
+              onClick={onSaveTheme}
+              className="inline-flex shrink-0 items-center gap-1.5 rounded-xl bg-primary-600 px-4 py-2 text-xs font-semibold text-white shadow-xs transition-colors hover:bg-primary-700 disabled:opacity-40 dark:bg-primary-500 dark:hover:bg-primary-400"
+            >
+              <Save className="h-3.5 w-3.5" />
+              Guardar tema
+            </button>
+          </div>
         </div>
-      </div>
+      )}
     </div>
   );
 }
@@ -834,6 +938,22 @@ export function SettingsPage({
   const [audioFolderError, setAudioFolderError] = useState<string | null>(null);
   const [themeNameDraft, setThemeNameDraft] = useState("");
   const [bibleThemeNameDraft, setBibleThemeNameDraft] = useState("");
+  const [hymnalEditingThemeId, setHymnalEditingThemeId] = useState<
+    string | null
+  >(null);
+  const [hymnalEditingThemeName, setHymnalEditingThemeName] = useState("");
+  const [bibleEditingThemeId, setBibleEditingThemeId] = useState<string | null>(
+    null
+  );
+  const [bibleEditingThemeName, setBibleEditingThemeName] = useState("");
+  const hymnalEditSnapshotRef = useRef<{
+    projectorStyle: HymnalProjectorStyle;
+    activeThemeId: string | null;
+  } | null>(null);
+  const bibleEditSnapshotRef = useRef<{
+    config: ProjectorConfig;
+    backgroundImage: string | null;
+  } | null>(null);
   const [hymnalPreviewMode, setHymnalPreviewMode] = useState<
     "stanza" | "cover"
   >("stanza");
@@ -860,6 +980,31 @@ export function SettingsPage({
       setActiveSection(initialSection);
     }
   }, [initialSection]);
+
+  useEffect(() => {
+    if (
+      bibleEditingThemeId &&
+      !hymnalConfig.savedThemes.some((theme) => theme.id === bibleEditingThemeId)
+    ) {
+      bibleEditSnapshotRef.current = null;
+      setBibleEditingThemeId(null);
+      setBibleEditingThemeName("");
+    }
+    if (
+      hymnalEditingThemeId &&
+      !hymnalConfig.savedThemes.some(
+        (theme) => theme.id === hymnalEditingThemeId
+      )
+    ) {
+      hymnalEditSnapshotRef.current = null;
+      setHymnalEditingThemeId(null);
+      setHymnalEditingThemeName("");
+    }
+  }, [
+    bibleEditingThemeId,
+    hymnalEditingThemeId,
+    hymnalConfig.savedThemes,
+  ]);
 
   useEffect(() => {
     let active = true;
@@ -1103,16 +1248,15 @@ export function SettingsPage({
     }
   }
 
-  function handleSaveBibleTheme() {
-    const trimmed = bibleThemeNameDraft.trim();
-    if (!trimmed) return;
-
-    const styleCopy: HymnalProjectorStyle = {
+  function buildBibleThemeStyle(
+    base?: HymnalProjectorStyle
+  ): HymnalProjectorStyle {
+    return {
       fontFamily: projectorConfig.fontFamily,
       backgroundColor: projectorConfig.backgroundColor,
       textColor: projectorConfig.textColor,
-      textAlign: "center",
-      alignCover: false,
+      textAlign: base?.textAlign ?? "center",
+      alignCover: base?.alignCover ?? false,
       backgroundImage: projectorBackgroundImage,
       backgroundVideo: projectorConfig.backgroundVideo,
       bgVideoLoop: projectorConfig.bgVideoLoop,
@@ -1123,10 +1267,16 @@ export function SettingsPage({
       bgSaturate: projectorConfig.bgSaturate,
       bgOverlayOpacity: projectorConfig.bgOverlayOpacity,
     };
+  }
+
+  function handleSaveBibleTheme() {
+    const trimmed = bibleThemeNameDraft.trim();
+    if (!trimmed) return;
 
     const existing = hymnalConfig.savedThemes.find(
       (theme) => theme.name.trim().toLowerCase() === trimmed.toLowerCase()
     );
+    const styleCopy = buildBibleThemeStyle(existing?.style);
 
     if (existing) {
       onChangeHymnalConfig({
@@ -1159,7 +1309,7 @@ export function SettingsPage({
     setBibleThemeNameDraft("");
   }
 
-  async function handleApplyBibleTheme(theme: HymnalTheme) {
+  async function applyBibleThemeToConfig(theme: HymnalTheme) {
     setBibleMediaError(null);
     const normalized = normalizeHymnalProjectorStyle(theme.style);
     onChangeProjectorConfig({
@@ -1179,6 +1329,84 @@ export function SettingsPage({
     });
     try {
       await onApplyBackgroundImageDataUrl(normalized.backgroundImage);
+    } catch (err) {
+      setBibleMediaError(String(err));
+    }
+  }
+
+  async function handleApplyBibleTheme(theme: HymnalTheme) {
+    if (bibleEditingThemeId) {
+      bibleEditSnapshotRef.current = null;
+      setBibleEditingThemeId(null);
+      setBibleEditingThemeName("");
+    }
+    await applyBibleThemeToConfig(theme);
+  }
+
+  async function handleStartEditBibleTheme(theme: HymnalTheme) {
+    if (bibleEditingThemeId === theme.id) return;
+    if (!bibleEditingThemeId) {
+      bibleEditSnapshotRef.current = {
+        config: projectorConfig,
+        backgroundImage: projectorBackgroundImage,
+      };
+    }
+    setBibleEditingThemeId(theme.id);
+    setBibleEditingThemeName(theme.name);
+    await applyBibleThemeToConfig(theme);
+  }
+
+  function handleSaveBibleThemeEdit() {
+    const trimmed = bibleEditingThemeName.trim();
+    if (!trimmed || !bibleEditingThemeId) return;
+
+    const existing = hymnalConfig.savedThemes.find(
+      (theme) => theme.id === bibleEditingThemeId
+    );
+    const styleCopy = buildBibleThemeStyle(existing?.style);
+
+    onChangeHymnalConfig({
+      ...hymnalConfig,
+      savedThemes: hymnalConfig.savedThemes.map((theme) =>
+        theme.id === bibleEditingThemeId
+          ? { ...theme, name: trimmed, style: styleCopy }
+          : theme
+      ),
+    });
+    onChangeProjectorConfig({
+      ...projectorConfig,
+      activeThemeId: bibleEditingThemeId,
+    });
+    bibleEditSnapshotRef.current = null;
+    setBibleEditingThemeId(null);
+    setBibleEditingThemeName("");
+  }
+
+  async function handleCancelEditBibleTheme() {
+    const snapshot = bibleEditSnapshotRef.current;
+    bibleEditSnapshotRef.current = null;
+    setBibleEditingThemeId(null);
+    setBibleEditingThemeName("");
+    if (!snapshot) return;
+
+    setBibleMediaError(null);
+    onChangeProjectorConfig({
+      ...projectorConfig,
+      fontFamily: snapshot.config.fontFamily,
+      backgroundColor: snapshot.config.backgroundColor,
+      textColor: snapshot.config.textColor,
+      backgroundVideo: snapshot.config.backgroundVideo,
+      bgVideoLoop: snapshot.config.bgVideoLoop,
+      bgVideoFade: snapshot.config.bgVideoFade,
+      bgBlur: snapshot.config.bgBlur,
+      bgBrightness: snapshot.config.bgBrightness,
+      bgContrast: snapshot.config.bgContrast,
+      bgSaturate: snapshot.config.bgSaturate,
+      bgOverlayOpacity: snapshot.config.bgOverlayOpacity,
+      activeThemeId: snapshot.config.activeThemeId,
+    });
+    try {
+      await onApplyBackgroundImageDataUrl(snapshot.backgroundImage);
     } catch (err) {
       setBibleMediaError(String(err));
     }
@@ -1219,8 +1447,61 @@ export function SettingsPage({
   }
 
   function handleApplyHymnalTheme(theme: HymnalTheme) {
+    if (hymnalEditingThemeId) {
+      hymnalEditSnapshotRef.current = null;
+      setHymnalEditingThemeId(null);
+      setHymnalEditingThemeName("");
+    }
     setHymnalMediaError(null);
     onChangeHymnalConfig(applyHymnalTheme(hymnalConfig, theme.id));
+  }
+
+  function handleStartEditHymnalTheme(theme: HymnalTheme) {
+    if (hymnalEditingThemeId === theme.id) return;
+    if (!hymnalEditingThemeId) {
+      hymnalEditSnapshotRef.current = {
+        projectorStyle: { ...hymnalConfig.projectorStyle },
+        activeThemeId: hymnalConfig.activeThemeId,
+      };
+    }
+    setHymnalEditingThemeId(theme.id);
+    setHymnalEditingThemeName(theme.name);
+    setHymnalMediaError(null);
+    onChangeHymnalConfig(applyHymnalTheme(hymnalConfig, theme.id));
+  }
+
+  function handleSaveHymnalThemeEdit() {
+    const trimmed = hymnalEditingThemeName.trim();
+    if (!trimmed || !hymnalEditingThemeId) return;
+
+    const styleCopy: HymnalProjectorStyle = { ...hymnalConfig.projectorStyle };
+    onChangeHymnalConfig({
+      ...hymnalConfig,
+      activeThemeId: hymnalEditingThemeId,
+      savedThemes: hymnalConfig.savedThemes.map((theme) =>
+        theme.id === hymnalEditingThemeId
+          ? { ...theme, name: trimmed, style: styleCopy }
+          : theme
+      ),
+    });
+    hymnalEditSnapshotRef.current = null;
+    setHymnalEditingThemeId(null);
+    setHymnalEditingThemeName("");
+  }
+
+  function handleCancelEditHymnalTheme() {
+    const snapshot = hymnalEditSnapshotRef.current;
+    hymnalEditSnapshotRef.current = null;
+    setHymnalEditingThemeId(null);
+    setHymnalEditingThemeName("");
+    setHymnalMediaError(null);
+    if (!snapshot) return;
+
+    onChangeHymnalConfig({
+      ...hymnalConfig,
+      projectorStyle: snapshot.projectorStyle,
+      activeThemeId: snapshot.activeThemeId,
+    });
   }
 
   function handleDeleteSharedTheme(themeId: string) {
@@ -1778,9 +2059,17 @@ export function SettingsPage({
                   inputId="bible-theme-name-input"
                   themes={hymnalConfig.savedThemes}
                   activeThemeId={projectorConfig.activeThemeId}
+                  editingThemeId={bibleEditingThemeId}
+                  editingName={bibleEditingThemeName}
+                  onChangeEditingName={setBibleEditingThemeName}
                   draftName={bibleThemeNameDraft}
                   onChangeDraftName={setBibleThemeNameDraft}
                   onApplyTheme={(theme) => void handleApplyBibleTheme(theme)}
+                  onStartEditTheme={(theme) =>
+                    void handleStartEditBibleTheme(theme)
+                  }
+                  onSaveEditTheme={handleSaveBibleThemeEdit}
+                  onCancelEditTheme={() => void handleCancelEditBibleTheme()}
                   onSaveTheme={handleSaveBibleTheme}
                   onDeleteTheme={handleDeleteSharedTheme}
                 />
@@ -2412,6 +2701,33 @@ export function SettingsPage({
                   }
                 />
 
+                <label className="block border-t border-slate-200 pt-5 dark:border-slate-800">
+                  <div className="mb-1 flex justify-between text-xs font-semibold text-slate-700 dark:text-slate-200">
+                    <span>Tamaño de la letra inferior</span>
+                    <span className="tabular-nums">
+                      {hymnalConfig.footerFontSize}%
+                    </span>
+                  </div>
+                  <p className="mb-2 text-[11px] text-slate-500 dark:text-slate-400">
+                    Ajusta el tamaño del número de himno, la estrofa y el título
+                    que aparecen en la parte inferior de las diapositivas.
+                  </p>
+                  <input
+                    type="range"
+                    min={60}
+                    max={200}
+                    step={5}
+                    value={hymnalConfig.footerFontSize}
+                    onChange={(e) =>
+                      onChangeHymnalConfig({
+                        ...hymnalConfig,
+                        footerFontSize: Number(e.target.value),
+                      })
+                    }
+                    className="w-full cursor-pointer accent-primary-600 dark:accent-primary-400"
+                  />
+                </label>
+
                 <div className="flex items-center justify-between gap-4 border-t border-slate-200 pt-5 dark:border-slate-800">
                   <div>
                     <p className="text-sm font-semibold text-slate-900 dark:text-slate-100">
@@ -2500,9 +2816,15 @@ export function SettingsPage({
                   inputId="hymnal-theme-name-input"
                   themes={hymnalConfig.savedThemes}
                   activeThemeId={hymnalConfig.activeThemeId}
+                  editingThemeId={hymnalEditingThemeId}
+                  editingName={hymnalEditingThemeName}
+                  onChangeEditingName={setHymnalEditingThemeName}
                   draftName={themeNameDraft}
                   onChangeDraftName={setThemeNameDraft}
                   onApplyTheme={handleApplyHymnalTheme}
+                  onStartEditTheme={handleStartEditHymnalTheme}
+                  onSaveEditTheme={handleSaveHymnalThemeEdit}
+                  onCancelEditTheme={handleCancelEditHymnalTheme}
                   onSaveTheme={handleSaveHymnalTheme}
                   onDeleteTheme={handleDeleteSharedTheme}
                 />
@@ -2714,11 +3036,14 @@ export function SettingsPage({
                           hymnalConfig.showCurrentStanza.stanzas) && (
                           <p
                             style={{
+                              fontSize: `${
+                                (0.75 * hymnalConfig.footerFontSize) / 100
+                              }rem`,
                               textShadow: hasHymnalBgMedia
                                 ? "0 2px 10px rgba(0, 0, 0, 0.55)"
                                 : "none",
                             }}
-                            className="relative z-10 mt-4 text-xs font-bold tracking-wide opacity-85"
+                            className="relative z-10 mt-4 font-bold tracking-wide opacity-85"
                           >
                             {[
                               hymnalConfig.showHymnNumber.stanzas

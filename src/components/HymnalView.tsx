@@ -77,6 +77,10 @@ import {
   hymnalStyleToProjectorStyle,
   ProjectedHymnSlide,
 } from "../services/projectorService";
+import type {
+  RemoteHymnalCommand,
+  RemoteHymnState,
+} from "../services/remoteService";
 import { isEditableTarget } from "../utils/shortcuts";
 import { CustomSelect } from "./CustomSelect";
 import {
@@ -113,6 +117,8 @@ interface HymnalViewProps {
   onToggleUseSlideImages?: (useSlideImages: boolean) => void;
   onPlaybackStateChange?: (playing: boolean) => void;
   onModalOpenChange?: (open: boolean) => void;
+  remoteCommand?: (RemoteHymnalCommand & { requestId: number }) | null;
+  onActiveHymnStateChange?: (state: RemoteHymnState | null) => void;
 }
 
 const VOLUME_STORAGE_KEY = "hymnal_audio_volume";
@@ -146,6 +152,7 @@ function buildProjectedSlidePayload(
     media_revision: mediaRevision,
     style: hymnalStyleToProjectorStyle(hymnalConfig.projectorStyle, isCover),
     show_footer_title: hymnalConfig.showFooterTitle,
+    footer_font_size: hymnalConfig.footerFontSize,
     show_hymn_number: isCover
       ? hymnalConfig.showHymnNumber.cover
       : hymnalConfig.showHymnNumber.stanzas,
@@ -192,7 +199,10 @@ export function HymnalView({
   onToggleUseSlideImages,
   onPlaybackStateChange,
   onModalOpenChange,
+  remoteCommand,
+  onActiveHymnStateChange,
 }: HymnalViewProps) {
+  const lastRemoteRequestIdRef = useRef<number | null>(null);
   const [manifest, setManifest] = useState<HymnalManifest | null>(null);
   const [loadingManifest, setLoadingManifest] = useState(true);
   const [manifestError, setManifestError] = useState<string | null>(null);
@@ -1195,6 +1205,74 @@ export function HymnalView({
     setActivePlaylistContext(null);
     handleStopAudio();
   }, [stopSignal, handleStopAudio]);
+
+  useEffect(() => {
+    if (!onActiveHymnStateChange) return;
+    if (!selectedHymn) {
+      onActiveHymnStateChange(null);
+      return;
+    }
+    onActiveHymnStateChange({
+      number: selectedHymn.number,
+      padded_number: selectedHymn.paddedNumber,
+      title: selectedHymn.title,
+      bible_reference: selectedHymn.bibleReference,
+      active_slide_index: activeSlideIndex,
+      is_playing: isPlaying,
+      is_live: isHymnLive,
+      slides: selectedHymn.slides.map((slide) => ({
+        index: slide.index,
+        kind: slide.kind,
+        label: slide.label,
+        lines: slide.lines,
+        text: slide.text,
+      })),
+    });
+  }, [
+    onActiveHymnStateChange,
+    selectedHymn,
+    activeSlideIndex,
+    isPlaying,
+    isHymnLive,
+  ]);
+
+  useEffect(() => {
+    if (!remoteCommand || !manifest) return;
+    if (lastRemoteRequestIdRef.current === remoteCommand.requestId) return;
+    lastRemoteRequestIdRef.current = remoteCommand.requestId;
+
+    if (remoteCommand.action === "select_hymn") {
+      const hymn = hymnsByNumber.get(remoteCommand.hymn_number);
+      if (!hymn) return;
+      loadHymnSelection(hymn, {
+        playlistContext: null,
+        variantIndex: -1,
+        stopAtMs: null,
+        stopAtSlideIndex: null,
+        stopFadeEnabled: true,
+        stopFadeDurationMs: 2000,
+        autoPlay: Boolean(remoteCommand.auto_play),
+        projectOnLoad: projectorEnabled,
+      });
+    } else if (remoteCommand.action === "select_slide") {
+      handleSelectSlide(remoteCommand.slide_index, { fromProjectClick: true });
+    } else if (remoteCommand.action === "playback") {
+      if (remoteCommand.playback_action === "toggle_play") {
+        void handleTogglePlayPause();
+      } else if (remoteCommand.playback_action === "stop") {
+        handleStopAudio();
+      }
+    }
+  }, [
+    remoteCommand,
+    manifest,
+    hymnsByNumber,
+    loadHymnSelection,
+    projectorEnabled,
+    handleSelectSlide,
+    handleTogglePlayPause,
+    handleStopAudio,
+  ]);
 
   const handleAudioEnded = useCallback(
     (fromScheduledStop = false) => {
@@ -3223,7 +3301,14 @@ export function HymnalView({
                         (hymnalConfig.showHymnNumber.stanzas ||
                           hymnalConfig.showFooterTitle ||
                           hymnalConfig.showCurrentStanza.stanzas) && (
-                          <div className="flex shrink-0 items-center justify-between gap-3 border-t border-slate-100 pt-2 text-xs font-medium text-slate-500 dark:border-slate-800 dark:text-slate-400">
+                          <div
+                            style={{
+                              fontSize: `${
+                                (0.75 * hymnalConfig.footerFontSize) / 100
+                              }rem`,
+                            }}
+                            className="flex shrink-0 items-center justify-between gap-3 border-t border-slate-100 pt-2 font-medium text-slate-500 dark:border-slate-800 dark:text-slate-400"
+                          >
                             {(hymnalConfig.showHymnNumber.stanzas ||
                               hymnalConfig.showFooterTitle) && (
                               <span className="truncate">

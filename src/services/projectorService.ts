@@ -78,6 +78,7 @@ export interface ProjectedHymnSlide {
   media_revision?: number | null;
   style?: ProjectorStyle | null;
   show_footer_title?: boolean | null;
+  footer_font_size?: number | null;
   show_hymn_number?: boolean | null;
   show_current_stanza?: boolean | null;
   slide_fade_transition?: boolean | null;

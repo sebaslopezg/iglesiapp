@@ -1,0 +1,1562 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>IglesiApp — Control Remoto</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-muted: #f1f5f9;
+      --text: #0f172a;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --input-border: #cbd5e1;
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --primary-soft: #eff6ff;
+      --primary-soft-text: #1d4ed8;
+      --success: #059669;
+      --success-soft: #ecfdf5;
+      --success-text: #065f46;
+      --warning: #d97706;
+      --warning-soft: #fffbeb;
+      --warning-text: #92400e;
+      --danger: #dc2626;
+      --danger-soft: #fef2f2;
+      --danger-text: #991b1b;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+    }
+
+    html.dark {
+      --bg: #020617;
+      --surface: #0f172a;
+      --surface-muted: #1e293b;
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
+      --border: #1e293b;
+      --input-border: #334155;
+      --primary: #3b82f6;
+      --primary-hover: #60a5fa;
+      --primary-soft: rgba(30, 58, 138, 0.38);
+      --primary-soft-text: #93c5fd;
+      --success: #10b981;
+      --success-soft: rgba(6, 78, 59, 0.45);
+      --success-text: #6ee7b7;
+      --warning: #f59e0b;
+      --warning-soft: rgba(120, 53, 15, 0.45);
+      --warning-text: #fcd34d;
+      --danger: #ef4444;
+      --danger-soft: rgba(127, 29, 29, 0.45);
+      --danger-text: #fca5a5;
+      --shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 16px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+    }
+
+    .connect-screen {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .connect-card {
+      width: 100%;
+      max-width: 420px;
+      padding: 24px;
+    }
+
+    .brand-title {
+      margin: 0 0 6px 0;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      margin: 0 0 20px 0;
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+
+    input[type="text"],
+    input[type="search"],
+    select {
+      width: 100%;
+      border: 1px solid var(--input-border);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 15px;
+      font-family: inherit;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+
+    input:focus,
+    select:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.25);
+    }
+
+    button {
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      padding: 9px 14px;
+      cursor: pointer;
+      transition: background 0.15s, border-color 0.15s, opacity 0.15s;
+    }
+
+    button:hover:not(:disabled) {
+      background: var(--surface-muted);
+    }
+
+    button:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      background: var(--primary-hover);
+      border-color: var(--primary-hover);
+    }
+
+    .btn-danger {
+      background: var(--danger-soft);
+      border-color: var(--danger);
+      color: var(--danger-text);
+    }
+
+    .btn-full {
+      width: 100%;
+      margin-top: 12px;
+      padding: 11px 16px;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 16px;
+    }
+
+    .topbar-inner {
+      max-width: 780px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .topbar-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .device-meta {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .status-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--success);
+      flex-shrink: 0;
+    }
+
+    .status-dot.reconnecting {
+      background: var(--warning);
+    }
+
+    .device-label {
+      font-weight: 700;
+      font-size: 14px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .status-text {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .btn-sm {
+      font-size: 12px;
+      padding: 6px 10px;
+      border-radius: 10px;
+    }
+
+    .segmented {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4px;
+      background: var(--surface-muted);
+      border: 1px solid var(--border);
+      padding: 4px;
+      border-radius: 12px;
+    }
+
+    .segmented button {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      padding: 8px 12px;
+      border-radius: 9px;
+    }
+
+    .segmented button.active {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .badge-success {
+      background: var(--success-soft);
+      color: var(--success-text);
+    }
+
+    .badge-warning {
+      background: var(--warning-soft);
+      color: var(--warning-text);
+    }
+
+    .badge-danger {
+      background: var(--danger-soft);
+      color: var(--danger-text);
+    }
+
+    .stack {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .live-ref {
+      font-size: 18px;
+      font-weight: 700;
+      margin: 4px 0;
+    }
+
+    .live-version {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--primary-soft-text);
+      background: var(--primary-soft);
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+
+    .live-text {
+      margin: 8px 0 0 0;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .row-between {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn-row > button {
+      flex: 1 1 120px;
+    }
+
+    .search-row {
+      display: flex;
+      gap: 8px;
+    }
+
+    .search-row input {
+      flex: 1;
+    }
+
+    .selectors-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    @media (max-width: 560px) {
+      .selectors-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+      .selectors-grid > div:first-child {
+        grid-column: 1 / -1;
+      }
+    }
+
+    .verse-list,
+    .results-list,
+    .slides-list,
+    .catalog-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .verse-item {
+      width: 100%;
+      text-align: left;
+      padding: 12px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 1.55;
+    }
+
+    .verse-item.active {
+      background: var(--primary-soft);
+      border-color: var(--primary);
+      border-left: 4px solid var(--primary);
+    }
+
+    .verse-num {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--primary-soft-text);
+      vertical-align: super;
+      margin-right: 6px;
+    }
+
+    .result-ref {
+      display: block;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--primary-soft-text);
+      margin-bottom: 4px;
+    }
+
+    .hymn-header-num {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--primary-soft-text);
+      background: var(--primary-soft);
+      padding: 3px 9px;
+      border-radius: 8px;
+    }
+
+    .hymn-title {
+      margin: 6px 0 2px 0;
+      font-size: 20px;
+      font-weight: 700;
+    }
+
+    .hymn-ref {
+      margin: 0;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .slide-card {
+      width: 100%;
+      text-align: left;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      padding: 14px;
+      font-weight: 400;
+    }
+
+    .slide-card.readonly {
+      cursor: default;
+    }
+
+    .slide-card.readonly:hover {
+      background: var(--surface);
+    }
+
+    .slide-card.active {
+      background: var(--primary-soft);
+      border-color: var(--primary);
+      border-left: 4px solid var(--primary);
+    }
+
+    .slide-card.active.readonly:hover {
+      background: var(--primary-soft);
+    }
+
+    .slide-label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .slide-card.active .slide-label {
+      color: var(--primary-soft-text);
+    }
+
+    .slide-line {
+      display: block;
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--text);
+    }
+
+    .catalog-scroll {
+      max-height: 260px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-top: 8px;
+    }
+
+    .catalog-item {
+      width: 100%;
+      text-align: left;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 12px;
+      font-weight: 500;
+    }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 20px;
+      transform: translateX(-50%);
+      max-width: calc(100vw - 32px);
+      background: var(--text);
+      color: var(--surface);
+      padding: 10px 16px;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      z-index: 50;
+      text-align: center;
+    }
+
+    .toast.error {
+      background: var(--danger);
+      color: #ffffff;
+    }
+
+    .empty-state {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 14px;
+      padding: 20px 12px;
+    }
+
+    .section-title {
+      margin: 0 0 8px 0;
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+    }
+
+    .error-msg {
+      margin-top: 10px;
+      font-size: 13px;
+      color: var(--danger-text);
+      background: var(--danger-soft);
+      padding: 8px 12px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+  <section id="connectScreen" class="connect-screen">
+    <div class="card connect-card">
+      <div class="row-between" style="margin-bottom: 12px;">
+        <h1 class="brand-title" style="margin:0;">IglesiApp — Control Remoto</h1>
+        <button id="themeToggleConnect" type="button" class="btn-sm" aria-label="Cambiar tema">Tema</button>
+      </div>
+      <p class="subtitle">Ingresa un nombre para identificar este dispositivo ante el host.</p>
+      <form id="connectForm">
+        <label for="deviceName">Nombre del dispositivo</label>
+        <input id="deviceName" type="text" maxlength="40" placeholder="" required autocomplete="off" />
+        <div id="connectError" class="error-msg hidden"></div>
+        <button id="connectBtn" type="submit" class="btn-primary btn-full">Conectar</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="kickedScreen" class="connect-screen hidden">
+    <div class="card connect-card">
+      <h1 class="brand-title">Conexión finalizada</h1>
+      <p id="kickedReason" class="subtitle">Has sido expulsado por el host.</p>
+      <button id="reconnectAfterKickBtn" type="button" class="btn-primary btn-full">Volver a conectar</button>
+    </div>
+  </section>
+
+  <div id="appShell" class="hidden">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="topbar-row">
+          <div class="device-meta">
+            <span id="statusDot" class="status-dot"></span>
+            <div style="min-width:0;">
+              <div id="headerDeviceName" class="device-label"></div>
+              <div id="statusText" class="status-text">Conectado</div>
+            </div>
+          </div>
+          <div class="topbar-actions">
+            <button id="themeToggleApp" type="button" class="btn-sm">Tema</button>
+            <button id="disconnectBtn" type="button" class="btn-sm">Desconectar</button>
+          </div>
+        </div>
+        <nav class="segmented" aria-label="Secciones">
+          <button id="tabBibleBtn" type="button" class="active">Biblia</button>
+          <button id="tabHymnalBtn" type="button">Himnario</button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section id="bibleView" class="stack">
+        <div class="card">
+          <div class="row-between">
+            <span class="section-title" style="margin:0;">En vivo en el host</span>
+            <span id="biblePermBadge" class="badge badge-success">Control habilitado</span>
+          </div>
+          <div id="liveBibleContent" style="margin-top: 8px;">
+            <p class="empty-state" style="padding: 8px 0;">No hay ningún versículo activo en este momento.</p>
+          </div>
+          <div id="bibleNavControls" class="btn-row" style="margin-top: 12px;">
+            <button id="prevVerseBtn" type="button">Anterior</button>
+            <button id="nextVerseBtn" type="button" class="btn-primary">Siguiente</button>
+          </div>
+        </div>
+
+        <div class="card stack">
+          <form id="bibleSearchForm">
+            <label for="bibleSearch">Buscar cita o texto</label>
+            <div class="search-row">
+              <input id="bibleSearch" type="search" placeholder="" autocomplete="off" />
+              <button type="submit" class="btn-primary">Buscar</button>
+            </div>
+          </form>
+
+          <div class="selectors-grid">
+            <div>
+              <label for="versionSelect">Versión</label>
+              <select id="versionSelect"></select>
+            </div>
+            <div>
+              <label for="bookSelect">Libro</label>
+              <select id="bookSelect"></select>
+            </div>
+            <div>
+              <label for="chapterSelect">Capítulo</label>
+              <select id="chapterSelect"></select>
+            </div>
+          </div>
+
+          <div id="bibleSearchResultsWrap" class="hidden">
+            <div class="row-between" style="margin-bottom: 8px;">
+              <span class="section-title" style="margin:0;">Resultados de búsqueda</span>
+              <button id="clearSearchBtn" type="button" class="btn-sm">Cerrar</button>
+            </div>
+            <div id="bibleSearchResults" class="results-list"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2 id="chapterHeading" class="section-title">Versículos</h2>
+          <div id="bibleVerseList" class="verse-list">
+            <p class="empty-state">Cargando Biblia...</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="hymnalView" class="stack hidden">
+        <div class="card">
+          <div class="row-between">
+            <span class="section-title" style="margin:0;">Himno actual</span>
+            <span id="hymnalPermBadge" class="badge badge-warning">Solo lectura — sin permiso para cambiar himnos</span>
+          </div>
+          <div id="liveHymnHeader" style="margin-top: 8px;">
+            <p class="empty-state" style="padding: 8px 0;">No hay ningún himno activo en este momento.</p>
+          </div>
+          <div id="hymnalPlaybackControls" class="btn-row hidden" style="margin-top: 12px;">
+            <button id="prevSlideBtn" type="button">Estrofa anterior</button>
+            <button id="nextSlideBtn" type="button">Estrofa siguiente</button>
+            <button id="togglePlayBtn" type="button" class="btn-primary">Reproducir</button>
+            <button id="stopHymnBtn" type="button" class="btn-danger">Detener</button>
+          </div>
+        </div>
+
+        <div id="hymnalSearchCard" class="card hidden">
+          <label for="hymnSearch">Cambiar himno (número o título)</label>
+          <input id="hymnSearch" type="search" placeholder="" autocomplete="off" />
+          <div id="hymnCatalogList" class="catalog-scroll"></div>
+        </div>
+
+        <div class="card">
+          <h2 class="section-title">Letra del himno</h2>
+          <div id="hymnSlidesList" class="slides-list">
+            <p class="empty-state">No hay ningún himno activo en este momento.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      "use strict";
+
+      const NAME_KEY = "iglesiapp_remote_name";
+      const THEME_KEY = "iglesiapp_remote_theme";
+
+      const state = {
+        ws: null,
+        clientName: "",
+        clientId: null,
+        connected: false,
+        kicked: false,
+        manualDisconnect: false,
+        reconnectTimer: null,
+        permissions: {
+          can_control_bible: true,
+          can_control_hymnal: false,
+        },
+        live: {
+          active_mode: "none",
+          bible: null,
+          hymnal: null,
+        },
+        books: [],
+        versions: [],
+        chapters: [],
+        verses: [],
+        selectedVersionId: "",
+        selectedBook: 1,
+        selectedChapter: 1,
+        hymnCatalog: [],
+        lastActiveHymnKey: "",
+        bibleLoaded: false,
+        catalogLoaded: false,
+      };
+
+      const el = {
+        connectScreen: document.getElementById("connectScreen"),
+        connectForm: document.getElementById("connectForm"),
+        deviceName: document.getElementById("deviceName"),
+        connectError: document.getElementById("connectError"),
+        connectBtn: document.getElementById("connectBtn"),
+        kickedScreen: document.getElementById("kickedScreen"),
+        kickedReason: document.getElementById("kickedReason"),
+        reconnectAfterKickBtn: document.getElementById("reconnectAfterKickBtn"),
+        appShell: document.getElementById("appShell"),
+        statusDot: document.getElementById("statusDot"),
+        statusText: document.getElementById("statusText"),
+        headerDeviceName: document.getElementById("headerDeviceName"),
+        disconnectBtn: document.getElementById("disconnectBtn"),
+        themeToggleConnect: document.getElementById("themeToggleConnect"),
+        themeToggleApp: document.getElementById("themeToggleApp"),
+        tabBibleBtn: document.getElementById("tabBibleBtn"),
+        tabHymnalBtn: document.getElementById("tabHymnalBtn"),
+        bibleView: document.getElementById("bibleView"),
+        hymnalView: document.getElementById("hymnalView"),
+        biblePermBadge: document.getElementById("biblePermBadge"),
+        liveBibleContent: document.getElementById("liveBibleContent"),
+        bibleNavControls: document.getElementById("bibleNavControls"),
+        prevVerseBtn: document.getElementById("prevVerseBtn"),
+        nextVerseBtn: document.getElementById("nextVerseBtn"),
+        bibleSearchForm: document.getElementById("bibleSearchForm"),
+        bibleSearch: document.getElementById("bibleSearch"),
+        versionSelect: document.getElementById("versionSelect"),
+        bookSelect: document.getElementById("bookSelect"),
+        chapterSelect: document.getElementById("chapterSelect"),
+        bibleSearchResultsWrap: document.getElementById("bibleSearchResultsWrap"),
+        bibleSearchResults: document.getElementById("bibleSearchResults"),
+        clearSearchBtn: document.getElementById("clearSearchBtn"),
+        chapterHeading: document.getElementById("chapterHeading"),
+        bibleVerseList: document.getElementById("bibleVerseList"),
+        hymnalPermBadge: document.getElementById("hymnalPermBadge"),
+        liveHymnHeader: document.getElementById("liveHymnHeader"),
+        hymnalPlaybackControls: document.getElementById("hymnalPlaybackControls"),
+        prevSlideBtn: document.getElementById("prevSlideBtn"),
+        nextSlideBtn: document.getElementById("nextSlideBtn"),
+        togglePlayBtn: document.getElementById("togglePlayBtn"),
+        stopHymnBtn: document.getElementById("stopHymnBtn"),
+        hymnalSearchCard: document.getElementById("hymnalSearchCard"),
+        hymnSearch: document.getElementById("hymnSearch"),
+        hymnCatalogList: document.getElementById("hymnCatalogList"),
+        hymnSlidesList: document.getElementById("hymnSlidesList"),
+        toast: document.getElementById("toast"),
+      };
+
+      let toastTimer = null;
+
+      function applyTheme(dark) {
+        document.documentElement.classList.toggle("dark", dark);
+        localStorage.setItem(THEME_KEY, dark ? "dark" : "light");
+      }
+
+      function initTheme() {
+        const saved = localStorage.getItem(THEME_KEY);
+        if (saved === "dark") {
+          applyTheme(true);
+        } else if (saved === "light") {
+          applyTheme(false);
+        } else {
+          const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+          applyTheme(prefersDark);
+        }
+      }
+
+      function toggleTheme() {
+        applyTheme(!document.documentElement.classList.contains("dark"));
+      }
+
+      function showToast(message, isError) {
+        el.toast.textContent = message;
+        el.toast.classList.toggle("error", Boolean(isError));
+        el.toast.classList.remove("hidden");
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          el.toast.classList.add("hidden");
+        }, 3500);
+      }
+
+      function normalizeText(value) {
+        return String(value || "")
+          .normalize("NFD")
+          .replace(/[\u0300-\u036f]/g, "")
+          .toLowerCase()
+          .trim();
+      }
+
+      function detectDeviceType() {
+        return /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent || "") ? "mobile" : "desktop";
+      }
+
+      function parseBibleRef(query) {
+        const cleaned = String(query || "").trim();
+        if (!cleaned) return null;
+        const match = cleaned.match(/^(.+?)\s+(\d+)(?::(\d+)(?:-(\d+))?)?$/);
+        if (!match) return null;
+        const rawBook = normalizeText(match[1]);
+        const chapter = Number(match[2]);
+        const verseStart = match[3] ? Number(match[3]) : undefined;
+        const verseEnd = match[4] ? Number(match[4]) : verseStart;
+
+        const book = state.books.find(function (b) {
+          const name = normalizeText(b.name);
+          if (name === rawBook || name.startsWith(rawBook)) return true;
+          return Array.isArray(b.aliases) && b.aliases.some(function (a) {
+            return normalizeText(a) === rawBook;
+          });
+        });
+
+        if (!book) return null;
+        return {
+          bookNumber: book.number,
+          chapter: chapter,
+          verseStart: verseStart,
+          verseEnd: verseEnd,
+        };
+      }
+
+      function sendWs(payload) {
+        if (state.ws && state.ws.readyState === WebSocket.OPEN) {
+          state.ws.send(JSON.stringify(payload));
+          return true;
+        }
+        return false;
+      }
+
+      function clearReconnectTimer() {
+        if (state.reconnectTimer) {
+          clearTimeout(state.reconnectTimer);
+          state.reconnectTimer = null;
+        }
+      }
+
+      function setConnectionStatus(connected, label) {
+        state.connected = connected;
+        el.statusDot.classList.toggle("reconnecting", !connected);
+        el.statusText.textContent = label || (connected ? "Conectado" : "Reconectando...");
+      }
+
+      function showConnectScreen(errorMessage) {
+        el.appShell.classList.add("hidden");
+        el.kickedScreen.classList.add("hidden");
+        el.connectScreen.classList.remove("hidden");
+        if (errorMessage) {
+          el.connectError.textContent = errorMessage;
+          el.connectError.classList.remove("hidden");
+        } else {
+          el.connectError.classList.add("hidden");
+        }
+      }
+
+      function showKickedScreen(reason) {
+        el.appShell.classList.add("hidden");
+        el.connectScreen.classList.add("hidden");
+        el.kickedReason.textContent = reason || "Has sido expulsado por el host.";
+        el.kickedScreen.classList.remove("hidden");
+      }
+
+      function showAppShell() {
+        el.connectScreen.classList.add("hidden");
+        el.kickedScreen.classList.add("hidden");
+        el.appShell.classList.remove("hidden");
+        el.headerDeviceName.textContent = state.clientName;
+      }
+
+      function switchTab(tab) {
+        const isBible = tab === "bible";
+        el.tabBibleBtn.classList.toggle("active", isBible);
+        el.tabHymnalBtn.classList.toggle("active", !isBible);
+        el.bibleView.classList.toggle("hidden", !isBible);
+        el.hymnalView.classList.toggle("hidden", isBible);
+      }
+
+      function renderPermissions() {
+        const canBible = Boolean(state.permissions.can_control_bible);
+        const canHymn = Boolean(state.permissions.can_control_hymnal);
+
+        el.biblePermBadge.textContent = canBible ? "Control habilitado" : "Solo lectura";
+        el.biblePermBadge.className = "badge " + (canBible ? "badge-success" : "badge-warning");
+        el.prevVerseBtn.disabled = !canBible;
+        el.nextVerseBtn.disabled = !canBible;
+
+        el.hymnalPermBadge.textContent = canHymn
+          ? "Control habilitado"
+          : "Solo lectura — sin permiso para cambiar himnos";
+        el.hymnalPermBadge.className = "badge " + (canHymn ? "badge-success" : "badge-warning");
+        el.hymnalPlaybackControls.classList.toggle("hidden", !canHymn);
+        el.hymnalSearchCard.classList.toggle("hidden", !canHymn);
+
+        renderVerses();
+        renderHymnal();
+      }
+
+      function renderLiveBible() {
+        const bible = state.live.bible;
+        el.liveBibleContent.innerHTML = "";
+        if (!bible) {
+          const p = document.createElement("p");
+          p.className = "empty-state";
+          p.style.padding = "8px 0";
+          p.textContent = "No hay ningún versículo activo en este momento.";
+          el.liveBibleContent.appendChild(p);
+          return;
+        }
+        const top = document.createElement("div");
+        top.className = "row-between";
+        const ref = document.createElement("div");
+        ref.className = "live-ref";
+        ref.textContent = bible.reference;
+        const ver = document.createElement("span");
+        ver.className = "live-version";
+        ver.textContent = bible.version_id;
+        top.appendChild(ref);
+        top.appendChild(ver);
+
+        const text = document.createElement("p");
+        text.className = "live-text";
+        text.textContent = bible.text;
+
+        el.liveBibleContent.appendChild(top);
+        el.liveBibleContent.appendChild(text);
+      }
+
+      function getBookName(bookNum) {
+        const found = state.books.find(function (b) { return b.number === bookNum; });
+        return found ? found.name : "Libro " + bookNum;
+      }
+
+      function renderVerses() {
+        el.chapterHeading.textContent = getBookName(state.selectedBook) + " " + state.selectedChapter;
+        el.bibleVerseList.innerHTML = "";
+        if (!state.versions.length) {
+          const p = document.createElement("p");
+          p.className = "empty-state";
+          p.textContent = "No hay versiones de la Biblia instaladas en el host.";
+          el.bibleVerseList.appendChild(p);
+          return;
+        }
+        if (!state.verses.length) {
+          const p = document.createElement("p");
+          p.className = "empty-state";
+          p.textContent = "No se encontraron versículos para este capítulo.";
+          el.bibleVerseList.appendChild(p);
+          return;
+        }
+
+        const activeBible = state.live.bible;
+        const canControl = Boolean(state.permissions.can_control_bible);
+
+        state.verses.forEach(function (v) {
+          const isActive = Boolean(
+            activeBible &&
+            activeBible.book === v.book &&
+            activeBible.chapter === v.chapter &&
+            v.verse >= activeBible.verse_start &&
+            v.verse <= activeBible.verse_end
+          );
+
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "verse-item" + (isActive ? " active" : "");
+          if (!canControl) {
+            btn.disabled = true;
+          }
+
+          const num = document.createElement("span");
+          num.className = "verse-num";
+          num.textContent = String(v.verse);
+          btn.appendChild(num);
+          btn.appendChild(document.createTextNode(v.text));
+
+          btn.addEventListener("click", function () {
+            if (!state.permissions.can_control_bible) return;
+            sendWs({
+              type: "bible_select_verse",
+              version_id: state.selectedVersionId,
+              book: v.book,
+              chapter: v.chapter,
+              verse: v.verse,
+              verse_end: v.verse,
+            });
+          });
+
+          el.bibleVerseList.appendChild(btn);
+        });
+      }
+
+      function renderHymnal() {
+        const hymn = state.live.hymnal;
+        const canControl = Boolean(state.permissions.can_control_hymnal);
+
+        el.liveHymnHeader.innerHTML = "";
+        el.hymnSlidesList.innerHTML = "";
+
+        if (!hymn) {
+          const p1 = document.createElement("p");
+          p1.className = "empty-state";
+          p1.style.padding = "8px 0";
+          p1.textContent = "No hay ningún himno activo en este momento.";
+          el.liveHymnHeader.appendChild(p1);
+
+          const p2 = document.createElement("p");
+          p2.className = "empty-state";
+          p2.textContent = "No hay ningún himno activo en este momento.";
+          el.hymnSlidesList.appendChild(p2);
+
+          el.prevSlideBtn.disabled = true;
+          el.nextSlideBtn.disabled = true;
+          el.togglePlayBtn.disabled = true;
+          el.stopHymnBtn.disabled = true;
+          el.togglePlayBtn.textContent = "Reproducir";
+          return;
+        }
+
+        const badge = document.createElement("span");
+        badge.className = "hymn-header-num";
+        badge.textContent = "#" + hymn.padded_number;
+        const title = document.createElement("h3");
+        title.className = "hymn-title";
+        title.textContent = hymn.title;
+
+        el.liveHymnHeader.appendChild(badge);
+        el.liveHymnHeader.appendChild(title);
+        if (hymn.bible_reference) {
+          const ref = document.createElement("p");
+          ref.className = "hymn-ref";
+          ref.textContent = hymn.bible_reference;
+          el.liveHymnHeader.appendChild(ref);
+        }
+
+        el.prevSlideBtn.disabled = !canControl || hymn.active_slide_index <= 0;
+        el.nextSlideBtn.disabled = !canControl || hymn.active_slide_index >= hymn.slides.length - 1;
+        el.togglePlayBtn.disabled = !canControl;
+        el.stopHymnBtn.disabled = !canControl;
+        el.togglePlayBtn.textContent = hymn.is_playing ? "Pausar" : "Reproducir";
+
+        let activeNode = null;
+        hymn.slides.forEach(function (slide, idx) {
+          const isActive = idx === hymn.active_slide_index;
+          const node = document.createElement(canControl ? "button" : "div");
+          if (canControl) {
+            node.type = "button";
+            node.addEventListener("click", function () {
+              if (!state.permissions.can_control_hymnal) return;
+              sendWs({
+                type: "hymnal_select_slide",
+                slide_index: idx,
+              });
+            });
+          }
+          node.className = "slide-card" + (isActive ? " active" : "") + (canControl ? "" : " readonly");
+
+          const lbl = document.createElement("span");
+          lbl.className = "slide-label";
+          lbl.textContent = slide.label;
+          node.appendChild(lbl);
+
+          const lines = Array.isArray(slide.lines) && slide.lines.length ? slide.lines : String(slide.text || "").split("\n");
+          lines.forEach(function (lineText) {
+            const line = document.createElement("span");
+            line.className = "slide-line";
+            line.textContent = lineText;
+            node.appendChild(line);
+          });
+
+          if (isActive) activeNode = node;
+          el.hymnSlidesList.appendChild(node);
+        });
+
+        const key = hymn.number + ":" + hymn.active_slide_index;
+        if (activeNode && key !== state.lastActiveHymnKey) {
+          state.lastActiveHymnKey = key;
+          if (!el.hymnalView.classList.contains("hidden")) {
+            activeNode.scrollIntoView({ behavior: "smooth", block: "center" });
+          }
+        }
+      }
+
+      function renderHymnCatalog() {
+        const query = normalizeText(el.hymnSearch.value);
+        const filtered = state.hymnCatalog.filter(function (item) {
+          if (!query) return true;
+          const numStr = String(item.number);
+          return (
+            numStr === query ||
+            numStr.startsWith(query) ||
+            item.padded_number.includes(query) ||
+            normalizeText(item.title).includes(query)
+          );
+        }).slice(0, 60);
+
+        el.hymnCatalogList.innerHTML = "";
+        if (!filtered.length) {
+          const p = document.createElement("p");
+          p.className = "empty-state";
+          p.style.padding = "10px";
+          p.textContent = state.hymnCatalog.length ? "Sin resultados." : "Catálogo no disponible.";
+          el.hymnCatalogList.appendChild(p);
+          return;
+        }
+
+        filtered.forEach(function (item) {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "catalog-item";
+
+          const num = document.createElement("span");
+          num.className = "hymn-header-num";
+          num.textContent = item.padded_number;
+          const title = document.createElement("span");
+          title.textContent = item.title;
+
+          btn.appendChild(num);
+          btn.appendChild(title);
+          btn.addEventListener("click", function () {
+            if (!state.permissions.can_control_hymnal) return;
+            sendWs({
+              type: "hymnal_select_hymn",
+              hymn_number: item.number,
+              auto_play: false,
+            });
+            showToast("Himno #" + item.padded_number + " enviado al host");
+          });
+          el.hymnCatalogList.appendChild(btn);
+        });
+      }
+
+      async function fetchJson(url) {
+        const res = await fetch(url);
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        return res.json();
+      }
+
+      async function loadChapters() {
+        if (!state.selectedVersionId) return;
+        try {
+          const chapters = await fetchJson(
+            "/api/bible/chapters?version_id=" +
+              encodeURIComponent(state.selectedVersionId) +
+              "&book=" +
+              encodeURIComponent(state.selectedBook)
+          );
+          state.chapters = Array.isArray(chapters) ? chapters : [];
+          el.chapterSelect.innerHTML = "";
+          state.chapters.forEach(function (ch) {
+            const opt = document.createElement("option");
+            opt.value = String(ch);
+            opt.textContent = String(ch);
+            el.chapterSelect.appendChild(opt);
+          });
+          if (!state.chapters.includes(state.selectedChapter)) {
+            state.selectedChapter = state.chapters[0] || 1;
+          }
+          el.chapterSelect.value = String(state.selectedChapter);
+        } catch {
+          state.chapters = [];
+        }
+      }
+
+      async function loadVerses() {
+        if (!state.selectedVersionId) {
+          state.verses = [];
+          renderVerses();
+          return;
+        }
+        try {
+          const verses = await fetchJson(
+            "/api/bible/verses?version_id=" +
+              encodeURIComponent(state.selectedVersionId) +
+              "&book=" +
+              encodeURIComponent(state.selectedBook) +
+              "&chapter=" +
+              encodeURIComponent(state.selectedChapter)
+          );
+          state.verses = Array.isArray(verses) ? verses : [];
+          renderVerses();
+        } catch {
+          state.verses = [];
+          renderVerses();
+        }
+      }
+
+      async function loadInitialBibleData() {
+        if (state.bibleLoaded) return;
+        try {
+          const [books, versions] = await Promise.all([
+            fetchJson("/api/bible/books"),
+            fetchJson("/api/bible/versions"),
+          ]);
+          state.books = Array.isArray(books) ? books : [];
+          state.versions = Array.isArray(versions) ? versions : [];
+
+          el.bookSelect.innerHTML = "";
+          state.books.forEach(function (b) {
+            const opt = document.createElement("option");
+            opt.value = String(b.number);
+            opt.textContent = b.name;
+            el.bookSelect.appendChild(opt);
+          });
+
+          el.versionSelect.innerHTML = "";
+          state.versions.forEach(function (v) {
+            const opt = document.createElement("option");
+            opt.value = v.id;
+            opt.textContent = v.id + " — " + v.name;
+            el.versionSelect.appendChild(opt);
+          });
+
+          if (state.live.bible && state.versions.some(function (v) { return v.id === state.live.bible.version_id; })) {
+            state.selectedVersionId = state.live.bible.version_id;
+            state.selectedBook = state.live.bible.book || 1;
+            state.selectedChapter = state.live.bible.chapter || 1;
+          } else {
+            state.selectedVersionId = state.versions[0] ? state.versions[0].id : "";
+          }
+
+          el.versionSelect.value = state.selectedVersionId;
+          el.bookSelect.value = String(state.selectedBook);
+
+          await loadChapters();
+          await loadVerses();
+          state.bibleLoaded = true;
+        } catch {
+          el.bibleVerseList.innerHTML = "<p class=\"empty-state\">No se pudo cargar la Biblia desde el host.</p>";
+        }
+      }
+
+      async function loadHymnCatalog() {
+        try {
+          const catalog = await fetchJson("/api/hymns/catalog");
+          state.hymnCatalog = Array.isArray(catalog) ? catalog : [];
+          state.catalogLoaded = true;
+          renderHymnCatalog();
+        } catch {
+          state.hymnCatalog = [];
+          renderHymnCatalog();
+        }
+      }
+
+      function connectWebSocket(name) {
+        clearReconnectTimer();
+        state.kicked = false;
+        state.manualDisconnect = false;
+        state.clientName = name;
+        localStorage.setItem(NAME_KEY, name);
+
+        if (state.ws) {
+          try { state.ws.close(); } catch {}
+          state.ws = null;
+        }
+
+        const protocol = location.protocol === "https:" ? "wss://" : "ws://";
+        const ws = new WebSocket(protocol + location.host + "/ws");
+        state.ws = ws;
+
+        ws.addEventListener("open", function () {
+          ws.send(JSON.stringify({
+            type: "register",
+            name: state.clientName,
+            device_type: detectDeviceType(),
+          }));
+        });
+
+        ws.addEventListener("message", function (event) {
+          let msg;
+          try {
+            msg = JSON.parse(event.data);
+          } catch {
+            return;
+          }
+
+          if (msg.type === "registered") {
+            state.clientId = msg.client_id;
+            state.permissions = msg.permissions || state.permissions;
+            state.live = msg.state || state.live;
+            showAppShell();
+            setConnectionStatus(true, "Conectado");
+            renderLiveBible();
+            renderPermissions();
+            loadInitialBibleData();
+            loadHymnCatalog();
+          } else if (msg.type === "state_update") {
+            state.live = msg.state || state.live;
+            renderLiveBible();
+            renderVerses();
+            renderHymnal();
+          } else if (msg.type === "permissions_updated") {
+            const prevHymnal = Boolean(state.permissions.can_control_hymnal);
+            const prevBible = Boolean(state.permissions.can_control_bible);
+            state.permissions = msg.permissions || state.permissions;
+            renderPermissions();
+            if (state.permissions.can_control_hymnal !== prevHymnal) {
+              showToast(
+                state.permissions.can_control_hymnal
+                  ? "El host te otorgó permiso para controlar el himnario."
+                  : "El host revocó el permiso de himnario."
+              );
+              if (state.permissions.can_control_hymnal && !state.catalogLoaded) {
+                loadHymnCatalog();
+              }
+            } else if (state.permissions.can_control_bible !== prevBible) {
+              showToast(
+                state.permissions.can_control_bible
+                  ? "El host te otorgó permiso para controlar la Biblia."
+                  : "El host revocó el permiso de Biblia."
+              );
+            }
+          } else if (msg.type === "kicked") {
+            state.kicked = true;
+            clearReconnectTimer();
+            showKickedScreen(msg.reason || "Has sido expulsado por el host.");
+            try { ws.close(); } catch {}
+          } else if (msg.type === "error") {
+            if (msg.code === "INVALID_NAME") {
+              state.manualDisconnect = true;
+              showConnectScreen(msg.message || "Debes ingresar un nombre para conectarte.");
+              try { ws.close(); } catch {}
+            } else {
+              showToast(msg.message || "Acción no permitida.", true);
+            }
+          }
+        });
+
+        ws.addEventListener("close", function () {
+          if (state.kicked || state.manualDisconnect) return;
+          setConnectionStatus(false, "Reconectando...");
+          clearReconnectTimer();
+          state.reconnectTimer = setTimeout(function () {
+            connectWebSocket(state.clientName);
+          }, 3000);
+        });
+
+        ws.addEventListener("error", function () {
+          if (!state.connected && !state.kicked && !state.manualDisconnect) {
+            setConnectionStatus(false, "Reconectando...");
+          }
+        });
+      }
+
+      el.themeToggleConnect.addEventListener("click", toggleTheme);
+      el.themeToggleApp.addEventListener("click", toggleTheme);
+
+      el.connectForm.addEventListener("submit", function (e) {
+        e.preventDefault();
+        const name = el.deviceName.value.trim();
+        if (!name) {
+          el.connectError.textContent = "Debes ingresar un nombre para conectarte.";
+          el.connectError.classList.remove("hidden");
+          return;
+        }
+        el.connectError.classList.add("hidden");
+        connectWebSocket(name);
+      });
+
+      el.disconnectBtn.addEventListener("click", function () {
+        state.manualDisconnect = true;
+        clearReconnectTimer();
+        if (state.ws) {
+          try { state.ws.close(); } catch {}
+          state.ws = null;
+        }
+        showConnectScreen();
+      });
+
+      el.reconnectAfterKickBtn.addEventListener("click", function () {
+        el.deviceName.value = state.clientName || localStorage.getItem(NAME_KEY) || "";
+        showConnectScreen();
+      });
+
+      el.tabBibleBtn.addEventListener("click", function () { switchTab("bible"); });
+      el.tabHymnalBtn.addEventListener("click", function () { switchTab("hymnal"); });
+
+      el.prevVerseBtn.addEventListener("click", function () {
+        if (!state.permissions.can_control_bible) return;
+        sendWs({ type: "bible_navigate_verse", direction: -1 });
+      });
+
+      el.nextVerseBtn.addEventListener("click", function () {
+        if (!state.permissions.can_control_bible) return;
+        sendWs({ type: "bible_navigate_verse", direction: 1 });
+      });
+
+      el.versionSelect.addEventListener("change", async function () {
+        state.selectedVersionId = el.versionSelect.value;
+        await loadChapters();
+        await loadVerses();
+      });
+
+      el.bookSelect.addEventListener("change", async function () {
+        state.selectedBook = Number(el.bookSelect.value);
+        state.selectedChapter = 1;
+        await loadChapters();
+        await loadVerses();
+      });
+
+      el.chapterSelect.addEventListener("change", async function () {
+        state.selectedChapter = Number(el.chapterSelect.value);
+        await loadVerses();
+      });
+
+      el.clearSearchBtn.addEventListener("click", function () {
+        el.bibleSearchResultsWrap.classList.add("hidden");
+        el.bibleSearchResults.innerHTML = "";
+      });
+
+      el.bibleSearchForm.addEventListener("submit", async function (e) {
+        e.preventDefault();
+        const query = el.bibleSearch.value.trim();
+        if (!query) return;
+
+        const parsed = parseBibleRef(query);
+        if (parsed) {
+          state.selectedBook = parsed.bookNumber;
+          state.selectedChapter = parsed.chapter;
+          el.bookSelect.value = String(parsed.bookNumber);
+          el.bibleSearchResultsWrap.classList.add("hidden");
+          await loadChapters();
+          el.chapterSelect.value = String(state.selectedChapter);
+          await loadVerses();
+          const targetVerse = parsed.verseStart || 1;
+          const targetEnd = parsed.verseEnd || targetVerse;
+          if (state.permissions.can_control_bible) {
+            sendWs({
+              type: "bible_select_verse",
+              version_id: state.selectedVersionId,
+              book: parsed.bookNumber,
+              chapter: parsed.chapter,
+              verse: targetVerse,
+              verse_end: targetEnd,
+            });
+          }
+          return;
+        }
+
+        if (!state.selectedVersionId) {
+          showToast("No hay versiones instaladas.", true);
+          return;
+        }
+
+        try {
+          const results = await fetchJson(
+            "/api/bible/search?version_id=" +
+              encodeURIComponent(state.selectedVersionId) +
+              "&q=" +
+              encodeURIComponent(query) +
+              "&limit=50"
+          );
+          el.bibleSearchResults.innerHTML = "";
+          el.bibleSearchResultsWrap.classList.remove("hidden");
+
+          if (!Array.isArray(results) || !results.length) {
+            const p = document.createElement("p");
+            p.className = "empty-state";
+            p.textContent = "No se encontraron versículos para esa búsqueda.";
+            el.bibleSearchResults.appendChild(p);
+            return;
+          }
+
+          results.forEach(function (row) {
+            const btn = document.createElement("button");
+            btn.type = "button";
+            btn.className = "verse-item";
+            const ref = document.createElement("span");
+            ref.className = "result-ref";
+            ref.textContent = getBookName(row.book) + " " + row.chapter + ":" + row.verse;
+            btn.appendChild(ref);
+            btn.appendChild(document.createTextNode(row.text));
+            btn.addEventListener("click", async function () {
+              state.selectedBook = row.book;
+              state.selectedChapter = row.chapter;
+              el.bookSelect.value = String(row.book);
+              await loadChapters();
+              el.chapterSelect.value = String(row.chapter);
+              await loadVerses();
+              if (state.permissions.can_control_bible) {
+                sendWs({
+                  type: "bible_select_verse",
+                  version_id: state.selectedVersionId,
+                  book: row.book,
+                  chapter: row.chapter,
+                  verse: row.verse,
+                  verse_end: row.verse,
+                });
+              }
+            });
+            el.bibleSearchResults.appendChild(btn);
+          });
+        } catch {
+          showToast("Error al buscar en la Biblia.", true);
+        }
+      });
+
+      el.prevSlideBtn.addEventListener("click", function () {
+        const hymn = state.live.hymnal;
+        if (!hymn || !state.permissions.can_control_hymnal) return;
+        const nextIdx = Math.max(0, hymn.active_slide_index - 1);
+        sendWs({ type: "hymnal_select_slide", slide_index: nextIdx });
+      });
+
+      el.nextSlideBtn.addEventListener("click", function () {
+        const hymn = state.live.hymnal;
+        if (!hymn || !state.permissions.can_control_hymnal) return;
+        const nextIdx = Math.min(hymn.slides.length - 1, hymn.active_slide_index + 1);
+        sendWs({ type: "hymnal_select_slide", slide_index: nextIdx });
+      });
+
+      el.togglePlayBtn.addEventListener("click", function () {
+        if (!state.permissions.can_control_hymnal) return;
+        sendWs({ type: "hymnal_playback", action: "toggle_play" });
+      });
+
+      el.stopHymnBtn.addEventListener("click", function () {
+        if (!state.permissions.can_control_hymnal) return;
+        sendWs({ type: "hymnal_playback", action: "stop" });
+      });
+
+      el.hymnSearch.addEventListener("input", renderHymnCatalog);
+
+      initTheme();
+      const savedName = localStorage.getItem(NAME_KEY);
+      if (savedName) {
+        el.deviceName.value = savedName;
+      }
+    })();
+  </script>
+</body>
+</html>

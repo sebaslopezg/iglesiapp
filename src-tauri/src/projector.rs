@@ -137,6 +137,8 @@ pub struct ProjectedHymnSlide {
     #[serde(default)]
     pub show_footer_title: Option<bool>,
     #[serde(default)]
+    pub footer_font_size: Option<f32>,
+    #[serde(default)]
     pub show_hymn_number: Option<bool>,
     #[serde(default)]
     pub show_current_stanza: Option<bool>,
