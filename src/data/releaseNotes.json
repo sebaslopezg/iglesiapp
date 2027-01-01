@@ -1,5 +1,18 @@
 [
   {
+    "version": "0.7.0",
+    "date": "2027-01-01",
+    "title": "Novedades de IglesiApp 0.7.0",
+    "highlights": [
+      "Servidor WebSocket integrado para conectar celulares y computadoras en la misma red Wi-Fi sin instalar nada adicional.",
+      "Código QR en la pestaña Dispositivos para abrir el control remoto al instante desde cualquier celular.",
+      "Identificación obligatoria con nombre al conectarse, con lista en vivo de dispositivos conectados, IP y hora de conexión.",
+      "Control de permisos en tiempo real por dispositivo (Controlar Biblia / Controlar Himnario) y opción para expulsar dispositivos.",
+      "En el celular, búsqueda y cambio de versículos de la Biblia en vivo; en el Himnario, visualización completa de la letra con bloqueo automático si no tiene permiso del host.",
+      "Nuevo ajuste de tamaño de fuente del pie de página (título del himno) en el proyector del himnario."
+    ]
+  },
+  {
     "version": "0.6.1",
     "date": "2026-12-22",
     "title": "Novedades de IglesiApp 0.6.1",
